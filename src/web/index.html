@@ -1,74 +1,74 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CS × CE × EE 技能树 · 计算机与电子电气技能树</title>
+<title>CS × CE × EE Skill Tree · Computer Science, Computer &amp; Electrical Engineering</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<button class="skip-link" id="skip-link">跳到主要内容</button>
+<button class="skip-link" id="skip-link">Skip to main content</button>
 <header class="topbar">
-  <button class="icon-btn only-narrow" id="btn-side" aria-label="打开学习计划" aria-controls="side" aria-expanded="false">
+  <button class="icon-btn only-narrow" id="btn-side" aria-label="Open study plan" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
   </button>
-  <a class="brand" href="#overview" title="回到领域总览">
+  <a class="brand" href="#overview" title="Back to domain overview">
     <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="logo-l" d="M7 24L16 8M16 8l9 16M7 24h18"/><circle cx="16" cy="8" r="3.6" class="logo-n1"/><circle cx="7" cy="24" r="3.6" class="logo-n2"/><circle cx="25" cy="24" r="3.6" class="logo-n3"/></svg>
     <span class="brand-text">
-      <h1>CS × CE × EE 技能树</h1>
-      <span class="sub">先看总览选领域，再在地图里一步步点亮</span>
+      <h1>CS × CE × EE Skill Tree</h1>
+      <span class="sub">Pick a domain from the overview, then unlock skills step by step on the map</span>
     </span>
   </a>
-  <div class="seg" role="group" aria-label="视图">
-    <button id="tab-overview" aria-pressed="true">总览</button>
-    <button id="tab-map" aria-pressed="false">技能地图</button>
+  <div class="seg" role="group" aria-label="View">
+    <button id="tab-overview" aria-pressed="true">Overview</button>
+    <button id="tab-map" aria-pressed="false">Skill Map</button>
   </div>
   <div class="progress" aria-live="polite">
-    <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> 已点亮 · <strong id="avail-count">0</strong> 个现在能学</div>
+    <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
     <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-fill"></div></div>
   </div>
   <div class="search">
-    <label class="sr-only" for="search-input">搜索技能</label>
-    <input id="search-input" type="search" placeholder="搜索技能（中文 / English）" autocomplete="off"
+    <label class="sr-only" for="search-input">Search skills</label>
+    <input id="search-input" type="search" placeholder="Search skills (English / 中文)" autocomplete="off"
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
     <kbd class="hint-key">/</kbd>
-    <ul id="search-results" class="search-results" role="listbox" aria-label="搜索结果" hidden></ul>
+    <ul id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
   </div>
   <div class="actions">
-    <label class="sr-only" for="route-select">学习路线</label>
-    <select id="route-select" title="选一条路线，左边会列出按顺序要学的技能">
-      <option value="">路线：自由探索</option>
+    <label class="sr-only" for="route-select">Learning path</label>
+    <select id="route-select" title="Choose a route to list skills in prerequisite order on the left">
+      <option value="">Route: Free Explore</option>
     </select>
-    <button class="btn" id="btn-fit" title="缩放到能看到全图（快捷键 0）">适应屏幕</button>
+    <button class="btn" id="btn-fit" title="Zoom to fit the full view (shortcut: 0)">Fit Screen</button>
     <div class="menu">
-      <button class="btn" id="btn-menu" aria-haspopup="true" aria-expanded="false">进度 ▾</button>
+      <button class="btn" id="btn-menu" aria-haspopup="true" aria-expanded="false">Progress ▾</button>
       <div class="menu-pop" id="menu-pop" hidden>
-        <button id="btn-export">导出进度（JSON）</button>
-        <label class="as-btn">导入进度…<input type="file" id="file-import" accept="application/json" hidden></label>
-        <button id="btn-reset" class="danger">清空进度</button>
+        <button id="btn-export">Export progress (JSON)</button>
+        <label class="as-btn">Import progress…<input type="file" id="file-import" accept="application/json" hidden></label>
+        <button id="btn-reset" class="danger">Reset progress</button>
       </div>
     </div>
-    <button class="icon-btn" id="btn-help" aria-label="使用说明" title="使用说明">?</button>
+    <button class="icon-btn" id="btn-help" aria-label="Help" title="How to use">?</button>
   </div>
 </header>
 
 <main class="layout" id="layout" data-view="overview">
-  <aside class="side" id="side" aria-label="学习计划">
+  <aside class="side" id="side" aria-label="Study plan">
     <section class="intro" id="intro" hidden>
-      <h2>怎么用</h2>
+      <h2>How to Use</h2>
       <ol>
-        <li><b>总览里每块是一个领域</b>。从最左边一列标着“可以开始”的领域入手；下面“现在能学”已经按重要性排好。</li>
-        <li><b>点一个领域</b>进入它的技能地图；<b>点一个技能</b>看它学什么、去哪学、练习题，以及它的前置链。</li>
-        <li><b>学会后点“点亮”</b>。必须前置没点亮的技能是锁着的；点亮前置后它会自动解锁。</li>
-        <li>想直奔某个方向：选上面的<b>路线</b>，或在技能详情里点<b>设为目标</b>，左边会排出要学的顺序；不想要了点计划旁的“取消目标”，或把路线选回“自由探索”。</li>
+        <li><b>Each tile in the overview is a domain</b>. Start from the leftmost column labeled "Ready to start"; "Available Now" below is ranked by impact.</li>
+        <li><b>Click a domain</b> to open its skill map; <b>click a skill</b> to see what it covers, learning resources, a worked exercise, and its prerequisite chain.</li>
+        <li><b>Click "Mark Learned" once mastered</b>. Skills with unmet required prerequisites are locked until you complete those prerequisites.</li>
+        <li>Want a focused track? Pick a <b>Route</b> above, or click <b>Set as Goal</b> inside a skill panel to generate an ordered checklist on the left. Clear it anytime with "Clear Goal" or "Route: Free Explore".</li>
       </ol>
-      <button class="btn small" id="btn-intro-ok">知道了</button>
+      <button class="btn small" id="btn-intro-ok">Got it</button>
     </section>
 
     <section class="plan" id="plan" hidden>
       <div class="sec-head">
-        <h2 id="plan-title">学习计划</h2>
-        <button class="link-btn" id="btn-plan-clear">取消目标</button>
+        <h2 id="plan-title">Study Plan</h2>
+        <button class="link-btn" id="btn-plan-clear">Clear Goal</button>
       </div>
       <p class="sec-note" id="plan-note"></p>
       <ol class="item-list" id="plan-list"></ol>
@@ -76,23 +76,23 @@
 
     <section class="next">
       <div class="sec-head">
-        <h2>现在能学 <span class="count" id="next-count"></span></h2>
+        <h2>Available Now <span class="count" id="next-count"></span></h2>
       </div>
-      <p class="sec-note">按“学完能解锁多少后续技能”排序，越靠前越该先学。</p>
+      <p class="sec-note">Sorted by how many downstream skills each unlocks — higher means higher leverage.</p>
       <ol class="item-list" id="next-list"></ol>
-      <button class="link-btn" id="btn-next-more" hidden>显示全部</button>
+      <button class="link-btn" id="btn-next-more" hidden>Show all</button>
     </section>
 
-    <section class="legend" aria-label="图例">
-      <h2>图例</h2>
+    <section class="legend" aria-label="Legend">
+      <h2>Legend</h2>
       <ul>
-        <li><span class="lg-card lit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>已点亮</li>
-        <li><span class="lg-card avail"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 5.5v5M5.5 8h5"/></svg></span>现在能学</li>
-        <li><span class="lg-card locked"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1"/><path d="M5.5 7V5.2a2.5 2.5 0 015 0V7"/></svg></span>未解锁（缺必须前置）</li>
-        <li><span class="lg-line req"></span>必须前置：点亮它才能解锁下一个</li>
-        <li><span class="lg-line rec"></span>推荐前置：建议先学，不挡路（选中技能时显示）</li>
-        <li><span class="lg-ext"><i style="background:#1f9d74"></i><i style="background:#2f7fd1"></i></span>卡片左上角彩点：还要用到其他领域的必须前置，颜色是那个领域（选中技能时画出连线）</li>
-        <li><span class="lg-card opt"></span>虚线框：选修（CS2023、CE2016 和国标的必修内容里都没有它）</li>
+        <li><span class="lg-card lit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>Completed</li>
+        <li><span class="lg-card avail"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 5.5v5M5.5 8h5"/></svg></span>Available now</li>
+        <li><span class="lg-card locked"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1"/><path d="M5.5 7V5.2a2.5 2.5 0 015 0V7"/></svg></span>Locked (missing required prerequisites)</li>
+        <li><span class="lg-line req"></span>Required prerequisite: must be completed before unlocking the next skill</li>
+        <li><span class="lg-line rec"></span>Recommended prerequisite: helpful background, non-blocking (shown when selected)</li>
+        <li><span class="lg-ext"><i style="background:#1f9d74"></i><i style="background:#2f7fd1"></i></span>Dots on top-left of card: cross-domain required prerequisites, colored by source domain (edges drawn when selected)</li>
+        <li><span class="lg-card opt"></span>Dashed border: elective (outside CS2023, CE2016, and Chinese National Standard core requirements)</li>
       </ul>
     </section>
   </aside>
@@ -100,28 +100,28 @@
   <section class="ov-wrap" id="ov-wrap" aria-labelledby="ov-title">
     <div class="ov-head">
       <div class="ov-intro">
-        <h2 class="ov-title" id="ov-title">领域总览</h2>
-        <p class="ov-sub">每块是一个领域，里面的小方块是它的技能，和技能地图一样按步骤从左往右排。连线表示右边领域的技能要用到左边领域的必须前置，线越粗条数越多。<b>从最左边一列开始</b>，点一块进入它的技能地图。</p>
+        <h2 class="ov-title" id="ov-title">Domain Overview</h2>
+        <p class="ov-sub">Each tile is a domain containing mini-cards arranged left-to-right by prerequisite step. Connecting roads show required prerequisites from left domains to right domains; thicker lines mean more dependencies. <b>Start from the leftmost column</b> and click a tile to enter its skill map.</p>
       </div>
-      <ul class="ov-legend" aria-label="总览图例">
-        <li><span class="mini-key lit"></span>已点亮</li>
-        <li><span class="mini-key avail"></span>现在能学</li>
-        <li><span class="mini-key locked"></span>未解锁</li>
-        <li><span class="road-key"></span>跨领域必须前置</li>
+      <ul class="ov-legend" aria-label="Overview legend">
+        <li><span class="mini-key lit"></span>Completed</li>
+        <li><span class="mini-key avail"></span>Available now</li>
+        <li><span class="mini-key locked"></span>Locked</li>
+        <li><span class="road-key"></span>Cross-domain required prerequisites</li>
       </ul>
     </div>
-    <div class="ov-axis" aria-hidden="true"><span>起步</span><i></i><span>进阶</span><i></i><span>前沿</span></div>
+    <div class="ov-axis" aria-hidden="true"><span>Foundations</span><i></i><span>Intermediate</span><i></i><span>Advanced</span></div>
     <div class="ov-scroll">
       <div class="ov-stage"></div>
-      <div class="zoom-ctl" role="group" aria-label="总览缩放">
-        <button class="icon-btn" id="ov-zoom-in" aria-label="放大">+</button>
-        <button class="icon-btn" id="ov-zoom-out" aria-label="缩小">−</button>
+      <div class="zoom-ctl" role="group" aria-label="Overview zoom">
+        <button class="icon-btn" id="ov-zoom-in" aria-label="Zoom in">+</button>
+        <button class="icon-btn" id="ov-zoom-out" aria-label="Zoom out">−</button>
       </div>
     </div>
-    <p class="ov-caption" id="ov-caption" data-idle="把鼠标移到一个领域上（或用 Tab 选中），看它用到哪些领域的前置、又是哪些领域的前置。滚轮缩放，拖动平移，按 0 或“适应屏幕”看全图。"></p>
+    <p class="ov-caption" id="ov-caption" data-idle="Hover over a domain (or focus it with Tab) to see which domains it depends on and which domains depend on it. Scroll to zoom, drag to pan, and press 0 or &quot;Fit Screen&quot; to reset the view."></p>
   </section>
 
-  <section class="map-wrap" id="map-wrap" hidden aria-label="技能树地图。用 Tab 在技能之间移动，回车查看详情，G 打开知识导览图，L 点亮，Esc 取消选择。">
+  <section class="map-wrap" id="map-wrap" hidden aria-label="Skill tree map. Use Tab to move between skills, Enter to view details, G to open the knowledge map, L to toggle learned, and Esc to clear selection.">
     <div class="map" id="map">
       <div id="lanes"></div>
       <svg class="edges" id="edges" aria-hidden="true">
@@ -136,13 +136,13 @@
       <div id="cols"></div>
       <div id="cards"></div>
     </div>
-    <div class="zoom-ctl" role="group" aria-label="缩放">
-      <button class="icon-btn" id="btn-zoom-in" aria-label="放大">+</button>
-      <button class="icon-btn" id="btn-zoom-out" aria-label="缩小">−</button>
+    <div class="zoom-ctl" role="group" aria-label="Zoom">
+      <button class="icon-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
+      <button class="icon-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
     </div>
   </section>
 
-  <aside class="panel" id="panel" aria-label="技能详情" hidden>
+  <aside class="panel" id="panel" aria-label="Skill details" hidden>
     <div class="panel-inner" id="panel-inner"></div>
   </aside>
 </main>
@@ -153,18 +153,18 @@
 </div>
 
 <dialog id="help-dialog">
-  <h2>使用说明</h2>
+  <h2>How to Use</h2>
   <ul>
-    <li><b>总览</b>：每块是一个领域，连线是领域之间的必须前置（线越粗条数越多）。点一块进入它的技能地图，点“下一步”直接打开该领域现在最值得学的技能。</li>
-    <li><b>目标与路线</b>：在技能详情里点“设为目标”，或在上面选一条路线，左边会按顺序列出要学的技能。取消：再打开那个技能点“取消目标”，或点左边计划旁的“取消目标 / 退出路线”，或把路线选回“自由探索”。</li>
-    <li><b>步骤</b>：横轴“第 N 步”= 前面至少有 N−1 层必须前置。同一步里的技能互不依赖，可以按兴趣挑。</li>
-    <li><b>必须前置</b>：真实大学课程把它列为先修，并且不会它就学不懂入门内容。没点亮就不能点亮下一个。标着“待核实”的是按常见课程体系起草、还在找课程证据的。</li>
-    <li><b>推荐前置</b>：有些课程建议先学、或只在深入层才用到。只提示，不挡路。</li>
-    <li><b>D1–D4</b>：D1 核心基础、D2 工程实践、D3 专业深入、D4 高级理论与科研。卡片上的标记是这个技能的入门层；练习题按入门层出。</li>
-    <li><b>操作</b>：拖动平移，滚轮或双指缩放；单击技能看详情，<b>双击技能打开知识导览图</b>；Tab 在技能间移动，回车看详情，G 打开知识导览图，L 点亮/取消，Esc 取消选择（再按一次回到总览），/ 搜索，0 适应屏幕。浏览器的后退键可以回到上一个视图。</li>
-    <li><b>进度</b>只保存在这个浏览器里；换设备前用“进度 ▾ → 导出”备份。</li>
+    <li><b>Overview</b>: Each tile is a domain; roads show cross-domain required prerequisites (thicker lines mean more edges). Click a tile to enter its skill map, or click "Next" to jump straight to the top available skill in that domain.</li>
+    <li><b>Goals &amp; Routes</b>: Click "Set as Goal" inside any skill panel, or select a Route at the top, to generate an ordered study list on the left. To clear it, click "Clear Goal" / "Exit Route", or switch the route dropdown back to "Route: Free Explore".</li>
+    <li><b>Steps</b>: Column "Step N" means the longest chain of required prerequisites leading to that skill has N−1 prior steps. Skills in the same step do not depend on one another.</li>
+    <li><b>Required Prerequisites</b>: Explicitly listed as prerequisites by real university courses and needed to understand entry-level content. You cannot mark a skill completed until its required prerequisites are completed.</li>
+    <li><b>Recommended Prerequisites</b>: Suggested by some courses or needed only at deeper levels. Shown as dashed hints without blocking progress.</li>
+    <li><b>D1–D4</b>: D1 Core Foundations, D2 Engineering Practice, D3 Specialized Depth, D4 Advanced Theory &amp; Research. The badge on each card shows its entry depth; exercises target that entry depth.</li>
+    <li><b>Controls</b>: Drag to pan, scroll or pinch to zoom; click a skill for details, <b>double-click a skill to open its knowledge map</b>; use Tab to move across skills, Enter for details, G for the knowledge map, L to mark/unmark learned, Esc to deselect (press Esc again to return to Overview), / to search, and 0 to fit screen. Browser Back/Forward also works.</li>
+    <li><b>Progress</b> is saved only in this browser's localStorage; use "Progress ▾ → Export progress" before switching devices.</li>
   </ul>
-  <form method="dialog"><button class="btn">关闭</button></form>
+  <form method="dialog"><button class="btn">Close</button></form>
 </dialog>
 
 <script src="vendor/panzoom-4.6.2.min.js"></script>

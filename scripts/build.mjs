@@ -45,16 +45,16 @@ const DOMAIN_ORDER = ["M", "N", "F", "P", "C", "D", "A", "S", "H", "E", "V", "I"
 
 // Short names for compact labels (overview roads, "先学" hints).
 const SHORT = {
-  M1: "数学·分析", M2: "数学·代数离散", M3: "数学·概率优化", F: "理论", P: "程序设计", C: "系统与网络", D: "数据",
-  A: "人工智能", S: "安全", H: "硬件与嵌入式", V: "图形与交互", I: "信息系统", X: "交叉前沿",
-  N: "物理", E: "电子信息与电气",
+  M1: "Math: Analysis", M2: "Math: Algebra & Discrete", M3: "Math: Prob & Opt", F: "Theory", P: "Programming", C: "Systems & Net", D: "Data",
+  A: "AI & ML", S: "Security", H: "Hardware & Embedded", V: "Graphics & HCI", I: "Info Systems", X: "Interdisciplinary",
+  N: "Physics", E: "ECE & EE",
 };
 
 // Lanes = domains, except mathematics (57 skills), which is split by branch so each lane stays readable.
 const LANES = [
-  { id: "M1", domain: "M", prefixes: ["M.1", "M.2"], name: "数学 · 微积分、分析与微分方程", en: "Math · Calculus, Analysis & DEs" },
-  { id: "M2", domain: "M", prefixes: ["M.3", "M.4", "M.5"], name: "数学 · 代数、几何与离散数学", en: "Math · Algebra, Geometry & Discrete Math" },
-  { id: "M3", domain: "M", prefixes: ["M.6", "M.7", "M.8"], name: "数学 · 概率统计、优化与数值计算", en: "Math · Probability, Statistics, Optimization & Numerics" },
+  { id: "M1", domain: "M", prefixes: ["M.1", "M.2"], name: "Math · Calculus, Analysis & DEs", en: "Math · Calculus, Analysis & DEs" },
+  { id: "M2", domain: "M", prefixes: ["M.3", "M.4", "M.5"], name: "Math · Algebra, Geometry & Discrete Math", en: "Math · Algebra, Geometry & Discrete Math" },
+  { id: "M3", domain: "M", prefixes: ["M.6", "M.7", "M.8"], name: "Math · Probability, Statistics, Optimization & Numerics", en: "Math · Probability, Statistics, Optimization & Numerics" },
 ];
 const laneOf = (s) => LANES.find((l) => l.prefixes.some((p) => s.id.startsWith(p + ".")))?.id || s.domain;
 
@@ -192,7 +192,7 @@ const reasonOf = new Map(srcEdges.filter((e) => e.type === "prereq").map((e) => 
 // ── assemble skills ──────────────────────────────────────────────────
 function ancestry(n) {
   const out = [];
-  for (let p = nodes.get(n.parent); p && p.id !== "ROOT"; p = nodes.get(p.parent)) out.unshift({ id: p.id, name: p.name });
+  for (let p = nodes.get(n.parent); p && p.id !== "ROOT"; p = nodes.get(p.parent)) out.unshift({ id: p.id, name: p.name, en: en.get(p.id) || "" });
   return out;
 }
 
@@ -284,7 +284,7 @@ function guideOf(id) {
     branches: o.outline.length,
     points: leafCount(o.outline),
     fills: o.outline.filter((b) => b.src !== main.key).length,
-    preview: o.outline.slice(0, 8).map((b) => b.zh || b.title),
+    preview: o.outline.slice(0, 8).map((b) => b.title || b.zh),
   };
 }
 // What the page needs to draw one map; loaded lazily from src/web/outlines.js.
@@ -325,26 +325,26 @@ for (const n of skills) {
   for (const it of [...matched, ...ceMatched, ...(e.meta || [])]) if (!items.includes(it)) fail(`scope item of ${n.id} not in its description: ${it}`);
   const counted = items.length - (e.meta || []).length;
   const why = [], std = [];
-  if (matched.length * 2 >= counted) { why.push(`简介 ${counted} 个知识点中 ${matched.length} 个在 CS2023 的核心主题里`); std.push("CS2023"); }
-  else if (e.hosts) { why.push(`CS2023 的 CS Core 主题由它讲（${e.hosts[0]}）`); std.push("CS2023"); }
-  if (ceMatched.length * 2 >= counted) { why.push(`简介 ${counted} 个知识点中 ${ceMatched.length} 个在 CE2016 有核心学时的知识单元里`); std.push("CE2016"); }
+  if (matched.length * 2 >= counted) { why.push(`${matched.length} of ${counted} description topics map to CS2023 core topics`); std.push("CS2023"); }
+  else if (e.hosts) { why.push(`Covers a CS2023 CS Core topic (${e.hosts[0]})`); std.push("CS2023"); }
+  if (ceMatched.length * 2 >= counted) { why.push(`${ceMatched.length} of ${counted} description topics map to CE2016 core-hour knowledge units`); std.push("CE2016"); }
   for (const [sec, field] of e.cn || []) {
     const c = cnSections[sec];
     if (!c || !c.fields.includes(field)) fail(`${n.id}: national-standard citation ${sec} ${field} not in standards-cn.json`);
-    why.push(`国标${c.std}要求覆盖「${field}」（书 p.${c.page}）`);
+    why.push(`Required by Chinese National Standard ${c.std}: "${field}" (p. ${c.page})`);
     if (!std.includes("国标")) std.push("国标");
   }
   if (why.length) { mainWhy.set(n.id, why.join("；")); coreIn.set(n.id, std); }
 }
 const ownCore = mainWhy.size;
-const skillName = new Map(skills.map((n) => [n.id, n.name]));
+const skillName = new Map(skills.map((n) => [n.id, en.get(n.id) || n.name]));
 for (const queue = [...mainWhy.keys()]; queue.length;) {
   const id = queue.shift();
   for (const q of prereqs.get(id).required) {
-    if (!mainWhy.has(q)) { mainWhy.set(q, `「${skillName.get(id)}」的必须前置`); queue.push(q); }
+    if (!mainWhy.has(q)) { mainWhy.set(q, `Required prerequisite for "${skillName.get(id)}"`); queue.push(q); }
   }
 }
-const scopeOf = (id) => mainWhy.get(id) || `选修：${scopeData[id].note || "CS2023、CE2016 和国标的必修内容里都没有它"}`;
+const scopeOf = (id) => mainWhy.get(id) || `Elective: ${scopeData[id].note || "Not listed in CS2023, CE2016, or Chinese National Standard core requirements"}`;
 
 const granularity = readJson(rel("data/curation/granularity.json")).skills;
 for (const id of Object.keys(granularity)) if (!skillIds.has(id)) fail(`granularity for unknown skill ${id}`);
@@ -455,8 +455,8 @@ for (const d of laneOrder) {
   lanes.push({
     id: d,
     domain: dn.id,
-    name: custom ? custom.name : dn.name,
-    short: SHORT[d] || dn.name,
+    name: custom ? custom.name : en.get(d) || dn.name,
+    short: SHORT[d] || en.get(d) || dn.name,
     en: custom ? custom.en : en.get(d) || "",
     color: DOMAIN_COLORS[dn.id],
     optional: members.every((s) => s.optional),
@@ -548,7 +548,7 @@ const data = {
     card: { w: CARD_W, h: CARD_H, colW: COL_W },
   },
   progressMerges: partition.merged,
-  depths: src.depths,
+  depths: { "1": { name: "Core Foundations", goal: "Explain core concepts, master representations and basic reasoning, and complete small hand calculations or programs." }, "2": { name: "Engineering Practice", goal: "Implement, use, and test methods to build working, verifiable solutions under clear constraints." }, "3": { name: "Specialized Depth", goal: "Derive and analyze mechanisms, compare approaches and assumptions, and reason about complexity, stability, or quality trade-offs." }, "4": { name: "Advanced Theory & Research", goal: "Read papers, write rigorous proofs, or reproduce experiments; investigate assumptions, boundaries, failure modes, and open problems." } },
   routes: src.routes.map((r) => ({
     name: r.name,
     note: r.note,
@@ -571,7 +571,7 @@ fs.writeFileSync(rel("src/web/outlines.js"), `// Generated by scripts/build.mjs 
 const m = data.meta;
 if (DRAFT) console.warn(`DRAFT build: ${drafts.length} gaps would fail a normal build (first: ${drafts[0] || "none"}). Do not publish.`);
 console.log(`skills ${m.skills} · steps ${m.steps} · required ${m.requiredEdges} · recommended ${m.recommendedEdges}`);
-console.log(`scope (CS2023 / CE2016 / 国标) main ${m.mainSkills} (${ownCore} core in their own right, ${m.mainSkills - ownCore} as required prerequisites) · optional ${m.skills - m.mainSkills}`);
+console.log(`scope (CS2023 / CE2016 / National Std) main ${m.mainSkills} (${ownCore} core in their own right, ${m.mainSkills - ownCore} as required prerequisites) · optional ${m.skills - m.mainSkills}`);
 console.log(`prereqs verified ${m.verifiedPrereqs}/${m.skills} · resources ${m.withResource} · Chinese ${m.withChineseResource} · exercises ${m.withExercise} · knowledge maps ${m.withGuide}`);
-console.log("first-step skills (no required):", out.filter((s) => !s.required.length).map((s) => `${s.id} ${s.name}`).join("、"));
+console.log("first-step skills (no required):", out.filter((s) => !s.required.length).map((s) => `${s.id} ${s.en || s.name}`).join(", "));
 for (const l of lanes) console.log(`lane ${l.id} ${l.name}: ${l.count} skills, height ${l.height}`);

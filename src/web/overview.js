@@ -1,4 +1,4 @@
-// CS × CE × EE 技能树 — overview ("world map"): one tile per lane, roads = required prerequisites between lanes.
+// CS × CE × EE Skill Tree — overview ("world map"): one tile per lane, roads = required prerequisites between lanes.
 // Tile positions come from scripts/build.mjs (ELK layered on the lane graph). app.js owns the state and calls
 // init() once and render() after every change.
 window.SkillTreeOverview = (() => {
@@ -36,7 +36,8 @@ window.SkillTreeOverview = (() => {
     for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
     return n;
   };
-  const shortName = (lane) => lane.short || lane.name;
+  const shortName = (lane) => lane.short || lane.en || lane.name;
+  const laneTitle = (lane) => lane.en || lane.name;
 
   // Ports: spread a tile's outgoing roads along its right edge and incoming ones along its left edge,
   // each sorted by the other end's height, so roads leave and arrive without crossing at the tile.
@@ -158,8 +159,7 @@ window.SkillTreeOverview = (() => {
       const main = el("button", { class: "rg-main", onclick: () => api.enterLane(r.lane) },
         el("span", { class: "rg-swatch", "aria-hidden": "true" }),
         el("span", { class: "rg-titles" },
-          el("span", { class: "rg-name" }, lane.name),
-          el("span", { class: "rg-en", lang: "en" }, lane.en)));
+          el("span", { class: "rg-name" }, laneTitle(lane))));
       const badge = el("span", { class: "rg-badge" });
       const bar = el("span", { class: "rg-bar", "aria-hidden": "true" }, el("span", { class: "rg-bar-fill" }));
       const progText = el("span", { class: "rg-prog-text" });
@@ -206,12 +206,12 @@ window.SkillTreeOverview = (() => {
 
   function regionText(laneId) {
     const laneById = new Map(D.lanes.map((l) => [l.id, l]));
-    const fmt = (list, key) => list.sort((a, b) => b.count - a.count).map((x) => `${shortName(laneById.get(x[key]))} ${x.count}`).join("、");
+    const fmt = (list, key) => list.sort((a, b) => b.count - a.count).map((x) => `${shortName(laneById.get(x[key]))} (${x.count})`).join(", ");
     const inc = D.overview.roads.filter((x) => x.to === laneId);
     const out = D.overview.roads.filter((x) => x.from === laneId);
     return {
-      needs: inc.length ? `用到这些领域的必须前置：${fmt(inc, "from")}` : "没有来自其他领域的必须前置，可以直接开始",
-      feeds: out.length ? `是这些领域的必须前置：${fmt(out, "to")}` : "",
+      needs: inc.length ? `Required prerequisites from: ${fmt(inc, "from")}` : "No prerequisites from other domains — ready to start",
+      feeds: out.length ? `Prerequisite for: ${fmt(out, "to")}` : "",
     };
   }
 
@@ -242,7 +242,7 @@ window.SkillTreeOverview = (() => {
       }
       const lane = D.lanes.find((l) => l.id === laneId);
       const { needs, feeds } = regionText(laneId);
-      caption.textContent = `${lane.name}：${needs}${feeds ? `；${feeds}` : ""}。数字是跨领域必须前置的条数。`;
+      caption.textContent = `${laneTitle(lane)}: ${needs}${feeds ? `; ${feeds}` : ""}. Numbers show cross-domain required prerequisite counts.`;
     } else caption.textContent = caption.dataset.idle;
   }
 
@@ -266,23 +266,23 @@ window.SkillTreeOverview = (() => {
       t.box.classList.toggle("in-plan", inPlan > 0);
       t.box.classList.toggle("off-plan", plan.size > 0 && inPlan === 0);
       t.bar.firstChild.style.width = `${(100 * lit) / n}%`;
-      t.progText.textContent = `${lit}/${n}${inPlan ? ` · 计划 ${inPlan}` : ""}`;
-      t.progText.title = `已点亮 ${lit} / ${n}，现在能学 ${avail}${inPlan ? `，当前计划里还有 ${inPlan} 个` : ""}`;
-      t.badge.innerHTML = st === "done" ? `${api.icon("lit")}<span>已完成</span>` : st === "open" ? `${api.icon("avail")}<span>可以开始</span>` : `${api.icon("locked")}<span>未解锁</span>`;
+      t.progText.textContent = `${lit}/${n}${inPlan ? ` · Plan ${inPlan}` : ""}`;
+      t.progText.title = `Completed ${lit} / ${n}, available now: ${avail}${inPlan ? `, ${inPlan} in current plan` : ""}`;
+      t.badge.innerHTML = st === "done" ? `${api.icon("lit")}<span>Done</span>` : st === "open" ? `${api.icon("avail")}<span>Ready to start</span>` : `${api.icon("locked")}<span>Locked</span>`;
 
       const { needs } = regionText(laneId);
       const firstAvail = t.members.filter((s) => api.status(s.id) === "avail").sort((a, b) => b.reach - a.reach || a.step - b.step)[0];
-      if (st === "done") t.next.replaceChildren(el("span", { class: "rg-note" }, "这个领域已全部点亮"));
+      if (st === "done") t.next.replaceChildren(el("span", { class: "rg-note" }, "All skills in this domain are completed"));
       else if (firstAvail) {
         t.next.replaceChildren(el("button", { class: "rg-next-btn", onclick: (e) => { e.stopPropagation(); api.pickSkill(firstAvail.id); } },
-          el("span", { class: "rg-next-k" }, "下一步"), el("span", { class: "rg-next-name" }, firstAvail.name), el("span", { "aria-hidden": "true" }, "→")));
+          el("span", { class: "rg-next-k" }, "Next"), el("span", { class: "rg-next-name" }, firstAvail.en || firstAvail.name), el("span", { "aria-hidden": "true" }, "→")));
       } else {
         const laneById = new Map(D.lanes.map((l) => [l.id, l]));
         const from = D.overview.roads.filter((x) => x.to === laneId).sort((a, b) => b.count - a.count)
           .filter((x) => api.laneProgress(x.from) < 1).slice(0, 3).map((x) => shortName(laneById.get(x.from)));
-        t.next.replaceChildren(el("span", { class: "rg-note" }, from.length ? `先学：${from.join("、")}` : "先点亮前面领域里的必须前置"));
+        t.next.replaceChildren(el("span", { class: "rg-note" }, from.length ? `Start with: ${from.join(", ")}` : "Complete required prerequisites in earlier domains first"));
       }
-      t.main.setAttribute("aria-label", `进入「${t.lane.name}」地图。${n} 个技能，已点亮 ${lit}，现在能学 ${avail}。${needs}。`);
+      t.main.setAttribute("aria-label", `Enter ${laneTitle(t.lane)} map. ${n} skills, ${lit} completed, ${avail} available now. ${needs}.`);
     }
     if (focusLane) setFocus(focusLane);
   }
