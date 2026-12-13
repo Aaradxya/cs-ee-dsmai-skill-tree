@@ -1,5 +1,5 @@
 {
- "_doc": "在只读的 ChatGPT 原图上调整技能划分。merged：被合并的技能 → 保留的技能；dropped：删除的技能 → 原因；nodes：改写的节点字段（name、desc、levels），或新增节点（另需 parent、domain）。合并与删除由 scripts/merge_skills.py 记录并同步各数据文件，scripts/build.mjs 应用到原图。原因见 reports/skill-partition-review-2026-11-01.md。",
+ "_doc": "Partition adjustments on top of the read-only ChatGPT original (data/source/chatgpt-outputs/knowledge-map-data.json): merged skills, dropped skills, rewritten/translated node fields (desc, milestones, desc_zh), routes, and relatedReasons.",
  "merged": {
   "M.1.4.2": "M.1.4.1",
   "M.1.4.3": "M.1.4.1",
@@ -20,149 +20,209 @@
    "parent": "C.3",
    "domain": "C",
    "name": "数据中心与高性能网络",
-   "levels": [3, 4],
-   "desc": "数据中心网络拓扑、RDMA（InfiniBand/RoCE/iWARP）、无损网络与拥塞控制、内核旁路与零拷贝（DPDK）、SmartNIC 卸载、GPU 互连与集合通信。",
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Data-center network topologies; RDMA (InfiniBand/RoCE/iWARP); lossless Ethernet & congestion control; kernel bypass & zero-copy (DPDK); SmartNIC offload; GPU interconnects & collective communication",
    "milestones": {
-    "3": "能解释拓扑、协议栈与拷贝带来的瓶颈，区分 RDMA 承载、PFC/ECN、DPDK、SmartNIC 与 GPU 互连；用公开案例比较吞吐、时延和 CPU 开销。",
-    "4": "能设计并复现一个端主机或集合通信性能实验，说明拓扑、NUMA、内存注册、拥塞和卸载边界；对结果给出可复核的测量与限制。"
-   }
+    "3": "Explain bottlenecks from topology, protocol stacks, and data copies; distinguish RDMA transports, PFC/ECN, DPDK, SmartNICs, and GPU interconnects; compare throughput, latency, and CPU overhead using public benchmarks.",
+    "4": "Design and reproduce a host-networking or collective-communication benchmark; explain topology, NUMA, memory registration, congestion, and offload boundaries with verifiable measurements and limitations."
+   },
+   "desc_zh": "数据中心网络拓扑、RDMA（InfiniBand/RoCE/iWARP）、无损网络与拥塞控制、内核旁路与零拷贝（DPDK）、SmartNIC 卸载、GPU 互连与集合通信。"
   },
   "M.1.4.1": {
    "name": "多元微分学",
-   "desc": "偏导数、全微分、方向导数、隐函数与逆函数定理、标量场梯度、向量映射导数（雅可比矩阵）、链式法则与坐标变换、二阶偏导矩阵（海森矩阵）、二阶近似与极值判别；连接二阶优化。"
+   "desc": "Partial derivatives; total differentials; directional derivatives; implicit & inverse function theorems; scalar field gradients; derivatives of vector maps (Jacobian matrices); chain rule & coordinate transformations; second-order derivative matrices (Hessian); second-order approximation & extremum tests; bridges to second-order optimization",
+   "desc_zh": "偏导数、全微分、方向导数、隐函数与逆函数定理、标量场梯度、向量映射导数（雅可比矩阵）、链式法则与坐标变换、二阶偏导矩阵（海森矩阵）、二阶近似与极值判别；连接二阶优化。"
   },
   "M.1.4.4": {
    "name": "多元积分与向量分析",
-   "desc": "二重、三重积分，区域分割、换元与雅可比行列式，曲线与曲面积分、梯度/散度/旋度、Green/Gauss/Stokes定理。"
+   "desc": "Double & triple integrals; region decomposition; change of variables & Jacobian determinant; line & surface integrals; gradient/divergence/curl; Green/Gauss/Stokes theorems",
+   "desc_zh": "二重、三重积分，区域分割、换元与雅可比行列式，曲线与曲面积分、梯度/散度/旋度、Green/Gauss/Stokes定理。"
   },
   "X.1.1": {
    "name": "嵌入式与边缘AI",
-   "desc": "资源受限设备上的推理、感知、压缩和硬件协同；边缘部署的学习/推理、端边云协同、时延/功耗与隐私权衡。"
+   "desc": "Inference on resource-constrained devices; sensing; compression & hardware co-design; on-edge learning/inference; device-edge-cloud collaboration; latency/power & privacy trade-offs",
+   "desc_zh": "资源受限设备上的推理、感知、压缩和硬件协同；边缘部署的学习/推理、端边云协同、时延/功耗与隐私权衡。"
   },
   "P.1.2": {
-   "desc": "对象、封装、继承、接口、组合、泛型与对象协作；以 Java 等语言实践类型、集合、异常、I/O、并发基础与构建工具。"
+   "desc": "Objects; encapsulation; inheritance; interfaces; composition; generics & object collaboration; practicing types in Java or similar OOP languages; collections; exceptions; I/O; concurrency basics & build tools",
+   "desc_zh": "对象、封装、继承、接口、组合、泛型与对象协作；以 Java 等语言实践类型、集合、异常、I/O、并发基础与构建工具。"
   },
   "A.4.4": {
    "name": "多智能体强化学习",
-   "desc": "多智能体交互的博弈模型、解概念（纳什均衡等）、多智能体强化学习的基础算法与挑战、多智能体深度强化学习。"
+   "desc": "Game models of multi-agent interaction; solution concepts (Nash equilibrium etc.); foundational algorithms & challenges of MARL; multi-agent deep reinforcement learning",
+   "desc_zh": "多智能体交互的博弈模型、解概念（纳什均衡等）、多智能体强化学习的基础算法与挑战、多智能体深度强化学习。"
   },
   "X.2.5": {
    "name": "地理空间数据科学",
-   "desc": "空间数据与地图投影、空间权重与空间自相关、点模式分析、空间回归、数据立方体与时空地统计。"
+   "desc": "Spatial data & map projections; spatial weights & autocorrelation; point pattern analysis; spatial regression; data cubes & spatiotemporal geostatistics",
+   "desc_zh": "空间数据与地图投影、空间权重与空间自相关、点模式分析、空间回归、数据立方体与时空地统计。"
   },
   "F.1.6": {
    "name": "参数化与细粒度复杂度",
-   "desc": "固定参数可解性与核化、W 层级与 ETH 下界、条件性复杂度界（SETH/3SUM/APSP）与细粒度归约。"
+   "desc": "Fixed-parameter tractability & kernelization; W-hierarchy & ETH lower bounds; conditional complexity bounds (SETH/3SUM/APSP) & fine-grained reductions",
+   "desc_zh": "固定参数可解性与核化、W 层级与 ETH 下界、条件性复杂度界（SETH/3SUM/APSP）与细粒度归约。"
   },
   "M.8.6": {
-   "desc": "表达式化简、精确运算、多项式算法、Gröbner 基与消元、计算机代数系统。"
+   "desc": "Expression simplification; exact arithmetic; polynomial algorithms; Gröbner bases & elimination; computer algebra systems",
+   "desc_zh": "表达式化简、精确运算、多项式算法、Gröbner 基与消元、计算机代数系统。"
   },
   "F.1.5": {
-   "desc": "工作量/跨度、通信与I/O复杂度、草图和流式摘要、性质测试。"
+   "desc": "Work/span; communication & I/O complexity; sketches & streaming summaries; property testing",
+   "desc_zh": "工作量/跨度、通信与I/O复杂度、草图和流式摘要、性质测试。"
   },
   "P.5.5": {
    "parent": "P.5",
    "domain": "P",
    "name": "游戏开发与游戏引擎",
-   "levels": [2, 3, 4],
-   "desc": "游戏循环与实时模拟、游戏对象与组件架构、输入与相机、碰撞检测与物理、动画与渲染管线集成、资源管线与引擎架构、玩法编程与调试工具。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Game loops & real-time simulation; game objects & component architectures; input & cameras; collision detection & physics; animation & rendering pipeline integration; asset pipelines & engine architecture; gameplay programming & debugging tools",
+   "desc_zh": "游戏循环与实时模拟、游戏对象与组件架构、输入与相机、碰撞检测与物理、动画与渲染管线集成、资源管线与引擎架构、玩法编程与调试工具。"
   },
   "M.6.4": {
    "name": "时间序列分析",
-   "desc": "自相关与平稳性、预测方法与评价、指数平滑、ARIMA 模型、状态空间形式的预测。"
+   "desc": "Autocorrelation & stationarity; forecasting methods & evaluation; exponential smoothing; ARIMA models; state-space forecasting",
+   "desc_zh": "自相关与平稳性、预测方法与评价、指数平滑、ARIMA 模型、状态空间形式的预测。"
   },
   "M.6.6": {
    "parent": "M.6",
    "domain": "M",
    "name": "排队论与性能建模",
-   "levels": [2, 3, 4],
-   "desc": "到达与服务过程、Kendall 记号、M/M/1 等单队列模型、排队网络、操作定律与均值分析、用排队模型预测系统性能。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Arrival & service processes; Kendall notation; single-queue models (M/M/1 etc.); queueing networks; operational laws & mean-value analysis; system performance prediction via queueing models",
+   "desc_zh": "到达与服务过程、Kendall 记号、M/M/1 等单队列模型、排队网络、操作定律与均值分析、用排队模型预测系统性能。"
   },
   "D.3.1": {
-   "desc": "问题定义、数据获取、清洗、探索分析、Notebook、统计包与工作流；抽样偏差、数据泄漏、评估指标、交叉验证、实验记录与结论的不确定性。",
-   "levels": [1, 2, 3, 4]
+   "desc": "Problem formulation; data acquisition; cleaning; exploratory analysis; Notebooks; statistical packages & workflows; sampling bias; data leakage; evaluation metrics; cross-validation; experiment tracking & uncertainty of conclusions",
+   "levels": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "desc_zh": "问题定义、数据获取、清洗、探索分析、Notebook、统计包与工作流；抽样偏差、数据泄漏、评估指标、交叉验证、实验记录与结论的不确定性。"
   },
   "F.1.2": {
-   "desc": "渐近分析、递归、分治、贪心、动态规划与摊还分析；图的遍历、最短路、网络流与匹配，字符串匹配与索引。",
-   "levels": [1, 2, 3, 4]
+   "desc": "Asymptotic analysis; recurrences; divide-and-conquer; greedy algorithms; dynamic programming & amortized analysis; graph traversals; shortest paths; network flows & matchings; string matching & indexing",
+   "levels": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "desc_zh": "渐近分析、递归、分治、贪心、动态规划与摊还分析；图的遍历、最短路、网络流与匹配，字符串匹配与索引。"
   },
   "D.2.2": {
    "name": "数据工程与大数据处理",
-   "desc": "数据管线的采集、清洗、转换、调度与数据验证；分布式批处理、存储布局、数据湖/仓；消息队列、流处理的事件时间与状态、背压与端到端保证。"
+   "desc": "Data pipeline ingestion; cleaning; transformation; orchestration & data validation; distributed batch processing; storage layouts; data lakes/warehouses; message queues; event time & state in stream processing; backpressure & end-to-end guarantees",
+   "desc_zh": "数据管线的采集、清洗、转换、调度与数据验证；分布式批处理、存储布局、数据湖/仓；消息队列、流处理的事件时间与状态、背压与端到端保证。"
   },
   "P.5.3": {
-   "desc": "CI/CD、配置、可观测性、SLO、发布策略、故障恢复与容量；制品与依赖锁定、构建溯源与软件物料清单。"
+   "desc": "CI/CD; configuration; observability; SLOs; release strategies; incident recovery & capacity; artifact & dependency locking; build provenance & SBOMs",
+   "desc_zh": "CI/CD、配置、可观测性、SLO、发布策略、故障恢复与容量；制品与依赖锁定、构建溯源与软件物料清单。"
   },
   "M.1.9": {
    "name": "傅里叶分析",
-   "desc": "傅里叶级数与收敛、傅里叶变换、离散傅里叶变换与频域表示、正交展开与 Parseval 等式。"
+   "desc": "Fourier series & convergence; Fourier transforms; discrete Fourier transform & frequency-domain representations; orthogonal expansions & Parseval's identity",
+   "desc_zh": "傅里叶级数与收敛、傅里叶变换、离散傅里叶变换与频域表示、正交展开与 Parseval 等式。"
   },
   "M.4.4": {
    "name": "计算几何",
-   "desc": "凸包、线段求交、空间划分、Voronoi 与 Delaunay 结构、范围搜索与几何算法。"
+   "desc": "Convex hulls; line-segment intersection; spatial partitioning; Voronoi & Delaunay structures; range searching & geometric algorithms",
+   "desc_zh": "凸包、线段求交、空间划分、Voronoi 与 Delaunay 结构、范围搜索与几何算法。"
   },
   "M.4.5": {
    "name": "拓扑数据分析",
-   "desc": "单纯复形与同调、持续同调与条形码、点云的多尺度拓扑结构；拓扑摘要的稳定性。"
+   "desc": "Simplicial complexes & homology; persistent homology & barcodes; multi-scale topological structure of point clouds; stability of topological summaries",
+   "desc_zh": "单纯复形与同调、持续同调与条形码、点云的多尺度拓扑结构；拓扑摘要的稳定性。"
   },
   "M.7.6": {
    "name": "博弈论",
-   "desc": "均衡、机制设计入门、博弈中的效用与逆向归纳、重复与不完全信息博弈。"
+   "desc": "Equilibria; introductory mechanism design; utility & backward induction in games; repeated & incomplete-information games",
+   "desc_zh": "均衡、机制设计入门、博弈中的效用与逆向归纳、重复与不完全信息博弈。"
   },
   "A.2.5": {
    "name": "联邦学习",
-   "desc": "多客户端协同训练与模型聚合、非独立同分布数据、通信效率与隐私约束。"
+   "desc": "Multi-client collaborative training & model aggregation; non-IID data; communication efficiency & privacy constraints",
+   "desc_zh": "多客户端协同训练与模型聚合、非独立同分布数据、通信效率与隐私约束。"
   },
   "S.2.3": {
    "name": "移动应用与设备安全",
-   "desc": "移动平台与沙箱、权限与设备身份、应用数据与通信保护、移动应用威胁建模与测试。"
+   "desc": "Mobile platforms & sandboxes; permissions & device identity; app data & communication protection; mobile app threat modeling & testing",
+   "desc_zh": "移动平台与沙箱、权限与设备身份、应用数据与通信保护、移动应用威胁建模与测试。"
   },
   "H.2.2": {
    "name": "硬件设计验证",
-   "desc": "仿真与测试平台、受约束随机激励、断言与覆盖率、UVM 验证流程；形式验证与等价性检查入门。"
+   "desc": "Simulation & testbenches; constrained-random stimulus; assertions & coverage; UVM verification flow; introductory formal verification & equivalence checking",
+   "desc_zh": "仿真与测试平台、受约束随机激励、断言与覆盖率、UVM 验证流程；形式验证与等价性检查入门。"
   },
   "I.2.2": {
    "name": "技术沟通与写作",
-   "desc": "技术表达、文档审查、读者分析、写作中的信息检索与批判阅读、团队沟通。"
+   "desc": "Technical writing; document review; audience analysis; information retrieval & critical reading for writing; team communication",
+   "desc_zh": "技术表达、文档审查、读者分析、写作中的信息检索与批判阅读、团队沟通。"
   },
   "X.2.2": {
    "name": "计算金融",
-   "desc": "金融建模与数值定价、投资组合、风险度量；金融经济知识为树外背景。"
+   "desc": "Financial modeling & numerical pricing; portfolios; risk measures; finance/economics background is outside the tree",
+   "desc_zh": "金融建模与数值定价、投资组合、风险度量；金融经济知识为树外背景。"
   },
   "D.2.3": {
-   "name": "搜索与信息检索系统"
+   "name": "搜索与信息检索系统",
+   "desc": "Inverted indexes; ranking; vector retrieval; retrieval evaluation & online serving"
   },
   "P.5.2": {
-   "name": "移动应用开发"
+   "name": "移动应用开发",
+   "desc": "Platform lifecycle; UI state; device capabilities; offline sync & app release"
   },
   "C.3.4": {
    "name": "SDN与可编程网络",
-   "desc": "控制/数据平面、网络配置、可编程转发与自动化。"
+   "desc": "Control/data plane; network configuration; programmable forwarding & automation",
+   "desc_zh": "控制/数据平面、网络配置、可编程转发与自动化。"
   },
   "S.2.2": {
-   "desc": "协议攻击面、分段、防火墙、入侵检测、传输保护与网络监测；无线链路安全。"
+   "desc": "Protocol attack surfaces; segmentation; firewalls; intrusion detection; transport protection & network monitoring; wireless link security",
+   "desc_zh": "协议攻击面、分段、防火墙、入侵检测、传输保护与网络监测；无线链路安全。"
   },
   "H.2.4": {
-   "desc": "CMOS 数字设计、标准单元、时序/功耗/面积、逻辑综合与布局布线、芯片测试。"
+   "desc": "CMOS digital design; standard cells; timing/power/area; logic synthesis & place-and-route; chip testing",
+   "desc_zh": "CMOS 数字设计、标准单元、时序/功耗/面积、逻辑综合与布局布线、芯片测试。"
   },
   "H.1.3": {
    "name": "信号与系统",
-   "desc": "连续与离散信号、LTI、采样、卷积、频域、数字滤波基本模型。"
+   "desc": "Continuous & discrete signals; LTI systems; sampling; convolution; frequency domain; basic digital filtering models",
+   "desc_zh": "连续与离散信号、LTI、采样、卷积、频域、数字滤波基本模型。"
   },
   "H.3.4": {
    "name": "实时系统",
-   "desc": "时限、调度可分析性、最坏执行时间、资源共享与时间正确性分析；安全关键系统只作应用背景。"
+   "desc": "Deadlines; schedulability analysis; worst-case execution time; resource sharing & temporal correctness analysis; safety-critical systems serve as application context only",
+   "desc_zh": "时限、调度可分析性、最坏执行时间、资源共享与时间正确性分析；安全关键系统只作应用背景。"
   },
   "V.1.3": {
    "name": "物理与可微渲染",
-   "desc": "光传输、蒙特卡洛渲染、逆向与可微渲染；一般物理仿真只作一讲应用延伸。"
+   "desc": "Light transport; Monte Carlo rendering; inverse & differentiable rendering; general physics simulation covered only as a one-lecture extension",
+   "desc_zh": "光传输、蒙特卡洛渲染、逆向与可微渲染；一般物理仿真只作一讲应用延伸。"
   },
   "N": {
    "parent": "ROOT",
    "kind": "领域",
    "domain": "N",
    "name": "物理基础",
-   "levels": [1, 2, 3, 4],
+   "levels": [
+    1,
+    2,
+    3,
+    4
+   ],
    "desc": "电子与电气工程要用的大学物理、量子力学与固体物理。"
   },
   "N.1": {
@@ -170,7 +230,11 @@
    "kind": "分支",
    "domain": "N",
    "name": "大学物理",
-   "levels": [1, 2, 3],
+   "levels": [
+    1,
+    2,
+    3
+   ],
    "desc": "力学、热学、电磁学、振动波动与光学。"
   },
   "N.2": {
@@ -178,7 +242,11 @@
    "kind": "分支",
    "domain": "N",
    "name": "近代物理与固体物理",
-   "levels": [2, 3, 4],
+   "levels": [
+    2,
+    3,
+    4
+   ],
    "desc": "量子力学与半导体所需的固体物理。"
   },
   "E": {
@@ -186,7 +254,11 @@
    "kind": "领域",
    "domain": "E",
    "name": "电子信息与电气工程",
-   "levels": [2, 3, 4],
+   "levels": [
+    2,
+    3,
+    4
+   ],
    "desc": "电磁场与射频、信号处理与通信、电力电子与电力系统。"
   },
   "E.1": {
@@ -194,7 +266,11 @@
    "kind": "分支",
    "domain": "E",
    "name": "电磁场、射频与光电子",
-   "levels": [2, 3, 4],
+   "levels": [
+    2,
+    3,
+    4
+   ],
    "desc": "从麦克斯韦方程到微波、天线、射频电路与光纤。"
   },
   "E.2": {
@@ -202,7 +278,11 @@
    "kind": "分支",
    "domain": "E",
    "name": "信号处理与通信",
-   "levels": [2, 3, 4],
+   "levels": [
+    2,
+    3,
+    4
+   ],
    "desc": "数字与统计信号处理、通信原理与无线通信。"
   },
   "E.3": {
@@ -210,256 +290,1061 @@
    "kind": "分支",
    "domain": "E",
    "name": "电力电子与电力系统",
-   "levels": [2, 3, 4],
+   "levels": [
+    2,
+    3,
+    4
+   ],
    "desc": "电能的变换、电机与电网。"
   },
   "N.1.1": {
    "parent": "N.1",
    "domain": "N",
    "name": "大学物理：力学与热学",
-   "levels": [1, 2, 3],
-   "desc": "质点运动学、牛顿定律、动量与角动量守恒、功与能量、刚体转动、热力学定律、气体动理论。"
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "desc": "Particle kinematics; Newton's laws; conservation of momentum & angular momentum; work & energy; rigid-body rotation; laws of thermodynamics; kinetic theory of gases",
+   "desc_zh": "质点运动学、牛顿定律、动量与角动量守恒、功与能量、刚体转动、热力学定律、气体动理论。"
   },
   "N.1.2": {
    "parent": "N.1",
    "domain": "N",
    "name": "大学物理：电磁学",
-   "levels": [1, 2, 3],
-   "desc": "库仑定律与电场、高斯定律、电势与电容、电流与电阻、磁场与安培定律、电磁感应、麦克斯韦方程组的积分形式、电磁波初步。"
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "desc": "Coulomb's law & electric fields; Gauss's law; electric potential & capacitance; current & resistance; magnetic fields & Ampere's law; electromagnetic induction; integral form of Maxwell's equations; introductory electromagnetic waves",
+   "desc_zh": "库仑定律与电场、高斯定律、电势与电容、电流与电阻、磁场与安培定律、电磁感应、麦克斯韦方程组的积分形式、电磁波初步。"
   },
   "N.1.3": {
    "parent": "N.1",
    "domain": "N",
    "name": "振动、波动与光学",
-   "levels": [2, 3],
-   "desc": "简谐振动与阻尼受迫振动、耦合振动与简正模式、机械波与波动方程、干涉与衍射、偏振、几何光学成像。"
+   "levels": [
+    2,
+    3
+   ],
+   "desc": "Simple harmonic & damped/driven oscillations; coupled oscillations & normal modes; mechanical waves & wave equation; interference & diffraction; polarization; geometric optics & imaging",
+   "desc_zh": "简谐振动与阻尼受迫振动、耦合振动与简正模式、机械波与波动方程、干涉与衍射、偏振、几何光学成像。"
   },
   "N.2.1": {
    "parent": "N.2",
    "domain": "N",
    "name": "量子力学基础",
-   "levels": [2, 3, 4],
-   "desc": "波粒二象性、薛定谔方程、一维势阱与隧穿、谐振子、算符与测量、角动量与氢原子、自旋、全同粒子与泡利不相容。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Wave-particle duality; Schrödinger equation; 1D potential wells & tunneling; harmonic oscillator; operators & measurement; angular momentum & hydrogen atom; spin; identical particles & Pauli exclusion",
+   "desc_zh": "波粒二象性、薛定谔方程、一维势阱与隧穿、谐振子、算符与测量、角动量与氢原子、自旋、全同粒子与泡利不相容。"
   },
   "N.2.2": {
    "parent": "N.2",
    "domain": "N",
    "name": "固体与半导体物理",
-   "levels": [3, 4],
-   "desc": "晶体结构与倒格子、能带理论、有效质量、本征与掺杂半导体、载流子统计、漂移与扩散、产生与复合、PN结物理。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Crystal structure & reciprocal lattice; energy band theory; effective mass; intrinsic & doped semiconductors; carrier statistics; drift & diffusion; generation & recombination; p-n junction physics",
+   "desc_zh": "晶体结构与倒格子、能带理论、有效质量、本征与掺杂半导体、载流子统计、漂移与扩散、产生与复合、PN结物理。"
   },
   "H.1.4": {
    "parent": "H.1",
    "domain": "H",
    "name": "模拟电子技术",
-   "levels": [2, 3],
-   "desc": "二极管电路、BJT与MOSFET放大电路、差分放大器、电流源与有源负载、频率响应、负反馈、功率放大器、振荡器与稳压电源。"
+   "levels": [
+    2,
+    3
+   ],
+   "desc": "Diode circuits; BJT & MOSFET amplifiers; differential amplifiers; current sources & active loads; frequency response; negative feedback; power amplifiers; oscillators & voltage regulators",
+   "desc_zh": "二极管电路、BJT与MOSFET放大电路、差分放大器、电流源与有源负载、频率响应、负反馈、功率放大器、振荡器与稳压电源。"
   },
   "H.1.5": {
    "parent": "H.1",
    "domain": "H",
    "name": "电子测量与仪器",
-   "levels": [1, 2, 3],
-   "desc": "测量误差与不确定度、万用表与电压电流测量、示波器与触发、信号发生器、逻辑分析仪、频谱分析仪、阻抗与LCR测量、自动测试与仪器总线。"
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "desc": "Measurement error & uncertainty; multimeters & voltage/current measurement; oscilloscopes & triggering; signal generators; logic analyzers; spectrum analyzers; impedance & LCR measurement; automated testing & instrument buses",
+   "desc_zh": "测量误差与不确定度、万用表与电压电流测量、示波器与触发、信号发生器、逻辑分析仪、频谱分析仪、阻抗与LCR测量、自动测试与仪器总线。"
   },
   "H.2.6": {
    "parent": "H.2",
    "domain": "H",
    "name": "模拟集成电路设计",
-   "levels": [3, 4],
-   "desc": "MOS器件模型与小信号分析、单级与差分放大器、电流镜与偏置、频率响应与稳定性、运算放大器设计与补偿、噪声分析、带隙基准、开关电容与数据转换器概述。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "MOS device models & small-signal analysis; single-stage & differential amplifiers; current mirrors & biasing; frequency response & stability; op-amp design & compensation; noise analysis; bandgap references; switched-capacitor & data-converter overview",
+   "desc_zh": "MOS器件模型与小信号分析、单级与差分放大器、电流镜与偏置、频率响应与稳定性、运算放大器设计与补偿、噪声分析、带隙基准、开关电容与数据转换器概述。"
   },
   "H.2.7": {
    "parent": "H.2",
    "domain": "H",
    "name": "集成电路制造工艺",
-   "levels": [3, 4],
-   "desc": "晶圆与洁净室、氧化、光刻、刻蚀、扩散与离子注入、薄膜沉积、金属化与化学机械抛光、CMOS工艺集成、良率与工艺监控。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Wafers & cleanrooms; oxidation; photolithography; etching; diffusion & ion implantation; thin-film deposition; metallization & CMP; CMOS process integration; yield & process monitoring",
+   "desc_zh": "晶圆与洁净室、氧化、光刻、刻蚀、扩散与离子注入、薄膜沉积、金属化与化学机械抛光、CMOS工艺集成、良率与工艺监控。"
   },
   "H.2.8": {
    "parent": "H.2",
    "domain": "H",
    "name": "电子设计自动化（EDA）算法",
-   "levels": [3, 4],
-   "desc": "逻辑综合与布尔优化、技术映射、电路划分、布局、布线、静态时序分析、电路仿真算法、物理验证。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Logic synthesis & Boolean optimization; technology mapping; circuit partitioning; placement; routing; static timing analysis; circuit simulation algorithms; physical verification",
+   "desc_zh": "逻辑综合与布尔优化、技术映射、电路划分、布局、布线、静态时序分析、电路仿真算法、物理验证。"
   },
   "H.4.5": {
    "parent": "H.4",
    "domain": "H",
    "name": "PLC与工业自动化",
-   "levels": [2, 3],
-   "desc": "PLC硬件结构与扫描周期、梯形图与IEC 61131-3语言、定时器与计数器、顺序控制、传感器与执行器接线、工业现场总线、HMI与SCADA、安全联锁。"
+   "levels": [
+    2,
+    3
+   ],
+   "desc": "PLC hardware architecture & scan cycles; ladder logic & IEC 61131-3 languages; timers & counters; sequential control; sensor & actuator wiring; industrial fieldbuses; HMI & SCADA; safety interlocks",
+   "desc_zh": "PLC硬件结构与扫描周期、梯形图与IEC 61131-3语言、定时器与计数器、顺序控制、传感器与执行器接线、工业现场总线、HMI与SCADA、安全联锁。"
   },
   "E.1.1": {
    "parent": "E.1",
    "domain": "E",
    "name": "电磁场与电磁波",
-   "levels": [2, 3, 4],
-   "desc": "静电场、恒定电流与静磁场、时变电磁场与麦克斯韦方程组、均匀平面波、反射与折射、传输线、波导与谐振腔、电磁辐射基础。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Electrostatics; steady currents & magnetostatics; time-varying fields & Maxwell's equations; uniform plane waves; reflection & refraction; transmission lines; waveguides & resonant cavities; fundamentals of electromagnetic radiation",
+   "desc_zh": "静电场、恒定电流与静磁场、时变电磁场与麦克斯韦方程组、均匀平面波、反射与折射、传输线、波导与谐振腔、电磁辐射基础。"
   },
   "E.1.2": {
    "parent": "E.1",
    "domain": "E",
    "name": "微波工程与天线",
-   "levels": [3, 4],
-   "desc": "传输线理论与史密斯圆图、阻抗匹配、微波网络与S参数、功分器与耦合器、微波滤波器、天线参数、线天线与阵列天线、电波传播与链路预算。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Transmission-line theory & Smith charts; impedance matching; microwave networks & S-parameters; power dividers & couplers; microwave filters; antenna parameters; wire & array antennas; wave propagation & link budgets",
+   "desc_zh": "传输线理论与史密斯圆图、阻抗匹配、微波网络与S参数、功分器与耦合器、微波滤波器、天线参数、线天线与阵列天线、电波传播与链路预算。"
   },
   "E.1.3": {
    "parent": "E.1",
    "domain": "E",
    "name": "射频与高频电路",
-   "levels": [3, 4],
-   "desc": "谐振回路与阻抗变换、小信号调谐放大器、高频功率放大器、正弦波振荡器、混频器、调幅与检波、调频与鉴频、锁相环与频率合成、射频收发机结构。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Resonant circuits & impedance transformation; small-signal tuned amplifiers; high-frequency power amplifiers; sinusoidal oscillators; mixers; AM & detection; FM & discrimination; phase-locked loops & frequency synthesis; RF transceiver architectures",
+   "desc_zh": "谐振回路与阻抗变换、小信号调谐放大器、高频功率放大器、正弦波振荡器、混频器、调幅与检波、调频与鉴频、锁相环与频率合成、射频收发机结构。"
   },
   "E.1.4": {
    "parent": "E.1",
    "domain": "E",
    "name": "光电子与光纤通信",
-   "levels": [3, 4],
-   "desc": "光波导与光纤模式、色散与损耗、半导体激光器与LED、光电探测器、光调制器、光放大器、光纤通信系统与波分复用。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Optical waveguides & fiber modes; dispersion & attenuation; semiconductor lasers & LEDs; photodetectors; optical modulators; optical amplifiers; fiber-optic communication systems & WDM",
+   "desc_zh": "光波导与光纤模式、色散与损耗、半导体激光器与LED、光电探测器、光调制器、光放大器、光纤通信系统与波分复用。"
   },
   "E.2.1": {
    "parent": "E.2",
    "domain": "E",
    "name": "数字信号处理",
-   "levels": [2, 3, 4],
-   "desc": "离散时间信号与系统、z变换、DTFT与DFT、快速傅里叶变换、采样与重建、FIR滤波器设计、IIR滤波器设计、多速率信号处理、谱分析与窗函数。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Discrete-time signals & systems; z-transform; DTFT & DFT; fast Fourier transform; sampling & reconstruction; FIR filter design; IIR filter design; multirate signal processing; spectral analysis & windowing",
+   "desc_zh": "离散时间信号与系统、z变换、DTFT与DFT、快速傅里叶变换、采样与重建、FIR滤波器设计、IIR滤波器设计、多速率信号处理、谱分析与窗函数。"
   },
   "E.2.2": {
    "parent": "E.2",
    "domain": "E",
    "name": "统计信号处理",
-   "levels": [3, 4],
-   "desc": "随机信号的相关与功率谱、线性系统对随机信号的响应、参数估计与克拉美-罗界、最大似然与最小二乘估计、维纳滤波、卡尔曼滤波、假设检验与信号检测、匹配滤波。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Correlation & power spectra of random signals; LTI response to random signals; parameter estimation & Cramér–Rao bound; maximum likelihood & least-squares estimation; Wiener filtering; Kalman filtering; hypothesis testing & signal detection; matched filtering",
+   "desc_zh": "随机信号的相关与功率谱、线性系统对随机信号的响应、参数估计与克拉美-罗界、最大似然与最小二乘估计、维纳滤波、卡尔曼滤波、假设检验与信号检测、匹配滤波。"
   },
   "E.2.3": {
    "parent": "E.2",
    "domain": "E",
    "name": "通信原理",
-   "levels": [2, 3, 4],
-   "desc": "通信系统模型、模拟调制、信道与噪声、基带传输与码间干扰、奈奎斯特准则、数字调制、最佳接收与匹配滤波、误码率分析、同步、信道编码初步。"
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "desc": "Communication system models; analog modulation; channels & noise; baseband transmission & ISI; Nyquist criterion; digital modulation; optimal receivers & matched filters; bit-error-rate analysis; synchronization; introductory channel coding",
+   "desc_zh": "通信系统模型、模拟调制、信道与噪声、基带传输与码间干扰、奈奎斯特准则、数字调制、最佳接收与匹配滤波、误码率分析、同步、信道编码初步。"
   },
   "E.2.4": {
    "parent": "E.2",
    "domain": "E",
    "name": "无线与移动通信",
-   "levels": [3, 4],
-   "desc": "无线信道与路径损耗、多径衰落与多普勒、分集技术、OFDM、MIMO、多址接入、蜂窝系统与频率复用、4G/5G物理层概述。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Wireless channels & path loss; multipath fading & Doppler; diversity techniques; OFDM; MIMO; multiple access; cellular systems & frequency reuse; 4G/5G physical-layer overview",
+   "desc_zh": "无线信道与路径损耗、多径衰落与多普勒、分集技术、OFDM、MIMO、多址接入、蜂窝系统与频率复用、4G/5G物理层概述。"
   },
   "E.3.1": {
    "parent": "E.3",
    "domain": "E",
    "name": "电力电子技术",
-   "levels": [3, 4],
-   "desc": "功率半导体器件、整流电路、DC-DC变换器、逆变器、PWM控制、软开关、变换器建模与控制、磁性元件设计。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Power semiconductor devices; rectifier circuits; DC-DC converters; inverters; PWM control; soft switching; converter modeling & control; magnetic component design",
+   "desc_zh": "功率半导体器件、整流电路、DC-DC变换器、逆变器、PWM控制、软开关、变换器建模与控制、磁性元件设计。"
   },
   "E.3.2": {
    "parent": "E.3",
    "domain": "E",
    "name": "电机与电力拖动",
-   "levels": [2, 3],
-   "desc": "磁路与变压器、直流电机、感应电机、同步电机、永磁与步进电机、电力拖动的稳态特性、变频调速与矢量控制初步。"
+   "levels": [
+    2,
+    3
+   ],
+   "desc": "Magnetic circuits & transformers; DC machines; induction machines; synchronous machines; permanent-magnet & stepper motors; steady-state electric drive characteristics; VFD & introductory vector control",
+   "desc_zh": "磁路与变压器、直流电机、感应电机、同步电机、永磁与步进电机、电力拖动的稳态特性、变频调速与矢量控制初步。"
   },
   "E.3.3": {
    "parent": "E.3",
    "domain": "E",
    "name": "电力系统分析",
-   "levels": [3, 4],
-   "desc": "电力系统组成与标幺值、输电线路参数与模型、潮流计算、对称与不对称故障分析、电力系统稳定性、频率与电压控制、经济调度、新能源并网概述。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Power system components & per-unit system; transmission line parameters & models; power flow analysis; symmetrical & asymmetrical fault analysis; power system stability; frequency & voltage control; economic dispatch; renewable grid integration overview",
+   "desc_zh": "电力系统组成与标幺值、输电线路参数与模型、潮流计算、对称与不对称故障分析、电力系统稳定性、频率与电压控制、经济调度、新能源并网概述。"
   },
   "I.1.5": {
    "parent": "I.1",
    "domain": "I",
    "name": "工程经济学",
-   "levels": [1, 2, 3],
-   "desc": "资金时间价值、等值计算、现值与年值分析、内部收益率、成本估算、折旧与税、盈亏平衡与敏感性分析、不确定性下的方案比选。"
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "desc": "Time value of money; equivalence calculations; present & annual worth analysis; internal rate of return; cost estimation; depreciation & taxes; breakeven & sensitivity analysis; alternative selection under uncertainty",
+   "desc_zh": "资金时间价值、等值计算、现值与年值分析、内部收益率、成本估算、折旧与税、盈亏平衡与敏感性分析、不确定性下的方案比选。"
   },
   "E.1.5": {
    "parent": "E.1",
    "domain": "E",
    "name": "射频集成电路设计",
-   "levels": [3, 4],
-   "desc": "射频收发机架构、低噪声放大器、混频器、压控振荡器与相位噪声、锁相环频率综合器、射频功率放大器、阻抗匹配与片上无源器件、非线性与线性度指标。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "RF transceiver architectures; low-noise amplifiers; mixers; VCOs & phase noise; PLL frequency synthesizers; RF power amplifiers; impedance matching & on-chip passives; nonlinearity & linearity metrics",
+   "desc_zh": "射频收发机架构、低噪声放大器、混频器、压控振荡器与相位噪声、锁相环频率综合器、射频功率放大器、阻抗匹配与片上无源器件、非线性与线性度指标。"
   },
   "E.1.6": {
    "parent": "E.1",
    "domain": "E",
    "name": "电磁兼容与信号完整性",
-   "levels": [3, 4],
-   "desc": "电磁干扰的来源与耦合途径、传导与辐射发射、屏蔽与滤波、接地与电源分配网络、传输线反射与端接、串扰、高速信号的时序与眼图、EMC标准与测试。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "EMI sources & coupling paths; conducted & radiated emissions; shielding & filtering; grounding & power distribution networks; transmission-line reflections & termination; crosstalk; high-speed timing & eye diagrams; EMC standards & testing",
+   "desc_zh": "电磁干扰的来源与耦合途径、传导与辐射发射、屏蔽与滤波、接地与电源分配网络、传输线反射与端接、串扰、高速信号的时序与眼图、EMC标准与测试。"
   },
   "E.1.7": {
    "parent": "E.1",
    "domain": "E",
    "name": "雷达原理",
-   "levels": [3, 4],
-   "desc": "雷达方程、目标截面积与杂波、脉冲雷达与连续波雷达、距离与多普勒测量、脉冲压缩、匹配滤波与检测、动目标显示与脉冲多普勒、相控阵与合成孔径雷达概述。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Radar equation; radar cross section & clutter; pulsed & CW radar; range & Doppler measurement; pulse compression; matched filtering & detection; MTI & pulse-Doppler; phased-array & SAR overview",
+   "desc_zh": "雷达方程、目标截面积与杂波、脉冲雷达与连续波雷达、距离与多普勒测量、脉冲压缩、匹配滤波与检测、动目标显示与脉冲多普勒、相控阵与合成孔径雷达概述。"
   },
   "E.1.8": {
    "parent": "E.1",
    "domain": "E",
    "name": "卫星导航与定位",
-   "levels": [3, 4],
-   "desc": "坐标系与时间系统、卫星轨道与星历、伪距与载波相位测量、定位解算与精度因子、误差源与差分定位、接收机信号捕获与跟踪、惯性导航与组合导航。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Coordinate & time systems; satellite orbits & ephemeris; pseudorange & carrier-phase measurements; positioning solutions & DOP; error sources & differential GNSS; receiver signal acquisition & tracking; inertial & integrated navigation",
+   "desc_zh": "坐标系与时间系统、卫星轨道与星历、伪距与载波相位测量、定位解算与精度因子、误差源与差分定位、接收机信号捕获与跟踪、惯性导航与组合导航。"
   },
   "E.1.9": {
    "parent": "E.1",
    "domain": "E",
    "name": "激光原理与技术",
-   "levels": [3, 4],
-   "desc": "受激辐射与粒子数反转、光学谐振腔与模式、高斯光束、增益饱和与激光器速率方程、调Q与锁模、典型激光器、激光调制与偏转、激光应用概述。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Stimulated emission & population inversion; optical resonators & modes; Gaussian beams; gain saturation & laser rate equations; Q-switching & mode-locking; canonical laser types; laser modulation & deflection; laser applications overview",
+   "desc_zh": "受激辐射与粒子数反转、光学谐振腔与模式、高斯光束、增益饱和与激光器速率方程、调Q与锁模、典型激光器、激光调制与偏转、激光应用概述。"
   },
   "E.2.5": {
    "parent": "E.2",
    "domain": "E",
    "name": "自适应信号处理",
-   "levels": [3, 4],
-   "desc": "维纳滤波与正交原理、最速下降法、LMS算法及其收敛性、归一化LMS、RLS算法、格型滤波器、自适应噪声对消与均衡、系统辨识与回声消除应用。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Wiener filtering & orthogonality principle; steepest descent; LMS algorithm & convergence; normalized LMS; RLS algorithm; lattice filters; adaptive noise cancellation & equalization; system identification & echo cancellation",
+   "desc_zh": "维纳滤波与正交原理、最速下降法、LMS算法及其收敛性、归一化LMS、RLS算法、格型滤波器、自适应噪声对消与均衡、系统辨识与回声消除应用。"
   },
   "E.3.4": {
    "parent": "E.3",
    "domain": "E",
    "name": "高电压技术",
-   "levels": [3, 4],
-   "desc": "气体放电理论、液体与固体电介质击穿、绝缘子与沿面放电、高电压试验设备与测量、绝缘预防性试验、雷电过电压与防雷保护、内部过电压、绝缘配合。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Gas discharge theory; liquid & solid dielectric breakdown; insulators & surface flashover; high-voltage test equipment & measurement; preventive insulation testing; lightning overvoltages & surge protection; switching overvoltages; insulation coordination",
+   "desc_zh": "气体放电理论、液体与固体电介质击穿、绝缘子与沿面放电、高电压试验设备与测量、绝缘预防性试验、雷电过电压与防雷保护、内部过电压、绝缘配合。"
   },
   "E.3.5": {
    "parent": "E.3",
    "domain": "E",
    "name": "电力系统继电保护",
-   "levels": [3, 4],
-   "desc": "继电保护的基本要求、互感器与保护装置、电流保护、距离保护、输电线路纵联保护、变压器保护、发电机与母线保护、自动重合闸、微机保护原理。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Requirements of protective relaying; instrument transformers & relays; overcurrent protection; distance protection; pilot protection of transmission lines; transformer protection; generator & busbar protection; automatic reclosing; digital/microprocessor protection principles",
+   "desc_zh": "继电保护的基本要求、互感器与保护装置、电流保护、距离保护、输电线路纵联保护、变压器保护、发电机与母线保护、自动重合闸、微机保护原理。"
   },
   "E.3.6": {
    "parent": "E.3",
    "domain": "E",
    "name": "新能源发电与储能",
-   "levels": [3, 4],
-   "desc": "光伏电池与光伏系统、最大功率点跟踪、风力机与风电机组、并网变流器、储能技术与电池模型、电池管理系统、微电网与能量管理。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Photovoltaic cells & PV systems; maximum power point tracking; wind turbines & generators; grid-connected inverters; energy storage & battery models; battery management systems; microgrids & energy management",
+   "desc_zh": "光伏电池与光伏系统、最大功率点跟踪、风力机与风电机组、并网变流器、储能技术与电池模型、电池管理系统、微电网与能量管理。"
   },
   "H.2.9": {
    "parent": "H.2",
    "domain": "H",
    "name": "SoC设计与片上互连",
-   "levels": [3, 4],
-   "desc": "片上系统架构与IP复用、处理器与加速器集成、片上总线与AXI协议、片上网络、存储子系统与DMA、时钟与电源域、软硬件协同设计、SoC验证与原型。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "SoC architecture & IP reuse; processor & accelerator integration; on-chip buses & AXI protocol; networks-on-chip; memory subsystems & DMA; clock & power domains; hardware-software co-design; SoC verification & prototyping",
+   "desc_zh": "片上系统架构与IP复用、处理器与加速器集成、片上总线与AXI协议、片上网络、存储子系统与DMA、时钟与电源域、软硬件协同设计、SoC验证与原型。"
   },
   "H.2.10": {
    "parent": "H.2",
    "domain": "H",
    "name": "MEMS与微传感器",
-   "levels": [3, 4],
-   "desc": "微尺度效应与缩放规律、体硅与表面微加工、MEMS材料、静电与压阻与电容换能、微机械结构力学、加速度计与陀螺仪、压力与麦克风传感器、封装与读出电路。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Microscale effects & scaling laws; bulk & surface micromachining; MEMS materials; electrostatic/piezoresistive/capacitive transduction; micromechanical structural mechanics; accelerometers & gyroscopes; pressure & microphone sensors; packaging & readout circuits",
+   "desc_zh": "微尺度效应与缩放规律、体硅与表面微加工、MEMS材料、静电与压阻与电容换能、微机械结构力学、加速度计与陀螺仪、压力与麦克风传感器、封装与读出电路。"
   },
   "H.4.6": {
    "parent": "H.4",
    "domain": "H",
    "name": "过程控制",
-   "levels": [3, 4],
-   "desc": "过程建模与阶跃响应辨识、PID控制与参数整定、串级控制、前馈与比值控制、时滞补偿、多回路控制与解耦、DCS与控制系统结构、控制阀与过程检测仪表。"
+   "levels": [
+    3,
+    4
+   ],
+   "desc": "Process modeling & step-response identification; PID control & tuning; cascade control; feedforward & ratio control; dead-time compensation; multiloop control & decoupling; DCS & control system architectures; control valves & process instrumentation",
+   "desc_zh": "过程建模与阶跃响应辨识、PID控制与参数整定、串级控制、前馈与比值控制、时滞补偿、多回路控制与解耦、DCS与控制系统结构、控制阀与过程检测仪表。"
   },
   "X.3.1": {
-   "desc": "量子态、门与测量、量子算法、纠错和量子信息；量子力学基础见物理领域N.2.1。"
+   "desc": "Quantum states; gates & measurement; quantum algorithms; error correction & quantum information; see Physics N.2.1 for quantum mechanics foundations",
+   "desc_zh": "量子态、门与测量、量子算法、纠错和量子信息；量子力学基础见物理领域N.2.1。"
+  },
+  "M.1.1": {
+   "desc": "Sequence and function limits; infinitesimals; continuity; fundamental properties on compact intervals"
+  },
+  "M.1.2": {
+   "desc": "Derivatives; differentials; mean value theorems; Taylor formula & local approximation"
+  },
+  "M.1.3": {
+   "desc": "Indefinite integrals; definite integrals; Fundamental Theorem of Calculus & improper integrals"
+  },
+  "M.1.5": {
+   "desc": "Numerical series; function series; power series; uniform convergence & termwise operations"
+  },
+  "M.1.6": {
+   "desc": "Completeness of real numbers; function sequences; interchange of limits & Riemann integration theory; provides rigorous foundations for modern analysis"
+  },
+  "M.1.6.1": {
+   "desc": "Sigma-algebras; measures; measurable functions; convergence theorems; product measures"
+  },
+  "M.1.7": {
+   "desc": "Normed spaces; Banach/Hilbert spaces; linear operators; duality & spectral theory"
+  },
+  "M.1.8": {
+   "desc": "Analytic functions; Cauchy theory; residues & conformal mappings"
+  },
+  "M.2.1": {
+   "desc": "First-order & higher-order equations; linear systems of ODEs; existence & uniqueness; stability & numerical solvers"
+  },
+  "M.2.2": {
+   "desc": "Elliptic/parabolic/hyperbolic equations; boundary conditions; weak solutions & well-posedness"
+  },
+  "M.2.3": {
+   "desc": "Phase space; equilibrium points; bifurcations; attractors & chaos"
+  },
+  "M.2.4": {
+   "desc": "Extrema of functionals; Euler–Lagrange equations; variational principles & optimality conditions"
+  },
+  "M.3.1": {
+   "desc": "Vector spaces; linear maps; systems of linear equations; matrices; eigenvalues; inner products & orthogonal decompositions",
+   "milestones": {
+    "1": "Solve linear systems and understand vector spaces, rank, eigenvalues, and orthogonality.",
+    "2": "Implement least squares, dimensionality reduction, or linear solvers using matrix factorizations and verify results.",
+    "3": "Derive matrix decompositions, spectral structure, and uniqueness conditions from linear maps."
+   }
+  },
+  "M.3.2": {
+   "desc": "Matrix norms; spectral & singular value decompositions; positive definiteness; perturbation analysis; matrix functions & inequalities; merged from two heavily overlapping course titles",
+   "milestones": {
+    "2": "Choose appropriate matrix factorizations and check numerical error and condition numbers.",
+    "3": "Analyze spectra, matrix norms, perturbations, and matrix functions.",
+    "4": "Read and prove specialized results in matrix inequalities or perturbation theory."
+   }
+  },
+  "M.3.3": {
+   "desc": "Tensor products; contraction; coordinate transformations & tensor decompositions; multidimensional arrays in AI are not equivalent to full tensor theory"
+  },
+  "M.3.4": {
+   "desc": "Groups; rings; fields; homomorphisms; quotient structures & finite fields; advanced study leads to representation theory"
+  },
+  "M.3.5": {
+   "desc": "Divisibility & congruences; primes; number-theoretic algorithms; selected topics in algebraic & analytic number theory"
+  },
+  "M.4.1": {
+   "desc": "Coordinates; vector operations; lines/planes; conics/quadric surfaces; shares vector tools with linear algebra"
+  },
+  "M.4.2": {
+   "desc": "Curves & surfaces; manifolds; tangent spaces; metrics; connections & curvature"
+  },
+  "M.4.3": {
+   "desc": "Topological spaces; continuity; compactness; connectedness; fundamental group & introductory homology"
+  },
+  "M.5.1": {
+   "desc": "Set operations; relations; mappings; cardinals; ordinals & axiomatic set theory"
+  },
+  "M.5.2": {
+   "desc": "Propositional & predicate logic; inference; formal systems; foundations of model theory & proof theory"
+  },
+  "M.5.3": {
+   "desc": "Induction; proof by contradiction; invariants; equivalence relations; partial orders; recurrences & structured proofs"
+  },
+  "M.5.4": {
+   "desc": "Counting; inclusion-exclusion; generating functions; combinatorial designs; extremal & probabilistic methods"
+  },
+  "M.5.5": {
+   "desc": "Graphs; trees; connectivity; matchings; colorings; network flows & spectral graph theory"
+  },
+  "M.6.1": {
+   "desc": "Probability spaces; random variables; distributions; conditional probability; expectation & limit theorems; measure-theoretic formulation belongs to deeper layers",
+   "milestones": {
+    "1": "Compute conditional probabilities, expectations, and common distributions, and understand limit theorems.",
+    "2": "Construct stochastic models and check analytical results with simulation.",
+    "3": "Analyze conditional expectation, modes of convergence, and conditions for limit theorems.",
+    "4": "Study probability limits, coupling, or concentration phenomena in a measure-theoretic framework."
+   }
+  },
+  "M.6.2": {
+   "desc": "Sampling distributions; estimation; hypothesis testing; likelihood; confidence intervals; asymptotic theory & decision making",
+   "milestones": {
+    "1": "Distinguish estimation, hypothesis testing, confidence intervals, and prediction.",
+    "2": "Fit models, check assumptions, and report effect sizes and uncertainty.",
+    "3": "Derive estimator properties, likelihoods, and asymptotic distributions.",
+    "4": "Investigate new estimators, efficiency bounds, or high-dimensional inference and verify proofs."
+   }
+  },
+  "M.6.2.1": {
+   "desc": "Prior/likelihood/posterior; hierarchical models; posterior computation & model comparison"
+  },
+  "M.6.2.2": {
+   "desc": "Linear/generalized linear models; regularization; residual diagnostics & uncertainty"
+  },
+  "M.6.2.3": {
+   "desc": "Randomized experiments; confounding; potential outcomes; causal graphs; identification & estimation"
+  },
+  "M.6.2.4": {
+   "desc": "Concentration inequalities; sparsity; consistency; risk bounds & high-dimensional estimation"
+  },
+  "M.6.3": {
+   "desc": "Random sequences & functions; stationarity; martingales; Poisson processes & Brownian motion"
+  },
+  "M.6.3.1": {
+   "desc": "Discrete/continuous-time chains; transitions; stationary distributions; mixing & ergodicity"
+  },
+  "M.6.3.2": {
+   "desc": "Filtrations; Itô integration; stochastic differential equations; applies to selected quantitative finance and scientific modeling tracks"
+  },
+  "M.6.5": {
+   "desc": "Entropy; mutual information; KL divergence; source/channel coding; channel capacity & rate-distortion"
+  },
+  "M.7.1": {
+   "desc": "Objectives & constraints; linear programming; duality; sensitivity analysis; network optimization & resource allocation"
+  },
+  "M.7.2": {
+   "desc": "Convex sets/functions; duality; KKT conditions; proximal & interior-point methods",
+   "milestones": {
+    "2": "Formulate convex models, select solvers, and check constraint residuals.",
+    "3": "Derive duality, KKT conditions, and convergence guarantees, and explain failure modes when assumptions break.",
+    "4": "Analyze complexity, lower bounds, or broader problem classes for new optimization algorithms."
+   }
+  },
+  "M.7.3": {
+   "desc": "Local & global optima; saddle points; nonconvex constraints; global methods & complexity"
+  },
+  "M.7.4": {
+   "desc": "Stochastic gradient; stochastic approximation; variance reduction; stochastic programming & convergence analysis"
+  },
+  "M.7.5": {
+   "desc": "Integer programming; branch-and-bound; combinatorial structure; approximation & heuristic methods"
+  },
+  "M.8.1": {
+   "desc": "Floating-point arithmetic; condition numbers; backward stability; direct/iterative linear solvers & eigenvalue algorithms"
+  },
+  "M.8.2": {
+   "desc": "Polynomial/spline approximation; error estimates; quadrature & adaptive methods"
+  },
+  "M.8.3": {
+   "desc": "Time-stepping; finite difference/element/volume methods; convergence & multiphysics simulation"
+  },
+  "M.8.4": {
+   "desc": "Random sampling; variance reduction; importance sampling; MCMC & error assessment; intersects with Bayesian statistics",
+   "milestones": {
+    "2": "Implement sampling, estimate standard errors, and monitor Markov chain mixing.",
+    "3": "Explain variance reduction, ergodicity, and correlated-sample error.",
+    "4": "Reproduce sampling algorithms and analyze convergence, mixing times, or efficiency bounds."
+   }
+  },
+  "M.8.5": {
+   "desc": "Forward/reverse mode; vector-Jacobian products; differentiable programs & gradient verification"
+  },
+  "F.1.1": {
+   "desc": "Arrays; linked lists; stacks & queues; hash tables; trees; heaps; graph representations & invariants"
+  },
+  "F.1.4": {
+   "desc": "Randomized guarantees; approximation ratios; competitive analysis & lower bounds"
+  },
+  "F.2.1": {
+   "desc": "Regular/context-free languages; finite/pushdown automata; grammars & the Chomsky hierarchy"
+  },
+  "F.2.2": {
+   "desc": "Turing machines; decidable & undecidable problems; reductions & recursion theory"
+  },
+  "F.2.3": {
+   "desc": "P/NP; completeness; space/randomized complexity; circuit complexity & lower bounds"
+  },
+  "F.2.4": {
+   "desc": "Satisfiability; SAT/SMT; resolution; proof search & checkable proofs"
+  },
+  "F.3.1": {
+   "desc": "Functional/logic computation; substitution; evaluation strategies & models of computation"
+  },
+  "F.3.2": {
+   "desc": "Operational/denotational/axiomatic semantics; type safety; subtyping & dependent types"
+  },
+  "F.3.3": {
+   "desc": "Contracts; Hoare logic; invariants; abstract interpretation; temporal logic & state spaces"
+  },
+  "F.3.4": {
+   "desc": "Propositions as types; machine-checked proofs; refinement & trusted computing bases"
+  },
+  "P.1.1": {
+   "desc": "Variables; control flow; functions; modules; basic data types; I/O & debugging"
+  },
+  "P.1.3": {
+   "desc": "Immutable data; higher-order functions; pattern matching; rule-based & declarative queries"
+  },
+  "P.1.4": {
+   "desc": "Resource management; generic metaprogramming; async/concurrency; profiling & engineering abstractions"
+  },
+  "P.2.2": {
+   "desc": "Memory layout; pointers; lifetimes; linking & system interfaces"
+  },
+  "P.2.3": {
+   "desc": "Scripting; arrays & data frames; scientific computing; environment management & automation"
+  },
+  "P.2.4": {
+   "desc": "Git; debuggers; builds; package management; dependencies & automated workflows"
+  },
+  "P.3.1": {
+   "desc": "Lexical/syntax analysis; semantic analysis; intermediate representations; code generation & compiler optimizations"
+  },
+  "P.3.2": {
+   "desc": "Interpreted execution; JIT compilation; garbage collection; stacks & heaps; FFI & runtime performance"
+  },
+  "P.4.1": {
+   "desc": "Lifecycle; iterative/agile processes; engineering principles; collaboration & method selection"
+  },
+  "P.4.2": {
+   "desc": "Requirements elicitation; use cases; constraints; acceptance criteria; domain models & traceability"
+  },
+  "P.4.3": {
+   "desc": "Responsibility assignment; UML; interfaces; design principles; design patterns & refactoring"
+  },
+  "P.4.4": {
+   "desc": "Components & boundaries; architectural styles; quality attributes; architectural decisions & system evolution"
+  },
+  "P.4.5": {
+   "desc": "Unit/integration/system testing; property-based testing; coverage; fault injection & quality assessment"
+  },
+  "P.4.6": {
+   "desc": "Maintainability; compatibility; migration; code comprehension; technical debt & empirical studies"
+  },
+  "P.5.1": {
+   "desc": "HTTP applications; frontend/backend; APIs; browsers; servers; authentication integration & accessibility"
+  },
+  "C.1.1": {
+   "desc": "Data representation; ALUs; datapaths; control units; memory & I/O organization"
+  },
+  "C.1.2": {
+   "desc": "Instruction sets; pipelining; caches; multicore coherence; branch prediction & performance modeling"
+  },
+  "C.1.3": {
+   "desc": "ARM ISA/exception levels; RISC principles; ABI & assembly; comparison with other ISAs"
+  },
+  "C.1.4": {
+   "desc": "SIMD/SIMT; memory hierarchy; throughput computing; domain-specific accelerators & heterogeneous scheduling"
+  },
+  "C.2.1": {
+   "desc": "Processes/threads; scheduling; virtual memory; file systems; I/O; synchronization & isolation",
+   "milestones": {
+    "1": "Explain processes, threads, address spaces, files, and scheduling.",
+    "2": "Write system-call programs and reproduce synchronization, memory, or I/O bugs.",
+    "3": "Analyze OS implementations, concurrent memory models, and resource trade-offs.",
+    "4": "Reproduce kernel research and evaluate new isolation, scheduling, or storage mechanisms."
+   }
+  },
+  "C.2.2": {
+   "desc": "System calls; locks; atomics; memory models; IPC & race detection"
+  },
+  "C.2.3": {
+   "desc": "Virtual machines; container isolation; resource control; scheduling & image execution"
+  },
+  "C.2.4": {
+   "desc": "Block devices; journaling; crash consistency; caching; distributed storage interfaces & reliability"
+  },
+  "C.3.1": {
+   "desc": "Sampling; modulation; coding; multiplexing; links & bit errors; intersects with electronics and information theory"
+  },
+  "C.3.2": {
+   "desc": "Link/IP/TCP/UDP; routing; congestion control; naming systems & application protocols"
+  },
+  "C.3.3": {
+   "desc": "Wireless media; mobility; cellular/LAN/low-power communications & device networks"
+  },
+  "C.4.1": {
+   "desc": "Clocks; replication; consistency; consensus; transactions; fault tolerance & distributed debugging",
+   "milestones": {
+    "2": "Build a replicated service and simulate network latency and node failures.",
+    "3": "Distinguish consistency semantics, fault assumptions, consensus, and transaction guarantees.",
+    "4": "Prove algorithm properties or reproduce a paper's distributed system and analyze its boundaries."
+   }
+  },
+  "C.4.2": {
+   "desc": "IaaS/PaaS; elasticity; multi-tenancy; orchestration; serverless & cost models"
+  },
+  "C.4.3": {
+   "desc": "Fault models; linearizability; consensus solvability; availability & communication complexity"
+  },
+  "C.5.1": {
+   "desc": "Threads & tasks; vectorization; message passing; load balancing & data partitioning"
+  },
+  "C.5.2": {
+   "desc": "GPU kernels; memory access; synchronization; operator fusion; bandwidth & profiling"
+  },
+  "C.5.3": {
+   "desc": "Numerical workloads; parallel solvers; scalability; communication optimization & energy efficiency"
+  },
+  "D.1.1": {
+   "desc": "Entity-relationship modeling; relational algebra; constraints; normalization; querying & data modeling"
+  },
+  "D.1.2": {
+   "desc": "Indexing; execution plans; cost models; concurrency control; logging & recovery"
+  },
+  "D.1.3": {
+   "desc": "Sharding; replication; distributed transactions; key-value/document/column-family/graph models"
+  },
+  "D.1.4": {
+   "desc": "Backup & recovery; authorization; auditing; encryption; monitoring & DB operations; see Security domain for security theory"
+  },
+  "D.1.5": {
+   "desc": "Data lineage; catalogs; schema evolution; data quality rules; stewardship & data lifecycle"
+  },
+  "D.3.2": {
+   "desc": "Association rules; clustering; anomaly detection; pattern mining; data selection & discovery process"
+  },
+  "D.4.1": {
+   "desc": "Entities & relations; ontologies; rules; semantic constraints; knowledge fusion & graph querying"
+  },
+  "D.4.2": {
+   "desc": "Description logics; rule-based reasoning; semantic interoperability & neuro-symbolic integration"
+  },
+  "A.1.1": {
+   "desc": "Heuristic search; local search; planning representations; constraint propagation & solving"
+  },
+  "A.1.2": {
+   "desc": "Bayesian networks; Markov networks; inference; learning & structural modeling"
+  },
+  "A.2.1": {
+   "desc": "Regression/classification; clustering; dimensionality reduction; representations; feature engineering & learning setups"
+  },
+  "A.2.2": {
+   "desc": "Empirical risk; PAC/VC bounds; stability; bias-variance & out-of-distribution generalization"
+  },
+  "A.2.3": {
+   "desc": "Neural networks; backpropagation; training; regularization & deep representations"
+  },
+  "A.2.3.1": {
+   "desc": "MLPs; convolutions; recurrence; attention; Transformers; graph networks & self-supervised representations"
+  },
+  "A.2.3.2": {
+   "desc": "Optimizers; mixed precision; distributed training; compression; quantization; distillation & inference serving"
+  },
+  "A.2.4": {
+   "desc": "MDPs; value/policy methods; temporal-difference learning; policy gradients; exploration & offline RL; intersects with control & operations research"
+  },
+  "A.3.1": {
+   "desc": "Text representations; language modeling; structured prediction; information extraction; retrieval & language evaluation"
+  },
+  "A.3.2": {
+   "desc": "Filtering; transforms; reconstruction; recognition; detection; segmentation; 3D understanding & visual evaluation"
+  },
+  "A.3.3": {
+   "desc": "Speech recognition; synthesis; acoustic modeling; audio representations & spoken interaction"
+  },
+  "A.3.4": {
+   "desc": "Retrieval/ranking; collaborative filtering; context; feedback bias; multi-objective optimization & online experiments"
+  },
+  "A.3.5": {
+   "desc": "Autoregressive models; latent-variable models; adversarial & diffusion models; multimodal generation; alignment & reliable evaluation"
+  },
+  "A.4.1": {
+   "desc": "Data/model versioning; feature serving; training pipelines; deployment; monitoring & drift"
+  },
+  "A.4.2": {
+   "desc": "Robustness; calibration; interpretability; fairness; measurement & analysis of privacy and societal impact"
+  },
+  "A.4.3": {
+   "desc": "Attack surfaces; adversarial examples; data/model poisoning; misuse evaluation & application safeguards; intersects with cybersecurity"
+  },
+  "S.1.1": {
+   "desc": "Confidentiality/integrity/availability; authentication & authorization; least privilege; attack surfaces & risk management"
+  },
+  "S.1.2": {
+   "desc": "Symmetric/public-key crypto; hashing; MACs; digital signatures; key management; protocols & security definitions",
+   "milestones": {
+    "1": "Distinguish hashing, encryption, authentication, signatures, and threat models.",
+    "2": "Compose standard cryptographic primitives safely and verify key and protocol boundaries.",
+    "3": "Understand security definitions, attack models, reductions, and protocol assumptions.",
+    "4": "Read research on provable security, privacy-preserving computation, or post-quantum cryptography."
+   }
+  },
+  "S.1.3": {
+   "desc": "Provable security; zero-knowledge proofs; secure multi-party computation; homomorphic encryption & post-quantum crypto"
+  },
+  "S.2.1": {
+   "desc": "OS defenses; memory safety; privileges; isolation; trusted execution; firmware & system hardening"
+  },
+  "S.2.4": {
+   "desc": "Multi-tenancy; identity & permissions; control planes; container images; orchestration; configuration & cloud auditing"
+  },
+  "S.2.5": {
+   "desc": "Secure boot; debug interfaces; firmware; hardware supply chain; side-channel & fault attacks"
+  },
+  "S.3.1": {
+   "desc": "Input/output boundaries; authentication & sessions; access control; server/client & API security"
+  },
+  "S.3.2": {
+   "desc": "Security requirements; code review; static/dynamic analysis; fuzzing & vulnerability remediation"
+  },
+  "S.3.3": {
+   "desc": "Data classification; authorization; encryption; anonymization; differential privacy; auditing & privacy by design"
+  },
+  "S.4.1": {
+   "desc": "Authorized testing; asset/threat discovery; exploitation & verification; reporting; remediation & re-testing; merged from duplicate course labels",
+   "milestones": {
+    "2": "Execute authorized testing, evidence logging, remediation, and re-testing within scope.",
+    "3": "Analyze vulnerability root causes, attack paths, and defense effectiveness.",
+    "4": "Study testing methodologies, detection blind spots, and evaluation metrics with reproducible findings."
+   }
+  },
+  "S.4.2": {
+   "desc": "Evidence preservation; disk/memory/network forensics; timelining; incident response; recovery & post-incident review"
+  },
+  "S.4.3": {
+   "desc": "Binary structure; behavioral analysis; disassembly; dynamic observation & detection signatures"
+  },
+  "S.4.4": {
+   "desc": "Log correlation; threat intelligence; detection engineering; red/blue exercises; metrics & continuous improvement"
+  },
+  "S.5.1": {
+   "desc": "Protocol models; authentication properties; non-interference; formal verification & trusted bases"
+  },
+  "S.5.2": {
+   "desc": "Vulnerability root causes; mitigation design; reproducible experiments; network measurement & security economics"
+  },
+  "H.1.1": {
+   "desc": "Circuit laws; RC/RL circuits; amplifiers; op-amps; filtering; noise & ADC/DAC interfaces"
+  },
+  "H.1.2": {
+   "desc": "Boolean algebra; combinational/sequential logic; state machines; clocks; timing & logic implementation"
+  },
+  "H.2.1": {
+   "desc": "RTL; simulation; synthesis; constraints; timing closure & programmable logic",
+   "milestones": {
+    "2": "Write RTL, simulate, and deploy a timing-clean module onto an FPGA.",
+    "3": "Analyze clock domains, pipelining, resource utilization, and timing closure.",
+    "4": "Investigate hardware compilation, verification, or specialized accelerators and benchmark against baselines."
+   }
+  },
+  "H.2.3": {
+   "desc": "Schematics; placement & routing; power delivery; signal integrity; EMC & manufacturing constraints"
+  },
+  "H.2.5": {
+   "desc": "Transistor models; device physics; process & circuit implementation constraints"
+  },
+  "H.3.1": {
+   "desc": "GPIO; timers; interrupts; peripherals; bare-metal programming; debugging & resource constraints"
+  },
+  "H.3.2": {
+   "desc": "Boot chain; device drivers; real-time scheduling; interrupts; resources; reliability & hardware-software co-design"
+  },
+  "H.3.3": {
+   "desc": "Measurement; calibration; error analysis; buses; data acquisition; actuators & hardware-software interfaces"
+  },
+  "H.4.1": {
+   "desc": "Feedback; stability; state space; controllability/observability; Kalman filtering & model predictive control"
+  },
+  "H.4.2": {
+   "desc": "Kinematics/dynamics; localization & mapping; trajectory planning; sensor fusion & robot control"
+  },
+  "H.4.3": {
+   "desc": "Devices; connectivity; messaging; platforms; device management; power & end-to-end integration"
+  },
+  "H.4.4": {
+   "desc": "Deploying compute near data sources; studying latency; bandwidth; offline operation; scheduling & resource trade-offs"
+  },
+  "V.1.1": {
+   "desc": "Geometric representations; transformations; rasterization; lighting; rendering; animation & physics simulation"
+  },
+  "V.1.2": {
+   "desc": "Image/audio/video representations; coding & compression; containers; synchronization; streaming & media pipelines"
+  },
+  "V.2.1": {
+   "desc": "Perception; attention; mental models; task analysis; ergonomics & usability principles"
+  },
+  "V.2.2": {
+   "desc": "Interviews; prototyping; interaction flows; usability testing; UX evaluation & iteration"
+  },
+  "V.2.3": {
+   "desc": "Diverse abilities & device contexts; assistive technologies; perceivable/operable design & evaluation"
+  },
+  "V.2.4": {
+   "desc": "Mixed reality; tracking; spatial interfaces; collaboration; immersion & interaction research"
+  },
+  "V.3.1": {
+   "desc": "Data types; visual encodings; chart selection; layout; interaction & graphical perception errors"
+  },
+  "V.3.2": {
+   "desc": "Scalar/vector/volume fields; spatiotemporal & graph visualization; multi-view layouts; human-in-the-loop analysis & evaluation"
+  },
+  "I.1.1": {
+   "desc": "System components; organizational roles; data/processes/decisions & enterprise applications"
+  },
+  "I.1.2": {
+   "desc": "IT governance; business alignment; project portfolios; procurement; IT services & organizational change"
+  },
+  "I.1.3": {
+   "desc": "Process discovery; modeling; analysis; execution; automation & continuous improvement"
+  },
+  "I.1.4": {
+   "desc": "Scope; scheduling; resources; cost; risk; communication; quality & stakeholders"
+  },
+  "I.2.1": {
+   "desc": "Privacy; intellectual property; bias; sustainability; accountability & public interest; specific regulations depend on jurisdiction and time"
+  },
+  "I.2.3": {
+   "desc": "Hypotheses; baselines; experimental design; error & validity; reproducibility; data/code sharing & academic integrity"
+  },
+  "X.1.3": {
+   "desc": "Perception; localization; prediction; planning; control; real-time & safety evaluation; also requires domain engineering foundations"
+  },
+  "X.2.1": {
+   "desc": "Sequences/omics; structure; statistical inference & biological data; external prerequisite is molecular biology"
+  },
+  "X.2.3": {
+   "desc": "Learning platforms; learning analytics; intelligent tutoring; measurement & instructional evaluation; external prerequisite is education/psychology/psychometrics",
+   "milestones": {
+    "2": "Build a small learning tool with explicit learning objectives and outcome metrics.",
+    "3": "Distinguish usability, engagement, and genuine learning gains using instructional and measurement principles.",
+    "4": "Study learning mechanisms or intervention effects and report causal identification and external validity."
+   }
+  },
+  "X.2.4": {
+   "desc": "Clinical data; health information systems; decision support & evaluation; external prerequisite is medicine & clinical workflows"
+  },
+  "X.3.2": {
+   "desc": "Cryptographic commitments; consensus; ledgers; smart contracts & mechanisms; intersects distributed systems/cryptography/economics"
+  },
+  "X.3.3": {
+   "desc": "Physics-informed learning; neural operators; inverse problems; differentiable solvers & scientific validation"
   }
+ },
+ "routes": [
+  {
+   "name": "Common Core Foundations",
+   "note": "These foundational modules can be studied in parallel. Calculus mainly supports continuous modeling; discrete algorithms and Web development can start early without finishing all math first."
+  },
+  {
+   "name": "AI & Data Science Track",
+   "note": "Start from small baselines and alternate statistics, optimization, and model engineering; dive into real analysis, measure theory, and functional analysis only if theoretical goals require them."
+  },
+  {
+   "name": "Systems & Security Track",
+   "note": "Security research builds on how the protected systems normally operate; theoretical cryptography additionally requires probability, algebra, and complexity."
+  },
+  {
+   "name": "Hardware & Embedded Track",
+   "note": "Complete electricity & magnetism and physics labs. FPGA/VLSI is a branching option; robotics adds mechanics, and control adds differential equations and linear systems."
+  },
+  {
+   "name": "Software & Product Track",
+   "note": "Combine requirements, design, testing, accessibility, security, and operations in one small project; advanced mathematics is not a prerequisite to begin."
+  },
+  {
+   "name": "Theory & Research Track",
+   "note": "Choose theory by direction: algorithms emphasize discrete math and complexity; learning theory emphasizes probability, statistics, and optimization; continuous scientific computing emphasizes analysis and numerics."
+  }
+ ],
+ "relatedReasons": {
+  "M.1.4.1>M.8.5": "Gradients are mathematical derivative objects; automatic differentiation is the algorithmic mechanism to compute them.",
+  "M.1.4.1>M.7.2": "Positive semidefiniteness of the Hessian connects second-order curvature to differentiable convexity.",
+  "M.1.6.1>M.6.1": "Modern probability is phrased in measure-theoretic language, though elementary probability does not require measure theory first.",
+  "M.1.7>M.2.2": "Weak solutions, function spaces, and operator methods connect functional analysis to PDEs.",
+  "M.3.1>M.4.1": "Both share vector and coordinate tools; analytic geometry focuses on geometric objects and spatial relations.",
+  "M.3.1>M.3.2": "Matrix theory extends and overlaps with linear algebra, with course boundaries varying across curricula.",
+  "M.3.2>M.8.1": "Spectra, norms, and perturbations underlie condition numbers, stability, and factorization error in numerical linear algebra.",
+  "M.3.3>A.2.3": "Tensor computations power deep models, though array operations do not cover all of tensor algebra.",
+  "M.3.4>S.1.2": "Finite fields, groups, and algebraic structures underpin coding and many cryptographic constructions.",
+  "M.4.2>A.2.3.1": "Geometric deep learning studies manifolds, group symmetries, and structured representations.",
+  "M.4.5>D.3.2": "Topological invariants serve as tools for shape analysis and feature extraction in data.",
+  "M.5.5>D.4.1": "Knowledge graphs use graph structures augmented with entities, relations, and semantic constraints.",
+  "M.6.2.1>M.8.4": "Bayesian posteriors are commonly computed with MCMC, while Monte Carlo also applies to non-Bayesian problems.",
+  "M.6.2.4>A.2.2": "Statistical learning theory sits at the intersection of statistics and machine learning.",
+  "M.6.2.3>A.4.4": "Causal models connect identification, interventions, representation learning, and decision making.",
+  "M.6.3.1>M.8.4": "MCMC constructs Markov chains to draw samples from target distributions.",
+  "M.6.4>C.3.2": "Queueing, congestion, and traffic models connect to network performance analysis.",
+  "M.6.5>A.2": "Cross-entropy, mutual information, and coding perspectives guide learning objectives and representation analysis.",
+  "M.6.5>S.1.2": "Information-theoretic security and computational security represent distinct security guarantee models.",
+  "M.7.2>M.6.2.2": "Least squares and several regularized estimators are convex optimization problems.",
+  "M.7.3>A.2.3": "Training deep neural networks generally involves nonconvex objectives.",
+  "M.7.5>F.1.4": "Approximation algorithms address NP-hard combinatorial optimization problems.",
+  "M.7.6>A.2.4": "Multi-agent decision making and reinforcement learning connect to games and mechanism design.",
+  "M.8.1>A.2.3.2": "Numerical stability, low-precision arithmetic, and matrix kernels directly impact model training and inference.",
+  "M.8.5>P.3.1": "Differentiable programming and compilers co-optimize computation graphs and derivative code.",
+  "F.1.5>C.5": "Algorithmic models explain parallel speedup, I/O bottlenecks, and communication costs.",
+  "F.2.3>S.1.3": "Hardness assumptions, reductions, and cryptographic security proofs share theoretical tools.",
+  "F.2.4>F.3.3": "SAT/SMT solving powers verification, model checking, and constraint reasoning.",
+  "F.3.2>P.3.1": "Type systems and semantics constrain the correctness of compiler transformations.",
+  "F.3.3>H.2.2": "Formal verification applies to both software and hardware timing/equivalence.",
+  "P.4.4>C.4.1": "Microservices and distributed architectures must explicitly handle communication and failures.",
+  "P.4.5>F.3.3": "Testing provides finite execution evidence; formal verification derives guarantees against models and specs.",
+  "P.5.1>V.2.2": "Web product flows and user experience require interaction design and UX research.",
+  "P.5.3>S.4.4": "Reliability operations and security operations share observability, incident response, and drills.",
+  "P.5.3>S.3.2": "Dependencies, artifacts, and build integrity connect software engineering and software security.",
+  "C.1.2>H.2.4": "Silicon implementation constraints and microarchitecture design mutually influence each other.",
+  "C.1.3>H.3.2": "ARM is widely used in embedded platforms as well as general-purpose computing systems.",
+  "C.2.2>F.3.3": "Concurrent programs can be analyzed with memory models, program logics, and model checking.",
+  "C.4.3>X.3.2": "Ledger consensus is an application of distributed consensus with distinct threat and incentive assumptions.",
+  "C.5.2>A.2.3.2": "GPU kernels, collective communication, and operator optimization power deep learning systems.",
+  "D.1.1>P.5.1": "Web service persistence and transactions typically rely on database systems.",
+  "D.1.4>S.3.3": "Database authorization, auditing, and backup intersect with data security engineering.",
+  "D.1.5>I.1.2": "Data governance links technical metadata to organizational accountability and processes.",
+  "D.2.3>A.3.4": "Retrieval and indexing support recommendation candidate generation, alongside feedback and learning-to-rank.",
+  "D.2.3>A.3.5": "Retrieval-augmented generation (RAG) combines search infrastructure with generative models.",
+  "D.3>A.2": "Data science uses learning models alongside data engineering, statistical inference, and communication.",
+  "D.3.2>A.2.1": "Clustering, anomaly detection, and pattern learning appear in both data mining and machine learning.",
+  "D.3.1>I.2.3": "Model evaluation and empirical research design share validity, bias, and reproducibility concerns.",
+  "D.3.1>V.3.1": "Exploratory data analysis relies on visualization to inspect distributions, outliers, and patterns.",
+  "D.4.1>A.1": "Explicit knowledge representation and reasoning are core pillars of classical AI.",
+  "D.4.2>A.4.4": "Neuro-symbolic methods bridge logical knowledge and learned representations.",
+  "A.1.2>M.6.2.1": "Probabilistic graphical models express Bayesian models and posterior inference.",
+  "A.2.3>A.2.4": "Deep reinforcement learning uses neural networks for value or policy approximation.",
+  "A.2.3>A.3.1": "Modern NLP relies heavily on deep models, alongside symbolic, linguistic, and statistical methods.",
+  "A.2.3>A.3.2": "Computer vision combines deep learning with geometry, signal processing, and classical models.",
+  "A.2.3>A.3.3": "Speech intelligence combines signal processing, language modeling, and deep neural networks.",
+  "A.2.5>S.3.3": "Federated learning addresses data boundaries, though it does not automatically guarantee privacy alone.",
+  "A.3.1>A.3.5": "Generative language models sit at the intersection of NLP and generative AI, while NLP spans broader tasks.",
+  "A.3.2>V.1.1": "Vision infers scenes from observations while graphics synthesizes images from scenes; inverse graphics connects them.",
+  "A.3.3>V.2.4": "Speech and multimodal input enable new spatial and interactive interfaces.",
+  "A.4.2>I.2.1": "Fairness, transparency, privacy, and accountability require joint technical and societal judgment.",
+  "A.4.3>S.3.1": "Inputs, tool permissions, and data boundaries in model applications are also application security problems.",
+  "S.1.3>X.3.1": "Quantum algorithms affect certain cryptographic assumptions, though post-quantum crypto runs on classical hardware.",
+  "S.2.5>H.2.4": "Trusted chip design, side channels, and fault models connect hardware engineering and security.",
+  "S.3.2>P.4": "Security requirements must be integrated throughout the software development lifecycle.",
+  "S.4.1>S.4.4": "Authorized tests and red-team exercises validate detection, response, and remediation effectiveness.",
+  "H.1.1>H.1.2": "Analog circuits constrain voltage levels, timing, and noise margins in digital logic.",
+  "H.1.3>M.6.5": "Coding, channels, and information bounds link communications and signal processing.",
+  "H.2.1>C.1.4": "FPGAs serve as customizable accelerators and components in heterogeneous systems.",
+  "H.3.4>X.1.3": "Real-time guarantees and safety-critical constraints shape autonomous system design.",
+  "H.4.1>A.2.4": "Control theory and reinforcement learning share sequential decision problems with different models and guarantees.",
+  "H.4.3>H.4.4": "IoT describes connected device systems, while edge computing addresses where computation is placed.",
+  "V.1.2>M.6.5": "Coding efficiency in media compression and transmission is bounded by information theory.",
+  "V.2.2>M.6.2.3": "Controlled experiments and effect estimation in user studies require statistical and causal methods.",
+  "V.2>V.3.1": "Interactive visualization shares task analysis, usability, and cognitive design principles.",
+  "V.3.2>D.3.2": "Human-in-the-loop visual analytics aids discovering and validating data patterns.",
+  "I.1.3>P.4.2": "Business processes serve as direct inputs to software requirements and domain modeling.",
+  "I.1.4>P.4.1": "Project management focuses on scope and resources, intersecting with software development processes.",
+  "I.2.3>M.6.2.3": "Experimental design provides tools for research validity and causal inference.",
+  "X.2.1>A.2": "Biological data tasks use ML models, while biological interpretation and study design govern validity.",
+  "X.2.2>S.1.2": "Financial systems often combine identity, transaction integrity, and cryptographic protocols.",
+  "X.2.3>A.3.5": "Intelligent tutoring can leverage generative models, though pedagogical efficacy requires independent evaluation.",
+  "X.2.3>I.1": "Learning management platforms are also enterprise/educational information systems.",
+  "X.2.4>S.3.3": "Healthcare data applications depend on privacy, authorization, and data governance.",
+  "X.2.5>V.3.2": "Geospatial, climate, and human-geography data often require spatiotemporal multi-scale visual analytics.",
+  "X.3.3>M.2.2": "PDEs, inverse problems, and neural operators connect scientific modeling with machine learning."
  }
 }

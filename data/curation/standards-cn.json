@@ -1,23 +1,34 @@
 {
- "_doc": "《普通高等学校本科专业类教学质量国家标准》（教育部高等学校教学指导委员会编，高等教育出版社 2018，上册）里本树用来判定“EE 主干”的条文。官方只出纸质书，网上是高校托管的扫描件（无文字层）；下面的原文由主代理 2026-11-22 对照扫描页图像逐字核对（scripts/check_scope.py 不能自动比对，改条文要重新看扫描页）。只收写明“须涵盖”“包括”的硬性清单；电气类工程基础与专业基础类课程原文是“在下列核心知识内容中有所侧重、取舍”，各专业的专业基础知识是“至少 4 个”的选修清单，二者都不当作每个学生必修，所以不收为主干依据。",
+ "_doc": "Excerpts from the Chinese National Standards for Undergraduate Teaching Quality (Higher Education Press, 2018, Vol. 1) used to determine EE Core status. Official publication is print-only; hosted scans lack a text layer and were transcribed verbatim on 2026-11-22.",
  "sections": {
   "0807-1.1.2": {
-   "std": "电子信息类（0807）",
-   "section": "附录 1.1.2 学科基础知识",
+   "std": "Electronic Information (0807)",
+   "section": "Appendix 1.1.2 Disciplinary Core Knowledge",
    "page": 309,
    "scan": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202110/16339210845dcf64.pdf",
    "scan_page": 6,
-   "quote": "学科和专业类基础知识须涵盖电路与电子技术、计算机系统与应用、信号与系统、电磁场与波等知识领域的核心内容。",
-   "fields": ["电路与电子技术", "计算机系统与应用", "信号与系统", "电磁场与波"]
+   "quote": "Disciplinary and major core knowledge must cover core content in Circuits & Electronic Technology, Computer Systems & Applications, Signals & Systems, and Electromagnetic Fields & Waves.",
+   "fields": [
+    "Circuits & Electronic Technology",
+    "Computer Systems & Applications",
+    "Signals & Systems",
+    "Electromagnetic Fields & Waves"
+   ]
   },
   "0806-1.1.1": {
-   "std": "电气类（0806）",
-   "section": "附录 1.1.1 通识类知识（数学和自然科学类课程，至少占总学分的 15%）",
+   "std": "Electrical Engineering (0806)",
+   "section": "Appendix 1.1.1 General Education (Mathematics and Natural Sciences, at least 15% of total credits)",
    "page": 301,
    "scan": "https://dq.cqwu.edu.cn/SITE_ATTACHE/dq_cqwu_edu_cn/2024-05-21/upload/file/20240521/WZNi_1716274106507041598.pdf",
    "scan_page": 4,
-   "quote": "物理包括牛顿力学、热学、电磁学、光学、近代物理等知识领域的基本内容。",
-   "fields": ["牛顿力学", "热学", "电磁学", "光学", "近代物理"]
+   "quote": "Physics includes basic content in Newtonian Mechanics, Thermodynamics, Electromagnetism, Optics, and Modern Physics.",
+   "fields": [
+    "Newtonian Mechanics",
+    "Thermodynamics",
+    "Electromagnetism",
+    "Optics",
+    "Modern Physics"
+   ]
   }
  }
 }

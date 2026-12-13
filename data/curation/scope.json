@@ -1,24 +1,24 @@
 {
  "_source": "ACM/IEEE-CS/AAAI CS2023 Body of Knowledge (https://csed.acm.org/final-report/, 3.1-Body-of-Knowledge); tier definitions from 1.3-Introduction-to-Knowledge-Model.",
- "_rule": "主干 = (1) 简介里至少一半的知识点在 CS2023 的 CS Core / KA Core 主题里有原文对应；或 (2) 它是树里讲某个 CS Core 主题的技能；或 (3) 至少一半的知识点在 CE2016 有核心学时的知识单元里有原文对应（ce）；或 (4) 国标把它的知识领域列为该专业类每个学生都要覆盖的内容（cn，条文见 standards-cn.json）；或 (5) 它是以上技能的必须前置。其余为选修。",
+ "_rule": "Core = (1) at least half of description topics map verbatim to CS2023 CS Core / KA Core topics; or (2) the skill hosts a CS2023 CS Core topic; or (3) at least half of topics map to CE2016 units with core hours; or (4) the Chinese National Standard lists the field as mandatory for all students in that major class (cn in standards-cn.json); or (5) the skill is a required prerequisite of such a skill. Otherwise elective.",
  "skills": {
   "C.3.5": {
    "matched": {
-    "数据中心网络拓扑": [
+    "Data-center network topologies": [
      [
       "NC-SingleHop",
       "KA Core",
       "Local Area Network Topologies (e.g., data center"
      ]
     ],
-    "RDMA（InfiniBand/RoCE/iWARP）": [
+    "RDMA (InfiniBand/RoCE/iWARP)": [
      [
       "PDC-Communication",
       "KA Core",
       "Remote Direct Memory Access (RDMA)"
      ]
     ],
-    "无损网络与拥塞控制": [
+    "lossless Ethernet & congestion control": [
      [
       "NC-Reliability",
       "KA Core",
@@ -26,11 +26,11 @@
      ]
     ]
    },
-   "note": "按 tree 的 50% 规则，6 项中 3 项有 CS2023 KA Core 原文：数据中心 LAN 拓扑、RDMA、拥塞控制/ECN。因此为主干，区别于 game 未逐项核对时的选修标签。此匹配只证明核心概念对应，不表示 CS2023 要求掌握所有 InfiniBand/RoCE/iWARP、DPDK、SmartNIC 或 NVLink 工程细节。"
+   "note": "Under the 50% rule, 3 of 6 topics map to CS2023 KA Core (data-center LAN topologies, RDMA, congestion control/ECN), making this skill Core. This match verifies core concepts only and does not imply CS2023 requires every InfiniBand/RoCE/iWARP, DPDK, SmartNIC, or NVLink engineering detail."
   },
   "M.1.1": {
    "matched": {
-    "数列与函数极限": [
+    "Sequence and function limits": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -38,25 +38,25 @@
      ]
     ]
    },
-   "note": "CS2023 只写到数列、级数与极限，没有连续性和闭区间性质。"
+   "note": "CS2023 only lists sequences, series, and limits, omitting continuity and closed-interval properties."
   },
   "M.1.2": {
    "matched": {
-    "导数": [
+    "Derivatives": [
      [
       "MSF-Calculus",
       "KA Core",
       "Single-variable derivatives"
      ]
     ],
-    "微分": [
+    "differentials": [
      [
       "MSF-Calculus",
       "KA Core",
       "computation rules (chain rule etc.)"
      ]
     ],
-    "泰勒公式与局部近似": [
+    "Taylor formula & local approximation": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -67,21 +67,21 @@
   },
   "M.1.3": {
    "matched": {
-    "不定积分": [
+    "Indefinite integrals": [
      [
       "MSF-Calculus",
       "KA Core",
       "Single-variable integration"
      ]
     ],
-    "定积分": [
+    "definite integrals": [
      [
       "MSF-Calculus",
       "KA Core",
       "definite vs indefinite"
      ]
     ],
-    "微积分基本定理与反常积分": [
+    "Fundamental Theorem of Calculus & improper integrals": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -92,35 +92,35 @@
   },
   "M.1.4.1": {
    "matched": {
-    "偏导数": [
+    "Partial derivatives": [
      [
       "MSF-Calculus",
       "KA Core",
       "Multivariate calculus: partial derivatives"
      ]
     ],
-    "标量场梯度": [
+    "scalar field gradients": [
      [
       "MSF-Calculus",
       "KA Core",
       "partial derivatives, gradient"
      ]
     ],
-    "向量映射导数（雅可比矩阵）": [
+    "derivatives of vector maps (Jacobian matrices)": [
      [
       "MSF-Calculus",
       "KA Core",
       "vector valued functions"
      ]
     ],
-    "链式法则与坐标变换": [
+    "chain rule & coordinate transformations": [
      [
       "MSF-Calculus",
       "KA Core",
       "gradient, chain-rule"
      ]
     ],
-    "二阶近似与极值判别": [
+    "second-order approximation & extremum tests": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -129,22 +129,25 @@
     ]
    },
    "meta": [
+    "bridges to second-order optimization"
+   ],
+   "meta_zh": [
     "连接二阶优化"
    ]
   },
   "M.1.4.4": {
-   "note": "CS2023 的微积分只到多元微分，没有重积分、曲线曲面积分和 Green/Gauss/Stokes 定理。"
+   "note": "CS2023 calculus stops at multivariable differentiation and omits multiple integrals, line/surface integrals, and Green/Gauss/Stokes theorems."
   },
   "M.1.5": {
    "matched": {
-    "数项级数": [
+    "Numerical series": [
      [
       "MSF-Calculus",
       "KA Core",
       "Sequences, series, limits"
      ]
     ],
-    "幂级数": [
+    "power series": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -152,33 +155,36 @@
      ]
     ]
    },
-   "note": "函数项级数与一致收敛不在 CS2023 里。"
+   "note": "Function series and uniform convergence are not in CS2023."
   },
   "M.1.6": {
    "meta": [
-    "为现代分析提供严谨基础"
+    "provides rigorous foundations for modern analysis"
    ],
-   "note": "CS2023 没有实分析。"
+   "note": "CS2023 does not include real analysis.",
+   "meta_zh": [
+    "为现代分析提供严谨基础"
+   ]
   },
   "M.1.6.1": {
-   "note": "CS2023 没有测度论。"
+   "note": "CS2023 does not include measure theory."
   },
   "M.1.7": {
-   "note": "CS2023 没有泛函分析。"
+   "note": "CS2023 does not include functional analysis."
   },
   "M.1.8": {
-   "note": "CS2023 没有复分析。"
+   "note": "CS2023 does not include complex analysis."
   },
   "M.1.9": {
    "matched": {
-    "傅里叶变换": [
+    "Fourier transforms": [
      [
       "GIT-Image",
       "KA Core",
       "Fourier transforms"
      ]
     ],
-    "离散傅里叶变换与频域表示": [
+    "discrete Fourier transform & frequency-domain representations": [
      [
       "GIT-Image",
       "KA Core",
@@ -188,18 +194,18 @@
    },
    "meta": [],
    "hosts": null,
-   "note": "CS2023 图像处理列 Fourier transforms；严格收敛理论与一般正交展开不属于其核心深度。"
+   "note": "CS2023 image processing lists Fourier transforms; rigorous convergence theory and general orthogonal expansions are outside its core depth."
   },
   "M.2.1": {
    "matched": {
-    "一阶与高阶方程": [
+    "First-order & higher-order equations": [
      [
       "MSF-Calculus",
       "KA Core",
       "Ordinary Differential Equations (ODEs): definition"
      ]
     ],
-    "稳定性与数值求解": [
+    "stability & numerical solvers": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -207,55 +213,55 @@
      ]
     ]
    },
-   "note": "CS2023 只要求 ODE 的定义和欧拉法，不含存在唯一性与线性方程组理论。"
+   "note": "CS2023 only requires ODE definitions and Euler's method, excluding existence/uniqueness and linear-system theory."
   },
   "M.2.2": {
-   "note": "CS2023 没有偏微分方程理论。"
+   "note": "CS2023 does not include PDE theory."
   },
   "M.2.3": {
-   "note": "CS2023 没有动力系统与混沌。"
+   "note": "CS2023 does not include dynamical systems and chaos."
   },
   "M.2.4": {
-   "note": "CS2023 没有变分法与最优控制。"
+   "note": "CS2023 does not include calculus of variations and optimal control."
   },
   "M.3.1": {
    "matched": {
-    "向量空间": [
+    "Vector spaces": [
      [
       "MSF-Linear",
       "KA Core",
       "Linear independence, span, basis"
      ]
     ],
-    "线性映射": [
+    "linear maps": [
      [
       "MSF-Linear",
       "KA Core",
       "geometric transformations with matrices"
      ]
     ],
-    "线性方程组": [
+    "systems of linear equations": [
      [
       "MSF-Linear",
       "KA Core",
       "Solving equations, row-reduction"
      ]
     ],
-    "矩阵": [
+    "matrices": [
      [
       "MSF-Linear",
       "CS Core",
       "Matrices: definition, matrix operations"
      ]
     ],
-    "特征值": [
+    "eigenvalues": [
      [
       "MSF-Linear",
       "KA Core",
       "Eigenvectors and eigenvalues"
      ]
     ],
-    "内积与正交分解": [
+    "inner products & orthogonal decompositions": [
      [
       "MSF-Linear",
       "KA Core",
@@ -266,7 +272,7 @@
   },
   "M.3.2": {
    "matched": {
-    "谱与奇异值分解": [
+    "spectral & singular value decompositions": [
      [
       "MSF-Linear",
       "KA Core",
@@ -275,13 +281,16 @@
     ]
    },
    "meta": [
-    "合并两门高度重叠课程名称"
+    "merged from two heavily overlapping course titles"
    ],
-   "note": "矩阵范数、扰动和矩阵不等式不在 CS2023 里。"
+   "note": "Matrix norms, perturbations, and matrix inequalities are not in CS2023.",
+   "meta_zh": [
+    "合并两门高度重叠课程名称"
+   ]
   },
   "M.3.3": {
    "matched": {
-    "张量积": [
+    "Tensor products": [
      [
       "AR-Quantum",
       "KA Core",
@@ -290,19 +299,22 @@
     ]
    },
    "meta": [
+    "multidimensional arrays in AI are not equivalent to full tensor theory"
+   ],
+   "meta_zh": [
     "AI中的多维数组不等同于全部张量理论"
    ]
   },
   "M.3.4": {
    "matched": {
-    "域": [
+    "fields": [
      [
       "SEC-Crypto",
       "CS Core",
       "finite fields"
      ]
     ],
-    "商结构与有限域": [
+    "quotient structures & finite fields": [
      [
       "SEC-Crypto",
       "CS Core",
@@ -311,27 +323,30 @@
     ]
    },
    "meta": [
-    "高阶可进入表示论"
+    "advanced study leads to representation theory"
    ],
-   "note": "CS2023 只在密码学的数学预备里提到有限域，由密码学技能讲授；群、环、同态不在其中。"
+   "note": "CS2023 only mentions finite fields under cryptography math prerequisites, which is taught in the cryptography skill; groups, rings, and homomorphisms are absent.",
+   "meta_zh": [
+    "高阶可进入表示论"
+   ]
   },
   "M.3.5": {
    "matched": {
-    "整除与同余": [
+    "Divisibility & congruences": [
      [
       "MSF-Discrete",
       "CS Core",
       "Modular arithmetic"
      ]
     ],
-    "素数": [
+    "primes": [
      [
       "SEC-Crypto",
       "KA Core",
       "primality, factoring"
      ]
     ],
-    "数论算法": [
+    "number-theoretic algorithms": [
      [
       "SEC-Crypto",
       "CS Core",
@@ -342,14 +357,14 @@
   },
   "M.4.1": {
    "matched": {
-    "坐标": [
+    "Coordinates": [
      [
       "GIT-Fundamentals",
       "CS Core",
       "Spatialization: coordinate systems"
      ]
     ],
-    "向量运算": [
+    "vector operations": [
      [
       "MSF-Linear",
       "CS Core",
@@ -358,51 +373,54 @@
     ]
    },
    "meta": [
+    "shares vector tools with linear algebra"
+   ],
+   "meta_zh": [
     "与线性代数共享向量工具"
    ]
   },
   "M.4.2": {
-   "note": "CS2023 没有微分几何。"
+   "note": "CS2023 does not include differential geometry."
   },
   "M.4.3": {
-   "note": "CS2023 没有拓扑学。"
+   "note": "CS2023 does not include topology."
   },
   "M.4.4": {
    "matched": {},
    "meta": [],
    "hosts": null,
-   "note": "本技能聚焦离散计算几何算法；CS2023 核心中的图形曲面表示不能代替凸包、范围搜索与空间分解课程，故列选修。"
+   "note": "This skill focuses on discrete computational geometry algorithms; graphics surface representations in CS2023 core do not substitute for convex hulls, range searching, and spatial decomposition, so it is marked elective."
   },
   "M.4.5": {
    "matched": {},
    "meta": [],
    "hosts": null,
-   "note": "CS2023 没有拓扑数据分析的核心主题。"
+   "note": "CS2023 has no core topics on topological data analysis."
   },
   "M.5.1": {
    "matched": {
-    "集合运算": [
+    "Set operations": [
      [
       "MSF-Discrete",
       "CS Core",
       "Sets, relations, functions, cardinality"
      ]
     ],
-    "关系": [
+    "relations": [
      [
       "MSF-Discrete",
       "CS Core",
       "Sets, relations, functions, cardinality"
      ]
     ],
-    "映射": [
+    "mappings": [
      [
       "MSF-Discrete",
       "CS Core",
       "Sets, relations, functions, cardinality"
      ]
     ],
-    "基数": [
+    "cardinals": [
      [
       "MSF-Discrete",
       "CS Core",
@@ -413,14 +431,14 @@
   },
   "M.5.2": {
    "matched": {
-    "命题与谓词逻辑": [
+    "Propositional & predicate logic": [
      [
       "MSF-Discrete",
       "CS Core",
       "simple predicate logic"
      ]
     ],
-    "推理": [
+    "inference": [
      [
       "MSF-Discrete",
       "CS Core",
@@ -436,28 +454,28 @@
   },
   "M.5.3": {
    "matched": {
-    "归纳": [
+    "Induction": [
      [
       "MSF-Discrete",
       "CS Core",
       "Proof techniques (induction, proof by contradiction)"
      ]
     ],
-    "反证": [
+    "proof by contradiction": [
      [
       "MSF-Discrete",
       "CS Core",
       "Proof techniques (induction, proof by contradiction)"
      ]
     ],
-    "不变式": [
+    "invariants": [
      [
       "AL-Models",
       "CS Core",
       "Algorithmic correctness a. Invariants"
      ]
     ],
-    "递推与结构化证明": [
+    "recurrences & structured proofs": [
      [
       "MSF-Discrete",
       "CS Core",
@@ -468,14 +486,14 @@
   },
   "M.5.4": {
    "matched": {
-    "计数": [
+    "Counting": [
      [
       "MSF-Discrete",
       "CS Core",
       "Permutations, combinations, counting, pigeonhole principle"
      ]
     ],
-    "容斥": [
+    "inclusion-exclusion": [
      [
       "MSF-Discrete",
       "CS Core",
@@ -488,32 +506,32 @@
     "CS Core",
     "Permutations, combinations, counting, pigeonhole principle"
    ],
-   "note": "生成函数、组合设计不在 CS2023 里，但计数与鸽巢原理是 CS Core，树里由这个技能讲。"
+   "note": "Generating functions and combinatorial designs are not in CS2023, but counting and the pigeonhole principle are CS Core and covered by this skill."
   },
   "M.5.5": {
    "matched": {
-    "图": [
+    "Graphs": [
      [
       "MSF-Discrete",
       "CS Core",
       "Graphs: basic definitions"
      ]
     ],
-    "树": [
+    "trees": [
      [
       "AL-Foundational",
       "CS Core",
       "Trees (See also: MSF-Discrete)"
      ]
     ],
-    "连通性": [
+    "connectivity": [
      [
       "AL-Foundational",
       "CS Core",
       "[un]connected"
      ]
     ],
-    "网络流与谱图理论": [
+    "network flows & spectral graph theory": [
      [
       "AL-Strategies",
       "KA Core",
@@ -524,35 +542,35 @@
   },
   "M.6.1": {
    "matched": {
-    "概率空间": [
+    "Probability spaces": [
      [
       "MSF-Probability",
       "CS Core",
       "sample spaces, events, probability"
      ]
     ],
-    "随机变量": [
+    "random variables": [
      [
       "MSF-Probability",
       "CS Core",
       "Discrete random variables and distributions"
      ]
     ],
-    "分布": [
+    "distributions": [
      [
       "MSF-Probability",
       "CS Core",
       "Continuous random variables and distributions"
      ]
     ],
-    "条件概率": [
+    "conditional probability": [
      [
       "MSF-Probability",
       "CS Core",
       "conditional probability, Bayes"
      ]
     ],
-    "期望与极限定理": [
+    "expectation & limit theorems": [
      [
       "MSF-Probability",
       "CS Core",
@@ -561,40 +579,43 @@
     ]
    },
    "meta": [
+    "measure-theoretic formulation belongs to deeper layers"
+   ],
+   "meta_zh": [
     "测度化表述属于深入层"
    ]
   },
   "M.6.2": {
    "matched": {
-    "抽样分布": [
+    "Sampling distributions": [
      [
       "MSF-Statistics",
       "KA Core",
       "Sampling, bias, adequacy of samples"
      ]
     ],
-    "估计": [
+    "estimation": [
      [
       "MSF-Statistics",
       "CS Core",
       "Univariate data: point estimation, confidence intervals"
      ]
     ],
-    "检验": [
+    "hypothesis testing": [
      [
       "MSF-Statistics",
       "KA Core",
       "Hypothesis testing"
      ]
     ],
-    "似然": [
+    "likelihood": [
      [
       "MSF-Statistics",
       "CS Core",
       "Calculate maximum likelihood estimates"
      ]
     ],
-    "置信区间": [
+    "confidence intervals": [
      [
       "MSF-Statistics",
       "CS Core",
@@ -605,7 +626,7 @@
   },
   "M.6.2.1": {
    "matched": {
-    "先验/似然/后验": [
+    "Prior/likelihood/posterior": [
      [
       "AI-KRR",
       "CS Core",
@@ -613,18 +634,18 @@
      ]
     ]
    },
-   "note": "层级模型与后验计算不在 CS2023 里。"
+   "note": "Hierarchical models and posterior computation are not in CS2023."
   },
   "M.6.2.2": {
    "matched": {
-    "线性/广义线性模型": [
+    "Linear/generalized linear models": [
      [
       "MSF-Statistics",
       "KA Core",
       "Multivariate data: estimation, correlation, regression"
      ]
     ],
-    "正则化": [
+    "regularization": [
      [
       "AI-ML",
       "KA Core",
@@ -634,17 +655,17 @@
    }
   },
   "M.6.2.3": {
-   "note": "CS2023 的统计单元有假设检验，但没有因果推断。"
+   "note": "CS2023 statistics units cover hypothesis testing, not causal inference."
   },
   "M.6.2.4": {
-   "note": "CS2023 把学习理论列为 AI-ML 的 Non-core。"
+   "note": "CS2023 lists statistical learning theory as Non-core under AI-ML."
   },
   "M.6.3": {
-   "note": "CS2023 没有随机过程。"
+   "note": "CS2023 does not include stochastic processes."
   },
   "M.6.3.1": {
    "matched": {
-    "离散/连续时间链": [
+    "Discrete/continuous-time chains": [
      [
       "AI-KRR",
       "KA Core",
@@ -652,27 +673,30 @@
      ]
     ]
    },
-   "note": "平稳分布、混合与遍历性不在 CS2023 里。"
+   "note": "Stationary distributions, mixing, and ergodicity are not in CS2023."
   },
   "M.6.3.2": {
    "meta": [
-    "适用于部分金融与科学建模路线"
+    "applies to selected quantitative finance and scientific modeling tracks"
    ],
-   "note": "CS2023 没有随机微积分。"
+   "note": "CS2023 does not include stochastic calculus.",
+   "meta_zh": [
+    "适用于部分金融与科学建模路线"
+   ]
   },
   "M.6.4": {
-   "note": "CS2023 没有时间序列分析。"
+   "note": "CS2023 does not include time series analysis."
   },
   "M.6.6": {
    "matched": {
-    "到达与服务过程": [
+    "Arrival & service processes": [
      [
       "NC-Fundamentals",
       "CS Core",
       "Basic queueing concepts"
      ]
     ],
-    "用排队模型预测系统性能": [
+    "system performance prediction via queueing models": [
      [
       "PDC-Communication",
       "KA Core",
@@ -680,11 +704,11 @@
      ]
     ]
    },
-   "note": "CS2023 只要求排队的基本概念，以及在并行与分布式计算里用排队论预测性能；Kendall 记号、排队网络、均值分析不在其中。"
+   "note": "CS2023 only requires basic queueing concepts and performance prediction in parallel/distributed computing; Kendall notation, queueing networks, and MVA are excluded."
   },
   "M.6.5": {
    "matched": {
-    "信源/信道编码": [
+    "source/channel coding": [
      [
       "AR-Memory",
       "CS Core",
@@ -692,25 +716,25 @@
      ]
     ]
    },
-   "note": "熵、互信息、信道容量不在 CS2023 里。"
+   "note": "Entropy, mutual information, and channel capacity are not in CS2023."
   },
   "M.7.1": {
    "matched": {
-    "目标与约束": [
+    "Objectives & constraints": [
      [
       "MSF-Calculus",
       "KA Core",
       "constrained optimization"
      ]
     ],
-    "线性规划": [
+    "linear programming": [
      [
       "AL-Strategies",
       "KA Core",
       "Iterative improvement (e.g., Ford-Fulkerson, simplex)"
      ]
     ],
-    "网络优化与资源配置": [
+    "network optimization & resource allocation": [
      [
       "AL-Strategies",
       "KA Core",
@@ -721,7 +745,7 @@
   },
   "M.7.2": {
    "matched": {
-    "凸集/凸函数": [
+    "Convex sets/functions": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -729,11 +753,11 @@
      ]
     ]
    },
-   "note": "对偶、KKT、近端与内点法不在 CS2023 里。"
+   "note": "Duality, KKT conditions, proximal methods, and interior-point methods are not in CS2023."
   },
   "M.7.3": {
    "matched": {
-    "局部与全局最优": [
+    "Local & global optima": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -743,18 +767,18 @@
    }
   },
   "M.7.4": {
-   "note": "CS2023 有梯度下降，没有随机优化理论。"
+   "note": "CS2023 covers gradient descent without stochastic optimization theory."
   },
   "M.7.5": {
    "matched": {
-    "分支定界": [
+    "branch-and-bound": [
      [
       "AL-Strategies",
       "CS Core",
       "branch-and-bound"
      ]
     ],
-    "近似与启发式方法": [
+    "approximation & heuristic methods": [
      [
       "AL-Strategies",
       "KA Core",
@@ -767,18 +791,18 @@
    "matched": {},
    "meta": [],
    "hosts": null,
-   "note": "CS2023 博弈论与机制设计不是核心主题；不把强化学习中的决策概览当作整门博弈论。"
+   "note": "Game theory and mechanism design are not CS2023 core topics; high-level RL decision overviews do not substitute for a game theory course."
   },
   "M.8.1": {
    "matched": {
-    "浮点数": [
+    "Floating-point arithmetic": [
      [
       "AR-Representation",
       "CS Core",
       "Floating-point"
      ]
     ],
-    "后向稳定性": [
+    "backward stability": [
      [
       "PDC-Algorithms",
       "KA Core",
@@ -788,18 +812,18 @@
    }
   },
   "M.8.2": {
-   "note": "CS2023 没有插值与数值积分。"
+   "note": "CS2023 does not include interpolation and numerical integration."
   },
   "M.8.3": {
    "matched": {
-    "时间步进": [
+    "Time-stepping": [
      [
       "PDC-Algorithms",
       "KA Core",
       "Modeling and simulation: differential equations"
      ]
     ],
-    "收敛与多物理仿真": [
+    "convergence & multiphysics simulation": [
      [
       "PDC-Algorithms",
       "KA Core",
@@ -810,7 +834,7 @@
   },
   "M.8.4": {
    "matched": {
-    "随机抽样": [
+    "Random sampling": [
      [
       "MSF-Calculus",
       "KA Core",
@@ -819,61 +843,64 @@
     ]
    },
    "meta": [
-    "与贝叶斯统计交叉"
+    "intersects with Bayesian statistics"
    ],
-   "note": "MCMC 在 CS2023 里是 Non-core。"
+   "note": "MCMC is Non-core in CS2023.",
+   "meta_zh": [
+    "与贝叶斯统计交叉"
+   ]
   },
   "M.8.5": {
-   "note": "CS2023 没有自动微分。"
+   "note": "CS2023 does not include automatic differentiation."
   },
   "M.8.6": {
-   "note": "CS2023 没有符号计算。"
+   "note": "CS2023 does not include symbolic computation."
   },
   "F.1.1": {
    "matched": {
-    "数组": [
+    "Arrays": [
      [
       "AL-Foundational",
       "CS Core",
       "Arrays"
      ]
     ],
-    "链表": [
+    "linked lists": [
      [
       "AL-Foundational",
       "CS Core",
       "Linked lists"
      ]
     ],
-    "栈队列": [
+    "stacks & queues": [
      [
       "AL-Foundational",
       "CS Core",
       "Queues and deques"
      ]
     ],
-    "哈希": [
+    "hash tables": [
      [
       "AL-Foundational",
       "CS Core",
       "Hash tables/maps"
      ]
     ],
-    "树": [
+    "trees": [
      [
       "AL-Foundational",
       "CS Core",
       "Binary, n-ary, and search trees"
      ]
     ],
-    "堆": [
+    "heaps": [
      [
       "AL-Foundational",
       "CS Core",
       "Heap-based priority queue"
      ]
     ],
-    "图存储与不变量": [
+    "graph representations & invariants": [
      [
       "AL-Foundational",
       "CS Core",
@@ -884,35 +911,35 @@
   },
   "F.1.2": {
    "matched": {
-    "渐近分析": [
+    "Asymptotic analysis": [
      [
       "AL-Complexity",
       "CS Core",
       "Asymptotic complexity analysis"
      ]
     ],
-    "递归": [
+    "recurrences": [
      [
       "AL-Strategies",
       "CS Core",
       "Iteration vs recursion"
      ]
     ],
-    "分治": [
+    "divide-and-conquer": [
      [
       "AL-Strategies",
       "CS Core",
       "Divide-and-Conquer"
      ]
     ],
-    "贪心": [
+    "greedy algorithms": [
      [
       "AL-Strategies",
       "CS Core",
       "Greedy"
      ]
     ],
-    "动态规划与摊还分析": [
+    "dynamic programming & amortized analysis": [
      [
       "AL-Strategies",
       "CS Core",
@@ -924,28 +951,28 @@
       "Amortized analysis"
      ]
     ],
-    "图的遍历": [
+    "graph traversals": [
      [
       "SDF-Algorithms",
       "CS Core",
       "graph traversal"
      ]
     ],
-    "最短路": [
+    "shortest paths": [
      [
       "AL-Foundational",
       "CS Core",
       "Shortest path"
      ]
     ],
-    "网络流与匹配": [
+    "network flows & matchings": [
      [
       "AL-Strategies",
       "KA Core",
       "Ford-Fulkerson"
      ]
     ],
-    "字符串匹配与索引": [
+    "string matching & indexing": [
      [
       "AL-Foundational",
       "KA Core",
@@ -956,14 +983,14 @@
   },
   "F.1.4": {
    "matched": {
-    "随机化保证": [
+    "Randomized guarantees": [
      [
       "AL-Strategies",
       "KA Core",
       "Randomized/Stochastic algorithms"
      ]
     ],
-    "近似比": [
+    "approximation ratios": [
      [
       "AL-Strategies",
       "KA Core",
@@ -974,7 +1001,7 @@
   },
   "F.1.5": {
    "matched": {
-    "工作量/跨度": [
+    "Work/span": [
      [
       "PDC-Evaluation",
       "KA Core",
@@ -982,28 +1009,28 @@
      ]
     ]
    },
-   "note": "I/O 复杂度、草图与流算法、性质测试不在 CS2023 里。"
+   "note": "I/O complexity, sketching/streaming, and property testing are not in CS2023."
   },
   "F.1.6": {
-   "note": "CS2023 没有参数化复杂度和细粒度复杂度。"
+   "note": "CS2023 does not include parameterized or fine-grained complexity."
   },
   "F.2.1": {
    "matched": {
-    "正则/上下文无关语言": [
+    "Regular/context-free languages": [
      [
       "AL-Models",
       "CS Core",
       "Formal languages, grammars and Chomsky Hierarchy"
      ]
     ],
-    "有限/下推自动机": [
+    "finite/pushdown automata": [
      [
       "AL-Models",
       "CS Core",
       "Formal automata a. Finite State b. Pushdown"
      ]
     ],
-    "文法与形式语言层级": [
+    "grammars & the Chomsky hierarchy": [
      [
       "AL-Models",
       "CS Core",
@@ -1014,21 +1041,21 @@
   },
   "F.2.2": {
    "matched": {
-    "Turing机": [
+    "Turing machines": [
      [
       "AL-Models",
       "CS Core",
       "Turing Machine"
      ]
     ],
-    "可判定与不可判定问题": [
+    "decidable & undecidable problems": [
      [
       "AL-Models",
       "CS Core",
       "Decidability, (un)computability, and halting"
      ]
     ],
-    "归约与递归理论": [
+    "reductions & recursion theory": [
      [
       "AL-Models",
       "KA Core",
@@ -1046,14 +1073,14 @@
       "P, NP, and NP-Complete Complexity Classes"
      ]
     ],
-    "完备性": [
+    "completeness": [
      [
       "AL-Complexity",
       "CS Core",
       "NP-Complete Problems"
      ]
     ],
-    "空间/随机复杂度": [
+    "space/randomized complexity": [
      [
       "AL-Models",
       "KA Core",
@@ -1064,7 +1091,7 @@
   },
   "F.2.4": {
    "matched": {
-    "可满足性": [
+    "Satisfiability": [
      [
       "AL-Complexity",
       "CS Core",
@@ -1082,7 +1109,7 @@
   },
   "F.3.1": {
    "matched": {
-    "函数式/逻辑式计算": [
+    "Functional/logic computation": [
      [
       "FPL-Functional",
       "CS Core",
@@ -1094,14 +1121,14 @@
       "Horn clause"
      ]
     ],
-    "替换": [
+    "substitution": [
      [
       "AL-Models",
       "KA Core",
       "Lambda Calculus"
      ]
     ],
-    "求值策略与计算模型": [
+    "evaluation strategies & models of computation": [
      [
       "FPL-Functional",
       "CS Core",
@@ -1117,14 +1144,14 @@
   },
   "F.3.2": {
    "matched": {
-    "类型安全": [
+    "type safety": [
      [
       "FPL-Types",
       "CS Core",
       "Type safety as an aspect of program correctness"
      ]
     ],
-    "子类型与依赖类型": [
+    "subtyping & dependent types": [
      [
       "FPL-OOP",
       "CS Core",
@@ -1135,14 +1162,14 @@
   },
   "F.3.3": {
    "matched": {
-    "不变式": [
+    "invariants": [
      [
       "AL-Models",
       "CS Core",
       "Algorithmic correctness a. Invariants"
      ]
     ],
-    "时序逻辑与状态空间": [
+    "temporal logic & state spaces": [
      [
       "PDC-Evaluation",
       "CS Core",
@@ -1150,49 +1177,49 @@
      ]
     ]
    },
-   "note": "Hoare 逻辑、抽象解释、形式语义在 CS2023 里是 FPL 的 Non-core；时序逻辑的安全性/活性由并行与分布式技能讲。"
+   "note": "Hoare logic, abstract interpretation, and formal semantics are Non-core under FPL in CS2023; safety/liveness in temporal logic is covered by parallel/distributed skills."
   },
   "F.3.4": {
-   "note": "CS2023 没有证明助手。"
+   "note": "CS2023 does not include proof assistants."
   },
   "P.1.1": {
    "matched": {
-    "变量": [
+    "Variables": [
      [
       "SDF-Fundamentals",
       "CS Core",
       "variables, primitive data types"
      ]
     ],
-    "控制流": [
+    "control flow": [
      [
       "SDF-Fundamentals",
       "CS Core",
       "conditional and iterative statements"
      ]
     ],
-    "函数": [
+    "functions": [
      [
       "SDF-Fundamentals",
       "CS Core",
       "Key modularity constructs such as functions"
      ]
     ],
-    "模块": [
+    "modules": [
      [
       "SDF-Fundamentals",
       "CS Core",
       "Key modularity constructs"
      ]
     ],
-    "基本数据类型": [
+    "basic data types": [
      [
       "SDF-Fundamentals",
       "CS Core",
       "primitive data types"
      ]
     ],
-    "输入输出与调试": [
+    "I/O & debugging": [
      [
       "SDF-Fundamentals",
       "CS Core",
@@ -1203,56 +1230,56 @@
   },
   "P.1.2": {
    "matched": {
-    "对象": [
+    "Objects": [
      [
       "FPL-OOP",
       "CS Core",
       "Object-oriented design"
      ]
     ],
-    "封装": [
+    "encapsulation": [
      [
       "FPL-OOP",
       "CS Core",
       "Object-oriented idioms for encapsulation"
      ]
     ],
-    "继承": [
+    "inheritance": [
      [
       "FPL-OOP",
       "CS Core",
       "Subclasses, inheritance"
      ]
     ],
-    "接口": [
+    "interfaces": [
      [
       "FPL-OOP",
       "CS Core",
       "Subtyping"
      ]
     ],
-    "组合": [
+    "composition": [
      [
       "FPL-OOP",
       "CS Core",
       "Composition vs inheritance"
      ]
     ],
-    "泛型与对象协作": [
+    "generics & object collaboration": [
      [
       "FPL-Types",
       "CS Core",
       "Generic types (parametric polymorphism)"
      ]
     ],
-    "集合": [
+    "collections": [
      [
       "FPL-OOP",
       "KA Core",
       "Collection classes, iterators"
      ]
     ],
-    "异常": [
+    "exceptions": [
      [
       "FPL-OOP",
       "CS Core",
@@ -1266,7 +1293,7 @@
       "Input and output using files and APIs"
      ]
     ],
-    "并发基础与构建工具": [
+    "concurrency basics & build tools": [
      [
       "FPL-Parallel",
       "CS Core",
@@ -1277,28 +1304,28 @@
   },
   "P.1.3": {
    "matched": {
-    "不可变数据": [
+    "Immutable data": [
      [
       "FPL-Functional",
       "CS Core",
       "Effect-free programming"
      ]
     ],
-    "高阶函数": [
+    "higher-order functions": [
      [
       "FPL-Functional",
       "CS Core",
       "Using higher-order functions"
      ]
     ],
-    "模式匹配": [
+    "pattern matching": [
      [
       "FPL-Functional",
       "CS Core",
       "Processing structured data (e.g., trees) via functions"
      ]
     ],
-    "规则与查询式表达": [
+    "rule-based & declarative queries": [
      [
       "FPL-Logic",
       "KA Core",
@@ -1309,21 +1336,21 @@
   },
   "P.1.4": {
    "matched": {
-    "资源管理": [
+    "Resource management": [
      [
       "FPL-Systems",
       "CS Core",
       "Memory management"
      ]
     ],
-    "泛型元编程": [
+    "generic metaprogramming": [
      [
       "FPL-OOP",
       "KA Core",
       "Metaprogramming and reflection"
      ]
     ],
-    "异步/并发": [
+    "async/concurrency": [
      [
       "FPL-Parallel",
       "CS Core",
@@ -1334,28 +1361,28 @@
   },
   "P.2.2": {
    "matched": {
-    "内存布局": [
+    "Memory layout": [
      [
       "AR-Assembly",
       "KA Core",
       "Heap, static, stack, and code segments"
      ]
     ],
-    "指针": [
+    "pointers": [
      [
       "FPL-Systems",
       "CS Core",
       "Direct, indirect, and indexed access to memory location"
      ]
     ],
-    "生命周期": [
+    "lifetimes": [
      [
       "FPL-Systems",
       "CS Core",
       "Memory management"
      ]
     ],
-    "链接与系统接口": [
+    "linking & system interfaces": [
      [
       "OS-Process",
       "KA Core",
@@ -1366,14 +1393,14 @@
   },
   "P.2.3": {
    "matched": {
-    "脚本": [
+    "Scripting": [
      [
       "FPL-Scripting",
       "CS Core",
       "System commands"
      ]
     ],
-    "环境管理与自动化": [
+    "environment management & automation": [
      [
       "FPL-Scripting",
       "CS Core",
@@ -1391,28 +1418,28 @@
       "Software configuration management and version control"
      ]
     ],
-    "调试器": [
+    "debuggers": [
      [
       "SDF-Practices",
       "CS Core",
       "Use of a general-purpose IDE, including its debugger"
      ]
     ],
-    "构建": [
+    "builds": [
      [
       "SE-Tools",
       "KA Core",
       "Build systems"
      ]
     ],
-    "包管理": [
+    "package management": [
      [
       "SE-Tools",
       "KA Core",
       "Dependency management"
      ]
     ],
-    "依赖与自动化工作流": [
+    "dependencies & automated workflows": [
      [
       "SE-Tools",
       "KA Core",
@@ -1423,21 +1450,21 @@
   },
   "P.3.1": {
    "matched": {
-    "词法/语法分析": [
+    "Lexical/syntax analysis": [
      [
       "FPL-Translation",
       "CS Core",
       "syntax analysis, parsing"
      ]
     ],
-    "语义分析": [
+    "semantic analysis": [
      [
       "FPL-Translation",
       "CS Core",
       "optional type-checking"
      ]
     ],
-    "代码生成与编译优化": [
+    "code generation & compiler optimizations": [
      [
       "FPL-Translation",
       "CS Core",
@@ -1445,32 +1472,32 @@
      ]
     ]
    },
-   "note": "CS2023 的 CS Core 只有翻译流水线概览，语法分析、语义分析、代码生成各单元是 Non-core。"
+   "note": "CS2023 CS Core only includes a translation pipeline overview; parsing, semantic analysis, and code generation units are Non-core."
   },
   "P.3.2": {
    "matched": {
-    "解释执行": [
+    "Interpreted execution": [
      [
       "FPL-Translation",
       "CS Core",
       "Execution models for JIT (Just-In-Time), compiler, interpreter"
      ]
     ],
-    "JIT": [
+    "JIT compilation": [
      [
       "FPL-Translation",
       "CS Core",
       "Limitations and benefits of JIT"
      ]
     ],
-    "GC": [
+    "garbage collection": [
      [
       "FPL-Systems",
       "CS Core",
       "garbage collection"
      ]
     ],
-    "栈与堆": [
+    "stacks & heaps": [
      [
       "FPL-Systems",
       "CS Core",
@@ -1481,14 +1508,14 @@
   },
   "P.4.1": {
    "matched": {
-    "工程原则": [
+    "engineering principles": [
      [
       "SE-Design",
       "CS Core",
       "System design principles."
      ]
     ],
-    "协作与方法选择": [
+    "collaboration & method selection": [
      [
       "SE-Teamwork",
       "CS Core",
@@ -1496,25 +1523,25 @@
      ]
     ]
    },
-   "note": "CS2023 没有单列开发过程模型（敏捷、迭代）。"
+   "note": "CS2023 has no dedicated core unit for development process models (agile, iterative)."
   },
   "P.4.2": {
    "matched": {
-    "需求获取": [
+    "Requirements elicitation": [
      [
       "SE-Requirements",
       "KA Core",
       "Requirements elicitation."
      ]
     ],
-    "约束": [
+    "constraints": [
      [
       "SE-Requirements",
       "KA Core",
       "Non-functional requirements"
      ]
     ],
-    "领域模型与可追踪性": [
+    "domain models & traceability": [
      [
       "SE-Design",
       "KA Core",
@@ -1532,21 +1559,21 @@
       "UML diagrams"
      ]
     ],
-    "接口": [
+    "interfaces": [
      [
       "SE-Design",
       "KA Core",
       "API design principles"
      ]
     ],
-    "设计原则": [
+    "design principles": [
      [
       "SE-Design",
       "CS Core",
       "System design principles."
      ]
     ],
-    "模式与重构": [
+    "design patterns & refactoring": [
      [
       "SE-Refactoring",
       "KA Core",
@@ -1557,21 +1584,21 @@
   },
   "P.4.4": {
    "matched": {
-    "组件与边界": [
+    "Components & boundaries": [
      [
       "SE-Design",
       "CS Core",
       "Software architecture."
      ]
     ],
-    "架构风格": [
+    "architectural styles": [
      [
       "SE-Design",
       "CS Core",
       "Design paradigms"
      ]
     ],
-    "质量属性": [
+    "quality attributes": [
      [
       "SE-Design",
       "KA Core",
@@ -1582,7 +1609,7 @@
   },
   "P.4.5": {
    "matched": {
-    "单元/集成/系统测试": [
+    "Unit/integration/system testing": [
      [
       "SE-Construction",
       "CS Core",
@@ -1594,14 +1621,14 @@
       "Larger-scale testing"
      ]
     ],
-    "覆盖率": [
+    "coverage": [
      [
       "SE-Validation",
       "KA Core",
       "Verification and validation tooling and automation"
      ]
     ],
-    "故障注入与质量评估": [
+    "fault injection & quality assessment": [
      [
       "SE-Reliability",
       "KA Core",
@@ -1612,21 +1639,21 @@
   },
   "P.4.6": {
    "matched": {
-    "可维护性": [
+    "Maintainability": [
      [
       "SE-Design",
       "CS Core",
       "Code smells and other indications of code quality"
      ]
     ],
-    "兼容性": [
+    "compatibility": [
      [
       "SE-Refactoring",
       "KA Core",
       "Backward compatibility"
      ]
     ],
-    "代码理解": [
+    "code comprehension": [
      [
       "SE-Construction",
       "KA Core",
@@ -1637,42 +1664,42 @@
   },
   "P.5.1": {
    "matched": {
-    "HTTP应用": [
+    "HTTP applications": [
      [
       "NC-Applications",
       "CS Core",
       "application-layer protocols (e.g., HTTP)"
      ]
     ],
-    "前后端": [
+    "frontend/backend": [
      [
       "SPD-Web",
       "KA Core",
       "Web platforms, frameworks, or meta-frameworks"
      ]
     ],
-    "API": [
+    "APIs": [
      [
       "SPD-Web",
       "KA Core",
       "API, Web Components"
      ]
     ],
-    "浏览器": [
+    "browsers": [
      [
       "SPD-Web",
       "KA Core",
       "Web standards such as document object model"
      ]
     ],
-    "服务端": [
+    "servers": [
      [
       "SPD-Web",
       "KA Core",
       "Software as a Service (SaaS)"
      ]
     ],
-    "认证集成与可访问性": [
+    "authentication integration & accessibility": [
      [
       "SPD-Web",
       "KA Core",
@@ -1683,14 +1710,14 @@
   },
   "P.5.2": {
    "matched": {
-    "界面状态": [
+    "UI state": [
      [
       "SPD-Mobile",
       "KA Core",
       "User interface design"
      ]
     ],
-    "设备能力": [
+    "device capabilities": [
      [
       "SPD-Mobile",
       "KA Core",
@@ -1708,35 +1735,35 @@
       "DevOps practices"
      ]
     ],
-    "配置": [
+    "configuration": [
      [
       "SE-Tools",
       "CS Core",
       "Software configuration management"
      ]
     ],
-    "可观测性": [
+    "observability": [
      [
       "SE-Reliability",
       "KA Core",
       "telemetry, monitoring and alerting"
      ]
     ],
-    "发布策略": [
+    "release strategies": [
      [
       "SE-Tools",
       "KA Core",
       "Release management."
      ]
     ],
-    "制品与依赖锁定": [
+    "artifact & dependency locking": [
      [
       "SE-Tools",
       "KA Core",
       "Dependency management"
      ]
     ],
-    "构建溯源与软件物料清单": [
+    "build provenance & SBOMs": [
      [
       "SE-Tools",
       "KA Core",
@@ -1752,35 +1779,35 @@
   },
   "P.5.5": {
    "matched": {
-    "游戏循环与实时模拟": [
+    "Game loops & real-time simulation": [
      [
       "SPD-Game",
       "KA Core",
       "Real-time Simulation and Rendering Systems"
      ]
     ],
-    "碰撞检测与物理": [
+    "collision detection & physics": [
      [
       "GIT-Simulation",
       "KA Core",
       "Collision detection and response"
      ]
     ],
-    "动画与渲染管线集成": [
+    "animation & rendering pipeline integration": [
      [
       "GIT-Animation",
       "KA Core",
       "Key-frame animation"
      ]
     ],
-    "资源管线与引擎架构": [
+    "asset pipelines & engine architecture": [
      [
       "SPD-Game",
       "KA Core",
       "Game Engines"
      ]
     ],
-    "玩法编程与调试工具": [
+    "gameplay programming & debugging tools": [
      [
       "SPD-Game",
       "KA Core",
@@ -1791,28 +1818,28 @@
   },
   "C.1.1": {
    "matched": {
-    "数据表示": [
+    "Data representation": [
      [
       "AR-Representation",
       "CS Core",
       "Numeric data representation and number bases"
      ]
     ],
-    "数据通路": [
+    "datapaths": [
      [
       "AR-Organization",
       "KA Core",
       "Implementation of simple datapaths"
      ]
     ],
-    "控制器": [
+    "control units": [
      [
       "AR-Assembly",
       "CS Core",
       "Control unit: instruction fetch, decode, and execution"
      ]
     ],
-    "存储和I/O组织": [
+    "memory & I/O organization": [
      [
       "AR-Memory",
       "CS Core",
@@ -1826,31 +1853,31 @@
     ]
    },
    "ce": {
-    "数据表示": [
+    "Data representation": [
      [
       "CE-CAO-5",
       "commonly used number systems"
      ]
     ],
-    "运算器": [
+    "ALUs": [
      [
       "CE-CAO-5",
       "basic arithmetic algorithms"
      ]
     ],
-    "数据通路": [
+    "datapaths": [
      [
       "CE-CAO-6",
       "Design a datapath"
      ]
     ],
-    "控制器": [
+    "control units": [
      [
       "CE-CAO-6",
       "hard-wired control unit"
      ]
     ],
-    "存储和I/O组织": [
+    "memory & I/O organization": [
      [
       "CE-CAO-7",
       "memory hierarchy"
@@ -1864,35 +1891,35 @@
   },
   "C.1.2": {
    "matched": {
-    "指令集": [
+    "Instruction sets": [
      [
       "AR-Assembly",
       "KA Core",
       "Instruction set architecture (ISA)"
      ]
     ],
-    "流水线": [
+    "pipelining": [
      [
       "AR-Organization",
       "KA Core",
       "Instruction pipelining"
      ]
     ],
-    "缓存": [
+    "caches": [
      [
       "AR-Memory",
       "CS Core",
       "Cache memories"
      ]
     ],
-    "多核一致性": [
+    "multicore coherence": [
      [
       "AR-Memory",
       "CS Core",
       "Multiprocessor cache coherence"
      ]
     ],
-    "分支预测和性能模型": [
+    "branch prediction & performance modeling": [
      [
       "AR-Performance-Energy",
       "KA Core",
@@ -1901,31 +1928,31 @@
     ]
    },
    "ce": {
-    "指令集": [
+    "Instruction sets": [
      [
       "CE-CAO-3",
       "addressing modes"
      ]
     ],
-    "流水线": [
+    "pipelining": [
      [
       "CE-CAO-6",
       "pipelining"
      ]
     ],
-    "缓存": [
+    "caches": [
      [
       "CE-CAO-7",
       "cache memory organizations"
      ]
     ],
-    "多核一致性": [
+    "multicore coherence": [
      [
       "CE-CAO-7",
       "cache coherence"
      ]
     ],
-    "分支预测和性能模型": [
+    "branch prediction & performance modeling": [
      [
       "CE-CAO-6",
       "pipeline hazards caused by branches"
@@ -1939,28 +1966,28 @@
   },
   "C.1.3": {
    "matched": {
-    "ARM指令集/异常级": [
+    "ARM ISA/exception levels": [
      [
       "AR-Assembly",
       "KA Core",
       "x86, ARM and RISC-V"
      ]
     ],
-    "RISC思想": [
+    "RISC principles": [
      [
       "AR-Assembly",
       "KA Core",
       "x86, ARM and RISC-V"
      ]
     ],
-    "ABI与汇编": [
+    "ABI & assembly": [
      [
       "AR-Assembly",
       "KA Core",
       "Subroutine call and return mechanisms"
      ]
     ],
-    "其他ISA可作比较": [
+    "comparison with other ISAs": [
      [
       "AR-Assembly",
       "KA Core",
@@ -1978,14 +2005,14 @@
       "SIMD and MIMD architectures"
      ]
     ],
-    "存储层次": [
+    "memory hierarchy": [
      [
       "AR-Heterogeneity",
       "KA Core",
       "Heterogeneous memory systems"
      ]
     ],
-    "专用加速器和异构调度": [
+    "domain-specific accelerators & heterogeneous scheduling": [
      [
       "AR-Heterogeneity",
       "KA Core",
@@ -1994,13 +2021,13 @@
     ]
    },
    "ce": {
-    "存储层次": [
+    "memory hierarchy": [
      [
       "CE-CAO-7",
       "memory hierarchy"
      ]
     ],
-    "专用加速器和异构调度": [
+    "domain-specific accelerators & heterogeneous scheduling": [
      [
       "CE-CAO-10",
       "heterogeneous multi/many-core architectures"
@@ -2010,28 +2037,28 @@
   },
   "C.2.1": {
    "matched": {
-    "进程/线程": [
+    "Processes/threads": [
      [
       "OS-Concurrency",
       "CS Core",
       "Thread abstraction relative to concurrency"
      ]
     ],
-    "调度": [
+    "scheduling": [
      [
       "OS-Scheduling",
       "KA Core",
       "Preemptive and non-preemptive scheduling"
      ]
     ],
-    "虚拟内存": [
+    "virtual memory": [
      [
       "OS-Memory",
       "KA Core",
       "Virtual memory"
      ]
     ],
-    "文件系统": [
+    "file systems": [
      [
       "OS-Files",
       "KA Core",
@@ -2045,7 +2072,7 @@
       "Device driver purpose"
      ]
     ],
-    "同步与隔离": [
+    "synchronization & isolation": [
      [
       "OS-Concurrency",
       "CS Core",
@@ -2056,35 +2083,35 @@
   },
   "C.2.2": {
    "matched": {
-    "系统调用": [
+    "System calls": [
      [
       "OS-Principles",
       "CS Core",
       "Concept of system calls"
      ]
     ],
-    "锁": [
+    "locks": [
      [
       "OS-Concurrency",
       "KA Core",
       "semaphores, mutex locks, condition variables"
      ]
     ],
-    "原子操作": [
+    "atomics": [
      [
       "PDC-Coordination",
       "CS Core",
       "Atomic instructions"
      ]
     ],
-    "内存模型": [
+    "memory models": [
      [
       "FPL-Parallel",
       "KA Core",
       "memory-consistency models"
      ]
     ],
-    "IPC与竞态检测": [
+    "IPC & race detection": [
      [
       "OS-Process",
       "KA Core",
@@ -2095,21 +2122,21 @@
   },
   "C.2.3": {
    "matched": {
-    "虚拟机": [
+    "Virtual machines": [
      [
       "OS-Virtualization",
       "KA Core",
       "Containers and their comparison to virtual machines."
      ]
     ],
-    "容器隔离": [
+    "container isolation": [
      [
       "OS-Virtualization",
       "KA Core",
       "Using virtualization and isolation"
      ]
     ],
-    "资源控制": [
+    "resource control": [
      [
       "SF-Resource",
       "CS Core",
@@ -2120,28 +2147,28 @@
   },
   "C.2.4": {
    "matched": {
-    "块设备": [
+    "Block devices": [
      [
       "OS-Devices",
       "KA Core",
       "Persistent storage device management"
      ]
     ],
-    "日志": [
+    "journaling": [
      [
       "OS-Advanced-Files",
       "KA Core",
       "Journaling and log-structured file systems"
      ]
     ],
-    "崩溃一致性": [
+    "crash consistency": [
      [
       "OS-Faults",
       "KA Core",
       "File system consistency check and recovery."
      ]
     ],
-    "缓存": [
+    "caching": [
      [
       "OS-Devices",
       "KA Core",
@@ -2152,35 +2179,35 @@
   },
   "C.3.1": {
    "matched": {
-    "采样": [
+    "Sampling": [
      [
       "GIT-Fundamentals",
       "CS Core",
       "Sampling and quantization"
      ]
     ],
-    "调制": [
+    "modulation": [
      [
       "NC-SingleHop",
       "KA Core",
       "Introduction to modulation, bandwidth, and communication media"
      ]
     ],
-    "编码": [
+    "coding": [
      [
       "NC-SingleHop",
       "KA Core",
       "Encoding and Framing"
      ]
     ],
-    "复用": [
+    "multiplexing": [
      [
       "NC-SingleHop",
       "KA Core",
       "Medium Access Control (MAC)"
      ]
     ],
-    "链路与误码": [
+    "links & bit errors": [
      [
       "NC-Reliability",
       "KA Core",
@@ -2189,33 +2216,36 @@
     ]
    },
    "meta": [
+    "intersects with electronics and information theory"
+   ],
+   "meta_zh": [
     "与电子和信息论相交"
    ]
   },
   "C.3.2": {
    "matched": {
-    "链路/IP/TCP/UDP": [
+    "Link/IP/TCP/UDP": [
      [
       "NC-Fundamentals",
       "CS Core",
       "Layers and their roles"
      ]
     ],
-    "路由": [
+    "routing": [
      [
       "NC-Routing",
       "KA Core",
       "Routing paradigms and hierarchy"
      ]
     ],
-    "拥塞控制": [
+    "congestion control": [
      [
       "NC-Reliability",
       "KA Core",
       "Congestion control"
      ]
     ],
-    "名称系统与应用协议": [
+    "naming systems & application protocols": [
      [
       "NC-Applications",
       "CS Core",
@@ -2226,21 +2256,21 @@
   },
   "C.3.3": {
    "matched": {
-    "无线介质": [
+    "Wireless media": [
      [
       "NC-Mobility",
       "KA Core",
       "Principles of Wireless LANs"
      ]
     ],
-    "移动性": [
+    "mobility": [
      [
       "NC-Mobility",
       "KA Core",
       "Principles of cellular communication"
      ]
     ],
-    "蜂窝/局域/低功耗通信与设备网络": [
+    "cellular/LAN/low-power communications & device networks": [
      [
       "NC-Mobility",
       "KA Core",
@@ -2251,14 +2281,14 @@
   },
   "C.3.4": {
    "matched": {
-    "控制/数据平面": [
+    "Control/data plane": [
      [
       "NC-Emerging",
       "KA Core",
       "Network Virtualization (e.g., SDN"
      ]
     ],
-    "可编程转发与自动化": [
+    "programmable forwarding & automation": [
      [
       "NC-Emerging",
       "KA Core",
@@ -2266,46 +2296,46 @@
      ]
     ]
    },
-   "note": "网络管理限定为 SDN 的配置和自动化。"
+   "note": "Network management here is scoped to SDN configuration and automation."
   },
   "C.4.1": {
    "matched": {
-    "时钟": [
+    "Clocks": [
      [
       "PDC-Coordination",
       "KA Core",
       "virtual clocks"
      ]
     ],
-    "复制": [
+    "replication": [
      [
       "PDC-Coordination",
       "CS Core",
       "Avoiding locks: replication"
      ]
     ],
-    "一致性": [
+    "consistency": [
      [
       "PDC-Communication",
       "KA Core",
       "linearizability"
      ]
     ],
-    "共识": [
+    "consensus": [
      [
       "FPL-Parallel",
       "CS Core",
       "Consensus"
      ]
     ],
-    "事务": [
+    "transactions": [
      [
       "DM-Internals",
       "KA Core",
       "Distributed Transactions"
      ]
     ],
-    "容错与分布式调试": [
+    "fault tolerance & distributed debugging": [
      [
       "PDC-Programs",
       "CS Core",
@@ -2323,7 +2353,7 @@
       "Software as a Service (SaaS)"
      ]
     ],
-    "弹性": [
+    "elasticity": [
      [
       "PDC-Programs",
       "KA Core",
@@ -2331,18 +2361,18 @@
      ]
     ]
    },
-   "note": "多租户、编排、无服务器不在 CS2023 的核心主题里（无服务器在 SPD-Web 的 Non-core）。"
+   "note": "Multi-tenancy, orchestration, and serverless are not in CS2023 core topics (serverless is Non-core under SPD-Web)."
   },
   "C.4.3": {
    "matched": {
-    "故障模型": [
+    "Fault models": [
      [
       "PDC-Programs",
       "CS Core",
       "Fault tolerance"
      ]
     ],
-    "线性化": [
+    "linearizability": [
      [
       "PDC-Communication",
       "KA Core",
@@ -2353,28 +2383,28 @@
   },
   "C.5.1": {
    "matched": {
-    "线程任务": [
+    "Threads & tasks": [
      [
       "FPL-Parallel",
       "CS Core",
       "Threads"
      ]
     ],
-    "向量化": [
+    "vectorization": [
      [
       "PDC-Programs",
       "KA Core",
       "SIMD and heterogeneous data parallelism"
      ]
     ],
-    "消息传递": [
+    "message passing": [
      [
       "PDC-Communication",
       "CS Core",
       "channels (message passing or I/O)"
      ]
     ],
-    "负载均衡与数据划分": [
+    "load balancing & data partitioning": [
      [
       "PDC-Evaluation",
       "CS Core",
@@ -2385,14 +2415,14 @@
   },
   "C.5.2": {
    "matched": {
-    "访存": [
+    "memory access": [
      [
       "PDC-Communication",
       "CS Core",
       "GPU local and shared memory"
      ]
     ],
-    "同步": [
+    "synchronization": [
      [
       "PDC-Coordination",
       "CS Core",
@@ -2400,25 +2430,25 @@
      ]
     ]
    },
-   "note": "核函数编写、算子融合与性能剖析不在 CS2023 的核心主题里。"
+   "note": "Kernel authoring, operator fusion, and profiling are not in CS2023 core topics."
   },
   "C.5.3": {
    "matched": {
-    "并行求解器": [
+    "parallel solvers": [
      [
       "PDC-Algorithms",
       "KA Core",
       "Linear algebra: Vector and matrix operations"
      ]
     ],
-    "可扩展性": [
+    "scalability": [
      [
       "PDC-Evaluation",
       "CS Core",
       "Estimating scalability limitations"
      ]
     ],
-    "通信优化与能耗": [
+    "communication optimization & energy efficiency": [
      [
       "PDC-Evaluation",
       "CS Core",
@@ -2429,35 +2459,35 @@
   },
   "D.1.1": {
    "matched": {
-    "实体关系": [
+    "Entity-relationship modeling": [
      [
       "DM-Modeling",
       "KA Core",
       "Conceptual models (e.g., entity-relationship"
      ]
     ],
-    "关系代数": [
+    "relational algebra": [
      [
       "DM-Querying",
       "KA Core",
       "Relational Algebra"
      ]
     ],
-    "约束": [
+    "constraints": [
      [
       "DM-Relational",
       "CS Core",
       "Entity and referential integrity"
      ]
     ],
-    "规范化": [
+    "normalization": [
      [
       "DM-Core",
       "CS Core",
       "Normalization"
      ]
     ],
-    "查询与数据建模": [
+    "querying & data modeling": [
      [
       "DM-Querying",
       "CS Core",
@@ -2468,35 +2498,35 @@
   },
   "D.1.2": {
    "matched": {
-    "索引": [
+    "Indexing": [
      [
       "DM-Processing",
       "KA Core",
       "Index structures"
      ]
     ],
-    "执行计划": [
+    "execution plans": [
      [
       "DM-Processing",
       "KA Core",
       "Query plan construction"
      ]
     ],
-    "代价模型": [
+    "cost models": [
      [
       "DM-Processing",
       "KA Core",
       "Selectivity estimation"
      ]
     ],
-    "并发控制": [
+    "concurrency control": [
      [
       "DM-Internals",
       "KA Core",
       "Concurrency Control"
      ]
     ],
-    "日志与恢复": [
+    "logging & recovery": [
      [
       "DM-Internals",
       "KA Core",
@@ -2507,14 +2537,14 @@
   },
   "D.1.3": {
    "matched": {
-    "分布式事务": [
+    "distributed transactions": [
      [
       "DM-Internals",
       "KA Core",
       "Distributed Transactions"
      ]
     ],
-    "键值/文档/列族/图数据模型": [
+    "key-value/document/column-family/graph models": [
      [
       "DM-NoSQL",
       "KA Core",
@@ -2522,32 +2552,32 @@
      ]
     ]
    },
-   "note": "分片与复制在 CS2023 里是 DM 的 Non-core。"
+   "note": "Sharding and replication are Non-core under DM in CS2023."
   },
   "D.1.4": {
    "matched": {
-    "备份恢复": [
+    "Backup & recovery": [
      [
       "DM-Internals",
       "KA Core",
       "Recovery Manager"
      ]
     ],
-    "授权": [
+    "authorization": [
      [
       "DM-Security",
       "CS Core",
       "Protecting data and database systems from attacks"
      ]
     ],
-    "审计": [
+    "auditing": [
      [
       "DM-Security",
       "KA Core",
       "Database auditing"
      ]
     ],
-    "加密": [
+    "encryption": [
      [
       "DM-Security",
       "KA Core",
@@ -2556,33 +2586,36 @@
     ]
    },
    "meta": [
+    "see Security domain for security theory"
+   ],
+   "meta_zh": [
     "安全理论见安全领域"
    ]
   },
   "D.1.5": {
    "matched": {
-    "血缘": [
+    "Data lineage": [
      [
       "DM-SEP",
       "KA Core",
       "Provenance, data lineage, and metadata management"
      ]
     ],
-    "目录": [
+    "catalogs": [
      [
       "DM-SEP",
       "KA Core",
       "metadata management"
      ]
     ],
-    "质量规则": [
+    "data quality rules": [
      [
       "DM-SEP",
       "KA Core",
       "Reliability of data"
      ]
     ],
-    "责任与数据生命周期": [
+    "stewardship & data lifecycle": [
      [
       "DM-Data",
       "CS Core",
@@ -2598,49 +2631,49 @@
   },
   "D.2.2": {
    "matched": {
-    "数据管线的采集": [
+    "Data pipeline ingestion": [
      [
       "DM-Analytics",
       "KA Core",
       "Data acquisition and governance"
      ]
     ],
-    "清洗": [
+    "cleaning": [
      [
       "AI-ML",
       "CS Core",
       "Working with Data a. Data preprocessing"
      ]
     ],
-    "转换": [
+    "transformation": [
      [
       "DM-Analytics",
       "KA Core",
       "data preparation"
      ]
     ],
-    "分布式批处理": [
+    "distributed batch processing": [
      [
       "DM-Core",
       "CS Core",
       "Approaches for managing large volumes of data"
      ]
     ],
-    "存储布局": [
+    "storage layouts": [
      [
       "DM-Processing",
       "KA Core",
       "Page structures"
      ]
     ],
-    "消息队列": [
+    "message queues": [
      [
       "PDC-Coordination",
       "CS Core",
       "Data-enabled: Queues, producer-consumer designs"
      ]
     ],
-    "流处理的事件时间与状态": [
+    "event time & state in stream processing": [
      [
       "DM-Core",
       "KA Core",
@@ -2648,56 +2681,56 @@
      ]
     ]
    },
-   "note": "数据湖/仓、调度与数据验证、背压等工程内容不在 CS2023 的核心主题里。"
+   "note": "Data lakes/warehouses, orchestration/validation, and backpressure engineering details are outside CS2023 core topics."
   },
   "D.2.3": {
-   "note": "信息检索在 CS2023 里是 AI-NLP 和 DM 的 Non-core。"
+   "note": "Information retrieval is Non-core under AI-NLP and DM in CS2023."
   },
   "D.3.1": {
    "matched": {
-    "问题定义": [
+    "Problem formulation": [
      [
       "DM-Analytics",
       "KA Core",
       "business understanding"
      ]
     ],
-    "数据获取": [
+    "data acquisition": [
      [
       "DM-Analytics",
       "KA Core",
       "Data acquisition and governance"
      ]
     ],
-    "清洗": [
+    "cleaning": [
      [
       "AI-ML",
       "CS Core",
       "Data preprocessing"
      ]
     ],
-    "探索分析": [
+    "exploratory analysis": [
      [
       "DM-Analytics",
       "KA Core",
       "Exploratory data techniques"
      ]
     ],
-    "抽样偏差": [
+    "sampling bias": [
      [
       "MSF-Statistics",
       "KA Core",
       "Sampling, bias, adequacy of samples"
      ]
     ],
-    "评估指标": [
+    "evaluation metrics": [
      [
       "AI-ML",
       "CS Core",
       "Performance metrics for classifiers"
      ]
     ],
-    "交叉验证": [
+    "cross-validation": [
      [
       "AI-ML",
       "KA Core",
@@ -2708,21 +2741,21 @@
   },
   "D.3.2": {
    "matched": {
-    "关联": [
+    "Association rules": [
      [
       "DM-Analytics",
       "KA Core",
       "classification, clustering, association, regression"
      ]
     ],
-    "聚类": [
+    "clustering": [
      [
       "DM-Analytics",
       "KA Core",
       "classification, clustering, association, regression"
      ]
     ],
-    "数据选择与发现过程": [
+    "data selection & discovery process": [
      [
       "DM-Analytics",
       "KA Core",
@@ -2732,28 +2765,28 @@
    }
   },
   "D.4.1": {
-   "note": "本体在 CS2023 里是 AI-LRR 的 Non-core。"
+   "note": "Ontologies are Non-core under AI-LRR in CS2023."
   },
   "D.4.2": {
-   "note": "描述逻辑与规则推理在 CS2023 里是 AI-LRR 的 Non-core。"
+   "note": "Description logics and rule-based reasoning are Non-core under AI-LRR in CS2023."
   },
   "A.1.1": {
    "matched": {
-    "启发式搜索": [
+    "Heuristic search": [
      [
       "AI-Search",
       "CS Core",
       "Heuristic graph search for problem solving"
      ]
     ],
-    "局部搜索": [
+    "local search": [
      [
       "AI-Search",
       "CS Core",
       "Hill-climbing"
      ]
     ],
-    "约束传播和求解": [
+    "constraint propagation & solving": [
      [
       "AI-Search",
       "KA Core",
@@ -2764,14 +2797,14 @@
   },
   "A.1.2": {
    "matched": {
-    "Bayes网络": [
+    "Bayesian networks": [
      [
       "AI-KRR",
       "CS Core",
       "Graphical models (e.g., naive Bayes, Bayesian network)"
      ]
     ],
-    "推断": [
+    "inference": [
      [
       "AI-KRR",
       "CS Core",
@@ -2779,39 +2812,39 @@
      ]
     ]
    },
-   "note": "Markov 网络、结构学习在 CS2023 里是 Non-core。"
+   "note": "Markov networks and structure learning are Non-core in CS2023."
   },
   "A.2.1": {
    "matched": {
-    "回归/分类": [
+    "Regression/classification": [
      [
       "AI-ML",
       "CS Core",
       "Classification ii. Regression"
      ]
     ],
-    "聚类": [
+    "clustering": [
      [
       "AI-ML",
       "CS Core",
       "Unsupervised learning i. Clustering"
      ]
     ],
-    "降维": [
+    "dimensionality reduction": [
      [
       "MSF-Statistics",
       "KA Core",
       "Data transformation: dimension reduction"
      ]
     ],
-    "表示": [
+    "representations": [
      [
       "AI-ML",
       "CS Core",
       "Representations a. Hypothesis spaces"
      ]
     ],
-    "特征工程与学习设置": [
+    "feature engineering & learning setups": [
      [
       "AI-ML",
       "CS Core",
@@ -2822,7 +2855,7 @@
   },
   "A.2.2": {
    "matched": {
-    "偏差方差与分布外泛化": [
+    "bias-variance & out-of-distribution generalization": [
      [
       "AI-ML",
       "CS Core",
@@ -2830,25 +2863,25 @@
      ]
     ]
    },
-   "note": "PAC/VC 与泛化界在 CS2023 里是 AI-ML 的 Non-core。"
+   "note": "PAC/VC bounds and generalization theory are Non-core under AI-ML in CS2023."
   },
   "A.2.3": {
    "matched": {
-    "神经网络": [
+    "Neural networks": [
      [
       "AI-ML",
       "CS Core",
       "Basic neural networks"
      ]
     ],
-    "训练": [
+    "training": [
      [
       "AI-ML",
       "CS Core",
       "training process"
      ]
     ],
-    "正则化和深层表示": [
+    "regularization & deep representations": [
      [
       "AI-ML",
       "KA Core",
@@ -2859,28 +2892,28 @@
   },
   "A.2.3.1": {
    "matched": {
-    "MLP": [
+    "MLPs": [
      [
       "AI-ML",
       "KA Core",
       "Deep feed-forward networks (intuition only, no mathematics)"
      ]
     ],
-    "卷积": [
+    "convolutions": [
      [
       "AI-ML",
       "KA Core",
       "Convolutional neural networks (intuition only, no mathematics)"
      ]
     ],
-    "循环": [
+    "recurrence": [
      [
       "AI-ML",
       "KA Core",
       "recurrent NN, transformers"
      ]
     ],
-    "Transformer": [
+    "Transformers": [
      [
       "AI-ML",
       "KA Core",
@@ -2888,14 +2921,14 @@
      ]
     ]
    },
-   "note": "CS2023 的核心只要求直观理解，带数学的深度学习是 Non-core。"
+   "note": "CS2023 core only requires intuitive understanding; mathematical deep learning is Non-core."
   },
   "A.2.3.2": {
-   "note": "ML 硬件与训练系统在 CS2023 里是 AI-ML 的 Non-core。"
+   "note": "ML hardware and training systems are Non-core under AI-ML in CS2023."
   },
   "A.2.4": {
    "matched": {
-    "价值/策略": [
+    "value/policy methods": [
      [
       "AI-ML",
       "KA Core",
@@ -2904,16 +2937,19 @@
     ]
    },
    "meta": [
-    "与控制和运筹交叉"
+    "intersects with control & operations research"
    ],
-   "note": "MDP、时序差分、策略梯度在 CS2023 里是 AI-ML 的 Non-core，核心只有概览。"
+   "note": "MDPs, TD learning, and policy gradients are Non-core under AI-ML in CS2023; core covers only an overview.",
+   "meta_zh": [
+    "与控制和运筹交叉"
+   ]
   },
   "A.2.5": {
-   "note": "CS2023 没有联邦学习的核心主题。"
+   "note": "CS2023 has no core topics on federated learning."
   },
   "A.3.1": {
    "matched": {
-    "语言建模": [
+    "language modeling": [
      [
       "AI-ML",
       "CS Core",
@@ -2921,25 +2957,25 @@
      ]
     ]
    },
-   "note": "自然语言处理整个单元在 CS2023 里是 Non-core。"
+   "note": "The entire NLP unit is Non-core in CS2023."
   },
   "A.3.2": {
    "matched": {
-    "滤波": [
+    "Filtering": [
      [
       "GIT-Image",
       "KA Core",
       "Image enhancement a. Convolution"
      ]
     ],
-    "变换": [
+    "transforms": [
      [
       "GIT-Image",
       "KA Core",
       "Fourier transforms"
      ]
     ],
-    "重建": [
+    "reconstruction": [
      [
       "GIT-Image",
       "KA Core",
@@ -2947,38 +2983,38 @@
      ]
     ]
    },
-   "note": "识别、检测、分割属于计算机视觉单元，在 CS2023 里是 Non-core。"
+   "note": "Recognition, detection, and segmentation belong to the Computer Vision unit, which is Non-core in CS2023."
   },
   "A.3.3": {
-   "note": "语音识别在 CS2023 里是 AI-Vision 的 Non-core。"
+   "note": "Speech recognition is Non-core under AI-Vision in CS2023."
   },
   "A.3.4": {
-   "note": "推荐系统在 CS2023 里是 AI-ML 的 Non-core。"
+   "note": "Recommender systems are Non-core under AI-ML in CS2023."
   },
   "A.3.5": {
    "matched": {
-    "自回归": [
+    "Autoregressive models": [
      [
       "AI-SEP",
       "KA Core",
       "Introduction to how large language models work"
      ]
     ],
-    "对抗与扩散模型": [
+    "adversarial & diffusion models": [
      [
       "AI-SEP",
       "KA Core",
       "Stable Diffusion"
      ]
     ],
-    "多模态生成": [
+    "multimodal generation": [
      [
       "AI-SEP",
       "KA Core",
       "Introduction to how deep image generative models work"
      ]
     ],
-    "对齐与可靠评估": [
+    "alignment & reliable evaluation": [
      [
       "AI-SEP",
       "CS Core",
@@ -2988,25 +3024,25 @@
    }
   },
   "A.4.1": {
-   "note": "CS2023 没有 MLOps。"
+   "note": "CS2023 does not include MLOps."
   },
   "A.4.2": {
    "matched": {
-    "解释": [
+    "interpretability": [
      [
       "AI-SEP",
       "CS Core",
       "Trust/explainability"
      ]
     ],
-    "公平": [
+    "fairness": [
      [
       "AI-SEP",
       "CS Core",
       "Fairness"
      ]
     ],
-    "隐私和社会影响的测量与分析": [
+    "measurement & analysis of privacy and societal impact": [
      [
       "AI-SEP",
       "CS Core",
@@ -3017,14 +3053,14 @@
   },
   "A.4.3": {
    "matched": {
-    "攻击面": [
+    "Attack surfaces": [
      [
       "SEC-Foundations",
       "KA Core",
       "Security risks in building and operating AI/machine learning systems"
      ]
     ],
-    "滥用评估与模型应用防护": [
+    "misuse evaluation & application safeguards": [
      [
       "SEC-SEP",
       "CS Core",
@@ -3033,36 +3069,39 @@
     ]
    },
    "meta": [
+    "intersects with cybersecurity"
+   ],
+   "meta_zh": [
     "与网络空间安全交叉"
    ]
   },
   "A.4.4": {
-   "note": "多智能体与博弈在 CS2023 里是 AI-Agents 的 Non-core。"
+   "note": "Multi-agent systems and games are Non-core under AI-Agents in CS2023."
   },
   "S.1.1": {
    "matched": {
-    "机密性/完整性/可用性": [
+    "Confidentiality/integrity/availability": [
      [
       "SEC-Foundations",
       "CS Core",
       "confidentiality, integrity, availability"
      ]
     ],
-    "认证授权": [
+    "authentication & authorization": [
      [
       "SEC-Foundations",
       "CS Core",
       "Basic concepts of authentication and authorization/access control"
      ]
     ],
-    "最小权限": [
+    "least privilege": [
      [
       "SEC-Foundations",
       "CS Core",
       "least privilege"
      ]
     ],
-    "攻击面与风险管理": [
+    "attack surfaces & risk management": [
      [
       "SEC-Foundations",
       "CS Core",
@@ -3073,28 +3112,28 @@
   },
   "S.1.2": {
    "matched": {
-    "对称/公钥": [
+    "Symmetric/public-key crypto": [
      [
       "SEC-Crypto",
       "CS Core",
       "symmetric key and public key cryptography"
      ]
     ],
-    "哈希": [
+    "hashing": [
      [
       "SEC-Crypto",
       "KA Core",
       "hashing, and digital signatures"
      ]
     ],
-    "签名": [
+    "digital signatures": [
      [
       "SEC-Crypto",
       "KA Core",
       "hashing, and digital signatures"
      ]
     ],
-    "协议与安全定义": [
+    "protocols & security definitions": [
      [
       "SEC-Crypto",
       "KA Core",
@@ -3105,21 +3144,21 @@
   },
   "S.1.3": {
    "matched": {
-    "零知识": [
+    "zero-knowledge proofs": [
      [
       "SEC-Crypto",
       "KA Core",
       "zero-knowledge protocols"
      ]
     ],
-    "安全多方计算": [
+    "secure multi-party computation": [
      [
       "SEC-Crypto",
       "KA Core",
       "secure two- or multi-party computation"
      ]
     ],
-    "同态加密和后量子密码": [
+    "homomorphic encryption & post-quantum crypto": [
      [
       "SEC-Crypto",
       "KA Core",
@@ -3130,42 +3169,42 @@
   },
   "S.2.1": {
    "matched": {
-    "操作系统防护": [
+    "OS defenses": [
      [
       "OS-Protection",
       "CS Core",
       "Overview of operating system security mechanisms"
      ]
     ],
-    "内存安全": [
+    "memory safety": [
      [
       "SEC-Coding",
       "CS Core",
       "Buffer overflows, stack smashing"
      ]
     ],
-    "权限": [
+    "privileges": [
      [
       "OS-Protection",
       "KA Core",
       "Protection, access control, and authentication"
      ]
     ],
-    "隔离": [
+    "isolation": [
      [
       "OS-Virtualization",
       "KA Core",
       "Using virtualization and isolation"
      ]
     ],
-    "可信执行": [
+    "trusted execution": [
      [
       "SEC-Engineering",
       "KA Core",
       "trusted boot, trusted kernel"
      ]
     ],
-    "固件与系统加固": [
+    "firmware & system hardening": [
      [
       "OS-Purpose",
       "CS Core",
@@ -3176,28 +3215,28 @@
   },
   "S.2.2": {
    "matched": {
-    "协议攻击面": [
+    "Protocol attack surfaces": [
      [
       "NC-Security",
       "KA Core",
       "Network specific threats and attack types"
      ]
     ],
-    "防火墙": [
+    "firewalls": [
      [
       "NC-Security",
       "KA Core",
       "intrusion detection, firewall"
      ]
     ],
-    "入侵检测": [
+    "intrusion detection": [
      [
       "NC-Security",
       "KA Core",
       "intrusion detection, firewall"
      ]
     ],
-    "传输保护与网络监测": [
+    "transport protection & network monitoring": [
      [
       "NC-Security",
       "KA Core",
@@ -3208,14 +3247,14 @@
   },
   "S.2.3": {
    "matched": {
-    "移动平台与沙箱": [
+    "Mobile platforms & sandboxes": [
      [
       "SPD-Mobile",
       "KA Core",
       "Mobile platform constraints"
      ]
     ],
-    "移动应用威胁建模与测试": [
+    "mobile app threat modeling & testing": [
      [
       "SEC-Foundations",
       "KA Core",
@@ -3223,11 +3262,11 @@
      ]
     ]
    },
-   "note": "移动平台安全属于核心；这里的设备身份和应用测试按移动上下文学习，不延伸到无线协议安全课程。"
+   "note": "Mobile platform security is core; device identity and app testing are studied in a mobile context without extending to full wireless protocol security courses."
   },
   "S.2.4": {
    "matched": {
-    "身份权限": [
+    "identity & permissions": [
      [
       "SEC-Foundations",
       "KA Core",
@@ -3235,25 +3274,25 @@
      ]
     ]
    },
-   "note": "多租户、控制平面、镜像与编排安全不在 CS2023 里（容器逃逸在 OS 的 Non-core）。"
+   "note": "Multi-tenancy, control planes, images, and orchestration security are not in CS2023 (container escape is Non-core under OS)."
   },
   "S.2.5": {
    "matched": {
-    "安全启动": [
+    "Secure boot": [
      [
       "SEC-Engineering",
       "KA Core",
       "trusted boot"
      ]
     ],
-    "固件": [
+    "firmware": [
      [
       "OS-Purpose",
       "CS Core",
       "Vulnerabilities in system firmware"
      ]
     ],
-    "侧信道与故障攻击": [
+    "side-channel & fault attacks": [
      [
       "SEC-Crypto",
       "KA Core",
@@ -3264,28 +3303,28 @@
   },
   "S.3.1": {
    "matched": {
-    "输入输出边界": [
+    "Input/output boundaries": [
      [
       "SEC-Coding",
       "CS Core",
       "Input validation and data sanitization"
      ]
     ],
-    "认证会话": [
+    "authentication & sessions": [
      [
       "SEC-Foundations",
       "CS Core",
       "Basic concepts of authentication and authorization/access control"
      ]
     ],
-    "访问控制": [
+    "access control": [
      [
       "SEC-Foundations",
       "KA Core",
       "Access control models"
      ]
     ],
-    "服务端/客户端与接口安全": [
+    "server/client & API security": [
      [
       "SEC-Coding",
       "CS Core",
@@ -3296,28 +3335,28 @@
   },
   "S.3.2": {
    "matched": {
-    "安全需求": [
+    "Security requirements": [
      [
       "SEC-Engineering",
       "KA Core",
       "security requirements analysis"
      ]
     ],
-    "代码审查": [
+    "code review": [
      [
       "SE-Validation",
       "KA Core",
       "Code reviews"
      ]
     ],
-    "静态/动态分析": [
+    "static/dynamic analysis": [
      [
       "SEC-Coding",
       "KA Core",
       "Static and dynamic analyses"
      ]
     ],
-    "模糊测试与漏洞修复": [
+    "fuzzing & vulnerability remediation": [
      [
       "SEC-Coding",
       "KA Core",
@@ -3328,35 +3367,35 @@
   },
   "S.3.3": {
    "matched": {
-    "授权": [
+    "authorization": [
      [
       "SEC-Foundations",
       "CS Core",
       "authorization/access control"
      ]
     ],
-    "加密": [
+    "encryption": [
      [
       "DM-Security",
       "KA Core",
       "securing data at rest, in transit"
      ]
     ],
-    "脱敏": [
+    "anonymization": [
      [
       "DM-SEP",
       "CS Core",
       "Data anonymity"
      ]
     ],
-    "差分隐私": [
+    "differential privacy": [
      [
       "AL-SEP",
       "CS Core",
       "Anonymity (e.g., Differential Privacy)"
      ]
     ],
-    "审计与隐私设计": [
+    "auditing & privacy by design": [
      [
       "SEC-SEP",
       "CS Core",
@@ -3367,21 +3406,21 @@
   },
   "S.4.1": {
    "matched": {
-    "授权测试": [
+    "Authorized testing": [
      [
       "SEC-Coding",
       "KA Core",
       "fuzzing and penetration testing"
      ]
     ],
-    "资产/威胁识别": [
+    "asset/threat discovery": [
      [
       "SEC-Governance",
       "KA Core",
       "Protecting critical assets from threats"
      ]
     ],
-    "验证": [
+    "exploitation & verification": [
      [
       "SEC-Coding",
       "KA Core",
@@ -3390,26 +3429,29 @@
     ]
    },
    "meta": [
+    "merged from duplicate course labels"
+   ],
+   "meta_zh": [
     "合并重复课程标签"
    ]
   },
   "S.4.2": {
    "matched": {
-    "证据保全": [
+    "Evidence preservation": [
      [
       "SEC-Forensics",
       "KA Core",
       "chains of custody"
      ]
     ],
-    "磁盘/内存/网络取证": [
+    "disk/memory/network forensics": [
      [
       "SEC-Forensics",
       "KA Core",
       "Forensics in different situations: operating systems, file systems"
      ]
     ],
-    "响应": [
+    "incident response": [
      [
       "SEC-Forensics",
       "KA Core",
@@ -3420,14 +3462,14 @@
   },
   "S.4.3": {
    "matched": {
-    "反汇编": [
+    "disassembly": [
      [
       "SEC-Coding",
       "KA Core",
       "reverse engineering"
      ]
     ],
-    "动态观测与检测特征": [
+    "dynamic observation & detection signatures": [
      [
       "SEC-Coding",
       "KA Core",
@@ -3438,14 +3480,14 @@
   },
   "S.4.4": {
    "matched": {
-    "检测工程": [
+    "detection engineering": [
      [
       "NC-Security",
       "KA Core",
       "intrusion detection"
      ]
     ],
-    "度量与持续改进": [
+    "metrics & continuous improvement": [
      [
       "SEC-Governance",
       "KA Core",
@@ -3453,18 +3495,18 @@
      ]
     ]
    },
-   "note": "日志关联、威胁情报、攻防演练不在 CS2023 里。"
+   "note": "Log correlation, threat intelligence, and red/blue exercises are not in CS2023."
   },
   "S.5.1": {
    "matched": {
-    "认证性质": [
+    "authentication properties": [
      [
       "SEC-Crypto",
       "KA Core",
       "challenge-response authentication"
      ]
     ],
-    "非干扰": [
+    "non-interference": [
      [
       "SEC-Coding",
       "KA Core",
@@ -3475,14 +3517,14 @@
   },
   "S.5.2": {
    "matched": {
-    "漏洞成因": [
+    "Vulnerability root causes": [
      [
       "SEC-Coding",
       "CS Core",
       "Common vulnerabilities and weaknesses"
      ]
     ],
-    "缓解设计": [
+    "mitigation design": [
      [
       "OS-Protection",
       "CS Core",
@@ -3492,39 +3534,39 @@
    }
   },
   "H.1.1": {
-   "note": "CS2023 没有电路与模拟电子（只在物理计算单元的学习成果里让学生接一个简单电路）。",
+   "note": "CS2023 lacks circuits and analog electronics (only asking students to wire a simple circuit in a physical computing outcome).",
    "ce": {
-    "电路定律": [
+    "Circuit laws": [
      [
       "CE-CAE-4",
       "Kirchoff's laws"
      ]
     ],
-    "RC/RL": [
+    "RC/RL circuits": [
      [
       "CE-CAE-4",
       "time constants, transient and steady-state responses"
      ]
     ],
-    "放大器": [
+    "amplifiers": [
      [
       "CE-CAE-1",
       "Describe the use of the transistor as an amplifier and as a switch"
      ]
     ],
-    "运放": [
+    "op-amps": [
      [
       "CE-CAE-9",
       "Interpret the properties of an ideal operational amplifier"
      ]
     ],
-    "滤波": [
+    "filtering": [
      [
       "CE-CAE-9",
       "integrators, and low-pass filters"
      ]
     ],
-    "噪声与ADC/DAC接口": [
+    "noise & ADC/DAC interfaces": [
      [
       "CE-CAE-10",
       "analog-to-digital (A/D) converters"
@@ -3534,41 +3576,41 @@
    "cn": [
     [
      "0807-1.1.2",
-     "电路与电子技术"
+     "Circuits & Electronic Technology"
     ]
    ]
   },
   "H.1.2": {
    "matched": {
-    "布尔代数": [
+    "Boolean algebra": [
      [
       "SF-Foundations",
       "CS Core",
       "Boolean logic simplification"
      ]
     ],
-    "组合/时序逻辑": [
+    "combinational/sequential logic": [
      [
       "SF-Foundations",
       "CS Core",
       "Combinational Logic, Sequential Logic"
      ]
     ],
-    "状态机": [
+    "state machines": [
      [
       "SF-Foundations",
       "CS Core",
       "Finite state machines"
      ]
     ],
-    "时钟": [
+    "clocks": [
      [
       "SF-Foundations",
       "CS Core",
       "Clocks, State, Sequencing"
      ]
     ],
-    "时序与逻辑实现": [
+    "timing & logic implementation": [
      [
       "AR-Logic",
       "KA Core",
@@ -3577,13 +3619,13 @@
     ]
    },
    "ce": {
-    "布尔代数": [
+    "Boolean algebra": [
      [
       "CE-DIG-4",
       "Enumerate Boolean algebra laws and theorems"
      ]
     ],
-    "组合/时序逻辑": [
+    "combinational/sequential logic": [
      [
       "CE-DIG-6",
       "Modular design of combinational circuits"
@@ -3593,19 +3635,19 @@
       "Modular design of sequential circuits"
      ]
     ],
-    "状态机": [
+    "state machines": [
      [
       "CE-DIG-8",
       "Finite State Machines"
      ]
     ],
-    "时钟": [
+    "clocks": [
      [
       "CE-DIG-7",
       "Define a clock signal using period, frequency, and duty-cycle parameters"
      ]
     ],
-    "时序与逻辑实现": [
+    "timing & logic implementation": [
      [
       "CE-DIG-7",
       "setup time, and hold time"
@@ -3615,34 +3657,34 @@
    "cn": [
     [
      "0807-1.1.2",
-     "电路与电子技术"
+     "Circuits & Electronic Technology"
     ]
    ]
   },
   "H.1.3": {
    "matched": {
-    "采样": [
+    "sampling": [
      [
       "GIT-Fundamentals",
       "CS Core",
       "Sampling and quantization"
      ]
     ],
-    "卷积": [
+    "convolution": [
      [
       "GIT-Image",
       "KA Core",
       "Image enhancement a. Convolution"
      ]
     ],
-    "频域": [
+    "frequency domain": [
      [
       "GIT-Image",
       "KA Core",
       "Fourier transforms"
      ]
     ],
-    "数字滤波基本模型": [
+    "basic digital filtering models": [
      [
       "GIT-Image",
       "KA Core",
@@ -3651,37 +3693,37 @@
     ]
    },
    "ce": {
-    "连续与离散信号": [
+    "Continuous & discrete signals": [
      [
       "CE-SGP-1",
       "Contrast analog and digital signals"
      ]
     ],
-    "LTI": [
+    "LTI systems": [
      [
       "CE-SGP-2",
       "Prove whether a system is linear, time-invariant, causal, and/or stable"
      ]
     ],
-    "采样": [
+    "sampling": [
      [
       "CE-SGP-6",
       "State the sampling theorem"
      ]
     ],
-    "卷积": [
+    "convolution": [
      [
       "CE-SGP-3",
       "Derive the linear convolution summation"
      ]
     ],
-    "频域": [
+    "frequency domain": [
      [
       "CE-SGP-5",
       "Interpret the frequency response of an LTI system"
      ]
     ],
-    "数字滤波基本模型": [
+    "basic digital filtering models": [
      [
       "CE-SGP-8",
       "Design finite and infinite impulse response (FIR and IIR) filters"
@@ -3691,7 +3733,7 @@
    "cn": [
     [
      "0807-1.1.2",
-     "信号与系统"
+     "Signals & Systems"
     ]
    ]
   },
@@ -3704,21 +3746,21 @@
       "Register transfer notation"
      ]
     ],
-    "综合": [
+    "synthesis": [
      [
       "AR-Logic",
       "KA Core",
       "High-level synthesis"
      ]
     ],
-    "约束": [
+    "constraints": [
      [
       "AR-Logic",
       "KA Core",
       "Physical constraints"
      ]
     ],
-    "时序收敛与可编程逻辑": [
+    "timing closure & programmable logic": [
      [
       "AR-Logic",
       "KA Core",
@@ -3733,25 +3775,25 @@
       "Design an RTL model of a control+datapath using a HDL"
      ]
     ],
-    "仿真": [
+    "simulation": [
      [
       "CE-DIG-6",
       "generate/verify using appropriate design tools"
      ]
     ],
-    "综合": [
+    "synthesis": [
      [
       "CE-DIG-10",
       "logic synthesis timing constraints"
      ]
     ],
-    "约束": [
+    "constraints": [
      [
       "CE-DIG-10",
       "Use constraints of clock-cycle latency and clock-cycle throughput"
      ]
     ],
-    "时序收敛与可编程逻辑": [
+    "timing closure & programmable logic": [
      [
       "CE-DIG-9",
       "Field Programmable Gate Arrays (FPGAs)"
@@ -3760,14 +3802,14 @@
    }
   },
   "H.2.2": {
-   "note": "硬件验证的专门仿真、UVM 与形式方法超出 CS2023 硬件描述与设计工具的概览，列选修。"
+   "note": "Dedicated hardware verification, UVM, and formal methods go beyond CS2023's HDL/design-tool overview, so it is marked elective."
   },
   "H.2.3": {
-   "note": "CS2023 没有 PCB 设计。"
+   "note": "CS2023 does not include PCB design."
   },
   "H.2.4": {
    "matched": {
-    "时序/功耗/面积": [
+    "timing/power/area": [
      [
       "AR-Logic",
       "KA Core",
@@ -3775,18 +3817,18 @@
      ]
     ]
    },
-   "note": "CMOS 标准单元与芯片物理设计的深入课程超出 CS2023 核心硬件概览。"
+   "note": "In-depth CMOS standard-cell and physical chip design courses go beyond CS2023's core hardware overview."
   },
   "H.2.5": {
-   "note": "CS2023 没有半导体器件。",
+   "note": "CS2023 does not include semiconductor devices.",
    "ce": {
-    "晶体管模型": [
+    "Transistor models": [
      [
       "CE-CAE-6",
       "equivalent circuit models and their limitations"
      ]
     ],
-    "器件物理": [
+    "device physics": [
      [
       "CE-CAE-5",
       "drift and diffusion currents, mobility, and diffusivity"
@@ -3796,35 +3838,35 @@
   },
   "H.3.1": {
    "matched": {
-    "定时器": [
+    "timers": [
      [
       "OS-Scheduling",
       "KA Core",
       "Timers"
      ]
     ],
-    "中断": [
+    "interrupts": [
      [
       "SPD-Embedded",
       "KA Core",
       "Interrupt handlers"
      ]
     ],
-    "外设": [
+    "peripherals": [
      [
       "AR-IO",
       "CS Core",
       "I/O devices"
      ]
     ],
-    "裸机程序": [
+    "bare-metal programming": [
      [
       "SPD-Embedded",
       "KA Core",
       "Embedded programming"
      ]
     ],
-    "调试与资源限制": [
+    "debugging & resource constraints": [
      [
       "SPD-Common",
       "CS Core",
@@ -3839,31 +3881,31 @@
       "general purpose I/O (GPIO)"
      ]
     ],
-    "定时器": [
+    "timers": [
      [
       "CE-ESY-7",
       "typical hardware timers"
      ]
     ],
-    "中断": [
+    "interrupts": [
      [
       "CE-ESY-5",
       "Describe how interrupts are supported on the target embedded system(s)"
      ]
     ],
-    "外设": [
+    "peripherals": [
      [
       "CE-ESY-3",
       "peripheral subsystems"
      ]
     ],
-    "裸机程序": [
+    "bare-metal programming": [
      [
       "CE-ESY-4",
       "loop-forever structure of an embedded program"
      ]
     ],
-    "调试与资源限制": [
+    "debugging & resource constraints": [
      [
       "CE-ESY-2",
       "debug a program"
@@ -3873,28 +3915,28 @@
   },
   "H.3.2": {
    "matched": {
-    "驱动": [
+    "device drivers": [
      [
       "OS-Devices",
       "KA Core",
       "Device driver purpose"
      ]
     ],
-    "实时调度": [
+    "real-time scheduling": [
      [
       "OS-Real-time",
       "KA Core",
       "Process and task scheduling."
      ]
     ],
-    "中断": [
+    "interrupts": [
      [
       "SPD-Embedded",
       "KA Core",
       "Interrupt handlers"
      ]
     ],
-    "资源": [
+    "resources": [
      [
       "SPD-Embedded",
       "KA Core",
@@ -3903,25 +3945,25 @@
     ]
    },
    "ce": {
-    "启动链": [
+    "Boot chain": [
      [
       "CE-ESY-4",
       "after system reset but before user application execution"
      ]
     ],
-    "驱动": [
+    "device drivers": [
      [
       "CE-CAO-8",
       "I/O drivers"
      ]
     ],
-    "实时调度": [
+    "real-time scheduling": [
      [
       "CE-ESY-9",
       "preemptive versus cooperative scheduling"
      ]
     ],
-    "中断": [
+    "interrupts": [
      [
       "CE-CAO-8",
       "vectored and prioritized interrupts"
@@ -3931,21 +3973,21 @@
   },
   "H.3.3": {
    "matched": {
-    "总线": [
+    "buses": [
      [
       "AR-IO",
       "CS Core",
       "Buses fundamentals"
      ]
     ],
-    "采集": [
+    "data acquisition": [
      [
       "GIT-Physical",
       "KA Core",
       "Acquisition of data from sensors"
      ]
     ],
-    "执行器和软硬件接口": [
+    "actuators & hardware-software interfaces": [
      [
       "SPD-Embedded",
       "KA Core",
@@ -3954,25 +3996,25 @@
     ]
    },
    "ce": {
-    "测量": [
+    "Measurement": [
      [
       "CE-ESY-8",
       "numerical conversion from a physical quantity"
      ]
     ],
-    "总线": [
+    "buses": [
      [
       "CE-ESY-6",
       "synchronous serial interface such as SPI or I2C"
      ]
     ],
-    "采集": [
+    "data acquisition": [
      [
       "CE-ESY-8",
       "Data acquisition, control, sensors, actuators"
      ]
     ],
-    "执行器和软硬件接口": [
+    "actuators & hardware-software interfaces": [
      [
       "CE-ESY-8",
       "actuators"
@@ -3982,14 +4024,14 @@
   },
   "H.3.4": {
    "matched": {
-    "时限": [
+    "Deadlines": [
      [
       "OS-Real-time",
       "KA Core",
       "Deadlines and real-time issues."
      ]
     ],
-    "调度可分析性": [
+    "schedulability analysis": [
      [
       "SPD-Embedded",
       "KA Core",
@@ -3998,29 +4040,32 @@
     ]
    },
    "meta": [
+    "safety-critical systems serve as application context only"
+   ],
+   "meta_zh": [
     "安全关键系统只作应用背景"
    ]
   },
   "H.4.1": {
-   "note": "CS2023 没有控制理论与状态估计。"
+   "note": "CS2023 does not include control theory and state estimation."
   },
   "H.4.2": {
    "matched": {
-    "运动学/动力学": [
+    "Kinematics/dynamics": [
      [
       "SPD-Robot",
       "KA Core",
       "Forward kinematics"
      ]
     ],
-    "轨迹规划": [
+    "trajectory planning": [
      [
       "SPD-Robot",
       "KA Core",
       "Navigation and path planning"
      ]
     ],
-    "感知融合与机器人控制": [
+    "sensor fusion & robot control": [
      [
       "SPD-Robot",
       "KA Core",
@@ -4028,18 +4073,18 @@
      ]
     ]
    },
-   "note": "定位建图在 CS2023 里是 AI-Robotics 的 Non-core。"
+   "note": "Localization and mapping (SLAM) is Non-core under AI-Robotics in CS2023."
   },
   "H.4.3": {
    "matched": {
-    "设备": [
+    "Devices": [
      [
       "NC-Mobility",
       "KA Core",
       "Device to device communication (e.g., IoT communication)"
      ]
     ],
-    "连接": [
+    "connectivity": [
      [
       "GIT-Physical",
       "KA Core",
@@ -4047,21 +4092,21 @@
      ]
     ]
    },
-   "note": "物联网平台、设备管理与功耗不在 CS2023 的核心主题里。",
+   "note": "IoT platforms, device management, and power budgets are not in CS2023 core topics.",
    "ce": {
-    "设备": [
+    "Devices": [
      [
       "CE-ESY-11",
       "Describe the role of embedded systems in the"
      ]
     ],
-    "连接": [
+    "connectivity": [
      [
       "CE-ESY-11",
       "short-range wireless connectivity"
      ]
     ],
-    "功耗与端到端集成": [
+    "power & end-to-end integration": [
      [
       "CE-ESY-10",
       "power saving approaches"
@@ -4071,7 +4116,7 @@
   },
   "H.4.4": {
    "matched": {
-    "把计算部署到数据源附近": [
+    "Deploying compute near data sources": [
      [
       "NC-Applications",
       "CS Core",
@@ -4079,46 +4124,46 @@
      ]
     ]
    },
-   "note": "CS2023 只在网络应用范式里提到边缘计算。"
+   "note": "CS2023 only mentions edge computing as a network application paradigm."
   },
   "V.1.1": {
    "matched": {
-    "几何表示": [
+    "Geometric representations": [
      [
       "GIT-Rendering",
       "KA Core",
       "Object representations"
      ]
     ],
-    "变换": [
+    "transformations": [
      [
       "MSF-Linear",
       "KA Core",
       "geometric transformations with matrices"
      ]
     ],
-    "光栅化": [
+    "rasterization": [
      [
       "GIT-Rendering",
       "KA Core",
       "Simple triangle rasterization"
      ]
     ],
-    "光照": [
+    "lighting": [
      [
       "GIT-Rendering",
       "KA Core",
       "Radiometry and light models"
      ]
     ],
-    "渲染": [
+    "rendering": [
      [
       "GIT-Rendering",
       "KA Core",
       "Rendering with a shader-based API"
      ]
     ],
-    "动画与物理仿真": [
+    "animation & physics simulation": [
      [
       "GIT-Animation",
       "KA Core",
@@ -4134,14 +4179,14 @@
   },
   "V.1.2": {
    "matched": {
-    "图像/音频/视频表示": [
+    "Image/audio/video representations": [
      [
       "GIT-Fundamentals",
       "CS Core",
       "Standard image formats"
      ]
     ],
-    "编码压缩": [
+    "coding & compression": [
      [
       "GIT-Image",
       "KA Core",
@@ -4149,18 +4194,18 @@
      ]
     ]
    },
-   "note": "容器、同步与媒体传输不在 CS2023 里；图像格式与数字化的 CS Core 主题由图形学技能讲。"
+   "note": "Containers, sync, and media transport are not in CS2023; CS Core image format and digitization topics are covered by Computer Graphics."
   },
   "V.1.3": {
    "matched": {
-    "光传输": [
+    "Light transport": [
      [
       "GIT-Shading",
       "KA Core",
       "Solutions and approximations to the rendering equation"
      ]
     ],
-    "蒙特卡洛渲染": [
+    "Monte Carlo rendering": [
      [
       "GIT-Shading",
       "KA Core",
@@ -4169,26 +4214,29 @@
     ]
    },
    "meta": [
+    "general physics simulation covered only as a one-lecture extension"
+   ],
+   "meta_zh": [
     "一般物理仿真只作一讲应用延伸"
    ]
   },
   "V.2.1": {
    "matched": {
-    "感知": [
+    "Perception": [
      [
       "HCI-User",
       "KA Core",
       "Cognitive models that inform interaction design (e.g., attention, perception"
      ]
     ],
-    "注意": [
+    "attention": [
      [
       "HCI-User",
       "KA Core",
       "Cognitive models that inform interaction design (e.g., attention, perception"
      ]
     ],
-    "人因与可用性原理": [
+    "ergonomics & usability principles": [
      [
       "HCI-User",
       "KA Core",
@@ -4199,35 +4247,35 @@
   },
   "V.2.2": {
    "matched": {
-    "访谈": [
+    "Interviews": [
      [
       "HCI-User",
       "CS Core",
       "Interviews"
      ]
     ],
-    "原型": [
+    "prototyping": [
      [
       "HCI-Design",
       "CS Core",
       "Prototyping techniques and tools"
      ]
     ],
-    "交互流程": [
+    "interaction flows": [
      [
       "HCI-Design",
       "KA Core",
       "Interaction techniques"
      ]
     ],
-    "可用性实验": [
+    "usability testing": [
      [
       "HCI-User",
       "CS Core",
       "Usability tests"
      ]
     ],
-    "体验评估与迭代": [
+    "UX evaluation & iteration": [
      [
       "HCI-Evaluation",
       "CS Core",
@@ -4238,21 +4286,21 @@
   },
   "V.2.3": {
    "matched": {
-    "多种能力和设备条件": [
+    "Diverse abilities & device contexts": [
      [
       "HCI-Accessibility",
       "KA Core",
       "permanent, temporary, and situational dis"
      ]
     ],
-    "辅助技术": [
+    "assistive technologies": [
      [
       "HCI-Accessibility",
       "CS Core",
       "Features and products that enable accessibility"
      ]
     ],
-    "可感知/可操作与设计评估": [
+    "perceivable/operable design & evaluation": [
      [
       "HCI-Accessibility",
       "CS Core",
@@ -4263,35 +4311,35 @@
   },
   "V.2.4": {
    "matched": {
-    "虚实融合": [
+    "Mixed reality": [
      [
       "GIT-Immersion",
       "KA Core",
       "Immersion levels (i.e., Virtual Reality (VR), Augmented Reality (AR)"
      ]
     ],
-    "追踪": [
+    "tracking": [
      [
       "GIT-Immersion",
       "KA Core",
       "Viewer tracking"
      ]
     ],
-    "空间界面": [
+    "spatial interfaces": [
      [
       "GIT-Immersion",
       "KA Core",
       "3D interaction"
      ]
     ],
-    "协作": [
+    "collaboration": [
      [
       "GIT-Immersion",
       "KA Core",
       "Distributed VR, collaboration over computer network"
      ]
     ],
-    "沉浸与交互研究": [
+    "immersion & interaction research": [
      [
       "GIT-Immersion",
       "KA Core",
@@ -4302,35 +4350,35 @@
   },
   "V.3.1": {
    "matched": {
-    "数据类型": [
+    "Data types": [
      [
       "GIT-Visualization",
       "KA Core",
       "Structuring data"
      ]
     ],
-    "视觉编码": [
+    "visual encodings": [
      [
       "GIT-Visualization",
       "KA Core",
       "Mapping data to visual representations"
      ]
     ],
-    "图表选择": [
+    "chart selection": [
      [
       "GIT-Visualization",
       "KA Core",
       "Statistical visualization (e.g., scatterplots"
      ]
     ],
-    "布局": [
+    "layout": [
      [
       "HCI-Design",
       "KA Core",
       "Visual UI design"
      ]
     ],
-    "交互与读图误差": [
+    "interaction & graphical perception errors": [
      [
       "GIT-Visualization",
       "KA Core",
@@ -4341,21 +4389,21 @@
   },
   "V.3.2": {
    "matched": {
-    "场/体数据": [
+    "Scalar/vector/volume fields": [
      [
       "GIT-Visualization",
       "KA Core",
       "2D/3D scalar fields"
      ]
     ],
-    "时空与图可视化": [
+    "spatiotemporal & graph visualization": [
      [
       "GIT-Visualization",
       "KA Core",
       "Geospatial visualization"
      ]
     ],
-    "多视图": [
+    "multi-view layouts": [
      [
       "GIT-Visualization",
       "KA Core",
@@ -4365,45 +4413,45 @@
    }
   },
   "I.1.1": {
-   "note": "CS2023 没有信息系统（它属于 IS 学科的课程标准）。"
+   "note": "CS2023 does not include information systems (covered by IS curricula)."
   },
   "I.1.2": {
-   "note": "CS2023 没有 IT 战略与治理。"
+   "note": "CS2023 does not include IT strategy and governance."
   },
   "I.1.3": {
-   "note": "CS2023 没有业务流程管理。"
+   "note": "CS2023 does not include business process management."
   },
   "I.1.4": {
    "matched": {
-    "进度": [
+    "scheduling": [
      [
       "SE-Teamwork",
       "CS Core",
       "effort estimation, meeting structure, work schedule"
      ]
     ],
-    "成本": [
+    "cost": [
      [
       "SEP-Professional-Ethics",
       "KA Core",
       "Time-to-market and cost considerations"
      ]
     ],
-    "风险": [
+    "risk": [
      [
       "SE-Requirements",
       "KA Core",
       "Risk identification and management"
      ]
     ],
-    "沟通": [
+    "communication": [
      [
       "SE-Teamwork",
       "CS Core",
       "Effective communication, including oral and written"
      ]
     ],
-    "质量和利益相关者": [
+    "quality & stakeholders": [
      [
       "SE-Teamwork",
       "KA Core",
@@ -4411,39 +4459,39 @@
      ]
     ]
    },
-   "note": "CS2023 在软件工程的团队协作单元里覆盖了进度、估算、风险和利益相关者。"
+   "note": "CS2023 covers scheduling, estimation, risk, and stakeholders inside its software engineering teamwork unit."
   },
   "I.2.1": {
    "matched": {
-    "隐私": [
+    "Privacy": [
      [
       "SEP-Privacy",
       "CS Core",
       "Privacy implications of widespread data collection"
      ]
     ],
-    "知识产权": [
+    "intellectual property": [
      [
       "SEP-IP",
       "CS Core",
       "Intellectual property rights"
      ]
     ],
-    "偏见": [
+    "bias": [
      [
       "AL-SEP",
       "CS Core",
       "Algorithmic fairness"
      ]
     ],
-    "可持续性": [
+    "sustainability": [
      [
       "SEP-Sustainability",
       "CS Core",
       "Guidelines for sustainable design standards."
      ]
     ],
-    "责任与公共利益": [
+    "accountability & public interest": [
      [
       "SEP-Professional-Ethics",
       "CS Core",
@@ -4452,26 +4500,29 @@
     ]
    },
    "meta": [
+    "specific regulations depend on jurisdiction and time"
+   ],
+   "meta_zh": [
     "具体法规依地区和时间核验"
    ]
   },
   "I.2.2": {
    "matched": {
-    "技术表达": [
+    "Technical writing": [
      [
       "SEP-Communication",
       "CS Core",
       "Technical communication materials"
      ]
     ],
-    "读者分析": [
+    "audience analysis": [
      [
       "SEP-Communication",
       "CS Core",
       "Communicating with different stakeholders"
      ]
     ],
-    "团队沟通": [
+    "team communication": [
      [
       "SEP-Communication",
       "CS Core",
@@ -4482,28 +4533,28 @@
   },
   "I.2.3": {
    "matched": {
-    "假设": [
+    "Hypotheses": [
      [
       "HCI-Evaluation",
       "KA Core",
       "Hypothesis design"
      ]
     ],
-    "实验设计": [
+    "experimental design": [
      [
       "HCI-Evaluation",
       "KA Core",
       "Study planning"
      ]
     ],
-    "误差与效度": [
+    "error & validity": [
      [
       "SE-Validation",
       "KA Core",
       "Estimation of uncertainty"
      ]
     ],
-    "数据/代码和学术诚信": [
+    "data/code sharing & academic integrity": [
      [
       "SDF-SEP",
       "CS Core",
@@ -4514,14 +4565,14 @@
   },
   "X.1.1": {
    "matched": {
-    "压缩和硬件协同": [
+    "compression & hardware co-design": [
      [
       "AR-Heterogeneity",
       "KA Core",
       "Machine Learning Accelerator"
      ]
     ],
-    "端边云协同": [
+    "device-edge-cloud collaboration": [
      [
       "NC-Applications",
       "CS Core",
@@ -4532,14 +4583,14 @@
   },
   "X.1.3": {
    "matched": {
-    "规划": [
+    "planning": [
      [
       "SPD-Robot",
       "KA Core",
       "Navigation and path planning"
      ]
     ],
-    "实时与安全评估": [
+    "real-time & safety evaluation": [
      [
       "OS-Real-time",
       "KA Core",
@@ -4548,61 +4599,76 @@
     ]
    },
    "meta": [
-    "同时需要领域工程基础"
+    "also requires domain engineering foundations"
    ],
-   "note": "感知与定位在 CS2023 里是 AI-Vision、AI-Robotics 的 Non-core。"
+   "note": "Perception and localization are Non-core under AI-Vision and AI-Robotics in CS2023.",
+   "meta_zh": [
+    "同时需要领域工程基础"
+   ]
   },
   "X.2.1": {
    "meta": [
-    "外部前置为分子生物学"
+    "external prerequisite is molecular biology"
    ],
-   "note": "CS2023 没有生物信息学。"
+   "note": "CS2023 does not include bioinformatics.",
+   "meta_zh": [
+    "外部前置为分子生物学"
+   ]
   },
   "X.2.2": {
    "meta": [
-    "金融经济知识为树外背景"
+    "finance/economics background is outside the tree"
    ],
-   "note": "CS2023 没有计算金融的核心主题。"
+   "note": "CS2023 has no core topics on computational finance.",
+   "meta_zh": [
+    "金融经济知识为树外背景"
+   ]
   },
   "X.2.3": {
    "meta": [
-    "外部前置为教育/心理/测量"
+    "external prerequisite is education/psychology/psychometrics"
    ],
-   "note": "CS2023 没有教育科技。"
+   "note": "CS2023 does not include educational technology.",
+   "meta_zh": [
+    "外部前置为教育/心理/测量"
+   ]
   },
   "X.2.4": {
    "meta": [
-    "外部前置为医学与临床流程"
+    "external prerequisite is medicine & clinical workflows"
    ],
-   "note": "CS2023 只在 AI 应用里举医疗为例，没有医疗信息学。"
+   "note": "CS2023 only mentions healthcare as an AI application example without a health informatics unit.",
+   "meta_zh": [
+    "外部前置为医学与临床流程"
+   ]
   },
   "X.2.5": {
-   "note": "地理空间数据在 CS2023 里是 DM-Modeling 的 Non-core。"
+   "note": "Geospatial data is Non-core under DM-Modeling in CS2023."
   },
   "X.3.1": {
    "matched": {
-    "量子态": [
+    "Quantum states": [
      [
       "AR-Quantum",
       "KA Core",
       "superposition principle, measurement axiom, unitary evolution"
      ]
     ],
-    "门与测量": [
+    "gates & measurement": [
      [
       "AR-Quantum",
       "KA Core",
       "Single qubit gates"
      ]
     ],
-    "量子算法": [
+    "quantum algorithms": [
      [
       "AR-Quantum",
       "KA Core",
       "Simple quantum algorithms"
      ]
     ],
-    "纠错和量子信息": [
+    "error correction & quantum information": [
      [
       "AR-Quantum",
       "KA Core",
@@ -4611,20 +4677,23 @@
     ]
    },
    "meta": [
-    "量子力学基础见物理领域N.2.1"
+    "see Physics N.2.1 for quantum mechanics foundations"
    ],
-   "note": "CS2023 把量子体系结构列为 AR 的 KA Core。"
+   "note": "CS2023 lists quantum architectures as KA Core under AR.",
+   "meta_zh": [
+    "量子力学基础见物理领域N.2.1"
+   ]
   },
   "X.3.2": {
    "matched": {
-    "密码承诺": [
+    "Cryptographic commitments": [
      [
       "SEC-Crypto",
       "KA Core",
       "commitment"
      ]
     ],
-    "账本": [
+    "ledgers": [
      [
       "SEC-Crypto",
       "KA Core",
@@ -4633,22 +4702,25 @@
     ]
    },
    "meta": [
-    "是分布式/密码/经济机制交叉"
+    "intersects distributed systems/cryptography/economics"
    ],
-   "note": "CS2023 把区块链列为密码学的 KA Core；共识算法本身是 Non-core。"
+   "note": "CS2023 lists blockchain as KA Core under cryptography; consensus algorithms themselves are Non-core.",
+   "meta_zh": [
+    "是分布式/密码/经济机制交叉"
+   ]
   },
   "X.3.3": {
-   "note": "CS2023 没有科学机器学习。"
+   "note": "CS2023 does not include scientific machine learning."
   },
   "N.1.1": {
    "cn": [
     [
      "0806-1.1.1",
-     "牛顿力学"
+     "Newtonian Mechanics"
     ],
     [
      "0806-1.1.1",
-     "热学"
+     "Thermodynamics"
     ]
    ]
   },
@@ -4656,7 +4728,7 @@
    "cn": [
     [
      "0806-1.1.1",
-     "电磁学"
+     "Electromagnetism"
     ]
    ]
   },
@@ -4664,25 +4736,25 @@
    "cn": [
     [
      "0806-1.1.1",
-     "光学"
+     "Optics"
     ]
    ]
   },
   "N.2.1": {
-   "note": "CS2023、CE2016 都没有量子力学；国标通识类只要求“近代物理”的基本内容，一整门量子力学超出它。"
+   "note": "Neither CS2023 nor CE2016 covers quantum mechanics; the Chinese National Standard only requires basic Modern Physics rather than a full quantum mechanics course."
   },
   "N.2.2": {
-   "note": "CE2016 的 CE-CAE-5 只要求掺杂、漂移与扩散这类材料性质（归到 H.2.5）；国标把固体物理、半导体物理列在电子科学与技术、微电子专业“至少 4 个”的专业基础知识里，不是全专业类必修。"
+   "note": "CE2016 CE-CAE-5 only covers material properties like doping, drift, and diffusion (assigned to H.2.5); the National Standard lists solid-state/semiconductor physics among elective tracks rather than core for all students."
   },
   "H.1.4": {
    "ce": {
-    "二极管电路": [
+    "Diode circuits": [
      [
       "CE-CAE-5",
       "Illustrate the operation and properties of diodes"
      ]
     ],
-    "BJT与MOSFET放大电路": [
+    "BJT & MOSFET amplifiers": [
      [
       "CE-CAE-5",
       "Explain the properties of bipolar transistors when used as amplifiers and as switches"
@@ -4696,69 +4768,69 @@
    "cn": [
     [
      "0807-1.1.2",
-     "电路与电子技术"
+     "Circuits & Electronic Technology"
     ]
    ]
   },
   "H.1.5": {
-   "note": "CE2016 只在 CE-ESY-2 要求会选用测量仪器；国标把电子测量技术列为电子信息工程的专业知识，不是学科基础。"
+   "note": "CE2016 CE-ESY-2 only requires selecting measurement instruments; the National Standard lists electronic measurement as a specialization topic rather than a disciplinary core."
   },
   "H.2.6": {
-   "note": "CE2016 只讲到运放和混合信号电路概述（CE-CAE-9、CE-CAE-10）；国标把集成电路列在电子科学与技术、微电子专业“至少 4 个”的专业基础知识里。"
+   "note": "CE2016 covers only op-amps and mixed-signal overviews (CE-CAE-9, CE-CAE-10); the National Standard places IC design in major-specific elective pools."
   },
   "H.2.7": {
-   "note": "CS2023、CE2016 都没有集成电路制造；国标把微电子工艺列在微电子专业“至少 4 个”的专业基础知识里。"
+   "note": "Neither CS2023 nor CE2016 covers IC fabrication; the National Standard places microelectronics fabrication in major-specific elective pools."
   },
   "H.2.8": {
-   "note": "CE2016 只要求会用综合与设计工具（CE-DIG-2、CE-DIG-10），不讲工具内部的算法；国标把电子设计自动化列在微电子专业的专业知识里。"
+   "note": "CE2016 only requires using synthesis and design tools (CE-DIG-2, CE-DIG-10), not internal EDA algorithms; the National Standard lists EDA as a major-specific topic."
   },
   "H.4.5": {
-   "note": "CS2023、CE2016 都没有 PLC；国标电气类示例三有“电器控制与可编程控制器”，但示例不是必修清单。"
+   "note": "Neither CS2023 nor CE2016 covers PLCs; the Chinese National Standard sample curriculum mentions electrical control & PLCs, which is illustrative rather than mandatory."
   },
   "E.1.1": {
    "cn": [
     [
      "0807-1.1.2",
-     "电磁场与波"
+     "Electromagnetic Fields & Waves"
     ]
    ]
   },
   "E.1.2": {
-   "note": "CE2016 只在 CE-CAE-8 提到传输线反射；国标把微波工程列在电子科学与技术“至少 4 个”的专业基础知识里，天线技术列为专业知识。"
+   "note": "CE2016 CE-CAE-8 mentions transmission-line reflections only; the National Standard places microwave engineering in major-specific elective pools and antenna technology as specialized knowledge."
   },
   "E.1.3": {
-   "note": "国标把“通信电路与系统”列在电子信息工程、通信工程、信息工程“至少 4 个”的专业基础知识里；CS2023、CE2016 都没有。"
+   "note": "The Chinese National Standard places communication circuits in major-specific elective pools; neither CS2023 nor CE2016 covers them."
   },
   "E.1.4": {
-   "note": "国标把光电子学列在电子科学与技术、光电信息科学与工程“至少 4 个”的专业基础知识里；CS2023、CE2016 都没有。"
+   "note": "The Chinese National Standard places optoelectronics in major-specific elective pools; neither CS2023 nor CE2016 covers it."
   },
   "E.2.1": {
    "ce": {
-    "离散时间信号与系统": [
+    "Discrete-time signals & systems": [
      [
       "CE-SGP-2",
       "Prove whether a system is linear, time-invariant, causal, and/or stable"
      ]
     ],
-    "z变换": [
+    "z-transform": [
      [
       "CE-SGP-4",
       "State, prove, and apply properties of the z-transform and its inverse"
      ]
     ],
-    "DTFT与DFT": [
+    "DTFT & DFT": [
      [
       "CE-SGP-4",
       "State, prove, and apply properties of discrete Fourier transform (DFT) and its inverse"
      ]
     ],
-    "快速傅里叶变换": [
+    "fast Fourier transform": [
      [
       "CE-SGP-4",
       "FFTs (fast Fourier transforms)"
      ]
     ],
-    "采样与重建": [
+    "sampling & reconstruction": [
      [
       "CE-SGP-6",
       "State the sampling theorem"
@@ -4768,19 +4840,19 @@
       "Design interpolation and reconstruction filters"
      ]
     ],
-    "FIR滤波器设计": [
+    "FIR filter design": [
      [
       "CE-SGP-8",
       "State the condition for linear phase in an FIR filter"
      ]
     ],
-    "IIR滤波器设计": [
+    "IIR filter design": [
      [
       "CE-SGP-8",
       "Explain why one or more IIR filter design methods work"
      ]
     ],
-    "谱分析与窗函数": [
+    "spectral analysis & windowing": [
      [
       "CE-SGP-7",
       "Calculate a spectrogram"
@@ -4789,96 +4861,96 @@
    }
   },
   "E.2.2": {
-   "note": "CE2016 和 CS2023 都没有估计与检测；国标信息工程专业知识列有“统计信号处理”，不是全专业类必修。"
+   "note": "Neither CE2016 nor CS2023 covers estimation and detection; the National Standard lists statistical signal processing as specialized rather than disciplinary core."
   },
   "E.2.3": {
-   "note": "国标把通信原理列在电子信息工程、通信工程、信息工程“至少 4 个”的专业基础知识里，不是全专业类必修；CE2016 的 CE-NWK-9 数据通信没有核心学时。"
+   "note": "The National Standard places communication principles in major-specific elective pools rather than universal core; CE2016 CE-NWK-9 has no core hours."
   },
   "E.2.4": {
-   "note": "国标把移动通信、无线通信列为电子信息工程、通信工程的专业知识；CE2016 的 CE-NWK-5 只讲无线网络协议层，不讲物理层。"
+   "note": "The National Standard lists wireless/mobile communications as specialized major knowledge; CE2016 CE-NWK-5 covers protocol layers only, not the physical layer."
   },
   "E.3.1": {
-   "note": "国标电气类把电力电子技术列为专业基础类课程，原文是“在下列核心知识内容中有所侧重、取舍”，不是每个学生必修；CS2023、CE2016 都没有。"
+   "note": "The National Standard places power electronics in an elective selection of EE foundation courses rather than universal core; absent from CS2023 and CE2016."
   },
   "E.3.2": {
-   "note": "国标电气类把电机学列为专业基础类课程，原文是“有所侧重、取舍”；CS2023、CE2016 都没有。"
+   "note": "The National Standard places electric machinery in an elective selection of EE foundation courses; absent from CS2023 and CE2016."
   },
   "E.3.3": {
-   "note": "国标电气类把电力系统基础列为专业基础类课程，原文是“有所侧重、取舍”；CS2023、CE2016 都没有。"
+   "note": "The National Standard places power system fundamentals in an elective selection of EE foundation courses; absent from CS2023 and CE2016."
   },
   "I.1.5": {
    "ce": {
-    "成本估算": [
+    "cost estimation": [
      [
       "CE-PPP-10",
       "Assess the total job cost of a project"
      ]
     ]
    },
-   "note": "CE2016 的 CE-PPP-10 只要求估算项目成本、运用工程经济原理（“Apply engineering economic principles”），一个知识单元 3 学时，不到本技能的一半。"
+   "note": "CE2016 CE-PPP-10 only requires cost estimation and applying engineering economic principles (3 core hours total, under half of this skill)."
   },
   "E.1.5": {
-   "note": "CE2016 只讲到混合信号电路概述（CE-CAE-10）；国标把射频集成电路列为微电子科学与工程的专业知识。"
+   "note": "CE2016 only includes a mixed-signal overview (CE-CAE-10); the National Standard lists RF IC design as microelectronics major knowledge."
   },
   "E.1.6": {
    "ce": {
-    "传输线反射与端接": [
+    "transmission-line reflections & termination": [
      [
       "CE-CAE-8",
       "transmission line characteristics, reflections, and options for bus termination"
      ]
     ],
-    "高速信号的时序与眼图": [
+    "high-speed timing & eye diagrams": [
      [
       "CE-ESY-12",
       "eye-diagrams"
      ]
     ]
    },
-   "note": "CE2016 的 CE-CAE-8、CE-ESY-12 讲到传输线端接和眼图，8 个知识点里对上 2 个；电磁干扰、屏蔽和 EMC 测试不在核心学时里。"
+   "note": "CE2016 CE-CAE-8 and CE-ESY-12 match 2 of 8 topics (transmission-line termination and eye diagrams); EMI, shielding, and EMC testing have no core hours."
   },
   "E.1.7": {
-   "note": "国标把雷达技术列为电子信息工程、信息工程的专业知识，不是学科基础；CS2023、CE2016 都没有。"
+   "note": "The National Standard lists radar technology as specialized major knowledge; absent from CS2023 and CE2016."
   },
   "E.1.8": {
-   "note": "国标把导航定位列为电子信息工程的专业知识，不是学科基础；CS2023、CE2016 都没有。"
+   "note": "The National Standard lists navigation and positioning as specialized major knowledge; absent from CS2023 and CE2016."
   },
   "E.1.9": {
-   "note": "国标把激光原理列在电子科学与技术、光电信息科学与工程“至少 4 个”的专业基础知识里；CS2023、CE2016 都没有。"
+   "note": "The National Standard places laser principles in major-specific elective pools; absent from CS2023 and CE2016."
   },
   "E.2.5": {
-   "note": "CS2023、CE2016 都没有自适应滤波；属于信号处理方向的研究生入门课。"
+   "note": "Neither CS2023 nor CE2016 covers adaptive filtering; this is an introductory graduate signal-processing course."
   },
   "E.3.4": {
-   "note": "国标电气类把高电压技术列为专业基础类课程，原文是“有所侧重、取舍”；CS2023、CE2016 都没有。"
+   "note": "The National Standard places high-voltage engineering in an elective selection of EE foundation courses; absent from CS2023 and CE2016."
   },
   "E.3.5": {
-   "note": "国标电气类核心课程示例里有“电力系统继电保护”，示例不是必修清单；CS2023、CE2016 都没有。"
+   "note": "Power system relaying appears only as an illustrative course example in the National Standard; absent from CS2023 and CE2016."
   },
   "E.3.6": {
-   "note": "CS2023、CE2016 和国标的必修内容里都没有新能源发电与储能；它是电气工程的专业方向课。"
+   "note": "Renewable generation and energy storage are absent from CS2023, CE2016, and National Standard universal core lists; this is an EE specialization course."
   },
   "H.2.9": {
    "ce": {
-    "处理器与加速器集成": [
+    "processor & accelerator integration": [
      [
       "CE-ESY-3",
       "heterogeneous SOCs (CPUs/accelerators)"
      ]
     ],
-    "片上网络": [
+    "networks-on-chip": [
      [
       "CE-CAO-10",
       "on-chip interconnect networks"
      ]
     ],
-    "存储子系统与DMA": [
+    "memory subsystems & DMA": [
      [
       "CE-CAO-8",
       "direct memory access (DMA)"
      ]
     ],
-    "软硬件协同设计": [
+    "hardware-software co-design": [
      [
       "CE-SPE-10",
       "Concurrent hardware and software design"
@@ -4887,10 +4959,10 @@
    }
   },
   "H.2.10": {
-   "note": "国标把微电子机械系统列为电子科学与技术、微电子科学与工程的专业知识；CS2023、CE2016 都没有。"
+   "note": "The National Standard lists MEMS as specialized major knowledge; absent from CS2023 and CE2016."
   },
   "H.4.6": {
-   "note": "CS2023、CE2016 都没有过程控制；国内自动化专业普遍开设，但本树只采用逐字核对过的国标条文（电子信息类、电气类），自动化类的条文没有核对扫描件。"
+   "note": "Neither CS2023 nor CE2016 covers process control; this tree only uses verbatim-verified National Standard clauses (Electronic Information & Electrical Engineering), and Automation standards were not transcribed."
   }
  }
 }

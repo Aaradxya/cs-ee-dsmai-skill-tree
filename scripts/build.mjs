@@ -105,7 +105,7 @@ const skillIds = new Set(skills.map((n) => n.id));
 // parentheses would cut one knowledge point in two, so descriptions must not contain one.
 for (const n of skills) if (/[（(][^）)]*[、，,；;][^）)]*[）)]/.test(n.desc)) fail(`${n.id}: separator inside parentheses in description: ${n.desc}`);
 // Description items that are notes rather than knowledge points (scope.json "meta"): excluded from learning-path topics.
-const descNotesOf = new Map(Object.entries(readJson(rel("data/curation/scope.json")).skills).map(([id, e]) => [id, e.meta || []]));
+const scopeSkills = readJson(rel("data/curation/scope.json")).skills; const descNotesOf = new Map(Object.entries(scopeSkills).map(([id, e]) => [id, e.meta || []])); const zhDescNotesOf = new Map(Object.entries(scopeSkills).map(([id, e]) => [id, e.meta_zh || e.meta || []]));
 
 const en = new Map();
 for (const line of fs.readFileSync(rel("data/curation/names-en.tsv"), "utf8").split(/\r?\n/)) {
@@ -201,7 +201,7 @@ function prereqEntry(id, q, kind) {
   return { id: q, why: note || reasonOf.get(`${q}>${id}`) || "", kind };
 }
 
-const learningPaths = readLearningPaths(rel("data/curation/learning-paths"), new Map(skills.map(s => [s.id, { ...s, descNotes: descNotesOf.get(s.id) || [] }])));
+const srcNodeMap = new Map(src.nodes.map((n) => [n.id, n])); const learningPaths = readLearningPaths(rel("data/curation/learning-paths"), new Map(skills.map(s => [s.id, { ...s, desc: partition.nodes[s.id]?.desc_zh || srcNodeMap.get(s.id)?.desc || s.desc, descNotes: zhDescNotesOf.get(s.id) || [] }])));
 for (const skill of skills) {
   const record = learningPaths.get(skill.id);
   if (!record) { incomplete(`missing bilingual learning path for ${skill.id}`); continue; }
@@ -385,7 +385,7 @@ const out = skills.map((n) => {
     unlocks: unlocks.get(n.id),
     related: srcEdges
       .filter((e) => e.type === "related" && (e.source === n.id || e.target === n.id))
-      .map((e) => ({ id: e.source === n.id ? e.target : e.source, why: e.reason }))
+      .map((e) => ({ id: e.source === n.id ? e.target : e.source, why: partition.relatedReasons?.[`${e.source}>${e.target}`] || e.reason }))
       .filter((e) => skillIds.has(e.id)),
     step: step.get(n.id),
     reach: downstream(n.id).size,
@@ -549,9 +549,9 @@ const data = {
   },
   progressMerges: partition.merged,
   depths: { "1": { name: "Core Foundations", goal: "Explain core concepts, master representations and basic reasoning, and complete small hand calculations or programs." }, "2": { name: "Engineering Practice", goal: "Implement, use, and test methods to build working, verifiable solutions under clear constraints." }, "3": { name: "Specialized Depth", goal: "Derive and analyze mechanisms, compare approaches and assumptions, and reason about complexity, stability, or quality trade-offs." }, "4": { name: "Advanced Theory & Research", goal: "Read papers, write rigorous proofs, or reproduce experiments; investigate assumptions, boundaries, failure modes, and open problems." } },
-  routes: src.routes.map((r) => ({
-    name: r.name,
-    note: r.note,
+  routes: src.routes.map((r, i) => ({
+    name: partition.routes?.[i]?.name || r.name,
+    note: partition.routes?.[i]?.note || r.note,
     // Routes in the original may name a branch; expand it to the skills inside.
     ids: [...new Set(r.ids.map(mapId).filter(Boolean).flatMap((id) => (skillIds.has(id) ? [id] : out.filter((s) => s.id.startsWith(id + ".")).map((s) => s.id))))],
   })),
