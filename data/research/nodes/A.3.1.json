@@ -2,11 +2,11 @@
  "id": "A.3.1",
  "resource": {
   "tier": "website",
-  "title": "Speech and Language Processing (3rd ed. draft) — Jurafsky & Martin 免费在线教材",
+  "title": "Speech and Language Processing (3rd ed. draft) — Jurafsky & Martin free online textbook",
   "url": "https://web.stanford.edu/~jurafsky/slp3/",
   "lang": "en",
   "free": true,
-  "covers": "作者按章免费放出的 3 版草稿（含幻灯片），可逐章在浏览器里系统学 NLP：第 2 章 Words and Tokens（分词/文本表示）、第 3 章 n-gram 语言模型、第 4 章逻辑回归与文本分类、第 5 章 Embeddings、第 6-7 章神经网络与 Transformer/预训练、第 8 章后训练、第 9 章掩码语言模型、第 11 章信息检索与 RAG、第 13 章机器翻译、第 14 章 RNN/LSTM、第 18 章序列标注（词性、命名实体）、第 19-20 章 CFG 与依存句法分析、第 21 章信息抽取（关系、事件、时间）、第 22 章语义角色、第 24 章共指与实体链接、第 25-26 章篇章与会话。正好覆盖节点的文本表示、语言建模、结构预测、信息抽取、检索与语言评测（各章附带评测指标与基准讨论）。",
+  "covers": "3rd-edition draft chapters (with slides) released free by the authors for browser-based NLP study: Ch. 2 Words and Tokens (tokenization/text representation), Ch. 3 n-gram Language Models, Ch. 4 Logistic Regression and Text Classification, Ch. 5 Embeddings, Ch. 6–7 Neural Networks and Transformers/Pretraining, Ch. 8 Post-training, Ch. 9 Masked Language Models, Ch. 11 Information Retrieval and RAG, Ch. 13 Machine Translation, Ch. 14 RNN/LSTM, Ch. 18 Sequence Labeling (POS, NER), Ch. 19–20 CFG and Dependency Parsing, Ch. 21 Information Extraction (relations, events, time), Ch. 22 Semantic Roles, Ch. 24 Coreference and Entity Linking, Ch. 25–26 Discourse and Dialogue. Directly covers text representation, language modeling, structured prediction, information extraction, retrieval, and language evaluation (chapters include evaluation metrics and benchmark discussions).",
   "verified": true
  },
  "zh_alt": null,

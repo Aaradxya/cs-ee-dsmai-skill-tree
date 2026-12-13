@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章例子与概念、典型方程解法、一阶隐方程与 Riccati 方程；第 2 章解的存在唯一性、线性方程通解结构、边值问题、高阶线性方程；第 3 章常系数线性方程与方程组、算子解法与 Laplace 变换；第 4 章 Picard 存在唯一性定理、Peano 存在定理、解的延展、解对初值／参数的连续性与可微性；第 5 章解的稳定性、一般定性理论、首次积分；第 6 章一阶线性／拟线性偏微分方程。",
-   "access": "第三方转载，授权未核。B 站免费观看，50 讲（约 36 小时），中文授课。上传者 Jonathan__Du 非吉林大学官方账号；课程页列出伍卓群、李勇《常微分方程》等教材，转载授权未核。字幕未核对。",
+   "covers": "Ch. 1 examples and concepts, standard equation-solving methods, first-order implicit equations and Riccati equations; Ch. 2 existence and uniqueness of solutions, structure of general solutions to linear equations, boundary value problems, higher-order linear equations; Ch. 3 constant-coefficient linear equations and systems, operator methods and Laplace transforms; Ch. 4 Picard existence and uniqueness theorem, Peano existence theorem, continuation of solutions, continuous dependence and differentiability with respect to initial values/parameters; Ch. 5 stability of solutions, general qualitative theory, first integrals; Ch. 6 first-order linear/quasilinear partial differential equations.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 50 lectures (approx. 36 hours), taught in Chinese. Uploader Jonathan__Du is not an official Jilin University account; course page lists Zhuoqun Wu & Yong Li's Ordinary Differential Equations and other textbooks; re-upload license unverified. Subtitles not verified.",
    "publisher": "吉林大学（教材：伍卓群、李勇《常微分方程》）；B 站上传者：Jonathan__Du",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1St4y1D72T/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 50 个分 P 标题；存在唯一性、解的延展、稳定性与定性理论都有完整讲次，且课程页列出正式教材。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①吉林大学教务处“李勇”介绍页（jwc.jlu.edu.cn/sxxy/zyrwr/ly.htm）确认“2005 国家级精品课程《常微分方程》(第一负责人)”且“课程《常微分方程》入选国家级网络资源共享课”；②爱课程网共享课页 https://www.icourses.cn/sCourse/course_6531.html 打开后重定向到 shareCourseDetail?courseId=6531，正文 JS 渲染 0 字符，检索摘要显示该课“教师 史少云 / 学校 吉林大学 / 课程学时 96.0”；③中国大学MOOC 上检索到的是浙江大学《常微分方程》（ZJU-1206672801）等别的版本，不是吉大这门课。结论：官方版存在（爱课程共享课 courseId=6531），B 站 50 讲仍为第三方转载（上传者 Jonathan__Du，非吉林大学官方账号），转载保留作逐讲可核的观看入口，官方版单列为 r7-zh1。",
+   "official_search": "Official channels checked: (1) Jilin University Academic Affairs Office profile page for \"Li Yong\" (jwc.jlu.edu.cn/sxxy/zyrwr/ly.htm) confirms \"2005 National Quality Course Ordinary Differential Equations (lead instructor)\" and \"Ordinary Differential Equations selected as a National Network Resource-Sharing Course\"; (2) iCourses sharing course page https://www.icourses.cn/sCourse/course_6531.html redirects to shareCourseDetail?courseId=6531 with JS-rendered body returning 0 characters, while search snippets show \"Instructor: Shi Shaoyun / School: Jilin University / Course hours: 96.0\"; (3) searches on iCourse163 returned other versions such as Zhejiang University's Ordinary Differential Equations (ZJU-1206672801), not JLU's course. Conclusion: an official version exists (iCourses sharing course courseId=6531), while the 50-lecture Bilibili set remains a third-party re-upload (uploader Jonathan__Du, not an official JLU account); the re-upload is retained as a lecture-by-lecture verifiable viewing entry, and the official version is listed separately as r7-zh1.",
    "updated_by": [
     "review/pi-additions/M.2.1.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "一阶方程（分离变数、线性、积分因子、数值方法）、高阶线性方程（特徵方程、待定系数、共振）、线性微分方程组、Laplace 变换、Fourier 级数与变换、分离变数解偏微分方程。",
-   "access": "免费观看与下载 30 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "First-order equations (separation of variables, linear equations, integrating factors, numerical methods), higher-order linear equations (characteristic equations, undetermined coefficients, resonance), systems of linear differential equations, Laplace transforms, Fourier series and transforms, and separation of variables for PDEs.",
+   "access": "Free to watch and download 30 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：丁建均）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/101S127",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "一阶方程（分离变数、线性、积分因子、数值方法）、二阶常系数线性方程（特徵方程、待定系数、共振、频率响应）、Fourier 级数与 Laplace 变换、一阶线性系统与矩阵方法、相图、非线性系统与线性化、极限环与混沌初步。完整影片、讲义与习题。",
-   "access": "OCW 免费，无须注册；Lecture Videos、Lecture Notes、Problem Sets、Exams。影片字幕未逐一核对。",
+   "covers": "First-order equations (separation of variables, linear equations, integrating factors, numerical methods), second-order constant-coefficient linear equations (characteristic equations, undetermined coefficients, resonance, frequency response), Fourier series and Laplace transforms, first-order linear systems and matrix methods, phase portraits, nonlinear systems and linearization, limit cycles and an introduction to chaos. Full videos, lecture notes, and exercises.",
+   "access": "Free on OCW, no registration required; Lecture Videos, Lecture Notes, Problem Sets, Exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Jiří Lebl, Notes on Diffy Qs: Differential Equations for Engineers（免费 OER）",
+   "title": "Jiří Lebl, Notes on Diffy Qs: Differential Equations for Engineers (free OER)",
    "url": "https://www.jirka.org/diffyqs/",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "§1.2.2 Existence and uniqueness（一阶方程）；§1.7 Numerical methods: Euler's method；§8.1 Linearization, critical points, and equilibria；§8.2 Stability and classification of isolated critical points；另含高阶线性方程、线性系统、Laplace 变换、Fourier 级数与 PDE。",
-   "access": "作者网站免费 PDF／网页版，CC BY-NC-SA；英文正文，另有作者 YouTube 课程。",
+   "covers": "§1.2.2 Existence and uniqueness (first-order equations); §1.7 Numerical methods: Euler's method; §8.1 Linearization, critical points, and equilibria; §8.2 Stability and classification of isolated critical points; also includes higher-order linear equations, linear systems, Laplace transforms, Fourier series, and PDEs.",
+   "access": "Free PDF/web edition on the author's website, CC BY-NC-SA; English body text, plus author's YouTube course.",
    "publisher": "Jiří Lebl（Oklahoma State University）",
    "evidence": {
     "url": "https://www.jirka.org/diffyqs/html/diffyqs.html",
@@ -83,8 +83,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "官方共享课资源库（理论课、专业基础课、96 学时）。本次打开只拿到重定向后的 shareCourseDetail?courseId=6531，页内资源清单由 JS 渲染未取到；逐讲章节仍以 zh1（B 站 50 讲镜像，第 1–6 章含解的存在唯一性、线性方程组、稳定性与首次积分、一阶偏微分方程）为准。",
-   "access": "爱课程网免费注册后观看（共享课一般需登录，未逐一点开视频验证）；页面为 JS 渲染，正文抓不到；中文授课；字幕未核对。",
+   "covers": "Official shared-course resource repository (theory course, major core course, 96 class hours). Opening it this time only reached the redirected shareCourseDetail?courseId=6531 page whose resource list is JS-rendered and was not retrieved; the lecture-by-lecture syllabus still relies on zh1 (Bilibili 50-lecture mirror, Chs. 1–6 covering existence and uniqueness of solutions, linear systems of equations, stability and first integrals, first-order PDEs).",
+   "access": "Free to watch on iCourse after registration (open shared courses generally require login; not verified by opening videos one by one); page is JS-rendered so body text cannot be scraped; taught in Chinese; subtitles not verified.",
    "publisher": "吉林大学（课程负责人：史少云；国家级精品课程负责人：李勇），爱课程网/国家精品资源共享课平台",
    "reupload": false,
    "official_search": "",
@@ -98,7 +98,7 @@
  ],
  "topics": [
   {
-   "topic": "一阶与高阶方程",
+   "topic": "First-order & higher-order equations",
    "stage": "core",
    "zh": [
     {
@@ -124,10 +124,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文吉林大学课程从一阶典型方程到高阶线性方程完整讲；台大工程数学偏解法与应用；英文 18.03 Unit 1–2 与 Lebl 第 1–2 章对应。"
+   "note": "Chinese Jilin University's course teaches systematically from typical first-order equations to higher-order linear equations; NTU Engineering Math leans toward solution techniques and applications; English 18.03 Unit 1–2 and Lebl Ch. 1–2 correspond."
   },
   {
-   "topic": "线性方程组",
+   "topic": "linear systems of ODEs",
    "stage": "core",
    "zh": [
     {
@@ -144,19 +144,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Unit 4: First-order systems（矩阵方法、相图）",
+     "section": "Unit 4: First-order systems (matrix methods, phase portraits)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "§3 Systems of ODEs；§8 Nonlinear systems（线性系统与相平面）",
+     "section": "§3 Systems of ODEs; §8 Nonlinear systems (linear systems and phase planes)",
      "extent": "covered"
     }
    ],
-   "note": "「线性方程组」按一阶线性系统与矩阵解法理解；中文吉林大学第 3 章、台大第 4-9/8 章，英文 18.03 Unit 4、Lebl 第 3 章。"
+   "note": "\"Linear systems of equations\" are understood as first-order linear systems and matrix solution methods; Chinese Jilin University Ch. 3 and NTU Ch. 4-9/8 correspond to English 18.03 Unit 4 and Lebl Ch. 3."
   },
   {
-   "topic": "存在唯一性",
+   "topic": "existence & uniqueness",
    "stage": "core",
    "zh": [
     {
@@ -173,14 +173,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit 1 一阶方程（存在唯一性的应用背景）",
+     "section": "Unit 1 First-order equations (application context for existence and uniqueness)",
      "extent": "partial"
     }
    ],
-   "note": "中文吉林大学第 2、4 章完整讲 Picard／Peano 定理与解的延展；英文 18.03 不以此定理为主，故由 Lebl §1.2.2 补；不把 18.03 的计算课默认成已证存在唯一性。"
+   "note": "Chinese Jilin University Ch. 2 and 4 thoroughly cover Picard/Peano theorems and continuation of solutions; English 18.03 does not focus on these theorems, so Lebl §1.2.2 fills the gap rather than assuming 18.03's computational track proves existence and uniqueness."
   },
   {
-   "topic": "稳定性与数值求解",
+   "topic": "stability & numerical solvers",
    "stage": "core",
    "zh": [
     {
@@ -202,11 +202,11 @@
     },
     {
      "source": "en1",
-     "section": "Unit 5: Nonlinear systems（稳定性、极限环）；Unit 1 数值方法",
+     "section": "Unit 5: Nonlinear systems (stability, limit cycles); Unit 1 numerical methods",
      "extent": "covered"
     }
    ],
-   "note": "稳定性与数值求解合并映射：中文吉林大学第 5 章讲稳定性，台大 2-1/2-6 讲数值方法；英文 Lebl §8.2 稳定性、§1.7 Euler 法，18.03 Unit 5 与数值方法单元对应。"
+   "note": "Stability and numerical methods are mapped together: Chinese Jilin University Ch. 5 covers stability and NTU 2-1/2-6 cover numerical methods; English Lebl §8.2 stability and §1.7 Euler's method correspond to 18.03 Unit 5 and its numerical-methods unit."
   }
  ],
  "routes": {
@@ -299,7 +299,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "常微分方程",
- "description": "一阶与高阶方程、线性方程组、存在唯一性、稳定性与数值求解。",
+ "description": "First-order & higher-order equations; linear systems of ODEs; existence & uniqueness; stability & numerical solvers",
  "applied_additions": [
   "review/pi-additions/M.2.1.json"
  ]

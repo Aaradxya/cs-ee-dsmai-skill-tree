@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2005/",
   "lang": "en",
   "free": true,
-  "access": "免费，无需注册（MIT OpenCourseWare）；页面标注讲座每周 2 次、每次 1 小时",
-  "covers": "覆盖器件→放大电路主干：半导体物理、pn 二极管、MOS 电容、BJT、MOSFET 的大信号与小信号（增量）模型，以及用这些模型做线性放大电路分析、含 SPICE 设计项目。不覆盖简介里的功率放大器、振荡器、稳压电源，负反馈与差分放大器只在电路分析层面涉及，不作为课程主题。",
+  "access": "Free, no registration required (MIT OpenCourseWare); page notes lectures meet twice weekly for 1 hour each.",
+  "covers": "Covers the devices -> amplifier circuits backbone: semiconductor physics, pn diodes, MOS capacitors, large-signal and small-signal (incremental) models of BJTs and MOSFETs, using these models for linear amplifier circuit analysis, and a SPICE design project. Does not cover power amplifiers, oscillators, or voltage regulators from the overview; negative feedback and differential amplifiers are touched upon only at the circuit-analysis level rather than as standalone course topics.",
   "publisher": "",
   "subtitles": "",
   "verified": true

@@ -2,11 +2,11 @@
  "id": "H.4.2",
  "resource": {
   "tier": "website",
-  "title": "Stanford Engineering Everywhere CS223A - Introduction to Robotics（课程视频 + 讲义 handouts + 作业，免费）",
+  "title": "Stanford Engineering Everywhere CS223A - Introduction to Robotics (lecture videos + handouts + assignments, free)",
   "url": "https://see.stanford.edu/Course/CS223A",
   "lang": "en",
   "free": true,
-  "covers": "SEE 公开的 Stanford CS223A（Khatib）完整 16 讲视频、讲义（Kinematics 1-2、Jacobian、Robots and Vision、Trajectory Planning、Dynamics、Control）与 6 次作业；官方主题写作 robotics foundations in kinematics, dynamics, control, motion planning, trajectory generation, programming and design，正好覆盖节点的运动学/雅可比、动力学、轨迹规划与机器人控制。",
+  "covers": "Full 16-lecture video series, lecture notes (Kinematics 1–2, Jacobian, Robots and Vision, Trajectory Planning, Dynamics, Control), and 6 assignments for Stanford CS223A (Khatib) published on SEE; official topics read 'robotics foundations in kinematics, dynamics, control, motion planning, trajectory generation, programming and design', directly covering kinematics/Jacobian, dynamics, trajectory planning, and robot control.",
   "verified": true
  },
  "zh_alt": null,

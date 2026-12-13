@@ -2,11 +2,11 @@
  "id": "P.1.2",
  "resource": {
   "tier": "website",
-  "title": "Cornell CS 2110: Object-Oriented Programming and Data Structures（公开课程网站，含 slides、代码与作业说明）",
+  "title": "Cornell CS 2110: Object-Oriented Programming and Data Structures (public course website, with slides, code, and assignment specs)",
   "url": "https://www.cs.cornell.edu/courses/cs2110/2023fa/",
   "lang": "en",
   "free": true,
-  "covers": "课程前半段正是本节点内容：Lecture 1 structured programming、Lecture 2 Objects、Lecture 3 Abstraction & encapsulation、Lecture 4 Specifications & testing、Lecture 5 Interfaces & subtyping、Lecture 6 Inheritance, dynamic dispatch, equality，以及 Lecture 8 Bags, Generics、Lecture 10 Ordered collections，配套 Discussion 5 Java collections 与 Discussion 6 Iterators。slides 与 demo code 公开可下载，作业有公开说明。",
+  "covers": "The first half of the course covers the exact contents of this node: Lecture 1 structured programming, Lecture 2 Objects, Lecture 3 Abstraction & encapsulation, Lecture 4 Specifications & testing, Lecture 5 Interfaces & subtyping, Lecture 6 Inheritance, dynamic dispatch, equality, as well as Lecture 8 Bags, Generics and Lecture 10 Ordered collections, paired with Discussion 5 Java collections and Discussion 6 Iterators. Slides and demo code are publicly downloadable, and assignment instructions are public.",
   "verified": true
  },
  "zh_alt": null,

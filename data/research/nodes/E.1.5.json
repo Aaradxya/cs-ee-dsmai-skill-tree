@@ -2,12 +2,12 @@
  "id": "E.1.5",
  "resource": {
   "tier": "video",
-  "title": "RF Integrated Circuits（NPTEL 视频课程，IIT Delhi，Dr. Shouribrata Chatterjee）",
+  "title": "RF Integrated Circuits (NPTEL video course, IIT Delhi, Dr. Shouribrata Chatterjee)",
   "url": "https://nptel.ac.in/courses/117102012",
   "lang": "en",
   "free": true,
-  "access": "NPTEL/SWAYAM 免费在线学习（视频在 NPTEL 站与 NPTEL 官方 YouTube 频道，大纲 PDF 免费下载；要证书/学分才需注册并考试）",
-  "covers": "15 个 Module、40 讲逐条对应简介：Module 1 射频系统基本架构与收发机（Lec 1–3）、Module 2 无源 RLC/匹配（pi match、T match）、Module 3 片上无源器件（互连与集肤效应、电阻/电容/电感）、Module 5 分布系统（传输线、反射系数、损耗线、Smith 圆图）、Module 6 高频放大器设计、Module 7 噪声（热噪声/闪烁噪声、噪声系数）、Module 8 LNA（MOS 噪声参数、功率匹配 vs 噪声匹配）、Module 9 混频器、Module 10 射频功率放大器（Class A–F）、Module 11 VCO（谐振器、负阻振荡器）、Module 12 PLL（线性化模型、鉴相器/电荷泵、环路滤波器）、Module 13 频率综合（整数 N/小数 N）、Module 14 相位噪声、Module 15 GSM/CDMA/UMTS 无线架构。不覆盖：非线性与线性度指标（P1dB/IIP3/交调）没有单列模块，只在 LNA Module 8 的 'Large signal performance' 一讲内涉及",
+  "access": "Free online learning via NPTEL/SWAYAM (videos on the NPTEL site and official NPTEL YouTube channel, syllabus PDF free to download; registration and exam required only for certificates/credit).",
+  "covers": "15 Modules and 40 lectures mapped item by item to descriptions: Module 1 Basic RF System Architectures & Transceivers (Lec 1–3), Module 2 Passive RLC/Matching (pi match, T match), Module 3 On-Chip Passives (interconnects and skin effect, R/L/C), Module 5 Distributed Systems (transmission lines, reflection coefficient, lossy lines, Smith chart), Module 6 High-Frequency Amplifier Design, Module 7 Noise (thermal/flicker noise, noise figure), Module 8 LNA (MOS noise parameters, power match vs. noise match), Module 9 Mixers, Module 10 RF Power Amplifiers (Class A–F), Module 11 VCO (resonators, negative-resistance oscillators), Module 12 PLL (linearized model, phase detector/charge pump, loop filter), Module 13 Frequency Synthesis (integer-N/fractional-N), Module 14 Phase Noise, Module 15 GSM/CDMA/UMTS Wireless Architectures. Not covered: nonlinearity and linearity metrics (P1dB/IIP3/intermodulation) have no dedicated module and appear only within one lecture 'Large signal performance' of LNA Module 8.",
   "publisher": "NPTEL（IISc/IIT 联合、印度教育部资助的国家级课程平台）；课程页标注 'RF Integrated Circuits, IIT Delhi, Dr. Shouribrata Chatterjee'，大纲 PDF 页脚 'A joint venture by IISc and IITs, funded by MHRD, Govt of India'",
   "subtitles": "未核对",
   "verified": true

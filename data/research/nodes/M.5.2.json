@@ -6,7 +6,7 @@
   "url": "https://forallx.openlogicproject.org/",
   "lang": "en",
   "free": true,
-  "covers": "论元（argument）的后果与有效性、真值函项命题逻辑 TFL 的语法与真值表语义、一阶（谓词）逻辑 FOL（含等词）的语法与一阶解释（模型）、把英文翻译成 TFL/FOL、TFL 与 FOL 的 Fitch 式自然演绎证明系统，另附 soundness、函数完全性、模态逻辑等进阶章节；有在线 HTML 版（可加交互/答案）与免费 PDF。对应节点里的命题与谓词逻辑、推理与证明、形式系统与语义（模型）基础。",
+  "covers": "Consequence and validity of arguments, syntax and truth-table semantics of truth-functional propositional logic (TFL), syntax and first-order interpretations (models) of first-order (predicate) logic (FOL, with identity), translating English into TFL/FOL, Fitch-style natural deduction proof systems for TFL and FOL, plus advanced chapters on soundness, functional completeness, modal logic, etc.; available in an online HTML edition (with interactive exercises/solutions) and free PDF. Directly matches the node's foundations of propositional and predicate logic, reasoning and proofs, and formal systems and semantics (models).",
   "verified": true
  },
  "zh_alt": null,

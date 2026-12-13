@@ -2,11 +2,11 @@
  "id": "S.4.3",
  "resource": {
   "tier": "material",
-  "title": "Malware Analysis — CSCI 4976（Rensselaer Polytechnic Institute，RPISEC 授课；12 讲讲义 + 实验全部公开）",
+  "title": "Malware Analysis — CSCI 4976 (Rensselaer Polytechnic Institute, taught by RPISEC; 12 lectures of notes + labs all public)",
   "url": "https://github.com/RPISEC/Malware",
   "lang": "en",
   "free": true,
-  "covers": "讲次直接对应节点内容：01 Introduction（Basic Static Analysis、Basic Dynamic Analysis）、02 Advanced Static Analysis（x86、IDA、code constructs）、03 Analyzing Windows Programs（WinAPI、handles、Windows internals、networking、COM）、04 Advanced Dynamic Analysis（调试概念与工具）、05 Malware Behavior（恶意行为与技术）、06 Data Encoding & Countermeasures、07 Covert Launching、08 Anti-Analysis（anti-disassembly / anti-VM / anti-debugging / anti-AV）、09 Packing and Unpacking、10 Intro to Windows Kernel、11 Rootkit Techniques（hooking、DKOM）、12 Rootkit Anti-Forensics & Covert Channels；配套 lab 用真实样本做基本分析，样本加密压缩（口令 infected）。",
+  "covers": "Lectures map directly to node contents: 01 Introduction (Basic Static Analysis, Basic Dynamic Analysis), 02 Advanced Static Analysis (x86, IDA, code constructs), 03 Analyzing Windows Programs (WinAPI, handles, Windows internals, networking, COM), 04 Advanced Dynamic Analysis (debugging concepts and tools), 05 Malware Behavior, 06 Data Encoding & Countermeasures, 07 Covert Launching, 08 Anti-Analysis (anti-disassembly / anti-VM / anti-debugging / anti-AV), 09 Packing and Unpacking, 10 Intro to Windows Kernel, 11 Rootkit Techniques (hooking, DKOM), 12 Rootkit Anti-Forensics & Covert Channels; accompanying labs perform basic analysis on real samples, distributed in encrypted archives (password: infected).",
   "verified": true
  },
  "zh_alt": null,

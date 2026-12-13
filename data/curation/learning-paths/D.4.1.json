@@ -1,7 +1,7 @@
 {
  "id": "D.4.1",
  "name": "知识表示、知识图谱与本体",
- "description": "实体关系、本体、规则、语义约束、知识融合与图谱查询。",
+ "description": "Entities & relations; ontologies; rules; semantic constraints; knowledge fusion & graph querying",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "官方课程页（国家高等教育智慧教育平台）列出的九章：知识图谱概论、知识表示（符号与向量）、存储与查询、抽取与构建、推理（基于 Ontology / 基于规则 / 嵌入学习 / 规则学习 / Ontology Embedding）、融合（本体匹配、实体对齐）、问答、图算法与图数据分析、技术发展（多模态、KG 与图神经网络融合、KG 与大语言模型等）。",
-   "access": "中国大学MOOC 免费注册学习，视频按开放学期；课程页只给概述、目标与预备知识，未登录核对逐讲视频；认证证书另计。",
+   "covers": "Nine chapters listed on the official course page (National Smart Education Platform for Higher Education): Introduction to Knowledge Graphs, Knowledge Representation (symbolic and vector), Storage and Querying, Extraction and Construction, Reasoning (Ontology-based / Rule-based / Embedding Learning / Rule Learning / Ontology Embedding), Fusion (ontology matching, entity alignment), Question Answering, Graph Algorithms and Graph Data Analytics, and Technical Advances (multimodality, integrating KGs with GNNs, KGs with LLMs, etc.).",
+   "access": "Free to study on Chinese University MOOC upon registration, videos follow open terms; course page only provides overview, objectives, and prerequisites, per-lecture videos unverified without login; verified certificate priced separately.",
    "publisher": "浙江大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/66e371aa711dc30c34d6e54c",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第一章 知识图谱概论（1.1 语言与知识 …）；第二章 知识图谱表示（2.1 什么是知识表示、2.2 人工智能历史长河中的知识表示、2.3 知识图谱的符号表示方法、2.4 向量表示方法）；第三章 存储与查询（基于关系型数据库的存储…）；第四章 抽取与构建；第五章 推理（5.1 什么是推理、5.2 推理简介、5.3.1 基于 Ontology 的推理、5.3.2 基于规则的推理、5.4.1 基于嵌入学习的推理、5.4.2 基于规则学习的推理、5.4.3 Ontology Embedding）；第六章 融合（6.2 概念层融合——本体匹配、6.3 实例层融合——实体对齐）；第七章 问答；第八章 图算法与图数据分析；第九章 技术发展（9.1 多模态知识图谱…）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲（开课平台为中国大学MOOC）；中文讲授；页面未给字幕说明（未核对）。",
+   "covers": "Chapter 1 Introduction to Knowledge Graphs (1.1 Language and Knowledge ...); Chapter 2 Knowledge Graph Representation (2.1 What is Knowledge Representation, 2.2 Knowledge Representation in the History of AI, 2.3 Symbolic Representation Methods for Knowledge Graphs, 2.4 Vector Representation Methods); Chapter 3 Storage and Querying (Relational Database-Based Storage ...); Chapter 4 Extraction and Construction; Chapter 5 Reasoning (5.1 What is Reasoning, 5.2 Introduction to Reasoning, 5.3.1 Ontology-Based Reasoning, 5.3.2 Rule-Based Reasoning, 5.4.1 Embedding-Based Reasoning, 5.4.2 Rule-Learning-Based Reasoning, 5.4.3 Ontology Embedding); Chapter 6 Fusion (6.2 Schema-Level Fusion - Ontology Matching, 6.3 Instance-Level Fusion - Entity Alignment); Chapter 7 Question Answering; Chapter 8 Graph Algorithms and Graph Data Analysis; Chapter 9 Technology Trends (9.1 Multimodal Knowledge Graphs ...).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education (hosted on Chinese University MOOC); taught in Chinese; page provides no subtitle note (not verified).",
    "publisher": "浙江大学（陈华钧团队）／国家高等教育智慧教育平台",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第1章 知识图谱概述（知识建模/获取/融合/推理/管理/应用）；第2章 知识表示：2.2 经典知识表示理论（语义网络、框架、一阶谓词逻辑、描述逻辑 2.2.4），2.3 语义网技术体系（2.3.1 语义网整体架构、2.3.2 RDF 及其语义扩展 RDFS、2.3.3 本体（Ontology）与本体描述语言（OWL）、2.3.4 规则及其交换格式、2.3.5 查询语言），2.4 知识图谱及其知识体系；第3 章起讲实体识别等获取技术；第7–8 章讲知识融合与推理（8.2 归纳推理：规则获取、8.3 演绎推理：规则应用、8.4 混合式推理）。",
-   "access": "付费教材，定价 48.00 元（ISBN 978-7-04-057725-9，2022 年 3 月，292 页，330 千字；2025 年 8 月最新印次），高教社产品页可查目录与购买；配套 Abook 网站项目资源；本轮未购买、未读正文。",
+   "covers": "Ch. 1 Overview of Knowledge Graphs (knowledge modeling/acquisition/fusion/reasoning/management/applications); Ch. 2 Knowledge Representation: 2.2 classical knowledge representation theories (semantic networks, frames, first-order predicate logic, description logic 2.2.4), 2.3 Semantic Web technology stack (2.3.1 overall Semantic Web architecture, 2.3.2 RDF and its semantic extension RDFS, 2.3.3 Ontology and Web Ontology Language OWL, 2.3.4 rules and rule interchange formats, 2.3.5 query languages), 2.4 knowledge graphs and their knowledge systems; Ch. 3 onward covers acquisition techniques such as entity recognition; Chs. 7–8 cover knowledge fusion and reasoning (8.2 inductive reasoning: rule acquisition, 8.3 deductive reasoning: rule application, 8.4 hybrid reasoning).",
+   "access": "Paid textbook, list price RMB 48.00 (ISBN 978-7-04-057725-9, March 2022, 292 pages, 330k characters; latest printing August 2025); Higher Education Press product page offers TOC lookup and purchase; companion resources on Abook site; unpurchased and body text unread in this round.",
    "publisher": "高等教育出版社（赵军主编）",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际PDF包含ALC语义和推理、Tableau步骤，以及OWL包含/等价/不相交、属性定义域值域等约束例子。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Actual PDF includes ALC semantics and reasoning, Tableau steps, and OWL constraint examples such as subsumption/equivalence/disjointness and property domain/range.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "戴洪良，南京航空航天大学；作者公开课程主页",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "实体关系",
+   "topic": "Entities & relations",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
    "note": ""
   },
   {
-   "topic": "本体",
+   "topic": "ontologies",
    "stage": "core",
    "zh": [
     {
@@ -139,7 +139,7 @@
    "note": ""
   },
   {
-   "topic": "规则",
+   "topic": "rules",
    "stage": "core",
    "zh": [
     {
@@ -158,7 +158,7 @@
    "note": ""
   },
   {
-   "topic": "语义约束",
+   "topic": "semantic constraints",
    "stage": "core",
    "zh": [
     {
@@ -184,10 +184,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程讲本体与推理，但没有把 validating schema/OWL 约束单独成节。；中文教材第2章把语义网技术体系拆成 RDFS、本体与 OWL、规则交换格式、查询语言四节，OWL 公理（基数、值域、不相交、属性特征）就是知识图谱的语义约束的正式表达方式，规则节给出另一类约束/派生规则；与 r7-zh1 第5.3.1「基于 Ontology 的推理」合起来，构成本体层约束及其推理的中文教学。注意：这本教材没有讲 SHACL 这类「形状约束」语言，若需要 SHACL 具体语法仍要读英文规范。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "The Chinese course had ontologies and reasoning, without giving validating schema / OWL constraints a standalone section; Ch. 2 of the Chinese textbook breaks the Semantic Web technology stack into four sections: RDFS, ontologies & OWL, rule interchange formats, and query languages—OWL axioms (cardinality, range, disjointness, property characteristics) are the formal way to express semantic constraints on knowledge graphs, and the rules section gives another class of constraints/derivation rules; combined with r7-zh1 5.3.1 \"Ontology-Based Reasoning\", this forms Chinese instruction on ontology-level constraints and their reasoning. Note: this textbook does not cover \"shape constraint\" languages like SHACL, so readers needing specific SHACL syntax still need the English spec; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "知识融合与图谱查询",
+   "topic": "knowledge fusion & graph querying",
    "stage": "core",
    "zh": [
     {
@@ -203,7 +203,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：融合由知识获取/融合讲次覆盖，查询由图谱查询模式与问答覆盖。"
+   "note": "Combined item: fusion is covered by knowledge-acquisition/fusion lectures, and querying by graph-query patterns and QA."
   }
  ],
  "routes": {

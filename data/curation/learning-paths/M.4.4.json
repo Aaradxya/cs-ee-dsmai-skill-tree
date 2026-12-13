@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "二维／三维计算几何基础、凸包（Andrew 算法）、三角剖分（Delaunay 三角剖分与 Voronoi 图及对偶关系）、半平面交、旋转卡壳、平面最近点对、最小圆覆盖、反演变换；扫描线页只讲矩形面积与二维数点，不是线段求交；范围搜索／点定位／排列没有对应条目。",
-   "access": "免费在线阅读（CC BY-SA 4.0）；中文；无影片；偏竞赛与工程算法，定理与复杂度论证不如课程系统。",
+   "covers": "2D/3D computational geometry fundamentals, convex hulls (Andrew's algorithm), triangulation (Delaunay triangulation and Voronoi diagrams with duality), half-plane intersection, rotating calipers, closest pair of points in the plane, minimum enclosing circle, and inversion transformation; the sweep-line page covers only rectangle area union and 2D point counting rather than line-segment intersection; range searching, point location, and arrangements have no corresponding entries.",
+   "access": "Free online reading (CC BY-SA 4.0); in Chinese; no videos; oriented toward competitive programming and engineering algorithms, theorem and complexity arguments less systematic than courses.",
    "publisher": "OI Wiki 社群",
    "evidence": {
     "url": "https://oi-wiki.org/geometry/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分 P 按 01-A…01-M（凸包：Planarity、Amortization、Merge、Common Kernel、Interior/Exterior、Common Tangents、Stitch、Zig-Zag）、02-A…02-J（平面扫描与几何求交：Min-Gap/Max-Gap、Lower Bound、Event Queue、Sweepline Status、Monotone Partitioning、Plane Sweeping）、03-A…03-E（多边形剖分：三角剖分、三着色、支配集、鸽巢原理、Ear & Mouth）、04-A…04-M（Voronoi 图与 Delaunay：Common Tangents、Contour Length、Fortune's Trick、Site Event）、05-A…05-H（Lower Bound、History、Complexity、Approximation、Hardness、Strategies）编号组织；课程简介明确写教学目标包含“凸包、多边形细分、Voronoi 图、Delaunay 三角剖分，以及几何求交、点定位、范围查找、截窗查询”。",
-   "access": "第三方转载，授权未核。B 站免费观看，“上”为 200 个分 P（每 P 2–9 分钟的小节），中文授课；上传者为营销式搬运账号，非清华官方账号；字幕未核对。另有“(下)”由另一账号发布。",
+   "covers": "Organized by episode codes 01-A…01-M (Convex Hull: Planarity, Amortization, Merge, Common Kernel, Interior/Exterior, Common Tangents, Stitch, Zig-Zag), 02-A…02-J (Plane Sweep and Geometric Intersection: Min-Gap/Max-Gap, Lower Bound, Event Queue, Sweepline Status, Monotone Partitioning, Plane Sweeping), 03-A…03-E (Polygon Partitioning: Triangulation, 3-Coloring, Dominating Set, Pigeonhole Principle, Ear & Mouth), 04-A…04-M (Voronoi Diagrams & Delaunay: Common Tangents, Contour Length, Fortune's Trick, Site Event), and 05-A…05-H (Lower Bound, History, Complexity, Approximation, Hardness, Strategies); the course description explicitly states that learning objectives include \"convex hulls, polygon partitioning, Voronoi diagrams, Delaunay triangulation, as well as geometric intersection, point location, range searching, and windowing queries\".",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili; \"Part I\" has 200 parts (2–9 minute segments each), taught in Chinese; uploader is a marketing-style aggregator account, not an official Tsinghua account; subtitles not verified. \"Part II\" is posted by a different account.",
    "publisher": "B 站上传者：会了么（课程来源／教师未在页面标明）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1rj411673b/",
@@ -36,7 +36,7 @@
     "finding": "实际打开上／下集合，读取 295 个分 P 标题；凸包、线段求交、三角剖分、Voronoi／Delaunay、点定位都有完整章节。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①清华大学《计算几何》课程站 https://dsa.cs.tsinghua.edu.cn/~deng/cg/ 可正常打开（邓俊辉，课程号 70240183，含 Lecture Notes 与 2001/2003/2004/2006 各学期课程页），已作为 r7-zh1 登记；②该站 Fall 2006 课程页的“重要知识点”清单含 (Planar) range search、(Planar) point location，与 B 站这套 200 讲录像的课程简介所述“范围查找、截窗查询”一致，可确认录像内容是清华这门课；③B 站上传者为 6.8 万粉的营销式账号（简介“关注我,为中国教育点赞！…VX…”），不是清华官方账号，故转载保留 reupload:true，官方版按课程站登记。",
+   "official_search": "Official channels checked: (1) Tsinghua University's Computational Geometry course site https://dsa.cs.tsinghua.edu.cn/~deng/cg/ opens normally (Deng Junhui, course number 70240183, including Lecture Notes and 2001/2003/2004/2006 semester pages), already registered as r7-zh1; (2) the \"Key Knowledge Points\" list on the Fall 2006 page includes (Planar) range search and (Planar) point location, matching the \"range search, window query\" stated in the Bilibili 200-lecture recording's description and confirming the video content is this Tsinghua course; (3) the Bilibili uploader is a 68k-follower marketing-style account (description reads \"Follow me, give a thumbs-up to Chinese education!... VX...\"), not an official Tsinghua account, so the re-upload retains reupload:true and the official version is registered via the course site.",
    "updated_by": [
     "review/pi-additions/M.4.4.json"
    ]
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "凸包（Graham/Jarvis/Chan 与下界）、线段求交、多边形三角剖分、半平面交与点线对偶、低维线性规划、梯形分解与点定位、Voronoi 图、Delaunay 三角剖分及构造、直线／超平面排列、范围搜索与 kd-树／正交范围树、WSPD、coresets、采样与 VC 维、运动规划。",
-   "access": "课程主页与 20 讲讲义 PDF 公开；整套讲义 PDF 版权声明允许为教育目的免费复制与分发；无影片。",
+   "covers": "Convex hulls (Graham/Jarvis/Chan and lower bounds), line segment intersection, polygon triangulation, half-plane intersection and point-line duality, low-dimensional linear programming, trapezoidal decomposition and point location, Voronoi diagrams, Delaunay triangulation and construction, line/hyperplane arrangements, range searching and kd-trees/orthogonal range trees, WSPD, coresets, sampling and VC dimension, motion planning.",
+   "access": "Course homepage and 20 lecture note PDFs are public; the copyright notice on the full set of lecture note PDFs permits free copying and distribution for educational purposes; no videos.",
    "publisher": "University of Maryland（Prof. Dave Mount）",
    "evidence": {
     "url": "https://www.cs.umd.edu/class/fall2023/cmsc754/",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程站给出教材（de Berg 等《Computational Geometry: Algorithms & Applications》）、Lecture Notes（清华云盘）、以及 Fall 2006/2004/2003/2001 各学期课程页。Fall 2006 课程页的“重要知识点”清单逐条列出：Convex hull、(Delaunay) triangulation、Voronoi diagram、(Planar) arrangement、(Planar) configuration / dissection、(Planar) point location、(Planar) range search、Geometric Intersection——中文侧缺的“范围查找（range search）”正是这份官方课程大纲里的一行。",
-   "access": "清华大学课程站免费公开，无需注册（Lecture Notes 走清华云盘链接，可能需要清华账号，未点开核对）；页面为 GBK 编码，正文中文在纯文本抓取时会乱码，英文知识点名可读；中文授课（配套 B 站录像）。",
+   "covers": "Course site lists the textbook (de Berg et al., Computational Geometry: Algorithms & Applications), Lecture Notes (Tsinghua Cloud), and course pages for Fall 2006/2004/2003/2001. The \"Key Knowledge Points\" checklist on the Fall 2006 page lists item by item: Convex hull, (Delaunay) triangulation, Voronoi diagram, (Planar) arrangement, (Planar) configuration / dissection, (Planar) point location, (Planar) range search, and Geometric Intersection—the \"range search\" missing on the Chinese side is literally a line in this official course syllabus.",
+   "access": "Tsinghua University course site publicly free, no registration required (Lecture Notes use Tsinghua Cloud Disk links, which may require a Tsinghua account and were not clicked to verify); page uses GBK encoding so Chinese body text garbles in plain-text scraping while English topic names remain readable; taught in Chinese (paired with Bilibili recordings).",
    "publisher": "清华大学计算机科学与技术系（授课教师：邓俊辉）",
    "reupload": false,
    "official_search": "",
@@ -81,7 +81,7 @@
  ],
  "topics": [
   {
-   "topic": "凸包",
+   "topic": "Convex hulls",
    "stage": "core",
    "zh": [
     {
@@ -98,14 +98,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Convex Hulls（Graham/Jarvis/Chan 与下界）",
+     "section": "Convex Hulls (Graham/Jarvis/Chan and lower bounds)",
      "extent": "covered"
     }
    ],
-   "note": "中文 OI Wiki 给 Andrew 算法与代码，影片第 01 章给多种算法与下界；英文 CMSC754 凸包讲次对应。"
+   "note": "Chinese OI Wiki gives Andrew's algorithm and code, while video Ch. 01 gives multiple algorithms and lower bounds; English CMSC754's convex hull lecture corresponds."
   },
   {
-   "topic": "线段求交",
+   "topic": "line-segment intersection",
    "stage": "core",
    "zh": [
     {
@@ -126,10 +126,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OI Wiki 没有线段求交条目（扫描线只讲矩形面积），故由影片第 02 章补；英文 CMSC754 的 Segment Intersection 讲次对应。"
+   "note": "Chinese OI Wiki has no line-segment intersection entry (sweep line only covers rectangle area), so it is supplemented by video Ch. 02; English CMSC754's Segment Intersection lecture corresponds."
   },
   {
-   "topic": "空间划分",
+   "topic": "spatial partitioning",
    "stage": "core",
    "zh": [
     {
@@ -150,10 +150,10 @@
      "extent": "covered"
     }
    ],
-   "note": "空间划分按梯形分解、点定位与排列理解；中文影片第 06 章有梯形分解与搜寻结构，英文 CMSC754 的 point location／arrangements 对应。"
+   "note": "Spatial partitioning is understood via trapezoidal decomposition, point location, and arrangements; Chinese video Ch. 06 covers trapezoidal decomposition and search structures, corresponding to English CMSC754's point location/arrangements."
   },
   {
-   "topic": "Voronoi 与 Delaunay 结构",
+   "topic": "Voronoi & Delaunay structures",
    "stage": "core",
    "zh": [
     {
@@ -174,10 +174,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OI Wiki 与影片第 04–05 章都覆盖 Voronoi／Delaunay，影片另有 Fortune 扫描线与构造细节；英文 CMSC754 两个讲次对应。"
+   "note": "Both Chinese OI Wiki and video Ch. 04–05 cover Voronoi/Delaunay, with the video adding Fortune's sweep line and construction details; two lectures of English CMSC754 correspond."
   },
   {
-   "topic": "范围搜索与几何算法",
+   "topic": "range searching & geometric algorithms",
    "stage": "core",
    "zh": [
     {
@@ -203,7 +203,7 @@
      "extent": "covered"
     }
    ],
-   "note": "「范围搜索与几何算法」包含正交范围搜索、kd-tree、范围树等；中文影片只有点定位／ray shooting，OI Wiki 只有最近点对等几何算法，故中文只 partial。英文 CMSC754 的 Range Searching 讲次完整覆盖。；“范围搜索”这一半由清华课程的官方知识点清单承担（(Planar) range search、(Planar) point location 是正式知识点），配套中文课堂录像为 zh2（200 讲，简介同样列明“范围查找、截窗查询”，分 P 按 01–05 章编号）；“几何算法”这一半由现有 zh1（OI Wiki 计算几何：凸包、三角剖分含 Delaunay/Voronoi、扫描线）与 zh2 的 01–04 各章承担。"
+   "note": "\"Range searching and geometric algorithms\" includes orthogonal range searching, kd-trees, range trees, etc.; the Chinese video only covers point location / ray shooting, and OI Wiki only has geometric algorithms like closest pair of points, so Chinese was only partial. English CMSC754's Range Searching lecture provides complete coverage.; The \"range searching\" half is handled by the official knowledge-point list of Tsinghua's course ((Planar) range search and (Planar) point location are formal knowledge points), with companion Chinese classroom recordings in zh2 (200 lectures, whose description likewise lists \"range search, window query,\" with parts numbered by Ch. 01–05); the \"geometric algorithms\" half is handled by existing zh1 (OI Wiki Computational Geometry: convex hull, triangulation including Delaunay/Voronoi, sweep line) and Ch. 01–04 of zh2."
   }
  ],
  "routes": {
@@ -309,7 +309,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算几何",
- "description": "凸包、线段求交、空间划分、Voronoi 与 Delaunay 结构、范围搜索与几何算法。",
+ "description": "Convex hulls; line-segment intersection; spatial partitioning; Voronoi & Delaunay structures; range searching & geometric algorithms",
  "applied_additions": [
   "review/pi-additions/M.4.4.json"
  ]

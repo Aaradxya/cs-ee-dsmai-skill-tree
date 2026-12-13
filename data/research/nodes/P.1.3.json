@@ -2,11 +2,11 @@
  "id": "P.1.3",
  "resource": {
   "tier": "website",
-  "title": "OCaml Programming: Correct + Efficient + Beautiful（Cornell CS 3110 官方开放教材网站，配 YouTube 视频系列）",
+  "title": "OCaml Programming: Correct + Efficient + Beautiful (Cornell CS 3110 official open textbook website, paired with YouTube video series)",
   "url": "https://cs3110.github.io/textbook/cover.html",
   "lang": "en",
   "free": true,
-  "covers": "第 2 章 表达式/函数/调试、第 3 章 lists、variants、records、Advanced Pattern Matching、Algebraic Data Types、第 4 章 Higher-Order Programming（Higher-Order Functions、map、filter、currying、函数代数律）、第 5 章 Module Systems/Modules/Encapsulation/Functors，第 5.6 章 Functional Data Structures、第 6 章 Mutability（refs、mutable fields、arrays）；即节点里的不可变（持久）数据、高阶函数、模式匹配与抽象机制都在内，另有配套视频与练习。逻辑式/规则查询不在本书范围（见 notes）。",
+  "covers": "Ch. 2 expressions/functions/debugging, Ch. 3 lists, variants, records, Advanced Pattern Matching, Algebraic Data Types, Ch. 4 Higher-Order Programming (Higher-Order Functions, map, filter, currying, algebraic laws of functions), Ch. 5 Module Systems/Modules/Encapsulation/Functors, Ch. 5.6 Functional Data Structures, Ch. 6 Mutability (refs, mutable fields, arrays); thus immutable (persistent) data, higher-order functions, pattern matching, and abstraction mechanisms from the node are all covered, along with companion videos and exercises. Logic/rule-based querying is outside the scope of this book (see notes).",
   "verified": true
  },
  "zh_alt": null,

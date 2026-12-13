@@ -2,7 +2,7 @@
  "id": "H.2.6",
  "checkedAt": "2026-11-22",
  "name": "模拟集成电路设计",
- "description": "MOS器件模型与小信号分析、单级与差分放大器、电流镜与偏置、频率响应与稳定性、运算放大器设计与补偿、噪声分析、带隙基准、开关电容与数据转换器概述。",
+ "description": "MOS device models & small-signal analysis; single-stage & differential amplifiers; current mirrors & biasing; frequency response & stability; op-amp design & compensation; noise analysis; bandgap references; switched-capacitor & data-converter overview",
  "sources": [
   {
    "key": "zh1",
@@ -12,11 +12,11 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "48 讲按讲次序：第01–02讲 模拟 IC 概论与学习方法、第03讲 无源器件、第04讲 二极管、第05–10讲 双极结型晶体管与场效应晶体管（器件与模型）、第11–13讲 偏置电路、第14–15讲 Cascode 电路、第16–20讲 基准电路（带隙基准）、第21–23讲 共源极放大电路（页面只渲染到第23讲，后续讲次的内容页面未渲染出）。",
-   "access": "第三方转载，授权未核。B 站免费播放，分 P 标题即讲次；上传的是“高清再制版”，未见东南大学官方发布的公开版本；字幕未核对。",
+   "covers": "48 lectures in sequence: Lectures 01–02 Intro to Analog IC and Study Methods, Lecture 03 Passive Devices, Lecture 04 Diodes, Lectures 05–10 BJTs and FETs (devices and models), Lectures 11–13 Biasing Circuits, Lectures 14–15 Cascode Circuits, Lectures 16–20 Reference Circuits (bandgap references), Lectures 21–23 Common-Source Amplifiers (page rendered only up to Lecture 23; content pages for subsequent lectures did not render).",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, part titles serve as lecture sequence; uploaded version is a \"HD remaster\", no official public release by Southeast University found; subtitles not verified.",
    "publisher": "东南大学 吴金（课程）；B 站转载账号上传",
    "reupload": true,
-   "official_search": "查官方渠道：中国大学MOOC 有东南大学《模拟集成电路》（SEU-1471944162，见 temp/research/ee/H.2.6.json 的既有核查），但课程页只到概述级、逐讲目录需登录，且不是吴金这门课；东南大学无锡校区 2021 年网课有学生上传版（BV118411q79V，上传者称经导师授权），也未找到校方官方发布页。故用这门课的 B 站转载录像作教学来源，并保留“第三方转载，授权未核”的提示。",
+   "official_search": "Official channels checked: iCourse163 has Southeast University's Analog Integrated Circuits (SEU-1471944162, see existing verification in temp/research/ee/H.2.6.json), but the course page only reaches the overview level, the lecture-by-lecture directory requires login, and it is not Wu Jin's course; Southeast University Wuxi Campus's 2021 online class has a student-uploaded version (BV118411q79V, uploader claims instructor authorization), and no official university release page was found either. Therefore, the Bilibili re-uploaded recordings of this course are used as the instructional source, retaining the note \"Third-party re-upload; license unverified\".",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Tr4y1k7vJ",
     "location": "视频选集（1/48）：第03讲 无源器件、第04讲 二极管、第05讲 双极结型晶体管 & 场效应晶体管、第06–10讲 场效应晶体管、第11–13讲 偏置电路、第14–15讲 Cascode 电路、第16–20讲 基准电路、第21–23讲 共源极放大电路",
@@ -31,11 +31,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分 P 标题标到章：第1讲【第一章】模拟 CMOS 简介、第2–3讲【第二章】MOS 器件物理/MOS 小信号模型、第4–7讲【第三章】单端 Amp（CS/SF/CG&Cascode）、第8–10讲【第四章】差动 Amp（大信号/小信号/吉尔伯特单元）、第11–13讲【第五章】电流镜（基本&CASCODE）/低压 CASCODE 与五管单元/CMRR&BIAS、第13–15讲【第六章】Amp 的频率响应（概述/CS 分析与密勒定理/CS 频率响应）、第26–27讲 运放补偿与“稳定性与频率补偿（一级&二级 amp 的补偿）”。页面只渲染到第15讲与第26–27讲，第16–25讲（Razavi 第 7–9 章）未渲染出。",
-   "access": "第三方转载，授权未核。B 站免费播放；上传者为个人账号，注明“PPT 不方便上传、笔记放网盘”，未标注字幕。",
+   "covers": "Episode titles labeled by chapter: Lecture 1 [Ch. 1] Intro to Analog CMOS, Lectures 2–3 [Ch. 2] MOS Device Physics / MOS Small-Signal Model, Lectures 4–7 [Ch. 3] Single-Stage Amp (CS/SF/CG&Cascode), Lectures 8–10 [Ch. 4] Differential Amp (Large-Signal/Small-Signal/Gilbert Cell), Lectures 11–13 [Ch. 5] Current Mirrors (Basic & CASCODE) / Low-Voltage CASCODE & 5-Transistor Cell / CMRR & BIAS, Lectures 13–15 [Ch. 6] Frequency Response of Amp (Overview / CS Analysis & Miller's Theorem / CS Frequency Response), Lectures 26–27 Op-Amp Compensation and \"Stability and Frequency Compensation (Compensation of One-Stage & Two-Stage Amp)\". Only Lectures 1–15 and 26–27 are rendered on the page; Lectures 16–25 (Razavi Chapters 7–9) are not rendered.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; uploader is a personal account stating \"PPTs inconvenient to upload, notes placed on cloud drive\", no subtitle info listed.",
    "publisher": "西安交通大学 张鸿（课程）；B 站转载账号上传",
    "reupload": true,
-   "official_search": "查官方渠道：张鸿的主页（gr.xjtu.edu.cn/en/web/hongzhang）只在转载页的说明里被引用，未见西安交通大学公开的课程录像页；中国大学MOOC 站内未检索到该课；故采用 B 站转载版，并在 access 里标注。",
+   "official_search": "Official channels checked: Zhang Hong's homepage (gr.xjtu.edu.cn/en/web/hongzhang) is only cited in the re-upload page's description, with no public course recording page found at Xi'an Jiaotong University; iCourse163 search did not return this course. Therefore, the Bilibili re-upload is used and noted in access.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1SK4y1N7wN",
     "location": "视频选集（1/28）：1【第一章】模拟CMOS简介、2–3【第二章】2.1 MOS器件物理/2.2 MOS小信号模型、4–7【第三章】单端Amp（CS/SF/CG&CASCODE）、8–10【第四章】差动Amp、11–13【第五章】电流镜/CMRR&BIAS、13–15【第六章】Amp的频率响应、27 稳定性与频率补偿（一级&二级amp的补偿）",
@@ -50,8 +50,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "八章目录（CMOS 技术、器件模型、模拟 CMOS 子电路含带隙基准、CMOS 放大器、CMOS 运放与补偿、比较器、ADC/DAC）。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程教学大纲不是教学材料，只用来核对“这门课该讲哪些章、各章有多少学时”。",
+   "covers": "Eight-chapter TOC (CMOS technology, device models, analog CMOS subcircuits including bandgap references, CMOS amplifiers, CMOS op-amps and compensation, comparators, ADC/DAC). Under the new rule, serves as reference only and does not count toward coverage.",
+   "access": "Free public PDF; course syllabus is not instructional material, used only to verify which chapters the course covers and the class hours per chapter.",
    "publisher": "同济大学（大纲执笔人 韩志刚）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "周次表：第 2 周 CMOS 工艺与器件模型、第 3 周 噪声分析、第 4 周 放大器与电流镜、第 5 周 运算放大器、第 6 周 反馈与频率补偿、第 7 周 比较器与带隙基准、第 8 周 开关电容电路、第 12 周 数模/模数转换器。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程手册不是教学材料，只用来核对知识点顺序与缺口（噪声、开关电容、数据转换器在哪一周）。",
+   "covers": "Weekly schedule: Week 2 CMOS process and device models, Week 3 noise analysis, Week 4 amplifiers and current mirrors, Week 5 operational amplifiers, Week 6 feedback and frequency compensation, Week 7 comparators and bandgap references, Week 8 switched-capacitor circuits, Week 12 DAC/ADC converters. Under the new rules, treated as reference only and not counted toward coverage.",
+   "access": "Free public PDF; course handbook is not instructional material, used only to verify topic ordering and gaps (which weeks cover noise, switched-capacitor circuits, and data converters).",
    "publisher": "上海科技大学 信息科学与技术学院（课程代码 EE212）",
    "reupload": false,
    "evidence": {
@@ -87,7 +87,7 @@
    "free": false,
    "role": "primary",
    "covers": "Ch.2 Basic MOS Device Physics、Ch.3 Single-Stage Amplifiers、Ch.4 Differential Amplifiers、Ch.5 Current Mirrors and Biasing、Ch.6 Frequency Response of Amplifiers、Ch.7 Noise、Ch.9 Operational Amplifiers、Ch.10 Stability and Frequency Compensation、Ch.12 Bandgap References、Ch.13 Introduction to Switched-Capacitor Circuits、Ch.14 Nonlinearity and Mismatch、Ch.17 Short-Channel Effects。",
-   "access": "付费教材（McGraw-Hill 第 2 版销售页）；此处只核到出版社销售页的章目录，正文未读。",
+   "access": "Paid textbook (McGraw-Hill 2nd edition sales page); only the chapter TOC on the publisher's sales page verified here, body text unread.",
    "publisher": "Behzad Razavi / McGraw-Hill Education",
    "reupload": false,
    "evidence": {
@@ -99,13 +99,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Analysis and Design of Analog Integrated Circuits（CppSim 公开讲座系列，含讲义与计算细节）",
+   "title": "Analysis and Design of Analog Integrated Circuits (CppSim public lecture series, with lecture notes and calculation details)",
    "url": "https://www.cppsim.com/circuit_lectures.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "讲座目录：Two-Port Models, Frequency Response；Large/Small Signal Modeling of CMOS Transistors；Single Stage Amplifiers；Current Mirrors；Differential Amplifiers；Cascode Techniques；Open Circuit Time Constant Technique；Frequency Response of Amplifiers；Feedback；Basics of Noise；Noise Spectral Analysis for Circuit Elements；Mismatch and Nonlinearity；Subthreshold Operation and gm/Id；Basic Two Stage CMOS Opamp；Key Opamp Specifications；Advanced Opamp Topologies I/II；Sampling；Digital to Analog Conversion；Analog to Digital Conversion。无带隙基准讲座。",
-   "access": "免费公开网页，每讲配讲义与“Lecture Calculation Details”，无需注册。",
+   "covers": "Lecture index: Two-Port Models, Frequency Response; Large/Small Signal Modeling of CMOS Transistors; Single Stage Amplifiers; Current Mirrors; Differential Amplifiers; Cascode Techniques; Open Circuit Time Constant Technique; Frequency Response of Amplifiers; Feedback; Basics of Noise; Noise Spectral Analysis for Circuit Elements; Mismatch and Nonlinearity; Subthreshold Operation and gm/Id; Basic Two Stage CMOS Opamp; Key Opamp Specifications; Advanced Opamp Topologies I/II; Sampling; Digital to Analog Conversion; Analog to Digital Conversion. No lecture on bandgap references.",
+   "access": "Free public webpage, each lecture paired with notes and \"Lecture Calculation Details\", no registration required.",
    "publisher": "CppSim（Prof. Michael H. Perrott）",
    "reupload": false,
    "evidence": {
@@ -117,7 +117,7 @@
  ],
  "topics": [
   {
-   "topic": "MOS器件模型与小信号分析",
+   "topic": "MOS device models & small-signal analysis",
    "stage": "core",
    "zh": [
     {
@@ -145,7 +145,7 @@
    ]
   },
   {
-   "topic": "单级与差分放大器",
+   "topic": "single-stage & differential amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -173,7 +173,7 @@
    ]
   },
   {
-   "topic": "电流镜与偏置",
+   "topic": "current mirrors & biasing",
    "stage": "core",
    "zh": [
     {
@@ -201,7 +201,7 @@
    ]
   },
   {
-   "topic": "频率响应与稳定性",
+   "topic": "frequency response & stability",
    "stage": "core",
    "zh": [
     {
@@ -224,7 +224,7 @@
    ]
   },
   {
-   "topic": "运算放大器设计与补偿",
+   "topic": "op-amp design & compensation",
    "stage": "core",
    "zh": [
     {
@@ -245,10 +245,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧核到的是补偿两讲（第 26–27 讲）；第 16–25 讲（Razavi 第 7–9 章，含运放设计）页面未渲染出，具体讲次名未逐条核到。"
+   "note": "What was verified on the Chinese side are the two lectures on compensation (Lectures 26–27); Lectures 16–25 (Razavi Ch. 7–9, including op-amp design) did not render on the page, so individual lecture titles were not verified one by one."
   },
   {
-   "topic": "噪声分析",
+   "topic": "noise analysis",
    "stage": "core",
    "zh": [],
    "en": [
@@ -263,10 +263,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两个中文录像的可见讲次里没有噪声专题（zh2 对应 Razavi 第 7 章的那几讲页面没渲染出来），中文按缺口处理。"
+   "note": "Neither Chinese recording's visible lectures include a noise topic (the lectures in zh2 corresponding to Razavi Ch. 7 failed to render on the page), so Chinese is treated as having a gap."
   },
   {
-   "topic": "带隙基准",
+   "topic": "bandgap references",
    "stage": "core",
    "zh": [
     {
@@ -282,10 +282,10 @@
      "extent": "covered"
     }
    ],
-   "note": "免费英文讲座（en2）没有 bandgap 讲次，英文侧只靠 Razavi 第 12 章。"
+   "note": "The free English lectures (en2) have no bandgap lecture, so English relies solely on Razavi Ch. 12."
   },
   {
-   "topic": "开关电容与数据转换器概述",
+   "topic": "switched-capacitor & data-converter overview",
    "stage": "core",
    "zh": [],
    "en": [
@@ -300,7 +300,7 @@
      "extent": "covered"
     }
    ],
-   "note": "两个中文录像只到 Razavi 第 1–10 章范围（zh1 可见讲次也止于共源极放大器），中文侧没有开关电容与 ADC/DAC；上科大 EE212 手册把它们排在第 8、12 周，但手册不是教学材料。"
+   "note": "Both Chinese recordings only reach the scope of Razavi Ch. 1–10 (visible lectures of zh1 also stop at common-source amplifiers), so the Chinese side lacks switched-capacitor circuits and ADC/DACs; ShanghaiTech's EE212 handbook schedules them in Weeks 8 and 12, but a handbook is not instructional material."
   }
  ],
  "routes": {
@@ -321,8 +321,8 @@
     }
    ],
    "gaps": [
-    "噪声分析",
-    "开关电容与数据转换器概述"
+    "noise analysis",
+    "switched-capacitor & data-converter overview"
    ]
   },
   "en": {
@@ -330,11 +330,11 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先看免费讲座建立直觉与手算流程：MOS 大/小信号建模 → Single Stage Amplifiers → Current Mirrors → Differential Amplifiers → Open Circuit Time Constant + Frequency Response → Basics of Noise + Noise Spectral Analysis → 两级运放与 Key Opamp Specifications → Sampling + DAC + ADC。"
+     "read": "Watch the free lectures first to build intuition and hand-calculation workflows: MOS large/small-signal modeling → Single Stage Amplifiers → Current Mirrors → Differential Amplifiers → Open Circuit Time Constant + Frequency Response → Basics of Noise + Noise Spectral Analysis → Two-stage op-amp and Key Opamp Specifications → Sampling + DAC + ADC."
     },
     {
      "source": "en1",
-     "read": "再按 Razavi 第 2 版补体系与推导：Ch.2 → Ch.3–4 → Ch.5 → Ch.6 → Ch.7 噪声 → Ch.9 运放 → Ch.10 稳定性与频率补偿 → Ch.12 带隙基准 → Ch.13 开关电容；每章末习题至少做一半。"
+     "read": "Next follow Razavi 2nd edition to solidify the framework and derivations: Ch. 2 → Ch. 3–4 → Ch. 5 → Ch. 6 → Ch. 7 noise → Ch. 9 op-amps → Ch. 10 stability and frequency compensation → Ch. 12 bandgap references → Ch. 13 switched-capacitor circuits; solve at least half of the end-of-chapter problems."
     }
    ],
    "gaps": []
@@ -373,16 +373,16 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "噪声分析",
+   "topic": "noise analysis",
    "source": "en2",
-   "reason": "两个中文录像里能核到的讲次没有噪声专题（张鸿课第 16–25 讲页面上没渲染、吴金课只渲染到第 23 讲），中文教材目录也拿不到；CppSim 免费讲座有 Basics of Noise 与 Noise Spectral Analysis for Circuit Elements 两讲，可补中文缺口。",
+   "reason": "The verifiable lectures in the two Chinese video series lack a dedicated noise topic (Lectures 16–25 of Zhang Hong's course fail to render on the page, and Wu Jin's course only renders up to Lecture 23), and Chinese textbook TOCs are unavailable; CppSim's free lecture series includes two lectures—Basics of Noise and Noise Spectral Analysis for Circuit Elements—which fill the Chinese-source gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "开关电容与数据转换器概述",
+   "topic": "switched-capacitor & data-converter overview",
    "source": "en2",
-   "reason": "中文两个录像都落在 Razavi 第 1–10 章范围，没有开关电容与 ADC/DAC；上科大 EE212 手册把这两块排在第 8、12 周，但课程手册不是教学材料。CppSim 的 Sampling / Digital to Analog Conversion / Analog to Digital Conversion 三讲可直接补。",
+   "reason": "Both Chinese video series fall within Chapters 1–10 of Razavi and lack switched-capacitor circuits and ADC/DACs; ShanghaiTech's EE212 handbook schedules these two topics in Weeks 8 and 12, but a course handbook is not instructional material. CppSim's three lectures on Sampling, Digital to Analog Conversion, and Analog to Digital Conversion directly supplement this.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

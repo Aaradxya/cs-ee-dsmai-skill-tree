@@ -2,11 +2,11 @@
  "id": "A.4.4",
  "resource": {
   "tier": "website",
-  "title": "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches（Albrecht/Christianos/Schäfer，MIT Press 2024，免费 PDF + slides + 代码）",
+  "title": "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches (Albrecht/Christianos/Schäfer, MIT Press 2024, free PDF + slides + code)",
   "url": "https://marl-book.com/",
   "lang": "en",
   "free": true,
-  "covers": "MIT Press 2024 教材官网，PDF 免费下载，章 1-9 的 lecture slides（PDF + LaTeX 源）与 Python 代码库也公开。目录：1 Introduction；Part 1（2 Reinforcement Learning、3 Games: Models of Multi-Agent Interaction、4 Solution Concepts for Games、5 MARL in Games: First Steps and Challenges、6 MARL: Foundational Algorithms）；Part 2（7 Deep Learning、8 Deep Reinforcement Learning、9 Multi-Agent Deep RL、10 Multi-Agent Deep RL in Practice、11 Multi-Agent Environments）。正好覆盖节点里的「协作与博弈」：多智能体交互的博弈模型、均衡等解概念、合作/竞争场景下的学习算法与实践。",
+  "covers": "Official MIT Press 2024 textbook website with free PDF download; lecture slides (PDF + LaTeX sources) for Chapters 1–9 and the Python codebase are also publicly available. Contents: 1 Introduction; Part 1 (2 Reinforcement Learning, 3 Games: Models of Multi-Agent Interaction, 4 Solution Concepts for Games, 5 MARL in Games: First Steps and Challenges, 6 MARL: Foundational Algorithms); Part 2 (7 Deep Learning, 8 Deep Reinforcement Learning, 9 Multi-Agent Deep RL, 10 Multi-Agent Deep RL in Practice, 11 Multi-Agent Environments). Directly covers 'Cooperation and Games' in this node: game models of multi-agent interaction, solution concepts such as equilibria, and learning algorithms and practice in cooperative/competitive settings.",
   "verified": true
  },
  "zh_alt": null,

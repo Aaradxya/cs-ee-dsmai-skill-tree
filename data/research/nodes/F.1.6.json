@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/",
   "lang": "en",
   "free": true,
-  "covers": "23 讲视频＋讲义＋习题（含解答）：从 3-partition、SAT/Circuit SAT/Planar SAT 的归约框架讲起，到不可近似性（gap inapproximability）、参数化复杂度 I/II（W 层谱与固定参数不可解性、ETH 与平面情形）、P 与 ASP、NP&PSPACE 完全的游戏、3SUM 与 APSP 等精细复杂度下界、PPAD。覆盖节点的固定参数可解性/难解性与条件性复杂度界（ETH、3SUM/APSP 假设）。",
+  "covers": "23 lectures with videos + notes + problem sets (with solutions): starting from reduction frameworks for 3-partition, SAT/Circuit SAT/Planar SAT, moving to gap inapproximability, parameterized complexity I/II (W-hierarchy and fixed-parameter intractability, ETH and planar cases), P vs. ASP, NP- & PSPACE-complete games, fine-grained complexity lower bounds such as 3SUM and APSP, and PPAD. Covers the node's fixed-parameter tractability/intractability and conditional complexity bounds (ETH, 3SUM/APSP hypotheses).",
   "verified": true
  },
  "zh_alt": null,

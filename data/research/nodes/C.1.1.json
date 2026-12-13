@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
   "lang": "en",
   "free": true,
-  "covers": "第 1 章信息表示（二进制编码），4-6 章组合逻辑、时序逻辑与有限状态机（控制器），9-13 章指令集设计、汇编、编译、过程与栈、Beta 处理器数据通路设计，14-18 章 cache/存储层次、流水线、虚拟内存、设备与中断，19-21 章并发同步、系统级通信与并行处理；含讲义、视频、习题与 7 个 lab。",
+  "covers": "Ch. 1 information representation (binary encoding), Chs. 4–6 combinational logic, sequential logic, and finite state machines (controllers), Chs. 9–13 ISA design, assembly, compilation, procedures and the stack, Beta processor datapath design, Chs. 14–18 cache/memory hierarchy, pipelining, virtual memory, devices and interrupts, Chs. 19–21 concurrency/synchronization, system-level communication, and parallel processing; includes lecture notes, videos, exercises, and 7 labs.",
   "verified": true
  },
  "zh_alt": null,

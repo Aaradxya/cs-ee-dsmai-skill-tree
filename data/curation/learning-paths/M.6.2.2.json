@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "一元／多元线性回归、模型诊断与矫正、定性变量、Logistic 回归、变量选择及正则化，配 Python 案例；完整 GLM 族另补。",
-   "access": "中文课程介绍可读；视频、作业需注册并以开放学期为准，未登录验证全部单元；证书另计。字幕未核对。",
+   "covers": "Simple/multiple linear regression, model diagnostics and remediation, qualitative predictors, logistic regression, variable selection, and regularization, paired with Python case studies; full GLM family to be supplemented separately.",
+   "access": "Chinese course intro readable; videos and assignments require registration and follow open terms, full units unverified without login; certificate priced separately. Subtitles unchecked.",
    "publisher": "上海立信会计金融学院／中国大学 MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/LIXIN-1207403805",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "线性回归与推断；分类（logistic 回归、LDA 等广义线性分类）；重抽样（CV/bootstrap）；模型选择与正则化（子集选择、岭回归、lasso、降维）；超越线性（多项式、样条、GAM）；树、SVM、深度学习、生存分析、无监督、多重检验；每章附 R/Python lab。",
-   "access": "作者官网提供两版全文免费 PDF（R 版与 Python 版），无需注册；英文。",
+   "covers": "Linear regression and inference; classification (logistic regression, LDA, and generalized linear classification); resampling (CV/bootstrap); model selection and regularization (subset selection, ridge regression, lasso, dimension reduction); moving beyond linearity (polynomials, splines, GAMs); trees, SVMs, deep learning, survival analysis, unsupervised learning, multiple testing; R/Python labs accompany every chapter.",
+   "access": "Author's official website provides two free full-text PDF editions (R and Python), no registration required; in English.",
    "publisher": "Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",
    "evidence": {
     "url": "https://www.statlearning.com/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "线性/广义线性模型",
+   "topic": "Linear/generalized linear models",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都覆盖线性回归与 logistic／LDA 入门；完整指数族 GLM（Poisson、Gamma 等）不在这两门课，属需另补的深入内容，本节没有假称已含全部 GLM。"
+   "note": "Both sides cover linear regression and an introduction to logistic regression / LDA; full exponential-family GLMs (Poisson, Gamma, etc.) are not in these two courses and belong to advanced material to be supplemented separately—this section does not claim to include all GLMs."
   },
   {
-   "topic": "正则化",
+   "topic": "regularization",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程有变量选择与正则化单元，英文 ISLR 第 6 章系统讲 ridge/lasso；中文大纲未列出逐个方法，故以主题对应。"
+   "note": "The Chinese course has a variable-selection and regularization unit, and English ISLR Ch. 6 systematically teaches ridge/lasso; the Chinese syllabus does not list individual methods, so they are matched by topic."
   },
   {
-   "topic": "残差诊断与不确定性",
+   "topic": "residual diagnostics & uncertainty",
    "stage": "core",
    "zh": [
     {
@@ -89,11 +89,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 3 的 inference（系数标准误、t 检定、置信区间）；各章 lab 的 residual/diagnostic 练习",
+     "section": "Chapter 3 inference (coefficient standard errors, t-tests, confidence intervals); residual/diagnostic exercises in chapter labs",
      "extent": "covered"
     }
    ],
-   "note": "中文课程有模型诊断与矫正单元；英文 ISLR 把残差诊断与不确定性散在线性回归推断段与 lab 中，没有独立诊断章，这是深度限制而非完全缺失。"
+   "note": "The Chinese course has a model diagnostics and remediation unit; English ISLR scatters residual diagnostics and uncertainty across the linear-regression inference section and labs without a standalone diagnostics chapter—a limitation in depth rather than a complete omission."
   }
  ],
  "routes": {
@@ -156,6 +156,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "回归与统计建模",
- "description": "线性/广义线性模型、正则化、残差诊断与不确定性。",
+ "description": "Linear/generalized linear models; regularization; residual diagnostics & uncertainty",
  "applied_additions": []
 }

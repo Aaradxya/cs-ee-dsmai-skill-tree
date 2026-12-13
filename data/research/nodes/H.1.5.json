@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/",
   "lang": "en",
   "free": true,
-  "access": "免费，无需注册（MIT OpenCourseWare）；有讲义、作业、考试与实验说明",
-  "covers": "以“测量与信号”为主线的入门课：课程页原文说用 modern “virtual instruments” 作为理解电子学的试验平台，把演示、实验例子与基础理论结合，目标是让学生获得在现代科研/工程环境中工作的实际知识。覆盖测量方法、信号与电子学基础；课程页没有逐项列出仪器种类，频谱分析仪、逻辑分析仪、仪器总线（GPIB/LXI）与自动测试系统未见提及，测量不确定度的形式化评定也不在课程描述里。",
+  "access": "Free, no registration required (MIT OpenCourseWare); includes lecture notes, assignments, exams, and lab instructions.",
+  "covers": "Introductory course centered on 'measurement and signals': the course page states it uses modern 'virtual instruments' as an experimental platform for understanding electronics, combining demonstrations, lab examples, and core theory so students gain practical skills for modern R&D/engineering environments. Covers measurement methods, signals, and electronics basics; the page does not list instrument types item-by-item, makes no mention of spectrum analyzers, logic analyzers, instrument buses (GPIB/LXI), or automated test systems, and omits formal evaluation of measurement uncertainty.",
   "publisher": "",
   "subtitles": "",
   "verified": true

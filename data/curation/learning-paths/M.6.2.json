@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "§6 数理统计基本概念（总体、样本、统计量、抽样分布）；§7 参数估计 I：点估计（矩估计、最大似然、评价）；§8 参数估计 II：区间估计与置信区间；§9 假设检验（Neyman–Pearson、单／双总体检验、非参数检验）；§10 一元线性回归；附录 B 一般条件期望、C 假设检验补充证明。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§6 Basic concepts of mathematical statistics (population, sample, statistics, sampling distributions); §7 Parameter estimation I: point estimation (method of moments, maximum likelihood, evaluation); §8 Parameter estimation II: interval estimation and confidence intervals; §9 Hypothesis testing (Neyman–Pearson, one/two-population tests, nonparametric tests); §10 Simple linear regression; Appendix B general conditional expectation, Appendix C supplementary proofs for hypothesis testing.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "唐聿劼（北京大学工学院 2024–2025 秋季课程；香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%A6%82%E7%8E%87%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "0 复习 STAT 414；1 次序统计量；2–3 点估计（无偏、MSE、充分性、因子分解）；4–5 最大似然估计；6 置信区间；7–8 MLE 渐近分布；9–10 假设检验（Wald、p 值、功效）；11 贝叶斯方法；12 简单线性回归。",
-   "access": "Penn State 统计系公开课讲义网站（CC BY-NC 开放教育资源），免费；英文。",
+   "covers": "0 Review of STAT 414; 1 Order Statistics; 2–3 Point Estimation (unbiasedness, MSE, sufficiency, factorization); 4–5 Maximum Likelihood Estimation; 6 Confidence Intervals; 7–8 Asymptotic Distribution of MLE; 9–10 Hypothesis Testing (Wald, p-value, power); 11 Bayesian Methods; 12 Simple Linear Regression.",
+   "access": "Penn State Department of Statistics open course lecture notes website (CC BY-NC OER), free; in English.",
    "publisher": "Penn State Department of Statistics",
    "evidence": {
     "url": "https://online.stat.psu.edu/stat415/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "抽样分布",
+   "topic": "Sampling distributions",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §6.2 讲 χ²、t、F 等抽样分布，英文 STAT 415 的 order statistics 与 sampling distribution 部分对应。"
+   "note": "Chinese §6.2 covers sampling distributions such as χ², t, and F; the order statistics and sampling distribution sections of English STAT 415 correspond."
   },
   {
-   "topic": "估计",
+   "topic": "estimation",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §7 讲点估计与评价；英文 2–5 课讲无偏、MSE、充分性与 MLE。"
+   "note": "Chinese §7 covers point estimation and evaluation; English Lectures 2–5 cover unbiasedness, MSE, sufficiency, and MLE."
   },
   {
-   "topic": "检验",
+   "topic": "hypothesis testing",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §9 与英文 9–10 课都讲检验、p 值与功效；中文另有非参数检验一节。"
+   "note": "Both Chinese §9 and English Lectures 9–10 cover hypothesis testing, p-values, and power; Chinese additionally has a section on nonparametric tests."
   },
   {
-   "topic": "似然",
+   "topic": "likelihood",
    "stage": "core",
    "zh": [
     {
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "似然／MLE 在中文 §7.3 与英文 4–5 课；英文另讲 MLE 的渐近分布。"
+   "note": "Likelihood/MLE is in Chinese §7.3 and English Lectures 4–5; English also covers the asymptotic distribution of the MLE."
   },
   {
-   "topic": "置信区间",
+   "topic": "confidence intervals",
    "stage": "core",
    "zh": [
     {
@@ -131,10 +131,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §8 分单／双总体讲置信区间，英文第 6 课对应。"
+   "note": "Chinese §8 covers confidence intervals for one/two populations; English Lecture 6 corresponds."
   },
   {
-   "topic": "渐近理论与决策",
+   "topic": "asymptotic theory & decision making",
    "stage": "core",
    "zh": [
     {
@@ -150,7 +150,7 @@
      "extent": "covered"
     }
    ],
-   "note": "渐近理论按 MLE 的渐近分布与大样本检验理解，决策按估计损失、检验功效与错误权衡理解（boundary 明确限定，不等同完整统计决策理论课程）。中文 §7.2／§9.2 与英文 7–10 课对应。"
+   "note": "Asymptotic theory is understood as the asymptotic distribution of the MLE and large-sample testing, and decision theory as estimation loss, test power, and error tradeoffs (explicitly scoped by boundary, not equivalent to a full statistical decision theory course). Chinese §7.2/§9.2 corresponds to English Lectures 7–10."
   }
  ],
  "routes": {
@@ -213,6 +213,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数理统计",
- "description": "抽样分布、估计、检验、似然、置信区间、渐近理论与决策。",
+ "description": "Sampling distributions; estimation; hypothesis testing; likelihood; confidence intervals; asymptotic theory & decision making",
  "applied_additions": []
 }

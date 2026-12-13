@@ -1,13 +1,13 @@
 {
  "id": "H.2.2",
  "resource": {
-  "title": "Accellera UVM 1.2 User’s Guide（官方完整免费指南）",
+  "title": "Accellera UVM 1.2 User’s Guide (official complete free guide)",
   "url": "https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf",
   "tier": "material",
   "lang": "en",
   "free": true,
-  "covers": "测试平台架构、事务级建模、驱动/监视器/序列器/代理/环境、随机激励约束、检查与计分板、功能覆盖及验证组件复用。补充的 SBY 官方教程讲形式断言与反例；ECE 519 课程补等价性和模型检查。指南不是 SystemVerilog 语法全书，UVM 1.2 的 API 需对照现代 IEEE 1800.2 工具版本。",
-  "access": "Accellera 官方公开完整 PDF，2015 年 UVM 1.2 指南，无需注册。UMBC HDV 仅作课程规模证据：其部分讲义需要密码，不能视作免费正文。"
+  "covers": "Testbench architecture, transaction-level modeling, driver/monitor/sequencer/agent/env, constrained random stimulus, checking and scoreboards, functional coverage, and verification component reuse. The supplementary official SBY tutorial covers formal assertions and counterexamples; the ECE 519 course supplements equivalence checking and model checking. The guide is not a complete SystemVerilog syntax reference, and UVM 1.2 APIs should be cross-checked against modern IEEE 1800.2 tool versions.",
+  "access": "Publicly available full official Accellera PDF, 2015 UVM 1.2 guide, no registration required. UMBC HDV serves only as course-scale evidence: some of its lecture notes require a password and cannot be treated as free body text."
  },
  "zh_alt": {
   "title": "“一生一芯”官方中文课程讲义（v26.07）",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "免费：讲义、reveal.js 课件与 B 站录播公开；实验需自备 Linux 环境与开源 EDA 工具链。",
-  "covers": "中文的 RTL→SoC 全流程讲义：F 阶段数字逻辑与状态机、E 阶段 HDL/处理器设计/E4“处理器的仿真和验证”（以 difftest 协同仿真与波形调试为主）/E7 总线与 SoC/E8 后端物理设计、B2 时序分析和优化、D6 从 RTL 到可流片版图。对本技能只是局部覆盖：只有 E4 属于设计验证（功能仿真+对比测试），不含 SVA/断言、覆盖率驱动验证、受约束随机、UVM 与形式验证/等价性检查——这五项正是收窄后技能的主体，必须用英文主资源。"
+  "access": "Free: lecture notes, reveal.js slides, and Bilibili recordings are public; labs require a self-provided Linux environment and open-source EDA toolchain.",
+  "covers": "Chinese full-flow RTL-to-SoC lecture notes: Stage F digital logic and state machines, Stage E HDL/processor design / E4 'Processor Simulation and Verification' (focused on difftest co-simulation and waveform debugging) / E7 buses and SoC / E8 back-end physical design, B2 timing analysis and optimization, D6 RTL to tape-out layout. Provides only partial coverage for this skill: only E4 belongs to design verification (functional simulation + differential testing), omitting SVA/assertions, coverage-driven verification, constrained random, UVM, and formal verification/equivalence checking—the five pillars that form the core of the narrowed skill and require the primary English resource."
  },
  "courses": [
   {

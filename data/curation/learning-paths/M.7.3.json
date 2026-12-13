@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "最优化问题模型与分类、凸集与凸函数、线性规划与单纯形、对偶理论；无约束极值条件、约束极值问题的最优性条件、对偶及鞍点问题；一维搜索、最速下降、牛顿、共轭方向、拟牛顿、坐标轮换、Zoutendijk 可行方向、Rosen 投影梯度、Frank–Wolfe、外点／内点罚函数。",
-   "access": "B 站免费观看，35 讲（约 26.8 小时），中文授课；课程说明为西南科技大学理学院最优控制与数据智能团队录制，课件与代码在 GitHub；上传者「龙强老师」为教师本人账号。字幕未核对。",
+   "covers": "Optimization problem models and classification, convex sets and convex functions, linear programming and the simplex method, duality theory; unconstrained extremum conditions, optimality conditions for constrained extremum problems, duality and saddle-point problems; 1D line search, steepest descent, Newton, conjugate directions, quasi-Newton, coordinate descent, Zoutendijk's feasible directions, Rosen's projected gradient, Frank–Wolfe, and exterior/interior penalty methods.",
+   "access": "Free to watch on Bilibili, 35 lectures (approx. 26.8 hours), taught in Chinese; course notes state it was recorded by the Optimal Control and Data Intelligence team at the School of Science, Southwest University of Science and Technology, with slides and code on GitHub; uploader \"Teacher Long Qiang\" is the instructor's own account. Subtitles unchecked.",
    "publisher": "西南科技大学理学院 龙强（B 站账号：龙强老师）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1e64y1Y7Sr/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "无约束方法（梯度、共轭方向、Newton、拟 Newton）、约束方法（可行方向、投影、内点、Lagrange 乘子）、凸分析、Lagrangian 松弛、不可微优化、最优性条件（局部／全局）、Lagrange 乘子理论与对偶、在整数规划中的应用。",
-   "access": "OCW 免费，无须注册；Lecture Notes 可整包下载、Assignments。无影片；影片字幕不适用。",
+   "covers": "Unconstrained methods (gradient, conjugate direction, Newton, quasi-Newton), constrained methods (feasible directions, projection, interior-point, Lagrange multipliers), convex analysis, Lagrangian relaxation, nonsmooth optimization, optimality conditions (local/global), Lagrange multiplier theory and duality, and applications in integer programming.",
+   "access": "Free on OCW, no registration required; Lecture Notes downloadable as a full bundle, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Dimitri P. Bertsekas）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-252j-nonlinear-programming-spring-2003/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "局部与全局最优",
+   "topic": "Local & global optima",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 7.1–7.2 讲一阶／二阶必要与充分条件；英文 6.252J 的 optimality conditions 对应。"
+   "note": "Chinese 7.1–7.2 cover first-order/second-order necessary and sufficient conditions; English 6.252J's optimality conditions correspond."
   },
   {
-   "topic": "鞍点",
+   "topic": "saddle points",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有两讲专讲对偶与鞍点；英文 6.252J 在 multiplier theory／duality 中处理鞍点。"
+   "note": "Chinese has two lectures dedicated to duality and saddle points; English 6.252J handles saddle points within multiplier theory/duality."
   },
   {
-   "topic": "非凸约束",
+   "topic": "nonconvex constraints",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "非凸约束按一般非线性约束（不假设凸性）理解；中文 7.2／12／13 与英文 constrained methods 都处理。"
+   "note": "Nonconvex constraints are understood as general nonlinear constraints (without assuming convexity); both Chinese 7.2/12/13 and English constrained methods handle them."
   },
   {
-   "topic": "全局方法与复杂性",
+   "topic": "global methods & complexity",
    "stage": "extension",
    "zh": [
     {
@@ -108,11 +108,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Course Description 没有 global optimization 或 complexity 章节",
+     "section": "Course Description has no chapters on global optimization or complexity",
      "extent": "partial"
     }
    ],
-   "note": "依 boundary：「鞍点逃逸与复杂性是後续专题，不能把课程简介未单列这些词当成已提供完整专题材料」，故标 extension。中英文主课都只到局部最优性与算法，没有连续全局优化（空间分支定界）与复杂度下界；此项为真实缺口。"
+   "note": "Marked extension per boundary: \"saddle-point escape and complexity are follow-up topics; omitting these words in course descriptions must not be treated as providing complete topical materials\". Both Chinese and English main courses stop at local optimality and algorithms, lacking continuous global optimization (spatial branch-and-bound) and complexity lower bounds—this item is a genuine gap."
   }
  ],
  "routes": {
@@ -175,6 +175,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "非凸优化",
- "description": "局部与全局最优、鞍点、非凸约束、全局方法与复杂性。",
+ "description": "Local & global optima; saddle points; nonconvex constraints; global methods & complexity",
  "applied_additions": []
 }

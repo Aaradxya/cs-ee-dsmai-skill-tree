@@ -1,13 +1,13 @@
 {
  "id": "M.4.4",
  "resource": {
-  "title": "CMSC 754 Computational Geometry（University of Maryland, Fall 2023, Dave Mount）— 课程主页 + 全套讲义 PDF",
+  "title": "CMSC 754 Computational Geometry (University of Maryland, Fall 2023, Dave Mount) — course homepage + full set of lecture notes PDFs",
   "url": "https://www.cs.umd.edu/class/fall2023/cmsc754/",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "凸包（Graham/Jarvis/Chan 与下界）、线段求交、多边形三角剖分、半平面交与点线对偶、低维线性规划、梯形分解与点定位、Voronoi 图、Delaunay 三角剖分及构造、直线/超平面排列、范围搜索与 kd-树/正交范围树、WSPD、coresets、采样与 VC 维、运动规划。对应收窄后的凸包/线段求交/三角剖分/Voronoi/Delaunay/范围搜索；课程描述与 20 讲讲义里都没有曲面网格处理，几何处理不属本资源。",
-  "access": "课程主页与 20 讲讲义 PDF 公开；整套讲义 PDF 版权声明允许为教育目的免费复制与分发；无视频。"
+  "covers": "Convex hulls (Graham/Jarvis/Chan and lower bounds), line segment intersection, polygon triangulation, half-plane intersection and point-line duality, low-dimensional linear programming, trapezoidal decomposition and point location, Voronoi diagrams, Delaunay triangulation and construction, line/hyperplane arrangements, range searching and kd-trees/orthogonal range trees, WSPD, coresets, sampling and VC dimension, motion planning. Corresponds to the narrowed scope of convex hulls/segment intersection/triangulation/Voronoi/Delaunay/range searching; neither the course description nor the 20 lecture notes cover surface mesh processing, so geometry processing does not belong to this resource.",
+  "access": "Course homepage and 20 lecture note PDFs are public; the copyright notice on the full set of lecture note PDFs permits free copying and distribution for educational purposes; no videos."
  },
  "zh_alt": {
   "title": "OI Wiki：计算几何（凸包、三角剖分含 Delaunay/Voronoi）",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "免费在线阅读（CC BY-SA 4.0）；无视频；条目偏竞赛与工程算法，定理与复杂度论证不如英文课程系统。",
-  "covers": "二维/三维计算几何基础、凸包（Andrew 算法）、三角剖分（Delaunay 三角剖分与 Voronoi 图及对偶关系）、半平面交、旋转卡壳、平面最近点对、最小圆覆盖、反演变换；扫描线页只讲矩形面积并与二维数点，不是线段求交；范围搜索/点定位/排列没有对应条目。"
+  "access": "Free online reading (CC BY-SA 4.0); no videos; entries favor competitive programming and engineering algorithms, theorem and complexity arguments less systematic than English courses.",
+  "covers": "2D/3D computational geometry fundamentals, convex hulls (Andrew's algorithm), triangulation (Delaunay triangulation and Voronoi diagrams with duality), half-plane intersection, rotating calipers, closest pair of points in the plane, minimum enclosing circle, and inversion transformation; the sweep-line page covers only rectangle area union and 2D point counting rather than line-segment intersection; range searching, point location, and arrangements have no corresponding entries."
  },
  "courses": [
   {

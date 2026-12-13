@@ -1,7 +1,7 @@
 {
  "id": "S.1.3",
  "name": "现代密码与隐私计算专题",
- "description": "可证明安全、零知识、安全多方计算、同态加密和后量子密码。",
+ "description": "Provable security; zero-knowledge proofs; secure multi-party computation; homomorphic encryption & post-quantum crypto",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "L1–L4 Foundations（OWF、PRG、hardcore bits、PRF、PRP、commitment）；L5–L8 cryptanalysis 与椭圆曲线/配对；L9–L13 Zero Knowledge（交互式证明、Sigma 协议、Fiat-Shamir、多项式承诺、IOP）；L14–L16 MPC（OT 与混淆电路、秘密分享、PIR）；L17–L18 Lattice（LWE、Regev、全同态加密）。",
-   "access": "课程主页、schedule 与 problem sets 免费公开，无需注册；英文授课，讲义在站上（视频/字幕未核对）。",
+   "covers": "L1–L4 Foundations (OWF, PRG, hardcore bits, PRF, PRP, commitment); L5–L8 cryptanalysis and elliptic curves/pairings; L9–L13 Zero Knowledge (interactive proofs, Sigma protocols, Fiat-Shamir, polynomial commitments, IOP); L14–L16 MPC (OT and garbled circuits, secret sharing, PIR); L17–L18 Lattice (LWE, Regev, fully homomorphic encryption).",
+   "access": "Course homepage, schedule, and problem sets are publicly free without registration; taught in English, lecture notes are on the site (videos/subtitles not verified).",
    "publisher": "Stanford University",
    "evidence": {
     "url": "https://cs355.stanford.edu/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "第8章 可证明安全理论的初步知识；第9章 研究前沿：属性基加密、全同态加密、后量子密码学。只有概览，没有零知识证明与安全多方计算的单元。",
-   "access": "中国大学MOOC 免费注册学习；“认证学习”证书收费；视频按开课学期提供，字幕未核对。",
+   "covers": "Chapter 8 Preliminaries of Provable Security Theory; Chapter 9 Research Frontiers: attribute-based encryption, fully homomorphic encryption, post-quantum cryptography. Provides only an overview, without units on zero-knowledge proofs or secure multi-party computation.",
+   "access": "Free to study on Chinese University MOOC upon registration; \"Certified Learning\" certificate is paid; videos provided by active term, subtitles unchecked.",
    "publisher": "电子科技大学（课程团队）；教材 杨波《现代密码学》第5版",
    "evidence": {
     "url": "https://www.icourse163.org/course/UESTC-1003046001",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "alternative",
-   "covers": "三周共学：ZKP 历史与基本概念、Circom 电路入门、ZK 应用（zkRollup）与简单实现；定位写的是“初步了解 ZK 是什么……能够成功完成一些产品的开发”，属入门共学，不含多项式承诺/IOP/归约证明。",
-   "access": "免费公开 GitHub 仓库（中文 README 与每周任务）；共学时间 2024-07-29 至 08-18，报名已结束，材料仍可自学。",
+   "covers": "Three-week study group: history and basic concepts of ZKP, intro to Circom circuits, ZK applications (zkRollup) and simple implementations; positioned as 'getting a preliminary grasp of what ZK is… and being able to build some products', an introductory cohort without polynomial commitments, IOPs, or reduction proofs.",
+   "access": "Free public GitHub repository (Chinese README and weekly tasks); study-group period was 2024-07-29 to 08-18 (registration closed, materials remain available for self-study).",
    "publisher": "LXDAO 社区（发起人 Coooder）",
    "evidence": {
     "url": "https://raw.githubusercontent.com/IntensiveCoLearning/ZK/main/README.md",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "教程目录含 SPU 基础、拆分学习、隐私求交与“隐语SecretFlow实际场景MPC算法开发实践”培训资料；讲的是 MPC/隐私计算的工程落地与 API 用法，不讲 OT/混淆电路/秘密分享协议本身与安全性证明。",
-   "access": "文档免费在线阅读；跑通示例需安装隐语并准备计算节点，生产使用另有部署成本。",
+   "covers": "The tutorial TOC covers SPU basics, split learning, Private Set Intersection (PSI), and training materials on \"Practical MPC Algorithm Development in Real-World Scenarios with SecretFlow\"; focuses on engineering deployment and API usage of MPC/privacy-preserving computation, rather than OT/garbled circuits/secret-sharing protocols themselves or security proofs.",
+   "access": "Documentation is free to read online; running through examples requires installing SecretFlow and preparing compute nodes, and production use has separate deployment costs.",
    "publisher": "蚂蚁集团 / SecretFlow 开源项目",
    "evidence": {
     "url": "https://secretflow.readthedocs.io/zh-cn/stable/tutorial/index.html",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "以形式化方法定义安全性：Kerckhoffs 原则与攻击场景（COA/KPA/CPA/CCA）→ 完善保密与完美不可区分性 → 语义安全与窃听不可区分实验 PrivK^eav → 计算安全与“原则三：严格的安全证明”（规约方法：假设敌手攻破方案则构造 PPT 算法解困难问题）→ 伪随机性、伪随机发生器 PRG 的定义（扩展性 + PPT 不可区分）→ 用 PRG 构造定长加密方案并给出归约证明（含完整概率推导）。",
-   "access": "免费网页，无需注册；简体中文（含 LaTeX 公式）；作者为哈工大课程学习者整理的个人笔记，非学校官方发布。",
+   "covers": "Formalizes security definitions: Kerckhoffs' principle and attack models (COA/KPA/CPA/CCA) → perfect secrecy and perfect indistinguishability → semantic security and the eavesdropping indistinguishability experiment PrivK^eav → computational security and 'Principle 3: Rigorous Proofs of Security' (reduction methodology: assuming an adversary breaks the scheme, construct a PPT algorithm to solve a hard problem) → pseudorandomness and definition of pseudorandom generators (PRGs: expansion + PPT indistinguishability) → constructing a fixed-length encryption scheme from a PRG with a full reduction proof (including complete probability derivations).",
+   "access": "Free webpage, no registration required; Simplified Chinese (with LaTeX formulas); personal notes compiled by a HIT course learner, not an official university release.",
    "publisher": "Ruan Xingzhi（个人博客 ruanx.net，笔记内容对应哈工大 2020 年密码学课程）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第三期 单向函数&陷门函数（BV1A82XBiEwF）→ 第七期 伪随机生成器 PRG（BV1dimuBiEgp）→ 第八期 密码学安全伪随机数生成器 CSPRNG（BV1gcmEBHEbQ）→ 第九期 伪随机函数 PRF（BV11fmRB7EqP）：补齐 OWF→PRG→PRF 这条可证明安全最常用的构造链。",
-   "access": "B 站免费观看，UP 主 EithanSolace（个人账号，非学校/平台官方课）；每期 5–8 分钟；口播语言与字幕未核对（视频页未显示字幕轨）。",
+   "covers": "Episode 3 One-Way Functions & Trapdoor Functions (BV1A82XBiEwF) -> Episode 7 Pseudorandom Generators PRG (BV1dimuBiEgp) -> Episode 8 Cryptographically Secure Pseudorandom Number Generators CSPRNG (BV1gcmEBHEbQ) -> Episode 9 Pseudorandom Functions PRF (BV11fmRB7EqP): completes the most commonly used construction chain OWF -> PRG -> PRF in provable security.",
+   "access": "Free to watch on Bilibili, uploader EithanSolace (personal account, not a university/platform official course); 5-8 minutes per episode; spoken language and subtitles unchecked (no subtitle track shown on the video page).",
    "publisher": "B 站 UP 主 EithanSolace（个人科普系列，2025-12 起更新）",
    "reupload": false,
    "evidence": {
@@ -118,8 +118,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "52 分钟中文讲授，页面列出大纲：1 证明与知识（交互式证明与“知识的证明”的区别）、2 阿里巴巴的洞穴（零知识的直观模型）、3 什么是零知识性（完备性/可靠性/零知识性）、4 如何构造零知识证明；配社区文字稿。",
-   "access": "B 站免费观看；讲解为中文（清华博士生中文分享），字幕未核对；另附 bounty 页与社区文字稿链接。",
+   "covers": "52-minute Chinese lecture, syllabus listed on page: 1 Proofs and Knowledge (difference between interactive proofs and \"proofs of knowledge\"), 2 Ali Baba's Cave (intuitive model of zero knowledge), 3 What Is Zero-Knowledge (completeness/soundness/zero-knowledge), 4 How to Construct Zero-Knowledge Proofs; accompanied by a community transcript.",
+   "access": "Free to watch on Bilibili; explained in Chinese (Chinese sharing by a Tsinghua PhD student), subtitles unchecked; also links to the bounty page and community transcript.",
    "publisher": "DoraHacks（华语开发者社区）Hacker Dōjo，主讲 Sputnik（清华大学密码学博士）",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "系列中的非交互化一篇：回顾 Schnorr 协议（Sigma 类协议的承诺—挑战—响应三步）、从零知识性到 NIZK、随机预言机（Random Oracle）“重建信任”、Fiat-Shamir 变换（从 Public-Coin 到 NIZK）与其安全隐患、公共参考串 CRS 作为另一种信任根基；前序篇讲交互式证明与地图三染色。",
-   "access": "免费网页，无需注册；简体中文；文中含公式与协议步骤。",
+   "covers": "The non-interactive installment in the series: reviews the Schnorr protocol (the commit-challenge-response three-step structure of Sigma protocols), from zero-knowledge to NIZK, \"rebuilding trust\" with the Random Oracle, the Fiat-Shamir transform (from Public-Coin to NIZK) and its security pitfalls, and the Common Reference String (CRS) as another root of trust; the preceding installment covers interactive proofs and graph 3-coloring.",
+   "access": "Free webpage, no registration required; Simplified Chinese; includes formulas and protocol steps.",
    "publisher": "SECBIT（安比实验室，区块链安全研究团队）官方博客",
    "reupload": false,
    "evidence": {
@@ -156,8 +156,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "90 分钟 ZK 训练营课程的全文精讲：多项式承诺（定义、Correctness/Soundness/Zero-knowledge 三性质、KZG 承诺的 setup—commit—验证三步与双线性配对验证）、数论基础（素数、模运算）、PLONK 协议、SNARK 类协议（non-universal）、STARK 协议。",
-   "access": "免费网页，无需注册；简体中文；由 LatticeX 在智源社区发布课程精讲全文（原课为英文授课的 90 分钟小班课，中文稿件为课堂精讲整理）。",
+   "covers": "In-depth walkthrough of a 90-minute ZK bootcamp session: polynomial commitments (definition; Correctness/Soundness/Zero-knowledge properties; KZG commitment setup–commit–verify three steps and bilinear pairing verification), number theory basics (primes, modular arithmetic), PLONK protocol, SNARK-family protocols (non-universal), and STARK protocols.",
+   "access": "Free webpage, no registration required; Simplified Chinese; full lecture digest published by LatticeX on BAAI Hub (original was a 90-minute seminar taught in English; Chinese write-up is a curated lecture digest).",
    "publisher": "PrivacyIN（隐私研究院 ZK 训练营）/ LatticeX，发布平台：智源社区（北京智源人工智能研究院）",
    "reupload": false,
    "evidence": {
@@ -175,8 +175,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "（一）安全多方计算应用场景（百万富翁、电子投票 FOO、隐私数据挖掘、PSI 等）；（二）攻击者模型与 Shamir(t,n) 秘密共享（半诚实/恶意、t<n/2 与 t<n/3 门限结构、计算意义 vs 信息论意义安全、拉格朗日插值恢复）；（三）不经意传输与混淆电路（OT 的 RSA 式构造与逐步算例、混淆电路逐门加密真值表与打乱）；（十一）共享随机数与比特分享、多方比较。",
-   "access": "免费网页，无需注册；简体中文；系列文章由 LatticeX 在智源社区连载，含数字算例。",
+   "covers": "(1) Application scenarios of secure multi-party computation (millionaires' problem, FOO e-voting, privacy-preserving data mining, PSI, etc.); (2) adversary models and Shamir(t,n) secret sharing (semi-honest/malicious, t<n/2 and t<n/3 threshold structures, computational vs. information-theoretic security, Lagrange interpolation reconstruction); (3) oblivious transfer and garbled circuits (RSA-style OT construction with step-by-step worked example, gate-by-gate truth table encryption and permutation in garbled circuits); (11) shared random numbers, bit sharing, and multi-party comparison.",
+   "access": "Free webpage, no registration required; Simplified Chinese; article series published by LatticeX on BAAI Hub, including worked numerical examples.",
    "publisher": "LatticeX（PlatON 基金会技术团队），发布平台：智源社区（北京智源人工智能研究院）",
    "reupload": false,
    "evidence": {
@@ -194,8 +194,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "48 分钟中文讲座，讲全同态加密所需的格密码数学基础（格、格上困难问题与 LWE 类假设的数学准备）。",
-   "access": "B 站免费观看（DappLearning 账号，华语开发者教育社区）；口播语言与字幕未核对。",
+   "covers": "48-minute Chinese lecture covering the lattice cryptography mathematical foundations required for fully homomorphic encryption (lattices, hard lattice problems, and mathematical preliminaries for LWE-type assumptions).",
+   "access": "Free to watch on Bilibili (DappLearning account, Chinese-speaking developer education community); spoken language and subtitles unchecked.",
    "publisher": "DappLearning（华语开发者学习社区）",
    "reupload": false,
    "evidence": {
@@ -213,8 +213,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "80 分钟中文讲座：后量子密码学的必要性（Shor 算法威胁）与格基加密方案。",
-   "access": "B 站免费观看；简介只给出“夸父量子计算云平台 https://quafu.baqis.ac.cn”链接，主讲人与单位未在页面写明；口播语言与字幕未核对。",
+   "covers": "80-minute Chinese talk: the necessity of post-quantum cryptography (Shor's algorithm threat) and lattice-based encryption schemes.",
+   "access": "Free to watch on Bilibili; description only links to the Quafu Quantum Computing Cloud Platform (https://quafu.baqis.ac.cn), without stating the speaker or affiliation on the page; spoken language and subtitles unchecked.",
    "publisher": "B 站账号“新星云网络”（简介链接指向北京量子信息科学研究院夸父量子计算云平台）",
    "reupload": false,
    "evidence": {
@@ -232,8 +232,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "180 分钟专题讲授 BGV 方案的自举（bootstrapping）算法，即全同态加密中最关键的重加密/噪声刷新步骤。",
-   "access": "B 站免费观看（UP 主 Fuxk-Hack，个人账号）；页面无简介，口播语言与字幕未核对。",
+   "covers": "180-minute focused lecture on the bootstrapping algorithm of the BGV scheme, i.e., the critical recryption/noise-refresh step in fully homomorphic encryption.",
+   "access": "Free to watch on Bilibili (uploader Fuxk-Hack, personal account); no page description; spoken language and subtitles unchecked.",
    "publisher": "B 站 UP 主 Fuxk-Hack（个人账号）",
    "reupload": false,
    "evidence": {
@@ -246,7 +246,7 @@
  ],
  "topics": [
   {
-   "topic": "可证明安全",
+   "topic": "Provable security",
    "stage": "core",
    "zh": [
     {
@@ -268,14 +268,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L1–L4 Foundations（OWF/PRG/PRF、commitment 与安全定义）",
+     "section": "L1–L4 Foundations (OWF/PRG/PRF, commitments, and security definitions)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有一章“初步知识”的概览，没有 OWF→PRG→PRF 的构造链与归约练习；英文 L1–L4 是研究生起点。；这份课程笔记把可证明安全讲成可跟着推的链条：先用 PrivK 实验把“安全”写成可判定的游戏（完美不可区分 → 语义安全 → 计算不可区分），再给出规约证明的标准套路（假设敌手攻破方案则构造 PPT 算法解困难问题，用不可忽略概率推出矛盾），最后用 PRG 构造加密方案并完整走一遍归约证明。旧结论说中文缺“安全定义与归约练习”，此材料正好补上这一层。；负责补构造链的“OWF→PRG→PRF”一段：单向函数与陷门函数的定义与用途、PRG 的扩展性与不可区分性、CSPRNG、PRF 与 PRP 的区别与用途。与 r7-zh1 的形式化定义和归约练习合起来，中文可以完整走完“定义—假设—构造—归约”的入门闭环。"
+   "note": "Chinese only had an overview chapter \"Preliminary Knowledge\", lacking the OWF -> PRG -> PRF construction chain and reduction exercises; English L1–L4 are graduate-level starting points; these course notes turn provable security into a followable chain of derivations: first using the PrivK experiment to write \"security\" as a decidable game (perfect indistinguishability -> semantic security -> computational indistinguishability), then giving the standard template for reduction proofs (assuming an adversary breaks the scheme, construct a PPT algorithm solving a hard problem and derive a contradiction via non-negligible probability), and finally constructing an encryption scheme from a PRG and walking through the full reduction proof. The prior conclusion noted Chinese lacked \"security definitions and reduction exercises\", which this material fills; covers the \"OWF -> PRG -> PRF\" segment of the construction chain: definitions and uses of one-way and trapdoor functions, PRG expansion and indistinguishability, CSPRNGs, and differences/uses of PRF vs. PRP. Combined with r7-zh1's formal definitions and reduction exercises, Chinese can complete the full introductory loop of \"definition—assumption—construction—reduction\"."
   },
   {
-   "topic": "零知识",
+   "topic": "zero-knowledge proofs",
    "stage": "core",
    "zh": [
     {
@@ -302,14 +302,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L9–L13 交互式证明与 ZK、Sigma、Fiat-Shamir、多项式承诺、IOP",
+     "section": "L9–L13 interactive proofs and ZK, Sigma protocols, Fiat-Shamir, polynomial commitments, IOP",
      "extent": "covered"
     }
    ],
-   "note": "中文只有社区共学的入门周（讲“ZK 是什么”和电路），没有完备性/可靠性/零知识性的形式定义与证明。；负责“零知识是什么”的直觉与三性质：交互式证明与知识的证明的区别、洞穴模型、完备性/可靠性/零知识性，以及构造 ZKP 的基本思路。；负责“Sigma 类协议与交互→非交互”这一段：Schnorr 协议给出承诺—挑战—响应的 Sigma 结构，Fiat-Shamir 变换把公开掷币协议变成 NIZK，并讲清随机预言机假设的边界（含反例）与 CRS 这条替代信任根基。；负责“多项式承诺与 zkSNARK/STARK 构造”这一段：多项式承诺的定义与三性质、KZG 的具体构造与验证式、PLONK 与 STARK 的设计原理；配合 r7-zh4 的 Fiat-Shamir，中文可以覆盖旧结论所说缺的“多项式承诺与 IOP 类构造”的入门层次（IOP 只在 PLONK/STARK 语境出现，未单独讲 IOP 抽象模型）。"
+   "note": "Chinese only had community study-group intro weeks (explaining \"what ZK is\" and circuits) without formal definitions or proofs of completeness/soundness/zero-knowledge; covers intuition and the three properties of \"what is zero-knowledge\": difference between interactive proofs and proofs of knowledge, the cave model, completeness/soundness/zero-knowledge, and basic ideas for constructing ZKPs; covers \"Sigma protocols and interactive -> non-interactive\": Schnorr's protocol gives the commit–challenge–response Sigma structure, the Fiat–Shamir transform turns public-coin protocols into NIZKs, and it explains boundaries of the random oracle assumption (including counterexamples) and CRS as an alternative trust anchor; covers \"polynomial commitments and zkSNARK/STARK constructions\": definition and three properties of polynomial commitments, concrete KZG construction and verification equation, and design principles of PLONK and STARK; paired with r7-zh4's Fiat–Shamir, Chinese covers the introductory level of \"polynomial commitments and IOP-style constructions\" noted as missing earlier (IOP appears only in the PLONK/STARK context, without a standalone abstract IOP model)."
   },
   {
-   "topic": "安全多方计算",
+   "topic": "secure multi-party computation",
    "stage": "core",
    "zh": [
     {
@@ -326,14 +326,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L14 OT 与混淆电路；L15 秘密分享；L16 PIR",
+     "section": "L14 OT and garbled circuits; L15 secret sharing; L16 PIR",
      "extent": "covered"
     }
    ],
-   "note": "本轮未找到免费中文 MPC 课程；中文材料多为联邦学习/隐私计算产品文档（SecretFlow 等），讲系统用法而非 MPC 协议与安全性证明，故不映射为已覆盖。；这套连载把 MPC 讲成完整的技术体系：安全目标与应用场景 → 攻击者模型（半诚实/恶意、计算意义/信息论意义、(t,n) 门限结构）→ 两个主构造（Shamir 秘密共享 + 拉格朗日恢复；OT 的具体构造与算例 + 混淆电路逐门加密真值表）→ 比较等基础模块。旧结论说中文只有产品用法与联邦学习，这里补上了协议与模型层面的教学。"
+   "note": "This round found no free Chinese MPC course; Chinese materials were mostly federated-learning/privacy-computing product docs (SecretFlow, etc.) teaching system usage rather than MPC protocols and security proofs, so they were not mapped as covered; this serialization turns MPC into a complete technical system: security goals and application scenarios -> adversary models (semi-honest/malicious, computational/information-theoretic, (t,n)-threshold) -> two main constructions (Shamir secret sharing + Lagrange reconstruction; concrete OT construction and worked example + garbled circuits encrypting truth tables gate by gate) -> basic building blocks like comparison. Earlier conclusions said Chinese only had product usage and federated learning; this fills in protocol- and model-level instruction."
   },
   {
-   "topic": "同态加密和后量子密码",
+   "topic": "homomorphic encryption & post-quantum crypto",
    "stage": "core",
    "zh": [
     {
@@ -365,11 +365,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "L17 LWE 与 Regev 加密；L18 全同态加密",
+     "section": "L17 LWE and Regev encryption; L18 fully homomorphic encryption",
      "extent": "covered"
     }
    ],
-   "note": "中文是“前沿方向”一节的概览，没有 LWE 困难性、Regev 构造与 FHE bootstrapping；后量子部分也只点名方向。；只覆盖 FHE 的格密码数学准备（格、格上困难问题与 LWE 类假设的直观与定义），既没有 Regev 构造的逐步推导，也没有自举与 PQC 标准化；r7-zh8（后量子密码学与格基加密，80 分钟）与 r7-zh9（BGV 自举算法选讲，3 小时）分别覆盖 PQC/格基加密与自举，但三者是零散讲座、无体系，故该知识点整体记 partial 并列入 unresolved。；三场中文专题讲座分别讲全同态加密依赖的格密码数学、格基后量子加密、BGV 方案与自举；它们是讲座而不是学期课，但都专讲这一知识点，入门范围足够。电子科大《现代密码学》第 8–9 章作背景。；后量子密码部分。；同态加密方案与自举部分。"
+   "note": "Chinese only had an overview in a \"Frontiers\" section, lacking LWE hardness, Regev's construction, and FHE bootstrapping, while post-quantum cryptography was only mentioned by name; covers only the lattice-cryptography math prerequisites for FHE (lattices, hard lattice problems, and intuition/definitions of LWE-type assumptions) without step-by-step Regev construction, bootstrapping, or PQC standardization; r7-zh8 (Post-Quantum Cryptography and Lattice-Based Encryption, 80 min) and r7-zh9 (Selected Lecture on BGV Bootstrapping, 3 h) cover PQC/lattice encryption and bootstrapping respectively, but all three are scattered lectures without a cohesive curriculum, so this item is marked partial overall and listed in unresolved; three Chinese topical lectures respectively cover lattice-cryptography math required for FHE, lattice-based post-quantum encryption, and the BGV scheme with bootstrapping—though lectures rather than a semester course, each focuses specifically on this knowledge point and suffices for an introductory scope, with UESTC Modern Cryptography Ch. 8–9 as background; post-quantum cryptography part; homomorphic encryption schemes and bootstrapping part."
   }
  ],
  "routes": {
@@ -428,15 +428,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "L1–L4：从 OWF 构造 PRG/PRF/PRP，写一次归约证明；L4 承诺方案要能说明 hiding/binding。"
+     "read": "L1–L4: construct PRG/PRF/PRP from OWF and write out one reduction proof; for L4 commitment schemes, be able to explain hiding/binding."
     },
     {
      "source": "en1",
-     "read": "L9–L13：交互式证明 → Sigma → Fiat-Shamir → 多项式承诺 → IOP，每步手推一个协议并指出可靠性来源。"
+     "read": "L9–L13: interactive proofs → Sigma protocols → Fiat-Shamir → polynomial commitments → IOP; derive one protocol by hand at each step and identify the source of soundness."
     },
     {
      "source": "en1",
-     "read": "L14–L16：OT/混淆电路、秘密分享、PIR 各实现一个玩具版本；L17–L18：用 LWE 参数算一次噪声增长，理解 Regev 与 FHE 的瓶颈。"
+     "read": "L14–L16: implement a toy version each of OT/garbled circuits, secret sharing, and PIR; L17–L18: compute noise growth once using LWE parameters to understand the bottleneck of Regev encryption and FHE."
     }
    ],
    "gaps": []

@@ -2,11 +2,11 @@
  "id": "A.1.1",
  "resource": {
   "tier": "website",
-  "title": "Artificial Intelligence: Foundations of Computational Agents（Poole & Mackworth, 3rd ed.，全文在线免费）",
+  "title": "Artificial Intelligence: Foundations of Computational Agents (Poole & Mackworth, 3rd ed., free full text online)",
   "url": "https://artint.info/3e/html/ArtInt3e.html",
   "lang": "en",
   "free": true,
-  "covers": "剑桥大学出版社授权、CC BY-NC-ND 的完整 HTML 教材网站（可按章在线阅读，另配代码与练习）。第 3 章 Searching for Solutions：问题求解即搜索、状态空间、图搜索与通用搜索算法、无信息搜索（BFS/DFS/最低代价）、启发式（informed）搜索、剪枝与搜索改进；第 4 章 Reasoning with Constraints：约束网与软/硬约束、用搜索解 CSP、相容性算法（约束传播）、domain splitting、变量消去、局部搜索与群体方法、约束优化；第 6 章 Deterministic Planning：状态/动作/目标表示、前向规划、回归规划、把规划转成 CSP 求解、偏序规划。不确定条件下的规划与强化学习在第 12–13 章（属节点 D3 的上沿）。",
+  "covers": "Complete HTML textbook website licensed by Cambridge University Press under CC BY-NC-ND (readable online by chapter, with accompanying code and exercises). Chapter 3 Searching for Solutions: problem solving as search, state spaces, graph search and generic search algorithms, uninformed search (BFS/DFS/lowest-cost), heuristic (informed) search, pruning and search refinements; Chapter 4 Reasoning with Constraints: constraint networks and soft/hard constraints, solving CSPs with search, consistency algorithms (constraint propagation), domain splitting, variable elimination, local search and population methods, constraint optimization; Chapter 6 Deterministic Planning: state/action/goal representations, forward planning, regression planning, planning as CSP solving, partial-order planning. Planning under uncertainty and reinforcement learning are in Chapters 12–13 (belonging to the upper end of node D3).",
   "verified": true
  },
  "zh_alt": null,

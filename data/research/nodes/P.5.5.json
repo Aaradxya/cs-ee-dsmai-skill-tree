@@ -6,7 +6,7 @@
   "url": "https://graphics.cs.cmu.edu/courses/15-466-f25/",
   "lang": "en",
   "free": true,
-  "covers": "覆盖简介的大部分：Timing + Main Loop（游戏循环与实时模拟）、Asset Pipelines 与 PPU466 sprite pipeline / Blender 到游戏（资源管线）、Scene Graphs、ECS Paradigm（游戏对象与组件架构）、Collision（碰撞检测）、Materials/Lighting/Framebuffers（渲染管线集成）、Sound、Text + Fonts、Linear Blend Skinning（动画集成）、Networking、playtesting（玩法调试与试玩）。未覆盖：刚体动力学/物理引擎的完整数值方法（只讲 collision 判定）、输入与相机没有单列课时（并入 main loop 与场景图）、商业引擎（Unity/Unreal）的具体工具链。",
+  "covers": "Covers most of the overview: Timing + Main Loop (game loops and real-time simulation), Asset Pipelines and PPU466 sprite pipeline / Blender to game, Scene Graphs, ECS Paradigm (game object and component architecture), Collision (collision detection), Materials/Lighting/Framebuffers (rendering pipeline integration), Sound, Text + Fonts, Linear Blend Skinning (animation integration), Networking, and playtesting (gameplay debugging and testing). Not covered: full numerical methods for rigid-body dynamics / physics engines (only collision detection is covered), dedicated lessons for input and camera (folded into main loop and scene graphs), or specific toolchains of commercial engines (Unity/Unreal).",
   "verified": true
  },
  "zh_alt": null,
@@ -39,7 +39,7 @@
    "school": "Kent State University",
    "course": "CS 38101 Introduction to Game Programming",
    "url": "https://catalog.kent.edu/coursesaz/cs/",
-   "prereq_text": "Prerequisite: Minimum C grade in CS 23001.（CS 23001 的官方标题为 \"COMPUTER SCIENCE II: DATA STRUCTURES AND ABSTRACTION\"）",
+   "prereq_text": "Prerequisite: Minimum C grade in CS 23001 (official title: \"COMPUTER SCIENCE II: DATA STRUCTURES AND ABSTRACTION\").",
    "prereq_kind": "required",
    "mapped_ids": [
     "F.1.1"

@@ -2,11 +2,11 @@
  "id": "S.4.1",
  "resource": {
   "tier": "website",
-  "title": "OWASP Web Security Testing Guide (WSTG) v4.2（官方旗舰项目，在线全文，免费）",
+  "title": "OWASP Web Security Testing Guide (WSTG) v4.2 (official flagship project, full text online, free)",
   "url": "https://wstg.owasp.org/v4.2/",
   "lang": "en",
   "free": true,
-  "covers": "完整的测试框架与流程：2.2 Principles of Testing、2.3 Testing Techniques Explained、2.4 Manual Inspections and Reviews、2.5 Threat Modeling、2.10 Security Tests Integrated in Development/Testing Workflows、2.11 Security Test Data Analysis and Reporting（证据整理与报告）；技术面 4.1 Information Gathering（资产与暴露面识别）、4.2 Configuration and Deployment、4.3 Identity Management、4.4 Authentication、4.5 Authorization Testing（目录穿越、绕过授权模式、提权、IDOR）、4.6 Session Management、4.7 Input Validation、4.8 Error Handling、4.9 Cryptography、4.10 Business Logic、4.11 Client-side。",
+  "covers": "Complete testing framework and workflow: 2.2 Principles of Testing, 2.3 Testing Techniques Explained, 2.4 Manual Inspections and Reviews, 2.5 Threat Modeling, 2.10 Security Tests Integrated in Development/Testing Workflows, 2.11 Security Test Data Analysis and Reporting (evidence collection and reporting); technical side: 4.1 Information Gathering (asset and exposure identification), 4.2 Configuration and Deployment, 4.3 Identity Management, 4.4 Authentication, 4.5 Authorization Testing (directory traversal, bypassing authorization schemas, privilege escalation, IDOR), 4.6 Session Management, 4.7 Input Validation, 4.8 Error Handling, 4.9 Cryptography, 4.10 Business Logic, 4.11 Client-side.",
   "verified": true
  },
  "zh_alt": null,

@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "§1 概率论基本概念（样本空间、事件、概率、条件概率、独立性）；§2 离散型随机变量（分布、随机向量、期望方差）；§3 连续型随机变量（分布、期望、一般随机变量与分布函数）；§4 随机变量深入内容（函数分布、协方差、矩母函数、条件分布与条件期望）；§5 大数定律与中心极限定理；§6 数理统计基本概念。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§1 Basic concepts of probability theory (sample spaces, events, probability, conditional probability, independence); §2 Discrete random variables (distributions, random vectors, expectation and variance); §3 Continuous random variables (distributions, expectation, general random variables and distribution functions); §4 Advanced topics on random variables (distributions of functions, covariance, moment generating functions, conditional distributions and conditional expectation); §5 Laws of large numbers and central limit theorem; §6 Basic concepts of mathematical statistics.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "唐聿劼（北京大学工学院 2024–2025 秋季课程；香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%A6%82%E7%8E%87%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "可加性、测度、测度与积分、外测度、Carathéodory 测度、乘积测度与 Fubini；可作「测度化表述」的进阶来源。",
-   "access": "免费观看与下载 50 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "Additivity, measure, measure and integration, outer measure, Carathéodory measure, product measures and Fubini; serves as an advanced source for \"measure-theoretic formulations\".",
+   "access": "Free to watch and download 50 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：刘丰哲）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/105S109",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "概率公理、条件概率与计数；单个与多个随机变量（离散／连续／混合）、矩母函数与特徵函数、随机向量与不等式；极限定理与收敛；数理统计入门。正文网页化，配短视频、在线分布计算器与习题。",
-   "access": "开放获取在线教材，免费；英文；有短视频与习题。",
+   "covers": "Axioms of probability, conditional probability and counting; single and multiple random variables (discrete/continuous/mixed), moment-generating functions and characteristic functions, random vectors and inequalities; limit theorems and convergence; introduction to mathematical statistics. Web-native text paired with short videos, online distribution calculators, and exercises.",
+   "access": "Open-access online textbook, free; English; includes short videos and exercises.",
    "publisher": "Hossein Pishro-Nik（University of Massachusetts Amherst）",
    "evidence": {
     "url": "https://www.probabilitycourse.com/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "抽象测度与 Lebesgue 积分、主要收敛定理、L^p、Radon–Nikodym、乘积测度与 Fubini；可作「测度化表述」的进阶英文来源。",
-   "access": "OCW 免费，无须注册；讲义与习题。",
+   "covers": "Abstract measure and Lebesgue integration, major convergence theorems, L^p spaces, Radon–Nikodym, product measures and Fubini; serves as an advanced English source for \"measure-theoretic formulations\".",
+   "access": "Free on OCW, no registration required; lecture notes and problem sets.",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "概率空间",
+   "topic": "Probability spaces",
    "stage": "core",
    "zh": [
     {
@@ -89,10 +89,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §1.3–§1.8 从样本空间、事件到概率公理与连续性；英文 probabilitycourse 的概率公理章节对应。"
+   "note": "Chinese §1.3–§1.8 progress from sample spaces and events to probability axioms and continuity; the probability axioms chapter of English probabilitycourse corresponds."
   },
   {
-   "topic": "随机变量",
+   "topic": "random variables",
    "stage": "core",
    "zh": [
     {
@@ -108,10 +108,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §2–§4 分离散、连续、一般随机变量与函数分布；英文 probabilitycourse 的 Random Variables 章节对应。"
+   "note": "Chinese §2–§4 separate discrete, continuous, and general random variables as well as distributions of functions; the Random Variables chapter of English probabilitycourse corresponds."
   },
   {
-   "topic": "分布",
+   "topic": "distributions",
    "stage": "core",
    "zh": [
     {
@@ -127,10 +127,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲离散／连续分布、分布函数与二维正态；英文 probabilitycourse 的分布章节对应。"
+   "note": "Chinese covers discrete/continuous distributions, CDFs, and bivariate normal distributions; English probabilitycourse's distributions chapters correspond."
   },
   {
-   "topic": "条件概率",
+   "topic": "conditional probability",
    "stage": "core",
    "zh": [
     {
@@ -146,10 +146,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §1.6–§1.7 与 §4.4 覆盖条件概率、独立性、条件分布与条件期望；英文 conditional probability 章节对应。"
+   "note": "Chinese §1.6–§1.7 and §4.4 cover conditional probability, independence, conditional distributions, and conditional expectation; the English conditional probability chapter corresponds."
   },
   {
-   "topic": "期望与极限定理",
+   "topic": "expectation & limit theorems",
    "stage": "core",
    "zh": [
     {
@@ -165,7 +165,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §2.5／§3.4／§4.3 讲期望、方差、矩母函数，§5 讲大数定律与 CLT；英文 probabilitycourse 的 expectations／limit theorems 章节对应。"
+   "note": "Chinese §2.5/§3.4/§4.3 teach expectation, variance, and moment generating functions, and §5 teaches the Law of Large Numbers and CLT; the expectations / limit theorems chapters of English probabilitycourse correspond."
   }
  ],
  "routes": {
@@ -243,6 +243,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "概率论",
- "description": "概率空间、随机变量、分布、条件概率、期望与极限定理；测度化表述属于深入层。",
+ "description": "Probability spaces; random variables; distributions; conditional probability; expectation & limit theorems; measure-theoretic formulation belongs to deeper layers",
  "applied_additions": []
 }

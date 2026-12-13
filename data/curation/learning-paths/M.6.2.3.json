@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第一章因果关系入门；第二章随机实验；第三章统计学回顾；第四章图因果模型；第五章线性回归；第六章分组与虚拟变量；第七章混淆变量之外；第八章工具变量；第九章不遵从与 LATE；第十章匹配；第十一章倾向性打分；第十二章双稳健估计；第十三章面板数据与固定效应；第十四章双重差分；第十五章合成控制；第十六章断点回归；第十七至二十一章预测模型、异质效应、评估因果模型、即插即用估计量、元学习器。",
-   "access": "中文章节与 Python Notebook 公开（MIT License）；译者 README 说明获得原作者翻译同意；GitHub/Gitee 访问依网络条件。",
+   "covers": "Chapter 1 Introduction to Causality; Chapter 2 Randomized Experiments; Chapter 3 Review of Statistics; Chapter 4 Graphical Causal Models; Chapter 5 Linear Regression; Chapter 6 Grouping and Dummy Variables; Chapter 7 Beyond Confounders; Chapter 8 Instrumental Variables; Chapter 9 Non-Compliance and LATE; Chapter 10 Matching; Chapter 11 Propensity Scores; Chapter 12 Doubly Robust Estimation; Chapter 13 Panel Data and Fixed Effects; Chapter 14 Difference-in-Differences; Chapter 15 Synthetic Control; Chapter 16 Regression Discontinuity; Chapters 17-21 Predictive Models, Heterogeneous Treatment Effects, Evaluating Causal Models, Plug-in Estimators, and Meta-Learners.",
+   "access": "Chinese chapters and Python Notebooks publicly available (MIT License); translator's README states permission was obtained from the original author; GitHub/Gitee access depends on network conditions.",
    "publisher": "Matheus Facure（原作者）；xieliaing（中文译者）",
    "evidence": {
     "url": "https://github.com/xieliaing/CausalInferenceIntro",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Causal Inference: The Mixtape (2nd ed., retitled “The Remix”) — Scott Cunningham, Baylor University（免费在线）",
+   "title": "Causal Inference: The Mixtape (2nd ed., retitled \"The Remix\") — Scott Cunningham, Baylor University (free online)",
    "url": "https://mixtape.scunning.com/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Foundational Ideas（潜在结果与随机化、该用哪种因果推断方法）；Causal Cross-Sectional Designs（DAG 与後门准则、无混淆假设下的匹配／回归／倾向得分、断点回归、工具变量）；Causal Panel Designs（面板方法、双重差分及其复杂变体、合成控制）。",
-   "access": "整本书以网页形式免费开放，附 Stata/R 代码；英文。",
+   "covers": "Foundational Ideas (potential outcomes and randomization, choosing a causal inference method); Causal Cross-Sectional Designs (DAGs and backdoor criterion, matching/regression/propensity scores under unconfoundedness, regression discontinuity, instrumental variables); Causal Panel Designs (panel methods, difference-in-differences and complex variants, synthetic control).",
+   "access": "Entire book is freely open in web format with Stata/R code included; English.",
    "publisher": "Scott Cunningham（Baylor University）",
    "evidence": {
     "url": "https://mixtape.scunning.com/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "随机实验",
+   "topic": "Randomized experiments",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第二章专讲随机实验，英文 Mixtape 的 potential outcomes/randomization 章节对应。"
+   "note": "Chinese Ch. 2 is dedicated to randomized experiments; English Mixtape's potential outcomes/randomization chapter corresponds."
   },
   {
-   "topic": "混杂",
+   "topic": "confounding",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第四、七、十一章从 DAG、混淆到倾向得分；英文 Mixtape 的 DAG／unconfoundedness 章节对应。"
+   "note": "Chinese Ch. 4, 7, and 11 progress from DAGs and confounding to propensity scores; English Mixtape's DAG / unconfoundedness chapters correspond."
   },
   {
-   "topic": "潜在结果",
+   "topic": "potential outcomes",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第一、二、九章讲潜在结果、随机化与 LATE；英文 Mixtape 的 potential outcomes／IV 章节对应。"
+   "note": "Chinese Ch. 1, 2, and 9 cover potential outcomes, randomization, and LATE; English Mixtape's potential outcomes / IV chapters correspond."
   },
   {
-   "topic": "因果图",
+   "topic": "causal graphs",
    "stage": "core",
    "zh": [
     {
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第四章与英文 Mixtape 的 DAG 章节都讲有向无环图与後门准则。"
+   "note": "Both Chinese Ch. 4 and English Mixtape's DAG chapter cover directed acyclic graphs and the backdoor criterion."
   },
   {
-   "topic": "识别与估计",
+   "topic": "identification & estimation",
    "stage": "core",
    "zh": [
     {
@@ -131,7 +131,7 @@
      "extent": "covered"
     }
    ],
-   "note": "识别与估计按 IV、匹配、倾向得分、双稳健、DID、RDD 等方法理解；中英文两本书都有对应章节。"
+   "note": "Identification and estimation are understood as IV, matching, propensity scores, doubly robust estimation, DID, RDD, etc.; both the Chinese and English books have corresponding chapters."
   }
  ],
  "routes": {
@@ -198,6 +198,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "实验设计与因果推断",
- "description": "随机实验、混杂、潜在结果、因果图、识别与估计。",
+ "description": "Randomized experiments; confounding; potential outcomes; causal graphs; identification & estimation",
  "applied_additions": []
 }

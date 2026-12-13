@@ -6,7 +6,7 @@
   "url": "https://www.whitman.edu/mathematics/cgt_online/book/",
   "lang": "en",
   "free": true,
-  "covers": "第 5 章 Graph Theory 覆盖：图的基本概念（度、同构、路与圈）、Euler 回路与迹、Hamilton 圈与路、二分图、树与最优生成树（Kruskal/Prim）、连通性、点/边着色与色多项式、平面图着色（Euler 公式）、有向图；第 4 章 Systems of Distinct Representatives 讲 Hall 定理与匹配（含 Latin squares）。对应节点的图、树、连通性、匹配、着色；网络流与谱图理论只部分/未覆盖。全文 HTML 免费在线阅读，含例题与习题，另有 PDF/LaTeX 源。",
+  "covers": "Ch. 5 Graph Theory covers: basic graph concepts (degrees, isomorphism, walks/paths and cycles), Eulerian circuits and trails, Hamiltonian cycles and paths, bipartite graphs, trees and optimal spanning trees (Kruskal/Prim), connectivity, vertex/edge coloring and chromatic polynomials, planar graph coloring (Euler's formula), directed graphs; Ch. 4 Systems of Distinct Representatives covers Hall's theorem and matchings (including Latin squares). Maps to the node's graphs, trees, connectivity, matching, and coloring; network flows and spectral graph theory are only partially covered or uncovered. Full text freely readable online in HTML with examples and exercises, plus PDF/LaTeX source.",
   "verified": true
  },
  "zh_alt": null,

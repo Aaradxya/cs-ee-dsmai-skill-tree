@@ -2,11 +2,11 @@
  "id": "P.3.2",
  "resource": {
   "tier": "website",
-  "title": "Crafting Interpreters（Robert Nystrom，作者主页免费全文版；页面版权标注 © 2015–2021）",
+  "title": "Crafting Interpreters (Robert Nystrom, free full-text edition on author's homepage; page copyright notice © 2015–2021)",
   "url": "https://craftinginterpreters.com/",
   "lang": "en",
   "free": true,
-  "covers": "全书目录逐章核对：第一部分用 Java 做树遍历解释器（4 Scanning、5 Representing Code、6 Parsing Expressions、7 Evaluating、10 Functions、11 Resolving and Binding、12–13 Classes/Inheritance），第二部分用 C 做字节码虚拟机（14 Chunks of Bytecode、15 A Virtual Machine、16 Scanning on Demand、18 Types of Values、19 Strings、20 Hash Tables、21 Global/Local Variables、24 Calls and Functions（调用栈/栈帧）、25 Closures（upvalue 与堆上环境）、26 Garbage Collection（标记-清除 + 设计笔记『Generational Collectors』）、30 Optimization（NaN boxing、superinstruction））。正好覆盖节点的解释执行、栈与堆、GC 与运行时性能；JIT 与 FFI 不在书里（见 notes）。",
+  "covers": "Chapter-by-chapter TOC check: Part I builds a tree-walk interpreter in Java (4 Scanning, 5 Representing Code, 6 Parsing Expressions, 7 Evaluating, 10 Functions, 11 Resolving and Binding, 12–13 Classes/Inheritance); Part II builds a bytecode VM in C (14 Chunks of Bytecode, 15 A Virtual Machine, 16 Scanning on Demand, 18 Types of Values, 19 Strings, 20 Hash Tables, 21 Global/Local Variables, 24 Calls and Functions [call stack / stack frames], 25 Closures [upvalues and heap environments], 26 Garbage Collection [mark-sweep + design note 'Generational Collectors'], 30 Optimization [NaN boxing, superinstructions]). Directly covers interpreted execution, stack and heap, GC, and runtime performance; JIT and FFI are not in the book (see notes).",
   "verified": true
  },
  "zh_alt": null,

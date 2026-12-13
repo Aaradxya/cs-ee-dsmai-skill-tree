@@ -6,7 +6,7 @@
   "url": "https://tutorial.math.lamar.edu/Classes/CalcIII/CalcIII.aspx",
   "lang": "en",
   "free": true,
-  "covers": "三维坐标系、向量运算（点积/叉积与投影）、空间直线与平面的向量/参数/对称方程、二次曲面（锥面、柱面、椭球、椭圆抛物面）、向量值函数；配套大量例题与练习",
+  "covers": "3D coordinate systems, vector operations (dot/cross products and projections), vector/parametric/symmetric equations of lines and planes in space, quadric surfaces (cones, cylinders, ellipsoids, elliptic paraboloids), and vector-valued functions; paired with extensive worked examples and exercises.",
   "verified": true
  },
  "zh_alt": null,

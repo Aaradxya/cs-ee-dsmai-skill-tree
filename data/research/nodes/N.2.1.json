@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放：讲义、视频讲座（'Video Lectures'）、习题与考试，无需注册",
-  "covers": "讲义按 'Basic Concepts / Quantum Physics in One-dimensional Potentials / One-dimensional Scattering, Angular Momentum & Central Potentials' 三部分组织，覆盖波粒二象性、薛定谔方程、一维势阱与隧穿、谐振子、算符与测量、角动量与氢原子、自旋（自旋 1/2 入门）。不完全覆盖：全同粒子与泡利不相容原理属于后续 8.05（其目录原文 'Prereq: 8.04 or 8.041'），本课只到自旋 1/2 入门",
+  "access": "Free and open on MIT OpenCourseWare: lecture notes, 'Video Lectures', problem sets, and exams, no registration required.",
+  "covers": "Lecture notes are organized into three parts: 'Basic Concepts / Quantum Physics in One-dimensional Potentials / One-dimensional Scattering, Angular Momentum & Central Potentials', covering wave-particle duality, the Schrödinger equation, 1D potential wells and tunneling, the harmonic oscillator, operators and measurement, angular momentum and the hydrogen atom, and spin (introduction to spin-1/2). Incomplete coverage: identical particles and the Pauli exclusion principle belong to the follow-on course 8.05 (whose catalog states 'Prereq: 8.04 or 8.041'); this course only goes up to an introduction to spin-1/2.",
   "publisher": "",
   "subtitles": "",
   "verified": true

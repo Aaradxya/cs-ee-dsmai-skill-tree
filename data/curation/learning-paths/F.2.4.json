@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing（Spring 2021 课程站）",
+   "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing (Spring 2021 course site)",
    "url": "https://www.cs.cmu.edu/~15414/s21/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Schedule 逐条核对：3/18 SAT Solving、3/23 SAT Encodings、4/1 SMT Solving、4/6 SMT Theories、4/8 SMT Encodings、4/13 SMT Quantifiers；每讲有 pdf 讲义与 live code，课程用 Why3 写机器检查的验证代码。前段（Logical Contracts、Data Structures、Ghosts、Semantics、Dynamic Logic、Loops）建立契约与证明规则基础。",
-   "access": "免费公开课程页与讲义链接，无需注册；录像在 YouTube 频道（页面给出入口）。英文字幕状态未核对。",
+   "covers": "Schedule item-by-item check: 3/18 SAT Solving, 3/23 SAT Encodings, 4/1 SMT Solving, 4/6 SMT Theories, 4/8 SMT Encodings, 4/13 SMT Quantifiers; each lecture has PDF notes and live code, and the course uses Why3 to write machine-checked verification code. Earlier units (Logical Contracts, Data Structures, Ghosts, Semantics, Dynamic Logic, Loops) build the foundation of contracts and proof rules.",
+   "access": "Free public course page and lecture note links, no registration required; recordings on a YouTube channel (linked on page). English subtitle status unchecked.",
    "publisher": "Carnegie Mellon University（Ruben Martins、Frank Pfenning）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~15414/s21/schedule.html",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Fall 2026 课表逐条核对：10/8 Sequent Calculus、10/20 Certificates（可检查证明）、10/22 Resolution（归结）、10/27 Equality and Uninterpreted Functions、10/29 Theory Combination，另有 Contracts、Dynamic Logic、Loops、Induction、Predicate Transformers。补 s21 版没有单列的归结与证书/证明检查。",
-   "access": "免费公开课表与讲义链接，无需注册；讲义 pdf 链接在表内。",
+   "covers": "Fall 2026 schedule verified item by item: 10/8 Sequent Calculus, 10/20 Certificates (checkable proofs), 10/22 Resolution, 10/27 Equality and Uninterpreted Functions, 10/29 Theory Combination, plus Contracts, Dynamic Logic, Loops, Induction, and Predicate Transformers. Supplements resolution and certificates/proof checking not listed separately in the s21 edition.",
+   "access": "Free public schedule and lecture note links, no registration required; lecture note PDF links are in the table.",
    "publisher": "Carnegie Mellon University（15-414 教学团队）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~15414/schedule.html",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第一卷《逻辑基础》：函数式编程、逻辑的基本概念（命题/谓词逻辑、真值表与可满足性概念）、计算机辅助定理证明与 Coq；第四卷《QuickChick：用 Coq 进行基于性质的测试》。书中每处细节都是机器验证的证明脚本，正好对应“证明搜索与可检查证明”的中文材料；但不含 SAT 求解算法、SMT 求解器与归结原理。",
-   "access": "免费在线阅读（HTML 版），无需注册；需安装 Rocq/Coq 才能做练习。",
+   "covers": "Volume 1 Logical Foundations: functional programming, basic concepts of logic (propositional/predicate logic, truth tables, and satisfiability), computer-assisted theorem proving and Coq; Volume 4 QuickChick: Property-Based Testing in Coq. Every detail in the book consists of machine-checked proof scripts, directly matching Chinese-side material on \"proof search and checkable proofs\"; however, it does not cover SAT solving algorithms, SMT solvers, or resolution.",
+   "access": "Free online reading (HTML edition), no registration required; requires installing Rocq/Coq to complete exercises.",
    "publisher": "Benjamin C. Pierce 等（UPenn），中文译者项目",
    "evidence": {
     "url": "https://rocq-zh.github.io/SF-zh/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "课程七部分含“经典逻辑推理”，简介写“掌握规则演绎系统和产生式系统的推理技术”，但课程大纲栏为空、无分讲标题，不能确认讲归结原理的讲次与深度。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "The course's seven parts include \"Classical Logic Reasoning\", with the description stating \"mastering reasoning techniques for rule deduction systems and production systems\", but the syllabus field is empty with no per-lecture titles, so the lecture coverage and depth of resolution cannot be confirmed.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "青岛大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/QDU-1206502801",
@@ -81,8 +81,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "约束求解的问题设定（可满足/给赋值/给不可满足核心）；SAT 的文字、子句、合取范式 CNF 与“寻找使所有子句为真的布尔赋值”的定义；完整搜索与赋值推导（单元传播 Unit Propagation、Unate Propagation）、冲突检测、DPLL 递归过程；预处理中的归结 Resolution（两子句含 x 与 ¬x 时合并消去 x，多子句归结做笛卡尔积）与“早期完全基于归结、不穷举赋值的 DP 算法”；变量选择、Pure literal elimination、等价子句类；CDCL 冲突导向子句学习（切割使决策节点与矛盾节点不连通、回跳）。",
-   "access": "免费 PDF（课程站公开讲义），无需注册；简体中文；面向程序分析的约束求解视角。",
+   "covers": "Problem formulation for constraint solving (satisfiable / returning an assignment / returning an unsat core); definitions of SAT literals, clauses, Conjunctive Normal Form (CNF), and \"finding a Boolean assignment that makes all clauses true\"; complete search and assignment inference (Unit Propagation, Unate Propagation), conflict detection, and the recursive DPLL procedure; Resolution in preprocessing (merging two clauses containing x and ¬x to eliminate x, and taking Cartesian products for multi-clause resolution) and the \"early DP algorithm based purely on resolution without enumerating assignments\"; variable selection, pure literal elimination, and equivalent clause classes; CDCL conflict-driven clause learning (cuts separating decision nodes from contradiction nodes, backjumping).",
+   "access": "Free PDF (public lecture notes on a course site), no registration required; Simplified Chinese; constraint-solving perspective aimed at program analysis.",
    "publisher": "熊英飞（北京大学计算机学院副教授），北京大学《软件分析技术》2025 秋",
    "reupload": false,
    "official_search": "",
@@ -101,8 +101,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "SMT 的定义（给定一组理论、按给定逻辑求公式在该组理论解释下的可满足性）、理论（theory）与一阶公理；常见理论举例 EUF（等式与未解释函数，含公理与用不动点合并等价类的求解）、算术/线性方程组；Eager 编码成 SAT 的三种问题；Lazy 方法（黑盒组合 SAT 求解器与理论求解器，EUF/线性算术求解器，SAT 与 EUF 交替返回 SAT/UNSAT 的完整示例）；CDCL 复习与“理论指引”的动机（把定理信息回传给 SAT 求解器）。",
-   "access": "免费 PDF（课程站公开讲义），无需注册；简体中文。",
+   "covers": "Definition of SMT (given a set of theories, determining satisfiability of a formula in a given logic under interpretations of those theories), theories and first-order axioms; examples of common theories including EUF (equality and uninterpreted functions, with axioms and congruence closure via fixed-point equivalence-class merging) and arithmetic/linear systems; three types of problems for eager encoding into SAT; lazy approach (black-box combination of SAT solver and theory solver, EUF/linear arithmetic solvers, complete worked example alternating SAT and EUF returning SAT/UNSAT); CDCL review and motivation for 'theory-guided' search (propagating lemma/theorem information back to the SAT solver).",
+   "access": "Free PDF (public lecture notes on a course site), no registration required; Simplified Chinese.",
    "publisher": "熊英飞（北京大学计算机学院副教授），北京大学《软件分析技术》2025 秋",
    "reupload": false,
    "official_search": "",
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "可满足性",
+   "topic": "Satisfiability",
    "stage": "core",
    "zh": [
     {
@@ -137,7 +137,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有逻辑层面的可满足性概念，没有 SAT 求解算法；英文有 SAT 求解与编码两讲。；旧中文材料只有《软件基础》里的命题逻辑与真值表（可满足性概念）。r7-zh1 直接以“布尔可满足性”为题：给 SAT 的问题定义（子句集上求布尔赋值使所有子句为真）、CNF 与子句/文字的定义、朴素穷举、单元传播与 Unate 传播、冲突检测，并给出 DPLL 伪代码与出处，属于可满足性本身的完整入门教学。"
+   "note": "Chinese only had logic-level satisfiability concepts without SAT-solving algorithms; English has two lectures on SAT solving and encoding; old Chinese material only had propositional logic and truth tables in Software Foundations (the concept of satisfiability). r7-zh1 is directly titled \"Boolean Satisfiability\": defining SAT (finding a Boolean assignment over a clause set making all clauses true), CNF and clauses/literals, naive exhaustive search, unit propagation and unate propagation, conflict detection, and giving DPLL pseudocode with references—constituting a complete introductory treatment of satisfiability itself."
   },
   {
    "topic": "SAT/SMT",
@@ -166,10 +166,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧完全没有 SAT/SMT 求解器内容（B 站检索“SAT求解器”“SMT 求解器 课程”无对口结果）。；“SAT/SMT”一半是 SAT 求解器怎么工作：r7-zh1 讲了约束求解器的输出约定（可满足/赋值/不可满足核心）、DPLL 的递归框架与三类优化（赋值推导、预处理、变量选择），以及 CDCL 的核心（用切割把决策节点与矛盾节点分开、学习新子句并回跳）。与 r7-zh2 的 SMT 部分合起来覆盖 SAT/SMT。；SMT 一半由 r7-zh2 覆盖：先给“给定一组理论求公式在该理论解释下可满足性”的定义与 EUF/线性算术两个典型理论，再比较 Eager（把理论编码成 SAT）与 Lazy（黑盒组合 SAT 求解器与理论求解器）两条路线，并用 SAT 与 EUF 交替返回 SAT/UNSAT 的例子走通流程，最后以 CDCL 复习引到“能否让理论指引搜索”。这正是从 SAT 到 SMT 的入门路径。"
+   "note": "Chinese completely lacked SAT/SMT solver content (Bilibili searches for \"SAT solver\" and \"SMT solver course\" returned no matching results); half of \"SAT/SMT\" is how SAT solvers work: r7-zh1 covers constraint solver output conventions (satisfiable/assignment/unsat core), the recursive DPLL framework and three classes of optimizations (assignment deduction, preprocessing, variable selection), and the core of CDCL (separating decision nodes from conflict nodes via cuts, learning new clauses, and backjumping). Combined with r7-zh2's SMT half, it covers SAT/SMT; the SMT half is covered by r7-zh2: first defining \"determining satisfiability of a formula under a given set of theories\" with two canonical theories (EUF and linear arithmetic), then comparing Eager (encoding theories into SAT) vs. Lazy (black-box combination of SAT solver and theory solver) routes, walking through an example where SAT and EUF alternate returning SAT/UNSAT, and finally reviewing CDCL to motivate \"whether theories can guide the search\". This is the exact introductory path from SAT to SMT."
   },
   {
-   "topic": "归结",
+   "topic": "resolution",
    "stage": "core",
    "zh": [
     {
@@ -186,14 +186,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "10/22 Resolution（配 10/8 Sequent Calculus）",
+     "section": "10/22 Resolution (paired with 10/8 Sequent Calculus)",
      "extent": "covered"
     }
    ],
-   "note": "英文有专门的 Resolution 讲次；中文只能指向 AI 课的“经典逻辑推理”，未核到归结原理的具体讲次。；旧中文只有青岛大学 AI 课“经典逻辑推理”一段，无法确认讲归结。r7-zh1 明确给出归结规则：“两个子句分别包括 x 和 ¬x 时，且 x 在其余子句不出现，可以将两个子句合并成一个并删掉 x 和 ¬x”，并给 {1,2,−3}+{4,3}⇒{1,2,4} 的例子、多子句归结的笛卡尔积例子，以及“早期存在完全基于归结，不穷举赋值的算法（DP 算法），但速度通常显着落后于 DPLL”。规则、例子、与 DPLL 的对比都在，故记 covered。"
+   "note": "English had a dedicated Resolution lecture; Chinese could only point to \"classical logic reasoning\" in an AI course without verifying concrete lectures on the resolution principle; old Chinese only had a segment on \"classical logic reasoning\" in Qingdao University's AI course, unable to confirm resolution coverage. r7-zh1 explicitly gives the resolution rule (\"when two clauses contain x and ¬x respectively, and x does not appear in remaining clauses, merge the two clauses and delete x and ¬x\"), works through {1,2,−3}+{4,3}⇒{1,2,4}, gives Cartesian-product examples for multi-clause resolution, and notes \"earlier algorithms existed based purely on resolution without enumerating assignments (DP algorithm), though usually markedly slower than DPLL\"—rule, examples, and comparison with DPLL are all present, so it is marked covered."
   },
   {
-   "topic": "证明搜索与可检查证明",
+   "topic": "proof search & checkable proofs",
    "stage": "core",
    "zh": [
     {
@@ -205,12 +205,12 @@
    "en": [
     {
      "source": "en1",
-     "section": "全课程用 Why3 写机器检查的验证代码（assignments 与 live code）",
+     "section": "Machine-checked verified code written in Why3 throughout the course (assignments and live code)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "10/20 Certificates（可检查证书）、10/8 Sequent Calculus",
+     "section": "10/20 Certificates (checkable certificates), 10/8 Sequent Calculus",
      "extent": "covered"
     }
    ],
@@ -241,11 +241,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先读前段契约/语义/Dynamic Logic 建立证明规则，再学 3/18–3/23 SAT 与 4/1–4/13 SMT 六讲，做对应 assignment"
+     "read": "First read the earlier contracts/semantics/Dynamic Logic sections to establish proof rules, then study the six lectures on SAT (3/18–3/23) and SMT (4/1–4/13) and complete the corresponding assignments."
     },
     {
      "source": "en2",
-     "read": "补 10/22 Resolution、10/8 Sequent Calculus、10/20 Certificates，以及 10/27–10/29 的 EUF 与理论组合"
+     "read": "Cover 10/22 Resolution, 10/8 Sequent Calculus, 10/20 Certificates, and 10/27–10/29 EUF and combination of theories."
     }
    ],
    "gaps": []
@@ -322,7 +322,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算逻辑与自动定理证明",
- "description": "可满足性、SAT/SMT、归结、证明搜索与可检查证明。",
+ "description": "Satisfiability; SAT/SMT; resolution; proof search & checkable proofs",
  "applied_additions": [
   "review/pi-additions/F.2.4.json@f58489e275"
  ]

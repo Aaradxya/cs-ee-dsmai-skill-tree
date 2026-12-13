@@ -2,11 +2,11 @@
  "id": "P.2.3",
  "resource": {
   "tier": "website",
-  "title": "Scipy Lecture Notes — One document to learn numerics, science, and data with Python（EuroSciPy 社区维护，免费 HTML + PDF）",
+  "title": "Scipy Lecture Notes — One document to learn numerics, science, and data with Python (maintained by the EuroSciPy community, free HTML + PDF)",
   "url": "https://scipy-lectures.org/",
   "lang": "en",
   "free": true,
-  "covers": "第 1 章 Getting started with Python for science：1.1 Python scientific computing ecosystem 与『Installing a working environment / interactive environments』、1.2 Python 语言基础（容器、控制流、函数、脚本）、1.4 NumPy（数组创建、dtype、索引切片、view/copy、fancy indexing、broadcasting、shape 操作）、1.5 Matplotlib plotting、1.6 SciPy（插值 scipy.interpolate、优化与拟合 scipy.optimize 等）；第 3 章 3.1 Statistics in Python 用 pandas 的 DataFrame 做『data as a table』、读文件与表格操作。每章 1–2 小时、由浅入深，附可下载代码与 PDF。环境管理只到『装一个可用的科学计算环境』一节，虚拟环境/包管理与自动化脚本要另外补（见 notes）。",
+  "covers": "Chapter 1 Getting started with Python for science: 1.1 Python scientific computing ecosystem and 'Installing a working environment / interactive environments', 1.2 Python language basics (containers, control flow, functions, scripts), 1.4 NumPy (array creation, dtype, indexing/slicing, view/copy, fancy indexing, broadcasting, shape manipulation), 1.5 Matplotlib plotting, 1.6 SciPy (interpolation scipy.interpolate, optimization and fitting scipy.optimize, etc.); Chapter 3 3.1 Statistics in Python using pandas DataFrames for 'data as a table', file I/O, and table operations. Each chapter takes 1–2 hours with gradual progression, accompanied by downloadable code and PDFs. Environment management stops at a single section on 'installing a working scientific computing environment'; virtual environments/package management and automation scripts must be supplemented separately (see notes).",
   "verified": true
  },
  "zh_alt": null,

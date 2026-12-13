@@ -10,8 +10,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "从 0 写 FreeRTOS 内核：任务定义与切换、临界段、空闲任务/阻塞延时、多优先级、延时列表、时间片；应用开发：任务、队列、信号量、事件、内存管理、中断与移植。",
-   "access": "野火官方文档免费在线；中文；实验需 STM32 板卡。",
+   "covers": "Building the FreeRTOS kernel from scratch: task definition and context switching, critical sections, idle task / blocking delays, multi-priority scheduling, delay lists, time slicing; application development: tasks, queues, semaphores, events, memory management, interrupts, and porting.",
+   "access": "EmbedFire official documentation is free online; Chinese; labs require an STM32 board.",
    "publisher": "野火（EmbedFire）",
    "evidence": {
     "url": "https://doc.embedfire.com/rtos/freertos/zh/latest/index.html",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "裸机开发（GPIO/中断/时钟/UART）、Linux 内核模块、字符设备、设备模型、平台驱动、设备树、pinctrl/gpio、I2C/SPI/中断/输入/PWM/Framebuffer 子系统。",
-   "access": "官方文档免费；中文；实验需 i.MX6ULL 板卡。",
+   "covers": "Bare-metal development (GPIO/interrupts/clocks/UART), Linux kernel modules, character devices, device model, platform drivers, device tree, pinctrl/gpio, and I2C/SPI/interrupt/input/PWM/Framebuffer subsystems.",
+   "access": "Official documentation is free; Chinese; labs require an i.MX6ULL board.",
    "publisher": "野火（EmbedFire）",
    "evidence": {
     "url": "https://doc.embedfire.com/linux/imx6/driver/zh/latest/index.html",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Bootlin 免费培训资料（embedded Linux / kernel & driver development / PREEMPT_RT）",
+   "title": "Bootlin free training materials (embedded Linux / kernel & driver development / PREEMPT_RT)",
    "url": "https://bootlin.com/docs/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Embedded Linux system development、Linux kernel and driver development（设备树、设备模型、字符设备、内存管理、锁、中断处理与睡眠）、Yocto/Buildroot、boot time reduction、Real-time Linux with PREEMPT_RT、debugging/profiling/tracing；含启动链、驱动、中断并发与内核内存/资源管理。",
-   "access": "CC BY-SA 3.0 免费 PDF/幻灯片；英文。",
+   "covers": "Embedded Linux system development, Linux kernel and driver development (device tree, device model, character devices, memory management, locking, interrupt handling and sleeping), Yocto/Buildroot, boot time reduction, Real-time Linux with PREEMPT_RT, debugging/profiling/tracing; covers boot chain, drivers, interrupt concurrency, and kernel memory/resource management.",
+   "access": "CC BY-SA 3.0 free PDF/slides; in English.",
    "publisher": "Bootlin",
    "evidence": {
     "url": "https://bootlin.com/training/kernel/",
@@ -64,8 +64,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "RTOS 实现：上下文切换、线程、多任务、实时调度、同步通信、存储/文件系统、内存管理、链接加载、硬件接口、网络；性能（latency/jitter/deadline/deadlock/starvation）与调试测试。",
-   "access": "syllabus 与讲次/实验入口公开；教材需购买，板卡实验需硬件。",
+   "covers": "RTOS implementation: context switching, threads, multitasking, real-time scheduling, synchronization and communication, storage/file systems, memory management, linking and loading, hardware interfaces, networking; performance (latency/jitter/deadline/deadlock/starvation) and debugging/testing.",
+   "access": "Syllabus and lecture/lab entry points are public; textbook requires purchase and board labs require hardware.",
    "publisher": "University of Texas at Austin（Jonathan Valvano）",
    "evidence": {
     "url": "https://users.ece.utexas.edu/~valvano/EE445M/syllabus.html",
@@ -81,8 +81,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "启动链：5.1 uboot 启动流程分析、5.1.1 PC/Linux/Android 启动过程对比、5.1.2 u-boot 启动流程简要分析，以及后续加载设备树与内核、构建 Debian 固件的完整链路。",
-   "access": "野火官方文档站免费，中文；配合 i.MX6ULL 开发板与固件构建步骤。",
+   "covers": "Boot chain: 5.1 U-Boot boot flow analysis, 5.1.1 comparison of PC/Linux/Android boot processes, 5.1.2 brief analysis of the U-Boot boot flow, and the subsequent full pipeline of loading the device tree and kernel and building Debian firmware.",
+   "access": "EmbedFire official documentation site is free, Chinese; paired with an i.MX6ULL dev board and firmware build steps.",
    "publisher": "野火电子（embedfire）",
    "reupload": false,
    "evidence": {
@@ -100,8 +100,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以 ARM Cortex-M 为蓝本、软硬件构件为主线的系统课：底层硬件接口与驱动构件、软硬件结合的开发调试；课程大纲含 11.2 复位模块与看门狗模块、12.1 嵌入式系统稳定性问题、12.2 外接传感器及执行部件的编程方法、12.3 实时操作系统实例。",
-   "access": "中国大学 MOOC 课程页公开概述；视频需注册选课、按学期开放，认证证书收费；中文。",
+   "covers": "Systems course modeled on ARM Cortex-M and built around hardware/software building blocks: low-level hardware interfaces and driver components, hardware-software integrated development and debugging; syllabus includes 11.2 Reset and Watchdog Modules, 12.1 Embedded System Stability Issues, 12.2 Programming External Sensors and Actuators, and 12.3 Real-Time Operating System Examples.",
+   "access": "Chinese University MOOC course page publicly shows overview; videos require registration/enrollment and open by semester, verified certificate is paid; in Chinese.",
    "publisher": "苏州大学（王宜怀团队）／中国大学 MOOC",
    "reupload": false,
    "evidence": {
@@ -114,7 +114,7 @@
  ],
  "topics": [
   {
-   "topic": "启动链",
+   "topic": "Boot chain",
    "stage": "core",
    "zh": [
     {
@@ -135,10 +135,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文驱动书从裸机直接到内核模块，缺启动链；英文 Bootlin 有完整启动流程。；旧中文材料（驱动书）只讲裸机与内核模块，没有 BootROM/SPL/U-Boot 启动链；野火这一章逐段分析 uboot 启动流程并与设备树、内核加载串起来，补上中文侧“启动链”。"
+   "note": "The Chinese driver book jumps straight from bare metal to kernel modules, lacking the boot chain; English Bootlin has the complete boot flow; old Chinese material (the driver book) only covered bare metal and kernel modules without the BootROM/SPL/U-Boot boot chain; this Wildfire chapter analyzes the uboot boot flow step by step and connects it to the device tree and kernel loading, filling in the \"boot chain\" on the Chinese side."
   },
   {
-   "topic": "驱动",
+   "topic": "device drivers",
    "stage": "core",
    "zh": [
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从内核模块讲到设备树与子系统驱动。"
+   "note": "Both sides progress from kernel modules to device trees and subsystem drivers."
   },
   {
-   "topic": "实时调度",
+   "topic": "real-time scheduling",
    "stage": "core",
    "zh": [
     {
@@ -173,10 +173,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文是 FreeRTOS 抢占式调度实现；英文有 RTOS 调度分析与 PREEMPT_RT。"
+   "note": "Chinese focuses on FreeRTOS preemptive scheduler implementation; English covers RTOS scheduling analysis and PREEMPT_RT."
   },
   {
-   "topic": "中断",
+   "topic": "interrupts",
    "stage": "core",
    "zh": [
     {
@@ -193,14 +193,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "内核驱动课程的中断处理与并发",
+     "section": "Interrupt handling and concurrency in the kernel driver curriculum",
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲中断上下文与并发保护。"
+   "note": "Both sides teach interrupt context and concurrency protection."
   },
   {
-   "topic": "资源",
+   "topic": "resources",
    "stage": "core",
    "zh": [
     {
@@ -212,12 +212,12 @@
    "en": [
     {
      "source": "en2",
-     "section": "memory management、storage/file systems；Bootlin 部分",
+     "section": "memory management, storage/file systems; Bootlin sections",
      "extent": "partial"
     },
     {
      "source": "en1",
-     "section": "Bootlin Linux kernel and driver development：memory management、locking、interrupt handling，以及调试与 profiling 工具",
+     "section": "Bootlin Linux kernel and driver development: memory management, locking, interrupt handling, and debugging/profiling tools",
      "extent": "covered"
     },
     {
@@ -226,10 +226,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 FreeRTOS 内存管理明确；英文 RTOS 课有内存管理但材料以 syllabus 为主。；旧记录里英文“资源”只靠 ECE445M 的内存管理一段；Bootlin 内核课把内核内存管理、锁与中断等资源机制列为驱动开发的必备机制，两者合起来覆盖“资源”。；RTOS 侧的资源约束（内存分配、存储、时限）由 ECE445M 承担，与 Bootlin 的内核资源机制互补。"
+   "note": "Chinese FreeRTOS memory management is explicit; the English RTOS course covers memory management though materials are mainly syllabus-based.; Previously English \"resources\" relied solely on one section of ECE445M's memory management; Bootlin's kernel course lists kernel memory management, locking, and interrupts as essential resource mechanisms for driver development, and together they cover \"resources.\"; RTOS-side resource constraints (memory allocation, storage, deadlines) are handled by ECE445M, complementing Bootlin's kernel resource mechanisms."
   },
   {
-   "topic": "可靠性与硬件软件协同",
+   "topic": "reliability & hardware-software co-design",
    "stage": "core",
    "zh": [
     {
@@ -256,11 +256,11 @@
     },
     {
      "source": "en1",
-     "section": "debugging/profiling/tracing 课程",
+     "section": "debugging/profiling/tracing lectures",
      "extent": "partial"
     }
    ],
-   "note": "中文缺系统的可靠性/失效分析；英文有调试/测试与死锁/饥饿讨论。；旧中文只有 FreeRTOS 临界段与驱动实验的 partial；苏州大学这门课把“稳定性问题—看门狗复位—外设接口编程”作为独立单元，且整门课以软硬件构件协同为主线，正好覆盖“可靠性与硬件软件协同”。"
+   "note": "Chinese lacked systematic reliability/failure analysis; English covers debugging/testing and deadlock/starvation discussions; old Chinese only had partial coverage from FreeRTOS critical sections and driver labs; this Soochow University course devotes an independent unit to \"stability issues—watchdog reset—peripheral interface programming\", with the entire course centered on hardware-software component co-design, cleanly covering \"reliability and hardware-software co-design\"."
   }
  ],
  "routes": {
@@ -291,11 +291,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Embedded Linux system development→kernel/driver→PREEMPT_RT 学习启动链、设备树、驱动与实时内核。"
+     "read": "Study Embedded Linux system development → kernel/driver → PREEMPT_RT to learn the boot chain, device tree, drivers, and real-time kernel."
     },
     {
      "source": "en2",
-     "read": "用 ECE445M 的 RTOS 主题补调度、latency/jitter/deadline 与调试测试。"
+     "read": "Use the RTOS topics in ECE445M to cover scheduling, latency/jitter/deadline, and debugging/testing."
     },
     {
      "source": "en1",
@@ -358,7 +358,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "嵌入式系统、驱动与RTOS",
- "description": "启动链、驱动、实时调度、中断、资源、可靠性与硬件软件协同。",
+ "description": "Boot chain; device drivers; real-time scheduling; interrupts; resources; reliability & hardware-software co-design",
  "applied_additions": [
   "review/pi-additions/H.3.2.json@d099372e81"
  ]

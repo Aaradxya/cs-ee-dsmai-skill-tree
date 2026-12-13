@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/",
   "lang": "en",
   "free": true,
-  "covers": "MOS 器件模型（含深亚微米效应）、逻辑/算术/时序单元的电路设计风格、功耗估算与最小化、互连模型与寄生参数、器件尺寸与 logical effort、时钟偏斜与抖动等时序问题、低功耗技术、集成电路测试；配套 Magic 版图与 SPICE 实验。覆盖标准单元式的 CMOS 数字设计、时序/功耗/面积权衡、版图与测试，正对 D2 入门层。",
+  "covers": "MOS device models (including deep-submicron effects), circuit design styles for logic/arithmetic/sequential cells, power estimation and minimization, interconnect models and parasitics, device sizing and logical effort, timing issues such as clock skew and jitter, low-power techniques, and IC testing; paired with Magic layout and SPICE labs. Covers standard-cell CMOS digital design, timing/power/area trade-offs, layout, and testing, fitting the D2 introductory tier.",
   "verified": true
  },
  "zh_alt": null,

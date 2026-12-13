@@ -1,19 +1,19 @@
 {
  "id": "V.2.2",
  "name": "用户研究、交互设计与UX评估",
- "description": "访谈、原型、交互流程、可用性实验、体验评估与迭代。",
+ "description": "Interviews; prototyping; interaction flows; usability testing; UX evaluation & iteration",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "CSE 440 Introduction to HCI: User Interface Design, Prototyping, and Evaluation（UW，Autumn 2024 课程主页；milestones/assignments/calendar）",
+   "title": "CSE 440 Introduction to HCI: User Interface Design, Prototyping, and Evaluation (UW, Autumn 2024 course homepage; milestones/assignments/calendar)",
    "url": "https://courses.cs.washington.edu/courses/cse440/24au/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "整门课围绕小组设计项目：Ideate and Propose Design Problems → Study Existing Practices and Challenges → Explore Potential Design Opportunities and Tradeoffs → Evaluate and Iterate Upon a Design → Communicate；学习目标含 Design Research Methods、Task-Focused Scenario Development / Sketching / Storyboarding、Rapid Prototyping and Iteration；Milestone 1–5 与 Calendar 给出每阶段交付物。",
-   "access": "课程主页、milestones、assignments、calendar 免费公开；往季存档可查。英文。",
+   "covers": "The entire course centers on a team design project: Ideate and Propose Design Problems → Study Existing Practices and Challenges → Explore Potential Design Opportunities and Tradeoffs → Evaluate and Iterate Upon a Design → Communicate; learning objectives include Design Research Methods, Task-Focused Scenario Development / Sketching / Storyboarding, and Rapid Prototyping and Iteration; Milestone 1–5 and the Calendar specify deliverables for each phase.",
+   "access": "Course homepage, milestones, assignments, and calendar are publicly free; past term archives are accessible. English.",
    "publisher": "University of Washington / James Fogarty 等",
    "evidence": {
     "url": "https://courses.cs.washington.edu/courses/cse440/24au/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "以用户为中心的设计方法：需求分析（用户需求与行为定义）、交互设计、体验评估；覆盖“访谈/需求→设计→评估”的主线，但没有可核对的可用性实验设计与统计单元。",
-   "access": "中国大学MOOC 免费注册学习；认证证书为付费电子证书（需实名）；视频按学期开放，字幕未核对。",
+   "covers": "User-centered design methodology: requirements analysis (user needs and behavior definition), interaction design, and experience evaluation; covers the 'interview/requirements → design → evaluation' thread, though it lacks verifiable units on usability experimental design and statistics.",
+   "access": "Free to study on Chinese University MOOC upon registration; verified certificate is a paid digital certificate (real-name verification required); videos open by term, subtitles unchecked.",
    "publisher": "南京大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJU-1466990164",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述写明：坚持以用户为中心，培养「更好地理解用户研究方法并应用于交互设计项目中，根据用户需求阶段的分析，进行方案设计、原型设计和可用性测试，掌握交互设计项目流程」，并以真实交互设计项目为纽带、小组合作完成从需求到原型到测试的全流程；教材参考《人机交互设计（第2版）》（单美贤，电子工业出版社 2022）等。",
-   "access": "中国大学MOOC 免费注册学习；中文讲授；页面大纲区只有标题，未列逐讲视频名称；字幕未核对。",
+   "covers": "Course overview states: adhering to user-centered design, training students to \"better understand user research methods and apply them to interaction design projects, and based on user requirements analysis, conduct solution design, prototyping, and usability testing to master the interaction design project workflow\", using real interaction design projects in team collaborations to complete the full lifecycle from requirements to prototyping to testing; textbook references include Human-Computer Interaction Design (2nd ed., Meixian Shan, Publishing House of Electronics Industry, 2022).",
+   "access": "Free to study on Chinese University MOOC upon registration; taught in Chinese; syllabus area on the page shows only headings without per-lecture video names; subtitles unchecked.",
    "publisher": "南京邮电大学（中国大学MOOC 官方课程）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "授课大纲：①交互设计研究——市场调研、用户研究、视觉设计研究，作业为同类型互动媒体作品评估；②以用户为中心的设计——认识用户体验要素（战略层/范围层/结构层、框架层/表现层）、移动交互基础；③设计开发——概念思考与信息组织、站点地图/任务流程/导航系统、原型/线框/故事板/样片/反馈与测试；④视觉设计（色彩、图形、编排与网格）。",
-   "access": "中国大学MOOC 免费注册学习；中文讲授；授课大纲逐条可见，但视频分节与字幕未核对。",
+   "covers": "Course syllabus: (1) Interaction Design Research—market research, user research, visual design research, with an assignment evaluating comparable interactive media works; (2) User-Centered Design—understanding elements of user experience (strategy/scope/structure planes, skeleton/surface planes) and mobile interaction basics; (3) Design & Development—conceptual thinking and information architecture, sitemaps / task flows / navigation systems, prototypes / wireframes / storyboards / mockups / feedback & testing; (4) Visual Design (color, graphics, layout and grids).",
+   "access": "Free to study on Chinese University MOOC upon registration; taught in Chinese; syllabus items are visible one by one, but video segments and subtitles were unchecked.",
    "publisher": "中国大学MOOC 课程《用户体验分析》（数字媒体艺术专业数字交互方向专业必修课）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "1.2 单人访谈法：1.2.1 什么是单人访谈法、1.2.2 招募、1.2.3 访谈结构、1.2.4 访谈类型、1.2.5 访谈技巧、1.2.6 访谈环境、1.2.7 记录访谈、1.2.8 远程用户访谈；1.3 焦点小组（含 1.3.5 访谈大纲、1.3.7 访谈技巧、1.3.8 访谈记录）。2.7 可用性测试：2.7.1 什么是可用性测试、2.7.2 测试功能点、2.7.3 大纲和脚本、2.7.4 实施测试、2.7.5 整理数据、2.7.6 常见的问题和对策。",
-   "access": "正版电子书，得到 App 定价 59.40 元（纸书另计），页面可读完整目录与内容简介，正文需购买；中文教材，无视频。",
+   "covers": "1.2 One-on-One Interviews: 1.2.1 What is one-on-one interviewing, 1.2.2 Recruiting, 1.2.3 Interview structure, 1.2.4 Interview types, 1.2.5 Interviewing techniques, 1.2.6 Interview environment, 1.2.7 Recording interviews, 1.2.8 Remote user interviews; 1.3 Focus Groups (incl. 1.3.5 interview guide, 1.3.7 moderation techniques, 1.3.8 session recording). 2.7 Usability Testing: 2.7.1 What is usability testing, 2.7.2 Feature points to test, 2.7.3 Guides and scripts, 2.7.4 Conducting tests, 2.7.5 Organizing data, 2.7.6 Common issues and countermeasures.",
+   "access": "Licensed e-book, priced at 59.40 CNY on the Dedao App (print book priced separately); full TOC and synopsis readable on the page, main text requires purchase; Chinese textbook, no videos.",
    "publisher": "戴力农 主编；得到电子书平台发行（页面未标注出版社与作者单位，未核对纸书出版信息）",
    "reupload": false,
    "evidence": {
@@ -103,8 +103,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第 2 章 背景知识：自变量与因变量、数据类型、描述性统计（集中趋势/变异性）、置信区间、比较平均数（独立样本/配对样本/两个以上样本）、变量间关系、非参数检验；第 3 章 规划：形成式与总结式可用性、用户目标（绩效/满意度）、10 种可用性研究、评估方法（传统引导式可用性测试/在线非引导式/在线调查）、参与者与数据整理；第 4 章 绩效度量（任务成功、二分式成功、易学性）；第 5 章 基于问题的度量（如何发现可用性问题、严重性评估、5.7 参与者数量「五个参与者足够/不够」）；第 6 章 自我报告度量（Likert/语义差异量表、ASQ、SUS）；第 7 章 行为和生理度量（言语表情编码、眼动）。",
-   "access": "付费纸书，定价 118.00 元（ISBN 9787121385353，340 页）；出版社官网可读完整目录、内容简介与前言，正文需购买；中文译本，无视频。",
+   "covers": "Ch. 2 Background: independent and dependent variables, data types, descriptive statistics (central tendency/variability), confidence intervals, comparing means (independent samples/paired samples/more than two samples), relationships between variables, nonparametric tests; Ch. 3 Planning: formative and summative usability, user goals (performance/satisfaction), 10 types of usability studies, evaluation methods (traditional moderated usability testing/online unmoderated/online surveys), participants and data organization; Ch. 4 Performance Metrics (task success, binary success, learnability); Ch. 5 Issues-Based Metrics (how to identify usability issues, severity ratings, 5.7 sample size 'five users is enough / not enough'); Ch. 6 Self-Reported Metrics (Likert/semantic differential scales, ASQ, SUS); Ch. 7 Behavioral and Physiological Metrics (verbal/facial expression coding, eye tracking).",
+   "access": "Paid print book, list price RMB 118.00 (ISBN 9787121385353, 340 pages); official publisher website lets you read full TOC, synopsis, and preface, body text requires purchase; Chinese translation, no videos.",
    "publisher": "电子工业出版社（原着 Tom Tullis & Bill Albert；译者 周荣刚、秦宪刚）",
    "reupload": false,
    "evidence": {
@@ -122,8 +122,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "按步骤讲访谈：先分结构式/半结构式/开放式三类并说明何时用；「1. 明确访谈目的」「2. 设计访谈提纲」（提问目的、由易变难由浅入深、单次 1 小时内）、「用户招募的三大流程」、「访谈技巧」、「分析整理」（转录→拆维度→分析报告→交接）；附访谈模板与分析报告示例。",
-   "access": "优设网免费阅读，中文；单篇约 18 分钟阅读量的教程，含模板与示例，无视频、无作业。",
+   "covers": "Step-by-step guide to interviewing: first classifies structured / semi-structured / unstructured interviews and when to use each; \"1. Clarify interview objectives\", \"2. Design interview guide\" (purpose of questions, progressing from easy to hard and shallow to deep, keeping a single session within 1 hour), \"Three Major User Recruitment Workflows\", \"Interviewing Techniques\", and \"Analysis & Synthesis\" (transcription → dimension breakdown → analysis report → handoff); includes an interview template and sample analysis report.",
+   "access": "Free to read on UISDC (uisdc.com), in Chinese; single tutorial of roughly 18 minutes reading time, includes templates and examples, no videos or assignments.",
    "publisher": "优设网（uisdc.com），作者 UXD笔记（公众号）",
    "reupload": false,
    "evidence": {
@@ -141,8 +141,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "作者团队用融资贷款产品案例逐步解释测试方案、任务、受试者、数据和改进；有实际流程与模板，免费教学正文。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "The authors use a loan-financing product case study to walk step-by-step through test plans, tasks, participants, data, and iterative improvements; includes practical workflows and templates in free instructional text.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "WOWDesign 团队原文，优设网公开发布",
    "reupload": false,
    "evidence": {
@@ -160,8 +160,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "公开作者教学页给实验八步与可执行Sphinx任务，指导录像、记录、分析和文档改进。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Public author teaching page provides an 8-step lab procedure and executable Sphinx tasks, guiding video recording, logging, analysis, and documentation improvement.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "高志军，作者公开教学站",
    "reupload": false,
    "evidence": {
@@ -174,7 +174,7 @@
  ],
  "topics": [
   {
-   "topic": "访谈",
+   "topic": "Interviews",
    "stage": "core",
    "zh": [
     {
@@ -201,14 +201,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Milestone 2 Study Existing Practices and Challenges（访谈/观察等设计研究方法）",
+     "section": "Milestone 2 Study Existing Practices and Challenges (design research methods such as interviews and observation)",
      "extent": "covered"
     }
    ],
-   "note": "中文课程概述只写“需求分析”，未见访谈提纲、半结构化访谈与编码分析的讲次；英文有对应的设计研究方法里程碑。；课程大纲把「用户研究」列为独立单元，访谈通常属该单元内容，但大纲没有逐条写出访谈类型/提纲/编码分析，无法据此断定已覆盖。；这是中文教材里第一次把「访谈」本身拆成可执行的七步：怎么招人（招募）、一场访谈怎么起承转合（访谈结构）、用结构式还是半结构式（访谈类型）、怎么问怎么追问（访谈技巧）、在哪谈（访谈环境）、怎么记录（记录访谈）、线上怎么谈（远程访谈），焦点小组一章还单列了访谈大纲与记录。前面几轮只查到「用户研究」这一层单元名，本轮在教材目录里读到了访谈的完整操作链。；免费短文把教材里的七步压缩成一份可直接照做的清单：三类访谈的适用场景、提纲怎么设计（每个问题都要有目的、由易变难）、用户从哪来、访谈后怎么转录整理成报告，并附模板。它保证「访谈」这个知识点不买书也能学到操作流程，教材（final-zh1）负责补足焦点小组、远程访谈等变体与更细的技巧。"
+   "note": "The Chinese course overview only wrote \"requirements analysis\" without lectures on interview guides, semi-structured interviews, or coding analysis; English has a corresponding design-research-methods milestone; the course syllabus lists \"User Research\" as an independent unit—interviews normally belong there, but the syllabus does not spell out interview types/guides/coding analysis so coverage cannot be confirmed from it alone; for the first time in a Chinese textbook, \"interviews\" themselves are broken down into seven actionable steps: how to recruit (recruiting), how an interview flows from start to finish (interview structure), structured vs. semi-structured (interview types), how to ask and follow up (interview techniques), where to conduct it (environment), how to record it (recording interviews), and how to run it online (remote interviews), with the focus-group chapter also dedicating sections to interview guides and recording. Previous rounds only found the \"User Research\" unit name, while this round verified the full operational chain of interviews in the textbook TOC; a free short article condenses the textbook's seven steps into a directly followable checklist: applicability of three interview types, how to design an interview guide (every question has a purpose, progressing from easy to hard), where to find users, and how to transcribe and synthesize into a report, with a template included—ensuring learners can study the operational workflow of \"interviews\" without buying the book, while the textbook (final-zh1) adds focus groups, remote interviews, and finer techniques."
   },
   {
-   "topic": "原型",
+   "topic": "prototyping",
    "stage": "core",
    "zh": [
     {
@@ -229,10 +229,10 @@
      "extent": "covered"
     }
    ],
-   "note": "从低保真（线框/故事板）到样片与反馈测试的完整链路都在大纲里，是课程级的原型教学；r7-zh1 也把「原型设计」列为项目流程的必要环节并有真实项目练习。"
+   "note": "The entire pipeline from low-fidelity (wireframes/storyboards) to prototypes and feedback testing is in the syllabus, providing course-level prototyping instruction; r7-zh1 also lists \"prototyping\" as a required stage of the project workflow with real project exercises."
   },
   {
-   "topic": "交互流程",
+   "topic": "interaction flows",
    "stage": "core",
    "zh": [
     {
@@ -251,7 +251,7 @@
    "note": ""
   },
   {
-   "topic": "可用性实验",
+   "topic": "usability testing",
    "stage": "core",
    "zh": [
     {
@@ -288,14 +288,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Evaluate and Iterate Upon a Design；Calendar 中的 evaluation 讲次与作业",
+     "section": "Evaluate and Iterate Upon a Design; evaluation lectures and assignments in Calendar",
      "extent": "covered"
     }
    ],
-   "note": "中文没有可用性实验的被试招募、任务设计、指标与统计推断；WSTG 式的量化评估需另补。；中文课程把可用性测试作为交互设计项目流程的固定环节并要求小组实操，但大纲层面看不到「实验设计、被试招募、指标、统计推断」的课时；只能确认测试流程这一层，统计推断部分仍缺。；可用性「实验」缺的正是设计层与推断层，这本中文教材两层都有：第 3 章讲怎么定研究目标、选研究类型、设计测试与招募参与者，第 2 章直接把自变量/因变量、置信区间、独立样本与配对样本比较、非参数检验讲到能用的程度，第 4–6 章给绩效指标、问题发现与严重性、量表（SUS/ASQ），第 5.7 节专门讨论「五个参与者够不够」。有了它，中文侧可以自己设计一次可用性测试、算指标、做基本的显着性判断，不必再另找一门统计学课。；补上「一次测试怎么落地」的操作层：先定要测的功能点，再写任务大纲与脚本，然后实施、整理数据、对照常见问题清单复盘。与 final-zh2 的度量与统计层合起来，构成「设计—实施—度量—推断」的完整中文路径。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese lacked participant recruitment, task design, metrics, and statistical inference for usability experiments; WSTG-style quantitative evaluation needed separate supplementation; the Chinese course makes usability testing a fixed stage of the interaction-design project workflow with group practice, but at the syllabus level no class hours are visible for \"experimental design, participant recruitment, metrics, statistical inference\", so only the testing-workflow layer can be confirmed while statistical inference remains missing; the exact layers missing in usability \"experiments\" are design and inference, both present in this Chinese textbook: Ch. 3 covers setting research goals, choosing study types, designing tests, and recruiting participants; Ch. 2 teaches independent/dependent variables, confidence intervals, independent- vs. paired-sample comparisons, and nonparametric tests to a usable level; Ch. 4–6 cover performance metrics, issue discovery and severity, and scales (SUS/ASQ); and Section 5.7 specifically discusses \"whether five participants are enough\". With it, Chinese learners can design a usability test, compute metrics, and make basic significance judgments without taking a separate statistics course; adds the operational layer of \"how to run one test\": first specify target features to test, write task outlines and scripts, then execute, organize data, and debrief against a checklist of common issues. Combined with final-zh2's metrics and statistics layer, this forms a complete Chinese path of \"design—execute—measure—infer\"; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "体验评估与迭代",
+   "topic": "UX evaluation & iteration",
    "stage": "core",
    "zh": [
     {
@@ -358,11 +358,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Milestone 1–5 走完整项目：选题 → 现有实践研究（访谈/观察）→ 机会与取舍 → 原型 → 评估与迭代。"
+     "read": "Run a complete project through Milestones 1–5: topic selection → study of existing practices (interviews/observation) → opportunities and trade-offs → prototyping → evaluation and iteration."
     },
     {
      "source": "en1",
-     "read": "配合 Calendar 的 evaluation 讲次做一次可用性测试（任务脚本、观察记录、问题分级），并把结果写进 Milestone 5。"
+     "read": "Paired with the Calendar evaluation lecture, conduct a usability test (task scripts, observation logs, issue severity classification) and document the results in Milestone 5."
     }
    ],
    "gaps": []

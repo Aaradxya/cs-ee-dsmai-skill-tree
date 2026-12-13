@@ -2,11 +2,11 @@
  "id": "I.2.3",
  "resource": {
   "tier": "website",
-  "title": "The Turing Way: A handbook for reproducible, ethical and collaborative data science（社区维护，CC-BY，网页版全书）",
+  "title": "The Turing Way: A handbook for reproducible, ethical and collaborative data science (community-maintained, CC-BY, full web book)",
   "url": "https://book.the-turing-way.org/",
   "lang": "en",
   "free": true,
-  "covers": "目录结构即节点主线：Guide for Reproducible Research、Guide for Project Design、Guide for Communication、Guide for Collaboration、Guide for Ethical Research 与 Community Handbook；导语说明目标是 'to ensure that the projects they work on are easy to reproduce and reuse'，并强调 'investing in the socio-technical skills required to work in a team'。覆盖可复现研究、项目/实验设计、数据与代码公开、学术诚信与团队协作规范；假设检验、误差与效度这类统计细节需另配教材。",
+  "covers": "The TOC structure mirrors the node's main thread: Guide for Reproducible Research, Guide for Project Design, Guide for Communication, Guide for Collaboration, Guide for Ethical Research, and Community Handbook; the introduction states its goal is 'to ensure that the projects they work on are easy to reproduce and reuse', and emphasizes 'investing in the socio-technical skills required to work in a team'. Covers reproducible research, project/experimental design, data and code sharing, research integrity, and team collaboration norms; statistical details such as hypothesis testing, errors, and validity require a separate textbook.",
   "verified": true
  },
  "zh_alt": null,
@@ -49,7 +49,7 @@
    "school": "Pennsylvania State University",
    "course": "IST 489: Research Methods for the Information Sciences and Technology",
    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/ist/",
-   "prereq_text": "（课程条目只有名称、学分与描述 'Seminar course focused on approaches to studying information and communication technologies and writing theses and other research reports.'，没有 Prerequisite / Enforced Prerequisite 字段）",
+   "prereq_text": "(Catalog entry includes only title, credits, and description 'Seminar course focused on approaches to studying information and communication technologies and writing theses and other research reports.' with no Prerequisite / Enforced Prerequisite field.)",
    "prereq_kind": "unspecified",
    "mapped_ids": []
   }

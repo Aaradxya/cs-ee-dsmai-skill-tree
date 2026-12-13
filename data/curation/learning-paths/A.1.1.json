@@ -1,7 +1,7 @@
 {
  "id": "A.1.1",
  "name": "搜索、规划与约束求解",
- "description": "启发式搜索、局部搜索、规划表示、约束传播和求解。",
+ "description": "Heuristic search; local search; planning representations; constraint propagation & solving",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程概述写明七部分：绪论、盲目搜索、知情搜索、博弈中的搜索、经典逻辑推理、不确定性推理、专家系统；掌握盲目/知情/博弈搜索的原理与算法。覆盖启发式搜索，不含约束满足与规划表示。",
-   "access": "中国大学MOOC 免费注册学习，视频按开课学期；课程页只有概述与参考书，未登录核对逐讲；认证证书另计。",
+   "covers": "Course overview lists seven parts: introduction, uninformed search, informed search, adversarial/game search, classical logic reasoning, uncertain reasoning, and expert systems; mastering principles and algorithms of uninformed/informed/game search. Covers heuristic search, excluding constraint satisfaction and planning representations.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos by active term; course page only has overview and reference books, per-lecture details unverified without login; verified certificate priced separately.",
    "publisher": "青岛大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/QDU-1206502801",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "约束满足问题的建模、回溯搜索与约束传播的入门讲解；补中文 CSP 单元，但不含局部搜索与规划表示。",
-   "access": "第三方转载，授权未核。B站免费播放；个人账号，未核对字幕。",
+   "covers": "Introductory explanation of CSP modeling, backtracking search, and constraint propagation; supplements the Chinese CSP unit, but does not include local search or planning representations.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; personal account, subtitles not verified.",
    "publisher": "B站 UP 主「渭城潇潇」",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1cz4y197yD/",
@@ -55,7 +55,7 @@
     "finding": "B站接口返回标题「人工智能--搜索算法（约束满足问题）」，时长约 105 分钟。"
    },
    "reupload": true,
-   "official_search": "（本轮更正）先用 B 站站内页搜“约束满足问题/约束满足 CSP 回溯”得到的是无关内容，改用 site:bilibili.com 检索后发现北京交通大学《AI 问题求解》研讨课合集（含课 8 约束满足优化问题、课 9 回溯搜索、课 10 改进回溯搜索）、北大公开课 CSP 专栏与斯坦福 CS221 转载，说明中文 CSP 课堂录像在 B 站是存在的；其中北交大课的视频简介给出课程主页 https://yishuai.github.io/ai，但该地址本轮打开 404，未找到学校官方账号或官方课程页，故 zh2 仍保留转载标记，并新增 r7-zh1 记录北交大合集。另查了中国大学MOOC/学堂在线的《人工智能原理》（北京大学，中文讲授，12讲）课程页与学堂在线镜像：两处正文只有课程概述与“本课程共有12讲”的表述，未公开列出含约束满足（CSP）的讲次；查了北京大学该课 icourse163 课程页（正文仅概述+参考书）与南京大学郭兰哲《人工智能导论》2025 官方课程主页（14 讲列表：1 绪论/2 盲目搜索/3 知情搜索/4 博弈搜索/5-6 强化学习/7-9 机器学习/10 神经网络/11 CV&NLP/12 逻辑推理/13 推理与规划/14 神经符号，无 CSP 讲次）；B 站按“约束满足问题”“约束满足 CSP 回溯”检索，未见学校或平台官方号发布同一 CSP 讲次。未能确认该视频对应的官方免费版，保留转载标记。",
+   "official_search": "(Corrected in this round) Searching Bilibili's internal search page for \"constraint satisfaction problem / constraint satisfaction CSP backtracking\" initially yielded irrelevant results; switching to site:bilibili.com search uncovered a BJTU AI Problem Solving seminar compilation (including Lecture 8 Constraint Satisfaction Optimization Problems, Lecture 9 Backtracking Search, Lecture 10 Improved Backtracking Search), a PKU open course CSP column, and Stanford CS221 re-uploads, showing that Chinese CSP classroom recordings do exist on Bilibili. The BJTU video description gives course homepage https://yishuai.github.io/ai, which returned 404 in this check, and no official university account or course page was found, so zh2 retains its re-upload tag while new r7-zh1 records the BJTU compilation. Also checked iCourse163/XuetangX Principles of Artificial Intelligence (Peking University, taught in Chinese, 12 lectures) and its XuetangX mirror: both bodies only contain a course overview and the statement \"This course has 12 lectures in total\" without publicly listing lectures covering constraint satisfaction (CSP). Checked PKU's icourse163 page (body only overview + references) and NJU Guo Lanzhe's Introduction to Artificial Intelligence 2025 official course homepage (14-lecture list: 1 Intro / 2 Uninformed Search / 3 Informed Search / 4 Game Search / 5–6 RL / 7–9 ML / 10 Neural Networks / 11 CV&NLP / 12 Logical Reasoning / 13 Reasoning & Planning / 14 Neuro-Symbolic, no CSP lecture). Bilibili searches for \"constraint satisfaction problem\" and \"constraint satisfaction CSP backtracking\" found no official university or platform account releasing the same CSP lecture. An official free version corresponding to that video could not be confirmed, so the re-upload tag is retained.",
    "updated_by": [
     "review/pi-additions/A.1.1.json"
    ]
@@ -68,8 +68,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "后半部分局部搜索：爬山、局部最优与随机重启、模拟退火；前半为贪婪/A*及启发式。",
-   "access": "大学授课者公开中文PDF，88页，无需注册。",
+   "covers": "Second half covers local search: hill climbing, local optima and random restarts, and simulated annealing; the first half covers greedy/A* and heuristics.",
+   "access": "Chinese PDF publicly posted by the university instructor, 88 pages, no registration required.",
    "publisher": "南京大学智能科学与技术学院 / 郭兰哲",
    "evidence": {
     "url": "https://www.lamda.nju.edu.cn/guolz/IntroAI/fall2025/slides/lec3.pdf",
@@ -86,8 +86,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "规划状态/动作/目标、STRIPS、PDDL领域与问题文件、积木世界例子与规划求解，另有HTN。",
-   "access": "作者大学课程站公开中文PDF，124页；web解析器因文件大小失败，已以HTTP在内存打开并提取正文核验。",
+   "covers": "Planning states/actions/goals, STRIPS, PDDL domain and problem files, Blocks World examples and plan solving, plus HTN.",
+   "access": "Public Chinese PDF on the author's university course site, 124 pages; web parser failed due to file size, so fetched in memory over HTTP and text extracted for verification.",
    "publisher": "南京大学智能科学与技术学院 / 郭兰哲",
    "evidence": {
     "url": "https://www.lamda.nju.edu.cn/guolz/IntroAI/fall2025/slides/lec13.pdf",
@@ -104,8 +104,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "约束传播和求解的中文课堂录像：课 8 约束满足优化问题、课 9 回溯搜索求解约束满足问题、课 10 改进回溯搜索求解约束满足问题，另有粒子群优化等搜索/优化专题。",
-   "access": "B 站免费播放，合集共 27 讲；中文讲授；合集由个人/课程账号上传，视频简介给出课程主页 https://yishuai.github.io/ai（本轮打开为 404，可能已迁移），授权与官方账号身份未核实。",
+   "covers": "Chinese classroom recordings on constraint propagation and solving: Lecture 8 Constraint Satisfaction Optimization Problems, Lecture 9 Backtracking Search for CSPs, Lecture 10 Improved Backtracking Search for CSPs, plus search/optimization topics such as particle swarm optimization.",
+   "access": "Free playback on Bilibili, 27-lecture playlist; taught in Chinese; uploaded by a personal/course account; video description links to course homepage https://yishuai.github.io/ai (returned 404 in this round, possibly moved); license and official account status unverified.",
    "publisher": "北京交通大学陈一帅老师本人 B 站账号 yishuaichen（视频页标注“自制”；简介写明“北京交通大学《AI 问题求解》研讨课”，课程主页 yishuai.github.io/ai 与账号同名）",
    "reupload": false,
    "evidence": {
@@ -121,7 +121,7 @@
  ],
  "topics": [
   {
-   "topic": "启发式搜索",
+   "topic": "Heuristic search",
    "stage": "core",
    "zh": [
     {
@@ -137,10 +137,10 @@
      "extent": "covered"
     }
    ],
-   "note": "局部搜索与群体方法不在 zh1，属下一项。"
+   "note": "Local search and population-based methods are not in zh1; they belong to the next item."
   },
   {
-   "topic": "局部搜索",
+   "topic": "local search",
    "stage": "core",
    "zh": [
     {
@@ -161,10 +161,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有局部搜索（爬山/模拟退火/遗传）的系统讲次。；现有zh1负责系统搜索；新增中文课件补状态优化、局部最优与随机化跳出方法，结合现有CSP材料比较完整路径搜索和仅保留当前状态的局部搜索。"
+   "note": "Chinese lacked systematic lectures on local search (hill climbing / simulated annealing / genetic algorithms); after existing zh1 covers systematic search, the added Chinese slides supplement state optimization, local optima, and randomized escape methods, combining with existing CSP materials to compare full-path search against local search that keeps only the current state."
   },
   {
-   "topic": "规划表示",
+   "topic": "planning representations",
    "stage": "core",
    "zh": [
     {
@@ -185,10 +185,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文缺 STRIPS/PDDL 式规划表示与前向/回归规划。；现有启发式/CSP学习之后，用中文课件定义积木世界的状态、前提和效果，再写成Domain/Problem PDDL；由表示到动作序列检验形成独立中文路线。"
+   "note": "Chinese lacked STRIPS/PDDL-style planning representations and forward/regression planning; after existing heuristic/CSP study, Chinese slides define states, preconditions, and effects in blocks world and write Domain/Problem PDDL, forming an independent Chinese track from representation to action-sequence verification."
   },
   {
-   "topic": "约束传播和求解",
+   "topic": "constraint propagation & solving",
    "stage": "core",
    "zh": [
     {
@@ -204,7 +204,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到入门，变量消去/约束优化未覆盖，但核心约束传播已讲。"
+   "note": "Chinese only reaches introductory level—variable elimination/constraint optimization are not covered, though core constraint propagation is taught."
   }
  ],
  "routes": {

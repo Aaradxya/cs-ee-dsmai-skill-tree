@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/",
   "lang": "en",
   "free": true,
-  "covers": "反馈系统的性质与优点、时域与频域性能指标、稳定性与稳定裕度、根轨迹法、Nyquist 判据、频域设计、补偿技术以及在各物理系统上的应用；讲义、习题、考试全公开，参考书是 Åström & Murray 的 Feedback Systems（作者网站免费）。以频域方法为主，状态空间/Kalman 滤波/MPC 只作延伸，需要另配状态空间与估计方面的材料。",
+  "covers": "Properties and benefits of feedback systems, time-domain and frequency-domain performance specifications, stability and stability margins, root locus method, Nyquist criterion, frequency-domain design, compensation techniques, and applications to physical systems; lecture notes, problem sets, and exams are all public, with reference book \"Feedback Systems\" by Åström & Murray (free on the authors' website). Primarily frequency-domain; state-space / Kalman filtering / MPC are only extensions, requiring separate materials for state-space and estimation.",
   "verified": true
  },
  "zh_alt": null,
@@ -62,8 +62,8 @@
      "quote": "MATH 20D. Introduction to Differential Equations …"
     }
    ],
-   "reason": "UCSD MAE 143B（Linear Control，本节点课程）官方先修 MAE 143A；MAE 143A（Signals and Systems）官方先修 MATH 20D 或 21D、MATH 20E、MATH 18/20F/31AH；MATH 20D 就是「Introduction to Differential Equations」。控制课的传递函数、Routh-Hurwitz、根轨迹都以二阶/高阶微分方程为基础。",
-   "limits": "MIT 6.3100（本节点另一门课）只写 Physics II 与 18.06，不含微分方程，所以依据取 UCSD 链。原 extra_prereqs 只写「MAE 143B 的先修 MAE 143A 目录原文要求 MATH 20D」但没有 URL，这里补齐整条链（143B → 143A → MATH 20D）并换成可核的目录页。"
+   "reason": "UCSD MAE 143B (Linear Control, this node's course) has official prerequisite MAE 143A; MAE 143A (Signals and Systems) has official prerequisites MATH 20D or 21D, MATH 20E, and MATH 18/20F/31AH; MATH 20D is \"Introduction to Differential Equations.\" Transfer functions, Routh-Hurwitz, and root locus in control rely on second-order/higher-order differential equations.",
+   "limits": "MIT 6.3100 (another course at this node) only lists Physics II and 18.06 without differential equations, so the evidence uses the UCSD chain. The original extra_prereqs only wrote \"MAE 143B's prerequisite MAE 143A catalog text requires MATH 20D\" without a URL; here the full chain (143B → 143A → MATH 20D) is completed and replaced with verifiable catalog pages."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

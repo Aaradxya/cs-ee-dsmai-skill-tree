@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/",
   "lang": "en",
   "free": true,
-  "covers": "连续与离散时间信号的表示（奇异函数、复指数）、LTI 系统的表示（微分/差分方程、框图、卷积）、傅里叶级数与傅里叶变换、Laplace 与 z 变换、系统函数与零极点、采样与重建、频率响应与滤波。以讲授+习题为主，定点 DSP 实现与嵌入式部署不在其中（那部分在 H.2.1/H.3.x 的实验课里）。",
+  "covers": "Representation of continuous- and discrete-time signals (singularity functions, complex exponentials), representation of LTI systems (differential/difference equations, block diagrams, convolution), Fourier series and Fourier transforms, Laplace and z-transforms, system functions and poles/zeros, sampling and reconstruction, frequency response and filtering. Primarily lecture + problem sets; fixed-point DSP implementation and embedded deployment are not included (those are in the H.2.1/H.3.x lab courses).",
   "verified": true
  },
  "zh_alt": null,
@@ -25,7 +25,7 @@
    "school": "Stanford University",
    "course": "EE 102A Signals and Systems I",
    "url": "https://bulletin.stanford.edu/courses/2031051",
-   "prereq_text": "Recommended Prerequisite — Complete ANY of the following Courses: CME102 / MATH53（页面只给课程编号 1043151 与 1172611，对应的课名取自 Stanford Bulletin 的课程页：CME 102 Ordinary Differential Equations for Engineers、MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications）。原文续：'EE 102A may be taken concurrently with MATH 53 or CME 102, provided students have proficiency in complex numbers.'",
+   "prereq_text": "Recommended Prerequisite — Complete ANY of the following Courses: CME102 / MATH53 (CME 102 Ordinary Differential Equations for Engineers, MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications). Original note continues: 'EE 102A may be taken concurrently with MATH 53 or CME 102, provided students have proficiency in complex numbers.'",
    "prereq_kind": "recommended",
    "mapped_ids": [
     "M.2.1"
@@ -67,8 +67,8 @@
      "quote": "MATH 20B … Integral calculus of one variable and its applications …"
     }
    ],
-   "reason": "节点里已引的 UCSD ECE 45（Signals and Systems，其先修 ECE 35 已被映射为 H.1.1）官方先修 ECE 35；ECE 35 官方先修 MATH 18、MATH 20A–B（MATH 20B = 一元积分）。卷积积分、傅里叶/拉普拉斯变换、滤波都直接做积分。",
-   "limits": "两跳链，起点是本节点已引的 ECE 45（节点把它映射成 H.1.1）。节点收录的 Stanford EE 102A 先修原文写的是『Recommended Prerequisite — Complete ANY of the following Courses: CME102 / MATH53』，属推荐措辞，不能作必须依据。"
+   "reason": "UCSD ECE 45 (Signals and Systems, already cited at this node, whose prerequisite ECE 35 is already mapped to H.1.1) officially requires ECE 35; ECE 35 officially requires MATH 18 and MATH 20A–B (MATH 20B = single-variable integral calculus). Convolution integrals, Fourier/Laplace transforms, and filtering all directly perform integration.",
+   "limits": "Two-hop chain starting from ECE 45 already cited at this node (mapped to H.1.1 at the node). Stanford EE 102A included at the node states \"Recommended Prerequisite — Complete ANY of the following Courses: CME102 / MATH53\" in its original text, which is advisory phrasing and cannot serve as required evidence."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

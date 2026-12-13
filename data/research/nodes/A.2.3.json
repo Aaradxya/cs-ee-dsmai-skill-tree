@@ -2,11 +2,11 @@
  "id": "A.2.3",
  "resource": {
   "tier": "website",
-  "title": "Neural Networks and Deep Learning（Michael Nielsen，免费在线教材网站）",
+  "title": "Neural Networks and Deep Learning (Michael Nielsen, free online textbook website)",
   "url": "http://neuralnetworksanddeeplearning.com/",
   "lang": "en",
   "free": true,
-  "covers": "可逐章在线阅读的免费教材（带可运行代码）。第 1 章用 MNIST 引入感知机与 sigmoid 神经元、网络架构、梯度下降与完整训练循环；第 2 章讲反向传播（四种基本方程、算法流程图、为何反向传播快、代码实现）；第 3 章讲训练与正则化（交叉熵代价、过拟合与正则化、权重初始化、超参数选择）；第 4 章用可视化证明网络能逼近任意函数（表示的普适性）；第 5 章讲深层网络为何难训（梯度消失与其他障碍）；第 6 章 Deep learning 讲卷积网络、实践与近年图像识别进展。正好对应节点的神经网络、反向传播、训练、正则化与“深层表示”入门层。",
+  "covers": "Free online textbook readable chapter-by-chapter (with runnable code). Ch. 1 introduces perceptrons and sigmoid neurons, network architecture, gradient descent, and the complete training loop using MNIST; Ch. 2 covers backpropagation (four fundamental equations, algorithm flowchart, why backpropagation is fast, code implementation); Ch. 3 covers training and regularization (cross-entropy cost, overfitting and regularization, weight initialization, hyperparameter selection); Ch. 4 visually proves that neural networks can approximate arbitrary functions (universality of representation); Ch. 5 explains why deep networks are hard to train (vanishing gradients and other obstacles); Ch. 6 Deep learning covers convolutional networks, practical techniques, and recent advances in image recognition. Matches the node's introductory level for neural networks, backpropagation, training, regularization, and \"deep representations\".",
   "verified": true
  },
  "zh_alt": null,

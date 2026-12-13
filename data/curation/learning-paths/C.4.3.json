@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "Raft 论文解读与实现、Leader 选举、日志复制、持久化、快照、Multi-Raft；涉及崩溃故障下的共识，但不讲故障模型分类、线性化形式定义与下界证明。",
-   "access": "免费中文网站；项目式，需要自备 C++ 环境。",
+   "covers": "Walkthrough and implementation of the Raft paper, leader election, log replication, persistence, snapshots, and Multi-Raft; addresses consensus under crash faults, but does not cover fault-model taxonomy, formal definitions of linearizability, or lower-bound proofs.",
+   "access": "Free Chinese website; project-based, requires a self-provided C++ environment.",
    "publisher": "eraft 开发组",
    "evidence": {
     "url": "https://eraft.cn",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "TiKV 多副本 Raft、PD 调度、分布式事务；工程实例，不含理论证明。",
-   "access": "免费官方文档；不是教学课程。",
+   "covers": "TiKV multi-replica Raft, PD scheduling, distributed transactions; engineering case study without theoretical proofs.",
+   "access": "Free official documentation; not an instructional course.",
    "publisher": "PingCAP",
    "evidence": {
     "url": "https://docs.pingcap.com/zh/tidb/stable/tidb-architecture/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "同步/异步网络与共享内存模型、故障模型、互斥与资源分配、leader election、生成树、consensus 与 Byzantine agreement、原子广播与事务、下界与通信复杂度证明；完整讲义、阅读、习题与考试。",
-   "access": "MIT OCW 免费公开完整讲义、作业与考试；英文，视频/字幕未核对。",
+   "covers": "Synchronous/asynchronous network and shared-memory models, failure models, mutual exclusion and resource allocation, leader election, spanning trees, consensus and Byzantine agreement, atomic broadcast and transactions, and lower-bound and communication-complexity proofs; complete lecture notes, readings, problem sets, and exams.",
+   "access": "MIT OCW publicly provides full lecture notes, assignments, and exams free of charge; in English, videos/subtitles unchecked.",
    "publisher": "MIT（Nancy Lynch）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 分布式系统模型：两将军问题、拜占庭将军问题、通信模型、故障模型（崩溃/遗漏/时序/拜占庭等故障类型与同步/异步时间模型）；第 4 章 复制：节点失效、一致性模型（顺序一致性、线性一致性、因果一致性、最终一致性、CAP 定理、客户端一致性模型）；第 5 章 共识算法：5.1 共识算法简介（共识与一致性的关系、脑裂、状态机复制、原子广播、配置变更）、5.2 FLP 不可能定理、5.3 Paxos（诞生、Basic Paxos 两轮 RPC、Multi Paxos 的“一次 Prepare 多次 Accept”降低消息量、活锁问题）。",
-   "access": "作者站点免费在线阅读（写明“免费阅读”），简体中文，逐章带图；无注册要求。",
+   "covers": "Ch. 2 Distributed System Models: Two Generals problem, Byzantine Generals problem, communication models, failure models (crash/omission/timing/Byzantine fault types and synchronous/asynchronous timing models); Ch. 4 Replication: node failures, consistency models (sequential consistency, linearizability, causal consistency, eventual consistency, CAP theorem, client-centric consistency models); Ch. 5 Consensus Algorithms: 5.1 introduction to consensus algorithms (relationship between consensus and consistency, split-brain, state machine replication, atomic broadcast, configuration changes), 5.2 FLP impossibility theorem, 5.3 Paxos (origin, Basic Paxos two-round RPC, Multi-Paxos reducing messages via 'one Prepare for multiple Accepts', livelock).",
+   "access": "Free online reading on the author's site (explicitly marked \"free to read\"), Simplified Chinese, illustrated chapter-by-chapter; no registration required.",
    "publisher": "codedump（个人作者，中文原创在线书《图解分布式系统原理》）",
    "reupload": false,
    "official_search": "",
@@ -81,8 +81,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "同步、异步与部分同步模型下的选举、一致性、互斥与通信问题；多种算法与不可能性结果，并给出精确的复杂度衡量（消息复杂度、时间复杂度与下界）。",
-   "access": "正版付费教材，定价 119 元，需购买或借阅；出版社页面无样章与详细目录，本条范围依据出版社内容简介，并与英文原书（MIT 6.852J 所用教材）对应。",
+   "covers": "Election, consensus, mutual exclusion, and communication problems under synchronous, asynchronous, and partially synchronous models; multiple algorithms and impossibility results, with precise complexity measures (message complexity, time complexity, and lower bounds).",
+   "access": "Licensed paid textbook, list price 119 CNY, requires purchase or borrowing; publisher page lacks sample chapters and detailed TOC, so the scope of this entry relies on the publisher's synopsis and maps to the English original (textbook used in MIT 6.852J).",
    "publisher": "机械工业出版社",
    "reupload": false,
    "evidence": {
@@ -100,8 +100,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "分布式算法课件 1–6（ch31–ch36）：Ch.1 导论 §1.2 给出计算模型与复杂性度量，明确「通信成本：msg 的…」并把「否定结果、下界和不可能的结果」列为核心；Ch.2 消息传递系统给出消息复杂度（消息总数）与位复杂度、同步/异步模型；Ch.4 环上 leader 选举给出匿名算法不可能性、LCR O(n^2)、O(n log n) 算法；Ch.5 给出基于比较的 leader 选举 Ω(n log n) 消息下界、时间受限算法的下界证明；Ch.3/6 还含生成树、DFS、因果通信等。",
-   "access": "中国科学技术大学课程主页公开的 PPT 课件，免费、无需注册；中文正文；无视频/字幕问题。课程视频在 USTC 网络教学平台，B 站有第三方搬运（见下条）。",
+   "covers": "Distributed algorithms lecture slides 1–6 (ch31–ch36): Ch.1 Intro §1.2 gives computation models and complexity measures, explicitly mentioning \"communication cost: msg...\" and listing \"negative results, lower bounds, and impossibility results\" as core; Ch.2 message-passing systems gives message complexity (total number of messages) and bit complexity, synchronous/asynchronous models; Ch.4 leader election on a ring gives impossibility of anonymous algorithms, LCR O(n^2), and O(n log n) algorithms; Ch.5 gives the Ω(n log n) message lower bound for comparison-based leader election and lower bound proofs for time-bounded algorithms; Ch.3/6 also include spanning trees, DFS, causal communication, etc.",
+   "access": "PPT slides publicly available on a USTC course homepage, free, no registration required; Chinese text; no video/subtitle issues. Course videos are on the USTC online teaching platform, with a third-party re-upload on Bilibili (see entry below).",
    "publisher": "汪炀、黄刘生（中国科学技术大学计算机学院）",
    "reupload": false,
    "official_search": "",
@@ -120,11 +120,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "21 讲课程录像（分 P 仅「分布式算法01–21」，无小节标题）：按 USTC 算法设计与分析课程中的分布式算法部分组织，配合上述 ch31–ch36 课件学习复杂性度量、同步/异步网络、生成树、leader 选举、下界与不可能结果。",
-   "access": "第三方转载，授权未核。B 站免费观看；上传者「高级特工刘闪」为第三方搬运，简介给出原课程地址 http://wlkt.ustc.edu.cn/video/detail_2101_20993.htm；中文课程录像，讲解语言未逐段核听，字幕未核；授权未核。",
+   "covers": "21 lecture recordings (parts labeled only \"Distributed Algorithms 01–21\", no section titles): organized around the distributed algorithms portion of USTC's Algorithm Design and Analysis course, paired with the ch31–ch36 slides above to study complexity measures, synchronous/asynchronous networks, spanning trees, leader election, lower bounds, and impossibility results.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili; uploader \"Gaoji Tegong Liu Shan\" is a third-party re-uploader, description gives original course URL http://wlkt.ustc.edu.cn/video/detail_2101_20993.htm; Chinese course recording, spoken language not verified segment by segment by listening, subtitles not verified; license unverified.",
    "publisher": "原课：中国科学技术大学（汪炀）；B 站上传：高级特工刘闪（第三方）",
    "reupload": true,
-   "official_search": "已查 USTC 网络教学平台原课程页 http://wlkt.ustc.edu.cn/video/detail_2101_20993.htm（访问超时）与 USTC 算法课课件页 http://home.ustc.edu.cn/~zgm1993/alg/（课件可下载）；未找到可访问的官方公开视频页，故 B 站版按第三方转载登记。",
+   "official_search": "Checked the original course page on USTC's online teaching platform http://wlkt.ustc.edu.cn/video/detail_2101_20993.htm (timed out) and USTC's algorithms slide page http://home.ustc.edu.cn/~zgm1993/alg/ (slides downloadable); no accessible official public video page was found, so the Bilibili version is registered as a third-party re-upload.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1nQ4y1f78C/",
     "location": "B 站视频页：标题「中国科学技术大学-分布式算法-算法理论-算法设计与分析-汪炀」，视频选集 1/21「分布式算法01」至 21/21「分布式算法21」，简介给出 wlkt.ustc.edu.cn 原课程链接",
@@ -135,7 +135,7 @@
  ],
  "topics": [
   {
-   "topic": "故障模型",
+   "topic": "Fault models",
    "stage": "core",
    "zh": [
     {
@@ -152,14 +152,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture Notes：failure models（crash/Byzantine、同步/异步）",
+     "section": "Lecture Notes: failure models (crash/Byzantine, synchronous/asynchronous)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有 Raft 的崩溃恢复实例，没有故障模型分类与形式化。；原记录中文只有 Raft 实现系列，没有故障模型。这一章先以两将军/拜占庭将军问题说明不可靠信道与恶意节点的区别，再正式给故障模型与时间模型（同步/异步），是分布式算法理论课的第一块基础，正好补上。"
+   "note": "Chinese only had Raft crash-recovery examples without fault-model classification or formalization; old Chinese records only had a Raft implementation series without fault models. This chapter first uses the Two Generals / Byzantine Generals problems to distinguish unreliable channels from malicious nodes, then formally gives fault models and timing models (synchronous/asynchronous)—the first foundation of a theoretical distributed-algorithms course, filling the gap cleanly."
   },
   {
-   "topic": "线性化",
+   "topic": "linearizability",
    "stage": "core",
    "zh": [
     {
@@ -176,14 +176,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "原子/顺序一致性、线性化相关讲义",
+     "section": "Lecture notes on atomic/sequential consistency and linearizability",
      "extent": "covered"
     }
    ],
-   "note": "中文是工程实现，没有线性化的形式定义与判定。；线性化作为最强一致性模型被单独定义，并与顺序一致性区分（前者要求实时顺序、后者只要求所有进程看到同一顺序），再讨论它与 CAP 中可用性的冲突，属理论层面的正式讲授。"
+   "note": "Chinese had engineering implementations without a formal definition and decision procedure for linearizability; linearizability is defined separately as the strongest consistency model, distinguished from sequential consistency (the former requires real-time ordering, the latter only requires all processes observe the same order), and its conflict with availability in CAP is discussed, providing formal theoretical instruction."
   },
   {
-   "topic": "共识可解性",
+   "topic": "consensus solvability",
    "stage": "core",
    "zh": [
     {
@@ -200,14 +200,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "consensus、Byzantine agreement、FLP 类不可能结果",
+     "section": "consensus, Byzantine agreement, FLP-style impossibility results",
      "extent": "covered"
     }
    ],
-   "note": "中文会实现 Raft，但不讨论在何种故障模型下共识可解。；共识可解性在中文里最缺的就是 FLP 这一条：该书 5.2 节专讲 FLP 不可能定理（异步系统中即使只有一个崩溃故障也无法保证确定性地达成共识），并用 5.1 节的共识场景说明为什么可解性讨论重要；与已有 zh1 的 Raft 实现对照，可理解工程上如何用超时/随机化绕开不可能性。"
+   "note": "Chinese implements Raft but does not discuss under which fault models consensus is solvable; the biggest gap on consensus solvability in Chinese is the FLP result: Section 5.2 of this book specifically covers the FLP impossibility theorem (even with a single crash failure in an asynchronous system, deterministic consensus cannot be guaranteed), and Section 5.1 uses the consensus scenario to motivate why solvability matters; contrasted with the existing zh1 Raft implementation, this clarifies how engineering designs use timeouts and randomization to work around the impossibility."
   },
   {
-   "topic": "可用性与通信复杂度",
+   "topic": "availability & communication complexity",
    "stage": "core",
    "zh": [
     {
@@ -234,11 +234,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "lower bounds 与 communication complexity 证明讲义",
+     "section": "lower bounds and communication complexity proof lecture notes",
      "extent": "covered"
     }
    ],
-   "note": "中文完全没有下界/通信复杂度内容。；可用性一半已覆盖：CAP 定理与一致性模型逐节讲清分区时必须在可用性与一致性之间取舍。通信复杂度只到工程层（Basic Paxos 需两轮 RPC、消息量成倍增加，Multi-Paxos 用“一次 Prepare 多次 Accept”把每轮消息摊薄），没有通信复杂度理论（协议/判定树、下界证明）的中文教学，故整体只能算 partial。；可用性一半由《图解分布式系统原理》第 4 章 CAP 讲分区时可用性与一致性的取舍；通信复杂度一半由林奇《分布式算法》中译本讲各算法的消息复杂度与下界，它就是英文路线 MIT 6.852J 所用教材的中译本。中文侧只能靠这本付费教材承担通信复杂度。；现有中文里，可用性（CAP/一致性取舍）由 r7-zh1 第 4 章免费覆盖，但通信复杂度与下界只有付费的 Lynch 中译本（main-zh-lynch）系统讲。中科大课件把通信成本（消息数/位数）作为复杂性度量，给出同步/异步模型、leader 选举的 Ω(n log n) 消息下界、匿名算法不可能性与时间受限算法下界，并明确把「否定结果、下界和不可能的结果」作为分布式算法理论的核心；与 r7-zh1 的 CAP/可用性材料组合后，可用性取舍与通信复杂度/下界两块都有免费中文正文，付费书只留作备选。"
+   "note": "Chinese completely lacked lower-bound / communication-complexity content; the availability half is covered: the CAP theorem and consistency models explain section by section the forced tradeoff between availability and consistency under partitions. Communication complexity only reached the engineering level (Basic Paxos needs two RPC rounds, doubling messages; Multi-Paxos amortizes per-round messages via \"one Prepare, multiple Accepts\") without Chinese instruction on communication-complexity theory (protocols/decision trees, lower-bound proofs), so overall it counted only as partial; availability is covered by Ch. 4 CAP in Illustrated Principles of Distributed Systems explaining the availability–consistency tradeoff under partitions, and communication complexity by the Chinese translation of Lynch's Distributed Algorithms covering message complexity and lower bounds of various algorithms—the exact textbook used by the English MIT 6.852J track, forcing Chinese to rely on this paid textbook for communication complexity; in existing Chinese, availability (CAP/consistency tradeoffs) was covered for free by r7-zh1 Ch. 4, while communication complexity and lower bounds were only systematically taught in the paid Lynch translation (main-zh-lynch). USTC lecture slides treat communication cost (message count/bit count) as the complexity measure, give synchronous/asynchronous models, the Ω(n log n) message lower bound for leader election, impossibility of anonymous algorithms, and lower bounds for time-bounded algorithms, explicitly highlighting \"negative results, lower bounds, and impossibility results\" as the core of distributed-algorithm theory; combined with r7-zh1's CAP/availability material, both availability tradeoffs and communication complexity/lower bounds now have free Chinese text, leaving the paid book as an optional backup."
   }
  ],
  "routes": {
@@ -273,7 +273,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Calendar 读讲义：模型与故障→互斥/选举→共识与 Byzantine→原子广播/事务→下界与通信复杂度，完成习题。"
+     "read": "Read lecture notes per the Calendar: models and failures → mutual exclusion/leader election → consensus and Byzantine fault tolerance → atomic broadcast/transactions → lower bounds and communication complexity; complete the problem sets."
     }
    ],
    "gaps": []
@@ -373,7 +373,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "分布式算法与一致性理论",
- "description": "故障模型、线性化、共识可解性、可用性与通信复杂度。",
+ "description": "Fault models; linearizability; consensus solvability; availability & communication complexity",
  "applied_additions": [
   "review/pi-additions/C.4.3.json@feca2d9cd2",
   "review/main-additions/C.4.3.json@3fe933ecf6",

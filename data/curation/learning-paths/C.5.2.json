@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "CUDA 异构编程、核函数与线程组织、共享内存/访存、同步与性能优化；配合 CPU+GPU 异构平台实验。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；课程页未列逐讲 CUDA 细节。",
+   "covers": "CUDA heterogeneous programming, kernels and thread hierarchy, shared memory/memory access, synchronization, and performance optimization; paired with CPU+GPU heterogeneous platform labs.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; course page does not list lecture-by-lecture CUDA details.",
    "publisher": "北京理工大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1470418179",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "GDN prefill 前向优化、昇腾算子开发、INT8 张量核、Gemma4 端到端推理优化；涉及算子实现与带宽/延迟优化。",
-   "access": "实验文档免费；需要算力环境。",
+   "covers": "GDN prefill forward pass optimization, Ascend operator development, INT8 tensor cores, Gemma4 end-to-end inference optimization; involves operator implementation and bandwidth/latency optimization.",
+   "access": "Lab documentation is free; requires a compute environment.",
    "publisher": "浙江大学超算队",
    "evidence": {
     "url": "https://hpc101.zjusct.io/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "GPU 架构与 CUDA 编程、访存与局部性、细粒度同步、DNN 在 GPU 上的执行、roofline/带宽分析；作业 3 CUDA 渲染器、作业 4 fused Conv+MaxPool、作业 5 最快 CUDA kernel。",
-   "access": "课程主页与讲义/作业免费公开；英文，视频/字幕未核对。",
+   "covers": "GPU architecture and CUDA programming, memory access and locality, fine-grained synchronization, DNN execution on GPUs, roofline/bandwidth analysis; Assignment 3 CUDA renderer, Assignment 4 fused Conv+MaxPool, Assignment 5 fastest CUDA kernel.",
+   "access": "Course homepage and lecture notes/assignments are publicly free; English, videos/subtitles not verified.",
    "publisher": "Stanford University",
    "evidence": {
     "url": "https://gfxcourses.stanford.edu/cs149/fall25",
@@ -61,11 +61,11 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "中文 CUDA 成课录像：专题 1（什么是 GPU、GPU 硬件架构一瞥、Hello CUDA、阿姆达尔定律）、专题 2（GPU 硬件连接模型、Kepler/Fermi 架构）、专题 3（GPU 多线程原理；CUDA 抽象机制之并发线程模型、内存模型、同步机制及 Quiz；CUDA 函数/内核线程索引/设备占用率；线程束调度机制；开发工具与生态圈）、专题 4 GPU 存储与优化（含 CPU/GPU 存储结构）、专题 5 CUDA 调试与分析（Nsight 简介、vecadd/occupancy/branch/stride 样例工程、CUDA 调试实例）、规约与扫描算法。",
-   "access": "第三方转载，授权未核。B 站免费播放，中文讲授，共 47 个分 P（原为哈工大创新实验课，由苏统华老师主讲，视频 720p）；上传者为个人账号「候补生ELY」并自述“本人也在学习”，属搬运；简介另给百度云（视频+PPT）链接。是否有字幕未核对。",
+   "covers": "Full Chinese CUDA course recordings: Topic 1 (What is a GPU, overview of GPU hardware architecture, Hello CUDA, Amdahl's law), Topic 2 (GPU hardware interconnect models, Kepler/Fermi architectures), Topic 3 (GPU multithreading principles; CUDA abstractions: concurrent thread model, memory model, synchronization mechanisms, and Quiz; CUDA functions/kernel thread indexing/device occupancy; warp scheduling mechanism; dev tools and ecosystem), Topic 4 GPU memory and optimization (including CPU/GPU memory hierarchy), Topic 5 CUDA debugging and profiling (Nsight intro, vecadd/occupancy/branch/stride sample projects, CUDA debugging examples), and reduction and scan algorithms.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, taught in Chinese, 47 parts total (originally a HIT innovation lab course taught by Prof. Tonghua Su, 720p video); uploader is personal account \"Houbusheng ELY\" stating \"I am also learning\", i.e. a re-upload; description also gives a Baidu Netdisk link (videos + PPTs). Subtitle availability not verified.",
    "publisher": "哈尔滨工业大学 苏统华（课程主讲）；B 站上传者「候补生ELY」",
    "reupload": true,
-   "official_search": "查了中国大学MOOC：以“苏统华”“CUDA 并行程序设计”“哈工大 CUDA”检索与站内浏览，只返回哈工大的《程序设计基础》《计算机网络》《计算机组成原理》《编译原理》等课程，没有这门 CUDA 创新实验课的免费官方版；哈工大课程平台未公开该课录像。官方版找不到，按规则保留转载并标注 reupload。",
+   "official_search": "Checked iCourse163: searches and in-site browsing for \"Su Tonghua,\" \"CUDA Parallel Programming,\" and \"HIT CUDA\" only returned HIT courses such as Fundamentals of Programming, Computer Networks, Computer Organization, and Compiler Principles, with no free official version of this CUDA Innovation Lab course; HIT's course platform has not made recordings of this course public. No official version could be found, so per policy the re-upload is retained and marked reupload.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV15E411x7yT/",
     "location": "分 P 列表：“3-2 CUDA抽象机制之2内存模型720p”“3-2 CUDA抽象机制之3同步机制及Quiz720p”“4-1 CPU存储结构720p”“5-1 Nsight简介720p”“5-2 样例工程介绍之2vecadd工程详解”“5-3 CUDA调试实例720p”；简介写“哈工大的创新实验课-由苏统华老师主讲 Lec0 课程介绍 / Lec1 Hello CUDA / Lec2 GPU硬件架构 / Lec3 CUDA软件抽象机制 / Lec4 GPU存储与优化 / Lec5 CUDA调试与分析 / Lec6 规约与扫描算法”",
@@ -81,8 +81,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "「AI 编程与计算架构」部分：图算 IR、算子融合（算子融合方式、以 BN 计算流程为例的融合案例、布局转换原理与算法、内存分配算法）、计算与调度、算子手工优化（计算分析指标：计算量 Flops、访存量 Byte、计算强度、理论性能；Roofline 模型；优化策略；DSL 开发算子）、算子循环优化；另有 CUDA 编程模式（Warp/线程束、Warp Scheduler、访存延迟隐藏）与“SIMD & SIMT 与 CUDA 关系”。",
-   "access": "GitHub Pages 免费在线阅读，简体中文，配图与公式；作者社区另在 B 站有配套视频（未核对逐节对应）。",
+   "covers": "'AI Programming and Computing Architecture' section: graph-compute IR, operator fusion (fusion modes, fusion example using a BN computation pipeline, layout transformation principles and algorithms, memory allocation algorithms), computation and scheduling, manual operator optimization (compute analysis metrics: FLOPs, memory access in bytes, arithmetic intensity, theoretical performance; Roofline model; optimization strategies; DSL-based operator development), and operator loop optimization; also includes CUDA programming model (warps, warp scheduler, memory-latency hiding) and 'Relationship between SIMD/SIMT and CUDA'.",
+   "access": "Free online reading on GitHub Pages, Simplified Chinese, with figures and formulas; author's community also has companion videos on Bilibili (section-by-section correspondence unchecked).",
    "publisher": "Infrasys-AI 组织（AI 系统方向开源课程文档）",
    "reupload": false,
    "official_search": "",
@@ -96,7 +96,7 @@
  ],
  "topics": [
   {
-   "topic": "核函数",
+   "topic": "GPU kernels",
    "stage": "core",
    "zh": [
     {
@@ -108,14 +108,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "GPU Architecture and CUDA Programming；作业 3/5",
+     "section": "GPU Architecture and CUDA Programming; Assignments 3/5",
      "extent": "covered"
     }
    ],
-   "note": "中文课程页概括 CUDA 编程；英文有明确 CUDA 讲次与 kernel 作业。"
+   "note": "The Chinese course page summarizes CUDA programming; English has explicit CUDA lectures and kernel assignments."
   },
   {
-   "topic": "访存",
+   "topic": "memory access",
    "stage": "core",
    "zh": [
     {
@@ -132,14 +132,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Program Optimization 2: Locality and Communication；GPU 存储层次",
+     "section": "Program Optimization 2: Locality and Communication; GPU memory hierarchy",
      "extent": "covered"
     }
    ],
-   "note": "中文课程页未列访存专章，需靠参考书/实验；英文有局部性与通信优化讲次。；原记录中文只有课程概述里的“共享内存/访存”一句。这套录像有专门的 GPU 存储与优化专题，并在抽象机制里单列内存模型讲次，把寄存器/共享内存/全局内存的层次与如何据此优化访存讲成课，属可核实的访存教学；HPC101 的昇腾实验仍作动手补充。"
+   "note": "The Chinese course page did not list a dedicated memory-access chapter, relying on reference books/labs; English has lectures on locality and communication optimization; old Chinese records only had a single line about \"shared memory / memory access\" in the course overview. This video series has a dedicated GPU memory and optimization module plus a standalone memory-model lecture under abstraction mechanisms, teaching the hierarchy of registers/shared memory/global memory and how to optimize memory access accordingly—providing verifiable memory-access instruction, while HPC101's Ascend labs remain a hands-on supplement."
   },
   {
-   "topic": "同步",
+   "topic": "synchronization",
    "stage": "core",
    "zh": [
     {
@@ -156,14 +156,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Fine-grained synchronization、memory consistency；CUDA 同步",
+     "section": "Fine-grained synchronization, memory consistency; CUDA synchronization",
      "extent": "covered"
     }
    ],
-   "note": "中文只到课程概述层；英文有细粒度同步与内存一致性讲次。；CUDA 的块内同步（__syncthreads 语义、为何共享内存读写之间必须同步）在“同步机制”讲次里专门讲并配 Quiz，规约与扫描专题则是同步的经典应用，能检验是否真懂 barrier 的代价。"
+   "note": "Chinese only reached course-overview level; English has lectures on fine-grained synchronization and memory consistency; CUDA intra-block synchronization (__syncthreads semantics, why synchronization is required between shared-memory reads and writes) is specifically taught with quizzes in the \"Synchronization Mechanisms\" lecture, and reduction/scan modules serve as classic synchronization applications that test whether the cost of barriers is truly understood."
   },
   {
-   "topic": "算子融合",
+   "topic": "operator fusion",
    "stage": "core",
    "zh": [
     {
@@ -180,14 +180,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "作业 4：fused Conv+MaxPool",
+     "section": "Assignment 4: fused Conv+MaxPool",
      "extent": "covered"
     }
    ],
-   "note": "中文只有模型前向优化实验，没有算子融合的专门教学；英文作业明确要求融合卷积与池化。；原记录中文只有模型级推理优化实验，没有算子融合的教学。这份中文课程文档把算子融合单独成页，讲融合的几种方式并用 BatchNorm 的计算流程做案例，说明融合后省掉了哪些中间结果的访存，正对应“算子融合”这个知识点的核心。"
+   "note": "Chinese only had model forward-pass optimization labs without dedicated instruction on operator fusion; English assignments explicitly require fusing convolution and pooling; old Chinese records only had model-level inference optimization labs without operator-fusion instruction. This Chinese course doc devotes a standalone page to operator fusion, covering fusion patterns and using BatchNorm computation flow as a case study to explain which intermediate memory accesses are eliminated after fusion—matching the core of \"operator fusion\"."
   },
   {
-   "topic": "带宽与性能剖析",
+   "topic": "bandwidth & profiling",
    "stage": "core",
    "zh": [
     {
@@ -214,11 +214,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "roofline/带宽分析、作业 5 性能竞赛",
+     "section": "roofline/bandwidth analysis, Assignment 5 performance competition",
      "extent": "covered"
     }
    ],
-   "note": "中文缺 roofline/带宽模型的系统讲解与 profiler 教学。；用 Roofline 把算子判定为 compute-bound 还是 memory-bound，再据此选择优化方向（减少访存还是减少 FLOPs），是把“带宽”与“性能上限”讲成可计算的方法；与 r7-zh1 的 Nsight 实测互相印证。；剖析工具一半：用 Nsight 对 vecadd、occupancy、branch、stride 四个样例做性能分析并演示调试实例，说明如何测量带宽利用率、占用率与分支/跨步访存的影响，属工具级性能剖析教学。"
+   "note": "Chinese lacked systematic instruction on roofline/bandwidth models and profilers; using Roofline to classify kernels as compute-bound vs. memory-bound and selecting optimization direction accordingly (reducing memory traffic vs. reducing FLOPs) makes \"bandwidth\" and \"performance ceilings\" computable, corroborating r7-zh1's Nsight measurements; profiler half: using Nsight to profile four samples (vecadd, occupancy, branch, stride) and walk through debugging examples, showing how to measure bandwidth utilization, occupancy, and the impact of branch divergence / strided access—providing tool-level performance-profiling instruction."
   }
  ],
  "routes": {
@@ -249,7 +249,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 GPU/CUDA→局部性与通信→细粒度同步→DNN 执行学习，完成作业 3/4/5，并用 roofline/带宽分析指导优化。"
+     "read": "Study GPU/CUDA → locality and communication → fine-grained synchronization → DNN execution, complete Assignments 3/4/5, and use roofline/bandwidth analysis to guide optimization."
     }
    ],
    "gaps": []
@@ -310,7 +310,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "GPU计算与性能优化",
- "description": "核函数、访存、同步、算子融合、带宽与性能剖析。",
+ "description": "GPU kernels; memory access; synchronization; operator fusion; bandwidth & profiling",
  "applied_additions": [
   "review/pi-additions/C.5.2.json@2985f4db2b"
  ]

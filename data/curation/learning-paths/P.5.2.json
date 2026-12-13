@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Android Developers — Android Basics with Compose（Google 官方免费自学课程）",
+   "title": "Android Developers — Android Basics with Compose (Google official free self-paced course)",
    "url": "https://developer.android.com/courses/android-basics-compose/course",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "官方课程页单元结构：第一个 App、Compose 界面、列表与 Material Design、导航与应用架构（生命周期/状态提升）、连接互联网、数据持久化、WorkManager 后台任务、Views 与 Compose；配 codelab 与项目。覆盖平台生命周期、界面状态与数据持久化/后台同步；设备能力（相机/传感器/权限）与发布（Play 上架）不在课程单元里。",
-   "access": "课程免费，codelab 与代码可在线学；部分视频托管在 YouTube（英文讲解），需自备 Android Studio。",
+   "covers": "Official course page unit structure: Your First Android App, Building App UI (Compose), Display Lists and Use Material Design, Navigation and App Architecture (lifecycle / state hoisting), Connect to the Internet, Data Persistence, WorkManager Background Tasks, and Views & Compose; paired with codelabs and projects. Covers platform lifecycle, UI state, and data persistence / background sync; device capabilities (camera/sensors/permissions) and publishing (Play Store release) are not in the course units.",
+   "access": "Course is free, codelabs and code can be studied online; some videos are hosted on YouTube (English narration), requires providing your own Android Studio setup.",
    "publisher": "Google（Android Developers）",
    "evidence": {
     "url": "https://developer.android.com/courses/android-basics-compose/course",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "同一门官方课程的中文版页面与中文 codelab：单元覆盖首个 App、Compose 界面、自适应、导航与架构、联网、数据持久化与后台任务。中文页正文为中文；课程内嵌视频多为英文讲解（字幕未核）。设备能力与上架发布同样不在单元内。",
-   "access": "免费；页面正文为中文，视频语言与字幕未逐一核对；需自备 Android Studio。",
+   "covers": "Chinese-language page and Chinese codelabs for the same official course: units cover First App, Compose UI, Adaptive Layouts, Navigation and Architecture, Networking, Data Persistence, and Background Work. The Chinese pages have Chinese text; embedded course videos are mostly narrated in English (subtitles unverified). Device capabilities and Play Store publishing are likewise outside the units.",
+   "access": "Free; page body is in Chinese, video language and subtitles not checked individually; requires a self-provided Android Studio setup.",
    "publisher": "Google（Android Developers 中文版）",
    "evidence": {
     "url": "https://developer.android.com/courses/android-basics-compose/course?hl=zh-cn",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文文档站：指南/学习/API 参考，含状态管理、网络与持久化、平台集成、构建与发布（Android/iOS/Web）等章节。补“界面状态”“离线数据”“发布”在跨平台框架下的做法；不是课程，需要按文档自学。",
-   "access": "免费阅读；中文站为官方文档翻译（部分页面可能滞后/回退英文）。",
+   "covers": "Chinese documentation site: guides / learn / API reference, including chapters on state management, networking and persistence, platform integration, and building & releasing (Android/iOS/Web). Fills in how 'UI state', 'offline data', and 'release' are handled in a cross-platform framework; it is documentation rather than a course, requiring self-directed study.",
+   "access": "Free to read; Chinese site is a translation of official docs (some pages may lag behind or fall back to English).",
    "publisher": "Google（Flutter 官方文档中文站）",
    "evidence": {
     "url": "https://docs.flutter.cn/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲清设备能力的准入机制：为什么要在运行时请求权限、用 checkSelfPermission 检查是否已授权、用 ActivityResultContracts.RequestPermission 发起请求并处理用户拒绝（含“不再询问”）、以及“尽量减少权限请求”的隐私清单思路。是调用相机/传感器/位置等设备能力前的必做步骤。",
-   "access": "免费阅读，无需注册；简体中文（Android 官方文档中文版）。",
+   "covers": "Clearly explains the access-control mechanism for device capabilities: why permissions must be requested at runtime, checking grant status with checkSelfPermission, initiating requests via ActivityResultContracts.RequestPermission and handling denial (including \"don't ask again\"), and the privacy-checklist mindset of \"minimizing permission requests\". Essential prerequisite before invoking camera/sensor/location capabilities.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Android documentation).",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "按类别介绍设备能力来源：移动传感器（加速度计、陀螺仪等）、位置传感器、环境传感器，以及原始 GNSS 测量值；并给出传感器框架的基本概念（SensorManager、传感器类型与坐标系、采样与功耗考虑）。",
-   "access": "免费阅读，无需注册；简体中文（Android 官方文档中文版）。",
+   "covers": "Introduces device capability sources by category: motion sensors (accelerometer, gyroscope, etc.), position sensors, environmental sensors, and raw GNSS measurements; also presents core concepts of the sensor framework (SensorManager, sensor types and coordinate systems, sampling and power considerations).",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Android documentation).",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "定义离线优先应用（无需联网即可执行全部或部分核心功能），并说明做法落在数据层：用本地数据库/DataStore 作为唯一可信来源、联网时从远端刷新、网络不可用时仍能读写；给出读/写路径与后台同步（WorkManager）的组织方式，让离线期间的操作在恢复网络后同步。",
-   "access": "免费阅读，无需注册；简体中文（Android 官方文档中文版）。",
+   "covers": "Defines offline-first apps (able to execute all or part of core functionality without network connectivity) and explains that the implementation sits in the data layer: using a local database / DataStore as the single source of truth, refreshing from remote when online, and remaining readable/writable when offline; presents read/write paths and background synchronization (WorkManager) organization so offline operations sync once connectivity returns.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Android documentation).",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -118,8 +118,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "发布准备：关闭调试功能（debuggable/isDebuggable）、准备发布密钥与签名（Keytool/Jarsigner，Android Studio 可代生成）、构建已签名且优化的 APK/AAB、准备外部服务器与资源、测试应用以进行发布；配套的“将您的应用上传到 Play 管理中心”页讲用 App Bundle 上传、Play 生成的拆分 APK、内部/Alpha/Beta 轨道分发与内测、更新时扩增 versionCode 并重新上传、上架前需经审核。",
-   "access": "免费阅读，无需注册；简体中文（Android 官方文档中文版；两个页面正文均为中文）。",
+   "covers": "Release preparation: disabling debugging (debuggable/isDebuggable), preparing release keys and signing (Keytool/Jarsigner, or generated via Android Studio), building a signed and optimized APK/AAB, preparing external servers and resources, and testing the app for release; the companion \"Upload your app to the Play Console\" page explains uploading with App Bundles, Play-generated split APKs, internal/Alpha/Beta track distribution and internal testing, incrementing versionCode and re-uploading for updates, and review requirements before publishing.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Android docs; both pages have Chinese body text).",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文同页：declare permissions in the manifest → check with checkSelfPermission → request via ActivityResultContracts.RequestPermission → handle denial / “don't ask again” → explain why the permission is needed；附 privacy checklist（minimize permission requests）。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Same English page: declare permissions in the manifest -> check with checkSelfPermission -> request via ActivityResultContracts.RequestPermission -> handle denial / \"don't ask again\" -> explain why the permission is needed; accompanied by a privacy checklist (minimize permission requests).",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -156,8 +156,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文同页：motion sensors、position sensors、environmental sensors、raw GNSS measurements 的分类，以及 SensorManager 与传感器框架的基本概念（类型、坐标系、采样与功耗）。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Same English page: classification of motion sensors, position sensors, environmental sensors, and raw GNSS measurements, along with basic concepts of SensorManager and the sensor framework (types, coordinate systems, sampling, and power consumption).",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -175,8 +175,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文同页：offline-first 的定义（可离线执行全部或部分核心业务逻辑）、以数据层为中心的设计（local database/DataStore as source of truth、remote refresh、读写路径）、网络不可靠时的行为要求，以及用 WorkManager 做后台同步。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Same English page: definition of offline-first (capable of executing all or part of core business logic offline), data-layer-centric design (local database/DataStore as source of truth, remote refresh, read/write paths), required behavior under unreliable networks, and background synchronization with WorkManager.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -194,8 +194,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文同页：disable debugging、configure signing（Keytool/Jarsigner，Android Studio 生成密钥）、build a signed & optimized APK/AAB、prepare external servers、test for release；配套 “Upload your app to the Play Console” 讲 AAB 上传、Play 生成的 split APKs、internal/alpha/beta tracks、更新时递增 versionCode、上架审核。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Same English page: disable debugging, configure signing (Keytool/Jarsigner, generating keys in Android Studio), build a signed & optimized APK/AAB, prepare external servers, test for release; paired with \"Upload your app to the Play Console\" covering AAB upload, Play-generated split APKs, internal/alpha/beta tracks, incrementing versionCode on updates, and store review.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Google / Android Developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -208,7 +208,7 @@
  ],
  "topics": [
   {
-   "topic": "平台生命周期",
+   "topic": "Platform lifecycle",
    "stage": "core",
    "zh": [
     {
@@ -220,14 +220,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Navigation and app architecture 单元（lifecycle、state hoisting）",
+     "section": "Navigation and app architecture unit (lifecycle, state hoisting)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "界面状态",
+   "topic": "UI state",
    "stage": "core",
    "zh": [
     {
@@ -239,14 +239,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Compose for UI 单元（state、recomposition）",
+     "section": "Compose for UI unit (state, recomposition)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "设备能力",
+   "topic": "device capabilities",
    "stage": "core",
    "zh": [
     {
@@ -263,19 +263,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Connect to the internet 与 Data persistence 单元；相机/传感器/权限无专门单元",
+     "section": "Connect to the internet and Data persistence units; no dedicated units for camera/sensors/permissions",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Request runtime permissions（完整申请流程）；Sensors overview（传感器分类与框架）",
+     "section": "Request runtime permissions (full permission request flow); Sensors overview (sensor categories and framework)",
      "extent": "covered"
     }
    ],
-   "note": "两语言都缺设备能力（相机、传感器、蓝牙、权限模型）的系统单元。；旧记录中文侧只有官方课程单元，课程里没有相机/传感器/权限专门单元。现在两条中文官方文档补上：设备能力的“准入”（运行时权限申请与拒绝处理）由 r7-zh1 覆盖；能力本身（传感器分类与框架）由 r7-zh2 覆盖。两者合起来就是“设备能力”的完整入门。；英文侧原记录同样缺这一条。r7-en1 给权限准入流程，r7-en2 给传感器能力本身，两者合起来覆盖“设备能力”。"
+   "note": "Both languages lack a systematic unit on device capabilities (camera, sensors, Bluetooth, permission models).; Previously the Chinese side only had official course units, which lacked dedicated units on cameras/sensors/permissions. Now two official Chinese documents fill this in: \"access gating\" for device capabilities (runtime permission requests and denial handling) is covered by r7-zh1, and the capabilities themselves (sensor classification and framework) are covered by r7-zh2. Together they form a complete introduction to \"device capabilities.\"; Previously the English record also lacked this item. r7-en1 provides the permission-gating flow, and r7-en2 provides the sensor capabilities themselves; together they cover \"device capabilities.\""
   },
   {
-   "topic": "离线同步与发布",
+   "topic": "offline sync & app release",
    "stage": "core",
    "zh": [
     {
@@ -297,16 +297,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data persistence 与 WorkManager 单元；Play 上架流程不在课程内",
+     "section": "Data persistence and WorkManager units; Play Store publishing workflow is outside the course",
      "extent": "partial"
     },
     {
      "source": "r7-en3",
-     "section": "Build an offline-first app（本地唯一可信来源 + 远端刷新 + WorkManager 同步）；另 r7-en4 讲发布",
+     "section": "Build an offline-first app (local single source of truth + remote refresh + WorkManager sync); plus r7-en4 covers publishing",
      "extent": "covered"
     }
    ],
-   "note": "离线/后台同步有单元覆盖，但“发布”（签名、Play 上架、灰度）两语言都没有课程内容。；离线同步这一半由 r7-zh3 覆盖：本地库/DataStore 作为 source of truth，联网时刷新、断网时仍可读写，后台用 WorkManager 同步。发布这一半由 r7-zh4 覆盖：签名与发布构建、AAB 上传、内部/内测轨道、versionCode 递增、上架审核。旧记录中文侧只有 Flutter 文档的泛泛“构建与发布”章节，现在两半都有 Android 官方中文实操文档。；r7-en3 覆盖离线优先与同步设计，r7-en4 覆盖发布准备（签名、AAB、测试轨道、versionCode、审核），两半齐全。"
+   "note": "Offline/background sync had unit coverage, whereas \"release\" (signing, Play Store publishing, staged rollouts) lacked course content in both languages; the offline-sync half is covered by r7-zh3: local DB/DataStore as source of truth, refreshing when online while remaining readable/writable offline, and background sync with WorkManager. The release half is covered by r7-zh4: signing and release builds, AAB upload, internal/closed testing tracks, incrementing versionCode, and store review. Old Chinese records only had generic \"Build and Release\" chapters in Flutter docs, and now both halves have official Chinese Android hands-on docs; r7-en3 covers offline-first and sync design, and r7-en4 covers release preparation (signing, AAB, testing tracks, versionCode, review), completing both halves."
   }
  ],
  "routes": {
@@ -345,23 +345,23 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Unit 1–7 按序做 codelab（首个 App→UI→列表→导航与架构→联网→持久化→WorkManager）"
+     "read": "Complete Unit 1–7 codelabs in order (first app → UI → lists → navigation and architecture → networking → persistence → WorkManager)."
     },
     {
      "source": "r7-en1",
-     "read": "Same permission flow in English, 用同一份代码核对中英文文档是否有差异（尤其 Android 版本行为变更）"
+     "read": "Same permission flow in English; use the same codebase to check for discrepancies between the Chinese and English docs (especially Android version behavior changes)."
     },
     {
      "source": "r7-en2",
-     "read": "读 Sensors overview，比较 motion/position/environmental 三类传感器的典型用途与精度/功耗取舍"
+     "read": "Read Sensors overview and compare the typical use cases and accuracy/power trade-offs of motion, position, and environmental sensor categories."
     },
     {
      "source": "r7-en3",
-     "read": "读 offline-first 指南的数据层结构，画出读路径（local DB → UI）与写路径（UI → local → queue → remote）两张图"
+     "read": "Read the data-layer structure in the offline-first guide and draw two diagrams: the read path (local DB → UI) and the write path (UI → local → queue → remote)."
     },
     {
      "source": "r7-en4",
-     "read": "读 Prepare your app for release 与 Upload your app to the Play Console，列出上架前 checklist 并在自己项目上逐项打勾"
+     "read": "Read Prepare your app for release and Upload your app to the Play Console, create a pre-release checklist, and check off every item on your own project."
     }
    ],
    "gaps": []
@@ -436,7 +436,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "移动应用开发",
- "description": "平台生命周期、界面状态、设备能力、离线同步与发布。",
+ "description": "Platform lifecycle; UI state; device capabilities; offline sync & app release",
  "applied_additions": [
   "review/pi-additions/P.5.2.json"
  ]

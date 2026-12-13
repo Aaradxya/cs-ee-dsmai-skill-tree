@@ -2,11 +2,11 @@
  "id": "M.7.4",
  "resource": {
   "tier": "website",
-  "title": "ELE522: Large-Scale Optimization for Data Science (Yuxin Chen, Princeton University) — 公开讲义",
+  "title": "ELE522: Large-Scale Optimization for Data Science (Yuxin Chen, Princeton University) — public lecture notes",
   "url": "https://yuxinchen2020.github.io/ele522_optimization/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页 + Lectures 页公开全部讲义 PDF。与节点直接对应的两份：'Stochastic gradient methods'（12/4）与 'Variance reduction for stochastic optimization'（12/9）；Syllabus 主题清单另含 stochastic optimization、variance reduction、saddle-escaping algorithms，以及 subgradient/proximal/ADMM 等配套工具。讲义含 SG 方法的收敛率推导（与 GD 的 1/k、1/ε 对比）与 SVRG/SAGA 类方差缩减分析，正好对应随机梯度、方差缩减与收敛分析。缺口：随机规划（scenario/sample average approximation）与 Robbins–Monro 随机逼近的经典处理不在讲义列表里，D3/D4 需要另补。",
+  "covers": "Course homepage + Lectures page publicly provide all lecture note PDFs. Two directly match the node: 'Stochastic gradient methods' (12/4) and 'Variance reduction for stochastic optimization' (12/9); the syllabus topic list also includes stochastic optimization, variance reduction, saddle-escaping algorithms, and supporting tools like subgradient/proximal/ADMM. The notes include convergence rate derivations for SG methods (contrasted with GD's 1/k and 1/ε) and variance reduction analysis for SVRG/SAGA-type methods, directly matching stochastic gradients, variance reduction, and convergence analysis. Gap: stochastic programming (scenario/sample average approximation) and classic treatments of Robbins–Monro stochastic approximation are not in the lecture list and need separate supplementation for D3/D4.",
   "verified": true
  },
  "zh_alt": null,

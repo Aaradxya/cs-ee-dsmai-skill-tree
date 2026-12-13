@@ -2,11 +2,11 @@
  "id": "P.4.2",
  "resource": {
   "tier": "website",
-  "title": "Cornell CS 5150: Software Engineering（康奈尔大学课程站，讲义公开：Lecture 3 Requirements / Lecture 4 Models）",
+  "title": "Cornell CS 5150: Software Engineering (Cornell University course site, public lecture notes: Lecture 3 Requirements / Lecture 4 Models)",
   "url": "https://www.cs.cornell.edu/courses/cs5150/2026sp/",
   "lang": "en",
   "free": true,
-  "covers": "Lecture 3 讲需求获取（利益相关者与视点分析）、功能/非功能需求、可验证需求、需求分析-建模-规格化三步与验收测试；Lecture 4 讲 UML 建模（用例、活动/流程、状态图、类图、顺序图）、领域术语与系统状态，覆盖需求获取、用例、约束、验收标准与领域建模。",
+  "covers": "Lecture 3 covers requirements elicitation (stakeholder and viewpoint analysis), functional/non-functional requirements, verifiable requirements, the three-step analysis–modeling–specification workflow, and acceptance testing; Lecture 4 covers UML modeling (use case, activity/workflow, state, class, and sequence diagrams), domain terminology, and system states, covering requirements elicitation, use cases, constraints, acceptance criteria, and domain modeling.",
   "verified": true
  },
  "zh_alt": null,

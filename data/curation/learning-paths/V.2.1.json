@@ -1,19 +1,19 @@
 {
  "id": "V.2.1",
  "name": "交互基础与认知、人因",
- "description": "感知、注意、心智模型、任务分析、人因与可用性原理。",
+ "description": "Perception; attention; mental models; task analysis; ergonomics & usability principles",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "6.831 User Interface Design and Implementation（MIT OpenCourseWare，Spring 2011；讲义、作业、项目、课堂活动）",
+   "title": "6.831 User Interface Design and Implementation (MIT OpenCourseWare, Spring 2011; lecture notes, assignments, projects, in-class activities)",
    "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程日程按 Usability、Learnability、Visibility、Efficiency、Errors and User Control、User-centered Design、Task Analysis、Generating Designs、UI Software Architecture、Input、User Testing、Experiment Analysis、Prototyping、Graphic Design 组织；感知/注意/记忆作为可用性与可学习性的设计依据在各讲中讲，不是独立心理学章。",
-   "access": "OCW 免费公开讲义、作业与 in-class activities，无需注册；英文。",
+   "covers": "Course schedule is organized around Usability, Learnability, Visibility, Efficiency, Errors and User Control, User-centered Design, Task Analysis, Generating Designs, UI Software Architecture, Input, User Testing, Experiment Analysis, Prototyping, and Graphic Design; perception, attention, and memory are taught across lectures as design rationales for usability and learnability rather than as a standalone psychology chapter.",
+   "access": "Free lecture notes, assignments, and in-class activities on OCW, no registration required; in English.",
    "publisher": "MIT / Prof. Robert Miller",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/pages/calendar/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "以用户为中心的系统设计方法：需求分析、交互设计与体验评估；讲“为什么产品会不好用”“如何确认用户需求并定义其行为”。课程概述未单列感知/注意/心智模型等认知心理学内容。",
-   "access": "中国大学MOOC 免费注册学习；认证证书为付费电子证书（需实名）；视频按学期开放，字幕未核对。教材为冯桂焕《人机交互—软件工程视角》。",
+   "covers": "User-centered system design methodology: requirements analysis, interaction design, and experience evaluation; addresses 'why products become hard to use' and 'how to identify user needs and define system behavior'. Course overview does not separately list cognitive psychology topics such as perception, attention, or mental models.",
+   "access": "Free to study on Chinese University MOOC upon registration; verified certificate is a paid digital certificate (real-name verification required); videos open by term, subtitles unchecked. Textbook is Feng Guihuan's Human-Computer Interaction: A Software Engineering Perspective.",
    "publisher": "南京大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJU-1466990164",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第一章 设计心理学概述（设计心理活动过程、心理学研究方法）；第二章 认知的心理过程与人的心理状况（4 学时）：感觉、人的视觉感受、知觉、人对产品的知觉；观察、记忆、思维、想象；意识、注意、意志行为、情绪情感，重点为「知觉的有关特性」「注意的特征」；第三章 人的个性心理；第四章 设计心理的认识过程（4 学时）：设计的感觉与知觉、拮抗色理论、设计与用户心理关系；另有消费者心理、审美心理、创造心理、研究与实验方法等模块。",
-   "access": "中国大学MOOC 免费注册学习（认证证书另计）；中文讲授；页面只给出授课大纲与考核方式（平时作业 50%+期末 50%，以小论文形式），未列视频分节；字幕未核对。平台页未显示开课学校名称（只写「设计艺术学院」），学校身份未完全核实。",
+   "covers": "Chapter 1 Overview of Design Psychology (psychological processes in design, psychological research methods); Chapter 2 Cognitive Psychological Processes and Human Mental States (4 class hours): sensation, human visual perception, perception, product perception; observation, memory, thinking, imagination; consciousness, attention, volitional behavior, emotion and affect, focusing on \"characteristics of perception\" and \"features of attention\"; Chapter 3 Human Personality Psychology; Chapter 4 Cognitive Processes in Design Psychology (4 class hours): sensation and perception in design, opponent-color theory, relationship between design and user psychology; plus modules on consumer psychology, aesthetic psychology, creative psychology, and research/experimental methods.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate priced separately); taught in Chinese; page only gives the syllabus and assessment method (50% regular homework + 50% final in short-essay form) without listing video segments; subtitles unchecked. Platform page does not show the offering university's name (only \"School of Design and Art\"), so institutional identity is not fully verified.",
    "publisher": "中国大学MOOC 课程《设计心理学》（课程代码 12022370，开课单位：设计艺术学院）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "心智模型（mental model）的概念来源（Don Norman 在《设计心理学》中推广、Alan Cooper 的三种模型）、设计师与使用者心智模型为何不同、心智模型如何影响用户对产品的预期与操作、以及在产品设计与 UX 流程中如何使用心智模型（含案例与「我如果是用户」式判断的局限）。",
-   "access": "台湾政府网站营运交流平台免费阅读，无需注册；繁体中文；属「认识UX」章节的单元 2（课程单元文章形态，非视频）；简体字学习者需适应术语差异（心智模型/使用者）。",
+   "covers": "Origins of the \"mental model\" concept (popularized by Don Norman in \"The Design of Everyday Things\" and Alan Cooper's three models), why designers' and users' mental models differ, how mental models shape user expectations and actions toward products, and how to use mental models in product design and UX workflows (with case studies and the limitations of \"if I were the user\" reasoning).",
+   "access": "Free to read on a Taiwan government website operations exchange platform, no registration required; Traditional Chinese; Unit 2 of the \"Understanding UX\" section (in course-unit article form, not video); Simplified Chinese learners need to adapt to terminology differences (e.g., mental model / user).",
    "publisher": "政府网站营运交流平台（台湾数位政府 UX 课程教材）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "感知",
+   "topic": "Perception",
    "stage": "core",
    "zh": [
     {
@@ -96,14 +96,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Usability / Visibility / Graphic Design 各讲中作为设计依据",
+     "section": "Used as design rationale across Usability / Visibility / Graphic Design lectures",
      "extent": "covered"
     }
    ],
-   "note": "英文把感知放在可用性/可见性/图形设计里讲（不是心理学独立章）；中文课程概述没有对应内容，需按具体讲次再核。；课程把感觉/知觉作为独立教学单元（4 学时），并强调知觉特性与人对产品的知觉，再在第四章用拮抗色理论等把知觉原理用于设计判断，正好对应「用感知原理指导设计」。"
+   "note": "English places perception inside usability/visibility/graphic design (not a standalone psychology chapter); the Chinese course overview lacked matching content and needed lecture-level verification; the course makes sensation/perception an independent instructional unit (4 class hours), emphasizes perceptual characteristics and human perception of products, and in Ch. 4 applies opponent-color theory and similar perceptual principles to design judgment—directly matching \"using perceptual principles to guide design\"."
   },
   {
-   "topic": "注意",
+   "topic": "attention",
    "stage": "core",
    "zh": [
     {
@@ -120,14 +120,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Visibility / Efficiency 讲次中的注意分配与打断",
+     "section": "Attention allocation and interruption in Visibility / Efficiency lectures",
      "extent": "covered"
     }
    ],
-   "note": "注意力被列为该章的重点与难点，并要求掌握「注意的特征」及其在设计中如何体现（情感与意志行为一节），补上此前中文「无注意力专门单元」的缺口。"
+   "note": "Attention is listed as a key and difficult point of that chapter, requiring mastery of \"characteristics of attention\" and how they manifest in design (Emotion and Volitional Behavior section), filling the earlier Chinese gap of \"no dedicated unit on attention\"."
   },
   {
-   "topic": "心智模型",
+   "topic": "mental models",
    "stage": "core",
    "zh": [
     {
@@ -144,14 +144,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Learnability / Errors and User Control 讲次中的用户模型与错误恢复",
+     "section": "User models and error recovery in Learnability / Errors and User Control lectures",
      "extent": "covered"
     }
    ],
-   "note": "中文（繁体）材料里找到了把 mental model 讲清概念、来源（Norman/Cooper）与设计含义的课程单元，覆盖「心智模型」这条必学点；但它是单篇文章，深度不如英文教材章节，建议主代理复核是否够格。"
+   "note": "In Traditional Chinese materials, a course unit was found that clearly explains the concept, origin (Norman/Cooper), and design implications of mental models, covering the required \"mental model\" item; however, it is a single article with less depth than an English textbook chapter, so lead-agent review is recommended to confirm sufficiency."
   },
   {
-   "topic": "任务分析",
+   "topic": "task analysis",
    "stage": "core",
    "zh": [
     {
@@ -163,14 +163,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Task Analysis 讲次",
+     "section": "Task Analysis lectures",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "人因与可用性原理",
+   "topic": "ergonomics & usability principles",
    "stage": "core",
    "zh": [
     {
@@ -182,7 +182,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Usability、Errors and User Control、User Testing（含启发式评估作业）",
+     "section": "Usability, Errors and User Control, User Testing (including heuristic evaluation assignment)",
      "extent": "covered"
     }
    ],
@@ -213,11 +213,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Usability/Learnability/Visibility/Efficiency/Errors 五组讲次一起读，把每条设计原则对应到感知、注意、记忆的限制。"
+     "read": "Read the five lecture groups Usability/Learnability/Visibility/Efficiency/Errors together, mapping each design principle to limitations in perception, attention, and memory."
     },
     {
      "source": "en1",
-     "read": "Task Analysis 讲次做一次任务分解，再用 User Testing/Experiment Analysis 的作业做启发式评估。"
+     "read": "Perform a task decomposition on the Task Analysis lecture, then run heuristic evaluation using the User Testing/Experiment Analysis assignment."
     }
    ],
    "gaps": []

@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "数字逻辑基础、逻辑门电路、组合逻辑电路与功能模块、时序逻辑电路与功能模块、半导体存储器、可编程逻辑器件、脉冲信号产生与整形、ADC/DAC；含 EDA 设计与实验。",
-   "access": "课程页公开概述与教材；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Fundamentals of digital logic, logic gate circuits, combinational logic circuits and functional modules, sequential logic circuits and functional modules, semiconductor memory, programmable logic devices, pulse signal generation and shaping, and ADC/DAC; includes EDA design and labs.",
+   "access": "Course page publicly shows overview and textbook; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "南京理工大学（蒋立平等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJUST-1001753091",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "F3 数字逻辑电路基础、F4 状态机模型、F5 简单处理器、F6 输入输出；用 Logisim 从逻辑门搭到状态机。",
-   "access": "讲义与 B 站录播免费；实验需 Linux 与开源 EDA 工具链。",
+   "covers": "F3 Digital Logic Circuit Basics, F4 State Machine Models, F5 Simple Processor, F6 I/O; builds from logic gates up to state machines using Logisim.",
+   "access": "Lecture notes and Bilibili recordings are free; labs require Linux and an open-source EDA toolchain.",
    "publisher": "“一生一芯”教学团队（中国科学院大学等）",
    "evidence": {
     "url": "https://ysyx.oscc.cc/docs/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "模块 1 信息表示、3 CMOS、4 组合逻辑（布尔代数/门级实现）、5 时序逻辑（锁存器/触发器）、6 有限状态机、7 性能度量（延迟/时钟/关键路径）、8 设计权衡；每模块含讲义、视频、习题。",
-   "access": "MIT OCW 免费公开；英文，字幕未核对。",
+   "covers": "Module 1 information representation, 3 CMOS, 4 combinational logic (Boolean algebra/gate-level implementation), 5 sequential logic (latches/flip-flops), 6 finite state machines, 7 performance metrics (delay/clock/critical path), 8 design trade-offs; each module includes lecture notes, videos, and exercises.",
+   "access": "Free and open on MIT OCW; in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "时钟与同步时序：静态/动态时序分析的区别、寄存器到寄存器路径分析、时钟偏斜 △T、建立时间 Ts 与保持时间 Th 的公式推导、亚稳态、做时序约束的目的。",
-   "access": "野火官方文档站免费阅读，中文；配套开发板与 Quartus 工程，无需注册。",
+   "covers": "Clocks and synchronous timing: differences between static and dynamic timing analysis, register-to-register path analysis, clock skew ΔT, formula derivations for setup time Ts and hold time Th, metastability, and the purpose of applying timing constraints.",
+   "access": "EmbedFire official documentation site is free to read, Chinese; paired with dev boards and Quartus projects, no registration required.",
    "publisher": "野火电子（embedfire）官方文档",
    "reupload": false,
    "evidence": {
@@ -75,7 +75,7 @@
  ],
  "topics": [
   {
-   "topic": "布尔代数",
+   "topic": "Boolean algebra",
    "stage": "core",
    "zh": [
     {
@@ -87,14 +87,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 4 Combinational Logic（布尔代数、门级实现）",
+     "section": "Module 4 Combinational Logic (Boolean algebra, gate-level implementation)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都从布尔代数讲到门级实现。"
+   "note": "Both sides progress from Boolean algebra to gate-level implementation."
   },
   {
-   "topic": "组合/时序逻辑",
+   "topic": "combinational/sequential logic",
    "stage": "core",
    "zh": [
     {
@@ -110,10 +110,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文含常用组合/时序模块；英文含锁存器/触发器。"
+   "note": "Chinese includes common combinational/sequential modules; English includes latches/flip-flops."
   },
   {
-   "topic": "状态机",
+   "topic": "state machines",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文由“一生一芯”补 FSM；南理工课程页未单列。"
+   "note": "Chinese supplements FSM via \"YSYX\" (One Student One Chip); NJUST's course page did not list it separately."
   },
   {
-   "topic": "时钟",
+   "topic": "clocks",
    "stage": "core",
    "zh": [
     {
@@ -149,14 +149,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 7 Performance Measures（延迟、时钟、关键路径）",
+     "section": "Module 7 Performance Measures (latency, clock, critical path)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有脉冲电路，缺同步时序的建立/保持与时钟约束。；南理工数字逻辑课只讲到脉冲信号的产生与整形（旧记录 partial），缺同步时序的建立/保持与时钟偏斜；野火官方文档用公式和波形图完整推导 Ts、Th 与 △T，并解释时钟采样为何会失效，正好补上“时钟”这一知识点。"
+   "note": "Chinese only had pulse circuits, lacking setup/hold timing and clock constraints for synchronous sequential logic; NJUST's digital logic course only covered pulse generation and shaping (old record partial), lacking synchronous setup/hold and clock skew; Wildfire's official docs derive Ts, Th, and △T cleanly with formulas and waveform diagrams and explain why clock sampling fails, filling the \"clocking\" knowledge point."
   },
   {
-   "topic": "时序与逻辑实现",
+   "topic": "timing & logic implementation",
    "stage": "core",
    "zh": [
     {
@@ -173,11 +173,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 8 Design Tradeoffs；CMOS 与 lab 的门级实现",
+     "section": "Module 8 Design Tradeoffs; CMOS and gate-level implementation in labs",
      "extent": "covered"
     }
    ],
-   "note": "中文有 PLD/EDA 与 Logisim；英文有设计权衡与门级 lab。"
+   "note": "Chinese includes PLD/EDA and Logisim; English includes design tradeoffs and gate-level labs."
   }
  ],
  "routes": {
@@ -204,7 +204,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按模块 4→5→6→7→8 学组合/时序/FSM/性能/权衡，完成对应 worksheet 与门级 lab。"
+     "read": "Study Modules 4 → 5 → 6 → 7 → 8 covering combinational/sequential logic/FSMs/performance/trade-offs, completing the corresponding worksheets and gate-level labs."
     }
    ],
    "gaps": []
@@ -257,7 +257,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数字电路与数字逻辑",
- "description": "布尔代数、组合/时序逻辑、状态机、时钟、时序与逻辑实现。",
+ "description": "Boolean algebra; combinational/sequential logic; state machines; clocks; timing & logic implementation",
  "applied_additions": [
   "review/pi-additions/H.1.2.json@9257e68fe4"
  ]

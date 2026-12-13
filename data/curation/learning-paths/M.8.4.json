@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lecture 2 离散马尔可夫链、Metropolis–Hastings；Lecture 3–5 马尔可夫链基本定理、耦合、常返；Lecture 9 σ-代数与条件期望；Lecture 14 马尔可夫过程、Langevin 蒙特卡洛与扩散模型。",
-   "access": "教师课程站逐讲中文 PDF 公开，免费；无需注册；无影片（PDF）。",
+   "covers": "Lecture 2 discrete Markov chains, Metropolis–Hastings; Lecture 3–5 fundamental theorem of Markov chains, coupling, recurrence; Lecture 9 σ-algebras and conditional expectation; Lecture 14 Markov processes, Langevin Monte Carlo, and diffusion models.",
+   "access": "Lecture-by-lecture Chinese PDFs publicly posted on the instructor's course site, free; no registration required; no videos (PDF).",
    "publisher": "张驰豪（上海交通大学）",
    "evidence": {
     "url": "https://chihaozhang.com/teaching/SP2025/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "蒙地卡罗与 MCMC 的原理、随机模拟与应用；补 MCMC 的直观与例子。",
-   "access": "第三方转载，授权未核。B 站免费观看，约 231 分钟，中文授课；上传者 asia1987 为个人账号；字幕未核对。",
+   "covers": "Principles, stochastic simulation, and applications of Monte Carlo and MCMC; supplements intuition and examples for MCMC.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, approx. 231 minutes, taught in Chinese; uploader asia1987 is a personal account; subtitles not verified.",
    "publisher": "asia1987（B 站个人账号）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV17D4y1o7J2/",
@@ -36,7 +36,7 @@
     "finding": "实际打开 B 站页，看到单片 231 分钟与标题；可作 MCMC 入门，但没有系统的方差缩减／重要性抽样。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）：上传者 asia1987（个人账号），简介只有「Monte Carlo的历史沿革、原理、以及可能的应用」，6 个分P（蒙特卡洛方法、吉布斯采样、求解定积分、MCMC 一元回归 I/II、2024 MCMC 参数估计），未标注课程/作者；未找到官方版，保留转载标记。",
+   "official_search": "Original video page (fetched via yt-dlp): uploader asia1987 (personal account), description only reads \"History, principles, and possible applications of Monte Carlo,\" with 6 parts (Monte Carlo method, Gibbs sampling, definite integral evaluation, MCMC univariate regression I/II, 2024 MCMC parameter estimation) and no course or author attribution; no official version was found, so the re-upload tag is retained.",
    "updated_by": [
     "review/pi-additions/M.8.4.json"
    ]
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "方差缩减法的概念与例子；只作入门。",
-   "access": "第三方转载，授权未核。B 站免费观看，单讲约 33 分钟，中文授课；上传者非官方；字幕未核对。",
+   "covers": "Concepts and examples of variance reduction methods; introductory level only.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, single lecture approx. 33 minutes, taught in Chinese; uploader is unofficial; subtitles not verified.",
    "publisher": "北美统计人费小雪（B 站个人账号；讲者 Michel Bierlaire, EPFL）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1iw411P7mz/",
@@ -58,7 +58,7 @@
     "finding": "实际打开 B 站页，看到单讲标题与时长；只有入门，不是完整蒙地卡罗课。"
    },
    "reupload": true,
-   "official_search": "原视频页简介写明「YouTube /【方差缩减法 Variance reduction methods】——米歇尔·比尔莱尔（Michel Bierlaire，EPFL 教授）/ @徐芝兰」，是英文讲座的中文翻译搬运，无官方中文版（同 M.7.4 的 zh3）。",
+   "official_search": "The original video page description states \"YouTube / [Variance reduction methods] -- Michel Bierlaire (EPFL Professor) / @XuZhilan\"; it is a Chinese-translated re-upload of an English lecture with no official Chinese version (same as zh3 in M.7.4).",
    "updated_by": [
     "review/pi-additions/M.8.4.json"
    ]
@@ -71,8 +71,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "重要性抽样的基本思想与蒙地卡罗估计；只作入门。",
-   "access": "第三方转载，授权未核。B 站免费观看，约 13 分钟，双语精校（原课程英语＋中文字幕；不是中文授课）；上传者刘波 Official 非官方；字幕是否人工未核。",
+   "covers": "Basic idea of importance sampling and Monte Carlo estimation; introductory level only.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, approx. 13 minutes, proofread bilingual subtitles (original course in English + Chinese subtitles; not taught in Chinese); uploader Liu Bo Official is unofficial; whether subtitles are human-made not verified.",
    "publisher": "刘波 Official（B 站个人账号；原讲者未标明）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1ir421n7gX/",
@@ -80,7 +80,7 @@
     "finding": "实际打开 B 站页，看到双语精校标题与短时长；只有入门，且不是中文授课。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）：简介只有「简洁清晰 / https://www.youtube.com/@Mutual_Information」，说明取自 YouTube 频道 Mutual Information 的英文视频，B 站为双语精校搬运（英语授课＋中文字幕），上传者刘波 Official 为个人账号，未见官方中文版。",
+   "official_search": "Original video page (fetched via yt-dlp): description only says \"Concise and clear / https://www.youtube.com/@Mutual_Information,\" indicating it was taken from English videos on the Mutual Information YouTube channel; the Bilibili version is a carefully proofread bilingual re-upload (English audio + Chinese subtitles), uploader \"Liu Bo Official\" is a personal account, and no official Chinese version was found.",
    "updated_by": [
     "review/pi-additions/M.8.4.json"
    ]
@@ -93,8 +93,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "基本蒙地卡罗积分（偏差／一致性、样本方差、收敛率）、收敛性（尾界、Chebyshev、弱大数律、特徵函数）、方差缩减 I（控制变量、分层抽样）、II（重要性抽样、QMC）、随机数与浮点、抽样（逆变换／拒绝／alias）、Markov 链（平稳分布、不可约、非周期、TV 收敛、mixing time、遍历性）、MCMC、Metropolis–Hastings、Langevin/MALA、模拟退火。",
-   "access": "CMU 课程主页公开逐讲 notes（HTML/PDF 幻灯片）与每周作业、考试与解答；免费；英文。",
+   "covers": "Basic Monte Carlo integration (bias/consistency, sample variance, convergence rate), convergence (tail bounds, Chebyshev, weak law of large numbers, characteristic functions), variance reduction I (control variates, stratified sampling) & II (importance sampling, QMC), random numbers and floating point, sampling (inverse transform / rejection / alias), Markov chains (stationary distribution, irreducibility, aperiodicity, TV convergence, mixing time, ergodicity), MCMC, Metropolis–Hastings, Langevin/MALA, and simulated annealing.",
+   "access": "CMU course homepage publicly provides per-lecture notes (HTML/PDF slides), weekly assignments, exams, and solutions; free; in English.",
    "publisher": "Keenan Crane & Gautam Iyer（Carnegie Mellon University）",
    "evidence": {
     "url": "https://gi1242.codeberg.page/cmu-math-cs-mcm/",
@@ -110,8 +110,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第 3 章 随机模拟：3.2 随机模拟积分（3.2.3 高维定积分、3.2.4 重要抽样法、3.2.5 分层抽样法）；3.3 方差缩减方法（3.3.1 控制变量法、3.3.2 对立变量法）；3.7 Markov 链与 MCMC（3.7.1 介绍、3.7.2 Metropolis-Hasting 抽样、3.7.3 Gibbs 抽样）；另有随机数、Bootstrap 等内容。R 语言描述算法并配例题习题。",
-   "access": "需购买正版纸书（高教社出版物；本次未购买，价格以出版社页面为准）。中文教材。",
+   "covers": "Ch. 3 Stochastic Simulation: 3.2 Monte Carlo integration (3.2.3 high-dimensional definite integrals, 3.2.4 importance sampling, 3.2.5 stratified sampling); 3.3 variance reduction methods (3.3.1 control variates, 3.3.2 antithetic variables); 3.7 Markov chains and MCMC (3.7.1 introduction, 3.7.2 Metropolis-Hastings sampling, 3.7.3 Gibbs sampling); plus random numbers, Bootstrap, etc. Algorithms described in R with worked examples and exercises.",
+   "access": "Requires purchasing the licensed print book (Higher Education Press publication; not purchased in this round, price subject to publisher page). Chinese textbook.",
    "publisher": "李东风（高等教育出版社；高教社产品信息检索系统 bookDetails 页）",
    "reupload": false,
    "evidence": {
@@ -129,8 +129,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 1 章 Monte Carlo Integration and Variance Reduction（51 页）：1.1 简单 Monte Carlo 估计与方差/效率；1.2 方差缩减总述；1.3 对立变量法（antithetic variables）；1.4 控制变量法（含 antithetic 作为控制变量、多个控制变量）；1.5 重要性抽样（importance sampling）；1.6 分层抽样；1.7 分层重要性抽样。每节配 R 代码与数值例题（如用 MC 估计 e^{-x} 积分、正态尾概率、控制变量方差缩减比例）。",
-   "access": "中国科学技术大学教师课程页公开的讲义 PDF，免费、无需注册；正文为中文（PDF 内嵌 SimSun 中文字体），公式与节标题用英文；无视频、无字幕问题。",
+   "covers": "Ch. 1 Monte Carlo Integration and Variance Reduction (51 pages): 1.1 simple Monte Carlo estimation and variance/efficiency; 1.2 overview of variance reduction; 1.3 antithetic variables; 1.4 control variates (including antithetic as a control variate, multiple control variates); 1.5 importance sampling; 1.6 stratified sampling; 1.7 stratified importance sampling. Each section includes R code and numerical examples (e.g., MC estimation of ∫ e^{-x} dx, normal tail probabilities, variance reduction ratios for control variates).",
+   "access": "Lecture note PDF publicly available on a USTC faculty course page, free, no registration required; body text is in Chinese (PDF embeds SimSun Chinese font), formulas and section headings in English; no video or subtitle issues.",
    "publisher": "Weiping Zhang（中国科学技术大学，统计计算课程）",
    "reupload": false,
    "official_search": "",
@@ -149,8 +149,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "课程目录与讲次：第四讲随机数产生方法、第五讲 Monte Carlo 积分和方差减少技术、第六讲 Monte Carlo 方法在统计推断中的应用、第八至九讲 Markov Chain Monte Carlo；给出讲义、R 代码与作业入口。",
-   "access": "课程主页免费公开，中文；讲义为 PDF，作业与 R 代码可直接下载。",
+   "covers": "Course table of contents and lectures: Lecture 4 Random Number Generation Methods, Lecture 5 Monte Carlo Integration and Variance Reduction Techniques, Lecture 6 Applications of Monte Carlo Methods in Statistical Inference, Lectures 8-9 Markov Chain Monte Carlo; provides links to lecture notes, R code, and homework.",
+   "access": "Course homepage is publicly free, Chinese; lecture notes are PDFs, assignments and R code are directly downloadable.",
    "publisher": "Weiping Zhang（中国科学技术大学）",
    "reupload": false,
    "official_search": "",
@@ -164,7 +164,7 @@
  ],
  "topics": [
   {
-   "topic": "随机抽样",
+   "topic": "Random sampling",
    "stage": "core",
    "zh": [
     {
@@ -185,10 +185,10 @@
      "extent": "covered"
     }
    ],
-   "note": "随机抽样按逆变换／拒绝／MCMC 采样理解；中文张驰豪与蒙地卡罗短片、英文 CMU 的 sample generation 章节对应。"
+   "note": "Random sampling is understood as inverse-transform / rejection / MCMC sampling; Chinese Zhang Chihao & the Monte Carlo clip correspond to English CMU's sample-generation chapter."
   },
   {
-   "topic": "方差缩减",
+   "topic": "variance reduction",
    "stage": "core",
    "zh": [
     {
@@ -214,10 +214,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有 33 分钟入门单讲，没有控制变量／分层抽样的完整课程；英文 CMU 有 Variance Reduction I–II。；中文正版教材有专节系统讲控制变量、对立变量与分层抽样，正好是简介里方差缩减的三种标准手段；B 站 zh3 的 33 分钟视频可作直观入门（但它是英文讲座的中文翻译，只作辅助）。；现有中文只有 33 分钟入门单讲（zh3, partial）与被付费墙挡住的《统计计算》第二版（r7-zh1）。中科大第五讲讲义把对立变量、控制变量、分层抽样与分层重要性抽样的构造、方差比较和 R 实现逐步讲完，并给数值例题；与 zh3 的直观导入组合后，方差缩减的必学内容不再依赖付费书。"
+   "note": "Chinese only had a 33-minute introductory lecture without a full course on control variates / stratified sampling; English CMU has Variance Reduction I–II; the licensed Chinese textbook has a dedicated section systematically teaching control variates, antithetic variates, and stratified sampling—the three standard variance-reduction techniques in the description; Bilibili zh3's 33-minute video can serve as an intuitive primer (though it is a Chinese translation of an English lecture, so only auxiliary); existing Chinese only had the 33-minute introductory lecture (zh3, partial) and Statistical Computing 2nd ed. behind a paywall (r7-zh1). USTC Lecture 5 notes walk step by step through the construction, variance comparison, and R implementation of antithetic variates, control variates, stratified sampling, and stratified importance sampling with numerical examples; combined with zh3's intuitive introduction, mandatory variance-reduction content no longer depends on the paid book."
   },
   {
-   "topic": "重要性抽样",
+   "topic": "importance sampling",
    "stage": "core",
    "zh": [
     {
@@ -243,10 +243,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有 13 分钟双语短片，且不是中文授课；只能算 partial。英文 CMU 有 importance sampling 与 QMC。；教材单列「重要抽样法」一节，讲提议分布与加权估计量、与随机投点法的方差比较；zh4 的 13 分钟双语短片（英语授课＋中文字幕）只作入门动画，不计为中文授课。；现有中文 zh4 是英语授课＋中文字幕的 13 分钟短片，只能算 partial；付费书 r7-zh1 3.2.4 有定义但未购买。中科大讲义 1.5 节从提议分布与权重的推导讲到方差比较和实现，1.7 节再给分层重要性抽样；与 zh4 的直观短片组合后，重要性抽样的原理、估计量与实现均有免费中文正文。"
+   "note": "Chinese only had a 13-minute bilingual short clip not taught in Chinese, counting only as partial, while English CMU covers importance sampling and QMC; the textbook has a dedicated section on \"Importance Sampling Method\" covering proposal distributions, weighted estimators, and variance comparison with hit-or-miss Monte Carlo; zh4's 13-minute bilingual clip (English audio + Chinese subtitles) serves only as an introductory animation and is not counted as Chinese-taught instruction; existing Chinese zh4 is a 13-minute English-audio clip with Chinese subtitles (partial only), and paid book r7-zh1 3.2.4 has the definition but is unpurchased. USTC lecture notes Section 1.5 derive proposal distributions and weights through variance comparison and implementation, and Section 1.7 adds stratified importance sampling; combined with zh4's intuitive clip, there is now free Chinese body text for importance-sampling theory, estimators, and implementation."
   },
   {
-   "topic": "MCMC与误差评估",
+   "topic": "MCMC & error assessment",
    "stage": "core",
    "zh": [
     {
@@ -267,7 +267,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文张驰豪讲 MCMC、Markov 链收敛与耦合；误差评估（样本方差／TV／mixing time）在中文只有部分，英文 CMU 有完整章节。"
+   "note": "Chinese Zhang Chihao covers MCMC, Markov chain convergence, and coupling; error evaluation (sample variance / TV / mixing time) is only partial in Chinese, whereas English CMU has complete chapters."
   }
  ],
  "routes": {
@@ -434,7 +434,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "蒙特卡洛方法",
- "description": "随机抽样、方差缩减、重要性抽样、MCMC与误差评估；与贝叶斯统计交叉。",
+ "description": "Random sampling; variance reduction; importance sampling; MCMC & error assessment; intersects with Bayesian statistics",
  "applied_additions": [
   "review/pi-additions/M.8.4.json@0d7421fa8a",
   "review/video-math-additions/M.8.4.json@7ed7ab4642"

@@ -1,19 +1,19 @@
 {
  "id": "S.2.5",
  "name": "硬件、嵌入式与物联网安全",
- "description": "安全启动、调试接口、固件、设备供应链、侧信道与故障攻击。",
+ "description": "Secure boot; debug interfaces; firmware; hardware supply chain; side-channel & fault attacks",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "ECE 4040/5040 Introduction to Hardware Security（University of Idaho，Fall 2026，Zain Ul Abideen；日程、阅读与作业公开）",
+   "title": "ECE 4040/5040 Introduction to Hardware Security (University of Idaho, Fall 2026, Zain Ul Abideen; schedule, readings, and assignments public)",
    "url": "https://hsc-research.org/hwsec.html",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "跨 design/fabrication/test/deployment/end-of-life 的硬件威胁与 IC 供应链（仿冒、逆向、硬件木马、logic locking 与 SAT 攻击、reconfigurable obfuscation）；PUF/TRNG/DRBG；时序/功耗侧信道分析与对策；故障注入建模、RTL/门级 fault campaign；Session 12 secure boot / measured boot / remote attestation（固件认证、度量日志、认证更新、回滚保护）；Session 28 secure test/debug（scan 链可观测性与密钥恢复、调试暴露）。",
-   "access": "课程站点免费公开日程、阅读与作业，无需注册；无视频。需要数字逻辑与 Verilog 基础（ECE 2400 或同等）。",
+   "covers": "Hardware threats and IC supply chain across design/fabrication/test/deployment/end-of-life (counterfeiting, reverse engineering, hardware Trojans, logic locking and SAT attacks, reconfigurable obfuscation); PUF/TRNG/DRBG; timing/power side-channel analysis and countermeasures; fault injection modeling, RTL/gate-level fault campaigns; Session 12 secure boot / measured boot / remote attestation (firmware authentication, measurement logs, authenticated updates, rollback protection); Session 28 secure test/debug (scan chain observability and key recovery, debug exposure).",
+   "access": "Course site publicly provides schedule, readings, and assignments for free without registration; no videos. Requires digital logic and Verilog fundamentals (ECE 2400 or equivalent).",
    "publisher": "University of Idaho / Prof. Zain Ul Abideen",
    "evidence": {
     "url": "https://hsc-research.org/hwsec.html",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "安全概述、平台安全、安全启动（Secure Boot v1/v2、密钥生成与烧录、启用流程）、flash 加密、调试接口（JTAG/调试端口禁用）、安全 OTA 更新、安全存储、安全配网、安全设备控制、安全策略；是设备侧安全启动/固件更新/调试接口的中文操作指南。",
-   "access": "官方中文文档免费；实践需要对应 ESP32 芯片与开发板，安全功能随芯片型号/版本不同（文档要求先选 target 与 version）。",
+   "covers": "Security overview, platform security, Secure Boot (Secure Boot v1/v2, key generation and burning, enablement workflow), flash encryption, debug interfaces (disabling JTAG/debug ports), secure OTA updates, secure storage, secure provisioning, secure device control, and security policies; a Chinese operational guide for device-side secure boot, firmware updates, and debug interfaces.",
+   "access": "Official Chinese documentation is free; practice requires corresponding ESP32 chips and dev boards, and security features vary by chip model/version (docs require selecting target and version first).",
    "publisher": "Espressif（乐鑫）/ ESP-IDF 文档",
    "evidence": {
     "url": "https://docs.espressif.com/projects/esp-idf/zh_CN/stable/esp32/security/security.html",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "集成电路测试背景、可测试性分析、故障模拟与仿真、自动测试生成（ATPG）、扫描设计（scan design）与内建自测试（BIST）、测试经济学；从测试/DFT 角度解释 scan 链的可观测性与可控性，是“调试/测试接口暴露”的技术底座，但不讲攻击与防护。",
-   "access": "中国大学MOOC 免费注册学习，页面标注“认证学习”（证书收费）；视频按学期开放，字幕未核对。需要数字电路与 Verilog 基础。",
+   "covers": "Background of IC testing, testability analysis, fault simulation and modeling, automatic test pattern generation (ATPG), scan design, and built-in self-test (BIST), and test economics; explains scan chain observability and controllability from a test/DFT perspective as the technical foundation for \"debug/test interface exposure\", without covering attacks or defenses.",
+   "access": "Free to study on Chinese University MOOC upon registration, page labeled \"Certified Learning\" (certificate is paid); videos open by term, subtitles unchecked. Requires digital circuits and Verilog basics.",
    "publisher": "东北大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NEU-1206704818",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第6章 系统硬件安全：四类硬件攻击——漏洞攻击、硬件木马、硬件故障、侧信道攻击（以 Spectre 等典型漏洞为例讲具体实现）；四类防御基本策略——木马检测技术、隔离技术、密码技术、侧信道防护。",
-   "access": "免费 GitHub 仓库，PDF 直接下载，无需注册；简体中文；团队自述为“大幅精简”版 PPT（完整版需向课程团队申请）。",
+   "covers": "Ch. 6 System Hardware Security: four categories of hardware attacks—vulnerability exploits, hardware Trojans, hardware faults, and side-channel attacks (illustrating concrete implementations with representative vulnerabilities such as Spectre); four basic defense strategies—Trojan detection, isolation techniques, cryptographic techniques, and side-channel countermeasures.",
+   "access": "Free GitHub repository, direct PDF download, no registration required; Simplified Chinese; described by the team as \"heavily abridged\" PPTs (full version requires application to the course team).",
    "publisher": "清华大学“网络空间安全导论”课程团队（GitHub 组织 Cybersecurity-THU）",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "按硬件全生命周期（设计、制造、测试、分发与使用）系统讲：硬件安全原语（第2章 物理不可克隆函数 PUF 的原理与属性）、硬件木马（第3章 特性/结构/分类/植入锚点与攻击模型/设计方法，含内部设计人员攻击）、IP 保护（第4章 基于数字水印的 VLSI IP 保护）、硬件过量生产与防御（第5章），以及内容简介明确列出的芯片盗版、逆向工程、侧信道攻击、故障攻击与其防御技术；第1章为集成电路硬件安全概述（网络空间安全与硬件安全的关系）。",
-   "access": "付费教材，需购买（电子工业出版社网上书店该页可看内容简介与目录，未标价/未购买）；简体中文；无配套免费视频。",
+   "covers": "Systematically organized across the entire hardware lifecycle (design, manufacturing, testing, distribution, and operation): hardware security primitives (Ch. 2 principles and properties of Physical Unclonable Functions, PUF), hardware Trojans (Ch. 3 characteristics/structures/taxonomy/insertion anchors & attack models/design methods, including insider designer attacks), IP protection (Ch. 4 watermarking-based VLSI IP protection), hardware overproduction and countermeasures (Ch. 5), plus chip piracy, reverse engineering, side-channel attacks, fault injection attacks, and their defenses as explicitly listed in the book summary; Ch. 1 provides an overview of IC hardware security (relationship between cyberspace security and hardware security).",
+   "access": "Paid textbook, purchase required (PHEI online bookstore page shows synopsis and TOC; price unlisted / unpurchased); Simplified Chinese; no companion free videos.",
    "publisher": "电子工业出版社（phei.com.cn 官方网店）",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "以服务器/网络设备/组件和工具供应为例，讲一级二级供应链、交付完整性、植入/后门/断供风险及应对措施；配已有清华硬件安全课件。",
-   "access": "中国网信网公开中文专家解读，免费正文；是有模型、图解和案例的入门补充，未把政策标准名词表当整课。",
+   "covers": "Uses server, network device, component, and tool supply chains as examples to cover Tier-1/Tier-2 supply chains, delivery integrity, hardware implants/backdoors/supply-disruption risks, and countermeasures; pairs with existing Tsinghua hardware security slides.",
+   "access": "Public Chinese expert commentary on the Cyberspace Administration of China (cac.gov.cn) site, free body text; introductory supplement with models, diagrams, and cases, rather than treating a policy-standard glossary as a full course.",
    "publisher": "中国网信网，专家解读",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "安全启动",
+   "topic": "Secure boot",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
    "note": ""
   },
   {
-   "topic": "调试接口",
+   "topic": "debug interfaces",
    "stage": "core",
    "zh": [
     {
@@ -151,14 +151,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 28 Secure test, debug, and security verification（scan-based key recovery、调试暴露）",
+     "section": "Session 28 Secure test, debug, and security verification (scan-based key recovery, debug exposure)",
      "extent": "covered"
     }
    ],
-   "note": "中文有设备侧的调试端口关闭操作与 DFT 的 scan 原理，但没有“scan 链密钥恢复/调试接口攻击”的安全分析。"
+   "note": "Chinese covers device-side debug port disabling and DFT scan principles, without security analysis of \"scan-chain key recovery / debug interface attacks\"."
   },
   {
-   "topic": "固件",
+   "topic": "firmware",
    "stage": "core",
    "zh": [
     {
@@ -177,7 +177,7 @@
    "note": ""
   },
   {
-   "topic": "设备供应链",
+   "topic": "hardware supply chain",
    "stage": "core",
    "zh": [
     {
@@ -199,14 +199,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "IC 供应链威胁：仿冒、逆向、硬件木马、logic locking 与 SAT 攻击、reconfigurable obfuscation",
+     "section": "IC supply chain threats: counterfeiting, reverse engineering, hardware Trojans, logic locking and SAT attacks, reconfigurable obfuscation",
      "extent": "covered"
     }
    ],
-   "note": "中文设备文档只讲密钥烧录与生产流程，不讲仿冒/木马/logic locking 这类供应链攻击与对策。；这正是旧结论缺的“供应链视角”：教材按“设计—制造—测试—分发—使用”的生命周期组织，讲清供应链各环节的攻击（第三方 IP 植入木马、代工厂过量生产、盗版与逆向、伪造芯片）与对策（PUF 做设备唯一指纹与密钥根、数字水印做 IP 归属证明、分裂制造/掩码/伪装等防过量生产手段）。旧结论说中文只有密钥烧录与生产配置，这里补上了仿冒、逆向与 IP 保护的方法链。；新来源教供应链结构、风险与应对，已有清华课件教硬件木马等技术机制；合起来覆盖设备供应链入门。"
+   "note": "Chinese device docs only covered key burning and production workflows without supply-chain attacks and defenses like counterfeiting / Trojans / logic locking; this fills the missing \"supply-chain perspective\": the textbook organizes around the \"design—manufacture—test—distribute—use\" lifecycle, detailing attacks at each stage (Trojans inserted in 3rd-party IP, foundry overproduction, piracy and reverse engineering, counterfeit chips) and countermeasures (PUFs for unique device fingerprints and key roots, digital watermarking for IP provenance, split manufacturing/masking/camouflaging against overproduction)—filling the counterfeiting, reversing, and IP-protection method chain missing from key-burning docs; the new source teaches supply-chain structure, risks, and countermeasures, while existing Tsinghua slides teach technical mechanisms like hardware Trojans—together covering an introduction to device supply chains."
   },
   {
-   "topic": "侧信道与故障攻击",
+   "topic": "side-channel & fault attacks",
    "stage": "core",
    "zh": [
     {
@@ -228,11 +228,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "时序/功耗侧信道分析与对策；故障注入建模、RTL/门级 fault campaign、容错",
+     "section": "Timing/power side-channel analysis and countermeasures; fault injection modeling, RTL/gate-level fault campaigns, fault tolerance",
      "extent": "covered"
     }
    ],
-   "note": "中文材料（ESP-IDF、集成电路测试）不涉及侧信道与故障注入攻击；测试课的 fault model 是制造缺陷模型，不是故障注入攻击。；免费中文教学部分：把侧信道与故障攻击作为硬件攻击的两大类，与漏洞攻击、硬件木马并列，并在防御侧给出侧信道防护、隔离、密码技术、木马检测四条策略，配合 Spectre 案例说明真实的实现路径。旧结论说中文侧信道/故障材料只有 ESP-IDF 指南与制造缺陷模型，此处给出的是攻击—防御对称的安全教学。；负责深度部分：教材自述覆盖侧信道与故障攻击及其防御，且前置章节已给出 PUF、木马、IP 保护等硬件安全基础，可与 r7-zh1 的分类框架对接。注意：该章具体小节标题未在出版社页面显示（页面只列到第 5 章），本轮只能依据内容简介与章序判断其覆盖面。"
+   "note": "Chinese materials (ESP-IDF, IC testing) did not cover side-channel and fault-injection attacks; the fault models in testing courses are manufacturing defect models, not fault-injection attacks; free Chinese instruction half: classifying side-channel and fault attacks as the two major hardware-attack classes alongside vulnerability attacks and hardware Trojans, and on the defense side presenting four strategies—side-channel countermeasures, isolation, cryptography, and Trojan detection—with the Spectre case illustrating real implementation paths. Earlier conclusions said Chinese side-channel/fault materials were limited to ESP-IDF guides and defect models; this provides symmetric attack–defense security instruction; depth half: the textbook's description states it covers side-channel and fault attacks and their defenses, with earlier chapters covering hardware-security basics like PUFs, Trojans, and IP protection, aligning with r7-zh1's taxonomy. Note: subsection titles for that chapter were not shown on the publisher's page (which lists only up to Ch. 5), so coverage is judged from the synopsis and chapter sequence."
   }
  ],
  "routes": {
@@ -259,11 +259,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先读课程目标与威胁建模部分，建立 design/fabrication/test/deployment/end-of-life 五阶段威胁表。"
+     "read": "First read the course objectives and threat modeling sections to build a five-stage threat table across design/fabrication/test/deployment/end-of-life."
     },
     {
      "source": "en1",
-     "read": "Session 12 做 secure/measured boot 与 attestation 流程；Session 28 做 scan 攻击与安全测试；再按作业做 PUF、功耗侧信道与 fault campaign 实验。"
+     "read": "Do Session 12 for secure/measured boot and attestation workflows; Session 28 for scan attacks and secure testing; then follow assignments for PUF, power side-channel, and fault campaign labs."
     }
    ],
    "gaps": []

@@ -2,11 +2,11 @@
  "id": "D.1.1",
  "resource": {
   "tier": "website",
-  "title": "Database Design – 2nd Edition（Adrienne Watt, BCcampus Open Textbook，免费在线书）",
+  "title": "Database Design – 2nd Edition (Adrienne Watt, BCcampus Open Textbook, free online book)",
   "url": "https://opentextbc.ca/dbdesign01/",
   "lang": "en",
   "free": true,
-  "covers": "免费在线教材，目录核实含：数据库基本概念与数据模型类型（Ch2–Ch4）、The Relational Data Model（Ch7）、The Entity Relationship Data Model（Ch8）、Integrity Rules and Constraints（Ch9）、ER Modelling（Ch10）、Functional Dependencies（Ch11）、Normalization（Ch12）、Database Development Process（Ch13）等；书描述写明本版新增 SQL 内容，配关键术语与章末练习，正好覆盖实体关系建模、关系模型、约束、规范化、查询与数据建模。",
+  "covers": "Free online textbook whose verified TOC includes: database fundamentals and data model types (Ch2–Ch4), The Relational Data Model (Ch7), The Entity Relationship Data Model (Ch8), Integrity Rules and Constraints (Ch9), ER Modelling (Ch10), Functional Dependencies (Ch11), Normalization (Ch12), Database Development Process (Ch13), etc.; description notes SQL content added in this edition, paired with key terms and end-of-chapter exercises, directly covering ER modeling, relational model, constraints, normalization, querying, and data modeling.",
   "verified": true
  },
  "zh_alt": null,

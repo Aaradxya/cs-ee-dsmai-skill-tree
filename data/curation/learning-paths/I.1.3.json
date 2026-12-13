@@ -1,19 +1,19 @@
 {
  "id": "I.1.3",
  "name": "业务流程管理",
- "description": "流程发现、建模、分析、执行、自动化与持续改进。",
+ "description": "Process discovery; modeling; analysis; execution; automation & continuous improvement",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Fundamentals of Business Process Management 配套网站（Dumas / La Rosa / Mendling / Reijers；slides + 视频讲座 + 模型集）",
+   "title": "Fundamentals of Business Process Management companion website (Dumas / La Rosa / Mendling / Reijers; slides + video lectures + model collection)",
    "url": "https://fundamentals-of-bpm.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第二版结构：process identification、process discovery、qualitative process analysis、process redesign、process automation、process monitoring，新增 BPM as an enterprise capability（战略对齐与治理）；站点提供 slides、video lectures、figures 与模型集。",
-   "access": "站点免费提供 slides 与 video lectures；教材本身（Springer）付费。英文。",
+   "covers": "Second edition structure: process identification, process discovery, qualitative process analysis, process redesign, process automation, process monitoring, plus a new chapter on BPM as an enterprise capability (strategic alignment and governance); the site provides slides, video lectures, figures, and model collections.",
+   "access": "Site provides slides and video lectures for free; textbook itself (Springer) is paid. English.",
    "publisher": "Marlon Dumas, Marcello La Rosa, Jan Mendling, Hajo A. Reijers",
    "evidence": {
     "url": "https://fundamentals-of-bpm.org/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "11 个单元，围绕用 Signavio 管理/优化流程、把复杂流程组织成可视化表示、选择可视化工具；是产品操作课，讲 BPMN 建模与工具用法，不讲流程挖掘算法、定性分析与持续改进方法。",
-   "access": "SAP Learning 免费注册可学；页面正文为英文（仅标题含 | ZH），练习系统与 Signavio 许可依 SAP 条件。中文授课/字幕未核实。",
+   "covers": "11 units centered on managing/optimizing processes with Signavio, organizing complex processes into visual representations, and selecting visualization tools; a product-operations course covering BPMN modeling and tool usage, excluding process mining algorithms, qualitative analysis, and continuous improvement methodologies.",
+   "access": "Free registration on SAP Learning; page body is in English (only title includes | ZH); practice systems and Signavio licensing are subject to SAP terms. Chinese instruction/subtitles unverified.",
    "publisher": "SAP",
    "evidence": {
     "url": "https://learning.sap.com/courses/managing-business-processes-with-sap-signavio-solutions-zh",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程简介写明应用实例含“业务流程管理问题和过程挖掘”，且“同步理论是 BPM 建模的理论基础”；官方大纲第五章「业务流程管理」含 5-1 工作流网（WF_net）、5-2 工作流管理联盟等节；另有序论、有向网、Petri 网层次系统（EN/ C-E / P-T / 高级网 / 化简网）、网论（网拓扑、并发论、网逻辑、信息流网、同步论与同步器、建模方法论）等章。",
-   "access": "学堂在线免费学习（需注册）；中文授课；视频与分讲需登录，字幕未核对。",
+   "covers": "Course description specifies that application examples include \"business process management problems and process mining\", and \"synchronization theory is the theoretical foundation of BPM modeling\"; Chapter 5 \"Business Process Management\" in the official syllabus includes 5-1 Workflow Nets (WF_net) and 5-2 Workflow Management Coalition; also includes chapters on order theory, directed nets, Petri net hierarchy systems (EN / C-E / P-T / high-level nets / reduced nets), and net theory (net topology, concurrency theory, net logic, information flow nets, synchronization theory and synchronizers, modeling methodology).",
+   "access": "Free to study on XuetangX (registration required); taught in Chinese; videos and lecture list require login, subtitles not verified.",
    "publisher": "清华大学（袁崇义、闻立杰、王建民），学堂在线，收录于国家高等教育智慧教育平台",
    "reupload": false,
    "official_search": "",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "读事件日志、活动关系与Alpha发现过程，再比较启发式和归纳发现；根据一份小日志手画流程模型。",
-   "access": "中文教学正文免费公开。",
+   "covers": "Read event logs, activity relationships, and the Alpha discovery algorithm, then compare heuristic and inductive discovery; hand-draw a process model from a small log.",
+   "access": "Chinese instructional text publicly free.",
    "publisher": "凡得科技流程挖掘教学专栏",
    "evidence": {
     "url": "https://fande.cn/article/80",
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "读23.2流程规划、执行、评价及持续改进；用现有Petri网/工作流课程落实自动执行，以指标对照评价改进前后的流程。",
-   "access": "公开书目信息与目录可核对范围；全文需购买或经合法图书馆借阅，本轮未购买、未读收费全文。",
+   "covers": "Read 23.2 on process planning, execution, evaluation, and continuous improvement; use existing Petri net / workflow courses to implement automated execution, and compare metrics before and after improvement to evaluate processes.",
+   "access": "Public bibliographic metadata and table of contents allow scope verification; full text requires purchase or legal library borrowing. Not purchased and paid full text not read in this round.",
    "publisher": "清华大学出版社",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/bookcatalog?id=09983002",
@@ -102,8 +102,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程简介列出的四个模块：基础理论和实施框架、流程建模分析方法、流程的信息化技术与平台、先进制造业的运行模式；主题为经营过程管理与重构的理念、技术和方法。",
-   "access": "学堂在线课程页公开简介；本轮只读到简介，未确认注册入口、免费/开放状态与分讲，free 置 null，条件待核。",
+   "covers": "Four modules listed in the course description: foundational theory and implementation frameworks, process modeling and analysis methods, process informatization technologies and platforms, and operating modes of advanced manufacturing; focused on concepts, techniques, and methods for business process management and reengineering.",
+   "access": "XuetangX course page publicly shows description; only the description was read in this round, while registration portal, free/open status, and lecture breakdown were not confirmed (free set to null, conditions pending verification).",
    "publisher": "清华大学（学堂在线）",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "BPMN 2.0 的定位、四类元素（流程对象/连接对象/泳道/辅助元素）；执行业务流程建模的 13 步：确定目标与范围、识别活动与步骤、选择建模符号、定义角色与职责、捕获输入输出、分析与优化（识别瓶颈/冗余/低效）、测试场景、记录业务规则、迭代与优化等；BPMN 示例与持续改进说明。",
-   "access": "Visual Paradigm Guides 公开中文教程，无需注册；厂商教程（非课程），用其建模/分析步骤，不作为课程来源。",
+   "covers": "Positioning of BPMN 2.0 and four element categories (flow objects/connecting objects/swimlanes/artifacts); 13 steps for business process modeling: defining goals and scope, identifying activities and steps, selecting modeling notation, defining roles and responsibilities, capturing inputs/outputs, analyzing and optimizing (identifying bottlenecks/redundancies/inefficiencies), testing scenarios, documenting business rules, iterating and optimizing, etc.; BPMN examples and continuous improvement guidance.",
+   "access": "Public Chinese tutorial on Visual Paradigm Guides, no registration required; vendor tutorial (not a course), used for modeling/analysis steps rather than as a course source.",
    "publisher": "Visual Paradigm（UML/BPMN 建模工具厂商）官方指南",
    "reupload": false,
    "evidence": {
@@ -140,8 +140,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "用 Camunda Modeler 新建 BPMN 图；建开始事件→服务任务→结束事件；把活动类型改为 Service Task 并配置 external task topic；设置流程 Id/Name/Executable；保存 payment.bpmn；用 Java 外部任务客户端订阅 topic、实现业务逻辑并执行流程。",
-   "access": "博客园公开中文教程，无需注册；是 Camunda 官方 Quickstart 的中文翻译/整理，含代码与步骤；不是课程。",
+   "covers": "Create a new BPMN diagram in Camunda Modeler; add Start Event → Service Task → End Event; set activity type to Service Task and configure the external task topic; set process Id/Name/Executable; save payment.bpmn; subscribe to the topic with a Java external task client, implement business logic, and execute the process.",
+   "access": "Public Chinese tutorial on CNBlogs, no registration required; a Chinese translation/compilation of Camunda's official Quickstart with code and steps; not a course.",
    "publisher": "博客园 大龄码农有梦想（译自 Camunda 官方 Quickstart）",
    "reupload": false,
    "evidence": {
@@ -159,8 +159,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "同一 UP 主的相关短课：流程管理与 PDCA 循环；企业持续改进四步：第一步如何识别低效流程、第二步收集分析数据、第三步实施和监控、第四步总结和持续改进；另含流程设计目标/输入输出/步骤、流程管理最佳实践与常见误区。",
-   "access": "B 站个人管理类短视频，公开可播；中文；未提供字幕，字幕未核；按「短课覆盖具体主题」采用，不作为权威教材。",
+   "covers": "Related short course by the same uploader: process management and the PDCA cycle; four steps of continuous enterprise improvement: Step 1 how to identify inefficient processes, Step 2 collecting and analyzing data, Step 3 implementation and monitoring, Step 4 summarizing and continuous improvement; also covers process design goals/inputs/outputs/steps, process management best practices, and common pitfalls.",
+   "access": "Personal management short video on Bilibili, publicly playable; in Chinese; no subtitles provided, subtitles unchecked; adopted as \"short video covering a specific topic\", not as an authoritative textbook.",
    "publisher": "B 站 UP 主 清华思维（个人管理类短视频）",
    "reupload": false,
    "evidence": {
@@ -173,7 +173,7 @@
  ],
  "topics": [
   {
-   "topic": "流程发现",
+   "topic": "Process discovery",
    "stage": "core",
    "zh": [
     {
@@ -195,14 +195,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "process identification、process discovery 章与视频",
+     "section": "process identification, process discovery chapters and videos",
      "extent": "covered"
     }
    ],
-   "note": "中文是工具里的流程梳理，没有事件日志、α/inductive miner 等流程挖掘内容。；流程发现（从事件日志挖掘流程模型）在 r7-zh1 里只作为“应用实例”出现，没有单独章节可核到事件日志、α 算法/启发式挖掘/一致性检查等具体内容；第五章讲的是建模与执行而非发现。故本知识点记 partial，并在 unresolved 里说明。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。"
+   "note": "Chinese only had process mapping inside tools without process-mining content like event logs or alpha/inductive miners; process discovery (mining process models from event logs) appears in r7-zh1 only as an \"application example\", with no standalone chapter verifying event logs, the α-algorithm/heuristic mining/conformance checking, etc., and Ch. 5 covers modeling and execution rather than discovery—thus this item is marked partial and noted in unresolved; same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters."
   },
   {
-   "topic": "建模",
+   "topic": "modeling",
    "stage": "core",
    "zh": [
     {
@@ -214,14 +214,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "BPMN 建模章与 slides/视频",
+     "section": "BPMN modeling chapter and slides/videos",
      "extent": "covered"
     }
    ],
-   "note": "中文靠产品课覆盖 BPMN 操作层；语义、模式与建模陷阱的讲解不如教材系统。"
+   "note": "Chinese covers the operational layer of BPMN via product courses; explanations of semantics, patterns, and modeling pitfalls are less systematic than in textbooks."
   },
   {
-   "topic": "分析",
+   "topic": "analysis",
    "stage": "core",
    "zh": [
     {
@@ -243,14 +243,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "qualitative process analysis（以及定量分析）章与视频",
+     "section": "qualitative process analysis (and quantitative analysis) chapters and videos",
      "extent": "covered"
     }
    ],
-   "note": "同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。；「分析」既包括从事件日志发现实际流程，也包括对模型做定性检查。凡得第 1 讲把发现算法（Alpha 的四类关系、启发式的依赖度量与噪声过滤、归纳式的四种切分）和模型质量四指标讲成步骤；BPMN 指南的「分析与优化」明确要求识别瓶颈、冗余和低效环节；清华课程简介再把「流程建模分析方法」列为独立模块。三者合起来覆盖「发现—建模—质量评价—瓶颈/冗余分析」；清华课程 free 已置 null、分讲未核，只作框架，不参与免费覆盖；具体分析动作由前两份材料落实。"
+   "note": "Same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters; \"analysis\" includes both discovering actual processes from event logs and performing qualitative checks on models. Fan De Lecture 1 turns discovery algorithms (Alpha's four relations, heuristic dependency measures and noise filtering, inductive's four cuts) and four model-quality metrics into concrete steps; the BPMN guide's \"Analysis and Optimization\" explicitly calls for identifying bottlenecks, redundancies, and inefficiencies; and Tsinghua's course overview lists \"Process Modeling and Analysis Methods\" as an independent module. Together the three cover \"discovery—modeling—quality evaluation—bottleneck/redundancy analysis\"; Tsinghua's course has free set to null and lectures unverified, serving only as a framework without contributing to free coverage, while concrete analysis actions are fulfilled by the first two materials."
   },
   {
-   "topic": "执行",
+   "topic": "execution",
    "stage": "core",
    "zh": [
     {
@@ -267,14 +267,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "process automation / process-aware information systems 章",
+     "section": "process automation / process-aware information systems chapter",
      "extent": "covered"
     }
    ],
-   "note": "中文只有产品里的执行配置，没有流程引擎、BPEL 与流程感知信息系统原理。；“执行”要的是流程引擎与流程感知信息系统的原理。工作流网（WF_net）正是给流程执行建模的形式工具（库所/变迁表示状态与任务、token 表示案例的推进），工作流管理联盟（WFMC）则给出流程定义、引擎、工作流管理系统参考架构的标准术语。r7-zh1 第五章以这两节开篇，把“执行”的形式模型与体系结构都摆出来了；产品级引擎操作（部署、监控面板）不在其中，但知识点要求的是原理，故记 covered。旧结论说中文只有产品执行配置，本轮核到的是形式语义与参考模型。"
+   "note": "Chinese only had in-product execution configuration without principles of workflow engines, BPEL, or process-aware information systems; \"execution\" requires principles of workflow engines and process-aware information systems. Workflow nets (WF_net) are the formal tool for modeling process execution (places/transitions represent states and tasks, tokens represent case progression), and the Workflow Management Coalition (WFMC) provides standard terminology for process definitions, engines, and WfMS reference architecture. r7-zh1 Ch. 5 opens with these two sections, laying out both the formal model and architecture of \"execution\"; product-level engine operations (deployment, monitoring dashboards) are excluded, but the knowledge point requires principles, so it is marked covered. Earlier conclusions said Chinese only had product execution configuration; this round verified formal semantics and reference models."
   },
   {
-   "topic": "自动化与持续改进",
+   "topic": "automation & continuous improvement",
    "stage": "core",
    "zh": [
     {
@@ -296,11 +296,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "process automation、process monitoring（BPM as enterprise capability 含治理）",
+     "section": "process automation, process monitoring (BPM as enterprise capability, including governance)",
      "extent": "covered"
     }
    ],
-   "note": "同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。；自动化侧不能只画流程图：Camunda 快速入门把 BPMN 服务任务配成 external task、写 Java 客户端订阅并执行，走通了「模型—可执行流程—业务逻辑」的最小闭环；持续改进侧用 B站短课的四步（识别低效流程—收集分析数据—实施监控—总结改进）和 BPMN 指南的「迭代与优化/持续改进」把 PDCA 落到流程上。两者合起来覆盖「怎么自动化」与「自动化后怎么持续改」；清华课程的「流程的信息化技术与平台」模块 free 待核，只作框架对照，不参与免费覆盖。"
+   "note": "Same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters; the automation side cannot stop at drawing flowcharts: the Camunda quickstart configures BPMN service tasks as external tasks and writes a Java client to subscribe and execute, walking through the minimal loop of \"model—executable process—business logic\"; the continuous-improvement side uses the Bilibili short course's four steps (identify inefficient processes—collect & analyze data—implement monitoring—summarize & improve) and the BPMN guide's \"Iteration & Optimization / Continuous Improvement\" to apply PDCA to processes. Together they cover \"how to automate\" and \"how to continuously improve after automation\"; Tsinghua's \"Process Informatization Technology & Platforms\" module has free pending verification and serves only as a framework reference without contributing to free coverage."
   }
  ],
  "routes": {
@@ -347,15 +347,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按第二版顺序学 process identification → discovery → analysis → redesign，并做 slides 后的练习。"
+     "read": "Follow the 2nd edition sequence to learn process identification → discovery → analysis → redesign, and complete the exercises after the slides."
     },
     {
      "source": "en1",
-     "read": "再学 automation 与 monitoring，用模型集与视频把“建模—执行—监控—改进”串成闭环。"
+     "read": "Next learn automation and monitoring, using the model set and videos to close the loop of \"modeling—execution—monitoring—improvement\"."
     },
     {
      "source": "en1",
-     "read": "流程发现、分析、自动化与持续改进继续按 Dumas 等《Fundamentals of Business Process Management》配套站的方法章与视频学习（process discovery、qualitative/quantitative analysis、process redesign、process monitoring）。"
+     "read": "Continue studying process discovery, analysis, automation, and continuous improvement using the methodology chapters and videos on the companion site of Dumas et al.'s Fundamentals of Business Process Management (process discovery, qualitative/quantitative analysis, process redesign, process monitoring)."
     }
    ],
    "gaps": []

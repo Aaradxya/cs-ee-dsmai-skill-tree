@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章整除理论（带余除法、最大公因数与辗转相除法、最小公倍数、质数与算术基本定理、函数 [x]）；第 2 章不定方程；第 3 章同余（剩余类、 Euler 函数、原根、二次剩余与互反律）；第 4 章数论函数；第 5 章连分数等。",
-   "access": "B 站免费观看大部分分 P，中文授课；其中 9 个分 P 是“不完整版”，完整版需在其小店付费（作者自述“适度收费”）；教材为闵嗣鹤、严士健《初等数论》第四版；字幕未核对。",
+   "covers": "Ch. 1 divisibility theory (division with remainder, gcd and Euclidean algorithm, lcm, primes and the Fundamental Theorem of Arithmetic, floor function [x]); Ch. 2 Diophantine equations; Ch. 3 congruences (residue classes, Euler's totient function, primitive roots, quadratic residues and reciprocity law); Ch. 4 number-theoretic functions; Ch. 5 continued fractions, etc.",
+   "access": "Most parts free to watch on Bilibili, taught in Chinese; 9 parts are \"incomplete versions\", with full versions requiring payment in the creator's shop (described by author as \"modest fee\"); textbook is Min Sihe and Yan Shijian's Elementary Number Theory (4th ed.); subtitles unchecked.",
    "publisher": "B 站账号“无尽沙砾”（讲解者本人，54.1 万播放；视频标题即“初等数论-闵嗣鹤-严士健-第四版-无尽沙砾讲解”，简介为作者自述“希望无尽沙砾的讲解能够帮助准备学习这门课的萌新小伙伴”，并说明“合集中 9 个有不完整版视频，对应的完整版视频链接，请到置顶评论找，或者直接到我的小店找。视频制作不易，适度收费”——作者本人讲授并发布，不是转载）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1gR4y197ks/",
@@ -31,8 +31,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "整除、素数与筛法、同余、欧几里得算法与扩展欧几里得、中国剩余定理、原根、二次剩余、数论函数等演算法条目，附代码与复杂度。",
-   "access": "免费在线阅读（CC BY-SA 4.0）；中文；偏竞赛与工程演算法，定理证明不如教材完整。",
+   "covers": "Algorithm entries covering divisibility, primes and sieves, congruences, the Euclidean and extended Euclidean algorithms, the Chinese Remainder Theorem, primitive roots, quadratic residues, and number-theoretic functions, with code and complexity analysis.",
+   "access": "Free online reading (CC BY-SA 4.0); in Chinese; oriented toward competitive programming and engineering algorithms, theorem proofs less complete than textbooks.",
    "publisher": "OI Wiki 社群",
    "evidence": {
     "url": "https://oi-wiki.org/math/",
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "代数数论入门：代数整数、理想分解、类群等（12 讲课程）；作为「代数数论与解析数论专题」的代数部分入口。",
-   "access": "第三方转载，授权未核。B 站免费观看，12 讲，中文授课。上传者「平安__喜乐_」非官方账号；课程为清北学堂吴宇培讲座，转载授权未核。字幕未核对。",
+   "covers": "Introduction to algebraic number theory: algebraic integers, ideal factorization, class groups, etc. (12-lecture course); serves as the algebraic entry point for 'Topics in Algebraic and Analytic Number Theory'.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 12 lectures, taught in Chinese. Uploader \"PingAn__XiLe_\" is an unofficial account; course is Yupei Wu's lectures at Qingbei Xuetang, re-upload license unverified. Subtitles not verified.",
    "publisher": "吴宇培（清北学堂课程）；B 站上传者：平安__喜乐_",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1uv4y1i7t3/",
@@ -57,7 +57,7 @@
     "finding": "实际打开 B 站页，看到 12 讲标题与课程名称；可作代数数论入门，但没有解析数论内容。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：本轮检索“清北学堂 代数数论 吴宇培 课程 报名”，结果里没有清北学堂官网的该课程页，回到的全是 B 站个人转载——第 1 讲 BV1uv4y1i7t3（上传者“平安__喜乐_”，简介给阿里云盘讲义链接）、第 2 讲 BV1hM411F7GP、合集 BV1qz421m7mE、专题合集 BV1Am4y1N7ys；清北学堂是面向数学竞赛的培训机构（标签“高中数学/数学竞赛/清北学堂/二试”），其官方课程页未公开可核，故转载保留 reupload:true，并注明上传者非机构官方账号。",
+   "official_search": "Official channels checked: this round's search for \"Qingbei Xuetang Algebraic Number Theory Wu Yupei course enrollment\" returned no course page on Qingbei Xuetang's official website, yielding only personal Bilibili re-uploads—Lecture 1 BV1uv4y1i7t3 (uploader \"Ping'an__Xile_\", description gives an Alibaba Cloud Drive link to notes), Lecture 2 BV1hM411F7GP, compilation BV1qz421m7mE, and topic compilation BV1Am4y1N7ys; Qingbei Xuetang is a math-competition training organization (tags: \"high school math / math competition / Qingbei Xuetang / Second Round\"), and its official course page is not publicly verifiable, so the re-upload retains reupload:true with a note that the uploader is not an official organizational account.",
    "updated_by": [
     "review/pi-additions/M.3.5.json"
    ]
@@ -70,8 +70,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "primes、congruences、quadratic reciprocity、diophantine equations、irrational numbers、continued fractions、partitions；讲义、习题与解答。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments、Exams。无影片；影片字幕不适用。",
+   "covers": "primes, congruences, quadratic reciprocity, diophantine equations, irrational numbers, continued fractions, partitions; lecture notes, exercises, and solutions.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments, Exams. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Abhinav Kumar）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/",
@@ -82,13 +82,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "CP-Algorithms: Algebra / Number Theory（免费演算法百科）",
+   "title": "CP-Algorithms: Algebra / Number Theory (free algorithms encyclopedia)",
    "url": "https://cp-algorithms.com/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Binary Exponentiation、Euclidean algorithm、Extended Euclidean Algorithm、Linear Diophantine Equations、Prime numbers／Sieve、Modular inverses、Chinese Remainder Theorem、Euler's totient、Primitive roots、Discrete logarithm 等数论演算法，附 C++ 实作与复杂度。",
-   "access": "免费在线阅读（CC BY-SA）；英文；偏竞赛与工程实作。",
+   "covers": "Number-theoretic algorithms including Binary Exponentiation, Euclidean algorithm, Extended Euclidean Algorithm, Linear Diophantine Equations, Prime numbers / Sieve, Modular inverses, Chinese Remainder Theorem, Euler's totient, Primitive roots, Discrete logarithm, etc., with C++ implementations and complexity analysis.",
+   "access": "Free online reading (CC BY-SA); in English; oriented toward competitive programming and engineering implementation.",
    "publisher": "CP-Algorithms 社群",
    "evidence": {
     "url": "https://cp-algorithms.com/",
@@ -104,8 +104,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "研究生第一学期数论：algebraic and analytic number theory 的标准主题；附 open textbook、lecture notes、problem sets。",
-   "access": "OCW 免费，无须注册；Open Textbook、Lecture Notes、Assignments。无影片；影片字幕不适用。",
+   "covers": "First-semester graduate number theory: standard topics in algebraic and analytic number theory; accompanied by an open textbook, lecture notes, and problem sets.",
+   "access": "Free on OCW, no registration required; Open Textbook, Lecture Notes, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Andrew V. Sutherland）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/",
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "整除与同余",
+   "topic": "Divisibility & congruences",
    "stage": "core",
    "zh": [
     {
@@ -133,14 +133,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "congruences；primes；quadratic reciprocity（18.781 课程主题）",
+     "section": "congruences; primes; quadratic reciprocity (18.781 course topics)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片第 1、3 章完整讲整除与同余，OI Wiki 补演算法；英文 18.781 以 congruences 为主线之一。"
+   "note": "Chinese video Ch. 1 and 3 thoroughly cover divisibility and congruences, with OI Wiki supplementing algorithms; English 18.781 takes congruences as one of its main threads."
   },
   {
-   "topic": "素数",
+   "topic": "primes",
    "stage": "core",
    "zh": [
     {
@@ -157,14 +157,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "primes（18.781 课程主题与讲义）",
+     "section": "primes (18.781 course topics and lecture notes)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片 1.4 讲质数与算术基本定理，OI Wiki 补筛法／素性测试；英文 18.781 的 primes 章节对应。"
+   "note": "Chinese video 1.4 covers primes and the fundamental theorem of arithmetic, with OI Wiki supplementing sieves/primality testing; English 18.781's primes chapter corresponds."
   },
   {
-   "topic": "数论算法",
+   "topic": "number-theoretic algorithms",
    "stage": "core",
    "zh": [
     {
@@ -181,19 +181,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "Binary Exponentiation、Euclidean algorithm、Extended Euclidean、CRT、primitive roots（附 C++ 实作）",
+     "section": "Binary Exponentiation, Euclidean algorithm, Extended Euclidean, CRT, primitive roots (with C++ implementations)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Euclidean algorithm／congruence computations（课程讲义与习题）",
+     "section": "Euclidean algorithm / congruence computations (course notes and exercises)",
      "extent": "partial"
     }
    ],
-   "note": "「数论算法」按可编程的 gcd／快速幂／CRT／素性测试理解：中文由 OI Wiki 与影片的辗转相除覆盖，英文由 CP-Algorithms 覆盖；18.781 只给数学课的计算，不是编程演算法课，故 partial。"
+   "note": "\"Number-theoretic algorithms\" are understood as programmable gcd / fast exponentiation / CRT / primality testing: covered on the Chinese side by OI Wiki and the video's Euclidean algorithm, and on the English side by CP-Algorithms; 18.781 only provides math-course computations rather than a programming-algorithms course, so it is marked partial."
   },
   {
-   "topic": "代数数论与解析数论专题",
+   "topic": "selected topics in algebraic & analytic number theory",
    "stage": "extension",
    "zh": [
     {
@@ -210,11 +210,11 @@
    "en": [
     {
      "source": "en3",
-     "section": "algebraic and analytic number theory 标准主题（18.785）",
+     "section": "Standard topics in algebraic and analytic number theory (18.785)",
      "extent": "covered"
     }
    ],
-   "note": "依 granularity note：「代数数论与解析数论专题」超出 18.781／初等数论课，属 D4，故标 extension。中文只有代数数论 12 讲，没有中文解析数论课程；英文 18.785 同时覆盖代数与解析，故中文此项 partial、英文 covered。"
+   "note": "Marked extension per granularity note: \"topics in algebraic and analytic number theory\" go beyond 18.781 / elementary number theory and belong to D4. Chinese only has 12 lectures on algebraic number theory and no Chinese analytic-number-theory course; English 18.785 covers both algebraic and analytic number theory, so Chinese is partial and English is covered."
   }
  ],
  "routes": {
@@ -313,7 +313,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数论",
- "description": "整除与同余、素数、数论算法、代数数论与解析数论专题。",
+ "description": "Divisibility & congruences; primes; number-theoretic algorithms; selected topics in algebraic & analytic number theory",
  "applied_additions": [
   "review/pi-additions/M.3.5.json"
  ]

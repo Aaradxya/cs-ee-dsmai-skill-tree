@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "alternative",
-   "covers": "Verilog 语言基础与建模、组合/时序电路实例、状态机设计、Quartus II 开发流程（综合/下载）、FPGA 设计实例（售货机、交通灯）；含实验与考试。",
-   "access": "课程页公开授课大纲与章节；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Verilog language basics and modeling, combinational/sequential circuit examples, finite state machine design, Quartus II development flow (synthesis/downloading), and FPGA design examples (vending machine, traffic light); includes labs and exams.",
+   "access": "Course page publicly shows teaching syllabus and chapters; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "中国大学MOOC 课程团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/detail.htm?cid=1451700161",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "E1 硬件描述语言、E4 处理器仿真与验证（difftest/波形）、E7 总线与 SoC、E8 后端物理设计、D6 RTL 到可流片版图；B2“时序分析和优化”页面正文标注“建设中”，暂无教学内容。",
-   "access": "讲义与 B 站录播免费；实验需 Linux 与开源 EDA 工具链。",
+   "covers": "E1 Hardware Description Languages, E4 Processor Simulation and Verification (difftest/waveforms), E7 Buses and SoC, E8 Back-End Physical Design, D6 RTL to Tape-Out-Ready Layout; B2 \"Timing Analysis and Optimization\" page states \"Under Construction\" with no instructional content yet.",
+   "access": "Lecture notes and Bilibili recordings are free; labs require Linux and an open-source EDA toolchain.",
    "publisher": "“一生一芯”教学团队",
    "evidence": {
     "url": "https://ysyx.oscc.cc/docs/2607/b/2.html",
@@ -47,8 +47,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "数字逻辑与抽象、时序积木（计数器/寄存器）、FSM、FPGA 结构、时序与同步（建立/保持、时钟域）、Verilog RTL、仿真、综合并下载到 FPGA；开放式大作业。",
-   "access": "MIT OCW 免费公开讲义、lab 与项目；英文，字幕未核对。",
+   "covers": "Digital logic and abstraction, sequential building blocks (counters/registers), FSMs, FPGA architecture, timing and synchronization (setup/hold, clock domains), Verilog RTL, simulation, synthesis, and downloading to an FPGA; open-ended capstone project.",
+   "access": "MIT OCW publicly provides lecture notes, labs, and projects free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS（Anantha Chandrakasan）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/",
@@ -64,8 +64,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "约束文件与 STA：SDC 文件与语法规范（附录 A）、create_clock / create_generated_clock、set_input_delay / set_output_delay（I/O 延迟与 tIn/tOut 报告含义）、set_multicycle_path、set_max_delay/set_min_delay、set_false_path、set_clock_groups、约束优先级、跨时钟域路径分析、时序报告（Path Slacks / Minimum Pulse Width）与时序收敛。",
-   "access": "高云官网 CDN 免费下载 PDF（85 页，中文）；面向 Gowin 云源软件，命令语法是标准 SDC，换到 Vivado/Quartus 需改工具差异；无需注册。",
+   "covers": "Constraint files and STA: SDC files and syntax specification (Appendix A), create_clock / create_generated_clock, set_input_delay / set_output_delay (I/O delays and tIn/tOut report semantics), set_multicycle_path, set_max_delay/set_min_delay, set_false_path, set_clock_groups, constraint priority, cross-clock-domain path analysis, timing reports (Path Slacks / Minimum Pulse Width), and timing closure.",
+   "access": "Free PDF download via Gowin official website CDN (85 pages, Chinese); targets Gowin Yunyuan software, command syntax is standard SDC while switching to Vivado/Quartus requires adjusting tool-specific differences; no registration required.",
    "publisher": "高云半导体（Gowin Semiconductor）",
    "reupload": false,
    "evidence": {
@@ -83,8 +83,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "时序约束的动机与模型：静态/动态时序分析、寄存器到寄存器路径、Ts/Th 公式、时钟偏斜 △T、亚稳态，说明“做时序约束的目的”。",
-   "access": "免费在线阅读，中文；配套 Quartus 工程。",
+   "covers": "Motivation and models for timing constraints: static/dynamic timing analysis, register-to-register paths, Ts/Th formulas, clock skew ΔT, and metastability, explaining 'the purpose of applying timing constraints'.",
+   "access": "Free online reading, in Chinese; accompanied by Quartus projects.",
    "publisher": "野火电子（embedfire）官方文档",
    "reupload": false,
    "evidence": {
@@ -102,8 +102,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "约束与 STA：时钟约束（create_clock / create_generated_clock、clock uncertainty、clock groups）、I/O 时序约束（set_input_delay / set_output_delay 与模板）、时序例外（set_false_path、set_max_delay -datapath_only、set_multicycle_path）、异步跨时钟域约束建议、时序分析与收敛流程（report_timing、时序报告解读）。",
-   "access": "AMD 文档站 PDF 免费（178 页，英文）；无需注册。",
+   "covers": "Constraints and STA: clock constraints (create_clock / create_generated_clock, clock uncertainty, clock groups), I/O timing constraints (set_input_delay / set_output_delay and templates), timing exceptions (set_false_path, set_max_delay -datapath_only, set_multicycle_path), constraint recommendations for asynchronous clock domain crossings (CDC), and timing analysis and closure workflows (report_timing, interpreting timing reports).",
+   "access": "Free PDF on the AMD documentation site (178 pages, English); no registration required.",
    "publisher": "AMD / Xilinx",
    "reupload": false,
    "evidence": {
@@ -133,14 +133,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Verilog RTL 讲义与 lab",
+     "section": "Verilog RTL lecture notes and labs",
      "extent": "covered"
     }
    ],
-   "note": "两侧都从 Verilog 语法写到可综合 RTL。"
+   "note": "Both sides progress from Verilog syntax to synthesizable RTL."
   },
   {
-   "topic": "仿真",
+   "topic": "simulation",
    "stage": "core",
    "zh": [
     {
@@ -157,14 +157,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lab 的仿真与验证流程",
+     "section": "Simulation and verification flow in Labs",
      "extent": "covered"
     }
    ],
-   "note": "中文 Verilog 课有仿真但未列 testbench 教学；ysyx E4 补协同仿真。"
+   "note": "The Chinese Verilog course includes simulation but does not list testbench instruction; ysyx E4 adds co-simulation."
   },
   {
-   "topic": "综合",
+   "topic": "synthesis",
    "stage": "core",
    "zh": [
     {
@@ -181,14 +181,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "FPGA 综合与下载 lab",
+     "section": "FPGA synthesis and programming labs",
      "extent": "covered"
     }
    ],
-   "note": "两侧都有综合到 FPGA 的流程。"
+   "note": "Both sides cover the workflow of synthesis onto FPGAs."
   },
   {
-   "topic": "约束",
+   "topic": "constraints",
    "stage": "core",
    "zh": [
     {
@@ -210,19 +210,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Timing and synchronization 讲义；未列约束文件语法",
+     "section": "Timing and synchronization lecture notes; constraint file syntax not listed",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "UG903 第 2 章：时钟约束、I/O 延迟约束模板、时序例外（false path / max delay / multicycle）、异步时钟组建议、时序报告",
+     "section": "UG903 Chapter 2: clock constraints, I/O delay constraint templates, timing exceptions (false path / max delay / multicycle), asynchronous clock group recommendations, timing reports",
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲时序概念，但没有系统教约束文件（时钟/IO 延迟/False path）。；旧记录里中文只有“一生一芯 B2”（页面实为建设中，无内容）；SUG940 是中文官方约束指南，逐条给出 SDC 命令语法、示例和报告含义，按简介要求“约束只讲到实验够用”的深度足够。；野火这一章解释约束要解决的物理问题（数据与时钟到达时刻差、偏斜、亚稳态），与 SUG940 的命令语法互补，避免只背约束写法而不知道在约束什么。；6.111 只讲时序与同步概念，没有约束文件语法；UG903 是官方完整约束指南，逐类讲时钟、I/O 延迟、例外与 CDC 约束并给模板，补上英文侧“约束”。"
+   "note": "Both sides teach timing concepts, but neither systematically teaches constraint files (clocks / I/O delays / false paths).; Previously the Chinese record only had \"YSYX B2\" (whose page is actually under construction with no content); SUG940 is an official Chinese constraint guide giving SDC command syntax, examples, and report meanings item by item, which is sufficient for the summary's requirement of \"constraints taught only to the extent needed for labs.\"; This chapter from Wildfire explains the physical problems constraints solve (arrival time difference between data and clock, skew, metastability), complementing SUG940's command syntax so learners do not just memorize constraint syntax without knowing what is being constrained.; 6.111 only teaches timing and synchronization concepts without constraint file syntax; UG903 is the complete official constraint guide, systematically explaining clock, I/O delay, exception, and CDC constraints with templates to fill in \"constraints\" on the English side."
   },
   {
-   "topic": "时序收敛与可编程逻辑",
+   "topic": "timing closure & programmable logic",
    "stage": "core",
    "zh": [
     {
@@ -239,11 +239,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Timing/synchronization 与 FPGA lab",
+     "section": "Timing/synchronization and FPGA lab",
      "extent": "covered"
     }
    ],
-   "note": "中文有 B2 时序优化；两侧都只到实验级时序收敛，不是专家级 STA。"
+   "note": "Chinese includes B2 timing optimization; both sides only reach lab-level timing closure rather than expert-level STA."
   }
  ],
  "routes": {
@@ -270,7 +270,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按讲义学数字逻辑→FSM→FPGA→时序/同步，完成 lab 的 Verilog 设计、仿真、综合与下载。"
+     "read": "Follow the lecture notes to learn digital logic → FSMs → FPGAs → timing/synchronization, completing Verilog design, simulation, synthesis, and programming in the labs."
     },
     {
      "source": "r7-en1",
@@ -343,7 +343,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "FPGA与Verilog/HDL",
- "description": "RTL、仿真、综合、约束、时序收敛与可编程逻辑。",
+ "description": "RTL; simulation; synthesis; constraints; timing closure & programmable logic",
  "applied_additions": [
   "review/pi-additions/H.2.1.json@e6cfa97d2a"
  ]

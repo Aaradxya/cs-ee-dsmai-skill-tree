@@ -1,19 +1,19 @@
 {
  "id": "S.3.1",
  "name": "应用、Web与API安全",
- "description": "输入输出边界、认证会话、访问控制、服务端/客户端与接口安全。",
+ "description": "Input/output boundaries; authentication & sessions; access control; server/client & API security",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Web Security Academy（PortSwigger，免费在线：All topics + 分级 labs + learning paths）",
+   "title": "Web Security Academy (PortSwigger, free online: All topics + tiered labs + learning paths)",
    "url": "https://portswigger.net/web-security",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "All topics 按 server-side / client-side / advanced 组织：SQL injection（18 labs）、Authentication（14 labs）、Path traversal、Access control、Business logic、Command injection、SSTI、XXE、File upload、Insecure deserialization、API testing、JWT、OAuth、XSS/CSRF/CORS/clickjacking、request smuggling、web cache poisoning 等，每个主题有讲解 + Apprentice/Practitioner/Expert 实验。",
-   "access": "免费在线，注册可保存进度与实验记录；labs 在官方托管实例上运行，无需自建靶场。英文。",
+   "covers": "All topics organized into server-side / client-side / advanced: SQL injection (18 labs), Authentication (14 labs), Path traversal, Access control, Business logic, Command injection, SSTI, XXE, File upload, Insecure deserialization, API testing, JWT, OAuth, XSS/CSRF/CORS/clickjacking, request smuggling, web cache poisoning, etc., with explanations + Apprentice/Practitioner/Expert labs per topic.",
+   "access": "Free online, registration allows saving progress and lab records; labs run on officially hosted instances with no self-hosted range needed. In English.",
    "publisher": "PortSwigger",
    "evidence": {
     "url": "https://portswigger.net/web-security/all-topics",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "CS253 Web Security（Stanford，课程主页与讲义）",
+   "title": "CS253 Web Security (Stanford, course homepage and lecture notes)",
    "url": "https://web.stanford.edu/class/cs253/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以浏览器与 Web 平台为中心的安全课：同源策略、Cookie/会话、CSRF/XSS、点击劫持、CSP、TLS 与证书，配作业与 CTF 式练习；给 Web Security Academy 的主题提供学期课框架。",
-   "access": "课程主页与讲义免费公开；视频/字幕未核对。英文。",
+   "covers": "Browser- and Web-platform-centered security course: same-origin policy, cookies/sessions, CSRF/XSS, clickjacking, CSP, TLS and certificates, paired with assignments and CTF-style exercises; provides a semester-course framework for Web Security Academy topics.",
+   "access": "Course homepage and lecture notes are publicly free; videos/subtitles not verified. English.",
    "publisher": "Stanford University（Feross Aboukhadijeh）",
    "evidence": {
     "url": "https://web.stanford.edu/class/cs253/",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Web 简介与子条目：SQL 注入、XSS、CSRF、SSRF、文件上传等输入/输出边界类漏洞的原理与利用；有练习环境要求，但不含认证/会话体系章、访问控制模型、API/GraphQL 测试。",
-   "access": "免费在线阅读（社区维护）；中文页面，随站点更新；练习需自备靶场。",
+   "covers": "Web overview and sub-topics: principles and exploitation of input/output boundary vulnerabilities such as SQL injection, XSS, CSRF, SSRF, and file upload; includes lab environment requirements, but lacks chapters on authentication/session architecture, access control models, and API/GraphQL testing.",
+   "access": "Free online reading (community-maintained); Chinese pages, updated with the site; exercises require a self-provided practice range.",
    "publisher": "CTF Wiki 社区",
    "evidence": {
     "url": "https://ctf-wiki.org/web/introduction/",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "WEB 安全实践单元（注入、XSS 等常见 Web 漏洞的动手实践）；是操作单元，不含认证/会话/访问控制/API 的系统讲解。",
-   "access": "中国大学MOOC 免费注册学习；单元制考核，认证证书可能收费；视频按学期开放，字幕未核对。",
+   "covers": "Hands-on Web security practice modules (practical exercises on common Web vulnerabilities such as injection and XSS); an operational unit without systematic coverage of authentication, sessions, access control, or APIs.",
+   "access": "Free to study on Chinese University MOOC upon registration; module-based assessment, verified certificate may charge a fee; videos open by term, subtitles unchecked.",
    "publisher": "北京理工大学 罗森林团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1206619844",
@@ -80,8 +80,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第4章 Cookie和会话安全（4.1 Cookie 与会话简介、4.2 第一方/第三方 Cookie、4.3 Cookie 属性、4.4.3 保密性和完整性、4.5 会话安全：4.5.1 会话管理、4.5.2 固定会话攻击）；第13章 身份认证（13.1 概述、13.2 密码的安全性、13.3 身份认证的方式：HTTP 认证/表单登录/客户端证书/一次性密码/多因素认证）；第14章 访问控制（14.2.3 基于属性的访问控制、14.3 越权访问漏洞：14.3.1 垂直越权、14.3.2 水平越权、14.4 零信任模型）；第16章 API 安全（16.1 概述、16.2 常见 API 架构：SOAP/REST/GraphQL、16.3 OpenAPI 规范、16.4 常见的 API 漏洞、16.5 API 安全实践）；第2章含 HTTP/2、HTTP/3、WebSocket 与 Web 服务器基础，第5章含同源策略与 WebSocket 跨域访问。",
-   "access": "付费教材，需购买（出版社页标价 ￥108.0，页内可看内容简介、目录、前言，未购买）；简体中文；无配套免费视频。",
+   "covers": "Ch. 4 Cookie and Session Security (4.1 intro to cookies and sessions, 4.2 first-party/third-party cookies, 4.3 cookie attributes, 4.4.3 confidentiality and integrity, 4.5 session security: 4.5.1 session management, 4.5.2 session fixation attacks); Ch. 13 Authentication (13.1 overview, 13.2 password security, 13.3 authentication methods: HTTP auth/form login/client certificates/OTP/MFA); Ch. 14 Access Control (14.2.3 attribute-based access control, 14.3 broken access control vulnerabilities: 14.3.1 vertical privilege escalation, 14.3.2 horizontal privilege escalation, 14.4 Zero Trust model); Ch. 16 API Security (16.1 overview, 16.2 common API architectures: SOAP/REST/GraphQL, 16.3 OpenAPI specification, 16.4 common API vulnerabilities, 16.5 API security practices); Ch. 2 covers HTTP/2, HTTP/3, WebSocket, and web server basics, and Ch. 5 covers Same-Origin Policy and cross-origin WebSocket access.",
+   "access": "Paid textbook, purchase required (publisher page lists price RMB 108.0; synopsis, TOC, and preface readable on page; unpurchased); Simplified Chinese; no companion free videos.",
    "publisher": "电子工业出版社（phei.com.cn 官方网店）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文正文和代码创建用户及登录界面，使用login_required、PermissionRequiredMixin约束访问；附仅馆员可见的权限挑战。",
-   "access": "免费中文教程与示例；示例框架版本较旧，按文中提示配当前Django文档；不是API索引。",
+   "covers": "Actual Chinese text and code create users and login views, restricting access with login_required and PermissionRequiredMixin; includes a librarian-only permissions challenge.",
+   "access": "Free Chinese tutorial and examples; example framework version is older—pair with current Django documentation as noted in the text; not an API index.",
    "publisher": "MDN 社区维护的中文教学",
    "reupload": false,
    "evidence": {
@@ -118,8 +118,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "免费中文正文解释状态保持及安全属性，并强调认证后重新生成会话Cookie以避免会话固定问题。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Free Chinese text explains state preservation and security attributes, emphasizing regenerating session cookies after authentication to prevent session fixation.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "MDN 中文教学正文",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "免费中文正文有完整HTTP请求/响应与凭据、预检示例；配现有CTF Wiki的XSS/CSRF/SSRF及Django服务端授权，覆盖两端和接口边界。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Free Chinese text includes complete HTTP request/response examples with credentials and preflighting; combined with existing CTF Wiki coverage of XSS/CSRF/SSRF and Django server-side authorization, it covers both endpoints and interface boundaries.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "MDN 中文教学正文",
    "reupload": false,
    "evidence": {
@@ -151,7 +151,7 @@
  ],
  "topics": [
   {
-   "topic": "输入输出边界",
+   "topic": "Input/output boundaries",
    "stage": "core",
    "zh": [
     {
@@ -168,14 +168,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "SQL injection / Path traversal / File upload / SSTI / XXE 等 server-side 主题",
+     "section": "Server-side topics such as SQL injection / Path traversal / File upload / SSTI / XXE",
      "extent": "covered"
     }
    ],
-   "note": "中文覆盖注入与跨站类，输入验证/编码/上下文转义这条“边界”方法链不如英文按主题+lab 组织得完整。"
+   "note": "Chinese covers injection and XSS classes, though the \"boundary\" method chain of input validation / encoding / context-aware escaping is less thoroughly organized by topic + lab than in English."
   },
   {
-   "topic": "认证会话",
+   "topic": "authentication & sessions",
    "stage": "core",
    "zh": [
     {
@@ -202,19 +202,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Authentication（14 labs）、OAuth、JWT、session/cookie 相关主题",
+     "section": "Authentication (14 labs), OAuth, JWT, and session/cookie-related topics",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Cookie/会话与同源策略讲义",
+     "section": "Cookie/session and same-origin policy lecture notes",
      "extent": "covered"
     }
    ],
-   "note": "中文没有口令/多因素/会话固定/OAuth/JWT 的系统章与实验。；旧结论说中文只有零散会话内容与操作演示，没有口令/多因素/会话固定/的系统讲解。这本教材把“认证”和“会话”分成两章：认证章从密码存储与强度讲到 HTTP 认证、表单登录、客户端证书、一次性密码、多因素认证五种方式；会话章从 Cookie 属性（Secure/HttpOnly/SameSite 等）讲到会话管理生命周期与固定会话攻击。两者合起来覆盖了口令、多因素、会话固定这一整条链，且都是设计侧的防守视角。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese lacked systematic chapters and labs on passwords/MFA/session fixation/OAuth/JWT; an earlier conclusion said Chinese only had scattered session content and operational demos without systematic explanation of passwords/MFA/session fixation. This textbook splits \"authentication\" and \"sessions\" into two chapters: the authentication chapter progresses from password storage and strength to five methods—HTTP auth, form login, client certificates, OTP, and MFA; the session chapter covers cookie attributes (Secure/HttpOnly/SameSite, etc.), session lifecycle management, and session-fixation attacks. Together they cover the entire chain of passwords, MFA, and session fixation from a design-side defensive perspective; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "访问控制",
+   "topic": "access control",
    "stage": "core",
    "zh": [
     {
@@ -236,14 +236,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Access control（IDOR、提权、多步流程绕过）、Business logic vulnerabilities",
+     "section": "Access control (IDOR, privilege escalation, multi-step workflow bypass), Business logic vulnerabilities",
      "extent": "covered"
     }
    ],
-   "note": "中文缺 IDOR/水平越权/垂直越权/业务逻辑绕过的系统内容与实验。；旧结论说中文缺 IDOR/越权/业务逻辑绕过的系统内容。第14章把访问控制拆成模型（含 ABAC）与失效形态（垂直越权=功能级越权、水平越权=对象级越权，即 IDOR），并给出零信任下的授权原则，正好对上 OWASP A01 的“功能级授权失效/对象级授权失效”两类。业务逻辑绕过在 CTF Wiki 的逻辑漏洞条目里另有覆盖，可与本章互补。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese lacked systematic content and labs on IDOR / horizontal & vertical privilege escalation / business-logic bypass; an earlier conclusion said Chinese lacked systematic content on IDOR / privilege escalation / business-logic bypass. Ch. 14 splits access control into models (including ABAC) and failure modes (vertical escalation = function-level escalation, horizontal escalation = object-level escalation, i.e., IDOR) and gives zero-trust authorization principles, matching OWASP A01's \"broken function-level / object-level authorization\". Business-logic bypass is separately covered in CTF Wiki's logic-flaw entries, complementing this chapter; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "服务端/客户端与接口安全",
+   "topic": "server/client & API security",
    "stage": "core",
    "zh": [
     {
@@ -269,7 +269,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有服务端与客户端两侧的漏洞条目，但没有 API/GraphQL/WebSocket 与请求走私这类接口层内容。；负责接口层这一半：先讲 REST/GraphQL/SOAP 三类 API 架构与 OpenAPI 描述规范，再给常见 API 漏洞（对象级/属性级授权、批量赋值、过度数据暴露等）与防护实践；配合第2/5章的 HTTP 版本与 WebSocket 跨域，能说明“接口安全”与浏览器同源策略、服务端授权之间的关系。服务端注入与客户端 XSS/CSRF 仍由既有 zh1（CTF Wiki）承担，两者合起来覆盖本知识点。注意：HTTP 请求走私（request smuggling）在该书目录中未单列，属本知识点内仍偏薄的一小块。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese had server-side and client-side vulnerability entries, lacking interface-layer content like API/GraphQL/WebSocket and request smuggling; covers the interface-layer half: first introducing three API architectures (REST/GraphQL/SOAP) and OpenAPI specs, then common API vulnerabilities (object/property-level authorization, mass assignment, excessive data exposure, etc.) and defenses; combined with Ch. 2/5 on HTTP versions and WebSocket cross-origin, it explains the relationship between \"API security\", browser same-origin policy, and server-side authorization. Server-side injection and client-side XSS/CSRF remain covered by existing zh1 (CTF Wiki), together covering this knowledge point. Note: HTTP request smuggling is not listed separately in this book's TOC and remains a thinner sub-area; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   }
  ],
  "routes": {
@@ -300,15 +300,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 learning path 从 server-side 开始：SQLi → Authentication → Access control → Business logic，每个主题做到 Practitioner 级 lab。"
+     "read": "Follow the learning path starting with server-side: SQLi → Authentication → Access control → Business logic, completing Practitioner-level labs for each topic."
     },
     {
      "source": "en1",
-     "read": "再进 client-side（XSS/CSRF/CORS/clickjacking）与 advanced（request smuggling、cache poisoning、API/GraphQL），保留每关的请求/响应证据。"
+     "read": "Next move on to client-side (XSS/CSRF/CORS/clickjacking) and advanced topics (request smuggling, cache poisoning, API/GraphQL), keeping request/response evidence for every lab."
     },
     {
      "source": "en2",
-     "read": "用 CS253 的讲义把同源策略、Cookie 作用域、CSP 串成浏览器安全模型。"
+     "read": "Use CS253 lecture notes to connect the same-origin policy, Cookie scoping, and CSP into a unified browser security model."
     }
    ],
    "gaps": []

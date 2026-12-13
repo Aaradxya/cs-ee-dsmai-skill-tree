@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程日历列出的模块 1–8 正是本节点的内容：1 Basics of Information、2 The Digital Abstraction、3 CMOS、4 Combinational Logic（布尔代数/门级实现）、5 Sequential Logic（锁存器与触发器）、6 Finite State Machines、7 Performance Measures（延迟、时钟与关键路径）、8 Design Tradeoffs；每个模块都有标注讲义、主题视频和习题。模块 9–21 转向指令集、汇编、缓存、流水线与虚拟内存（与 C.1.1 重叠），做数字逻辑入门时可先停在模块 8。OCW 大纲另写明实验要求每人完成一个 RISC 处理器的门级设计。",
+  "covers": "Modules 1–8 listed on the OCW course calendar correspond directly to this node's content: 1 Basics of Information, 2 The Digital Abstraction, 3 CMOS, 4 Combinational Logic (Boolean algebra/gate-level implementation), 5 Sequential Logic (latches and flip-flops), 6 Finite State Machines, 7 Performance Measures (delay, clocking, and critical path), and 8 Design Tradeoffs; each module has annotated lecture notes, topic videos, and exercises. Modules 9–21 move on to instruction sets, assembly, caches, pipelining, and virtual memory (overlapping with C.1.1), so an introduction to digital logic can stop at Module 8. The OCW syllabus also specifies a lab requirement where each student completes a gate-level design of a RISC processor.",
   "verified": true
  },
  "zh_alt": null,

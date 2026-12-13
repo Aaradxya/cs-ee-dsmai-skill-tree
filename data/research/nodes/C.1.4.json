@@ -6,7 +6,7 @@
   "url": "https://gfxcourses.stanford.edu/cs149/fall25",
   "lang": "en",
   "free": true,
-  "covers": "课程日程与讲义覆盖：现代多核处理器的并行形式（多核/SIMD/多线程）、latency 与 bandwidth、GPU 架构与 CUDA 编程模型、数据并行与调度、DNN 在 GPU 上的高效执行、硬件专用化与 DNN 加速器设计、面向专用硬件的编程系统、数据中心级 AI 服务、cache 一致性与内存一致性，正对 SIMD/SIMT、存储层次、吞吐计算、加速器与异构调度。",
+  "covers": "Course schedule and lecture notes cover: forms of parallelism in modern multicore processors (multicore/SIMD/multithreading), latency and bandwidth, GPU architecture and CUDA programming model, data parallelism and scheduling, efficient execution of DNNs on GPUs, hardware specialization and DNN accelerator design, programming systems for specialized hardware, data-center-scale AI serving, cache coherence and memory consistency, directly matching SIMD/SIMT, memory hierarchy, throughput computing, accelerators, and heterogeneous scheduling.",
   "verified": true
  },
  "zh_alt": null,

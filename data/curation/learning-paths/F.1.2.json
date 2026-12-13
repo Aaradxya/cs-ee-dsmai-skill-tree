@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Algorithms by Jeff Erickson（UIUC，作者自出版，全彩电子版免费）",
+   "title": "Algorithms by Jeff Erickson (UIUC, self-published by author, full-color digital edition free)",
    "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "全书目录逐章：Introduction、Recursion（50 页，含分治与递归式）、Backtracking、Dynamic Programming、Greedy Algorithms、Basic Graph Algorithms、Depth-First Search、Minimum Spanning Trees、Shortest Paths、All-Pairs Shortest Paths、Maximum Flows & Minimum Cuts、Applications of Flows and Cuts、NP-Hardness；附录 I 归纳法证明、附录 II Solving Recurrences。书中不讲的进阶专题在 Director's Cut 讲义里：String Matching（14 页）、Amortized Analysis（14 页）、Hashing、Disjoint Sets 等。字符串索引结构不在书与讲义里，另配 algs4。",
-   "access": "免费（CC BY 4.0，可下载/打印/分发）；Amazon 黑白纸质版 $27.50，非必需。作者自述本书不是数据结构与算法的第一门课，假定已学离散数学与基础数据结构；摊还分析讲义近年未在课内使用，但公开可读。",
+   "covers": "Full TOC by chapter: Introduction, Recursion (50 pp., including divide-and-conquer and recurrences), Backtracking, Dynamic Programming, Greedy Algorithms, Basic Graph Algorithms, Depth-First Search, Minimum Spanning Trees, Shortest Paths, All-Pairs Shortest Paths, Maximum Flows & Minimum Cuts, Applications of Flows and Cuts, NP-Hardness; Appendix I Proof by Induction, Appendix II Solving Recurrences. Advanced topics omitted from the main book appear in Director's Cut notes: String Matching (14 pp.), Amortized Analysis (14 pp.), Hashing, Disjoint Sets, etc. String indexing structures are absent from both the book and notes, so algs4 is paired alongside.",
+   "access": "Free (CC BY 4.0, downloadable/printable/redistributable); Amazon black-and-white paperback is $27.50, optional. Author states this is not a first course in data structures and algorithms and assumes prior discrete math and basic data structures; amortized analysis notes have not been used in class recently, though publicly readable.",
    "publisher": "Jeff Erickson（UIUC 计算机系教授）",
    "evidence": {
     "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Algorithms, 4th Edition 配套站：§5.2 Tries、§5.3 Substring Search、§6.3 Suffix Arrays",
+   "title": "Algorithms, 4th Edition companion site: §5.2 Tries, §5.3 Substring Search, §6.3 Suffix Arrays",
    "url": "https://algs4.cs.princeton.edu/52trie/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "补 Erickson 没有的字符串索引结构：§5.2 三叉查找树/R 向 trie 与字符串符号表，§5.3 子串查找（KMP、Boyer–Moore、Rabin–Karp），§6.3 后缀数组（后缀排序、最长重复子串、关键词索引）。",
-   "access": "免费在线正文与代码，无需注册。",
+   "covers": "Supplements string indexing structures missing from Erickson: §5.2 ternary search tries / R-way tries and string symbol tables, §5.3 substring search (KMP, Boyer–Moore, Rabin–Karp), §6.3 suffix arrays (suffix sorting, longest repeated substring, keyword-in-context indexing).",
+   "access": "Free online body text and code, no registration required.",
    "publisher": "Robert Sedgewick / Kevin Wayne（Princeton）",
    "evidence": {
     "url": "https://algs4.cs.princeton.edu/63suffix/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 复杂度分析（时间/空间复杂度、迭代与递归、递推式）、第 9 章 图（表示与 BFS/DFS 遍历）、第 12 章 分治、第 13 章 回溯、第 14 章 动态规划、第 15 章 贪心。覆盖渐近分析、递归、分治、贪心、DP、图的遍历；最短路、网络流与匹配、字符串、摊还分析不在书内。",
-   "access": "免费在线阅读，代码可一键运行；plain fetch 被 Vercel 429 拦截，改用 Tavily extract 读到各章正文。",
+   "covers": "Ch. 2 Complexity Analysis (time/space complexity, iteration and recursion, recurrence relations), Ch. 9 Graphs (representations and BFS/DFS traversals), Ch. 12 Divide and Conquer, Ch. 13 Backtracking, Ch. 14 Dynamic Programming, Ch. 15 Greedy Algorithms. Covers asymptotic analysis, recursion, divide and conquer, greedy algorithms, DP, and graph traversals; shortest paths, network flows and matching, strings, and amortized analysis are not in the book.",
+   "access": "Free online reading, one-click runnable code; plain fetch blocked by Vercel 429, chapter texts read via Tavily extract.",
    "publisher": "krahets（社区作者）",
    "evidence": {
     "url": "https://www.hello-algo.com/chapter_computational_complexity/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "授课目标原文列出的方法：枚举、递推、贪心、分治、动态规划、回溯、分支限界、网络流、图算法、随机算法、近似算法；先修为高级语言程序设计与数据结构。用来补中文侧的网络流、图算法（含最短路）与算法设计范式，并给出配套教材（王晓东《计算机算法设计与分析》等）。页面未渲染分讲大纲。",
-   "access": "中国大学MOOC 注册后按开放学期免费学习，认证证书另计；页面显示“认证学习”。视频与字幕需登录，未核对。",
+   "covers": "Methods listed verbatim in the teaching objectives: brute-force enumeration, recurrence, greedy, divide-and-conquer, dynamic programming, backtracking, branch-and-bound, network flow, graph algorithms, randomized algorithms, and approximation algorithms; prerequisites are high-level programming and data structures. Used to supplement network flows, graph algorithms (including shortest paths), and algorithm design paradigms on the Chinese side, with companion textbooks listed (e.g., Wang Xiaodong's \"Computer Algorithm Design and Analysis\"). The page does not render a lecture-by-lecture outline.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; page displays \"Certified Learning\". Videos and subtitles require login and were unchecked.",
    "publisher": "山东财经大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/SDCJDX-1206671828",
@@ -78,8 +78,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "最短路页（Dijkstra、Bellman–Ford、SPFA、Floyd、Johnson 等算法与实现）；网络流简介页只作概念入口（流网络、最大流/最小割的定义与算法索引）；二分图页作匹配概念入口（判定、最大匹配、最小点覆盖、Kőnig 定理）。定理证明与匹配归约分别见本轮新增的 /graph/flow/max-flow/ 与 /graph/graph-matching/bigraph-match/ 两页。",
-   "access": "免费在线正文，无需注册。",
+   "covers": "Shortest path page (Dijkstra, Bellman–Ford, SPFA, Floyd, Johnson algorithms and implementations); the network flow intro page serves only as a conceptual entry point (definitions of flow networks, max-flow/min-cut, and an algorithm index); the bipartite graph page serves as a conceptual entry point for matching (bipartite testing, maximum matching, minimum vertex cover, Kőnig's theorem). Theorem proofs and matching reductions are covered separately in the newly added /graph/flow/max-flow/ and /graph/graph-matching/bigraph-match/ pages.",
+   "access": "Free online body text, no registration required.",
    "publisher": "OI Wiki 社区（开源算法百科）",
    "evidence": {
     "url": "https://oi-wiki.org/graph/flow/",
@@ -98,8 +98,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "KMP 页讲前缀函数定义、性质、求法与匹配应用；后缀数组页讲 SA 的定义、倍增与 SA-IS/DC3 构造、以及“在字符串中找子串”“最长公共前缀”等索引应用。补中文侧字符串匹配与索引。",
-   "access": "免费在线正文，无需注册。",
+   "covers": "KMP page covers prefix function definition, properties, computation, and matching applications; suffix array page covers SA definition, doubling and SA-IS/DC3 construction, and indexing applications such as \"finding substrings in a string\" and \"longest common prefix\". Supplements the Chinese side on string matching and indexing.",
+   "access": "Free online body text, no registration required.",
    "publisher": "OI Wiki 社区",
    "evidence": {
     "url": "https://oi-wiki.org/string/sa/",
@@ -115,8 +115,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "摊还（均摊）分析：聚合分析、记账法、势能法，用于动态数组扩容等场景。补本节点“动态规划与摊还分析”里的摊还部分。",
-   "access": "免费在线正文，无需注册。",
+   "covers": "Amortized analysis: aggregate method, accounting method, and potential method, applied to scenarios like dynamic array resizing. Fills the amortized analysis portion of this node (\"Dynamic Programming and Amortized Analysis\").",
+   "access": "Free online body text, no registration required.",
    "publisher": "OI Wiki 社区",
    "evidence": {
     "url": "https://oi-wiki.org/basic/amortized-analysis/",
@@ -132,8 +132,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "网络流模型与可行流/最大流定义、Ford–Fulkerson 增广与残量网络、最大流最小割定理的完整证明（取等条件、由增广停止构造最小割）、Dinic 分层图与阻塞流、当前弧优化、ISAP/HLPP 预流推进，以及各算法在一般/单位容量网络上的复杂度证明；页内明确写“Kőnig 定理是最大流最小割定理的特殊情形”。",
-   "access": "免费在线阅读，CC BY-SA 4.0，无需注册；简体中文。",
+   "covers": "Network flow models and definitions of feasible flow / max flow, Ford–Fulkerson augmenting paths and residual networks, complete proof of the Max-Flow Min-Cut Theorem (equality condition, constructing a min-cut when augmentation terminates), Dinic's level graph and blocking flows, current-arc optimization, ISAP/HLPP preflow-push algorithms, and complexity proofs for each algorithm on general and unit-capacity networks; the page explicitly notes that \"Kőnig's theorem is a special case of the Max-Flow Min-Cut Theorem\".",
+   "access": "Free online reading, CC BY-SA 4.0, no registration required; Simplified Chinese.",
    "publisher": "OI Wiki 社区（开源算法百科）",
    "reupload": false,
    "official_search": "",
@@ -152,8 +152,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "二分图与匹配的定义、Berge 引理与增广路、Kuhn（匈牙利）算法、Hopcroft–Karp 算法及分层图/阻塞流优化与复杂度证明，以及“归约为最大流问题”一节（加源点汇点、容量全 1，整数流与匹配一一对应，任意最大流算法可用于匹配并需针对性优化）、最小点覆盖/Kőnig 定理、二分图最大独立集与线性规划形式。",
-   "access": "免费在线阅读，CC BY-SA 4.0，无需注册；简体中文。",
+   "covers": "Definitions of bipartite graphs and matchings, Berge's lemma and augmenting paths, Kuhn's (Hungarian) algorithm, Hopcroft–Karp algorithm with level-graph/blocking-flow optimization and complexity proof, plus a section on 'Reduction to Maximum Flow' (adding source and sink with unit capacities, one-to-one correspondence between integral flows and matchings, noting any max-flow algorithm works but needs domain-specific optimization), minimum vertex cover / Kőnig's theorem, maximum independent set in bipartite graphs, and linear programming formulation.",
+   "access": "Free online reading, CC BY-SA 4.0, no registration required; Simplified Chinese.",
    "publisher": "OI Wiki 社区（开源算法百科）",
    "reupload": false,
    "official_search": "",
@@ -167,7 +167,7 @@
  ],
  "topics": [
   {
-   "topic": "渐近分析",
+   "topic": "Asymptotic analysis",
    "stage": "core",
    "zh": [
     {
@@ -179,14 +179,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Introduction（20 页，渐近记号与算法分析）",
+     "section": "Introduction (20 pages, asymptotic notation and algorithm analysis)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "递归",
+   "topic": "recurrences",
    "stage": "core",
    "zh": [
     {
@@ -198,14 +198,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Recursion（50 页）＋附录 II Solving Recurrences（22 页）",
+     "section": "Recursion (50 pages) + Appendix II Solving Recurrences (22 pages)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "分治",
+   "topic": "divide-and-conquer",
    "stage": "core",
    "zh": [
     {
@@ -217,14 +217,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Recursion（分治、主定理与递归式求解）",
+     "section": "Recursion (divide-and-conquer, Master Theorem, and solving recurrences)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "贪心",
+   "topic": "greedy algorithms",
    "stage": "core",
    "zh": [
     {
@@ -236,14 +236,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Greedy Algorithms（28 页）",
+     "section": "Greedy Algorithms (28 pages)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "动态规划与摊还分析",
+   "topic": "dynamic programming & amortized analysis",
    "stage": "core",
    "zh": [
     {
@@ -260,19 +260,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Dynamic Programming（62 页）",
+     "section": "Dynamic Programming (62 pages)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Director's Cut：Amortized Analysis（14 页）",
+     "section": "Director's Cut: Amortized Analysis (14 pages)",
      "extent": "covered"
     }
    ],
-   "note": "摊还分析在英文书里不在正文章节而是 Director's Cut 讲义（作者注明近年未在课内使用）；中文侧用 OI Wiki 的三种方法页，深度是入门级。"
+   "note": "In the English book, amortized analysis is not in the main chapters but in the Director's Cut notes (the author notes it has not been used in class in recent years); Chinese uses OI Wiki's page on the three methods at an introductory depth."
   },
   {
-   "topic": "图的遍历",
+   "topic": "graph traversals",
    "stage": "core",
    "zh": [
     {
@@ -284,14 +284,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Basic Graph Algorithms（38 页）、Depth-First Search（32 页）",
+     "section": "Basic Graph Algorithms (38 pages), Depth-First Search (32 pages)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "最短路",
+   "topic": "shortest paths",
    "stage": "core",
    "zh": [
     {
@@ -308,14 +308,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Shortest Paths（36 页）、All-Pairs Shortest Paths（18 页）",
+     "section": "Shortest Paths (36 pages), All-Pairs Shortest Paths (18 pages)",
      "extent": "covered"
     }
    ],
-   "note": "中文以 OI Wiki 的算法与实现为主，正确性证明与负权/势函数推导弱于英文教材。"
+   "note": "Chinese focuses mainly on OI Wiki's algorithms and implementations, with weaker correctness proofs and negative-weight/potential-function derivations than the English textbook."
   },
   {
-   "topic": "网络流与匹配",
+   "topic": "network flows & matchings",
    "stage": "core",
    "zh": [
     {
@@ -342,14 +342,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Maximum Flows & Minimum Cuts（26 页）、Applications of Flows and Cuts（26 页，含二分图匹配）",
+     "section": "Maximum Flows & Minimum Cuts (26 pages), Applications of Flows and Cuts (26 pages, including bipartite matching)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧 OI Wiki 的网络流页是分部简介并链到子页，MOOC 只在大纲里点名“网络流”，两处都没有把最大流最小割定理与匹配归约系统讲完，故判 partial；英文由教材两章完整覆盖。；简介要求的是网络流与匹配本身的算法与理论。r7-zh1 给出流网络模型、增广路与残量网络、最大流最小割定理的完整证明（含由增广停止时的可达集构造最小割）以及主要算法的复杂度结论，这一半（网络流）已到定理证明深度。；匹配这一半由 r7-zh2 补全：Berge 引理与增广路、Kuhn 与 Hopcroft–Karp 算法（含正确性与复杂度证明）、把匹配归约为最大流并指出 Kuhn/Hopcroft–Karp 是最大流算法的特例、最小点覆盖与 Kőnig 定理及线性规划对偶。配合 r7-zh1 的定理与算法，覆盖“网络流与匹配”全部内容；OI Wiki 的写法是算法竞赛风格（证明＋模板），理论深度到定理证明，但不像教材那样给完整练习题。"
+   "note": "On the Chinese side, the OI Wiki network-flow page is a section overview linking to subpages and the MOOC only names \"network flow\" in the syllabus—neither systematically completes the max-flow min-cut theorem and matching reductions, so it was rated partial, whereas English is fully covered by two textbook chapters; the description requires algorithms and theory for network flows and matching themselves. r7-zh1 provides the flow-network model, augmenting paths and residual networks, the complete proof of the max-flow min-cut theorem (including constructing the min-cut from the reachable set upon termination), and complexity bounds for major algorithms—bringing the network-flow half to theorem-proof depth; the matching half is completed by r7-zh2: Berge's lemma and augmenting paths, Kuhn's and Hopcroft–Karp algorithms (with correctness and complexity proofs), reducing matching to max-flow and showing Kuhn/Hopcroft–Karp as special cases of max-flow algorithms, minimum vertex cover and Kőnig's theorem, and LP duality. Together with r7-zh1, this covers all of \"network flows and matching\"; OI Wiki uses a competitive-programming style (proofs + templates) reaching theorem-proof depth, though unlike textbooks it does not provide complete exercise sets."
   },
   {
-   "topic": "字符串匹配与索引",
+   "topic": "string matching & indexing",
    "stage": "core",
    "zh": [
     {
@@ -361,7 +361,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Director's Cut：String Matching（14 页）",
+     "section": "Director's Cut: String Matching (14 pages)",
      "extent": "covered"
     },
     {
@@ -370,7 +370,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文的匹配算法在 Erickson 讲义，索引结构（trie/后缀数组）在 algs4；中文两样都在 OI Wiki。"
+   "note": "English matching algorithms are in Erickson's notes and index structures (trie/suffix arrays) are in algs4; Chinese has both in OI Wiki."
   }
  ],
  "routes": {
@@ -409,15 +409,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Introduction→Recursion（配附录 II）→Greedy→DP→Basic Graph Algorithms→DFS→Shortest Paths/All-Pairs→Max Flows/Applications，做每章习题"
+     "read": "Introduction → Recursion (with Appendix II) → Greedy → DP → Basic Graph Algorithms → DFS → Shortest Paths/All-Pairs → Max Flows/Applications; solve exercises in each chapter."
     },
     {
      "source": "en1",
-     "read": "Director's Cut 两篇：String Matching 与 Amortized Analysis"
+     "read": "Two Director's Cut chapters: String Matching and Amortized Analysis"
     },
     {
      "source": "en2",
-     "read": "§5.2/§5.3/§6.3 补 trie、子串查找与后缀数组"
+     "read": "§5.2/§5.3/§6.3 to cover tries, substring search, and suffix arrays"
     }
    ],
    "gaps": []
@@ -479,7 +479,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "算法分析与设计",
- "description": "渐近分析、递归、分治、贪心、动态规划与摊还分析；图的遍历、最短路、网络流与匹配，字符串匹配与索引。",
+ "description": "Asymptotic analysis; recurrences; divide-and-conquer; greedy algorithms; dynamic programming & amortized analysis; graph traversals; shortest paths; network flows & matchings; string matching & indexing",
  "applied_additions": [
   "review/pi-additions/F.1.2.json@85bc301b49"
  ]

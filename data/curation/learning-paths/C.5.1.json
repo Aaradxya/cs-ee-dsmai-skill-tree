@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "并行计算机系统结构、并行程序设计关键问题、Pthreads 多线程、OpenMP、MPI 消息传递、CUDA 异构编程，以及共享/分布式/异构平台上的并行化与优化。",
-   "access": "课程页公开概述与参考书；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Parallel computer architecture, key issues in parallel program design, Pthreads multithreading, OpenMP, MPI message passing, CUDA heterogeneous programming, and parallelization and optimization on shared/distributed/heterogeneous platforms.",
+   "access": "Course page publicly shows overview and reference books; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "北京理工大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1470418179",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Lab 2「MoE 的向量化计算」不只是动手优化：页面含“知识讲解：x86-64 SIMD 优化”“AVX 向量指令扩展”“AVX-512”等教学小节，先讲清 SIMD 是什么（一条指令一次处理一堆相似数据、通过指令级并行加速），再介绍实验机器的 SSE/AVX 指令、编译器在高优化等级下的自动向量化能力与保守性（为何 HPC 常需手写 SIMD），然后才要求对 MoE 计算做向量化改造与性能测试；另有 GEMM/张量核与推理优化实验。",
-   "access": "实验文档免费公开；需要课程集群或自备算力环境。",
+   "covers": "Lab 2 \"Vectorized Computation of MoE\" is not just hands-on optimization: the page includes instructional subsections such as \"Knowledge Explanation: x86-64 SIMD Optimization\", \"AVX Vector Instruction Extensions\", and \"AVX-512\", first clearly explaining what SIMD is (one instruction processing a batch of similar data at once, accelerating via instruction-level parallelism), then introducing the lab machine's SSE/AVX instructions as well as compiler auto-vectorization capabilities and conservatism at high optimization levels (why HPC often requires hand-written SIMD), before asking students to vectorize MoE computation and benchmark performance; also includes GEMM/tensor-core and inference optimization labs.",
+   "access": "Lab documentation is publicly free; requires a course cluster or self-provided compute environment.",
    "publisher": "浙江大学超算队",
    "evidence": {
     "url": "https://hpc101.zjusct.io/lab/Lab2-Vectorization/",
@@ -47,8 +47,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "MPI 安装与运行、阻塞/非阻塞点对点通信、集合通信、组与通信子、派生数据类型、性能与并行文件；每课带示例代码，部分课有中文版。",
-   "access": "免费网页；中文版为部分章节翻译，非全部课程。",
+   "covers": "MPI installation and execution, blocking/non-blocking point-to-point communication, collective communication, groups and communicators, derived datatypes, performance, and parallel I/O; each lesson includes sample code, and some lessons have Chinese versions.",
+   "access": "Free webpage; Chinese edition translates partial chapters only, not the entire course.",
    "publisher": "Wes Kendall et al.",
    "evidence": {
     "url": "https://mpitutorial.com/tutorials/",
@@ -64,8 +64,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "并行编程模型与基础、GPU 架构与 CUDA、性能优化、互连、cache 一致性、同步实现、细粒度同步/lock-free、异构并行、内存一致性；4 次作业与期末项目。",
-   "access": "课程主页与 schedule/讲义链接免费公开；英文，视频未核对。",
+   "covers": "Parallel programming models and fundamentals, GPU architecture and CUDA, performance optimization, interconnects, cache coherence, synchronization implementation, fine-grained synchronization / lock-free, heterogeneous parallelism, and memory consistency; 4 assignments and a final project.",
+   "access": "Course homepage and schedule/lecture note links are publicly free; English, videos not verified.",
    "publisher": "Carnegie Mellon University",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~418/schedule.html",
@@ -76,13 +76,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "MPI Tutorial（Wes Kendall 等）",
+   "title": "MPI Tutorial (Wes Kendall et al.)",
    "url": "https://mpitutorial.com/tutorials/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "MPI 点对点/集合通信、通信子、派生数据类型、性能与并行文件；带完整示例。",
-   "access": "免费网页；英文。",
+   "covers": "MPI point-to-point/collective communication, communicators, derived datatypes, performance, and parallel I/O; includes complete examples.",
+   "access": "Free webpage; in English.",
    "publisher": "Wes Kendall et al.",
    "evidence": {
     "url": "https://mpitutorial.com/tutorials/",
@@ -98,8 +98,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "向量化简介（向量化是实现 SIMD 的方法：用特殊 CPU 指令集一次处理一组数据）、向量化使用方法、内联汇编等章节；并以第一届 PKU HPCGame 的 logistic 映射迭代为例，用 base.cpp / opt.cpp / conf.data / Makefile 对照演示如何引导编译器自动向量化：先说明“单个数的迭代必须串行会让编译器无法自动向量化”，再通过交换循环次序让内层变成可并行、内存连续的向量化循环，最后讨论交换后的访存问题（寄存器/缓存放不下时反复读写内存）。",
-   "access": "上海交大 HPC 文档站免费阅读，简体中文，带完整示例代码；无注册要求。",
+   "covers": "Chapters on vectorization overview (vectorization as a way to implement SIMD: using special CPU instruction sets to process a group of data at once), how to use vectorization, inline assembly, etc.; uses the logistic map iteration from the 1st PKU HPCGame as a case study comparing base.cpp / opt.cpp / conf.data / Makefile to show how to guide compiler auto-vectorization: first explaining that \"serial dependencies in iterating a single value prevent the compiler from auto-vectorizing\", then swapping loop order so the inner loop becomes parallelizable with contiguous memory access, and finally discussing memory access issues after loop interchange (repeated memory reads/writes when registers/cache cannot hold the working set).",
+   "access": "SJTU HPC documentation site free to read, Simplified Chinese, with complete example code; no registration required.",
    "publisher": "上海交通大学高性能计算中心（xflops.sjtu.edu.cn）HPC 入门指南文档",
    "reupload": false,
    "official_search": "",
@@ -118,8 +118,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "以 SIMD 作为并行形式之一来讲：多核/SIMD/多线程三种并行形式的对比，现代多核架构（含 SIMD 单元与内存层次），以及 ISPC 编程抽象（把标量循环写成可被编译器向量化的 SPMD 代码，讲 vector width、mask、gather/scatter 等向量化要素）；课程有讲义与录播，作业含向量化性能实验。",
-   "access": "课程主页免费公开讲义/日程/作业；录播链接在课程页（部分年份公开）；英文。",
+   "covers": "Treats SIMD as one form of parallelism: compares multicore, SIMD, and multithreading, covers modern multicore architectures (including SIMD units and memory hierarchy), and teaches the ISPC programming abstraction (writing scalar-style loops as SPMD code vectorized by the compiler, covering vector width, masking, gather/scatter, etc.); includes lecture notes, recordings, and vectorization performance lab assignments.",
+   "access": "Course homepage publicly provides lecture notes/schedule/assignments for free; recording links are on the course page (public for some years); English.",
    "publisher": "Stanford University CS149（Kayvon Fatahalian & Kunle Olukotun）",
    "reupload": false,
    "official_search": "",
@@ -133,7 +133,7 @@
  ],
  "topics": [
   {
-   "topic": "线程任务",
+   "topic": "Threads & tasks",
    "stage": "core",
    "zh": [
     {
@@ -145,14 +145,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Parallel Programming Models/Basics；作业中的线程并行",
+     "section": "Parallel Programming Models/Basics; thread parallelism in assignments",
      "extent": "covered"
     }
    ],
-   "note": "两侧都从线程/任务并行讲到同步。"
+   "note": "Both sides progress from thread/task parallelism to synchronization."
   },
   {
-   "topic": "向量化",
+   "topic": "vectorization",
    "stage": "core",
    "zh": [
     {
@@ -174,19 +174,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "性能优化讲次可能含 SIMD，日程未单列，未核实",
+     "section": "Performance optimization lectures may include SIMD; not listed separately in schedule, unverified",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "CS149 讲次：Forms of parallelism: multi-core, SIMD, and multi-threading；Modern Multi-Core Architecture (Part II) + ISPC Programming Abstractions",
+     "section": "CS149 lectures: Forms of parallelism: multi-core, SIMD, and multi-threading; Modern Multi-Core Architecture (Part II) + ISPC Programming Abstractions",
      "extent": "covered"
     }
    ],
-   "note": "两侧都缺系统的 SIMD/向量化理论讲次；只有动手实验或性能优化章。；原记录中文只有 HPC101 的动手实验。这份中文指南补上方法与原理：向量化与 SIMD 的关系、如何写/调编译器使其自动向量化（用具体代码演示“为什么这段循环向量化失败、交换循环次序后为什么成功”）、向量化后访存成为新瓶颈、以及内联汇编/内在函数入口，属可操作的向量化教学。；补 x86 侧具体指令（SSE/AVX/AVX-512）与手写 SIMD 的必要性，并给出从标量到向量的改造与性能测试流程；与 r7-zh1 的“让编译器自动向量化”形成“编译器 vs 手写”两条路线。；英文侧原来只有 CMU 15-418（日程未单列 SIMD/向量化，只能算 partial）。CS149 把 SIMD 作为独立并行形式来讲，并用 ISPC 讲清向量化编程抽象（vector width、mask、gather/scatter），配讲义与作业，属正面的向量化教学。"
+   "note": "Both sides lack systematic lectures on SIMD/vectorization theory, offering only hands-on labs or performance optimization chapters.; Previously the Chinese record only had HPC101's hands-on lab. This Chinese guide fills in methodology and principles: the relationship between vectorization and SIMD, how to write/tune code for compiler auto-vectorization (demonstrating with concrete code why a loop fails to vectorize and why it succeeds after loop interchange), memory access becoming the new bottleneck after vectorization, and entry points for inline assembly/intrinsics—constituting actionable vectorization instruction.; Supplements x86-specific instructions (SSE/AVX/AVX-512) and the necessity of hand-written SIMD, giving a scalar-to-vector refactoring and benchmarking workflow; paired with r7-zh1's \"enabling compiler auto-vectorization\" to form \"compiler vs. hand-written\" tracks.; Previously English only had CMU 15-418 (whose schedule did not separately list SIMD/vectorization, counting only as partial). CS149 teaches SIMD as a standalone form of parallelism and uses ISPC to clarify vector programming abstractions (vector width, mask, gather/scatter) with slides and assignments, providing direct instruction on vectorization."
   },
   {
-   "topic": "消息传递",
+   "topic": "message passing",
    "stage": "core",
    "zh": [
     {
@@ -203,14 +203,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "MPI Tutorial：点对点、集合通信、通信子",
+     "section": "MPI Tutorial: point-to-point, collective communication, communicators",
      "extent": "covered"
     }
    ],
-   "note": "CMU 15-418 日程未列 MPI，由 MPI Tutorial 补；中文有课程 + 教程。"
+   "note": "CMU 15-418's schedule does not list MPI, which is supplemented by MPI Tutorial; the Chinese side has both course and tutorial."
   },
   {
-   "topic": "负载均衡与数据划分",
+   "topic": "load balancing & data partitioning",
    "stage": "core",
    "zh": [
     {
@@ -222,11 +222,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Parallel Programming Basics、性能优化与作业中的划分/调度",
+     "section": "Parallel Programming Basics, performance optimization, and partitioning/scheduling in assignments",
      "extent": "covered"
     }
    ],
-   "note": "两侧都通过划分与性能作业训练负载均衡。"
+   "note": "Both sides train load balancing through partitioning and performance assignments."
   }
  ],
  "routes": {
@@ -261,15 +261,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 schedule 学并行模型→CUDA→同步→性能优化，完成 4 次作业与项目。"
+     "read": "Follow the schedule to learn parallel models → CUDA → synchronization → performance optimization, completing 4 assignments and the project."
     },
     {
      "source": "en2",
-     "read": "补 MPI 点对点/集合通信，完成一个多进程分布式内存程序。"
+     "read": "Cover MPI point-to-point/collective communication and complete a multi-process distributed-memory program."
     },
     {
      "source": "r7-en1",
-     "read": "看 CS149 的 SIMD 与 ISPC 两讲，把一个标量循环改写成 ISPC 的 foreach，调 vector width 与 mask，并对比不同 width 的吞吐。"
+     "read": "Watch the two CS149 lectures on SIMD and ISPC, rewrite a scalar loop into ISPC foreach, tune vector width and masks, and compare throughput across different widths."
     }
    ],
    "gaps": []
@@ -320,7 +320,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "共享/分布式内存并行编程",
- "description": "线程任务、向量化、消息传递、负载均衡与数据划分。",
+ "description": "Threads & tasks; vectorization; message passing; load balancing & data partitioning",
  "applied_additions": [
   "review/pi-additions/C.5.1.json@2e02eaab05"
  ]

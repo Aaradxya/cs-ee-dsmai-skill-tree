@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "The Missing Semester of Your CS Education（MIT，2026 版，视频＋讲义全公开）",
+   "title": "The Missing Semester of Your CS Education (MIT, 2026 edition, videos + lecture notes all public)",
    "url": "https://missing.csail.mit.edu/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "2026 syllabus 逐讲：Course Overview + Introduction to the Shell、Command-line Environment（shell 脚本、环境变量、dotfiles）、Development Environment and Tools、Debugging and Profiling（gdb/valgrind/perf）、Version Control and Git、Packaging and Shipping Code、Agentic Coding、Beyond the Code、Code Quality。覆盖 Git、调试器、包管理与自动化工作流；没有单列“构建系统/Make”。",
-   "access": "免费公开（讲义＋视频），无需注册；往届还有 Data Wrangling 等专题。",
+   "covers": "2026 syllabus lecture by lecture: Course Overview + Introduction to the Shell, Command-line Environment (shell scripting, environment variables, dotfiles), Development Environment and Tools, Debugging and Profiling (gdb/valgrind/perf), Version Control and Git, Packaging and Shipping Code, Agentic Coding, Beyond the Code, Code Quality. Covers Git, debuggers, package management, and automated workflows; does not have a dedicated lecture on \"build systems/Make\".",
+   "access": "Free and public (lecture notes + videos), no registration required; past offerings also covered topics like Data Wrangling.",
    "publisher": "MIT（Missing Semester 课程组）",
    "evidence": {
     "url": "https://missing.csail.mit.edu/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Software Engineering at Google：第 18 章 Build Systems and Build Philosophy（免费在线版）",
+   "title": "Software Engineering at Google: Chapter 18 Build Systems and Build Philosophy (free online edition)",
    "url": "https://abseil.io/resources/swe-book/html/ch18.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 18 章讲构建系统的作用（Purpose of a Build System）、任务与产物的依赖图、可重现与增量构建、构建文件与规则抽象等，补 Missing Semester 没有的“构建”一节。",
-   "access": "免费在线 HTML（O'Reilly 授权公开版），无需注册；纸质版付费。",
+   "covers": "Ch. 18 explains the Purpose of a Build System, dependency graphs of tasks and artifacts, reproducible and incremental builds, build files, and rule abstractions, filling the 'build systems' gap absent from Missing Semester.",
+   "access": "Free online HTML (O'Reilly authorized open edition), no registration required; print edition is paid.",
    "publisher": "Google（Erik Kuefler 撰，O'Reilly）",
    "evidence": {
     "url": "https://abseil.io/resources/swe-book/html/ch18.html",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文课表与英文版对应：课程概览＋Shell 入门、命令行环境、开发环境与工具、Debugging and Profiling、Version Control and Git、Packaging and Shipping Code、代码质量等。覆盖 Git、调试与性能剖析、包管理与自动化脚本；同样没有单独的构建系统讲次。",
-   "access": "免费在线（中文正文＋视频），无需注册；个别讲次标题仍保留英文原名。",
+   "covers": "Chinese schedule matching the English edition: Course overview + shell intro, command-line environment, dev environment and tools, Debugging and Profiling, Version Control and Git, Packaging and Shipping Code, code quality, etc. Covers Git, debugging and profiling, package management, and automation scripts; likewise lacks a standalone build-systems lecture.",
+   "access": "Free online (Chinese text + videos), no registration required; a few lecture titles remain in their original English.",
    "publisher": "MIT 课程，中文译者社区",
    "evidence": {
     "url": "https://missing-semester-cn.github.io/",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "Git 系统教材的中文全译本：起步、Git 基础、分支、服务器上的 Git、分布式工作流、GitHub、工具、自定义 Git、Git 内部原理。补 Git 的分支模型与工作流细节。",
-   "access": "免费在线阅读（官方站点提供的多语言版本之一），无需注册。",
+   "covers": "Complete Chinese translation of the Git textbook: Getting Started, Git Basics, Branching, Git on the Server, Distributed Workflows, GitHub, Tools, Customizing Git, Git Internals. Supplements details of Git's branching model and workflows.",
+   "access": "Free online reading (one of the multilingual versions on the official site), no registration required.",
    "publisher": "Scott Chacon、Ben Straub（Apress），中文译者社区",
    "evidence": {
     "url": "https://git-scm.com/book/zh/v2",
@@ -78,8 +78,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "9 节目录：简介、安装 make、Makefile 基础、编译 C 程序、使用隐式规则、使用变量、使用模式规则、自动生成依赖、完善 Makefile。补中文侧“构建”与依赖自动化。",
-   "access": "免费在线阅读，无需注册。",
+   "covers": "9-section TOC: Introduction, Installing make, Makefile Basics, Compiling C Programs, Using Implicit Rules, Using Variables, Using Pattern Rules, Automatic Dependency Generation, Refining the Makefile. Supplements the Chinese side on \"builds\" and dependency automation.",
+   "access": "Free online reading, no registration required.",
    "publisher": "廖雪峰",
    "evidence": {
     "url": "https://liaoxuefeng.com/books/makefile/introduction/index.html",
@@ -114,7 +114,7 @@
    "note": ""
   },
   {
-   "topic": "调试器",
+   "topic": "debuggers",
    "stage": "core",
    "zh": [
     {
@@ -133,7 +133,7 @@
    "note": ""
   },
   {
-   "topic": "构建",
+   "topic": "builds",
    "stage": "core",
    "zh": [
     {
@@ -145,14 +145,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 18 章 Build Systems and Build Philosophy",
+     "section": "Chapter 18 Build Systems and Build Philosophy",
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有在 Missing Semester 里讲构建，靠补充材料：中文是 Makefile 实操教程，英文是构建系统原理章节。"
+   "note": "Neither language covers build systems in Missing Semester, relying on supplementary materials: a hands-on Makefile tutorial in Chinese and a build-system principles chapter in English."
   },
   {
-   "topic": "包管理",
+   "topic": "package management",
    "stage": "core",
    "zh": [
     {
@@ -171,7 +171,7 @@
    "note": ""
   },
   {
-   "topic": "依赖与自动化工作流",
+   "topic": "dependencies & automated workflows",
    "stage": "core",
    "zh": [
     {
@@ -219,11 +219,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Shell 入门→命令行环境→开发环境与工具→Debugging and Profiling→Version Control and Git→Packaging"
+     "read": "Shell basics → Command-line Environment → Development environment and tools → Debugging and Profiling → Version Control and Git → Packaging"
     },
     {
      "source": "en2",
-     "read": "第 18 章 Build Systems，理解构建系统的依赖图与增量/可重现构建"
+     "read": "Ch. 18 Build Systems, understanding dependency graphs and incremental/reproducible builds in build systems"
     }
    ],
    "gaps": []
@@ -257,6 +257,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "版本控制、调试与构建工具",
- "description": "Git、调试器、构建、包管理、依赖与自动化工作流。",
+ "description": "Git; debuggers; builds; package management; dependencies & automated workflows",
  "applied_additions": []
 }

@@ -2,11 +2,11 @@
  "id": "D.1.3",
  "resource": {
   "tier": "website",
-  "title": "UC Berkeley CS 186 公开在线讲义 Database Systems（NoSQL / Distributed Transactions / Consensus / Parallel Query 等章节）",
+  "title": "UC Berkeley CS 186 public online lecture notes Database Systems (chapters on NoSQL / Distributed Transactions / Consensus / Parallel Query, etc.)",
   "url": "https://cs186berkeley.net/notes/",
   "lang": "en",
   "free": true,
-  "covers": "课程公开 notes 目录已逐条核对：『NoSQL』一讲讲 NoSQL 动机（OLTP vs OLAP）、Partitioning（即 sharding，说明按分区并行、写只落单机）、Replication（主/副本、读写代价、单点故障动机）、CAP 定理与 eventual consistency、Key-Value Stores、Wide-column Stores（列族）、Document Stores（JSON/MongoDB，schema-on-write vs schema-on-read）；另有『Parallel Query Processing』『Distributed Transactions』（2PC、Paxos）『Consensus』三讲。合起来覆盖分片、复制、分布式事务与键值/列族/文档三类数据模型；图数据模型这一讲未覆盖（见 notes）。",
+  "covers": "Every item in the course's public notes index has been verified: 'NoSQL' covers NoSQL motivation (OLTP vs OLAP), Partitioning (i.e. sharding, explaining partition-level parallelism and single-node writes), Replication (primary/replica, read/write costs, single-point-of-failure motivation), CAP theorem and eventual consistency, Key-Value Stores, Wide-column Stores (column families), Document Stores (JSON/MongoDB, schema-on-write vs schema-on-read); plus three lectures on 'Parallel Query Processing', 'Distributed Transactions' (2PC, Paxos), and 'Consensus'. Together they cover sharding, replication, distributed transactions, and key-value/column-family/document data models; graph data models are not covered in this lecture set (see notes).",
   "verified": true
  },
  "zh_alt": null,

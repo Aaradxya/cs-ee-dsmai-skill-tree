@@ -1,19 +1,19 @@
 {
  "id": "V.2.3",
  "name": "可访问性与包容性设计",
- "description": "多种能力和设备条件、辅助技术、可感知/可操作与设计评估。",
+ "description": "Diverse abilities & device contexts; assistive technologies; perceivable/operable design & evaluation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "W3C Web Accessibility Initiative (WAI) Tutorials（官方免费教程：Accessibility Fundamentals / Design & Develop / Test & Evaluate）",
+   "title": "W3C Web Accessibility Initiative (WAI) Tutorials (official free tutorials: Accessibility Fundamentals / Design & Develop / Test & Evaluate)",
    "url": "https://www.w3.org/WAI/tutorials/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Accessibility Fundamentals（残障类型、辅助技术如何配合浏览器）、Design & Develop（图片替代文本、表格、表单、菜单、页面结构等可感知/可操作做法）、Test & Evaluate（评估方法与工具）；面向 Web，非 Web 端（桌面/移动原生、硬件辅助设备）不在其中。",
-   "access": "W3C 官方免费，无需注册；英文（另有 Bahasa Indonesia 翻译，无中文版）。",
+   "covers": "Accessibility Fundamentals (disability types, how assistive technologies interact with browsers), Design & Develop (perceivable/operable practices for image alt text, tables, forms, menus, page structure), Test & Evaluate (evaluation methods and tools); targets the Web, excluding non-web platforms (desktop/mobile native, hardware assistive devices).",
+   "access": "Free from official W3C, no registration required; in English (Bahasa Indonesia translation available, no Chinese edition).",
    "publisher": "W3C Web Accessibility Initiative (WAI)",
    "evidence": {
     "url": "https://www.w3.org/WAI/tutorials/",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文讲解“无障碍”的含义（不同身体/精神障碍、键盘/触摸/屏幕阅读器/语音助手等访问方式）、HTML 语义与最佳实践、CSS/JS 中的无障碍注意点、用浏览器无障碍检查器做检查；面向 Web。",
-   "access": "MDN 中文页免费（CC BY-SA），社区从英文翻译；含视频与外链，字幕未核对。",
+   "covers": "Chinese explanation of what 'accessibility' means (diverse physical/mental impairments and access methods such as keyboard, touch, screen readers, and voice assistants), HTML semantics and best practices, CSS/JS accessibility considerations, and auditing with browser accessibility inspectors; Web-oriented.",
+   "access": "MDN Chinese page free (CC BY-SA), community-translated from English; includes videos and external links, subtitles unchecked.",
    "publisher": "Mozilla / MDN 中文社区",
    "evidence": {
     "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Core/Accessibility",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "可感知、可操作、可理解、鲁棒四原则与逐条成功准则、符合性等级；是规范条文，不是教学课程，也不含评估操作教程；2.2 新增准则需查英文。",
-   "access": "W3C 授权中文规范，免费；为 2.1 版。",
+   "covers": "Four principles (Perceivable, Operable, Understandable, Robust), individual success criteria, and conformance levels; this is a specification text rather than a teaching course, and does not include hands-on evaluation tutorials; new criteria in 2.2 must be checked in the English version.",
+   "access": "W3C authorized Chinese specification, free; version 2.1.",
    "publisher": "W3C / 中文授权翻译",
    "evidence": {
     "url": "https://www.w3.org/Translations/WCAG21-zh/",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "测试部分按「自动化 → 手动 → 辅助技术」三个单元递进：自动化单元讲工具能覆盖与不能覆盖的 WCAG 检查点；手动单元给出「可自动化 / 无法自动化」对照表（纯色对比度可自动、渐变与图片上的文字对比度不可；替代文本「存在」可自动、「准确且分配正确」不可等），并逐项讲键盘检查（Tab 顺序是否符合逻辑、焦点指示器是否可见、是否会被困住）、以视觉为中心的审核与常规内容检查；辅助技术单元讲屏幕阅读器测试基础、低技术/高科技/硬件/软件四类 AT 与「在整个测试流程中使用多种 AT」。",
-   "access": "免费，无需注册；中文页面由 Google 用 AI 翻译（页面自述「Google 会使用 AI 技术将内容翻译成您偏好的语言。AI 翻译可能包含错误」），不是人工中译；含练习与单元间的前后衔接要求。",
+   "covers": "The testing section progresses across three units—'Automated → Manual → Assistive Technology': the automated unit covers which WCAG checkpoints tools can and cannot cover; the manual unit provides an 'Automatable / Not Automatable' comparison table (solid-color contrast can be automated, text contrast over gradients/images cannot; alt text 'presence' can be automated, 'accuracy and proper assignment' cannot, etc.), and walks through keyboard testing (logical Tab order, visible focus indicator, keyboard traps), visually centered audits, and general content checks; the assistive technology unit covers screen reader testing basics, four AT categories (low-tech/high-tech/hardware/software), and 'using multiple ATs throughout the testing workflow'.",
+   "access": "Free, no registration required; Chinese page is AI-translated by Google (page states \"Google uses AI technology to translate content into your preferred language. AI translations may contain errors\"), not human-translated; includes exercises and unit-to-unit prerequisite sequencing.",
    "publisher": "web.dev（Google Chrome 团队）",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "官方中文的辅助功能测试流程：先建立「以自动化为先」的工作流（把可访问性测试当发布门槛、定义基准、在 CI 里跑自动检查、关键问题让构建失败、为人判断留手动屏幕阅读器与键盘验证）；再逐项给测试步骤——键盘可访问性（完整且符合逻辑的 Tab 顺序、方向键、Enter/空格触发）、可见文本对比度（用对比度工具，引 WCAG 2.2 G18）、高对比度主题、显示缩放/DPI、讲述人验证主场景（Win+Ctrl+Enter 启动、Tab/方向键/Caps Lock+方向键导航、逐个控件听名称/状态/类型、Caps Lock+Enter 调用操作、表格行列标题、Caps Lock+Shift+Enter 搜索、关显示器仅用键盘+讲述人走完主流程、Control+Caps Lock+F12 开发者模式）、讲述人触摸模式、用 Inspect/UIA 验证检查 UI 自动化树、AccEvent 事件监视。",
-   "access": "微软官方文档，免费；中文为官方本地化页面（同页有「使用英语阅读」切换）；面向 Windows 原生应用，Web 端需自行对应。",
+   "covers": "Official Chinese accessibility testing workflow: first establish an \"automation-first\" workflow (treat accessibility testing as a release gate, define a baseline, run automated checks in CI, fail builds on critical issues, and reserve human judgment for manual screen-reader and keyboard verification); then step-by-step test procedures—keyboard accessibility (complete, logical Tab order, arrow keys, Enter/Space activation), visible text contrast (using contrast tools, citing WCAG 2.2 G18), high-contrast themes, display scaling/DPI, Narrator verification of primary scenarios (Win+Ctrl+Enter to launch, Tab/arrow/Caps Lock+arrow navigation, checking name/state/type of each control, Caps Lock+Enter to invoke actions, table row/column headers, Caps Lock+Shift+Enter search, turning off the monitor and completing main flows with keyboard + Narrator only, Control+Caps Lock+F12 developer mode), Narrator touch mode, Inspect/UIA verification of the UI Automation tree, and AccEvent event monitoring.",
+   "access": "Microsoft official documentation, free; Chinese is an official localized page (same page has a \"Read in English\" toggle); targets Windows native apps, Web side requires manual adaptation.",
    "publisher": "Microsoft（Microsoft Learn，Windows 应用开发文档）",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "按四大原则组织的测试方法目录：4. 内容的可感知性测试（4.1 为所有非文本内容提供替代文本测试、4.2 为多媒体信息提供同步替代文本测试、4.3 信息和结构可以与表现相分离测试、4.4 前景信息和背景区分测试）；5. 内容中的接口组件的可操作性测试（5.1 所有功能都可通过键盘接口操作测试、5.2 控制时限、5.3 避开光敏性内容、5.4 提供查找内容机制、5.5 帮助用户避免错误）；6. 内容与控制的可理解性测试；7. 兼容性测试。",
-   "access": "平台免费公开；中文；本轮实际取到的正文是 3 术语和定义（含信息无障碍/辅助技术/亮度对比度/闪烁门限等定义），4–7 章测试方法只在页面导航里看到条目，各节正文未取到，故只作 reference，不用它单独支撑覆盖。",
+   "covers": "Testing methodology catalog organized by the four principles: 4. Perceivability Testing of Content (4.1 testing text alternatives for all non-text content, 4.2 testing synchronized alternatives for multimedia, 4.3 testing separation of information/structure from presentation, 4.4 testing foreground-background distinction); 5. Operability Testing of Interface Components in Content (5.1 testing full keyboard operability, 5.2 controlling time limits, 5.3 avoiding photosensitive content, 5.4 providing navigation/search mechanisms, 5.5 helping users avoid errors); 6. Understandability Testing of Content and Controls; 7. Compatibility Testing.",
+   "access": "Publicly free on the platform; Chinese; actual text retrieved in this round is Section 3 Terms and Definitions (including definitions of information accessibility, assistive technology, luminance contrast, flicker threshold, etc.), while test methods in Chapters 4–7 were only visible as items in page navigation without retrieving section bodies, so it is used only as reference and not solely relied upon to support coverage.",
    "publisher": "中国互联网信息应用适老化及无障碍公共服务平台（wcag.org.cn），标准为 YD/T 1822-2008 信息无障碍系列标准",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "多种能力和设备条件",
+   "topic": "Diverse abilities & device contexts",
    "stage": "core",
    "zh": [
     {
@@ -127,14 +127,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Accessibility Fundamentals（残障类型与使用情境）",
+     "section": "Accessibility Fundamentals (disability types and usage contexts)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "辅助技术",
+   "topic": "assistive technologies",
    "stage": "core",
    "zh": [
     {
@@ -146,14 +146,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Accessibility Fundamentals 中 AT 与浏览器配合；Design & Develop 中的语义结构",
+     "section": "AT and browser interaction in Accessibility Fundamentals; semantic structure in Design & Develop",
      "extent": "covered"
     }
    ],
-   "note": "两边的“辅助技术”都集中在 Web（屏幕阅读器/语音），不含硬件辅助设备（开关、眼动、盲文终端）的适配。"
+   "note": "\"Assistive technologies\" on both sides focus on the Web (screen readers/speech) and do not cover adaptation for hardware assistive devices (switches, eye-tracking, Braille displays)."
   },
   {
-   "topic": "可感知/可操作与设计评估",
+   "topic": "perceivable/operable design & evaluation",
    "stage": "core",
    "zh": [
     {
@@ -185,11 +185,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Design & Develop（图片/表格/表单/菜单/结构）+ Test & Evaluate（评估方法与工具）",
+     "section": "Design & Develop (images/tables/forms/menus/structure) + Test & Evaluate (evaluation methods and tools)",
      "extent": "covered"
     }
    ],
-   "note": "中文有原则条文与入门实践，但没有 WAI 式的完整评估流程（选页、抽样、人工+工具、记录不符合项）。；「可感知/可操作」这一半有权威中文条文（每条成功准则都写了要满足什么、什么算失败），够用来做设计判断；但「设计评估」那一半（如何抽样页面、人工+工具组合、记录问题与复测）在 WCAG 正文里没有流程教学，中文也仍未找到 WAI 式的评估教程，故只能算部分覆盖。；补上了「设计评估」这一半的中文教学：先讲清自动化工具能覆盖什么、不能覆盖什么（并给出对照表），再逐项教手动检查（Tab 顺序、焦点指示器、键盘陷阱、视觉审核、内容检查），最后进入辅助技术测试。这样「可感知/可操作」不再只是 WCAG 条文，而是有「用什么工具、按什么顺序、怎么判断通过」的流程；配合已有 zh1（MDN 中文入门实践）与 zh2（WCAG 2.1 中文条文），中文侧从原则到评估形成闭环。；给出可直接执行的官方中文检查单：把可访问性测试当发布门槛、在 CI 跑自动检查、为人判断留手动验证；键盘测试查 Tab 顺序与触发；对比度用工具量并引 WCAG G18；高对比度、缩放各测一遍；讲述人部分给到具体按键与「关掉显示器只用键盘+讲述人走完主流程」这种验收式步骤；最后用 Inspect/UIA 看自动化树。对「可感知」的可操作判断（对比度、替代文本是否被朗读）与「可操作」的判断（键盘、AT 调用）都给了步骤与判据。"
+   "note": "Chinese had principle clauses and introductory practice, lacking a WAI-style full evaluation process (page selection, sampling, manual+automated tools, logging non-conformances); the \"perceivable/operable\" half has authoritative Chinese clauses (each success criterion states what must be met and what counts as failure), sufficient for design judgment, but the \"design evaluation\" half (how to sample pages, combine manual + tool checks, log issues and re-test) has no workflow instruction in WCAG body text and no WAI-style evaluation tutorial was found in Chinese, so it counts only as partial coverage; adds Chinese instruction for the \"design evaluation\" half: first clarifying what automated tools can and cannot cover (with a comparison table), then teaching manual checks item by item (Tab order, focus indicators, keyboard traps, visual review, content checks), and finally assistive-technology testing. Thus \"perceivable/operable\" is no longer just WCAG text, but a workflow of \"which tools to use, in what order, and how to judge pass/fail\"; combined with existing zh1 (MDN Chinese intro practice) and zh2 (WCAG 2.1 Chinese text), Chinese closes the loop from principles to evaluation; provides a directly executable official Chinese checklist: treating accessibility testing as a release gate, running automated checks in CI, and reserving manual verification for human judgment; keyboard testing checks Tab order and activation; contrast is measured with tools referencing WCAG G18; high contrast and zoom are each tested; the Narrator section gives exact keystrokes and acceptance-style steps like \"turn off the monitor and complete the main flow using only keyboard + Narrator\"; finally Inspect/UIA inspects the automation tree. Concrete steps and criteria are provided for both \"perceivable\" checks (contrast, whether alt text is read aloud) and \"operable\" checks (keyboard, AT invocation)."
   }
  ],
  "routes": {
@@ -224,11 +224,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Accessibility Fundamentals → Design & Develop：为图片、表格、表单、菜单写正确的语义与替代文本。"
+     "read": "Accessibility Fundamentals → Design & Develop: write proper semantics and alternative text for images, tables, forms, and menus."
     },
     {
      "source": "en1",
-     "read": "Test & Evaluate：按教程选页、组合人工检查与工具，产出不符合项清单并复测。"
+     "read": "Test & Evaluate: select pages per the tutorial, combine manual inspection with tools, produce a non-conformance list, and re-test."
     }
    ],
    "gaps": []

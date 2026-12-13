@@ -2,11 +2,11 @@
  "id": "V.3.2",
  "resource": {
   "tier": "website",
-  "title": "Stony Brook CSE 332 / ISE 332 Intro to Scientific Visualization（Klaus Mueller，课程主页含逐讲讲义 PDF、lab 与日程）",
+  "title": "Stony Brook CSE 332 / ISE 332 Intro to Scientific Visualization (Klaus Mueller, course homepage with per-lecture PDF notes, labs, and schedule)",
   "url": "https://www3.cs.stonybrook.edu/~mueller/teaching/cse332/",
   "lang": "en",
   "free": true,
-  "covers": "本科课程主页，官方 summary 写明这是 visualization 与 visual analytics 的基础与应用入门，起点是 visual perception、cognition、human-computer interaction、sense-making、data science、AI、computer graphics、information visualization，然后讲如何把这些拼成可交互的 visual analytics pipeline。逐讲讲义 PDF 公开（已核对 syllabus 的 handout 链接，如 cse 332 perception 2026.pdf、scientific & medical visualization、volume rendering 等讲次），另有 lab 与期末项目视频链接。对应节点里的场/体数据、时空与图（hierarchical/maps）可视化、多视图与人在回路分析、VA 系统设计与评估（nested model）。",
+  "covers": "Undergraduate course homepage; the official summary states it is an introduction to the foundations and applications of visualization and visual analytics, starting from visual perception, cognition, human-computer interaction, sense-making, data science, AI, computer graphics, and information visualization, and then showing how to assemble them into interactive visual analytics pipelines. Lecture-by-lecture PDFs are public (verified syllabus handout links such as cse 332 perception 2026.pdf, scientific & medical visualization, volume rendering, etc.), plus labs and final project video links. Maps to the node's field/volume data, spatiotemporal and graph (hierarchical/maps) visualization, multi-view and human-in-the-loop analysis, and VA system design and evaluation (nested model).",
   "verified": true
  },
  "zh_alt": null,

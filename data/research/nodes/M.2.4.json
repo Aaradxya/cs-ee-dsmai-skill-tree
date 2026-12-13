@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "变分法（Lecture 5：一阶变分、Euler–Lagrange 方程）及其在最优控制中的应用（Lecture 6）、动态规划与 HJB 方程、Pontryagin 最小值原理、LQR/LQG、数值最优控制；附全套讲义与习题。以工程控制为语境，不是纯粹泛函分析。",
+  "covers": "Calculus of variations (Lecture 5: first variation, Euler–Lagrange equation) and its application to optimal control (Lecture 6), dynamic programming and HJB equation, Pontryagin's minimum principle, LQR/LQG, and numerical optimal control; accompanied by full lecture notes and problem sets. Framed in engineering control rather than pure functional analysis.",
   "verified": true
  },
  "zh_alt": null,

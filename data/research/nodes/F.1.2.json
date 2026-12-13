@@ -2,12 +2,12 @@
  "id": "F.1.2",
  "resource": {
   "tier": "website",
-  "title": "Algorithms by Jeff Erickson（UIUC 教授自编教材，全书 PDF 免费在线；含 Amortized Analysis、String Matching 等附加讲义）",
+  "title": "Algorithms by Jeff Erickson (UIUC professor's self-authored textbook, full-book PDF free online; includes supplementary lecture notes on Amortized Analysis, String Matching, etc.)",
   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
   "lang": "en",
   "free": true,
-  "access": "作者自出版，全彩电子版与各章 PDF 在站点永久免费下载（CC BY 4.0，可打印分发）；黑白纸质版在 Amazon 售价 $27.50，非必需。该页同时是 UIUC CS 374 / CS 473 两门课的主要教材页，另有作业与考试存档页。",
-  "covers": "覆盖简介的绝大部分：Introduction + Recursion（递归与递归式求解，另见附录 II Solving Recurrences）、Backtracking、Dynamic Programming（含 Advanced DP 附加讲义）、Greedy Algorithms、Basic Graph Algorithms 与 Depth-First Search（BFS/DFS、拓扑、连通分量）、Minimum Spanning Trees、Shortest Paths（Dijkstra/Bellman-Ford/DAG）、All-Pairs Shortest Paths、Maximum Flows & Minimum Cuts 与 Applications of Flows and Cuts（含二分图匹配）、NP-Hardness；另外站在『Director's Cut』讲义里补了 Amortized Analysis（14 页）、String Matching（14 页，已核到 Rabin–Karp 指纹法部分）、Hashing、Disjoint Sets（并查集与摊还）。未覆盖：字符串索引结构（后缀数组/后缀自动机/Trie 的索引与压缩索引）没有专门章节；摊还分析不在书内而在附加讲义里；书自述『不是数据结构与算法的第一门课』，假定读过 CS 173（离散数学）与 CS 225（数据结构），也不讲栈/队列/堆/平衡树/哈希表等基础数据结构本身。"
+  "access": "Self-published by the author; full-color digital edition and chapter PDFs permanently free to download on the site (CC BY 4.0, printable and redistributable); black-and-white paperback on Amazon at $27.50, optional. Also serves as the primary textbook page for UIUC CS 374 / CS 473, with an archive page for homeworks and exams.",
+  "covers": "Covers the vast majority of the overview: Introduction + Recursion (recursion and solving recurrences; see also Appendix II Solving Recurrences), Backtracking, Dynamic Programming (including additional notes on Advanced DP), Greedy Algorithms, Basic Graph Algorithms and Depth-First Search (BFS/DFS, topological sort, connected components), Minimum Spanning Trees, Shortest Paths (Dijkstra/Bellman-Ford/DAG), All-Pairs Shortest Paths, Maximum Flows & Minimum Cuts and Applications of Flows and Cuts (including bipartite matching), and NP-Hardness; in addition, the site's \"Director's Cut\" notes supplement Amortized Analysis (14 pages), String Matching (14 pages, verified through the Rabin–Karp fingerprinting section), Hashing, and Disjoint Sets (union-find with amortization). Not covered: dedicated chapters on string indexing structures (suffix arrays/suffix automata/tries and compressed indices); amortized analysis lives in supplementary notes rather than the main book; the book states it is \"not a first course in data structures and algorithms\", assumes CS 173 (discrete math) and CS 225 (data structures), and does not teach basic data structures themselves such as stacks/queues/heaps/balanced trees/hash tables."
  },
  "zh_alt": {
   "tier": "website",
@@ -15,8 +15,8 @@
   "url": "https://www.hello-algo.com/",
   "lang": "zh",
   "free": true,
-  "access": "免费在线阅读（另有 PDF 版与 GitHub 仓库 github.com/krahets/hello-algo，代码可一键运行，附 14 种语言实现与社区问答）。注：2026-11-01 用 plain fetch 打开该站点时被 Vercel 安全校验拦成 429，改用 Tavily 提取才拿到正文，链接本身有效。",
-  "covers": "覆盖简介里的算法范式与图遍历部分：复杂度分析（含时间/空间复杂度与递推式）、数组与链表/栈与队列/哈希表/树/堆（基础数据结构，英文那本书不讲的这部分这里补齐）、图的表示与遍历（BFS/DFS）、搜索（二分等）、排序、分治、回溯、动态规划、贪心。未覆盖：最短路的算法（Dijkstra/Bellman-Ford/Floyd）、网络流与二分图匹配、字符串匹配（KMP/Z 等）与字符串索引（Trie 之外的后缀数组/自动机），也没有摊还分析。"
+  "access": "Free online reading (plus PDF edition and GitHub repo github.com/krahets/hello-algo, one-click runnable code with implementations in 14 languages and community Q&A). Note: on 2026-11-01 plain fetch hit a Vercel security check returning 429, so text was retrieved via Tavily extract; link itself is valid.",
+  "covers": "Covers the algorithmic paradigms and graph traversal parts of the overview: complexity analysis (including time/space complexity and recurrences), arrays & linked lists / stacks & queues / hash tables / trees / heaps (foundational data structures missing from the English book are filled in here), graph representation and traversal (BFS/DFS), searching (binary search, etc.), sorting, divide-and-conquer, backtracking, dynamic programming, and greedy algorithms. Not covered: shortest path algorithms (Dijkstra/Bellman-Ford/Floyd), network flows and bipartite matching, string matching (KMP/Z, etc.) and string indexing (suffix arrays/automata beyond Trie), or amortized analysis."
  },
  "courses": [
   {

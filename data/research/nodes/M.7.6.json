@@ -1,13 +1,13 @@
 {
  "id": "M.7.6",
  "resource": {
-  "title": "ECON 159 Game Theory（Ben Polak, Open Yale Courses）— 24 讲视频 + transcript + 习题",
+  "title": "ECON 159 Game Theory (Ben Polak, Open Yale Courses) — 24 lecture videos + transcripts + problem sets",
   "url": "https://oyc.yale.edu/economics/econ-159",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "dominance、backward induction（L14–17）、Nash equilibrium 与演化稳定（L11–12）、imperfect information 与子博弈完美（L18）、repeated games（L21–22）、asymmetric information/signaling（L23）、auctions 与 winner's curse（L24）；对应收窄后的均衡/逆向归纳/重复/不完全信息/博弈效用。机制设计只到拍卖与赢家诅咒，VCG 与显示原理不在课内。",
-  "access": "Open Yale Courses 免费提供 24 讲视频；每讲页面附完整 transcript 文本与音频（mp3）；课程页公开大纲、参考书与评分；视频字幕未核对（正文可用 transcript）。"
+  "covers": "dominance, backward induction (L14–17), Nash equilibrium and evolutionary stability (L11–12), imperfect information and subgame perfection (L18), repeated games (L21–22), asymmetric information/signaling (L23), auctions and winner's curse (L24); aligns with the narrowed scope of equilibrium/backward induction/repeated/incomplete-information games and game-theoretic utility. Mechanism design only reaches auctions and the winner's curse; VCG and the revelation principle are outside the course.",
+  "access": "24 lecture videos free on Open Yale Courses; each lecture page includes a full text transcript and audio (mp3); course page publishes syllabus, readings, and grading; video subtitles unchecked (transcripts available for text)."
  },
  "zh_alt": {
   "title": "哈尔滨工业大学《博弈论——策略互动的艺术》（中国大学MOOC）",
@@ -15,8 +15,8 @@
   "tier": "course",
   "lang": "zh",
   "free": null,
-  "access": "中国大学MOOC 课程页公开课程概述、预备知识与参考书；视频需注册登录，认证证书收费；页面未公开逐章大纲文本，字幕未核对。",
-  "covers": "按课程概述列出的单元：引言、策略式表述博弈、扩展式表述博弈、重复博弈、非对称信息博弈、机制设计、改变博弈；覆盖收窄后的均衡/逆向归纳/重复/不完全信息/机制设计入门。一般决策理论与序贯决策不在课内。"
+  "access": "Chinese University MOOC course page publicly shows course overview, prerequisites, and reference books; videos require registration and login, verified certificate is paid; chapter-by-chapter syllabus text is not public on the page, subtitles unchecked.",
+  "covers": "Units listed in the course overview: Introduction, Strategic-Form Games, Extensive-Form Games, Repeated Games, Games with Asymmetric Information, Mechanism Design, and Changing the Game; covers the narrowed scope of equilibria, backward induction, repeated/incomplete-information games, and intro to mechanism design. General decision theory and sequential decision-making are outside the course."
  },
  "courses": [
   {

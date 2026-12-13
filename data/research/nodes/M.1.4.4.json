@@ -6,7 +6,7 @@
   "url": "https://tutorial.math.lamar.edu/Classes/CalcIII/MultipleIntegralsIntro.aspx",
   "lang": "en",
   "free": true,
-  "covers": "二重积分（矩形/一般区域/极坐标）、三重积分（柱坐标/球坐标）、换元与雅可比、曲面面积；覆盖区域分割与重积分换元。",
+  "covers": "Double integrals (rectangles / general regions / polar coordinates), triple integrals (cylindrical / spherical coordinates), change of variables and Jacobians, and surface area; covers region partitioning and change of variables in multiple integrals.",
   "verified": true
  },
  "zh_alt": null,

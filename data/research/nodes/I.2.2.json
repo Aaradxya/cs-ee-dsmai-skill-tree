@@ -1,13 +1,13 @@
 {
  "id": "I.2.2",
  "resource": {
-  "title": "Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields（Suzan Last，BCcampus 开放教材，CC BY 4.0）",
+  "title": "Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields (Suzan Last, BCcampus open textbook, CC BY 4.0)",
   "url": "https://pressbooks.bccampus.ca/technicalwriting/",
   "tier": "book",
   "lang": "en",
   "free": true,
-  "covers": "第1章 技术沟通的问题解决取向、惯例与修辞情境、写作过程；第2章 职业文体（读者中心写作、7C、精确用词、说服与伦理）；第3章 文档设计（可读性、标题、列表、图表、样式指南与模板）；第4章 团队与沟通（团队项目工具、团队章程/议程/纪要/Gantt/工作日志、Tuckman/DISC/GRIP/Thomas-Kilmann、协作写作、冲突管理）；第5章 做研究（研究术语、来源查找与评估、逻辑谬误、范围界定、人类研究伦理、问卷与访谈）；第6章 IEEE 引用与参考文献；第7章 常见文档类型（邮件/备忘录/信件、提案、进度报告、技术描述、长篇建议与可行性报告、实验报告、操作说明）；第8章 口头与视觉展示；附录 H 同行评审要点。正好对应收窄后的“技术文档/审查/读者与团队沟通 + 文献检索批判阅读作为写作中的信息处理”。",
-  "access": "免费：CC BY 4.0，网页全文 + EPUB / 数字 PDF / 打印 PDF / MOBI 下载；无需注册。"
+  "covers": "Ch. 1 problem-solving approach to technical communication, conventions and rhetorical situation, writing process; Ch. 2 professional style (reader-centered writing, 7 Cs, precision in wording, persuasion and ethics); Ch. 3 document design (readability, headings, lists, figures/tables, style guides and templates); Ch. 4 teams and communication (team project tools, team charters/agendas/minutes/Gantt charts/work logs, Tuckman/DISC/GRIP/Thomas-Kilmann, collaborative writing, conflict management); Ch. 5 conducting research (research terminology, finding and evaluating sources, logical fallacies, scoping, human research ethics, questionnaires and interviews); Ch. 6 IEEE citations and references; Ch. 7 common document types (emails/memos/letters, proposals, progress reports, technical descriptions, long-form proposals and feasibility reports, lab reports, instructions); Ch. 8 oral and visual presentations; Appendix H peer review guidelines. Directly aligns with the narrowed scope of 'technical documentation/review/audience and team communication + literature search and critical reading as information processing in writing'.",
+  "access": "Free: CC BY 4.0, full web text + EPUB / digital PDF / print PDF / MOBI downloads; no registration required."
  },
  "zh_alt": {
   "title": "科技文献检索与论文写作（南京理工大学，中国大学MOOC）",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "中国大学MOOC 免费注册学习；完整视频与作业按当前开放学期提供，证书/认证可能收费。",
-  "covers": "中文慕课：文献检索（数据库与检索式）、文献管理与阅读、选题与开题、论文结构与写作、投稿与规范、实验报告——对应“写作中的信息处理（检索/批判阅读/引用）”这一块。技术文档体裁（提案、进度报告、操作说明）、审查（peer review）与团队沟通不在本课范围，用英文主资源补。"
+  "access": "Free to study on Chinese University MOOC upon registration; full videos and assignments offered by current open term, certificate/certification may charge a fee.",
+  "covers": "Chinese MOOC: literature search (databases and search queries), reference management and reading, topic selection and proposal, paper structure and writing, submission and norms, and lab reports—covering the 'information processing in writing (retrieval / critical reading / citation)' component. Technical document genres (proposals, progress reports, manuals), peer review, and team communication are outside this course and supplemented by the primary English resource."
  },
  "courses": [
   {

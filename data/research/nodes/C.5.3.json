@@ -2,11 +2,11 @@
  "id": "C.5.3",
  "resource": {
   "tier": "website",
-  "title": "High Performance Scientific Computing（Randall J. LeVeque, University of Washington，免费在线讲义）",
+  "title": "High Performance Scientific Computing (Randall J. LeVeque, University of Washington, free online lecture notes)",
   "url": "https://faculty.washington.edu/rjl/uwhpsc-coursera/",
   "lang": "en",
   "free": true,
-  "covers": "UW AMath 483/583 的公开讲义（Sphinx 站点，含目录、代码与作业）。技术主题为 Python/numpy 科学计算、Fortran 90/95、编译与优化、性能与 profiling、OpenMP 与 MPI 并行（含 Jacobi 迭代的 OpenMP/MPI 版本与计时）、版本控制与可复现的软件环境，应用章节给数值工作负载与并行求解的具体实现；通信优化、可扩展性与能耗只在并行章节中部分涉及。",
+  "covers": "Public lecture notes for UW AMath 483/583 (Sphinx site with TOC, code, and assignments). Technical topics include scientific computing in Python/numpy, Fortran 90/95, compilation and optimization, performance and profiling, OpenMP and MPI parallelism (including OpenMP/MPI implementations and timing of Jacobi iteration), version control, and reproducible software environments; application chapters give concrete implementations of numerical workloads and parallel solvers; communication optimization, scalability, and energy consumption are only partially covered in the parallelism chapters.",
   "verified": true
  },
  "zh_alt": null,

@@ -2,11 +2,11 @@
  "id": "M.7.5",
  "resource": {
   "tier": "website",
-  "title": "15.053 Optimization Methods in Management Science (MIT OpenCourseWare) — 讲义 + 习题 + 案例",
+  "title": "15.053 Optimization Methods in Management Science (MIT OpenCourseWare) — lecture notes + problem sets + case studies",
   "url": "https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程页含 Lecture Notes、Recitation Problems、Assignments、Projects、Tutorials。Syllabus 明确分模块：Linear Programming Theory and Applications (7 lectures)、Integer Programming Theory (5 lectures)、Network Flows and Heuristics (3 lectures)、Decision Trees、Behavioral Economics。对应节点的整数规划（建模与 IP 理论含 branch-and-bound）、组合结构（网络流）、启发式方法；LP/对偶打基础。缺口：近似比/近似算法复杂性、以及精确的组合优化理论（多面体、割平面）没有系统讲；软件走 Excel Solver，编程实践弱。层次为本科（Level: Undergraduate），入口友好。",
+  "covers": "OCW course page includes Lecture Notes, Recitation Problems, Assignments, Projects, and Tutorials. The Syllabus explicitly divides into modules: Linear Programming Theory and Applications (7 lectures), Integer Programming Theory (5 lectures), Network Flows and Heuristics (3 lectures), Decision Trees, and Behavioral Economics. Maps to integer programming (modeling and IP theory including branch-and-bound), combinatorial structure (network flows), and heuristics, with LP/duality as the foundation. Gaps: approximation ratios/approximation algorithm complexity and exact combinatorial optimization theory (polyhedra, cutting planes) are not systematically covered; software relies on Excel Solver, so programming practice is weak. Level is Undergraduate, making it an approachable entry point.",
   "verified": true
  },
  "zh_alt": null,
@@ -57,8 +57,8 @@
      "quote": "15.053 is structured as two longer modules followed by three short modules. Linear Programming Theory and Applications (7 Lectures) ／ Integer Programming Theory (5 Lectures) ／ Network Flows and Heuristics (3 Lectures) … The second midterm is not “comprehensive,” but integer programming concepts do build on linear programming. "
     }
    ],
-   "reason": "本节点资源 MIT 15.053 的官方 syllabus 写明课程结构：先 7 讲 Linear Programming Theory and Applications，再 5 讲 Integer Programming Theory、3 讲 Network Flows and Heuristics、2 讲 Decision Trees，并明说「integer programming concepts do build on linear programming」；同一 syllabus 的课次表里 L10 才是 Introduction to integer programming。UCSD MATH 171A 也是先讲线性规划（单纯形、对偶），再把整数规划/网络流列为后续选题。",
-   "limits": "同课顺序证据来自模块讲数（LP 7 讲 → IP 5 讲）加一句明写的 build on，另可用 MATH 171A 的目录描述顺序互证。15.053 官方写「This subject has no formal prerequisites」，所以这条边不可能是 course 型。OCW 15.053 的 calendar 页取回 301 死循环，故未用分周日历，而用 syllabus 的模块讲数。"
+   "reason": "This node's resource MIT 15.053 official syllabus specifies the course structure: first 7 lectures on Linear Programming Theory and Applications, followed by 5 lectures on Integer Programming Theory, 3 lectures on Network Flows and Heuristics, and 2 lectures on Decision Trees, explicitly stating \"integer programming concepts do build on linear programming\"; in the lecture table of the same syllabus, L10 is Introduction to integer programming. UCSD MATH 171A likewise teaches linear programming (simplex, duality) first before listing integer programming/network flows as subsequent topics.",
+   "limits": "Within-course ordering evidence comes from module lecture counts (7 lectures on LP → 5 lectures on IP) plus an explicit \"build on\" statement, further corroborated by MATH 171A's catalog description order. 15.053 officially states \"This subject has no formal prerequisites,\" so this edge cannot be of type course. OCW 15.053's calendar page hits a 301 redirect loop, so module lecture counts from the syllabus are used rather than the weekly calendar."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

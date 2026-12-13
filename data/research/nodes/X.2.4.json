@@ -2,11 +2,11 @@
  "id": "X.2.4",
  "resource": {
   "tier": "website",
-  "title": "Health Informatics Specialization（Johns Hopkins University，Coursera 五门课系列）",
+  "title": "Health Informatics Specialization (Johns Hopkins University, Coursera five-course series)",
   "url": "https://www.coursera.org/specializations/health-informatics",
   "lang": "en",
   "free": true,
-  "covers": "五门课串起节点主干：Course 1《The Social and Technical Context of Health Informatics》讲医疗信息系统所处的临床与社会技术语境、临床信息学与临床数据管理基本概念；Course 2《Leading Change in Health Informatics》讲系统上线、工作流再造与变更管理；Course 3《The Outcomes and Interventions of Health Informatics》讲干预与结果评价；Course 4《The Data Science of Health Informatics》讲从临床数据库检索数据并分析；Course 5 是整合式 capstone（用数据检索与分析回答一个健康信息学问题、为决策支持设计方案）。页面明确列出技能项含 Databases、Decision Support Systems、Clinical Data Management。面向'健康专业人员/管理者/IT 人员'设计，难度标为 Beginner。",
+  "covers": "Five-course specialization forming the core of the node: Course 1 'The Social and Technical Context of Health Informatics' covers clinical and sociotechnical context of health information systems, clinical informatics, and core clinical data management; Course 2 'Leading Change in Health Informatics' covers system go-live, workflow redesign, and change management; Course 3 'The Outcomes and Interventions of Health Informatics' covers evaluating interventions and outcomes; Course 4 'The Data Science of Health Informatics' covers querying and analyzing clinical databases; Course 5 is an integrative capstone (answering a health informatics question via data retrieval/analysis and designing a decision-support solution). Page explicitly lists Databases, Decision Support Systems, and Clinical Data Management among skills. Designed for health professionals/managers/IT staff, rated Beginner.",
   "verified": true
  },
  "zh_alt": null,
@@ -54,7 +54,7 @@
    "school": "Johns Hopkins University",
    "course": "Health Informatics Specialization (Coursera, 5 courses)",
    "url": "https://www.coursera.org/specializations/health-informatics",
-   "prereq_text": "Beginner level / Recommended experience（页面给出的难度标签原文；正文未写具体先修课程，只在'What you'll learn'里要求能'Answer a health informatics problem through data retrieval and analysis'）",
+   "prereq_text": "Beginner level / Recommended experience (Page difficulty label; body lists no specific prerequisite courses, requiring only the ability to 'Answer a health informatics problem through data retrieval and analysis' under 'What you'll learn'.)",
    "prereq_kind": "unspecified",
    "mapped_ids": []
   }

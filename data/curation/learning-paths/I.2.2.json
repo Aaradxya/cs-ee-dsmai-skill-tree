@@ -1,19 +1,19 @@
 {
  "id": "I.2.2",
  "name": "技术沟通与写作",
- "description": "技术表达、文档审查、读者分析、写作中的信息检索与批判阅读、团队沟通。",
+ "description": "Technical writing; document review; audience analysis; information retrieval & critical reading for writing; team communication",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields（Suzan Last，BCcampus 开放教材，CC BY）",
+   "title": "Technical Writing Essentials: Introduction to Professional Communications in the Technical Fields (Suzan Last, BCcampus open textbook, CC BY)",
    "url": "https://pressbooks.bccampus.ca/technicalwriting/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "书中说明覆盖 audience and task analysis in workplace contexts、clear and concise communications style、effective document design、teamwork and collaboration、fundamental research skills；章目录含职业文体、文档设计、团队与沟通、做研究、引用、常见文档类型与口头/视觉展示。",
-   "access": "CC BY 开放教材，网页全文 + EPUB/PDF/MOBI 下载，无需注册；英文。",
+   "covers": "Book description notes coverage of audience and task analysis in workplace contexts, clear and concise communications style, effective document design, teamwork and collaboration, and fundamental research skills; chapters cover professional genres, document design, teams and communication, conducting research, citations, common document types, and oral/visual presentations.",
+   "access": "CC BY open textbook, full web text + EPUB/PDF/MOBI downloads, no registration required; in English.",
    "publisher": "Suzan Last / BCcampus",
    "evidence": {
     "url": "https://pressbooks.bccampus.ca/technicalwriting/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "技术写作的基本概念与语言特点、文档信息设计的基本原则、常见技术文档类型（备忘录/电子邮件、简历与求职信、用户手册与说明书、企划书、专业报告）、技术写作必备的研究方法；以“文本读者为中心”。",
-   "access": "中国大学MOOC 免费注册学习（页面标注“智慧慕课/认证学习”，认证证书可能收费）；视频按学期开放；授课语言与字幕未核实（课程对象是英文技术文档）。",
+   "covers": "Basic concepts and linguistic characteristics of technical writing, fundamental principles of document information design, common technical document types (memos/emails, resumes and cover letters, user manuals and instructions, proposals, professional reports), and essential research methods for technical writing; adopts a \"text-reader-centered\" approach.",
+   "access": "Free to study on Chinese University MOOC upon registration (page labeled \"Smart MOOC/Certified Learning\", verified certificate may charge a fee); videos open by term; instruction language and subtitles unverified (course subject is English technical documentation).",
    "publisher": "东南大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/SDU-1206693808",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "从选题到终稿的写作要求、写作技巧与规范，以及“如何阅读、评判、分析与利用资料”——对应“写作中的信息检索与批判阅读”；技术文档体裁、同行评审与团队沟通不在本课。",
-   "access": "中国大学MOOC 免费注册学习；视频按学期开放；字幕未核对。",
+   "covers": "Writing requirements, craft, and standards from topic selection to final draft, plus 'how to read, critique, analyze, and use sources'—corresponding to 'information retrieval and critical reading in writing'; technical document genres, peer review, and team communication are outside this course.",
+   "access": "Free to study on Chinese University MOOC upon registration; videos open by term; subtitles unchecked.",
    "publisher": "南京理工大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJUST-1468779200",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述按“个人—人际—组织”三层组织：自我沟通、倾听、演讲与表达；面谈、人际沟通、跨文化沟通；组织层面的笔头沟通、会议沟通、上下行沟通、危机沟通与团队冲突管理。概述并点名可操作工具：“团队冲突的五类处理方式”“沟通受众的三维分析模型”“面谈问题的漏斗型/倒斗型顺序”“演讲稿开头的六种设计方法”。",
-   "access": "中国大学MOOC 免费注册学习，认证证书另计；中文授课；课程大纲栏为空，视频与分讲需登录，字幕未核对。",
+   "covers": "Course overview is organized into three levels—\"individual - interpersonal - organizational\": self-communication, listening, public speaking and expression; interviewing, interpersonal communication, cross-cultural communication; organizational-level written communication, meeting communication, upward/downward communication, crisis communication, and team conflict management. The overview explicitly names actionable tools: \"five approaches to handling team conflict\", \"three-dimensional analysis model of communication audiences\", \"funnel/inverted-funnel sequencing of interview questions\", and \"six design methods for speech openings\".",
+   "access": "Free to study on Chinese University MOOC upon registration, verified certificate priced separately; taught in Chinese; syllabus tab is empty, videos and lectures require login, subtitles unchecked.",
    "publisher": "东北大学 / 中国大学MOOC（高等教育出版社·网易）",
    "reupload": false,
    "official_search": "",
@@ -83,8 +83,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "先按读者、完整性、示例、术语和结构检查文档，实际运行示例核对技术事实；依审查记录改写，英语特有拼写规则不套用中文。",
-   "access": "中文教学正文免费公开。",
+   "covers": "Check documentation first for audience, completeness, examples, terminology, and structure, running examples directly to verify technical accuracy; revise according to review logs, without applying English-specific spelling rules to Chinese.",
+   "access": "Chinese instructional text publicly free.",
    "publisher": "Mozilla MDN 中文文档团队",
    "evidence": {
     "url": "https://developer.mozilla.org/zh-CN/docs/MDN/Writing_guidelines/Writing_style_guide",
@@ -101,8 +101,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把文档修改放入拉取请求，按MDN标准逐项写出可定位反馈；区分批准与请求修改，再核对修改是否落实。",
-   "access": "中文教学正文免费公开。",
+   "covers": "Places documentation edits into pull requests and writes pinpointable feedback against MDN standards; distinguishes between approving and requesting changes, and verifies whether requested edits are implemented.",
+   "access": "Chinese instructional text publicly free.",
    "publisher": "GitHub 官方中文文档",
    "evidence": {
     "url": "https://docs.github.com/zh/pull-requests/reference/pull-request-reviews",
@@ -114,7 +114,7 @@
  ],
  "topics": [
   {
-   "topic": "技术表达",
+   "topic": "Technical writing",
    "stage": "core",
    "zh": [
     {
@@ -126,14 +126,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "clear and concise communications style；职业文体章",
+     "section": "clear and concise communications style; professional writing chapter",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "文档审查",
+   "topic": "document review",
    "stage": "core",
    "zh": [
     {
@@ -155,14 +155,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "附录 H 同行评审要点 + 文档设计检查",
+     "section": "Appendix H peer-review points + document design checklist",
      "extent": "covered"
     }
    ],
-   "note": "中文课讲怎么写，不系统讲怎么审（评审标准、检查清单、给作者的可执行反馈）。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。"
+   "note": "The Chinese course teaches how to write, without systematically teaching how to review (review criteria, checklists, actionable feedback to authors); same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters (repeated note)."
   },
   {
-   "topic": "读者分析",
+   "topic": "audience analysis",
    "stage": "core",
    "zh": [
     {
@@ -181,7 +181,7 @@
    "note": ""
   },
   {
-   "topic": "写作中的信息检索与批判阅读",
+   "topic": "information retrieval & critical reading for writing",
    "stage": "core",
    "zh": [
     {
@@ -193,14 +193,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "fundamental research skills（来源查找与评估、引用）",
+     "section": "fundamental research skills (finding and evaluating sources, citation)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "团队沟通",
+   "topic": "team communication",
    "stage": "core",
    "zh": [
     {
@@ -217,11 +217,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "teamwork and collaboration 章（团队章程/议程/纪要/冲突管理）",
+     "section": "teamwork and collaboration chapter (team charter / agendas / minutes / conflict management)",
      "extent": "covered"
     }
    ],
-   "note": "中文两门课都不讲团队协作、会议与冲突管理。；旧结论说中文材料没有团队协作、会议与冲突管理单元。r7-zh1 的组织层部分正好是这三件事：会议沟通、上下行沟通（汇报/布置任务）、危机沟通与团队冲突管理，并给出“团队冲突的五类处理方式”与“沟通受众的三维分析模型”这些可操作工具；课程定位也写明用于“团队协作、项目管理”。这已覆盖“团队沟通”的团队协作、会议与冲突三个要点。"
+   "note": "Neither Chinese course teaches teamwork, meetings, or conflict management.; The old conclusion stated that Chinese materials lacked units on teamwork, meetings, and conflict management. The organizational layer of r7-zh1 covers precisely these three things: meeting communication, upward/downward communication (reporting/tasking), crisis communication, and team conflict management, providing actionable tools such as \"five modes of handling team conflict\" and \"three-dimensional audience analysis model for communication\"; the course positioning also states it is for \"team collaboration and project management.\" This already covers the three essentials of \"team communication\": teamwork, meetings, and conflict."
   }
  ],
  "routes": {
@@ -256,15 +256,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "第1–2 章建立读者/任务分析与简洁文体，第3 章学文档设计，第4 章学团队协作与冲突管理。"
+     "read": "Ch. 1–2 to establish audience/task analysis and concise style, Ch. 3 for document design, and Ch. 4 for team collaboration and conflict management."
     },
     {
      "source": "en1",
-     "read": "第5 章做来源评估与引用，第7 章按文档类型各写一篇，最后用附录 H 做一次同行评审。"
+     "read": "Ch. 5 for source evaluation and citation, Ch. 7 to write one piece per document type, and finally Appendix H to conduct a peer review."
     },
     {
      "source": "en1",
-     "read": "文档审查（同行评审标准、检查清单与可执行反馈）继续用 Technical Writing Essentials 的评审/编辑章节。"
+     "read": "For document review (peer review standards, checklists, and actionable feedback), continue using the reviewing/editing chapters of Technical Writing Essentials."
     }
    ],
    "gaps": []

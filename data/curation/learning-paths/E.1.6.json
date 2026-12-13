@@ -2,7 +2,7 @@
  "id": "E.1.6",
  "checkedAt": "2026-11-22",
  "name": "电磁兼容与信号完整性",
- "description": "电磁干扰的来源与耦合途径、传导与辐射发射、屏蔽与滤波、接地与电源分配网络、传输线反射与端接、串扰、高速信号的时序与眼图、EMC标准与测试。",
+ "description": "EMI sources & coupling paths; conducted & radiated emissions; shielding & filtering; grounding & power distribution networks; transmission-line reflections & termination; crosstalk; high-speed timing & eye diagrams; EMC standards & testing",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程页“教学日历”逐讲列出：第八讲 5.1 传输线的定义、5.2 传输线的分布参数、5.3 传输线方程、5.4 传输线方程的解、5.5 传输线的特性阻抗与传播系数、5.6 传输线的输入阻抗、5.7 传输线的反射系数和驻波比、5.8 传输线的行波状态与驻波状态、5.9 传输线的混合波状态，实验三 同轴电缆的时域反射特性测量；第九讲 6.1 电磁兼容的基本概念、6.2 电磁兼容的三要素、6.3 电磁干扰的危害及电磁兼容常用单位—分贝，研讨一 电磁兼容专用测量场地和测量系统介绍；第十讲 7.1 耦合途径、7.2 差模骚扰和共模骚扰、7.3 公共阻抗耦合、7.4 近场耦合、7.5 辐射耦合，研讨二 动车组车载设备通信超时问题分析；第十一讲 8.1 接地的定义、8.2 接地方式、8.3 地线带来的干扰问题、8.4 导线的阻抗、8.5 屏蔽的概念、8.6 屏蔽的原理、8.7 电磁屏蔽的原理、8.8 吸收损耗与反射损耗、8.9 低频电磁场的屏蔽、8.10 滤波技术，实验四 电源滤波器插入损耗仿真，研讨三 动车组车载传感器电磁干扰问题分析。不覆盖：传导发射与辐射发射的发射模型与限值（只讲耦合途径与骚扰模式）、电源分配网络与去耦电容（只到接地与导线阻抗）、端接方式（只讲反射系数/驻波与匹配概念）、近端/远端串扰的定量建模、眼图与抖动（全课没有）、EMC 标准条文（只有研讨一介绍测量场地与系统）。",
-   "access": "中国大学MOOC 免费学习课程页与“教学日历”（无需登录即可看页面内容），上课需注册登录；认证证书付费。页面标注“国家精品在线开放课程认定”“一流课程”。12 周，每讲由若干 1.1-1.10 式知识点视频组成。中文授课；字幕未核对（平台不显示字幕信息，登录后才可能显示）。",
+   "covers": "The \"Teaching Calendar\" on the course page lists lecture by lecture: Lecture 8: 5.1 Definition of Transmission Lines, 5.2 Distributed Parameters of Transmission Lines, 5.3 Transmission Line Equations, 5.4 Solutions of Transmission Line Equations, 5.5 Characteristic Impedance and Propagation Constant, 5.6 Input Impedance, 5.7 Reflection Coefficient and Standing Wave Ratio, 5.8 Traveling-Wave and Standing-Wave States, 5.9 Mixed-Wave State, Lab 3 Time-Domain Reflectometry Measurement of Coaxial Cables; Lecture 9: 6.1 Basic Concepts of EMC, 6.2 Three Elements of EMC, 6.3 Hazards of EMI and Common EMC Units—Decibels, Seminar 1 Introduction to Dedicated EMC Measurement Sites and Systems; Lecture 10: 7.1 Coupling Paths, 7.2 Differential-Mode and Common-Mode Disturbances, 7.3 Common-Impedance Coupling, 7.4 Near-Field Coupling, 7.5 Radiated Coupling, Seminar 2 Analysis of Communication Timeout Issues in EMU Onboard Equipment; Lecture 11: 8.1 Definition of Grounding, 8.2 Grounding Methods, 8.3 Interference Caused by Ground Wires, 8.4 Conductor Impedance, 8.5 Concept of Shielding, 8.6 Principles of Shielding, 8.7 Principles of Electromagnetic Shielding, 8.8 Absorption Loss and Reflection Loss, 8.9 Shielding of Low-Frequency Electromagnetic Fields, 8.10 Filtering Technology, Lab 4 Insertion Loss Simulation of Power Filters, Seminar 3 Analysis of EMI Issues in EMU Onboard Sensors. Not covered: emission models and limits for conducted and radiated emissions (only coupling paths and disturbance modes are taught), power distribution networks and decoupling capacitors (only goes as far as grounding and conductor impedance), termination schemes (only covers reflection coefficient/SWR and matching concepts), quantitative modeling of NEXT/FEXT crosstalk, eye diagrams and jitter (absent from the course), EMC standard clauses (only Seminar 1 introduces measurement sites and systems).",
+   "access": "Course page and \"teaching calendar\" free to view on Chinese University MOOC (visible without login), taking the course requires registration and login; verified certificate is paid. Page labeled \"National High-Quality Online Open Course\" and \"First-Class Course\". 12 weeks, each lecture composed of 1.1-1.10 style topic videos. Taught in Chinese; subtitles unchecked (platform hides subtitle info unless logged in).",
    "publisher": "北京交通大学（闻映红课程团队）；平台：爱课程·中国大学MOOC。教材：闻映红等《电磁场与电磁兼容》（第二版，科学出版社 2019）；参考 C. R. Paul《电磁兼容导论》中译本",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "26 页官方入门手册，目录：逐渐增长的带宽为数字系统设计带来的挑战；信号完整性概念回顾（数字信号时序产生的问题、反射、串扰、地弹、抖动、隔离模拟故障）；眼图：快速鉴定信号完整性问题的捷径；信号完整性测量需求（逻辑分析仪、示波器、实时频谱分析仪、集成测量工具、抖动测量、时域反射仪 TDR 的阻抗测量）；信号发生器构建测试系统。覆盖：眼图与时序/抖动（有“眼图”专节与“简化复杂的抖动测量”）、反射与阻抗不连续、串扰的成因（互感/互容耦合）、地弹与电源层去耦、TDR 阻抗测量与示波器/频谱仪测量方法。局限：只是概念层入门手册，没有传输线方程的推导、端接方案计算、近端/远端串扰定量模型、EMC 标准限值。",
-   "access": "Tektronix 官网免费下载 PDF，无需注册。中文版（原文为英文技术手册的中译）；这是 26 页入门手册，不是教材。",
+   "covers": "26-page official introductory primer, TOC: challenges brought to digital system design by increasing bandwidth; signal integrity concept review (timing issues in digital signals, reflection, crosstalk, ground bounce, jitter, isolating analog faults); eye diagrams: a shortcut to quickly diagnose signal integrity issues; signal integrity measurement needs (logic analyzers, oscilloscopes, real-time spectrum analyzers, integrated measurement tools, jitter measurement, TDR impedance measurement); building a test system with signal generators. Covers: eye diagrams and timing/jitter (dedicated \"eye diagram\" section and \"simplifying complex jitter measurements\"), reflections and impedance discontinuities, causes of crosstalk (mutual inductive/capacitive coupling), ground bounce and power-plane decoupling, TDR impedance measurement and oscilloscope/spectrum analyzer measurement methods. Limitations: conceptual introductory primer only, without derivations of transmission-line equations, termination scheme calculations, quantitative NEXT/FEXT crosstalk models, or EMC standard limits.",
+   "access": "Free PDF download on the official Tektronix website, no registration required. Chinese edition (translated from an English technical manual); this is a 26-page introductory primer, not a textbook.",
    "publisher": "Tektronix（泰克科技）官方技术文档",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "LearnEMC — EMC Resources / Mastering EMC（Todd Hubing，分级的电磁兼容免费教程站）",
+   "title": "LearnEMC — EMC Resources / Mastering EMC (Todd Hubing, tiered free electromagnetic compatibility tutorial site)",
    "url": "https://learnemc.com/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "首页分级目录与资源页逐条列出：Introduction to EMC（EMC 三要素：source / receptor / coupling path，四种耦合机制，发射与抗扰度测试布置与要求）；Level 5 Transmission Lines for EMC Engineers（17. Transmission Lines in the Time Domain、18. Transmission Lines in the Frequency Domain、19. Modeling Discontinuities in Transmission Lines、20. The Time Domain Reflectometer，配 13-1/13-2 特性阻抗与时延实验）；Level 6 Crosstalk in Transmission Lines（21. Crosstalk in Short Lines、22. Crosstalk in Long Lines，配 14-1/14-2 近端/远端串扰测量实验）；教程文章 Grounding（安全地/电路地/EMC 地、current return 与 ground 的区别、ANSI 定义）、Circuit Board Decoupling（电源总线去耦与去耦电容，含 ΔI/Δt 引起的电压跌落算例）、Shielding Theory、Practical EM Shielding、Common Mode Filtering、Common Impedance Coupling、Electric Field Coupling、Magnetic Field Coupling、Electromagnetic Radiation、EMC Design Guidelines、PCB Layout；EMC Standards 下分 Commercial / Automotive / Military & Aerospace 测试标准与 EMC Regulations。不覆盖：眼图与抖动（全站目录里没有 eye diagram/jitter 主题）。",
-   "access": "网站免费浏览，无需注册；按 Level 1-12 组织，每级列出编号讲义与实验，部分 Level 页自述“still under construction”。作者 Todd Hubing（前 Missouri S&T EMC 实验室）另把《EMC Course Notes》作为付费书出售，但网站上的分级教程与文章是免费的。英文。",
+   "covers": "Listed item by item from the homepage tiered directory and resource pages: Introduction to EMC (three elements of EMC: source / receptor / coupling path, four coupling mechanisms, emissions and immunity test set-ups and requirements); Level 5 Transmission Lines for EMC Engineers (17. Transmission Lines in the Time Domain, 18. Transmission Lines in the Frequency Domain, 19. Modeling Discontinuities in Transmission Lines, 20. The Time Domain Reflectometer, paired with Labs 13-1/13-2 on characteristic impedance and propagation delay); Level 6 Crosstalk in Transmission Lines (21. Crosstalk in Short Lines, 22. Crosstalk in Long Lines, paired with Labs 14-1/14-2 on near-end/far-end crosstalk measurement); tutorial articles Grounding (safety ground/circuit ground/EMC ground, distinction between current return and ground, ANSI definitions), Circuit Board Decoupling (power bus decoupling and decoupling capacitors, including worked examples of ΔI/Δt voltage droop), Shielding Theory, Practical EM Shielding, Common Mode Filtering, Common Impedance Coupling, Electric Field Coupling, Magnetic Field Coupling, Electromagnetic Radiation, EMC Design Guidelines, PCB Layout; EMC Standards divided into Commercial / Automotive / Military & Aerospace test standards and EMC Regulations. Not covered: eye diagrams and jitter (no eye diagram/jitter topic in the site directory).",
+   "access": "Website is free to browse without registration; organized into Levels 1-12, with numbered lecture notes and labs listed under each level, and some Level pages state \"still under construction\". Author Todd Hubing (formerly Missouri S&T EMC Lab) separately sells EMC Course Notes as a paid book, while the leveled tutorials and articles on the website are free. English.",
    "publisher": "LearnEMC, LLC（Todd Hubing，Clemson University 荣休教授、EMC 实验室负责人）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Introduction to Electromagnetic Compatibility, 3rd Edition（Clayton R. Paul, Robert C. Scully, Mark A. Steffka, Wiley 2022）— 出版社官方目录 PDF",
+   "title": "Introduction to Electromagnetic Compatibility, 3rd Edition (Clayton R. Paul, Robert C. Scully, Mark A. Steffka, Wiley 2022) — publisher official table of contents PDF",
    "url": "https://www.wiley.com/en-us/shop/general-introductory-electrical-electronics-engineering/introduction-to-electromagnetic-compatibility-3rd-edition-p-9781119404361",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录（逐节）：Ch.2 EMC Requirements for Electronic Systems（2.1 Governmental Requirements——2.1.1 美国商用产品要求、2.1.2 美国以外、2.1.3 美国军标、2.1.4 Measurement of Emissions for Verification of Compliance：2.1.4.1 Radiated Emissions、2.1.4.2 Conducted Emissions；2.2 抗扰度与 ESD）；Ch.3 Signal Spectra；Ch.4 Transmission Lines and Signal Integrity（4.3 The Time-Domain Solution、4.4 High-Speed Digital Interconnects and Signal Integrity——4.4.1 Effect of Terminations on the Line Waveforms、4.4.2 Matching Schemes for Signal Integrity、4.4.4 Effects of Line Discontinuities、4.5.4 Effect of Losses on Signal Integrity）；Ch.5 Nonideal Behavior of Components（5.8 Ferrite Beads、5.9 Common-Mode Chokes）；Ch.6 Conducted Emissions and Susceptibility（6.1 Measurement of Conducted Emissions、6.2 Power Supply Filters）；Ch.8 Radiated Emissions and Susceptibility（8.1 Simple Emission Models for Wires and PCB Lands）；Ch.9 Crosstalk（9.1 Three-Conductor Transmission Lines and Crosstalk、9.2/9.3 参数、9.4 The Inductive-Capacitive Coupling Approximate Model、9.5 Shielded Wires）；Ch.10 Shielding（10.1 Shielding Effectiveness、10.2 Far-Field Sources、10.3 Near-Field Sources、10.5 Effects of Apertures）；Ch.11 System Design for EMC（11.2 What do we Mean by the Term “Ground”、11.3.4 The Important Ground Grid、11.3.5 Power Distribution and Decoupling Capacitors、11.4 System Configuration and Design）。",
-   "access": "付费教材：Wiley 只公开目录 PDF（免费），正文需购买；价格未核，正文未读。英文。",
+   "covers": "Table of Contents (by section): Ch.2 EMC Requirements for Electronic Systems (2.1 Governmental Requirements—2.1.1 US commercial product requirements, 2.1.2 outside the US, 2.1.3 US military standards, 2.1.4 Measurement of Emissions for Verification of Compliance: 2.1.4.1 Radiated Emissions, 2.1.4.2 Conducted Emissions; 2.2 immunity and ESD); Ch.3 Signal Spectra; Ch.4 Transmission Lines and Signal Integrity (4.3 The Time-Domain Solution, 4.4 High-Speed Digital Interconnects and Signal Integrity—4.4.1 Effect of Terminations on the Line Waveforms, 4.4.2 Matching Schemes for Signal Integrity, 4.4.4 Effects of Line Discontinuities, 4.5.4 Effect of Losses on Signal Integrity); Ch.5 Nonideal Behavior of Components (5.8 Ferrite Beads, 5.9 Common-Mode Chokes); Ch.6 Conducted Emissions and Susceptibility (6.1 Measurement of Conducted Emissions, 6.2 Power Supply Filters); Ch.8 Radiated Emissions and Susceptibility (8.1 Simple Emission Models for Wires and PCB Lands); Ch.9 Crosstalk (9.1 Three-Conductor Transmission Lines and Crosstalk, 9.2/9.3 parameters, 9.4 The Inductive-Capacitive Coupling Approximate Model, 9.5 Shielded Wires); Ch.10 Shielding (10.1 Shielding Effectiveness, 10.2 Far-Field Sources, 10.3 Near-Field Sources, 10.5 Effects of Apertures); Ch.11 System Design for EMC (11.2 What do we Mean by the Term \"Ground\", 11.3.4 The Important Ground Grid, 11.3.5 Power Distribution and Decoupling Capacitors, 11.4 System Configuration and Design).",
+   "access": "Paid textbook: Wiley only publicly provides the TOC PDF (free), body text requires purchase; price unchecked, body text unread. In English.",
    "publisher": "Clayton R. Paul, Robert C. Scully, Mark A. Steffka；Wiley（第 3 版，2022）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲义目录（Lecture Notes）：Lecture 2 Review of Transmission Lines、Lecture 7 Lossy Transmission Lines、Lecture 8 S Parameters、Lecture 14 TDR、Lecture 16 Coupled Lines、Lecture 17 Frequency Dependence of Interconnections、Lecture 18 Signal Integrity、Lecture 19 Requirements of Physical Channels、Lecture 20 Macromodeling；另有多篇应用笔记（TDR - Keysight Appnote、Using Network Analyzers for TDR Measurements、Coupled Transmission Lines、On-Wafer Probing）。Lecture 18 的 Signal Integrity 讲义（appnotes/si.pdf）把信号完整性问题列为 attenuation & loss、crosstalk、dispersion、reflection（unmatched loads, reactive loads, ISI）、distortion、interference & radiation (EMI/EMC)、rise time degradation、clock skew，并逐页讲抖动（deterministic/random、TJ = RJ + DJ，以 UI 计并“captured visually with eye diagrams”）与眼图判读。覆盖：眼图与抖动/时序、反射、串扰（耦合线）、TDR 阻抗测量、S 参数；不覆盖：EMC 标准、屏蔽、滤波、接地。",
-   "access": "伊利诺伊大学（UIUC）EM Lab 公开的课程讲义与应用笔记，免费浏览 PDF，无需注册；讲次编号对应 ECE 451 课程（页面标注 ECE 451 Spring 2023，讲义内页为 Fall 2004 版权页）。英文。",
+   "covers": "Lecture Notes index: Lecture 2 Review of Transmission Lines, Lecture 7 Lossy Transmission Lines, Lecture 8 S Parameters, Lecture 14 TDR, Lecture 16 Coupled Lines, Lecture 17 Frequency Dependence of Interconnections, Lecture 18 Signal Integrity, Lecture 19 Requirements of Physical Channels, Lecture 20 Macromodeling; plus multiple application notes (TDR - Keysight Appnote, Using Network Analyzers for TDR Measurements, Coupled Transmission Lines, On-Wafer Probing). The Lecture 18 Signal Integrity notes (appnotes/si.pdf) categorize signal integrity issues as attenuation & loss, crosstalk, dispersion, reflection (unmatched loads, reactive loads, ISI), distortion, interference & radiation (EMI/EMC), rise time degradation, and clock skew, and explain jitter (deterministic/random, TJ = RJ + DJ, measured in UI and \"captured visually with eye diagrams\") and eye-diagram interpretation page by page. Covers: eye diagrams and jitter/timing, reflections, crosstalk (coupled lines), TDR impedance measurement, S-parameters; does not cover: EMC standards, shielding, filtering, or grounding.",
+   "access": "Public course lecture notes and application notes from UIUC EM Lab, free PDF browsing, no registration required; lecture numbers correspond to ECE 451 (page states ECE 451 Spring 2023, inside cover shows Fall 2004 copyright). In English.",
    "publisher": "Jose E. Schutt-Aine（University of Illinois at Urbana-Champaign, ECE / EM Lab）",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "电磁干扰的来源与耦合途径",
+   "topic": "EMI sources & coupling paths",
    "stage": "core",
    "zh": [
     {
@@ -125,7 +125,7 @@
    ]
   },
   {
-   "topic": "传导与辐射发射",
+   "topic": "conducted & radiated emissions",
    "stage": "core",
    "zh": [
     {
@@ -142,7 +142,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Introduction to EMC（emissions and immunity test set-ups and requirements）；Electromagnetic Radiation；Level 3 辐射机理目录",
+     "section": "Introduction to EMC (emissions and immunity test set-ups and requirements); Electromagnetic Radiation; Level 3 radiation mechanisms TOC",
      "extent": "covered"
     },
     {
@@ -153,7 +153,7 @@
    ]
   },
   {
-   "topic": "屏蔽与滤波",
+   "topic": "shielding & filtering",
    "stage": "core",
    "zh": [
     {
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "topic": "接地与电源分配网络",
+   "topic": "grounding & power distribution networks",
    "stage": "core",
    "zh": [
     {
@@ -193,7 +193,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Grounding（安全地/电路地/EMC 地、ANSI 接地定义、current return 与 ground 的区别）；Circuit Board Decoupling（电源总线去耦、去耦电容与 ΔI/Δt 电压跌落算例）",
+     "section": "Grounding (safety ground/circuit ground/EMC ground, ANSI grounding definitions, distinction between current return and ground); Circuit Board Decoupling (power bus decoupling, decoupling capacitors, and ΔI/Δt voltage droop worked examples)",
      "extent": "covered"
     },
     {
@@ -204,7 +204,7 @@
    ]
   },
   {
-   "topic": "传输线反射与端接",
+   "topic": "transmission-line reflections & termination",
    "stage": "core",
    "zh": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   {
-   "topic": "串扰",
+   "topic": "crosstalk",
    "stage": "core",
    "zh": [
     {
@@ -254,12 +254,12 @@
    "en": [
     {
      "source": "en1",
-     "section": "Level 6 Crosstalk in Transmission Lines（21. Crosstalk in Short Lines、22. Crosstalk in Long Lines；实验 14-1/14-2 近端与远端串扰测量）",
+     "section": "Level 6 Crosstalk in Transmission Lines (21. Crosstalk in Short Lines, 22. Crosstalk in Long Lines; Labs 14-1/14-2 near-end and far-end crosstalk measurements)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Ch.9 Crosstalk（9.1 Three-Conductor Transmission Lines and Crosstalk、9.2 无损线传输线方程、9.4 The Inductive-Capacitive Coupling Approximate Model、9.5 Shielded Wires）",
+     "section": "Ch. 9 Crosstalk (9.1 Three-Conductor Transmission Lines and Crosstalk, 9.2 lossless transmission-line equations, 9.4 The Inductive-Capacitive Coupling Approximate Model, 9.5 Shielded Wires)",
      "extent": "covered"
     },
     {
@@ -270,7 +270,7 @@
    ]
   },
   {
-   "topic": "高速信号的时序与眼图",
+   "topic": "high-speed timing & eye diagrams",
    "stage": "core",
    "zh": [
     {
@@ -282,18 +282,18 @@
    "en": [
     {
      "source": "en3",
-     "section": "Lecture 18 Signal Integrity（appnotes/si.pdf：clock skew、jitter 分解 TJ=RJ+DJ、以眼图判读）；Lecture 17 Frequency Dependence of Interconnections",
+     "section": "Lecture 18 Signal Integrity (appnotes/si.pdf: clock skew, jitter decomposition TJ=RJ+DJ, eye-diagram interpretation); Lecture 17 Frequency Dependence of Interconnections",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Ch.4.4.4 Effects of Line Discontinuities、4.5.4 Effect of Losses on Signal Integrity（波形退化，无眼图）",
+     "section": "Ch. 4.4.4 Effects of Line Discontinuities, 4.5.4 Effect of Losses on Signal Integrity (waveform degradation, no eye diagrams)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "EMC标准与测试",
+   "topic": "EMC standards & testing",
    "stage": "core",
    "zh": [
     {
@@ -310,7 +310,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "EMC Standards（Commercial EMC Test Standards、Automotive EMC Test Standards、Military EMC Test Standards）与 EMC Regulations；Introduction to EMC 的 emissions/immunity test set-ups and requirements",
+     "section": "EMC Standards (Commercial EMC Test Standards, Automotive EMC Test Standards, Military EMC Test Standards) and EMC Regulations; Introduction to EMC emissions/immunity test set-ups and requirements",
      "extent": "covered"
     },
     {
@@ -335,11 +335,11 @@
     }
    ],
    "gaps": [
-    "传导与辐射发射",
-    "接地与电源分配网络",
-    "传输线反射与端接",
-    "串扰",
-    "EMC标准与测试"
+    "conducted & radiated emissions",
+    "grounding & power distribution networks",
+    "transmission-line reflections & termination",
+    "crosstalk",
+    "EMC standards & testing"
    ]
   },
   "en": {
@@ -347,11 +347,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先用 LearnEMC 的分级教程按顺序走：Introduction to EMC（三要素、四种耦合机制、发射与抗扰度测试布置）→ Level 2 寄生参数与互连 → Level 3 辐射机理 → Level 4 时域/频域波形 → Level 5 Transmission Lines for EMC Engineers（17 时域→18 频域→19 不连续性→20 TDR，做实验 13-1/13-2）→ Level 6 Crosstalk（21 短线→22 长线，做实验 14-1/14-2 测近端/远端串扰）→ 专题文章 Grounding、Circuit Board Decoupling、Shielding Theory/Practical EM Shielding、Common Mode Filtering → EMC Standards（Commercial/Automotive/Military）与 EMC Regulations。"
+     "read": "First follow LearnEMC's tiered tutorials in order: Introduction to EMC (three elements, four coupling mechanisms, emissions and immunity test setups) → Level 2 parasitics and interconnects → Level 3 radiation mechanisms → Level 4 time/frequency-domain waveforms → Level 5 Transmission Lines for EMC Engineers (17 time domain → 18 frequency domain → 19 discontinuities → 20 TDR; do Labs 13-1/13-2) → Level 6 Crosstalk (21 short lines → 22 long lines; do Labs 14-1/14-2 to measure NEXT/FEXT) → topic articles Grounding, Circuit Board Decoupling, Shielding Theory/Practical EM Shielding, Common Mode Filtering → EMC Standards (Commercial/Automotive/Military) and EMC Regulations."
     },
     {
      "source": "en3",
-     "read": "再用 UIUC ECE 451 的讲义补眼图与抖动：Lecture 2 复习传输线 → Lecture 7 有损线 → Lecture 8 S 参数 → Lecture 14 TDR → Lecture 16 Coupled Lines → Lecture 17 互连频率依赖 → Lecture 18 Signal Integrity（Signal Integrity 讲义里 clock skew、jitter 的 RJ/DJ 分解与眼图判读）。"
+     "read": "Next use UIUC ECE 451 lecture notes to fill in eye diagrams and jitter: Lecture 2 transmission line review → Lecture 7 lossy lines → Lecture 8 S-parameters → Lecture 14 TDR → Lecture 16 Coupled Lines → Lecture 17 frequency dependence of interconnects → Lecture 18 Signal Integrity (covering clock skew, RJ/DJ jitter decomposition, and eye diagram interpretation)."
     }
    ],
    "gaps": []
@@ -432,37 +432,37 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "传导与辐射发射",
+   "topic": "conducted & radiated emissions",
    "source": "en1",
-   "reason": "北交大《电磁场与电磁兼容》第十讲只讲耦合途径与差模/共模骚扰，没有发射（emission）模型与限值推导，教材的发射章节（Paul 中译本第 6、8 章）不在视频里；中文没有以传导/辐射发射模型为章节的公开课。LearnEMC 的 Introduction 给出 emissions/immunity 测试布置，Radiation 专题与 Level 3 讲辐射机理，可补。",
+   "reason": "Lecture 10 of BJTU's Electromagnetic Fields and Electromagnetic Compatibility only covers coupling paths and differential-mode/common-mode interference without emission models or limit derivations, and the textbook's emission chapters (Ch. 6 and 8 of the Chinese translation of Paul) are not in the videos; no public Chinese courses dedicate chapters to conducted/radiated emission models. LearnEMC's Introduction provides emissions/immunity test setups, and its Radiation topic and Level 3 cover radiation mechanisms to fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "接地与电源分配网络",
+   "topic": "grounding & power distribution networks",
    "source": "en1",
-   "reason": "北交大课程 8.1-8.4 把接地讲透，但电源分配网络只有 8.4 导线的阻抗与实验四（电源滤波器插入损耗），没有 PDN 阻抗、去耦电容选择与反谐振；中文搜索（文字/视频/付费）没有找到以 PDN 为章节的中文公开课。LearnEMC 的 Circuit Board Decoupling 专文（含 ΔI/Δt 电压跌落算例）补这一块。",
+   "reason": "Sections 8.1–8.4 of the BJTU course thoroughly cover grounding, but on power distribution networks it only covers conductor impedance in 8.4 and Lab 4 (power filter insertion loss), without PDN impedance, decoupling capacitor selection, or antiresonance; Chinese searches (text/video/paid) found no public Chinese course with a chapter on PDNs. LearnEMC's dedicated Circuit Board Decoupling article (with ΔI/Δt voltage-droop calculation examples) fills this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "传输线反射与端接",
+   "topic": "transmission-line reflections & termination",
    "source": "en2",
-   "reason": "中文课把反射讲透（5.7 反射系数与驻波比、5.8/5.9 行波与混合波、实验三 TDR），但没有端接方式与匹配方案的讲次：北交大没有，杭电《射频放大器设计》只有阻抗匹配网络（面向射频放大器，不是数字互连的串行/并联/戴维南端接）。Paul 教材 4.4.1 Effect of Terminations、4.4.2 Matching Schemes 正是端接一节。",
+   "reason": "The Chinese course thoroughly covers reflections (5.7 reflection coefficient and VSWR, 5.8/5.9 traveling waves and mixed waves, Lab 3 TDR), but has no lecture on termination methods and matching schemes: BJTU does not cover it, and HDU's RF Amplifier Design only covers impedance matching networks (oriented toward RF amplifiers rather than series/parallel/Thevenin termination for digital interconnects). Paul's textbook 4.4.1 Effect of Terminations and 4.4.2 Matching Schemes directly address termination.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "串扰",
+   "topic": "crosstalk",
    "source": "en1",
-   "reason": "中文侧只有耦合机理：北交大 7.3 公共阻抗耦合、7.4 近场耦合，泰克手册的串扰条目也只到成因；中文没有近端/远端串扰与三导体传输线的课程章节（信号完整性中文 MOOC 本轮没找到，B 站只有个人/培训短视频与第三方转载的 KAIST 课）。LearnEMC Level 6 的 21/22 讲与近端/远端串扰测量实验可补。",
+   "reason": "On the Chinese side, only coupling mechanisms are covered: BJTU 7.3 common-impedance coupling and 7.4 near-field coupling, and Tektronix handbook crosstalk entries stop at root causes; there are no Chinese course chapters on near-end/far-end crosstalk or three-conductor transmission lines (no Chinese MOOC on signal integrity was found in this round, and Bilibili only has personal/training short videos and third-party re-uploaded KAIST lectures). LearnEMC Level 6 Lectures 21/22 and the near-end/far-end crosstalk measurement labs fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "EMC标准与测试",
+   "topic": "EMC standards & testing",
    "source": "en1",
-   "reason": "北交大课程的测量部分只有“研讨一 电磁兼容专用测量场地和测量系统介绍”，没有 CISPR/FCC/军标的限值与测试项目；中文侧没有找到讲 EMC 标准条文的公开课（厂商入门手册也只讲测量仪器用法）。LearnEMC 的 EMC Standards 按商用/汽车/军标分栏并列出对应测试标准，可补这一块。",
+   "reason": "The measurement portion of the BJTU course only has \"Seminar 1: Introduction to Specialized EMC Measurement Sites and Systems,\" without CISPR/FCC/military standard limits or test items; no public Chinese courses covering EMC standard clauses were found (vendor introductory handbooks also only cover measurement instrument usage). LearnEMC's EMC Standards organizes commercial, automotive, and military standards into categories and lists corresponding test standards to fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

@@ -2,7 +2,7 @@
  "id": "E.2.3",
  "checkedAt": "2026-11-22",
  "name": "通信原理",
- "description": "通信系统模型、模拟调制、信道与噪声、基带传输与码间干扰、奈奎斯特准则、数字调制、最佳接收与匹配滤波、误码率分析、同步、信道编码初步。",
+ "description": "Communication system models; analog modulation; channels & noise; baseband transmission & ISI; Nyquist criterion; digital modulation; optimal receivers & matched filters; bit-error-rate analysis; synchronization; introductory channel coding",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲按周逐节列出：第一章 绪论（1.3 通信系统的组成、1.4 通信系统的分类及通信方式、1.5 信息及其度量、1.6 通信系统的主要性能指标）；第二章 信道和噪声（2.1 概述、2.3 信道的数学模型、2.4 信道特性对信号传输的影响、2.5 随机过程相关知识、2.6 信道中的噪声、2.7 信道容量）；第三章 模拟调制系统（3.1 概述、3.2 线性调制原理及其抗噪声性能、3.3 角度调制原理及其抗噪声性能）；第四章 数字基带传输系统（4.2 数字基带信号及其频谱特性、4.4 带限数字基带信号传输与码间干扰、4.5 无码间干扰的基带传输特性、4.6 无码间干扰基带传输系统性能的最佳化、4.7 最佳基带传输系统、4.8 部分响应系统）；第五章 数字频带传输系统（5.2 二进制数字调制原理、5.3 二进制数字调制抗噪声性能、5.5 多进制调制、5.6 OFDM 基本原理）；第六章 模拟信号数字化；第七章 差错控制编码（7.1 概述、7.2 纠错编码基本原理及简单编码、7.3 线性分组码、7.4 循环码、7.5 卷积码）；第八章 同步原理（8.1 概述、8.2 载波同步、8.3 码元同步、8.4 群同步）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为爱课程（中国大学MOOC），需注册登录。课程 22 周，2026/08/28–2027/01/24 开课中，9 万+ 人选课，页面标“一流课程”。课程大纲里直接给出与樊昌信《通信原理》第七版的章节对应表。中文授课；平台不显示字幕信息，字幕未核对。",
+   "covers": "Course syllabus listed week by week and section by section: Chapter 1 Introduction (1.3 Composition of Communication Systems, 1.4 Classification and Communication Modes, 1.5 Information and Its Measurement, 1.6 Main Performance Metrics of Communication Systems); Chapter 2 Channels and Noise (2.1 Overview, 2.3 Mathematical Models of Channels, 2.4 Effects of Channel Characteristics on Signal Transmission, 2.5 Stochastic Process Preliminaries, 2.6 Noise in Channels, 2.7 Channel Capacity); Chapter 3 Analog Modulation Systems (3.1 Overview, 3.2 Linear Modulation Principles and Noise Immunity, 3.3 Angle Modulation Principles and Noise Immunity); Chapter 4 Digital Baseband Transmission Systems (4.2 Digital Baseband Signals and Spectral Characteristics, 4.4 Bandlimited Digital Baseband Transmission and ISI, 4.5 Baseband Transmission Characteristics Without ISI, 4.6 Optimization of ISI-Free Baseband Transmission Performance, 4.7 Optimal Baseband Transmission Systems, 4.8 Partial Response Systems); Chapter 5 Digital Passband Transmission Systems (5.2 Binary Digital Modulation Principles, 5.3 Noise Immunity of Binary Digital Modulation, 5.5 M-ary Modulation, 5.6 Basic Principles of OFDM); Chapter 6 Digitization of Analog Signals; Chapter 7 Error-Control Coding (7.1 Overview, 7.2 Basic Principles of Error-Correcting Coding and Simple Codes, 7.3 Linear Block Codes, 7.4 Cyclic Codes, 7.5 Convolutional Codes); Chapter 8 Synchronization Principles (8.1 Overview, 8.2 Carrier Synchronization, 8.3 Symbol Synchronization, 8.4 Frame Synchronization).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is iCourse (Chinese University MOOC), registration and login required. 22 weeks, running 2026/08/28–2027/01/24, 90k+ enrolled, page labeled \"First-Class Course\". The syllabus directly provides a chapter mapping table to Changxin Fan's Principles of Communications (7th ed.). Taught in Chinese; platform does not display subtitle info, subtitles not verified.",
    "publisher": "南京邮电大学（何雪云、曹士坷、朱彤、储婉琴、张翠芳、董恒、周小燕、梁彦）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取与“最佳接收与匹配滤波”相关的讲次：3.14 匹配滤波器（第3章 随机信号分析）、5.11 理想限带信道下的最佳基带传输系统、6.12 M进制调制的最佳接收。课程其余章节与南邮课重复，不作必读。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学堂在线，需注册登录。5 万+ 人选课，页面标“一流课程”。中文授课；字幕未核对。",
+   "covers": "Only takes lectures related to \"Optimal Reception and Matched Filtering\": 3.14 Matched Filters (Ch. 3 Random Signal Analysis), 5.11 Optimal Baseband Transmission Systems over Ideal Bandlimited Channels, 6.12 Optimal Reception of M-ary Modulation. Remaining chapters overlap with the NJUPT course and are not required reading.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is XuetangX, registration and login required. 50k+ enrolled, page labeled \"First-Class Course\". Taught in Chinese; subtitles not verified.",
    "publisher": "北京邮电大学（杨鸿文、桑林、林家儒、郭一珺、牛凯、张志龙）；平台：国家高等教育智慧教育平台 / 学堂在线",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Introduction to EECS II: Digital Communication Systems（MIT 6.02, Fall 2012）— MIT OpenCourseWare，含开放教材 Bits, Signals, and Packets",
+   "title": "Introduction to EECS II: Digital Communication Systems (MIT 6.02, Fall 2012) — MIT OpenCourseWare, includes open textbook Bits, Signals, and Packets",
    "url": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/pages/readings/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "开放教材章节：1 Introduction、2 Information, Entropy, and the Motivation for Source Codes、3 Compression Algorithms (Huffman, LZW)、4 Why Digital? Communication Abstractions and Digital Signaling、5 Coping with Bit Errors using Error Correction Codes、6 Linear Block Codes: Encoding and Syndrome Decoding、7 Convolutional Codes: Construction and Encoding、8 Viterbi Decoding of Convolutional Codes、9 Noise、10 Models for Physical Communication Channels、11 LTI Models and Convolution、12 Frequency Response of LTI Systems、13 Fourier Analysis and Spectral Representation of Signals、14 Modulation and Demodulation；课程另提供完整讲课录像、讲义幻灯片、习题与考试。覆盖通信系统模型（1、4）、信道与噪声（9、10）、数字调制与解调（14）、信道编码初步（5–8）；不含模拟调制（AM/FM）、奈奎斯特准则/码间干扰与同步。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；开放教材各章可单独下载 PDF，另有讲演视频、幻灯片、习题与考试。英文；讲课视频为英文授课（字幕未核对）。",
+   "covers": "Open textbook chapters: 1 Introduction, 2 Information, Entropy, and the Motivation for Source Codes, 3 Compression Algorithms (Huffman, LZW), 4 Why Digital? Communication Abstractions and Digital Signaling, 5 Coping with Bit Errors using Error Correction Codes, 6 Linear Block Codes: Encoding and Syndrome Decoding, 7 Convolutional Codes: Construction and Encoding, 8 Viterbi Decoding of Convolutional Codes, 9 Noise, 10 Models for Physical Communication Channels, 11 LTI Models and Convolution, 12 Frequency Response of LTI Systems, 13 Fourier Analysis and Spectral Representation of Signals, 14 Modulation and Demodulation; the course also provides full lecture videos, lecture slides, problem sets, and exams. Covers communication system models (1, 4), channels and noise (9, 10), digital modulation and demodulation (14), and introductory channel coding (5–8); does not include analog modulation (AM/FM), Nyquist criterion / intersymbol interference, or synchronization.",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; open textbook chapters individually downloadable as PDFs, plus lecture videos, slides, problem sets, and exams. In English; lecture videos are taught in English (subtitles unchecked).",
    "publisher": "MIT OpenCourseWare（Instructors: Prof. Hari Balakrishnan, Prof. George Verghese；教材作者同）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Digital and Analog Communication Systems, Eighth Edition（Leon W. Couch, II；作者主页公开的官方目录与前言 PDF）",
+   "title": "Digital and Analog Communication Systems, Eighth Edition (Leon W. Couch, II; official table of contents and preface PDF publicly available on author's homepage)",
    "url": "https://couch.ece.ufl.edu/Book-8Ed/BookContentsPreface-Couch8thEd.pdf",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第1章 INTRODUCTION（1–2 Digital and Analog Sources and Systems、1–6 Block Diagram of a Communication System、1–10 Channel Capacity and Ideal Communication Systems、1–11 Coding）；第2章 SIGNALS AND SPECTRA（2–1 Properties of Signals and Noise）；第3章 BASEBAND PULSE AND DIGITAL SIGNALING（3–4 Digital Signaling、3–6 Intersymbol Interference：Nyquist’s First Method (Zero ISI)、Raised Cosine-Rolloff Nyquist Filtering、3–9 Time-Division Multiplexing：Frame Synchronization）；第4章 BANDPASS SIGNALING PRINCIPLES AND CIRCUITS（4–1 Complex Envelope Representation of Bandpass Waveforms、4–2 Representation of Modulated Signals、4–14 Phase-Locked Loops and Frequency Synthesizers）；第5章 AM, FM, AND DIGITAL MODULATED SYSTEMS（5–1 Amplitude Modulation、5–3 DSB-SC、5–5 Asymmetric Sideband Signals：SSB/VSB、5–6 Phase Modulation and Frequency Modulation、5–9 Binary Modulated Bandpass Signaling：OOK/BPSK、5–11 MSK and GMSK）；第6章 RANDOM PROCESSES AND SPECTRAL ANALYSIS（6–1 Some Basic Definitions、6–2 Power Spectral Density、6–6 The Gaussian Random Process、6–8 Matched Filters）；第7章 PERFORMANCE OF COMMUNICATION SYSTEMS CORRUPTED BY NOISE（7–1 Error Probabilities for Binary Signaling（含 Results for White Gaussian Noise and Matched-Filter Reception）、7–2 Performance of Baseband Binary Systems、7–3 Coherent Detection of Bandpass Binary Signals）。",
-   "access": "作者主页（University of Florida，couch.ece.ufl.edu）免费给出官方目录与前言 PDF；正文需购买 Pearson 教材，本次只核到目录，正文未读。英文。",
+   "covers": "Ch. 1 INTRODUCTION (1–2 Digital and Analog Sources and Systems, 1–6 Block Diagram of a Communication System, 1–10 Channel Capacity and Ideal Communication Systems, 1–11 Coding); Ch. 2 SIGNALS AND SPECTRA (2–1 Properties of Signals and Noise); Ch. 3 BASEBAND PULSE AND DIGITAL SIGNALING (3–4 Digital Signaling, 3–6 Intersymbol Interference: Nyquist's First Method (Zero ISI), Raised Cosine-Rolloff Nyquist Filtering, 3–9 Time-Division Multiplexing: Frame Synchronization); Ch. 4 BANDPASS SIGNALING PRINCIPLES AND CIRCUITS (4–1 Complex Envelope Representation of Bandpass Waveforms, 4–2 Representation of Modulated Signals, 4–14 Phase-Locked Loops and Frequency Synthesizers); Ch. 5 AM, FM, AND DIGITAL MODULATED SYSTEMS (5–1 Amplitude Modulation, 5–3 DSB-SC, 5–5 Asymmetric Sideband Signals: SSB/VSB, 5–6 Phase Modulation and Frequency Modulation, 5–9 Binary Modulated Bandpass Signaling: OOK/BPSK, 5–11 MSK and GMSK); Ch. 6 RANDOM PROCESSES AND SPECTRAL ANALYSIS (6–1 Some Basic Definitions, 6–2 Power Spectral Density, 6–6 The Gaussian Random Process, 6–8 Matched Filters); Ch. 7 PERFORMANCE OF COMMUNICATION SYSTEMS CORRUPTED BY NOISE (7–1 Error Probabilities for Binary Signaling (including Results for White Gaussian Noise and Matched-Filter Reception), 7–2 Performance of Baseband Binary Systems, 7–3 Coherent Detection of Bandpass Binary Signals).",
+   "access": "Author's homepage (University of Florida, couch.ece.ufl.edu) provides official TOC and preface PDFs for free; body text requires purchasing the Pearson textbook; only TOC verified in this check, body text unread. In English.",
    "publisher": "Leon W. Couch, II（University of Florida）作者主页；Pearson 出版（第 8 版）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "通信系统模型",
+   "topic": "Communication system models",
    "stage": "core",
    "zh": [
     {
@@ -100,10 +100,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文用南邮第1章的“组成/分类/性能指标”三节；英文 6.02 用第 4 章的通信抽象与数字信令，Couch 1–6 直接给系统框图。"
+   "note": "Chinese uses the three sections of NJUPT Ch. 1 (\"components/classification/performance metrics\"); English 6.02 uses Ch. 4 on communication abstractions and digital signaling, while Couch 1–6 directly gives system block diagrams."
   },
   {
-   "topic": "模拟调制",
+   "topic": "analog modulation",
    "stage": "core",
    "zh": [
     {
@@ -119,10 +119,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文没有免费材料讲 AM/FM：MIT 6.02 整本开放教材没有模拟调制章，故这一项以 Couch（付费教材，只核目录）承担，并在 covers/access 里写明正文未读。"
+   "note": "English has no free material teaching AM/FM: the entire MIT 6.02 open textbook lacks an analog-modulation chapter, so this item is covered by Couch (paid textbook, TOC verified only), with body text noted as unread in covers/access."
   },
   {
-   "topic": "信道与噪声",
+   "topic": "channels & noise",
    "stage": "core",
    "zh": [
     {
@@ -143,10 +143,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文一整章（含信道数学模型与信道容量）；英文 6.02 有噪声与信道模型两章，Couch 补噪声的谱描述。"
+   "note": "Chinese devotes a full chapter (including mathematical channel models and channel capacity); English 6.02 has two chapters on noise and channel models, and Couch adds spectral descriptions of noise."
   },
   {
-   "topic": "基带传输与码间干扰",
+   "topic": "baseband transmission & ISI",
    "stage": "core",
    "zh": [
     {
@@ -163,14 +163,14 @@
     },
     {
      "source": "en1",
-     "section": "Chapter 11 LTI Models and Convolution、Chapter 12 Frequency Response of LTI Systems（基带信道与滤波的数学准备）",
+     "section": "Chapter 11 LTI Models and Convolution, Chapter 12 Frequency Response of LTI Systems (mathematical foundation for baseband channels and filtering)",
      "extent": "partial"
     }
    ],
-   "note": "英文 6.02 只给 LTI/频响的数学准备，码间干扰本身在 Couch 3–6；中文南邮第4章成体系（含部分响应）。"
+   "note": "English 6.02 only provides LTI/frequency-response math prerequisites while ISI itself is in Couch 3–6; Chinese NJUPT Ch. 4 is systematic (including partial response)."
   },
   {
-   "topic": "奈奎斯特准则",
+   "topic": "Nyquist criterion",
    "stage": "core",
    "zh": [
     {
@@ -189,7 +189,7 @@
    "note": ""
   },
   {
-   "topic": "数字调制",
+   "topic": "digital modulation",
    "stage": "core",
    "zh": [
     {
@@ -213,7 +213,7 @@
    "note": ""
   },
   {
-   "topic": "最佳接收与匹配滤波",
+   "topic": "optimal receivers & matched filters",
    "stage": "core",
    "zh": [
     {
@@ -235,14 +235,14 @@
     },
     {
      "source": "en1",
-     "section": "Chapter 14 Modulation and Demodulation（最佳解调）",
+     "section": "Chapter 14 Modulation and Demodulation (optimal demodulation)",
      "extent": "partial"
     }
    ],
-   "note": "“匹配滤波”这个词在南邮大纲里没有，靠北邮 3.14 单独一讲补；英文以 Couch 6–8、7–1 为准。"
+   "note": "The term \"matched filter\" is absent from the NJUPT syllabus and is supplemented by BUPT's dedicated Lecture 3.14; on the English side, Couch 6–8 and 7–1 serve as the reference."
   },
   {
-   "topic": "误码率分析",
+   "topic": "bit-error-rate analysis",
    "stage": "core",
    "zh": [
     {
@@ -259,14 +259,14 @@
     },
     {
      "source": "en1",
-     "section": "Chapter 9 Noise（噪声方差与误码的关系）、Chapter 14 Modulation and Demodulation",
+     "section": "Chapter 9 Noise (relationship between noise variance and bit errors), Chapter 14 Modulation and Demodulation",
      "extent": "partial"
     }
    ],
-   "note": "中文在“抗噪声性能”小节里推 Pb；英文 Couch 第7章整章讲误码率。"
+   "note": "Chinese derives Pb in the \"noise-immunity performance\" subsection; English Couch Ch. 7 devotes a whole chapter to bit error rate."
   },
   {
-   "topic": "同步",
+   "topic": "synchronization",
    "stage": "core",
    "zh": [
     {
@@ -282,10 +282,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有专门一章（载波/码元/群同步）；英文没有专章，靠 Couch 的锁相环与帧同步两节。"
+   "note": "Chinese has a dedicated chapter (carrier/symbol/frame synchronization); English has no dedicated chapter, relying on two sections in Couch on PLLs and frame synchronization."
   },
   {
-   "topic": "信道编码初步",
+   "topic": "introductory channel coding",
    "stage": "core",
    "zh": [
     {
@@ -306,7 +306,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文 6.02 对信道编码讲得比中文初步要求更细（含 Viterbi 译码四章）。"
+   "note": "English 6.02 covers channel coding in finer detail than Chinese introductory requirements (including four chapters on Viterbi decoding)."
   }
  ],
  "routes": {

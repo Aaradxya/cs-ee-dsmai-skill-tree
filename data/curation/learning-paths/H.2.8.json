@@ -2,7 +2,7 @@
  "id": "H.2.8",
  "checkedAt": "2026-11-22",
  "name": "电子设计自动化（EDA）算法",
- "description": "逻辑综合与布尔优化、技术映射、电路划分、布局、布线、静态时序分析、电路仿真算法、物理验证。",
+ "description": "Logic synthesis & Boolean optimization; technology mapping; circuit partitioning; placement; routing; static timing analysis; circuit simulation algorithms; physical verification",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "十章大纲：第1章 集成电路物理设计方法（1.2 数字集成电路设计流程、1.3 设计收敛、1.4 设计数据库）；第2章 物理设计建库与验证（2.1 集成电路工艺与版图、2.2 设计规则检查、2.3 电路规则检查、2.4 版图寄生参数提取与设计仿真、2.5 逻辑单元库的建立、2.6 DC 设计与工艺库实训、2.7 Innovus 设计与工艺库实训）；第3章 布图规划和布局（3.1 布图规划和布局、3.2 电源规划、3.3 布局、3.4 扫描链重组、3.6 DC 逻辑综合&时序约束&布图规划实训、3.7 Innovus 布图规划和布局实训）；第4章 时钟树综合；第5章 布线（5.1 全局布线、5.2 详细布线、5.3 其他特殊布线、5.4 布线算法、5.5 ICC-布线、5.6 Innovus 布线）；第6章 静态时序分析（6.1 延迟计算与布线参数提取、6.2 寄生参数与延迟格式文件、6.3 静态时序分析、6.4 时序优化、6.5 ICC-lab、6.6 Innovus、6.7 PT）；第7章 功耗分析；第8章 信号完整性分析；第9章 低功耗设计技术与物理实施；第10章 芯片设计的最终验证与签核（10.1 时序验证、10.2 物理验证与芯片组装、10.3 逻辑等效验证与 ECO）。没有技术映射、电路划分（分割）与电路仿真算法章节。",
-   "access": "国家高等教育智慧教育平台上的爱课程（中国大学MOOC）课程页，课程大纲逐章逐节可读；学习需在开课平台注册（11 周，2026/10/19–2026/12/29 开课中），平台注册与证书收费本轮未逐项核对（free 记 null）。",
+   "covers": "Ten-chapter syllabus: Ch. 1 IC Physical Design Methodology (1.2 Digital IC Design Flow, 1.3 Design Closure, 1.4 Design Database); Ch. 2 Physical Design Library Construction and Verification (2.1 IC Process and Layout, 2.2 Design Rule Check, 2.3 Electrical Rule Check, 2.4 Layout Parasitic Extraction and Design Simulation, 2.5 Standard Cell Library Creation, 2.6 DC Design and Process Library Lab, 2.7 Innovus Design and Process Library Lab); Ch. 3 Floorplanning and Placement (3.1 Floorplanning and Placement, 3.2 Power Planning, 3.3 Placement, 3.4 Scan Chain Reordering, 3.6 DC Logic Synthesis & Timing Constraints & Floorplanning Lab, 3.7 Innovus Floorplanning and Placement Lab); Ch. 4 Clock Tree Synthesis; Ch. 5 Routing (5.1 Global Routing, 5.2 Detailed Routing, 5.3 Other Special Routing, 5.4 Routing Algorithms, 5.5 ICC-Routing, 5.6 Innovus Routing); Ch. 6 Static Timing Analysis (6.1 Delay Calculation and Parasitic Extraction, 6.2 Parasitics and Delay Format Files, 6.3 Static Timing Analysis, 6.4 Timing Optimization, 6.5 ICC-lab, 6.6 Innovus, 6.7 PT); Ch. 7 Power Analysis; Ch. 8 Signal Integrity Analysis; Ch. 9 Low-Power Design Techniques and Physical Implementation; Ch. 10 Final Chip Verification and Signoff (10.1 Timing Verification, 10.2 Physical Verification and Chip Assembly, 10.3 Logic Equivalence Verification and ECO). There are no chapters on technology mapping, circuit partitioning, or circuit simulation algorithms.",
+   "access": "iCourse (Chinese University MOOC) course page on the National Smart Education Platform for Higher Education; the syllabus is readable chapter by chapter and section by section; studying requires registration on the host platform (11 weeks, running 2026/10/19–2026/12/29). Platform registration and certificate fees were not verified item by item in this round (free set to null).",
    "publisher": "三江学院（爱课程/中国大学MOOC；开课教师 赵俊霞）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "中文（繁体）OCW 录像课：课程大纲要求先修逻辑设计与资料结构；指定用书 S. H. Gerez《Algorithms for VLSI Design Automation》(Wiley 1999) 与 Wang/Chang/Cheng《Electronic Design Automation: Synthesis, Verification, and Test》(2009)；课程目标与评分（4 个程序作业含一个 global router、midterm quiz）。本页未渲染出逐讲列表，讲次名无法逐条核对。",
-   "access": "免费公开（清大开放式课程，影片在 OCW 与 YouTube 频道 NTHUOCW 同步）；本页只渲染课程大纲/评分，讲次列表需页面脚本加载，本轮未取到。",
+   "covers": "Traditional Chinese OCW video course: syllabus requires logic design and data structures as prerequisites; assigned textbooks are S. H. Gerez 'Algorithms for VLSI Design Automation' (Wiley 1999) and Wang/Chang/Cheng 'Electronic Design Automation: Synthesis, Verification, and Test' (2009); states course objectives and grading (4 programming assignments including a global router, midterm quiz). The page did not render an individual lecture list, so lecture titles could not be checked item-by-item.",
+   "access": "Free and public (NTHU OpenCourseWare; videos synced on OCW and the NTHUOCW YouTube channel); this page only renders syllabus/grading, while the lecture list loads via page script and was not retrieved in this round.",
    "publisher": "国立清华大学 开放式课程（授课教师 李炯霆）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "课程材料列表（逻辑综合/逻辑优化/工艺映射、布局含分割与布图规划、布线、时序分析含 STA 与 CPPR、新兴技术含 ML 辅助 EDA 与可制造性）与大纲学时（逻辑综合 8、布局 4、布线 8、时序 8）。页面没有公开课件（slides）链接，按新规则只作参考，不计覆盖。",
-   "access": "免费公开课程页与大纲 PDF；无课件下载，不是可用于自学的教学材料。",
+   "covers": "Lists course materials (logic synthesis / logic optimization / technology mapping, placement including partitioning and floorplanning, routing, timing analysis including STA and CPPR, emerging technologies including ML-assisted EDA and manufacturability) and syllabus hours (logic synthesis 8, placement 4, routing 8, timing 8). The page has no public links to lecture slides, so under the new rule it serves as reference only and is not counted toward coverage.",
+   "access": "Free public course page and syllabus PDF; no slides downloadable, not a self-study instructional material.",
    "publisher": "林亦波（北京大学集成电路学院）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "VLSI Physical Design: From Graph Partitioning to Timing Closure（Kahng, Lienig, Markov, Hu；作者主页章节课件与全书目录）",
+   "title": "VLSI Physical Design: From Graph Partitioning to Timing Closure (Kahng, Lienig, Markov, Hu; chapter slides and full-book table of contents on authors' homepage)",
    "url": "https://www.ifte.de/books/eda/index.html",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "Ch.2 Netlist and System Partitioning（2.4 划分算法、2.5 多级划分）、Ch.3 Chip Planning（3.4 布图表示、3.5 布图规划算法、3.6 引脚分配、3.7 电源地布线）、Ch.4 Global and Detailed Placement（4.3 全局布局、4.4 合法化与详细布局）、Ch.5 Global Routing、Ch.6 Detailed Routing（6.3 通道布线、6.4 开关盒、6.5 OTC/gcell）、Ch.7 Specialized Routing（7.3 时钟布线、7.4 时钟树综合）、Ch.8 Timing Closure（8.2 时序分析与性能约束、8.3 时序驱动布局、8.4 时序驱动布线、8.5 物理综合）。",
-   "access": "作者主页免费提供每章 PDF/PPT 课件与全书目录（Springer 2022 第 2 版，正版书付费、有中文版）。",
+   "covers": "Ch.2 Netlist and System Partitioning (2.4 partitioning algorithms, 2.5 multilevel partitioning), Ch.3 Chip Planning (3.4 floorplan representations, 3.5 floorplanning algorithms, 3.6 pin assignment, 3.7 power/ground routing), Ch.4 Global and Detailed Placement (4.3 global placement, 4.4 legalization and detailed placement), Ch.5 Global Routing, Ch.6 Detailed Routing (6.3 channel routing, 6.4 switchboxes, 6.5 OTC/gcell), Ch.7 Specialized Routing (7.3 clock routing, 7.4 clock tree synthesis), Ch.8 Timing Closure (8.2 timing analysis and performance constraints, 8.3 timing-driven placement, 8.4 timing-driven routing, 8.5 physical synthesis).",
+   "access": "Author's homepage provides free chapter-by-chapter PDF/PPT slides and full book TOC (Springer 2022 2nd ed.; official book is paid, Chinese edition exists).",
    "publisher": "Andrew B. Kahng, Jens Lienig, Igor L. Markov, Jin Hu / Springer",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "VLSI Design Automation（ShanghaiTech SIST，Pingqiang Zhou，Spring 2016 课程站，讲义 PDF）",
+   "title": "VLSI Design Automation (ShanghaiTech SIST, Pingqiang Zhou, Spring 2016 course site, lecture notes PDF)",
    "url": "https://faculty.sist.shanghaitech.edu.cn/faculty/zhoupq/Teaching/Spr16/eda.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程描述与进度表：computational Boolean algebra（BDD、SAT）、two-level and multi-level logic synthesis、technology mapping、physical design（partitioning、floorplanning、placement、routing）、timing analysis、大规模优化启发式（simulated annealing）；进度表第 3 周 Computational Boolean Algebra、第 7 周 Technology Mapping、第 8 周 Placement、第 13 周 Routing、第 15 周 Static Timing Analysis，每块挂 [slides] 讲义链接。",
-   "access": "免费公开课程页（2016 春季学期存档），讲义为英文 PDF 直链；有作业与项目说明。",
+   "covers": "Course description and schedule: computational Boolean algebra (BDD, SAT), two-level and multi-level logic synthesis, technology mapping, physical design (partitioning, floorplanning, placement, routing), timing analysis, large-scale optimization heuristics (simulated annealing); on the schedule, Week 3 Computational Boolean Algebra, Week 7 Technology Mapping, Week 8 Placement, Week 13 Routing, Week 15 Static Timing Analysis, each with [slides] lecture links.",
+   "access": "Free public course page (Spring 2016 archive), lecture notes are direct English PDF links; includes assignments and project descriptions.",
    "publisher": "ShanghaiTech SIST / Pingqiang Zhou",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "KLayout User Manual：Design Rule Checks (DRC) Basics 与 LVS Introduction",
+   "title": "KLayout User Manual: Design Rule Checks (DRC) Basics and LVS Introduction",
    "url": "https://www.klayout.de/doc/manual/drc_basic.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "DRC Basics（最小宽度/间距检查、图层布尔与 sizing、overlap/enclosure/inside/outside 检查、DRC waiving、独立 DRC 引擎）与 LVS Introduction（LVS 脚本剖析、以两管反相器为例从版图提取网表并与原理图比对）。",
-   "access": "免费在线文档（KLayout 官方手册，随软件发布的服务端副本）。",
+   "covers": "DRC Basics (minimum width/spacing checks, layer booleans and sizing, overlap/enclosure/inside/outside checks, DRC waiving, standalone DRC engine) and LVS Introduction (anatomy of an LVS script, extracting a netlist from layout and comparing against schematic using a two-transistor inverter example).",
+   "access": "Free online documentation (official KLayout manual, server copy shipped with the software).",
    "publisher": "KLayout Project（Matthias Köfferlein）",
    "reupload": false,
    "evidence": {
@@ -115,13 +115,13 @@
   {
    "key": "en4",
    "lang": "en",
-   "title": "Electronic Design Automation: Synthesis, Verification, and Test（Wang, Chang, Cheng 编，Morgan Kaufmann 2009）",
+   "title": "Electronic Design Automation: Synthesis, Verification, and Test (edited by Wang, Chang, Cheng, Morgan Kaufmann 2009)",
    "url": "https://shop.elsevier.com/books/electronic-design-automation/wang/978-0-12-374364-0",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "Ch.6 Logic Synthesis in a Nutshell（逻辑综合：两级/多级优化、BDD、SAT、技术映射）、Ch.8 Logic and Circuit Simulation（逻辑仿真与电路仿真，含 SPICE 类数值方法）、Ch.4 Fundamentals of Algorithms、Ch.10 Floorplanning、Ch.11 Placement。",
-   "access": "付费教材（Elsevier/Morgan Kaufmann）；此处只核到出版社销售页的完整章目录，正文未读。",
+   "covers": "Ch.6 Logic Synthesis in a Nutshell (two-level/multi-level optimization, BDD, SAT, technology mapping), Ch.8 Logic and Circuit Simulation (including SPICE-like numerical methods), Ch.4 Fundamentals of Algorithms, Ch.10 Floorplanning, Ch.11 Placement.",
+   "access": "Paid textbook (Elsevier/Morgan Kaufmann); only the full chapter TOC on the publisher's sales page verified here, body text unread.",
    "publisher": "Laung-Terng Wang, Yao-Wen Chang, Kwang-Ting Cheng (eds.) / Morgan Kaufmann",
    "reupload": false,
    "evidence": {
@@ -133,7 +133,7 @@
  ],
  "topics": [
   {
-   "topic": "逻辑综合与布尔优化",
+   "topic": "Logic synthesis & Boolean optimization",
    "stage": "core",
    "zh": [
     {
@@ -145,7 +145,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "Week 3 Computational Boolean Algebra（BDD、SAT）与 course description 的“Two-level and multi-level logic synthesis”",
+     "section": "Week 3 Computational Boolean Algebra (BDD, SAT) and \"Two-level and multi-level logic synthesis\" in the course description",
      "extent": "covered"
     },
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课只在实训里用 DC 做逻辑综合（3.6），没有布尔优化的算法内容，记 partial。"
+   "note": "This Chinese course only uses DC for logic synthesis in practical training (3.6) without Boolean optimization algorithms, marked partial."
   },
   {
-   "topic": "技术映射",
+   "topic": "technology mapping",
    "stage": "core",
    "zh": [],
    "en": [
@@ -168,20 +168,20 @@
     },
     {
      "source": "en4",
-     "section": "Chapter 6 Logic Synthesis in a Nutshell（技术映射一节）",
+     "section": "Chapter 6 Logic Synthesis in a Nutshell (technology mapping section)",
      "extent": "covered"
     }
    ],
-   "note": "中文十章里没有技术映射（工艺映射）章节，记缺口。"
+   "note": "The ten Chinese chapters contain no technology mapping chapter, recorded as a gap."
   },
   {
-   "topic": "电路划分",
+   "topic": "circuit partitioning",
    "stage": "core",
    "zh": [],
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 2 Netlist and System Partitioning（2.3 Optimization Goals、2.4 Partitioning Algorithms、2.5 多级划分框架）",
+     "section": "Chapter 2 Netlist and System Partitioning (2.3 Optimization Goals, 2.4 Partitioning Algorithms, 2.5 multilevel partitioning framework)",
      "extent": "covered"
     },
     {
@@ -190,10 +190,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课的第3章只有布图规划与布局，没有 hypergraph 划分（分割）内容，记缺口。"
+   "note": "Ch. 3 of this Chinese course only covers floorplanning and placement without hypergraph partitioning, recorded as a gap."
   },
   {
-   "topic": "布局",
+   "topic": "placement",
    "stage": "core",
    "zh": [
     {
@@ -205,7 +205,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 3 Chip Planning（3.4 布图表示、3.5 布图规划算法、3.6 引脚分配）、Chapter 4 Global and Detailed Placement（4.3 全局布局、4.4 合法化与详细布局）",
+     "section": "Chapter 3 Chip Planning (3.4 floorplan representations, 3.5 floorplanning algorithms, 3.6 pin assignment), Chapter 4 Global and Detailed Placement (4.3 global placement, 4.4 legalization and detailed placement)",
      "extent": "covered"
     },
     {
@@ -216,7 +216,7 @@
    ]
   },
   {
-   "topic": "布线",
+   "topic": "routing",
    "stage": "core",
    "zh": [
     {
@@ -228,7 +228,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 5 Global Routing、Chapter 6 Detailed Routing（6.3 通道布线、6.4 开关盒、6.5 OTC 与 gcell）、Chapter 7 Specialized Routing（7.3 时钟布线、7.4 时钟树综合）",
+     "section": "Chapter 5 Global Routing, Chapter 6 Detailed Routing (6.3 channel routing, 6.4 switchboxes, 6.5 OTC and gcells), Chapter 7 Specialized Routing (7.3 clock routing, 7.4 clock tree synthesis)",
      "extent": "covered"
     },
     {
@@ -239,7 +239,7 @@
    ]
   },
   {
-   "topic": "静态时序分析",
+   "topic": "static timing analysis",
    "stage": "core",
    "zh": [
     {
@@ -251,7 +251,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 8 Timing Closure（8.2 Timing Analysis and Performance Constraints、8.3 时序驱动布局、8.4 时序驱动布线）",
+     "section": "Chapter 8 Timing Closure (8.2 Timing Analysis and Performance Constraints, 8.3 timing-driven placement, 8.4 timing-driven routing)",
      "extent": "covered"
     },
     {
@@ -262,7 +262,7 @@
    ]
   },
   {
-   "topic": "电路仿真算法",
+   "topic": "circuit simulation algorithms",
    "stage": "core",
    "zh": [],
    "en": [
@@ -272,10 +272,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课从头到尾是物理设计工具流程，没有电路仿真（SPICE/数值积分/牛顿迭代）章节，记缺口。"
+   "note": "This Chinese course is a physical-design tool flow from start to finish and has no chapter on circuit simulation (SPICE / numerical integration / Newton-Raphson), recorded as a gap."
   },
   {
-   "topic": "物理验证",
+   "topic": "physical verification",
    "stage": "core",
    "zh": [
     {
@@ -287,7 +287,7 @@
    "en": [
     {
      "source": "en3",
-     "section": "DRC Basics（最小宽度/间距、布尔与 sizing 图层生成、overlap/enclosure 检查、DRC waiving）与 LVS Introduction（LVS 脚本剖析、反相器版图对原理图）",
+     "section": "DRC Basics (minimum width/spacing, boolean and sizing layer generation, overlap/enclosure checks, DRC waiving) and LVS Introduction (LVS script walkthrough, inverter layout vs. schematic)",
      "extent": "covered"
     }
    ]
@@ -307,10 +307,10 @@
     }
    ],
    "gaps": [
-    "逻辑综合与布尔优化",
-    "技术映射",
-    "电路划分",
-    "电路仿真算法"
+    "Logic synthesis & Boolean optimization",
+    "technology mapping",
+    "circuit partitioning",
+    "circuit simulation algorithms"
    ]
   },
   "en": {
@@ -318,19 +318,19 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先按免费课程进度学方法与手算：Week 3 Computational Boolean Algebra（BDD/SAT）→ Week 7 Technology Mapping → Week 8 Placement（含 partitioning、floorplanning）→ Week 13 Routing → Week 15 Static Timing Analysis，并完成讲义里的算法练习。"
+     "read": "First follow the free course schedule to learn methods and hand calculations: Week 3 Computational Boolean Algebra (BDD/SAT) → Week 7 Technology Mapping → Week 8 Placement (including partitioning, floorplanning) → Week 13 Routing → Week 15 Static Timing Analysis, and complete the algorithm exercises in the notes."
     },
     {
      "source": "en1",
-     "read": "再按 Kahng 等的章节课件补物理设计算法：Ch.2 划分（2.4 算法、2.5 多级）→ Ch.3 布图规划（3.4 表示、3.5 算法）→ Ch.4 全局与详细布局 → Ch.5–6 全局与详细布线 → Ch.7 专用布线（时钟树）→ Ch.8 时序收敛（8.2 时序分析）。"
+     "read": "Next follow the chapter slides of Kahng et al. to supplement physical design algorithms: Ch. 2 partitioning (2.4 algorithms, 2.5 multilevel) → Ch. 3 floorplanning (3.4 representations, 3.5 algorithms) → Ch. 4 global and detailed placement → Ch. 5–6 global and detailed routing → Ch. 7 specialized routing (clock trees) → Ch. 8 timing closure (8.2 timing analysis)."
     },
     {
      "source": "en4",
-     "read": "读 Ch.6 Logic Synthesis in a Nutshell 把两级/多级优化、BDD、SAT 与技术映射串起来，再读 Ch.8 Logic and Circuit Simulation 学 SPICE 类仿真算法（改进节点法、数值积分、牛顿迭代）。"
+     "read": "Read Ch. 6 Logic Synthesis in a Nutshell to connect two-level/multilevel optimization, BDDs, SAT, and technology mapping, then read Ch. 8 Logic and Circuit Simulation to learn SPICE-style simulation algorithms (modified nodal analysis, numerical integration, Newton iteration)."
     },
     {
      "source": "en3",
-     "read": "按 DRC Basics 与 LVS Introduction 各写一段脚本：先用 DRC 检查最小宽度/间距与包围，再用 LVS 提取网表与原理图比对，完成一次物理验证。"
+     "read": "Write one script each following DRC Basics and LVS Introduction: first use DRC to check minimum width/spacing and enclosure, then use LVS to extract the netlist and compare against the schematic to complete one physical verification run."
     }
    ],
    "gaps": []
@@ -390,30 +390,30 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "逻辑综合与布尔优化",
+   "topic": "Logic synthesis & Boolean optimization",
    "source": "en2",
-   "reason": "中文这门课只在 3.6 实训里用 DC 做逻辑综合，没有布尔优化的算法内容；中文侧也没有以 EDA 算法为名的可核课程（林亦波课程页无课件、清大 OCW 讲次取不到）。上海科技大学课程页第 3 周的 Computational Boolean Algebra 讲义有 BDD/SAT 与两级/多级逻辑综合。",
+   "reason": "This Chinese course only uses Design Compiler (DC) for logic synthesis in Lab 3.6 without covering Boolean optimization algorithms; no verifiable Chinese courses titled EDA algorithms were found (Yibo Lin's course page has no lecture notes, and NTHU OCW lecture listings could not be retrieved). Week 3's Computational Boolean Algebra lecture notes on ShanghaiTech University's course page cover BDD/SAT and two-level/multi-level logic synthesis.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "技术映射",
+   "topic": "technology mapping",
    "source": "en2",
-   "reason": "中文十章里没有技术映射章节；英文课程第 7 周的 Technology Mapping 讲义与 Elsevier 第 6 章都有。",
+   "reason": "None of the ten Chinese chapters cover technology mapping; both the Week 7 Technology Mapping lecture notes in the English course and Chapter 6 of the Elsevier book cover it.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "电路划分",
+   "topic": "circuit partitioning",
    "source": "en1",
-   "reason": "中文这门课第 3 章只有布图规划与布局，没有 hypergraph 划分；Kahng 等第 2 章 Chapter 2 Netlist and System Partitioning 有 2.4 划分算法与 2.5 多级划分。",
+   "reason": "Chapter 3 of this Chinese course only covers floorplanning and placement without hypergraph partitioning; Kahng et al. Chapter 2 Netlist and System Partitioning covers partitioning algorithms in 2.4 and multi-level partitioning in 2.5.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "电路仿真算法",
+   "topic": "circuit simulation algorithms",
    "source": "en4",
-   "reason": "中文这门课全程是物理设计工具流程，没有电路仿真；Elsevier《Electronic Design Automation》第 8 章 Logic and Circuit Simulation 讲逻辑与电路仿真（含 SPICE 类数值方法）。",
+   "reason": "This Chinese course focuses entirely on physical design tool flows with no circuit simulation; Elsevier's Electronic Design Automation Ch. 8 Logic and Circuit Simulation covers logic and circuit simulation (including SPICE-like numerical methods).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

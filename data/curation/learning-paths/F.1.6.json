@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "MIT 6.890（Fall 2014）以“hardness proofs”为主线：参数化复杂性（FPT 与 W 层级）、ETH/SETH 下的下界、3SUM/APSP 等细粒度归约与条件性下界、以及 P/NP 之外的复杂度假设。课程站公开讲义与习题，但核化（kernelization）与核下界不在其中。",
-   "access": "OCW 免费，无需注册；有全套讲义、讲课视频、习题与项目说明，页面可下载。英文字幕状态未逐讲核对（OCW 部分讲次提供 transcript）。",
+   "covers": "MIT 6.890 (Fall 2014) centers on 'hardness proofs': parameterized complexity (FPT and the W-hierarchy), lower bounds under ETH/SETH, fine-grained reductions and conditional lower bounds such as 3SUM/APSP, and complexity assumptions beyond P vs. NP. The course site publishes lecture notes and problem sets, though kernelization and kernel lower bounds are not included.",
+   "access": "Free on OCW, no registration required; full lecture notes, lecture videos, problem sets, and project descriptions downloadable from the page. English subtitle status not checked per lecture (OCW provides transcripts for some lectures).",
    "publisher": "MIT OpenCourseWare（Erik Demaine）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/pages/calendar/",
@@ -30,8 +30,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第2章2.2.2讲FPT与核心化定义、两者等价、多项式核与核下界；2.3.1讲皇冠分解；第5章给反馈集问题的核化实例。W层级与ETH/SETH有定义及例子，具体细粒度归约仍需其他材料。",
-   "access": "作者 GitHub Pages 公开 PDF，免费；研究级学位论文，不是入门教材，先读绪论与第 2 章基础段。",
+   "covers": "Ch. 2 section 2.2.2 covers definitions of FPT and kernelization, equivalence between the two, polynomial kernels, and kernel lower bounds; 2.3.1 covers crown decomposition; Ch. 5 gives kernelization examples for feedback set problems. W-hierarchy and ETH/SETH are defined with examples, though concrete fine-grained reductions still require other materials.",
+   "access": "Public PDF on the author's GitHub Pages, free; research-level thesis, not an introductory textbook—read the introduction and Ch. 2 background section first.",
    "publisher": "白天（电子科技大学，导师肖鸣宇）",
    "evidence": {
     "url": "https://tianbaics.github.io/Dissertation.pdf",
@@ -42,13 +42,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Parameterized Algorithms（Cygan, Fomin, Kowalik, Lokshtanov, Marx, Pilipczuk, Pilipczuk, Saurabh；Springer 2015，作者站点公开的免费全书 PDF）",
+   "title": "Parameterized Algorithms (Cygan, Fomin, Kowalik, Lokshtanov, Marx, Pilipczuk, Pilipczuk, Saurabh; Springer 2015, free full-book PDF publicly available on authors' site)",
    "url": "https://www.mimuw.edu.pl/~malcin/book/parameterized-algorithms.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "Part I 基础工具：第 1 章 Introduction（FPT 定义与参数化视角）、第 2 章 Kernelization（2.1 形式定义起，核与 kernelization 的定义与基本构造）、第 5 章 Randomized methods；Part II 进阶算法（第 9 章 advanced kernelization 技术、第 10 章代数技术、第 11 章 treewidth 上 DP 加速、第 12 章 matroids）；Part III 下界：第 13 章 Fixed-parameter intractability（13.1 参数化归约、13.3 The W-hierarchy、13.5 W[1]/W[2]-完全问题）、第 14 章 Lower bounds based on the Exponential-Time Hypothesis（14.1 ETH 的动机与基本结果）、第 15 章 核下界（composition 与 polynomial-parameter transformations，证明 Longest Path 等问题没有多项式核）。",
-   "access": "作者站点免费 PDF 全书（约 100 万字符正文，可下载阅读）；Springer 纸质/电子版需购买。英文。",
+   "covers": "Part I Basic Tools: Ch. 1 Introduction (FPT definition and parameterized perspective), Ch. 2 Kernelization (starting from formal definitions in 2.1, definition and basic constructions of kernels and kernelization), Ch. 5 Randomized methods; Part II Advanced Algorithms (Ch. 9 advanced kernelization techniques, Ch. 10 algebraic techniques, Ch. 11 speeding up DP on treewidth, Ch. 12 matroids); Part III Lower Bounds: Ch. 13 Fixed-parameter intractability (13.1 parameterized reductions, 13.3 The W-hierarchy, 13.5 W[1]/W[2]-complete problems), Ch. 14 Lower bounds based on the Exponential-Time Hypothesis (14.1 motivation and basic results for ETH), Ch. 15 Kernel lower bounds (composition and polynomial-parameter transformations, proving problems like Longest Path have no polynomial kernel).",
+   "access": "Free full-book PDF on the author's site (approx. 1M characters of body text, downloadable for reading); Springer print/e-book edition requires purchase. In English.",
    "publisher": "Marek Cygan 等八人（华沙大学/伯尔尼大学/乌得勒支大学等），Springer-Verlag",
    "reupload": false,
    "official_search": "",
@@ -67,8 +67,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "目录可核到章/节：第 1 章 导引；第 2 章 参数计算简介（2.1 NP 完全理论、2.2 固定参数可解、2.3 固定参数不可解、2.4 固定参数枚举、2.5 参数化方法）；第 3 章 核心化（3.1 NT 定理与基于最大匹配/线性规划的 NT 算法、3.2 皇冠分解、3.3 极值归纳技术、3.4 随机方法、3.5 基于低度点的核心化、3.6 核下界技术：对偶性方法/基于复杂性理论假设的方法/基于参数化规约）；第 4 章 分支搜索法；第 5 章 迭代压缩和局部贪婪；第 6 章 随机参数算法设计技术（含确定化方法与 (n,k)-Universal Set）；第 7 章 彩色编码；第 8 章 平面图参数算法设计技术（8.1 平面图上的核心化技术）。",
-   "access": "需购买（科学出版社纸本，本页所在微信读书版本显示“本书已下架，内容不再支持阅读”，只能看到目录，未购买）；简体中文。",
+   "covers": "Verified chapter/section TOC: Ch. 1 Introduction; Ch. 2 Introduction to Parameterized Computation (2.1 NP-completeness theory, 2.2 fixed-parameter tractability, 2.3 fixed-parameter intractability, 2.4 fixed-parameter enumeration, 2.5 parameterization methods); Ch. 3 Kernelization (3.1 NT theorem and maximum-matching/LP-based NT algorithms, 3.2 crown decomposition, 3.3 extremal induction techniques, 3.4 randomized methods, 3.5 low-degree-vertex kernelization, 3.6 kernel lower-bound techniques: duality / complexity-theoretic assumptions / parameterized reductions); Ch. 4 Bounded Search Trees; Ch. 5 Iterative Compression and Local Greedy; Ch. 6 Randomized Parameterized Algorithm Design Techniques (including derandomization and (n,k)-Universal Sets); Ch. 7 Color Coding; Ch. 8 Parameterized Algorithm Design Techniques for Planar Graphs (8.1 kernelization techniques on planar graphs).",
+   "access": "Requires purchase (Science Press print edition; the WeRead version at this page shows \"This book has been taken down and reading is no longer supported\", only TOC is visible, not purchased); Simplified Chinese.",
    "publisher": "王建新、冯启龙；科学出版社《信息科学技术学术着作丛书》",
    "reupload": false,
    "official_search": "",
@@ -87,8 +87,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "先配《参数计算导论》理解W层级，再读本书2.5.1–2.5.3比较参数困难性、指数时间假设和核化下界。未核到3SUM/APSP中文教学，另保留该项英文补读。",
-   "access": "已核中文版本及公开目录；目录免费，完整教材须购买或合法借阅，本轮未读收费全文。",
+   "covers": "Pair with 'Introduction to Parameterized Complexity' to understand the W-hierarchy, then read Sections 2.5.1–2.5.3 of this book to compare parameterized intractability, the Exponential Time Hypothesis, and kernelization lower bounds. No Chinese-language instruction on 3SUM/APSP was verified, so English supplementary reading is retained for that item.",
+   "access": "Verified Chinese edition and public table of contents; table of contents is free, complete textbook must be purchased or legally borrowed, paid full text not read in this round.",
    "publisher": "作者或出版社官方来源",
    "evidence": {
     "url": "https://ebooks.cmpbook.com/detail?id=28145",
@@ -100,7 +100,7 @@
  ],
  "topics": [
   {
-   "topic": "固定参数可解性与核化",
+   "topic": "Fixed-parameter tractability & kernelization",
    "stage": "core",
    "zh": [
     {
@@ -117,19 +117,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 13–14 只讲参数化复杂度的层级与下界；FPT 算法设计与核化不在课程内",
+     "section": "Session 13–14 covers only parameterized complexity hierarchy and lower bounds; FPT algorithm design and kernelization are not in the course",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "第 2 章 Kernelization（2.1 形式定义及后续构造）、第 9 章 advanced kernelization、第 15 章 核下界",
+     "section": "Chapter 2 Kernelization (2.1 formal definition and subsequent constructions), Chapter 9 advanced kernelization, Chapter 15 kernelization lower bounds",
      "extent": "covered"
     }
    ],
-   "note": "复核更正：作者采用“核心化”译名，不能用“核化”零命中判定未讲。免费论文2.2.2、2.3.1和第5章组合讲定义、构造与实例；中文参数计算专着保留为系统备选。"
+   "note": "Verification correction: the author uses the longer Chinese translation for kernelization (\"hexinhua\" rather than \"hehua\"), so zero hits for the shorter term cannot be used to judge it uncovered. Sections 2.2.2, 2.3.1, and Ch. 5 of the free thesis together teach definitions, constructions, and examples; the Chinese parameterized-computation monograph is retained as a systematic backup."
   },
   {
-   "topic": "W 层级与 ETH 下界",
+   "topic": "W-hierarchy & ETH lower bounds",
    "stage": "core",
    "zh": [
     {
@@ -155,10 +155,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有定义与包含链但没有 ETH 下的具体下界证明；英文两讲有归约与证明。；r7-zh1 的 2.3 节讲固定参数不可解（W 层级一侧），但目录层面看不到 ETH 假设下的下界推导；3.6.2 只把“复杂性理论假设”用于核下界。原中文来源（白天博士论文）第 2 章给出 W 层级包含关系与 W[t]-完全例子、绪论只把 ETH/SETH 作背景点名。两者合起来 W 层级可学，ETH 下界的系统讲授仍缺，故本知识点记 partial 并列入 unresolved。；补充同语言具体教学章节，与既有主课组合学习。"
+   "note": "Chinese had definitions and inclusion chains without concrete lower-bound proofs under ETH; two English lectures cover reductions and proofs; r7-zh1 Section 2.3 covers fixed-parameter intractability (the W-hierarchy side), but no lower-bound derivations under ETH are visible at the TOC level, and 3.6.2 only uses \"complexity-theoretic assumptions\" for kernel lower bounds. The original Chinese source (Bai Tian's PhD thesis) Ch. 2 gives W-hierarchy inclusions and W[t]-complete examples, while the introduction only mentions ETH/SETH as background. Combined, the W-hierarchy can be studied, while systematic instruction on ETH lower bounds remains missing, so this item is recorded as partial and listed in unresolved; supplemented with specific same-language instructional chapters to be studied alongside existing main courses."
   },
   {
-   "topic": "条件性复杂度界（SETH/3SUM/APSP）与细粒度归约",
+   "topic": "conditional complexity bounds (SETH/3SUM/APSP) & fine-grained reductions",
    "stage": "core",
    "zh": [
     {
@@ -170,7 +170,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 14 讲 ETH（Calendar 无单列 SETH 讲次）",
+     "section": "Session 14 covers ETH (no standalone SETH session in Calendar)",
      "extent": "partial"
     },
     {
@@ -180,11 +180,11 @@
     },
     {
      "source": "en1",
-     "section": "Session 21 3SUM & APSP（细粒度归约）",
+     "section": "Session 21 3SUM & APSP (fine-grained reductions)",
      "extent": "covered"
     }
    ],
-   "note": "SETH 两侧都只是提到：中文在绪论背景段，英文课程以 ETH 为主，SETH 未单列。；中文论文没有 3SUM 内容。；中文侧无 APSP 与细粒度归约。"
+   "note": "SETH is only mentioned in passing on both sides: in the introductory background section on the Chinese side, while the English course focuses mainly on ETH without a separate SETH unit.; The Chinese paper has no 3SUM content.; There is no APSP or fine-grained reduction on the Chinese side."
   }
  ],
  "routes": {
@@ -217,7 +217,7 @@
     }
    ],
    "gaps": [
-    "条件性复杂度界（SETH/3SUM/APSP）与细粒度归约"
+    "conditional complexity bounds (SETH/3SUM/APSP) & fine-grained reductions"
    ]
   },
   "en": {
@@ -225,11 +225,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Session 13（W 层级）→14（ETH 与平面问题）→21（3SUM & APSP）按序看讲义与视频，先补 Session 4–9 的 SAT/平面 SAT 归约作前置"
+     "read": "Watch notes and videos in order for Session 13 (W hierarchy) → 14 (ETH and planar problems) → 21 (3SUM & APSP), first reviewing SAT/planar SAT reductions from Sessions 4–9 as prerequisites."
     },
     {
      "source": "r7-en1",
-     "read": "先读第 1–2 章建立 FPT 与核的定义，并做第 2 章的核化构造练习；跳到第 9 章看进阶核化（min-max/概率方法/平面图），再读第 13 章 13.1–13.5 建立参数化归约与 W 层级，最后读第 14 章（ETH 下界）与第 15 章（核下界、composition），把“算法—不可解—核下界”三条线接起来。"
+     "read": "First read Ch. 1–2 to establish definitions of FPT and kernels, and complete the Ch. 2 kernelization construction exercises; jump to Ch. 9 for advanced kernelization (min-max/probabilistic methods/planar graphs), then read Ch. 13 (13.1–13.5) for parameterized reductions and the W-hierarchy, and finally read Ch. 14 (ETH lower bounds) and Ch. 15 (kernel lower bounds, composition) to connect the three threads of \"algorithms—intractability—kernel lower bounds\"."
     }
    ],
    "gaps": []
@@ -348,9 +348,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "条件性复杂度界（SETH/3SUM/APSP）与细粒度归约",
+   "topic": "conditional complexity bounds (SETH/3SUM/APSP) & fine-grained reductions",
    "source": "en1",
-   "reason": "中文文字、视频及付费渠道已检索。《算法分析进阶》第2.5节可补W[1]、ETH/SETH与核化下界，但本轮仍未核到把SETH、3SUM、APSP及细粒度归约一并讲清的中文教学。该组合项继续读MIT 6.890相应讲次；这表示本轮未补齐，不表示中文教学不存在。",
+   "reason": "Chinese text, video, and paid channels have been searched. Section 2.5 of Advanced Algorithm Analysis covers W[1], ETH/SETH, and kernelization lower bounds, but no Chinese instruction covering SETH, 3SUM, APSP, and fine-grained reductions together was verified in this round. Keep reading the corresponding MIT 6.890 lectures for this combined topic; this means it was not filled in this round, not that Chinese instruction does not exist.",
    "searched_channels": [
     "text",
     "video",
@@ -360,7 +360,7 @@
   }
  ],
  "name": "参数化与细粒度复杂度",
- "description": "固定参数可解性与核化、W 层级与 ETH 下界、条件性复杂度界（SETH/3SUM/APSP）与细粒度归约。",
+ "description": "Fixed-parameter tractability & kernelization; W-hierarchy & ETH lower bounds; conditional complexity bounds (SETH/3SUM/APSP) & fine-grained reductions",
  "applied_additions": [
   "review/pi-additions/F.1.6.json@5de5fd15b9",
   "review/main-additions/F.1.6.json@244668cd47",

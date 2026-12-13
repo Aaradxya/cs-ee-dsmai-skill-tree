@@ -2,7 +2,7 @@
  "id": "E.3.6",
  "checkedAt": "2026-11-22",
  "name": "新能源发电与储能",
- "description": "光伏电池与光伏系统、最大功率点跟踪、风力机与风电机组、并网变流器、储能技术与电池模型、电池管理系统、微电网与能量管理。",
+ "description": "Photovoltaic cells & PV systems; maximum power point tracking; wind turbines & generators; grid-connected inverters; energy storage & battery models; battery management systems; microgrids & energy management",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "七章逐节大纲可读：第一章 概论（1.1 太阳能的优势和缺点、1.2 太阳能光伏发电系统的组成）；第二章 太阳与太阳能（2.1–2.4）；第三章 太阳能光伏发电原理（3.1 P-n 结、3.2 光伏效应、3.3 太阳电池的结构、3.4 太阳电池的技术参数、3.5 太阳能电池的伏-安特性及等效电路、3.6 太阳能电池组件设计）；第四章 蓄电池（4.1 概述、4.2–4.3 铅蓄电池的结构和工作原理、4.4 VRLA 蓄电池的充放电特性、4.5 使用和维护）；第五章 控制器（5.1 概念及功能、5.2–5.3 蓄电池充放电特性、5.4 光伏控制器的电路原理）；第六章 逆变器（6.1 概念及分类、6.2 电路构成、6.3 SPWM 逆变原理、6.4 并网逆变器的电路原理、6.5 技术参数、6.6 选用）；第七章 光伏应用技术（7.1 系统设计、7.2 方阵前后安装距离、7.3 太阳电池设计计算）。覆盖光伏电池与光伏系统（第三、七章）、并网变流器（6.3–6.4），蓄电池章只讲铅酸/VRLA，属储能技术与电池模型的 partial。大纲里没有最大功率点跟踪的独立节（MPPT 只在“控制器”章的功能里涉及，未见专节），也没有电池管理与微电网。",
-   "access": "国家高等教育智慧教育平台课程页免费看简介与逐章大纲；课程在学银在线开课（2026/01/20–2026/07/20，26 周，已结课），看视频需在开课平台注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Seven-chapter section-by-section syllabus available: Ch. 1 Introduction (1.1 advantages and disadvantages of solar energy, 1.2 composition of solar PV power systems); Ch. 2 Sun and Solar Energy (2.1–2.4); Ch. 3 Principles of Solar PV Power Generation (3.1 p-n junction, 3.2 photovoltaic effect, 3.3 solar cell structure, 3.4 technical parameters of solar cells, 3.5 I-V characteristics and equivalent circuit of solar cells, 3.6 PV module design); Ch. 4 Storage Batteries (4.1 overview, 4.2–4.3 structure and working principle of lead-acid batteries, 4.4 charge/discharge characteristics of VRLA batteries, 4.5 usage and maintenance); Ch. 5 Controllers (5.1 concepts and functions, 5.2–5.3 battery charge/discharge characteristics, 5.4 circuit principles of PV controllers); Ch. 6 Inverters (6.1 concepts and classification, 6.2 circuit topology, 6.3 SPWM inversion principles, 6.4 circuit principles of grid-tied inverters, 6.5 technical specs, 6.6 selection); Ch. 7 PV Application Technology (7.1 system design, 7.2 array row spacing, 7.3 solar cell design calculations). Covers PV cells and PV systems (Ch. 3, 7) and grid-tied converters (6.3–6.4); the battery chapter covers only lead-acid/VRLA, giving partial coverage of energy storage and battery modeling. The syllabus has no standalone section on maximum power point tracking (MPPT is only mentioned under controller functions without a dedicated section), nor does it cover battery management or microgrids.",
+   "access": "Free to view the description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page; hosted on Xueyin Online (2026/01/20–2026/07/20, 26 weeks, concluded), watching videos requires registration on the host platform, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "福建农林大学（开课高校）；主讲 张斌、郑清洪、欧阳新华",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "补 zh1 没有的风电部分，七章逐节可读：1 绪论（风能利用与风电技术现状、标准）；风能及其转换原理（2.1 风的种类及其特性、2.4 风能转换基本原理、2.5 风力机的特性）；3 风力发电机组的结构（3.1 水平轴风电机组概述、3.2 风轮、3.3 传动系统、3.4 机舱与偏航系统、3.5 塔架与基础）；4 风力发电机（4.1 工作原理与系统中的发电机、4.2 并网同步风力发电机、4.3 并网异步风力发电机、4.4 并网低速永磁直驱型）；5 风力发电机组的控制及安全保护（5.1–5.6）；6 垂直轴风力发电机组；7 离网风力发电系统（7.3 互补发电系统、7.4 储能装置）。覆盖风力机与风电机组；储能装置只在 7.4 一节（partial）。",
-   "access": "智慧教育平台课程页免费看简介与逐节大纲；课程在学银在线开课（2026/08/31–2027/02/27，26 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Supplements the wind power portion missing from zh1, with seven chapters readable section by section: 1 Introduction (current status and standards of wind energy utilization and wind power technology); 2 Wind Energy and Conversion Principles (2.1 Types and Characteristics of Wind, 2.4 Basic Principles of Wind Energy Conversion, 2.5 Wind Turbine Characteristics); 3 Structure of Wind Turbine Generator Systems (3.1 Overview of Horizontal-Axis Wind Turbines, 3.2 Rotor, 3.3 Drivetrain, 3.4 Nacelle and Yaw System, 3.5 Tower and Foundation); 4 Wind Power Generators (4.1 Operating Principles and Generators in Systems, 4.2 Grid-Connected Synchronous Wind Generators, 4.3 Grid-Connected Asynchronous Wind Generators, 4.4 Grid-Connected Low-Speed Direct-Drive Permanent Magnet Type); 5 Control and Safety Protection of Wind Turbine Generator Systems (5.1-5.6); 6 Vertical-Axis Wind Turbine Generator Systems; 7 Off-Grid Wind Power Systems (7.3 Hybrid Power Generation Systems, 7.4 Energy Storage Devices). Covers wind turbines and wind generator sets; energy storage devices appear only in Section 7.4 (partial).",
+   "access": "Free to view description and section-by-section syllabus on the Smart Education Platform course page; hosted on Xueyin Online (2026/08/31–2027/02/27, 26 weeks, in progress), watching videos requires registration, whether fees apply not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "常州工学院（开课高校）；主讲 代兰花",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述逐章写明：第一章 绪论（能量转换与储存利用、化学储能、相变储能、新能源技术中的储能）；第二章 储热原理与技术；第三章 相变材料与相变储能技术；第四章 铅酸电池（工作原理、分类、材料、设计与制造、测试技术及应用）；第五章 镍基二次碱性电池；第六章 锂离子电池（工作原理、材料、设计制造、测试、安全性）；第七章 其他类型储能材料与技术（机械能储存、超导储电、压缩空气、金属-空气电池、超级电容器）；第八章 储能控制技术（电池管理系统、太阳能光伏系统中的储能控制技术、光伏逆变器）。覆盖储能技术与电池模型（第四、五、六、七章的电池工作原理与测试）；电池管理系统只在第八章的概述文字里点到，课程页“课程大纲”栏是空的，没有节级目录，故记 partial。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书付费）。课程页“课程大纲”栏为空，章级内容来自“课程概述”对每章的说明；中文字幕未核对。",
+   "covers": "Course overview specifies chapter by chapter: Chapter 1 Introduction (energy conversion, storage and utilization, chemical energy storage, phase-change energy storage, energy storage in renewable energy technologies); Chapter 2 Principles and Technologies of Thermal Energy Storage; Chapter 3 Phase-Change Materials and Phase-Change Energy Storage Technology; Chapter 4 Lead-Acid Batteries (operating principles, classification, materials, design and manufacturing, testing techniques, and applications); Chapter 5 Nickel-Based Secondary Alkaline Batteries; Chapter 6 Lithium-Ion Batteries (operating principles, materials, design and manufacturing, testing, safety); Chapter 7 Other Energy Storage Materials and Technologies (mechanical energy storage, superconducting magnetic energy storage, compressed air, metal-air batteries, supercapacitors); Chapter 8 Energy Storage Control Technologies (battery management systems, energy storage control technologies in solar PV systems, PV inverters). Covers energy storage technologies and battery models (battery operating principles and testing in Chapters 4, 5, 6, and 7); battery management systems are only mentioned in the overview text for Chapter 8, and the course page's \"Syllabus\" field is empty with no section-level table of contents, so it is marked partial.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate paid). The \"Course Syllabus\" tab is empty; chapter-level content comes from per-chapter descriptions in \"Course Overview\"; Chinese subtitles unchecked.",
    "publisher": "高等教育出版社 / 智慧高教平台（中国大学MOOC 专题课程，页面署“中国大学MOOC”平台方）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "补微电网与光伏/风电的入门对照：2 分布式能源系统及智能化（2.1 电力系统的构成、2.2 智能电网、2.3 分布式发电和智能微电网）；3 光与能量转换（3.2.2 光伏发电原理、3.2.3 光伏组件性能参数、3.2.4 光伏发电系统家族、3.2.6 蓄电池的串并联设计、3.3 并网光伏发电系统简单设计、3.4 离网光伏发电系统简单设计）；4 风与能量转换（4.2 风能转换基本原理、4.3 风力发电原理及其性能参数）。微电网只有 2.3 一节、能量管理没有专门讲次，故微电网与能量管理记 partial；光伏/风电可作入门复习。",
-   "access": "智慧教育平台课程页免费看简介与逐节大纲；课程在中国大学MOOC（16 周，页面显示已结课），看视频需注册，是否收费本轮未核对（free 记 null）。",
+   "covers": "Supplements introductory cross-reference for microgrids and solar PV/wind power: 2 Distributed Energy Systems and Smart Grid (2.1 Composition of Power Systems, 2.2 Smart Grids, 2.3 Distributed Generation and Smart Microgrids); 3 Light and Energy Conversion (3.2.2 Principles of PV Power Generation, 3.2.3 PV Module Performance Parameters, 3.2.4 PV System Families, 3.2.6 Series-Parallel Battery Bank Design, 3.3 Simple Design of Grid-Connected PV Systems, 3.4 Simple Design of Off-Grid PV Systems); 4 Wind and Energy Conversion (4.2 Basic Principles of Wind Energy Conversion, 4.3 Wind Power Generation Principles and Performance Parameters). Microgrids only appear in Section 2.3 with no dedicated lecture on energy management, so microgrids and energy management are marked partial; PV/wind can serve as an introductory review.",
+   "access": "Free to view description and section-by-section syllabus on the Smart Education Platform course page; hosted on Chinese University MOOC (16 weeks, page shows concluded), watching videos requires registration, whether fees apply not verified in this round (free set to null).",
    "publisher": "广州城市理工学院（开课高校）",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Renewable and Efficient Electric Power Systems, 3rd Edition（Gilbert M. Masters, Kevin F. Hsu；Wiley-IEEE Press 2023，出版社目录 PDF）",
+   "title": "Renewable and Efficient Electric Power Systems, 3rd Edition (Gilbert M. Masters, Kevin F. Hsu; Wiley-IEEE Press 2023, publisher table of contents PDF)",
    "url": "https://www.wiley.com/en-us/shop/general-energy/renewable-and-efficient-electric-power-systems-3rd-edition-p-9781119847120",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "出版社公开的 Contents PDF 逐章逐节可读：5 Photovoltaic Materials and Electrical Characteristics（5.4 Equivalent Circuits for PV Cells、5.5 From Cells to Modules to Arrays、5.6 The PV I–V Curve Under Standard Test Conditions、5.7 Impacts of Temperature and Insolation、5.9 Maximum Power Point Trackers—5.9.1 The Buck–Boost Converter、5.9.2 MPPT Controllers）；6 Photovoltaic Systems（6.2 Physical Components in a Behind-the-Meter, Grid-Connected System、6.3 Predicting Performance）；7 Wind Power Systems（7.2 Wind Turbine Technology: Rotors、7.3 Generators、7.4 Power in the Wind、7.5 Wind Turbine Power Curves）；3.9 Power Electronics（3.9.1 AC-to-DC Conversion、3.9.2 DC-to-DC Conversions、3.9.3 DC-to-AC Inverters）、3.10 Back-To-Back Voltage-Source Converter；10 Energy Storage: Batteries, Fuel Cells, and Hydrogen（10.2 The Need for Energy Storage、10.3 Battery Basics、10.4 Lithium-Ion Batteries、10.6 Producing Battery Modules and Packs、10.9 Battery Storage Capacity、10.10 Coulombic Efficiency、10.13 Utility-Scale Batteries）；11 Microgrids（11.1 Introduction、11.2 Microgrids for Local Resilience、11.4 Off-Grid Solar PV with Battery Systems、11.6 Distributed Energy Resources）。覆盖简介除电池管理系统外的六项；微电网一章没有以“energy management system”为名的节，调度只在 11.6 分布式能源资源里涉及。",
-   "access": "Wiley 在售纸本/电子书（价格本轮未核）；Contents PDF 由 Wiley 媒体服务器公开提供，只核到目录，正文未读。",
+   "covers": "Publisher's public Contents PDF readable chapter-by-chapter and section-by-section: 5 Photovoltaic Materials and Electrical Characteristics (5.4 Equivalent Circuits for PV Cells, 5.5 From Cells to Modules to Arrays, 5.6 The PV I–V Curve Under Standard Test Conditions, 5.7 Impacts of Temperature and Insolation, 5.9 Maximum Power Point Trackers—5.9.1 The Buck–Boost Converter, 5.9.2 MPPT Controllers); 6 Photovoltaic Systems (6.2 Physical Components in a Behind-the-Meter, Grid-Connected System, 6.3 Predicting Performance); 7 Wind Power Systems (7.2 Wind Turbine Technology: Rotors, 7.3 Generators, 7.4 Power in the Wind, 7.5 Wind Turbine Power Curves); 3.9 Power Electronics (3.9.1 AC-to-DC Conversion, 3.9.2 DC-to-DC Conversions, 3.9.3 DC-to-AC Inverters), 3.10 Back-To-Back Voltage-Source Converter; 10 Energy Storage: Batteries, Fuel Cells, and Hydrogen (10.2 The Need for Energy Storage, 10.3 Battery Basics, 10.4 Lithium-Ion Batteries, 10.6 Producing Battery Modules and Packs, 10.9 Battery Storage Capacity, 10.10 Coulombic Efficiency, 10.13 Utility-Scale Batteries); 11 Microgrids (11.1 Introduction, 11.2 Microgrids for Local Resilience, 11.4 Off-Grid Solar PV with Battery Systems, 11.6 Distributed Energy Resources). Covers six of the summary items (excluding battery management systems); the microgrids chapter has no section named \"energy management system\", and dispatch is only touched upon under 11.6 Distributed Energy Resources.",
+   "access": "Print/e-book for sale by Wiley (price unchecked in this round); Contents PDF publicly provided by the Wiley media server; only TOC verified, body text unread.",
    "publisher": "Wiley-IEEE Press",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Battery Management Systems, Volume II: Equivalent-Circuit Methods（Gregory L. Plett；Artech House 2015，出版社目录页）",
+   "title": "Battery Management Systems, Volume II: Equivalent-Circuit Methods (Gregory L. Plett; Artech House 2015, publisher catalog page)",
    "url": "https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P2192.aspx",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "出版社 Contents 列章：Battery-Management-System Requirements；Simulating Battery Packs；Battery State Estimation；Battery Health Estimation；Cell Balancing；Voltage-Based Power-Limit Estimation；Physics-Based Optimal Controls。补简介的电池管理系统（需求、电池组仿真、SOC/SOH 估计、均衡），也是科罗拉多大学科罗拉多斯普林斯分校 Plett 的 BMS 三卷本之一。",
-   "access": "Artech House 在售（价格本轮未核）；只核到章级目录，正文未读。",
+   "covers": "Publisher Contents lists chapters: Battery-Management-System Requirements; Simulating Battery Packs; Battery State Estimation; Battery Health Estimation; Cell Balancing; Voltage-Based Power-Limit Estimation; Physics-Based Optimal Controls. Fills the summary's battery management system gap (requirements, battery pack simulation, SOC/SOH estimation, balancing), and is one volume of the three-volume BMS series by Plett at the University of Colorado Colorado Springs.",
+   "access": "For sale by Artech House (price unchecked in this round); only the chapter-level table of contents was verified, body text unread.",
    "publisher": "Artech House",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "光伏电池与光伏系统",
+   "topic": "Photovoltaic cells & PV systems",
    "stage": "core",
    "zh": [
     {
@@ -136,10 +136,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按“原理—电池片/组件—系统设计”讲，英文教材同一路径并多了性能预测与表后并网系统的物理组成。"
+   "note": "Chinese follows \"principles—cells/modules—system design\"; the English textbook follows the same path and adds performance prediction and physical components of behind-the-meter grid-tied systems."
   },
   {
-   "topic": "最大功率点跟踪",
+   "topic": "maximum power point tracking",
    "stage": "core",
    "zh": [],
    "en": [
@@ -149,10 +149,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文四门课（福建农林光伏、常州工学院风电、储能原理与技术、新能源工学基础）的大纲都没有 MPPT 专节，福建农林只在第五章“控制器”的概念与功能里涉及；MPPT 的算法（扰动观察法、电导增量法）中文侧本轮只找到行业文章与 MathWorks 文档，见 gaps 与跨语言补读。"
+   "note": "None of the four Chinese course syllabi (FAFU PV, Changzhou Inst. of Tech. Wind Power, Energy Storage Principles & Tech., Fundamentals of New Energy Eng.) has a dedicated MPPT section, with FAFU touching on it only under Ch. 5 \"Controller\" concepts and functions; for MPPT algorithms (perturb-and-observe, incremental conductance), this round only found industry articles and MathWorks docs in Chinese—see gaps and cross-language supplementary reading."
   },
   {
-   "topic": "风力机与风电机组",
+   "topic": "wind turbines & generators",
    "stage": "core",
    "zh": [
     {
@@ -173,10 +173,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文那门课把机组结构、发电机类型、控制与安全保护拆成四章；英文教材把风轮/发电机/风功率/功率曲线放在一章的四节里。"
+   "note": "That Chinese course splits turbine structure, generator types, control, and safety protection into four chapters; the English textbook puts rotors/generators/wind power/power curves into four sections of one chapter."
   },
   {
-   "topic": "并网变流器",
+   "topic": "grid-connected inverters",
    "stage": "core",
    "zh": [
     {
@@ -192,10 +192,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按器件选型讲并网逆变器（SPWM + 电路原理 + 参数 + 选用），英文从 AC-DC/DC-DC/DC-AC 与背靠背电压源换流器讲变换链。"
+   "note": "Chinese teaches grid-tied inverters from device selection (SPWM + circuit principles + parameters + selection); English teaches conversion chains from AC-DC/DC-DC/DC-AC and back-to-back voltage-source converters."
   },
   {
-   "topic": "储能技术与电池模型",
+   "topic": "energy storage & battery models",
    "stage": "core",
    "zh": [
     {
@@ -216,10 +216,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文那门储能课按电池体系讲工作原理与测试，但等效电路模型讲得少；英文教材的 10.9/10.10（容量与库仑效率）更贴近“电池模型”的定量部分。"
+   "note": "That Chinese energy-storage course teaches operating principles and testing by battery chemistry, but gives little coverage to equivalent-circuit models; the English textbook's 10.9/10.10 (capacity and coulombic efficiency) align better with the quantitative part of \"battery models\"."
   },
   {
-   "topic": "电池管理系统",
+   "topic": "battery management systems",
    "stage": "core",
    "zh": [
     {
@@ -235,10 +235,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有储能课第八章的一段概述提到 BMS，既无节级大纲也没有 SOC/SOH 估计的具体讲次；英文 Plett 第 II 卷整本讲 BMS 需求、状态估计、健康估计与均衡。"
+   "note": "Chinese only mentions BMS in one overview paragraph in Ch. 8 of an energy-storage course, with neither section-level syllabus nor specific lectures on SOC/SOH estimation; English Plett Vol. II devotes the entire book to BMS requirements, state estimation, health estimation, and balancing."
   },
   {
-   "topic": "微电网与能量管理",
+   "topic": "microgrids & energy management",
    "stage": "core",
    "zh": [
     {
@@ -254,7 +254,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文教材把微电网架构、本地韧性、离网光储系统选型、分布式能源资源讲成一章（能量管理没有同名小节，调度内容在 11.6）；中文只在一门入门课的 2.3 一节带过。"
+   "note": "The English textbook devotes a chapter to microgrid architecture, local resilience, off-grid PV-storage sizing, and distributed energy resources (energy management has no eponymous subsection; dispatch is in 11.6); Chinese only touches on it in Section 2.3 of an introductory course."
   }
  ],
  "routes": {
@@ -279,9 +279,9 @@
     }
    ],
    "gaps": [
-    "最大功率点跟踪",
-    "电池管理系统",
-    "微电网与能量管理"
+    "maximum power point tracking",
+    "battery management systems",
+    "microgrids & energy management"
    ]
   },
   "en": {
@@ -289,11 +289,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按教材顺序：第 3.9–3.10 节电力电子与背靠背电压源换流器（变换链打底）→ 第 5 章光伏材料与电特性（5.4 等效电路、5.6 I–V 曲线、5.7 温度辐照影响）→ 5.9 最大功率点跟踪（5.9.1 Buck-Boost、5.9.2 MPPT 控制器，把扰动观察法与电导增量法各推一遍）→ 第 6 章光伏系统与性能预测 → 第 7 章风电（7.2 风轮、7.3 发电机、7.4 风中的功率、7.5 功率曲线）→ 第 10 章储能（10.3 电池基础、10.4 锂离子、10.6 模组与电池包、10.9 容量、10.10 库仑效率）→ 第 11 章微电网（11.2 本地韧性、11.4 离网光储选型、11.6 分布式能源资源）。每章末做题目。"
+     "read": "Follow textbook order: Sec. 3.9–3.10 power electronics and back-to-back voltage-source converters (conversion chain foundation) → Ch. 5 photovoltaic materials and electrical characteristics (5.4 equivalent circuit, 5.6 I–V curves, 5.7 temperature and irradiance effects) → 5.9 maximum power point tracking (5.9.1 Buck-Boost, 5.9.2 MPPT controllers; derive both perturb-and-observe and incremental conductance) → Ch. 6 PV systems and performance prediction → Ch. 7 wind power (7.2 wind rotors, 7.3 generators, 7.4 power in the wind, 7.5 power curves) → Ch. 10 energy storage (10.3 battery basics, 10.4 lithium-ion, 10.6 modules and packs, 10.9 capacity, 10.10 coulombic efficiency) → Ch. 11 microgrids (11.2 local resilience, 11.4 off-grid PV-storage sizing, 11.6 distributed energy resources). Solve end-of-chapter problems for each chapter."
     },
     {
      "source": "en2",
-     "read": "补电池管理系统：先读 Battery-Management-System Requirements 定需求，再读 Simulating Battery Packs 建等效电路模型，然后 Battery State Estimation（SOC）与 Battery Health Estimation（SOH），最后 Cell Balancing 与 Voltage-Based Power-Limit Estimation；与 en1 第 10 章的电池模型对照。"
+     "read": "Cover battery management systems: first read Battery-Management-System Requirements to define requirements, then Simulating Battery Packs to build equivalent-circuit models, then Battery State Estimation (SOC) and Battery Health Estimation (SOH), and finally Cell Balancing and Voltage-Based Power-Limit Estimation; compare against the battery models in en1 Ch. 10."
     }
    ],
    "gaps": []
@@ -359,23 +359,23 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "最大功率点跟踪",
+   "topic": "maximum power point tracking",
    "source": "en1",
-   "reason": "中文四门课的大纲里都没有 MPPT 专节：福建农林只到“光伏控制器的概念及功能/电路原理”，风电与储能、入门课更不涉及；B 站与智慧教育平台没有 MPPT 主题的高校课程，中文出版社目录本轮打不开，只在知乎/MathWorks/厂商文档里找到行业文章，不算教学材料。英文教材 5.9 节有 MPPT 专节（Buck-Boost 变换器 + MPPT 控制器）。",
+   "reason": "None of the four Chinese course syllabi include a dedicated MPPT section: Fujian Agriculture and Forestry University stops at \"concepts, functions, and circuit principles of PV controllers,\" while wind power, energy storage, and introductory courses do not cover it; neither Bilibili nor Smart Education of China has university courses on MPPT, Chinese publisher TOCs could not be opened in this round, and only industry articles on Zhihu, MathWorks, and vendor documentation were found, which do not count as instructional materials. Section 5.9 of the English textbook has a dedicated MPPT section (Buck-Boost converter + MPPT controller).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "电池管理系统",
+   "topic": "battery management systems",
    "source": "en2",
-   "reason": "中文只有《储能原理与技术》第八章“储能控制技术”的概述提到电池管理系统，课程页无节级大纲、无 SOC/SOH 估计与均衡的具体讲次；其余中文课程（光伏、风电、入门）完全不涉及。英文 Plett 第 II 卷整本讲 BMS 需求、电池组仿真、SOC/SOH 估计与单体均衡。",
+   "reason": "Only the overview of Chapter 8 \"Energy Storage Control Technology\" in Energy Storage Principles and Technology mentions battery management systems, and the course page has no section-level syllabus or specific lectures on SOC/SOH estimation and balancing; other Chinese courses (PV, wind, introductory) do not touch on it at all. English Plett Volume II devotes the entire book to BMS requirements, battery-pack simulation, SOC/SOH estimation, and cell balancing.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "微电网与能量管理",
+   "topic": "microgrids & energy management",
    "source": "en1",
-   "reason": "中文侧只有《新能源工学基础》2.3“分布式发电和智能微电网”一节，没有能量管理（EMS）或调度优化的讲次；智慧教育平台检索“微电网/微网/能量管理”均返回 0 门，B 站无对应高校课程。英文教材第 11 章 Microgrids 有 11.2 本地韧性、11.4 离网光储系统选型、11.6 分布式能源资源，是可学的成章内容。",
+   "reason": "On the Chinese side, only Section 2.3 \"Distributed Generation and Smart Microgrids\" in Fundamentals of New Energy Engineering exists, with no lectures on energy management systems (EMS) or dispatch optimization; searches on Smart Education of China for \"microgrid / energy management\" returned 0 courses, and Bilibili has no corresponding university course. Chapter 11 Microgrids of the English textbook includes 11.2 local resilience, 11.4 off-grid PV-storage sizing, and 11.6 distributed energy resources, providing full-chapter instructional content.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

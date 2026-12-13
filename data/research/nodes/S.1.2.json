@@ -2,11 +2,11 @@
  "id": "S.1.2",
  "resource": {
   "tier": "website",
-  "title": "CS255: Introduction to Cryptography（Stanford，Dan Boneh；课程主页 + 完整 lecture 列表/slides + cs255 online 视频）",
+  "title": "CS255: Introduction to Cryptography (Stanford, Dan Boneh; course homepage + full lecture list/slides + cs255 online videos)",
   "url": "https://crypto.stanford.edu/~dabo/cs255/",
   "lang": "en",
   "free": true,
-  "covers": "syllabus 逐讲讲：一次一密与流密码、语义安全、分组密码（AES、Even-Mansour、Luby-Rackoff）、PRP/PRF 与工作模式、CBC-MAC/PMAC、抗碰撞哈希（Merkle-Damgård、Davies-Meyer、SHA/HMAC）、公钥密码（ElGamal、RSA trapdoor）、数字签名定义与 RSA 签名、哈希签名与证书/证书透明/吊销、认证密钥交换与 SSL/TLS 会话建立，末尾还讲后量子签名与零知识证明入门——正好覆盖对称/公钥、哈希、MAC、签名、密钥管理（PKI/证书）与协议。",
+  "covers": "Syllabus lecture-by-lecture coverage: one-time pad and stream ciphers, semantic security, block ciphers (AES, Even-Mansour, Luby-Rackoff), PRP/PRF and modes of operation, CBC-MAC/PMAC, collision-resistant hashing (Merkle-Damgård, Davies-Meyer, SHA/HMAC), public-key encryption (ElGamal, RSA trapdoor), digital signature definitions and RSA signatures, hash-based signatures and certificates / Certificate Transparency / revocation, authenticated key exchange and SSL/TLS session establishment, concluding with introductions to post-quantum signatures and zero-knowledge proofs—directly covering symmetric/public-key cryptography, hashing, MACs, signatures, key management (PKI/certificates), and protocols.",
   "verified": true
  },
  "zh_alt": null,

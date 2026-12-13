@@ -1,13 +1,13 @@
 {
  "id": "A.2.5",
  "resource": {
-  "title": "Aalto CS-E4740 Federated Learning：课程与开放教材",
+  "title": "Aalto CS-E4740 Federated Learning: course and open textbook",
   "url": "https://federatedlearningaalto.github.io/",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "整门课只讲联邦学习，从“经验图上的广义全变差（GTVMin）最小化”一个设计原则推出算法：FedGD/FedAvg/FedProx 与 clustered federated learning 的推导、聚合的不动点与异步迭代、通信轮数与精度的权衡（多少轮买多少精度）、看不到数据时如何判断哪些设备该一起学（经验图与联邦聚类，即设备数据异构下的分组）、恶意参与者的鲁棒性、差分隐私的效用代价、以及交换的模型参数何时仍算个人数据（GDPR/EU AI Act）。对应收窄后的四项：非独立同分布（异构分组）、聚合、通信、隐私；不含迁移学习、多任务与元学习。",
-  "access": "免费：站点公开 12 讲大纲与 slides（课程仓库），2027 版录像尚未发布，可先看 2025 版录像；外校无需注册即可跟随作业与截止日期（Aalto 学生走 Sisu）；教材为 arXiv 开放稿。 2027 年课表属于计划；当前使用已公开的教材、slides 与 2025 录像。录像字幕未核对。"
+  "covers": "The entire course focuses solely on federated learning, deriving algorithms from a single design principle—'generalized total variation minimization (GTVMin) on an empirical graph': derivations of FedGD/FedAvg/FedProx and clustered federated learning, fixed points of aggregation and asynchronous iteration, communication rounds vs. accuracy trade-offs (how much accuracy per round), determining which devices should learn together without seeing raw data (empirical graphs and federated clustering, i.e., grouping under device data heterogeneity), robustness against malicious participants, utility costs of differential privacy, and when exchanged model parameters still count as personal data (GDPR/EU AI Act). Maps to the narrowed four topics: non-IID (heterogeneous grouping), aggregation, communication, and privacy; excludes transfer learning, multi-task learning, and meta-learning.",
+  "access": "Free: site publicly provides 12-lecture syllabus and slides (course repo); 2027 recordings not yet released, so use 2025 recordings for now; external learners can follow assignments and deadlines without registration (Aalto students use Sisu); textbook is an open arXiv draft. The 2027 schedule is tentative; currently use the published textbook, slides, and 2025 recordings. Recording subtitles unchecked."
  },
  "zh_alt": {
   "title": "隐语 SecretFlow 官方中文文档 · 教程（联邦学习 / 隐私计算）",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "免费在线阅读；文档随 stable 分支更新；跑例子需安装 SecretFlow 并准备多参与方环境。",
-  "covers": "教程目录的“联邦学习”一组给出十多个可运行例子：水平联邦（图像分类、PyTorch 后端、水平 XGBoost）、垂直联邦 XGB（SecureBoost）、拆分学习（银行营销、图神经网络）、混合联邦逻辑回归、预训练模型微调，以及拆分学习中的通信压缩、流水线并行与 FeatureInferenceAttack/LabelInferenceAttack（隐私攻击示例）；另有 PSI、SPU、TEEU 等隐私计算组件教程。覆盖聚合（FedAvg 类框架）、通信压缩与隐私三块；数据异构（非 IID）与收敛分析没有专门教程，理论部分靠英文主资源。"
+  "access": "Free online reading; docs track the stable branch; running examples requires installing SecretFlow and setting up a multi-party environment.",
+  "covers": "The \"Federated Learning\" group in the tutorial TOC provides over a dozen runnable examples: horizontal FL (image classification, PyTorch backend, horizontal XGBoost), vertical FL XGB (SecureBoost), split learning (bank marketing, GNNs), hybrid federated logistic regression, pretrained model fine-tuning, plus communication compression, pipeline parallelism, and FeatureInferenceAttack/LabelInferenceAttack (privacy attack demos) in split learning; also includes tutorials on PSI, SPU, TEEU, and other privacy-preserving components. Covers aggregation (FedAvg-style frameworks), communication compression, and privacy; there are no dedicated tutorials on data heterogeneity (non-IID) or convergence analysis, for which theory relies on the main English resources."
  },
  "courses": [
   {

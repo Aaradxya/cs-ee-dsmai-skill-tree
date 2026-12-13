@@ -1,7 +1,7 @@
 {
  "id": "P.1.1",
  "name": "程序设计基础",
- "description": "变量、控制流、函数、模块、基本数据类型、输入输出与调试。",
+ "description": "Variables; control flow; functions; modules; basic data types; I/O & debugging",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "按安装与第一个程序、Python基础、函数、模块、错误/调试/测试、IO编程顺序学习；覆盖本技能全部必学项。面向对象、网络和数据科学不是本项要求。",
-   "access": "作者官方网站的中文正文与示例免费公开。",
+   "covers": "Follow in order: installation and first program, Python basics, functions, modules, errors/debugging/testing, and I/O programming; covers all mandatory items of this skill. OOP, networking, and data science are not required for this item.",
+   "access": "Chinese body text and examples publicly free on the author's official website.",
    "publisher": "廖雪峰作者官方网站",
    "evidence": {
     "url": "https://liaoxuefeng.com/books/python/error-debug-test/debug/index.html",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "由安装与猜数字案例进入变量、数据类型、分支循环、列表/字典/集合、函数、永久存储、异常及模块和包；选相应分集即可，类/爬虫进阶不属于本项必学。调试的专门方法配中文文字路线。",
-   "access": "公开视频免费，作者配套课后资源/作业有单独入口，不能假定全部免费。页面列出中文与简体字幕制作者；未逐集核对字幕。",
+   "covers": "Starts from installation and a number-guessing case study into variables, data types, branching/loops, lists/dicts/sets, functions, persistent storage, exceptions, and modules/packages; simply select the relevant episodes, as advanced classes/web scraping are not required for this item. Dedicated debugging techniques are paired with a Chinese-language text track.",
+   "access": "Public videos are free; the author's accompanying post-class resources/assignments have a separate portal and cannot be assumed entirely free. The page lists Chinese and Simplified Chinese subtitle creators; subtitles were not checked episode by episode.",
    "publisher": "鱼C-小甲鱼；原作者账号及鱼C官方课程合集",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1c4411e77t/",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "第3–8章可查语法、数据结构、模块、IO与异常；官方明确面向刚学Python的程序员，作为学习后的查阅材料。",
-   "access": "Python 软件基金会官方中文正文免费；新语法取决于所选Python版本。",
+   "covers": "Chs. 3–8 serve as a reference for syntax, data structures, modules, I/O, and exceptions; officially aimed at programmers new to Python as a reference after initial learning.",
+   "access": "Official Python Software Foundation Chinese text free; newer syntax depends on the selected Python version.",
    "publisher": "Python Software Foundation",
    "evidence": {
     "url": "https://docs.python.org/zh-cn/3/tutorial/",
@@ -58,13 +58,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Harvard CS50P：Introduction to Programming with Python（零基础讲义、课程与练习）",
+   "title": "Harvard CS50P: Introduction to Programming with Python (beginner-friendly lecture notes, lectures, and exercises)",
    "url": "https://cs50.harvard.edu/python/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Week0函数/变量/基本类型与输入输出，Week1–2条件循环，Week3异常与纠错，Week4库/模块与包，Week5测试定位错误，Week6文件读写；讲义与练习形成完整入门路线。Week7–9可选。",
-   "access": "官方OpenCourseWare文字讲义、源代码、课件、视频与题目免费公开；自动提交需注册，认证证书另收费。官方逐讲页提供英文Transcript/Subtitles，未核实中文字幕。",
+   "covers": "Week 0 functions/variables/basic types and I/O, Week 1–2 conditionals and loops, Week 3 exceptions and debugging, Week 4 libraries/modules and packages, Week 5 testing and fault localization, Week 6 file I/O; lecture notes and exercises form a complete introductory track. Weeks 7–9 are optional.",
+   "access": "Official OpenCourseWare text lecture notes, source code, slides, videos, and problem sets are publicly free; auto-graded submissions require registration, and verified certificates cost extra. Official lecture pages provide English Transcript/Subtitles; Chinese subtitles not verified.",
    "publisher": "Harvard CS50 / David J. Malan",
    "evidence": {
     "url": "https://cs50.harvard.edu/python/notes/3/",
@@ -75,13 +75,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Harvard CS50x（可选：拓展计算思维与C语言）",
+   "title": "Harvard CS50x (optional: extends computational thinking and C programming)",
    "url": "https://cs50.harvard.edu/x/",
    "tier": "website",
    "free": true,
    "role": "alternative",
-   "covers": "原英文完整计算机导论入口保留；C内存、算法与数据结构等跨到后续技能，可在学会基础编程后选读。",
-   "access": "官方课程讲义、题目与录像公开；认证服务以官网说明为准。",
+   "covers": "Retains the entry point for the original full English introduction to computer science; C memory, algorithms, and data structures bridge to subsequent skills and can be read selectively after learning basic programming.",
+   "access": "Official course lecture notes, problem sets, and recordings are public; certification services follow official site instructions.",
    "publisher": "Harvard CS50",
    "evidence": {
     "url": "https://cs50.harvard.edu/python/",
@@ -92,7 +92,7 @@
  ],
  "topics": [
   {
-   "topic": "变量",
+   "topic": "Variables",
    "stage": "core",
    "zh": [
     {
@@ -111,7 +111,7 @@
    "note": ""
   },
   {
-   "topic": "控制流",
+   "topic": "control flow",
    "stage": "core",
    "zh": [
     {
@@ -130,7 +130,7 @@
    "note": ""
   },
   {
-   "topic": "函数",
+   "topic": "functions",
    "stage": "core",
    "zh": [
     {
@@ -149,7 +149,7 @@
    "note": ""
   },
   {
-   "topic": "模块",
+   "topic": "modules",
    "stage": "core",
    "zh": [
     {
@@ -161,14 +161,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week4 / Notes4：import、packages、自己的module",
+     "section": "Week 4 / Notes 4: import, packages, custom modules",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "基本数据类型",
+   "topic": "basic data types",
    "stage": "core",
    "zh": [
     {
@@ -180,14 +180,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Weeks0–2与6：numbers、str、list、dict",
+     "section": "Weeks 0–2 and 6: numbers, str, list, dict",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "输入输出与调试",
+   "topic": "I/O & debugging",
    "stage": "core",
    "zh": [
     {
@@ -199,7 +199,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week0输入输出；Week3纠错；Week5测试定位；Week6文件IO",
+     "section": "Week 0 input/output; Week 3 error correction; Week 5 testing and fault localization; Week 6 file I/O",
      "extent": "covered"
     }
    ],
@@ -226,7 +226,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按Weeks0–2学习变量、类型、函数、条件和循环；读Notes并完成对应problem sets。 完成Weeks3–6的异常纠错、模块、单元测试和文件IO。正则与OOP为选读，可在后续技能继续。"
+     "read": "Study Weeks 0–2 for variables, types, functions, conditionals, and loops; read Notes and complete the corresponding problem sets. Complete Weeks 3–6 on exceptions/debugging, modules, unit tests, and file I/O. Regex and OOP are optional readings that can be continued in subsequent skills."
     }
    ],
    "gaps": []

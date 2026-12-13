@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程页含完整 Video Lectures、Readings、Assignments 与两个 computational projects。官方 Description 分两大块：(1) Initial Value Problems —— wave/heat/convection 方程、非线性守恒律与 Navier-Stokes、Finite Difference Methods: Accuracy and Stability、Lax Equivalence Theorem: CFL 与 Von Neumann 条件、Fourier 分析（diffusion/dissipation/dispersion）、separation of variables 与 spectral methods；(2) Solution of Large Linear Systems —— 有限差分/有限元、minimum degree 重排、Jacobi/Gauss-Seidel/ILU、Arnoldi、CG 与 GMRES、multigrid、反问题与正则化。正好覆盖节点的时间步进、有限差分、收敛与稳定性、有限元与大规模线性求解；有限体积法（finite volume）与多物理耦合没有单列（守恒律部分最接近），属部分缺口。",
+  "covers": "OCW course page includes full Video Lectures, Readings, Assignments, and two computational projects. The official Description has two main parts: (1) Initial Value Problems — wave/heat/convection equations, nonlinear conservation laws and Navier-Stokes, Finite Difference Methods: Accuracy and Stability, Lax Equivalence Theorem: CFL and Von Neumann conditions, Fourier analysis (diffusion/dissipation/dispersion), separation of variables and spectral methods; (2) Solution of Large Linear Systems — finite difference/finite element, minimum degree reordering, Jacobi/Gauss-Seidel/ILU, Arnoldi, CG and GMRES, multigrid, inverse problems and regularization. Directly covers time stepping, finite differences, convergence and stability, finite elements, and large-scale linear solvers; finite volume methods and multiphysics coupling are not listed separately (conservation laws are the closest), leaving a partial gap.",
   "verified": true
  },
  "zh_alt": null,

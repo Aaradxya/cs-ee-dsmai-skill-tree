@@ -2,12 +2,12 @@
  "id": "D.3.1",
  "resource": {
   "tier": "website",
-  "title": "UC Berkeley Data 100: Principles and Techniques of Data Science — Course Notes（Fall 2025 版，伯克利 Data Science 教学团队）",
+  "title": "UC Berkeley Data 100: Principles and Techniques of Data Science — Course Notes (Fall 2025 edition, Berkeley Data Science teaching team)",
   "url": "https://ds100.org/course-notes/",
   "lang": "en",
   "free": true,
-  "access": "免费公开的 MyST 站点，全部笔记在线可读、无需注册；配套课程站 https://ds100.org/fa25/ 另有讲义日历（Lecture 1–29）、Note 链接、Jupyter 形式的 lab/作业与讨论课、习题解答，页面注明该学期内容已归档备查。",
-  "covers": "覆盖简介的绝大部分：Introduction（数据科学生命周期与问题定义、选择的伦理后果）、EDA I–V（读入数据、清洗与缺失值、探索分析、分组聚合）、Regular Expressions、Visualization I–II、Sampling（抽样方法与抽样偏差）、Modeling & SLR / Loss & Transformations / OLS / sklearn 与梯度下降（统计包与建模工具箱）、Feature Engineering、Case Study in Human Contexts and Ethics、Cross Validation and Regularization（训练/验证/测试集、用交叉验证选超参、按组切分可避免数据泄漏 data leakage）、Random Variables、Estimators, Bias, and Variance（偏差-方差）、Parameter Inference and Bootstrapping（不确定性/自助法）、Logistic Regression、Clustering、PCA。未覆盖：Notebook 与实验环境本身怎么搭、实验记录、随机种子与依赖固定等可复现流程（只在示例里用 random_state / np.random.seed 保证结果可复现）；也没有系统讲数据获取渠道（爬虫/API/数据库）。"
+  "access": "Free public MyST site with all notes readable online, no registration required; companion course site https://ds100.org/fa25/ provides a lecture calendar (Lecture 1-29), Note links, Jupyter labs/homework/discussions, and exercise solutions, noting the term is archived for reference.",
+  "covers": "Covers the vast majority of the overview: Introduction (data science lifecycle, problem formulation, ethical consequences of choices), EDA I–V (loading data, cleaning and missing values, exploratory analysis, grouping and aggregation), Regular Expressions, Visualization I–II, Sampling (sampling methods and sampling bias), Modeling & SLR / Loss & Transformations / OLS / sklearn and gradient descent (statistical packages and modeling toolkits), Feature Engineering, Case Study in Human Contexts and Ethics, Cross Validation and Regularization (train/validation/test splits, hyperparameter tuning via CV, grouped splits to prevent data leakage), Random Variables, Estimators, Bias, and Variance (bias-variance), Parameter Inference and Bootstrapping (uncertainty/bootstrap), Logistic Regression, Clustering, and PCA. Not covered: setting up Notebooks and experimental environments themselves, experiment logging, or reproducible workflows such as fixing random seeds and locking dependencies (only uses random_state / np.random.seed in examples to ensure reproducible results); also does not systematically cover data acquisition channels (scraping/APIs/databases)."
  },
  "zh_alt": {
   "tier": "material",
@@ -15,8 +15,8 @@
   "url": "https://github.com/datawhalechina/hands-on-data-analysis",
   "lang": "zh",
   "free": true,
-  "access": "GitHub 开源仓库，免费阅读/下载；每个部分都同时给『课程』和『答案』两版 .ipynb（例如 第三章/第三章模型建立和评估---建模-课程.ipynb、第三章模型建立和评估---评价-课程.ipynb）。README 另称课程上线于智海平台（aiplusx.momodel.cn），该页为 JS 渲染，我未核对其中内容。",
-  "covers": "覆盖简介的流程与工具部分：第一单元 数据载入及初步观察、pandas 基础、探索性数据分析；第二单元 数据清洗及特征处理、数据重构（1/2）、数据可视化；第三单元 数据建模（sklearn）与模型评估（评价）。全程用 Jupyter notebook，正好对应 Notebook 工作流。未覆盖：抽样偏差、数据泄漏、交叉验证的系统讲解、不确定性/自助法、实验记录与可复现流程（环境固定、随机种子、依赖锁定）。"
+  "access": "Open-source GitHub repository, free to read/download; each section provides both \"course\" and \"solution\" .ipynb versions (e.g., Chapter 3 modeling and evaluation course notebooks). README also notes the course is hosted on the Zhihai platform (aiplusx.momodel.cn), which is JS-rendered and was not verified.",
+  "covers": "Covers the workflow and tooling parts of the overview: Unit 1 Data loading and initial inspection, pandas basics, exploratory data analysis; Unit 2 Data cleaning and feature processing, data reshaping (1/2), data visualization; Unit 3 Data modeling (sklearn) and model evaluation. Uses Jupyter notebooks throughout, directly matching Notebook workflows. Not covered: sampling bias, data leakage, systematic coverage of cross-validation, uncertainty/bootstrapping, and reproducible workflows (experiment logging, pinned environments, random seeds, dependency locking)."
  },
  "courses": [
   {

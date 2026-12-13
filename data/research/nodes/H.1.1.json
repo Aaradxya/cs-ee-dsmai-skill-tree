@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
   "lang": "en",
   "free": true,
-  "covers": "MIT 本科 EE 核心第一门电路课，全部讲义/实验/视频免费。内容为集总电路抽象、KVL/KCL 与电阻网络、受控源、运算放大器、RC/RL 一阶动态与能量存储元件、频率响应与简单滤波、MOS 管开关与数字抽象，最后用含模拟与数字部分的音频播放系统做课程设计（lab 里有 DAC/ADC 一类接口）；噪声与 ADC/DAC 接口的工程细节只点到，不深入。",
+  "covers": "MIT's core undergraduate introductory EE circuits course, with all lecture notes, labs, and videos free. Covers lumped circuit abstraction, KVL/KCL and resistive networks, dependent sources, op-amps, first-order RC/RL dynamics and energy storage elements, frequency response and simple filtering, MOSFET switches and digital abstraction, culminating in a course project building an audio playback system with analog and digital parts (labs include DAC/ADC-style interfaces); engineering details of noise and ADC/DAC interfacing are touched on lightly rather than in depth.",
   "verified": true
  },
  "zh_alt": null,

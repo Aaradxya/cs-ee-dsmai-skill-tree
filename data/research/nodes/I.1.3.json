@@ -2,11 +2,11 @@
  "id": "I.1.3",
  "resource": {
   "tier": "website",
-  "title": "Fundamentals of Business Process Management 配套网站（Marlon Dumas, Marcello La Rosa, Jan Mendling, Hajo A. Reijers；免费提供 slides 与视频讲座）",
+  "title": "Fundamentals of Business Process Management companion website (Marlon Dumas, Marcello La Rosa, Jan Mendling, Hajo A. Reijers; free slides and video lectures)",
   "url": "https://fundamentals-of-bpm.org/",
   "lang": "en",
   "free": true,
-  "covers": "站点原文说明：'In this website you will find slides and video lectures, figures and other supplementary material associated with the book'，并交代第二版结构：'extended and completely revised chapters on process identification, process discovery, qualitative process analysis, process redesign, process automation and process monitoring. We also added a new chapter on BPM as an enterprise capability'——正好覆盖流程发现、建模/分析、重设计、自动化与持续监控改进这条主线。",
+  "covers": "The site states verbatim: 'In this website you will find slides and video lectures, figures and other supplementary material associated with the book', and describes the second edition's structure: 'extended and completely revised chapters on process identification, process discovery, qualitative process analysis, process redesign, process automation and process monitoring. We also added a new chapter on BPM as an enterprise capability'—directly covering the backbone of process discovery, modeling/analysis, redesign, automation, and continuous monitoring and improvement.",
   "verified": true
  },
  "zh_alt": null,

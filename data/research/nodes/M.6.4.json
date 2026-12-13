@@ -2,12 +2,12 @@
  "id": "M.6.4",
  "resource": {
   "tier": "website",
-  "title": "Forecasting: Principles and Practice, 3rd Edition — Rob J Hyndman & George Athanasopoulos（Monash University，OTexts，全文免费在线阅读）",
+  "title": "Forecasting: Principles and Practice, 3rd Edition — Rob J Hyndman & George Athanasopoulos (Monash University, OTexts, free full text online)",
   "url": "https://otexts.com/fpp3/",
   "lang": "en",
   "free": true,
-  "access": "免费在线阅读全文（Quarto 站点，逐章 HTML，每章配 R 代码与真实数据；站点注明 2026-10-30 仍在更新）；纸质版需购买，非必需。作者是预测领域教科书作者与 forecast 包的维护者。",
-  "covers": "覆盖简介的全部五项：第 2 章 时间序列图形（2.8 自相关图 ACF、滞后图、白噪声）、第 4 章 时间序列特征（自相关/偏自相关作为特征、单位根检验等）、第 8 章 指数平滑（8.4 方法分类、8.5 创新的指数平滑状态空间模型 ETS、选型与预测区间）、第 9 章 ARIMA 模型（9.1 平稳性与差分、模型识别与估计、9.7 ARIMA 与 ETS 的关系）、第 10 章 动态回归；预测方法与评价在 5 章（点预测精度指标、时间序列交叉验证、预测区间与残差诊断、Ljung-Box 自相关检验）；状态空间形式主要在 ETS（8.5）与 ARIMA 的等价形式里讲。另含 3 章分解、6 章判断预测、11 章分层/分组预测、12 章高级方法、13 章实务问题。未覆盖：一般的状态空间/Kalman 滤波建模框架（本书只到 ETS 的创新状态空间形式，不教卡尔曼滤波与结构化状态空间模型）、谱分析（频域方法）、深度学习预测只作概述。"
+  "access": "Free online full text (Quarto site, chapter-by-chapter HTML, each chapter with R code and real data; site notes it is still updated as of 2026-10-30); print edition requires purchase, optional. Author is a forecasting textbook author and maintainer of the forecast package.",
+  "covers": "Covers all five items in the overview: Ch 2 Time Series Graphics (2.8 autocorrelation plots ACF, lag plots, white noise), Ch 4 Time Series Features (ACF/PACF as features, unit root tests, etc.), Ch 8 Exponential Smoothing (8.4 taxonomy of methods, 8.5 innovations state space models for exponential smoothing ETS, model selection and prediction intervals), Ch 9 ARIMA Models (9.1 stationarity and differencing, model identification and estimation, 9.7 relationship between ARIMA and ETS), Ch 10 Dynamic Regression; forecasting methods and evaluation appear in Ch 5 (point forecast accuracy metrics, time series cross-validation, prediction intervals and residual diagnostics, Ljung-Box autocorrelation test); state-space formulations are primarily taught via ETS (8.5) and equivalent forms of ARIMA. Also includes Ch 3 Decomposition, Ch 6 Judgmental Forecasts, Ch 11 Hierarchical/Grouped Forecasting, Ch 12 Advanced Methods, and Ch 13 Practical Issues. Not covered: general state-space / Kalman filtering modeling frameworks (the book only goes up to ETS innovations state-space forms, without teaching Kalman filtering or structural state-space models), spectral analysis (frequency-domain methods), and deep learning forecasting (overview only)."
  },
  "zh_alt": {
   "tier": "website",
@@ -15,8 +15,8 @@
   "url": "https://otexts.com/fppcn/",
   "lang": "zh",
   "free": true,
-  "access": "免费在线阅读全文（作者授权的中文译本，与英文站同一 OTexts 平台，2026-10-30 更新）；纸质版需购买。界面与正文均为中文，示例代码为 R。",
-  "covers": "覆盖：第 2 章 时间序列图形（2.7 滞后图、2.8 自相关图 ACF）、第 3 章 预测者的工具集（精度指标、训练/测试集、时间序列交叉验证、预测区间、残差检验）、第 6 章 时间序列分解、第 7 章 指数平滑（7.4 方法分类、7.5 创新的指数平滑状态空间模型）、第 8 章 ARIMA（8.1 平稳性和差分、模型识别与估计）、第 9 章 动态回归、第 10 章 分层/分组预测、第 11 章 高级预测方法、第 12 章 实际预测问题。注意这是第二版译本：没有英文第三版新增的第 4 章「时间序列特征（feasts 特征提取）」与部分新内容，章节编号也与第三版不同（指数平滑在中文第 7 章、ARIMA 在第 8 章）。未覆盖：同英文版——一般状态空间/卡尔曼滤波框架、频域/谱分析。"
+  "access": "Free online full text (author-authorized Chinese translation on the same OTexts platform as the English site, updated 2026-10-30); print edition requires purchase. UI and text both in Chinese, example code in R.",
+  "covers": "Covers: Chapter 2 Time Series Graphics (2.7 lag plots, 2.8 autocorrelation plots ACF), Chapter 3 The Forecaster's Toolbox (accuracy metrics, train/test splits, time series cross-validation, prediction intervals, residual diagnostics), Chapter 6 Time Series Decomposition, Chapter 7 Exponential Smoothing (7.4 taxonomy of methods, 7.5 innovations state space models for exponential smoothing), Chapter 8 ARIMA (8.1 stationarity and differencing, model identification and estimation), Chapter 9 Dynamic Regression, Chapter 10 Hierarchical and Grouped Forecasting, Chapter 11 Advanced Forecasting Methods, Chapter 12 Practical Forecasting Issues. Note that this is a translation of the 2nd edition: it lacks the 3rd English edition's new Chapter 4 \"Time Series Features (feasts feature extraction)\" and some newer material, and chapter numbering differs from the 3rd edition (Exponential Smoothing is Ch 7 in Chinese, ARIMA is Ch 8). Not covered: same as the English edition—general state-space / Kalman filtering frameworks and frequency-domain/spectral analysis."
  },
  "courses": [
   {

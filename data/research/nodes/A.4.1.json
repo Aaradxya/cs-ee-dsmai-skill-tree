@@ -2,11 +2,11 @@
  "id": "A.4.1",
  "resource": {
   "tier": "website",
-  "title": "MLOps Course — Made With ML（Goku Mohandas，免费课程站）",
+  "title": "MLOps Course — Made With ML (Goku Mohandas, free course site)",
   "url": "https://madewithml.com/courses/mlops/",
   "lang": "en",
   "free": true,
-  "covers": "按工程阶段组织的免费 MLOps 课程，可边读边跑代码：Design（Setup / Product / Systems）、Data（Preparation / Exploration / Preprocessing / Distributed）、Model（Training / Tracking / Tuning / Evaluation / Serving）、Develop（Scripting / Pre-commit / Testing）、Reproducibility（Versioning）、Production（Jobs & Services / CI/CD workflows / Monitoring / Data engineering）。对应节点的数据与模型版本（Versioning）、训练管线（Training + Jobs & Services）、部署与服务（Serving）、CI/CD 与监测（Monitoring）。",
+  "covers": "Free MLOps course organized by engineering stage, with runnable code alongside reading: Design (Setup / Product / Systems), Data (Preparation / Exploration / Preprocessing / Distributed), Model (Training / Tracking / Tuning / Evaluation / Serving), Develop (Scripting / Pre-commit / Testing), Reproducibility (Versioning), and Production (Jobs & Services / CI/CD workflows / Monitoring / Data engineering). Corresponds to the node's data & model versioning (Versioning), training pipelines (Training + Jobs & Services), deployment & serving (Serving), and CI/CD & monitoring (Monitoring).",
   "verified": true
  },
  "zh_alt": null,

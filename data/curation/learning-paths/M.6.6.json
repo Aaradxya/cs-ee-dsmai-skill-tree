@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "泊松／马尔可夫过程、Kendall 记号、M/M/1、多服务台与损失系统、Little 定律、电话网性能与 Python 仿真。",
-   "access": "B 站免费观看，中文授课；字幕未核对。UP 主 yishuaichen 自述为该课程录像；北交大官网可核对同名教师陈一帅及其讲授这门课，但尚未取得学校官网到该 B 站账号的直接连结。连结从 M/M/1 一讲进入，按合集顺序学习。",
+   "covers": "Poisson/Markov processes, Kendall's notation, M/M/1, multi-server and loss systems, Little's law, telephone network performance, and Python simulation.",
+   "access": "Free to watch on Bilibili, taught in Chinese; subtitles unchecked. Uploader yishuaichen states it is a recording of this course; BJTU's official site confirms an instructor of the same name, Chen Yishuai, teaching this course, though no direct link from the university site to this Bilibili account has been obtained. Link enters at the M/M/1 lecture; follow the playlist in order.",
    "publisher": "北京交通大学《通信网理论基础》（陈一帅）；B 站 UP 主：yishuaichen",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1u94y1f76x/",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "排队基础与单队列模型；不覆盖排队网络／MVA。",
-   "access": "课程平台公开 PDF 预览；HTTP 非标准端口，部分网络可能无法打开。",
+   "covers": "Queueing basics and single-queue models; does not cover queueing networks / MVA.",
+   "access": "Course platform provides public PDF preview; uses a non-standard HTTP port, which may fail to open on some networks.",
    "publisher": "北京交通大学课程平台",
    "evidence": {
     "url": "http://cc.bjtu.edu.cn:81/meol/analytics/resPdfShow.do?resId=488534&lid=36997",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Kendall 记号、到达／服务分布、随机过程与生灭过程、M/M/1、M/M/m、M/M/m/B、开放／闭合排队网络与乘积形式解、操作定律（利用率、流量、Little、响应时间、瓶颈）、Mean Value Analysis 的步骤与假设。",
-   "access": "免费公开：课程主页列出每次课主题，点标题即可下载幻灯片、听讲座录音；另有 Homework、Quiz、教材勘误连结。无需注册。",
+   "covers": "Kendall notation, arrival/service distributions, stochastic processes and birth-death processes, M/M/1, M/M/m, M/M/m/B, open/closed queueing networks and product-form solutions, operational laws (utilization, throughput, Little's Law, response time, bottlenecks), and steps and assumptions of Mean Value Analysis.",
+   "access": "Free and public: course homepage lists each session's topic, with click-to-download slides and lecture audio recordings; also includes Homework, Quiz, and textbook errata links. No registration required.",
    "publisher": "Raj Jain（Washington University in St. Louis）",
    "evidence": {
     "url": "https://www.cse.wustl.edu/~jain/queue/index.html",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "配免费排队论入门录像学习：第6章运筹定律用于瓶颈推断，第17–19章读开放/封闭网络并手算均值分析例题。",
-   "access": "公开书目信息与目录可核对范围；全文需购买或经合法图书馆借阅，本轮未购买、未读收费全文。",
+   "covers": "Paired with the free introductory queueing theory videos: study Ch. 6 operational laws for bottleneck inference, and Ch. 17–19 on open/closed networks with hand calculations of Mean Value Analysis examples.",
+   "access": "Public bibliographic metadata and table of contents allow scope verification; full text requires purchase or legal library borrowing. Not purchased and paid full text not read in this round.",
    "publisher": "机械工业出版社工程科技数字图书馆",
    "evidence": {
     "url": "https://ebooks.cmpbook.com/detail?id=24622",
@@ -79,8 +79,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "单集标题为 Fundamentals of Queueing Network: 2 Jackson Network，时长约 123 分钟；系列另有第一章生灭过程、第三章多服务台排队系统。按标题与分 P 应对应 Jackson 网络的建模、平衡方程与乘积形式解，但分 P 只有英文小节名，未逐段核对讲义。",
-   "access": "B 站免费观看；中文系列标题/简介与中文封面，上传者为运筹学在读博士「挣扎于数」；讲解语言未核听，字幕未核；没有公开讲义。",
+   "covers": "Single episode titled \"Fundamentals of Queueing Network: 2 Jackson Network\", ~123 minutes long; the series also has Ch. 1 Birth-Death Processes and Ch. 3 Multi-Server Queueing Systems. Judging by the title and episodes, it should correspond to Jackson network modeling, balance equations, and product-form solutions, though the episodes only have English subsection titles and the lecture notes were not verified paragraph-by-paragraph.",
+   "access": "Free to watch on Bilibili; Chinese series title/description and Chinese cover, uploaded by operations research PhD student \"Zhengzha Yu Shu\"; spoken language not verified word-for-word, subtitles unchecked; no public lecture notes.",
    "publisher": "挣扎于数（B 站个人教学账号）",
    "reupload": false,
    "official_search": "",
@@ -99,8 +99,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "教学大纲第八章「网络排队」：平衡定理、开放型和闭合型网络排队模型；第六章马尔可夫排队模型（M/M/1、M/M/N 等）；第九章统计实验法（Monte Carlo 仿真）。第 16 周「网络排队：开放型、闭合型」。",
-   "access": "东南大学课程页公开的教学大纲，免费；中文；只有大纲，没有公开讲义或录像。",
+   "covers": "Syllabus Ch. 8 \"Queueing Networks\": balance theorem, open and closed queueing network models; Ch. 6 Markovian queueing models (M/M/1, M/M/N, etc.); Ch. 9 Statistical Experimentation (Monte Carlo simulation). Week 16 \"Queueing Networks: Open and Closed\".",
+   "access": "Public syllabus on a Southeast University course page, free; in Chinese; syllabus only, no public lecture notes or recordings.",
    "publisher": "丁伟（东南大学计算机科学与工程学院）",
    "reupload": false,
    "official_search": "",
@@ -119,8 +119,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "Jackson 网络的节点、路由矩阵、到达率方程、乘积形式平稳分布与定理；给出开放网络的平衡方程与例子；提及封闭网络/BCMP 的推广。",
-   "access": "中文维基百科免费；不是课程，不能单独充教学。",
+   "covers": "Nodes, routing matrices, traffic equations, product-form stationary distributions and theorems for Jackson networks; gives balance equations and examples for open networks; mentions extensions to closed networks/BCMP.",
+   "access": "Chinese Wikipedia free; not a course and cannot serve as standalone instruction.",
    "publisher": "维基百科（中文）",
    "reupload": false,
    "official_search": "",
@@ -134,7 +134,7 @@
  ],
  "topics": [
   {
-   "topic": "到达与服务过程",
+   "topic": "Arrival & service processes",
    "stage": "core",
    "zh": [
     {
@@ -150,10 +150,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文合集从泊松／马尔可夫过程讲起，英文 Jain 课有到达／服务分布与泊松过程课次。"
+   "note": "The Chinese compilation starts with Poisson/Markov processes; the English Jain course has lectures on arrival/service distributions and Poisson processes."
   },
   {
-   "topic": "Kendall 记号",
+   "topic": "Kendall notation",
    "stage": "core",
    "zh": [
     {
@@ -169,10 +169,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中英文都明确讲 Kendall 记号；中文在合集前段排队论基础。"
+   "note": "Both Chinese and English explicitly teach Kendall notation; Chinese covers it in the queueing-theory basics at the front of the compilation."
   },
   {
-   "topic": "M/M/1 等单队列模型",
+   "topic": "single-queue models (M/M/1 etc.)",
    "stage": "core",
    "zh": [
     {
@@ -188,10 +188,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 21 讲从 M/M/1 应用进入合集，另有 M/M/m 与损失系统；英文 Jain 三个单队列模型都有课次。"
+   "note": "Chinese Lecture 21 enters the compilation via M/M/1 applications, plus M/M/m and loss systems; English Jain has lectures for all three single-queue models."
   },
   {
-   "topic": "排队网络",
+   "topic": "queueing networks",
    "stage": "core",
    "zh": [
     {
@@ -212,10 +212,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有单队列，没有排队网络；此项中文 partial。英文 Jain 有开放／闭合／混合网络与乘积形式解。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。"
+   "note": "Chinese only has single queues without queueing networks, so this item is partial in Chinese; English Jain covers open/closed/mixed networks and product-form solutions; same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters."
   },
   {
-   "topic": "操作定律与均值分析",
+   "topic": "operational laws & mean-value analysis",
    "stage": "core",
    "zh": [
     {
@@ -236,10 +236,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只覆盖 Little 定律，没有利用率／流量／响应时间／瓶颈的完整操作定律，也没有 MVA；故 partial。英文 Jain 有操作定律与 MVA 课次。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。"
+   "note": "Chinese only covers Little's Law, without full operational laws for utilization/throughput/response time/bottlenecks or MVA, hence partial; English Jain has lectures on operational laws and MVA; same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters."
   },
   {
-   "topic": "用排队模型预测系统性能",
+   "topic": "system performance prediction via queueing models",
    "stage": "core",
    "zh": [
     {
@@ -251,11 +251,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Computer systems response time/buffering applications；MVA 性能预测",
+     "section": "Computer systems response time/buffering applications; MVA performance prediction",
      "extent": "covered"
     }
    ],
-   "note": "中文用电话网性能与 Python 仿真展示预测，英文 Jain 以计算机系统响应时间与缓冲需求为应用。"
+   "note": "Chinese demonstrates prediction via telephone-network performance and Python simulation; English Jain uses computer-system response time and buffer requirements as applications."
   }
  ],
  "routes": {
@@ -434,7 +434,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "排队论与性能建模",
- "description": "到达与服务过程、Kendall 记号、M/M/1 等单队列模型、排队网络、操作定律与均值分析、用排队模型预测系统性能。",
+ "description": "Arrival & service processes; Kendall notation; single-queue models (M/M/1 etc.); queueing networks; operational laws & mean-value analysis; system performance prediction via queueing models",
  "applied_additions": [
   "review/pi-additions/M.6.6.json@29fe042d3c",
   "review/verified-additions/M.6.6.json@6e799dc52d",

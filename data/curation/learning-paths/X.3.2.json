@@ -1,7 +1,7 @@
 {
  "id": "X.3.2",
  "name": "区块链与分布式账本",
- "description": "密码承诺、共识、账本、智能合约和机制；是分布式/密码/经济机制交叉。",
+ "description": "Cryptographic commitments; consensus; ledgers; smart contracts & mechanisms; intersects distributed systems/cryptography/economics",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "中文授课 26 讲：课程简介、BTC 密码学原理、数据结构、协议、实现、网络、挖矿与难度、脚本、分叉、ETH 与智能合约、共识等；覆盖密码承诺、共识、账本与智能合约，经济机制只作背景。",
-   "access": "北京大学计算机系肖臻老师官方 B 站账号，免费；26 个分P，未核对字幕。",
+   "covers": "26 lectures taught in Chinese: course intro, BTC cryptographic principles, data structures, protocols, implementation, networking, mining and difficulty, scripts, forks, ETH and smart contracts, consensus, etc.; covers cryptographic commitments, consensus, ledgers, and smart contracts, with economic mechanisms treated only as background.",
+   "access": "Official Bilibili account of Prof. Zhen Xiao (Department of Computer Science, Peking University), free; 26 parts, subtitles not verified.",
    "publisher": "北京大学计算机系 肖臻",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Vt411X7JF/",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "带公式及例子的教学说明：奖励、处罚、罚没、相关性惩罚、怠工泄漏与最终性。",
-   "access": "中文完整教学文章免费；仅协议机制补充，非独立区块链课；无需实际质押。",
+   "covers": "Instructional explanation with formulas and examples: rewards, penalties, slashing, correlation penalty, inactivity leak, and finality.",
+   "access": "Complete Chinese instructional article free; protocol-mechanism supplement only, not a standalone blockchain course; no actual staking required.",
    "publisher": "ethereum.org",
    "evidence": {
     "url": "https://ethereum.org/zh/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/",
@@ -77,7 +77,7 @@
  ],
  "topics": [
   {
-   "topic": "密码承诺",
+   "topic": "Cryptographic commitments",
    "stage": "core",
    "zh": [
     {
@@ -96,7 +96,7 @@
    "note": ""
   },
   {
-   "topic": "共识",
+   "topic": "consensus",
    "stage": "core",
    "zh": [
     {
@@ -115,7 +115,7 @@
    "note": ""
   },
   {
-   "topic": "账本",
+   "topic": "ledgers",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
    "note": ""
   },
   {
-   "topic": "智能合约和机制",
+   "topic": "smart contracts & mechanisms",
    "stage": "core",
    "zh": [
     {
@@ -151,11 +151,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Smart contracts lectures；economics 在 syllabus 中",
+     "section": "Smart contracts lectures; economics is in the syllabus",
      "extent": "covered"
     }
    ],
-   "note": "中文有智能合约，但没有机制设计/代币经济学的系统讲次，组合项按 partial。；原zh1第22–25讲提供智能合约与DAO案例，本篇补经济机制的公式、诚实和作恶行为后果及共识恢复，组合覆盖合约与机制。"
+   "note": "Chinese had smart contracts without systematic lectures on mechanism design / tokenomics, so the combined item was rated partial; original zh1 Lectures 22–25 provide smart contract and DAO cases, and this article adds formulas for economic mechanisms, consequences of honest vs. malicious behavior, and consensus recovery—together covering contracts and mechanisms."
   }
  ],
  "routes": {

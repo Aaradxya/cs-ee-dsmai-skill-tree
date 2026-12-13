@@ -2,11 +2,11 @@
  "id": "D.1.2",
  "resource": {
   "tier": "website",
-  "title": "CMU 15-445/645 Intro to Database Systems（Fall 2026 课程主页，全部 slides / notes / 视频公开）",
+  "title": "CMU 15-445/645 Intro to Database Systems (Fall 2026 course homepage, all slides / notes / videos publicly available)",
   "url": "https://15445.courses.cs.cmu.edu/fall2026/",
   "lang": "en",
   "free": true,
-  "covers": "官方课程描述与 schedule（逐条核对 25 讲）：#03–#06 存储模型与压缩、#07 Hash Tables、#08–#09 Indexes & Filters（含 vector index）、#10 Index Concurrency Control、#11 Sorting & Aggregation、#13 Join 算法、#14–#15 Query Execution、#16–#17 Query Planning & Optimization（基数估计、代价模型、join order）、#18 Concurrency Control Theory、#19 2PL、#20 时间戳排序、#21 MVCC、#22 Logging、#23 Recovery、#24 Distributed Databases。索引、执行计划、代价模型、并发控制、日志与恢复五个主题全覆盖，slides/notes/video 三件套免费。",
+  "covers": "Official course description and schedule (25 lectures verified item-by-item): #03–#06 storage models and compression, #07 Hash Tables, #08–#09 Indexes & Filters (including vector index), #10 Index Concurrency Control, #11 Sorting & Aggregation, #13 Join algorithms, #14–#15 Query Execution, #16–#17 Query Planning & Optimization (cardinality estimation, cost models, join order), #18 Concurrency Control Theory, #19 2PL, #20 timestamp ordering, #21 MVCC, #22 Logging, #23 Recovery, #24 Distributed Databases. All five topics—indexes, execution plans, cost models, concurrency control, and logging & recovery—are fully covered, with free slides/notes/videos.",
   "verified": true
  },
  "zh_alt": null,
@@ -67,8 +67,8 @@
      "quote": "#01: Relational Model & Algebra ／ #02: Modern SQL ／ #03: Database Storage I … #14: Query Execution I "
     }
    ],
-   "reason": "CMU 15-445 课表：#01 Relational Model & Algebra、#02 Modern SQL 在最前，存储从 #03 Database Storage I 起，查询执行在 #14 Query Execution I；Berkeley CS 186（Fall 2026）课表：Lecture 0-1 Introduction and SQL I、2 SQL II … 4 Cost Models and Index、6 Index Files … 11 Iterators and Relational Algebra、12-13 Query Optimization。两门课都在同一门课内先讲关系模型/关系代数与 SQL，再讲存储、索引、执行与查询优化。",
-   "limits": "原证据写「先讲 SQL 和关系代数，再讲存储、索引、执行和优化」，但 CS 186 2026 秋把关系代数放在第 11 讲（索引之后）。实际成立的顺序是：SQL/关系模型（0-3）→ 存储/索引（4-6）→ 关系代数/迭代器（11）→ 查询优化（12-13），而查询优化确实建在关系代数之上。用 CMU 15-445 的课表则是最干净的「关系模型 + SQL 最先」。"
+   "reason": "CMU 15-445 schedule: #01 Relational Model & Algebra and #02 Modern SQL come first, storage starts at #03 Database Storage I, and query execution is at #14 Query Execution I; Berkeley CS 186 (Fall 2026) schedule: Lecture 0-1 Introduction and SQL I, 2 SQL II ... 4 Cost Models and Index, 6 Index Files ... 11 Iterators and Relational Algebra, 12-13 Query Optimization. Both courses teach the relational model/relational algebra and SQL before storage, indexing, execution, and query optimization within the same course.",
+   "limits": "The original evidence stated \"SQL and relational algebra first, then storage, indexing, execution, and optimization,\" but CS 186 Fall 2026 places relational algebra in Lecture 11 (after indexing). The actual sequence is: SQL/relational model (0-3) → storage/indexing (4-6) → relational algebra/iterators (11) → query optimization (12-13), and query optimization indeed builds on relational algebra. Using CMU 15-445's schedule gives the cleanest \"relational model + SQL first.\""
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

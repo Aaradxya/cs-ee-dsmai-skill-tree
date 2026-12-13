@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "实数系的基本性质、数列与级数收敛、连续、可微、Riemann 积分、函数项级数、一致收敛与极限交换（课程官方描述原文：convergence of sequences and series, continuity, differentiability, Riemann integral, sequences and series of functions, uniformity, and the interchange of limit operations）；不含 Lebesgue 测度/积分（属 M.1.6.1）。附完整讲义 PDF/TEX、习题与考试。",
+  "covers": "Basic properties of the real number system, convergence of sequences and series, continuity, differentiability, Riemann integral, sequences and series of functions, uniform convergence, and interchange of limits (verbatim official course description: \"convergence of sequences and series, continuity, differentiability, Riemann integral, sequences and series of functions, uniformity, and the interchange of limit operations\"); excludes Lebesgue measure/integration (belongs to M.1.6.1). Includes full lecture notes in PDF/TEX, problem sets, and exams.",
   "verified": true
  },
  "zh_alt": null,

@@ -1,7 +1,7 @@
 {
  "id": "D.2.2",
  "name": "数据工程与大数据处理",
- "description": "数据管线的采集、清洗、转换、调度与数据验证；分布式批处理、存储布局、数据湖/仓；消息队列、流处理的事件时间与状态、背压与端到端保证。",
+ "description": "Data pipeline ingestion; cleaning; transformation; orchestration & data validation; distributed batch processing; storage layouts; data lakes/warehouses; message queues; event time & state in stream processing; backpressure & end-to-end guarantees",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第3章 HDFS（3.5 冗余存储与数据读写）、第4章 HBase（4.3 数据模型、4.4 表与 Region、4.5 运行机制与 HLog）、第5章 NoSQL、第7章 MapReduce（工作流程与 Shuffle）、第9章 Hive 数据仓库、第10章 Spark、第11章 流计算与 Storm、第12章 Flink、第13章 图计算。覆盖采集后的分布式存储、批处理与仓库转换、流处理框架。",
-   "access": "官网写明全部配套资源（讲义 PPT、学习指南、上机习题、授课视频）免费在线；纸质教材需购买。讲义不是整本书的排版全文，但按章覆盖同样内容。",
+   "covers": "Ch. 3 HDFS (3.5 redundant storage and data read/write), Ch. 4 HBase (4.3 data model, 4.4 tables and Regions, 4.5 execution mechanism and HLog), Ch. 5 NoSQL, Ch. 7 MapReduce (workflow and Shuffle), Ch. 9 Hive data warehouse, Ch. 10 Spark, Ch. 11 stream computing and Storm, Ch. 12 Flink, Ch. 13 graph computing. Covers post-ingestion distributed storage, batch processing and warehouse transformations, and stream processing frameworks.",
+   "access": "Official website states all companion resources (lecture PPTs, study guide, lab exercises, lecture videos) are free online; print textbook requires purchase. Lecture notes are not the typeset full text of the entire book, but cover the same content chapter by chapter.",
    "publisher": "厦门大学数据库实验室 林子雨",
    "evidence": {
     "url": "https://dblab.xmu.edu.cn/post/2020112601/",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文正文：事件时间与处理时间、Watermark 生成、状态与键控状态、Checkpointing 与容错、反压监控（监控反压页）。补齐中文的事件时间/状态/背压/端到端一致性语义。",
-   "access": "Apache Flink 官方中文文档，免费；1.20 版本文档长期在线。",
+   "covers": "Chinese text: event time and processing time, watermark generation, state and keyed state, checkpointing and fault tolerance, and backpressure monitoring (monitoring backpressure page). Completes Chinese-language coverage of event-time, state, backpressure, and end-to-end consistency semantics.",
+   "access": "Official Apache Flink Chinese documentation, free; v1.20 documentation permanently available online.",
    "publisher": "Apache Software Foundation（中文翻译）",
    "evidence": {
     "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/zh/docs/concepts/time/",
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "数据集成（同构/异构源批量迁移）、数据开发（脚本开发、作业开发、作业调度、运维监控）、数据质量（六维度规则与周期监控）。用于补中文的采集、转换、调度与数据验证。",
-   "access": "免费中文文档；真正运行需购买 DataArts Studio 实例与云资源，未开通。",
+   "covers": "Data integration (batch migration across homogeneous/heterogeneous sources), data development (script development, job development, job scheduling, operations monitoring), and data quality (six-dimensional rules and periodic monitoring). Used to supplement Chinese-language coverage of ingestion, transformation, scheduling, and data validation.",
+   "access": "Free Chinese documentation; actual execution requires purchasing a DataArts Studio instance and cloud resources, not provisioned.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/intl/zh-cn/usermanual-dataartsstudio/dataartsstudio_01_0007.html",
@@ -97,8 +97,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第4章4.1消息传递模式、4.4 Topic/Partition/Consumer Group、4.5–4.7命令行/Python生产消费与MySQL整合；第8章8.3过滤映射、8.4唯一值与频数、8.5缺失值处理、8.6百度指数和电影评分数据案例。",
-   "access": "作者学校原站直链PDF免费；已实际读取第4章50页、第8章165页，未将纸质教材当免费全文。代码基于Kafka2.4与旧pandas，按该环境复现实验；APP行为预处理一例需另读教材。",
+   "covers": "Ch. 4 4.1 messaging patterns, 4.4 Topic/Partition/Consumer Group, 4.5–4.7 CLI/Python producers/consumers and MySQL integration; Ch. 8 8.3 filtering/mapping, 8.4 unique values and frequencies, 8.5 missing-value handling, 8.6 Baidu Index and movie rating data case studies.",
+   "access": "Direct PDF link on the author's original university site, free; Ch. 4 (50 pages) and Ch. 8 (165 pages) actually read, without treating the print textbook as free full text. Code targets Kafka 2.4 and older pandas, so reproduce labs in that environment; the app-behavior preprocessing example requires reading the textbook separately.",
    "publisher": "厦门大学数据库实验室，林子雨",
    "evidence": {
     "url": "https://dblab.xmu.edu.cn/post/data-collection/",
@@ -115,8 +115,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "开放数据湖表格式、HDFS/对象存储、ACID、快照/时间旅行、模式与分区演进、多引擎共享、布局和元数据；与后面的SQL实验配套。",
-   "access": "中文正文免费；MRS托管实验需购买集群，不开通、不购买。此页是概念补充，不作为独立课程。",
+   "covers": "Open data lake table formats, HDFS/object storage, ACID, snapshots/time travel, schema and partition evolution, multi-engine sharing, layout, and metadata; paired with the subsequent SQL labs.",
+   "access": "Chinese body text free; MRS managed labs require purchasing a cluster—do not provision or purchase. This page is a conceptual supplement, not a standalone course.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/productdesc-mrs/mrs_08_0186.html",
@@ -133,8 +133,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "配置Catalog、创建Iceberg数据库与表、INSERT VALUES/SELECT、MERGE行更新、SELECT聚合和元数据查看的连续实例。",
-   "access": "中文教学步骤和代码免费；MRS集群运行收费。可先阅读与分析SQL结果，不声称免费云实验。",
+   "covers": "An end-to-end running example covering Catalog configuration, creating Iceberg databases and tables, INSERT VALUES/SELECT, MERGE row updates, SELECT aggregations, and metadata inspection.",
+   "access": "Chinese instructional steps and code free; running an MRS cluster incurs charges. Readers can study and analyze the SQL results first without claiming free cloud labs.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/cmpntguide-lts-mrs/mrs_01_300910.html",
@@ -151,8 +151,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Docker Compose本地湖存储/Catalog/Spark，建表、写入、查询；配套已打开的Evolution和Reliability正文解释schema/partition evolution及原子提交、乐观并发。",
-   "access": "英文教程与概念全文免费；本地Docker实验不需购买云服务。配套：https://iceberg.apache.org/docs/latest/evolution/ 与 https://iceberg.apache.org/docs/latest/reliability/。",
+   "covers": "Local lake storage/Catalog/Spark via Docker Compose, table creation, writes, and queries; accompanied by opened Evolution and Reliability docs explaining schema/partition evolution as well as atomic commits and optimistic concurrency.",
+   "access": "English tutorials and conceptual full text are free; local Docker labs do not require purchasing cloud services. Companion links: https://iceberg.apache.org/docs/latest/evolution/ and https://iceberg.apache.org/docs/latest/reliability/.",
    "publisher": "Apache Software Foundation / Apache Iceberg",
    "evidence": {
     "url": "https://iceberg.apache.org/spark-quickstart/",
@@ -164,7 +164,7 @@
  ],
  "topics": [
   {
-   "topic": "数据管线的采集",
+   "topic": "Data pipeline ingestion",
    "stage": "core",
    "zh": [
     {
@@ -176,14 +176,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "M2 Workflow Orchestration — dlt ingestion workshop；M1 环境准备",
+     "section": "M2 Workflow Orchestration — dlt ingestion workshop; M1 Environment setup",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "清洗",
+   "topic": "cleaning",
    "stage": "core",
    "zh": [
     {
@@ -204,10 +204,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有独立的清洗方法章节，只有平台脚本与质量规则；按 partial 记。；现有zh3只介绍平台质量规则；新增讲义先教过滤、映射和缺失值处理，再以日期/文本规范化及聚合案例实际清洗，补齐方法与操作，和原管线编排材料组成中文路径。"
+   "note": "Chinese lacked a standalone chapter on cleaning methods, having only platform scripts and quality rules, so it was marked partial; existing zh3 only introduces platform quality rules; the added lecture notes first teach filtering, mapping, and missing-value handling, then perform hands-on cleaning via date/text normalization and aggregation cases, completing methods and operations and combining with existing pipeline-orchestration materials into a Chinese track."
   },
   {
-   "topic": "转换",
+   "topic": "transformation",
    "stage": "core",
    "zh": [
     {
@@ -226,7 +226,7 @@
    "note": ""
   },
   {
-   "topic": "调度与数据验证",
+   "topic": "orchestration & data validation",
    "stage": "core",
    "zh": [
     {
@@ -245,7 +245,7 @@
    "note": ""
   },
   {
-   "topic": "分布式批处理",
+   "topic": "distributed batch processing",
    "stage": "core",
    "zh": [
     {
@@ -264,7 +264,7 @@
    "note": ""
   },
   {
-   "topic": "存储布局",
+   "topic": "storage layouts",
    "stage": "core",
    "zh": [
     {
@@ -283,7 +283,7 @@
    "note": ""
   },
   {
-   "topic": "数据湖/仓",
+   "topic": "data lakes/warehouses",
    "stage": "core",
    "zh": [
     {
@@ -300,19 +300,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "M3 Data Warehouse（BigQuery）；未涉及 Iceberg/Delta/Hudi 表格式与湖仓",
+     "section": "M3 Data Warehouse (BigQuery); Iceberg/Delta/Hudi table formats and lakehouses are not covered",
      "extent": "partial"
     },
     {
      "source": "fix-en-iceberg",
-     "section": "Spark Quickstart；Evolution；Reliability；原en1 M3–M5",
+     "section": "Spark Quickstart; Evolution; Reliability; formerly en1 M3–M5",
      "extent": "covered"
     }
    ],
-   "note": "两边都只到数据仓库，没有湖仓表格式（Iceberg/Delta/Hudi/Paimon）的系统教学。；保留原Hive仓库课程；新增概念材料解释数据湖表格式的事务、快照、演进和多引擎关系，SQL实例完成在文件存储上建表、更新、查询，合起来补全湖与仓，不要求同时掌握所有湖表产品。；原Zoomcamp提供BigQuery仓库与Spark批处理；本地对象存储/Catalog/Iceberg实验补湖表管理，演进及并发正文说明表格式区别于普通文件目录，组成英文湖仓路线。"
+   "note": "Both sides stop at data warehouses without systematic instruction on lakehouse table formats (Iceberg/Delta/Hudi/Paimon).; Retains the original Hive warehouse course; newly added conceptual material explains transactions, snapshots, evolution, and multi-engine relationships of data lake table formats, and SQL examples complete creating, updating, and querying tables over file storage—together completing both lake and warehouse without requiring mastery of every lake-table product.; Original Zoomcamp provides BigQuery warehousing and Spark batch processing; local object-storage/Catalog/Iceberg labs supplement lake-table management, and evolution and concurrency text explains how table formats differ from plain file directories, forming the English lakehouse track."
   },
   {
-   "topic": "消息队列",
+   "topic": "message queues",
    "stage": "core",
    "zh": [
     {
@@ -329,14 +329,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "M6 Streaming — Kafka、schema registry 与序列化",
+     "section": "M6 Streaming — Kafka, schema registry, and serialization",
      "extent": "covered"
     }
    ],
-   "note": "中文缺 Kafka 的投递语义、分区与消费组正文；只有 Flink 连接器用法。；原zh2仅讲Flink接入；新增分布式发布订阅机制、分区和消费组及生产消费/MySQL实例提供队列基础和实践，原Flink中文材料继续负责状态、checkpoint与端到端语义；不把旧Kafka部署步骤当成最新版本部署。"
+   "note": "Chinese lacked body text on Kafka's delivery semantics, partitions, and consumer groups, having only Flink connector usage; original zh2 only covered Flink integration; the added distributed pub-sub mechanisms, partitions, consumer groups, and producer-consumer/MySQL examples provide queue fundamentals and practice, while existing Flink Chinese material continues handling state, checkpoints, and end-to-end semantics—without treating old Kafka deployment steps as current-version deployment."
   },
   {
-   "topic": "流处理的事件时间与状态",
+   "topic": "event time & state in stream processing",
    "stage": "core",
    "zh": [
     {
@@ -360,7 +360,7 @@
    "note": ""
   },
   {
-   "topic": "背压与端到端保证",
+   "topic": "backpressure & end-to-end guarantees",
    "stage": "core",
    "zh": [
     {
@@ -376,7 +376,7 @@
      "extent": "covered"
     }
    ],
-   "note": "端到端 exactly-once 在 Flink 文档里按 source/sink 语义讨论，未覆盖跨系统幂等写入的工程做法。"
+   "note": "End-to-end exactly-once is discussed in Flink docs in terms of source/sink semantics without covering engineering practices for cross-system idempotent writes."
   }
  ],
  "routes": {

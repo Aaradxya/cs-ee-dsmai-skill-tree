@@ -1,19 +1,19 @@
 {
  "id": "V.1.3",
  "name": "物理与可微渲染",
- "description": "光传输、蒙特卡洛渲染、逆向与可微渲染；一般物理仿真只作一讲应用延伸。",
+ "description": "Light transport; Monte Carlo rendering; inverse & differentiable rendering; general physics simulation covered only as a one-lecture extension",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Physically Based Rendering: From Theory to Implementation, 4th ed.（Pharr / Jakob / Humphreys；全文在线免费）",
+   "title": "Physically Based Rendering: From Theory to Implementation, 4th ed. (Pharr / Jakob / Humphreys; free full text online)",
    "url": "https://pbr-book.org/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 Monte Carlo Integration（重要性采样、分布变换）、第 3 章几何与变换、第 4 章辐射度量学/光谱/颜色、第 8 章采样与重建、第 9 章反射模型（BRDF/BSDF）、第 11 章体积散射、第 12 章光源、第 13–14 章 Light Transport I/II（表面与体积光传输、path tracing、bidirectional 方法）、第 15 章 GPU wavefront 渲染。",
-   "access": "4th edition 全文在线免费阅读（pbr-book.org），无需注册；英文。",
+   "covers": "Ch. 2 Monte Carlo Integration (importance sampling, transforming distributions), Ch. 3 geometry and transformations, Ch. 4 radiometry/spectra/color, Ch. 8 sampling and reconstruction, Ch. 9 reflection models (BRDF/BSDF), Ch. 11 volume scattering, Ch. 12 light sources, Chs. 13–14 Light Transport I/II (surface and volumetric light transport, path tracing, bidirectional methods), Ch. 15 GPU wavefront rendering.",
+   "access": "4th edition full text free to read online (pbr-book.org), no registration required; in English.",
    "publisher": "Matt Pharr, Wenzel Jakob, Greg Humphreys（MIT Press）",
    "evidence": {
     "url": "https://pbr-book.org/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "15-468/668/868 Physics-based Rendering（CMU，Spring 2026，Ioannis Gkioulekas；课程页 + 作业 + 渲染竞赛）",
+   "title": "15-468/668/868 Physics-based Rendering (CMU, Spring 2026, Ioannis Gkioulekas; course page + assignments + rendering competition)",
    "url": "https://imaging.cs.cmu.edu/15-468/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程描述：light transport 的理论与模拟、scientific imaging、differentiable/inverse/neural rendering；要求学生自己实现 Monte Carlo renderer 并参加渲染竞赛；含一讲 physics simulation 导论。",
-   "access": "课程页、syllabus 与作业说明公开；视频/字幕未核对。英文。",
+   "covers": "Course description: theory and simulation of light transport, scientific imaging, differentiable/inverse/neural rendering; requires students to implement their own Monte Carlo renderer and participate in a rendering competition; includes one introductory lecture on physics simulation.",
+   "access": "Course page, syllabus, and assignment instructions are public; videos/subtitles not verified. English.",
    "publisher": "Carnegie Mellon University / Yannis Gkioulekas",
    "evidence": {
     "url": "https://imaging.cs.cmu.edu/15-468/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "15 讲大纲：实时渲染概述、渲染管线/渲染方程/微积分回顾、实时阴影（shadow mapping/VSM/PCSS/SDF）、实时环境光照（prefiltering/split sum）、实时全局光照（SSAO/RSM/VPL/LPV/VXGI/PRT）、实时高质量着色（Disney BRDF/GGX/LTC、participating media、BSSRDF）、实时光线追踪（backprojection/denoising/SVGF）、TAA/SMAA/DLSS。覆盖渲染方程与 GI 的工程近似，不讲可微渲染。",
-   "access": "课程主页与大纲免费；中文授课、英文课件，每课当天放出录像；作业通过 CES-Alpha 提交，非强制；结业证书由 GAMES 平台发放。",
+   "covers": "15-lecture syllabus: overview of real-time rendering, rendering pipeline/rendering equation/calculus review, real-time shadows (shadow mapping/VSM/PCSS/SDF), real-time environment lighting (prefiltering/split sum), real-time global illumination (SSAO/RSM/VPL/LPV/VXGI/PRT), real-time high-quality shading (Disney BRDF/GGX/LTC, participating media, BSSRDF), real-time ray tracing (backprojection/denoising/SVGF), TAA/SMAA/DLSS. Covers engineering approximations to the rendering equation and GI; does not cover differentiable rendering.",
+   "access": "Course homepage and syllabus are free; taught in Chinese with English slides, recordings released on the same day as each lecture; assignments submitted via CES-Alpha, optional; completion certificates issued by the GAMES platform.",
    "publisher": "闫令琪（UC Santa Barbara）/ GAMES 平台",
    "evidence": {
     "url": "https://games-cn.org/games202/",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "基于物理的动画（刚体、质点弹簧、约束、碰撞、流体入门）；对应简介里“一般物理仿真只作一讲应用延伸”的延伸部分，不用于渲染主线。",
-   "access": "课程主页与视频入口公开；中文授课；字幕未核对。",
+   "covers": "Physics-based animation (rigid bodies, mass-spring systems, constraints, collisions, intro to fluids); corresponds to the extension mentioned in the summary (\"general physics simulation is only an application extension in a single lecture\"), not used for the rendering main track.",
+   "access": "Course homepage and video portal are public; taught in Chinese; subtitles not verified.",
    "publisher": "GAMES 平台（课程教师见主页）",
    "evidence": {
     "url": "https://games-cn.org/games103/",
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程四大组成之一即「光的传播理论（光子映射）」；周表里 Mar 24 光线追踪（基本原理）、Mar 27 光线追踪（加速结构）、Mar 31 光线追踪（辐射度量学、渲染方程与全局光照）、Apr 5 光线追踪（蒙特卡洛积分与路径追踪）、Apr 7 材质与外观（阅读第 24 章 Reflection，讲 BRDF/反射模型）；另有光栅化、几何、动画与模拟部分。8 次小作业 + 1 次大作业，均为编程任务并给框架。",
-   "access": "课程主页免费（公开课件 PDF + 阅读材料 + 作业框架），录像在 B 站免费；中文授课、英文课件（页面自述）；无考试；字幕情况未核对。",
+   "covers": "One of the four major components of the course is \"light transport theory (photon mapping)\"; on the weekly schedule, Mar 24 Ray Tracing (basic principles), Mar 27 Ray Tracing (acceleration structures), Mar 31 Ray Tracing (radiometry, rendering equation, and global illumination), Apr 5 Ray Tracing (Monte Carlo integration and path tracing), Apr 7 Materials and Appearance (reading Chapter 24 Reflection, covering BRDF/reflection models); plus sections on rasterization, geometry, and animation & simulation. Includes 8 small assignments + 1 major project, all programming tasks with starter frameworks.",
+   "access": "Course homepage is free (public slide PDFs + reading materials + assignment skeleton), recordings are free on Bilibili; taught in Chinese with English slides (stated on page); no exams; subtitle status not verified.",
    "publisher": "闫令琪（UC San Francisco/UCSB 主页；GAMES 平台课程，页脚注明由 GAMES 组织）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "可微绘制（可微渲染）的系统中文综述：问题定义（改造光栅化/光线跟踪流程以支持梯度回传，计算输出图像变化对输入几何、材质属性的导数）、与优化及深度学习结合做逆向推理；按真实感绘制、三维重建、表观采集建模三条应用线组织，含基于图像的绘制、表达学习、逆向光学设计等分支，并给出发展趋势。作者单位：浙江大学 CAD&CG 国家重点实验室、深圳大学、南京大学。",
-   "access": "期刊官网免费下载 PDF（低质量版），无需注册；中文；属同行评议综述而非课程，无配套作业。",
+   "covers": "Systematic Chinese survey on differentiable rendering: problem definition (modifying rasterization/ray-tracing pipelines to support gradient backpropagation and compute derivatives of output image variations w.r.t. input geometry and material properties) and combining with optimization and deep learning for inverse inference; organized along three application lines—photorealistic rendering, 3D reconstruction, and appearance acquisition & modeling—covering image-based rendering, representation learning, inverse optical design, etc., along with future trends. Authors' affiliations: State Key Lab of CAD&CG at Zhejiang University, Shenzhen University, and Nanjing University.",
+   "access": "Free PDF download (low-quality scan) on the journal's official website, no registration required; Chinese; peer-reviewed survey rather than a course, no accompanying assignments.",
    "publisher": "《中国图象图形学报》（中国科学院空天信息创新研究院等主办）",
    "reupload": false,
    "evidence": {
@@ -113,7 +113,7 @@
  ],
  "topics": [
   {
-   "topic": "光传输",
+   "topic": "Light transport",
    "stage": "core",
    "zh": [
     {
@@ -130,19 +130,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "第13–14章 Light Transport I/II；第4章 辐射度量学",
+     "section": "Chapters 13–14 Light Transport I/II; Chapter 4 Radiometry",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "课程描述：theory and simulation of light transport",
+     "section": "Course description: theory and simulation of light transport",
      "extent": "covered"
     }
    ],
-   "note": "中文是实时渲染里的工程近似（SSAO/RSM/VPL/PRT），不是辐射传输方程与 path integral 的系统推导。；一整讲从辐射度量学（辐射强度/辐照度/辐射亮度）推到渲染方程与全局光照，这正是光传输的中文系统推导，取代此前「只有 SSAO/VPL/PRT 工程近似」的说法。"
+   "note": "Chinese had engineering approximations in real-time rendering (SSAO/RSM/VPL/PRT) rather than systematic derivation of the radiative transfer equation and path integral; an entire lecture derives from radiometry (radiant intensity/irradiance/radiance) to the rendering equation and global illumination—precisely a systematic Chinese derivation of light transport, replacing the previous claim of \"only engineering approximations like SSAO/VPL/PRT\"."
   },
   {
-   "topic": "蒙特卡洛渲染",
+   "topic": "Monte Carlo rendering",
    "stage": "core",
    "zh": [
     {
@@ -159,19 +159,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "第2章 Monte Carlo Integration；第8章 Sampling and Reconstruction",
+     "section": "Chapter 2 Monte Carlo Integration; Chapter 8 Sampling and Reconstruction",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "自己实现 Monte Carlo renderer + 渲染竞赛",
+     "section": "Implementing a Monte Carlo renderer from scratch + rendering competition",
      "extent": "covered"
     }
    ],
-   "note": "中文没有重要性采样/方差分析/估计量的系统教学与实现任务。；该讲专门讲蒙特卡洛积分与路径追踪（估计量、采样与噪声），并有配套编程作业框架可自己写一个 path tracer；材质一讲补 BRDF 采样所需的分布。"
+   "note": "Chinese lacked systematic instruction and implementation tasks on importance sampling / variance analysis / estimators; this lecture specifically covers Monte Carlo integration and path tracing (estimators, sampling, and noise) with a companion programming assignment framework to write a path tracer from scratch; the materials lecture adds the distributions needed for BRDF sampling."
   },
   {
-   "topic": "逆向与可微渲染",
+   "topic": "inverse & differentiable rendering",
    "stage": "core",
    "zh": [
     {
@@ -187,7 +187,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文材料（GAMES202/103）完全没有可微/逆向渲染内容。；中文侧此前完全没有可微/逆向渲染材料；这篇同行评议综述把「渲染过程可微→反传梯度→反解几何/材质/光照」的问题设定、方法分类和应用都讲到了，先读它建立框架，再回 GAMES101 的路径追踪一讲把前向渲染跑通，即可动手做可微实现。注意：它是综述不是课程，缺推导练习与代码任务，属本技能最弱的一环。"
+   "note": "Chinese materials (GAMES202/103) completely lacked differentiable/inverse rendering content; Chinese previously had no differentiable/inverse rendering material at all; this peer-reviewed survey covers the problem formulation, taxonomy, and applications of \"making rendering differentiable -> backpropagating gradients -> recovering geometry/materials/lighting\"—reading it first builds the framework, then returning to GAMES101's path-tracing lecture to get forward rendering working lets learners implement differentiable rendering hands-on. Note: it is a survey rather than a course, lacking derivation exercises and coding assignments, making it the weakest link in this skill."
   }
  ],
  "routes": {
@@ -218,15 +218,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "读第2章 Monte Carlo 与第8章采样，完成重要性采样的推导与实现；读第4章辐射度量学建立单位与量的概念。"
+     "read": "Read Ch. 2 Monte Carlo and Ch. 8 sampling to complete the derivation and implementation of importance sampling; read Ch. 4 radiometry to establish units and physical quantities."
     },
     {
      "source": "en1",
-     "read": "读第9章 BRDF、第13–14章 Light Transport 与 path tracing，自己写一个 path tracer 并做方差对比。"
+     "read": "Read Ch. 9 BRDF and Ch. 13–14 Light Transport and path tracing, write a path tracer yourself, and run variance comparisons."
     },
     {
      "source": "en2",
-     "read": "按课程作业实现 differentiable renderer，理解 inverse rendering 的梯度从哪来，并读 neural rendering 部分。"
+     "read": "Implement a differentiable renderer per the course assignments to understand where inverse-rendering gradients come from, and read the neural rendering section."
     }
    ],
    "gaps": []

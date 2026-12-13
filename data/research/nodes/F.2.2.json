@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/",
   "lang": "en",
   "free": true,
-  "covers": "23 讲（讲义与 6 套习题；OCW 未列习题解答）：第 6-10 讲正是本节点核心——图灵机、可判定性、不可判定问题（含 Post 对应问题）、映射归约与 Rice 定理、自指与递归定理；前后还接 DFA/NFA/正则语言（第 3-5 讲）以及复杂度、NP 完全性、概率图灵机（第 12-17 讲）、密码学与量子计算。覆盖 Turing 机、可判定与不可判定、归约与递归理论。",
+  "covers": "23 lectures (lecture notes and 6 problem sets; OCW does not list problem set solutions): Lectures 6-10 are the core of this node — Turing machines, decidability, undecidable problems (including Post correspondence problem), mapping reducibility and Rice's theorem, self-reference and the recursion theorem; preceded by DFA/NFA/regular languages (Lectures 3-5) and followed by complexity, NP-completeness, probabilistic Turing machines (Lectures 12-17), cryptography, and quantum computation. Covers Turing machines, decidability/undecidability, reductions, and recursion theory.",
   "verified": true
  },
  "zh_alt": null,
@@ -58,8 +58,8 @@
      "quote": "1 Introduction, Finite Automata, Regular Expressions — Section 1.1 ／ 5 The CF Pumping Lemma, Turing Machines — Sections 2.3 and 3.1 ／ 6 TM Variants, the Church-Turing Thesis — Sections 3.2 and 3.3 ／ 8 Undecidability — Section 4.2"
     }
    ],
-   "reason": "MIT 18.404J 官方 Readings 表按课次给出教学顺序：LEC 1 Introduction, Finite Automata, Regular Expressions（Sipser §1.1）→ LEC 5 The CF Pumping Lemma, Turing Machines（§2.3, 3.1）→ LEC 6 TM Variants, the Church-Turing Thesis（§3.2, 3.3）→ LEC 8 Undecidability（§4.2）。同一门课先讲有限自动机/正则/上下文无关语言，再讲图灵机、不可判定与归约。",
-   "limits": "原 extra_prereqs 说「MIT 18.404J 与 Berkeley CS 172 在同一门课里先讲自动机再讲可计算性」但没给任何出处；这里补上 18.404J 的课次/章节表，并删去无法验证的 Berkeley CS 172 那半句（CS 172 官方先修只写 COMPSCI 170，没有自动机先修）。"
+   "reason": "MIT 18.404J's official Readings table gives the teaching sequence by lecture: LEC 1 Introduction, Finite Automata, Regular Expressions (Sipser §1.1) → LEC 5 The CF Pumping Lemma, Turing Machines (§2.3, 3.1) → LEC 6 TM Variants, the Church-Turing Thesis (§3.2, 3.3) → LEC 8 Undecidability (§4.2). The same course covers finite automata/regular/context-free languages before Turing machines, undecidability, and reductions.",
+   "limits": "The original extra_prereqs stated \"MIT 18.404J and Berkeley CS 172 teach automata before computability within the same course\" without providing any citation; here 18.404J's lecture/chapter table is added, and the unverifiable half-sentence about Berkeley CS 172 is removed (CS 172's official prerequisites only list COMPSCI 170, with no automata prerequisite)."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

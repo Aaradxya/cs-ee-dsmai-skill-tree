@@ -2,11 +2,11 @@
  "id": "S.3.3",
  "resource": {
   "tier": "website",
-  "title": "CS 59000-DSP / CS 55600 Data Security and Privacy（Purdue，Ninghui Li；每周 slides + 作业全部公开）",
+  "title": "CS 59000-DSP / CS 55600 Data Security and Privacy (Purdue, Ninghui Li; weekly slides + assignments all public)",
   "url": "https://www.cs.purdue.edu/homes/ninghui/courses/Spring22/lectures.html",
   "lang": "en",
   "free": true,
-  "covers": "访问控制全部主干：UNIX 访问控制、为什么访问控制在恶意软件下失效（confused deputy）、DAC 弱点分析、Bell-LaPadula 机密性模型、Biba 与 Clark-Wilson 完整性模型（含审计/账本完整性思路）、non-interference 与 non-deducability、RBAC、ABAC、数据库访问控制；数据隐私主干：隐私政策、k-anonymity / l-diversity / t-closeness、重建攻击、ε-差分隐私定义与机制、近似 DP 与高斯机制、直方图与边际查询发布、SVT、本地差分隐私（LDP）；加密部分：对称/非对称加密、同态加密与安全函数求值。数据脱敏（匿名化）与隐私设计在这一串里都有对应讲义。",
+  "covers": "Complete backbone of access control: UNIX access control, why access control fails under malware (confused deputy), analysis of DAC weaknesses, Bell-LaPadula confidentiality model, Biba and Clark-Wilson integrity models (including audit/ledger integrity concepts), non-interference and non-deducibility, RBAC, ABAC, database access control; data privacy backbone: privacy policies, k-anonymity / l-diversity / t-closeness, reconstruction attacks, definition and mechanisms of ε-differential privacy, approximate DP and Gaussian mechanism, histogram and marginal query release, SVT, local differential privacy (LDP); encryption part: symmetric/asymmetric encryption, homomorphic encryption and secure function evaluation. Both data masking (anonymization) and privacy-by-design have corresponding lecture notes in this sequence.",
   "verified": true
  },
  "zh_alt": null,
@@ -26,7 +26,7 @@
    "school": "Purdue University",
    "course": "CS 59000-DSP / CS 55600 Data Security and Privacy",
    "url": "https://www.cs.purdue.edu/homes/ninghui/courses/Spring22/",
-   "prereq_text": "（该课程主页“Textbook Information: No required textbook.”等栏目未列出任何先修要求，全页没有 Prerequisite 字样）",
+   "prereq_text": "(Course homepage sections such as \"Textbook Information: No required textbook.\" list no prerequisite requirements; the word Prerequisite does not appear on the page.)",
    "prereq_kind": "unspecified",
    "mapped_ids": []
   }

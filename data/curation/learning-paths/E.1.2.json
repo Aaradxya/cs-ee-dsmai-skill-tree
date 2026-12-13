@@ -2,7 +2,7 @@
  "id": "E.1.2",
  "checkedAt": "2026-11-22",
  "name": "微波工程与天线",
- "description": "传输线理论与史密斯圆图、阻抗匹配、微波网络与S参数、功分器与耦合器、微波滤波器、天线参数、线天线与阵列天线、电波传播与链路预算。",
+ "description": "Transmission-line theory & Smith charts; impedance matching; microwave networks & S-parameters; power dividers & couplers; microwave filters; antenna parameters; wire & array antennas; wave propagation & link budgets",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐周逐讲：第一章 传输线理论与微波传输线（1.2 长线理论、1.3 传输线方程、1.5 特性阻抗、1.7 输入阻抗、1.8 反射系数、1.9 驻波系数、1.18-1.22 圆图与史密斯圆图、1.23-1.25 长线的阻抗匹配、1.26-1.38 导波系统、矩形/圆波导、带状线与微带线）；第二章 微波网络（2.1 基本概念、2.2 Z/Y 参数、2.3 转移参数、2.4-2.8 散射参数定义性质与双端口 S 参数、2.9 功率增益、2.10 工作特性参数、2.11 回波损耗和反射损耗）；第三章 微波元件（3.1-3.5 膜片/销钉、调配器、单节与多节阻抗变换器，3.6 功分器原理与设计，3.7-3.10 定向耦合器与波导双T，3.12-3.14 微波谐振器，3.15 微波滤波器与微波铁氧体元件简介）；第四章 天线基本理论（4.1 天线基本概念、4.2-4.5 电/磁基本振子、4.6-4.8 对称振子、4.9 方向性系数、4.10 天线效率与增益、4.11 有效长度与等效阻抗、4.12-4.14 天线阵、4.15 理想地面对方向性的影响）。8 项里 7 项有专门讲次；微波滤波器只有 3.15 一讲“简介”、电波传播与链路预算没有讲次（由 zh2、zh3 补）。",
-   "access": "国家高等教育智慧教育平台（教育部平台，高教社运维）免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录。20 周，2026/08/17-2027/01/03 开课中，4 万+ 人选课，平台标“一流课程”。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Course syllabus week by week and lecture by lecture: Chapter 1 Transmission Line Theory and Microwave Transmission Lines (1.2 Long-Line Theory, 1.3 Transmission Line Equations, 1.5 Characteristic Impedance, 1.7 Input Impedance, 1.8 Reflection Coefficient, 1.9 Standing Wave Ratio, 1.18-1.22 Charts and Smith Chart, 1.23-1.25 Impedance Matching of Long Lines, 1.26-1.38 Waveguiding Systems, Rectangular/Circular Waveguides, Stripline and Microstrip Line); Chapter 2 Microwave Networks (2.1 Basic Concepts, 2.2 Z/Y Parameters, 2.3 Transfer Parameters, 2.4-2.8 Scattering Parameter Definitions, Properties, and Two-Port S-Parameters, 2.9 Power Gain, 2.10 Operating Characteristic Parameters, 2.11 Return Loss and Reflection Loss); Chapter 3 Microwave Components (3.1-3.5 Irises/Posts, Tuners, Single-Section and Multi-Section Impedance Transformers, 3.6 Power Divider Principles and Design, 3.7-3.10 Directional Couplers and Magic-T Waveguides, 3.12-3.14 Microwave Resonators, 3.15 Brief Introduction to Microwave Filters and Microwave Ferrite Components); Chapter 4 Antenna Fundamentals (4.1 Basic Antenna Concepts, 4.2-4.5 Elementary Electric/Magnetic Dipoles, 4.6-4.8 Half-Wave/Symmetric Dipoles, 4.9 Directivity, 4.10 Antenna Efficiency and Gain, 4.11 Effective Length and Equivalent Impedance, 4.12-4.14 Antenna Arrays, 4.15 Effect of Ideal Ground on Directivity). Seven of the eight items have dedicated lectures; microwave filters only have a brief introduction in 3.15, and radio wave propagation and link budgets have no lectures (supplemented by zh2 and zh3).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education (MOE platform, operated by Higher Education Press) without login; study portal is Chinese University MOOC, registration and login required. 20 weeks, running 2026/08/17-2027/01/03, 40k+ enrolled, labeled \"First-Class Course\" by platform. Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "西安电子科技大学（陈曦、王楠、杨熙、樊芳芳、侯建强、李勇、李延平、王新稳）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "中译本目录：第2章 传输线理论（2.3 端接负载的无耗传输线、2.4 Smith圆图、2.7 有耗传输线）；第3章 传输线和波导；第4章 微波网络分析（4.2 阻抗和导纳矩阵、4.3 散射矩阵、4.4 传输（ABCD）矩阵、4.5 信号流图）；第5章 阻抗匹配和调谐（5.1 L 网络、5.2 单短截线、5.3 双短截线、5.4 1/4 波长变换器、5.6 二项式多节、5.7 切比雪夫多节）；第6章 微波谐振器；第7章 功率分配器和定向耦合器（7.1 三/四端口基本特性、7.2 T 形结功分器、7.3 Wilkinson 功率分配器、7.4 波导定向耦合器、7.5 正交 90° 混合网络、7.6 耦合线定向耦合器、7.8 180° 混合网络、7.8.3 波导魔T）；第8章 微波滤波器（8.1 周期结构、8.2 镜像参量法、8.3 插入损耗法——8.3.2 最平坦低通滤波器原型、8.3.3 等纹波低通滤波器原型、8.3.4 线性相位低通原型、8.4 滤波器变换、8.5 滤波器的实现——8.5.1 理查德变换、8.5.2 科洛达恒等关系）。主要用于补“微波滤波器”与阻抗匹配/网络/耦合器的系统推导。",
-   "access": "付费教材：中文译本由电子工业出版社出版（ISBN 978-7-121-37227-8，2019），需购买或图书馆借阅；价格未核。本轮只核到图书馆书目系统的完整目录，正文未读。中文（译本）。",
+   "covers": "Chinese translation TOC: Ch. 2 Transmission Line Theory (2.3 terminated lossless line, 2.4 Smith chart, 2.7 lossy lines); Ch. 3 Transmission Lines and Waveguides; Ch. 4 Microwave Network Analysis (4.2 Z and Y matrices, 4.3 scattering matrix, 4.4 ABCD transmission matrix, 4.5 signal flow graphs); Ch. 5 Impedance Matching and Tuning (5.1 L-networks, 5.2 single-stub, 5.3 double-stub, 5.4 quarter-wave transformer, 5.6 binomial multisection, 5.7 Chebyshev multisection); Ch. 6 Microwave Resonators; Ch. 7 Power Dividers and Directional Couplers (7.1 basic 3-/4-port properties, 7.2 T-junction divider, 7.3 Wilkinson power divider, 7.4 waveguide directional couplers, 7.5 quadrature 90° hybrid, 7.6 coupled-line directional couplers, 7.8 180° hybrid, 7.8.3 waveguide magic-T); Ch. 8 Microwave Filters (8.1 periodic structures, 8.2 image parameter method, 8.3 insertion loss method—8.3.2 maximally flat low-pass prototype, 8.3.3 equal-ripple low-pass prototype, 8.3.4 linear-phase low-pass prototype, 8.4 filter transformations, 8.5 filter implementation—8.5.1 Richard's transformation, 8.5.2 Kuroda's identities). Primarily used to supplement systematic derivations of 'microwave filters' and impedance matching/networks/couplers.",
+   "access": "Paid textbook: Chinese translation published by Publishing House of Electronics Industry (ISBN 978-7-121-37227-8, 2019), requires purchase or library loan; price unchecked. Only the full TOC in the library catalog system was verified in this round; body text unread. Chinese (translation).",
    "publisher": "David M. Pozar（University of Massachusetts Amherst）；中译本：电子工业出版社“国外电子与通信教材系列”",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取第四章移动通信的电波传播机理与第三章卫星通信的链路部分，用于补“电波传播与链路预算”：4.3.1 电波传播基础、4.3.2 地形地物分类及中等起伏地传播损耗、4.3.3 任意地形地区传播损耗与接收信号功率估算；3.2.1 链路传输特性、3.2.2 噪声与干扰、3.2.3 卫星通信全链路质量。课程其余部分（光纤通信、SDH、蜂窝网络）不属于本技能。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（13 周，2026/05/06-2026/07/31 已结课）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Only takes the radio wave propagation mechanism in Ch. 4 Mobile Communications and the link section in Ch. 3 Satellite Communications to supplement \"Radio Wave Propagation and Link Budget\": 4.3.1 fundamentals of radio wave propagation, 4.3.2 terrain/clutter classification and propagation loss in moderately undulating terrain, 4.3.3 propagation loss and received signal power estimation in arbitrary terrain; 3.2.1 link transmission characteristics, 3.2.2 noise and interference, 3.2.3 end-to-end link quality of satellite communications. Remaining parts of the course (optical fiber communications, SDH, cellular networks) do not belong to this skill.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (13 weeks, 2026/05/06-2026/07/31, concluded). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "南京理工大学（郭山红、张书瑞）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第2章 Microwave Network Analysis（2.2 二端口网络、2.3 散射参数、2.4 广义散射参数、2.5 常见二端口 S 矩阵、2.6 级联的链散射参数、2.8 回波/替代/插入损耗、2.9 散射参数与定向耦合器）；第3章 Graphical Network Analysis（3.2 信号流图、3.3 S 参数的极坐标表示、3.4 史密斯圆图、3.5 传输线与史密斯圆图）；第5章 Passive Components（5.2 Q 值、5.6 短截线与不连续性、5.7 谐振器、5.9 混合接头、5.10 巴伦、5.11 功率合成器与分配器、5.12 传输线变压器、5.13 基于传输线的混合接头）；第6章 Impedance Matching（6.2 匹配网络、6.3 阻抗变换网络、6.4 L 型匹配、6.5 复源复负载、6.6 多元件匹配、6.7 用史密斯圆图匹配、6.8 分布式匹配、6.9 圆图上的匹配方案）。",
-   "access": "NC State University Libraries 开放获取，PDF 免费下载（另有 UNC Press 按需印刷版）。英文；无需注册。 链接指向 NCSU 官方开放教材库（对脚本访问有人机验证，浏览器正常打开）；目录核对用的是同一文件的 Wayback 存档（见 evidence）。",
+   "covers": "Ch. 2 Microwave Network Analysis (2.2 two-port networks, 2.3 scattering parameters, 2.4 generalized scattering parameters, 2.5 common two-port S-matrices, 2.6 chain scattering parameters for cascades, 2.8 return/substitution/insertion loss, 2.9 S-parameters and directional couplers); Ch. 3 Graphical Network Analysis (3.2 signal flow graphs, 3.3 polar representation of S-parameters, 3.4 Smith chart, 3.5 transmission lines and the Smith chart); Ch. 5 Passive Components (5.2 Q factor, 5.6 stubs and discontinuities, 5.7 resonators, 5.9 hybrid junctions, 5.10 baluns, 5.11 power combiners and dividers, 5.12 transmission-line transformers, 5.13 transmission-line-based hybrid junctions); Ch. 6 Impedance Matching (6.2 matching networks, 6.3 impedance transformation networks, 6.4 L-section matching, 6.5 complex source and complex load, 6.6 multi-element matching, 6.7 matching using the Smith chart, 6.8 distributed matching, 6.9 matching schemes on the chart).",
+   "access": "Open access via NC State University Libraries, free PDF download (UNC Press print-on-demand edition also available). In English; no registration required. Link points to the official NCSU open textbook repository (shows CAPTCHA to scripted access, opens normally in browser); table of contents was verified using the Wayback archive of the same file (see evidence).",
    "publisher": "Michael Steer（North Carolina State University）；NC State University Libraries 开放教材系列",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第2章 Filters（2.3 低通滤波器原型、2.4 最平坦/巴特沃斯低通逼近、2.5 切比雪夫低通逼近、2.7 巴特沃斯与切比雪夫滤波器、2.9 滤波器变换、2.11 带通滤波器、2.12 理查德变换、2.14 谐振器间耦合带通滤波器、2.15 带通滤波器拓扑、2.17 有源滤波器）；第3章 Parallel Coupled-Line Filters（3.2 平行耦合线、3.3 逆变器网络定标、3.4 三阶切比雪夫交指滤波器设计案例、3.5 非均匀介质中的平行耦合线滤波器）。",
-   "access": "NC State University Libraries 开放获取，PDF 免费下载。英文；无需注册。 链接指向 NCSU 官方开放教材库（对脚本访问有人机验证，浏览器正常打开）；目录核对用的是同一文件的 Wayback 存档（见 evidence）。",
+   "covers": "Ch. 2 Filters (2.3 low-pass filter prototypes, 2.4 maximally flat/Butterworth low-pass approximation, 2.5 Chebyshev low-pass approximation, 2.7 Butterworth and Chebyshev filters, 2.9 filter transformations, 2.11 bandpass filters, 2.12 Richards' transformation, 2.14 coupled-resonator bandpass filters, 2.15 bandpass filter topologies, 2.17 active filters); Ch. 3 Parallel Coupled-Line Filters (3.2 parallel coupled lines, 3.3 inverter network scaling, 3.4 3rd-order Chebyshev interdigital filter design example, 3.5 parallel coupled-line filters in inhomogeneous media).",
+   "access": "Open access via NC State University Libraries, free PDF download. In English; no registration required. Link points to the official NCSU open textbook repository (shows CAPTCHA to scripted access, opens normally in browser); table of contents was verified using the Wayback archive of the same file (see evidence).",
    "publisher": "Michael Steer（North Carolina State University）；NC State University Libraries 开放教材系列",
    "reupload": false,
    "evidence": {
@@ -102,8 +102,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第4章 Antennas and the RF Link：4.2 RF 天线、4.3 谐振天线、4.4 行波天线、4.5 天线参数、4.6 射频链路（链路预算）、4.7 多径与时延扩展、4.8 无线电链路干扰、4.9 天线阵。用于补天线参数、线天线与阵列天线、电波传播与链路预算三项。",
-   "access": "NC State University Libraries 开放获取，PDF 免费下载。英文；无需注册。 链接指向 NCSU 官方开放教材库（对脚本访问有人机验证，浏览器正常打开）；目录核对用的是同一文件的 Wayback 存档（见 evidence）。",
+   "covers": "Ch. 4 Antennas and the RF Link: 4.2 RF antennas, 4.3 resonant antennas, 4.4 traveling-wave antennas, 4.5 antenna parameters, 4.6 RF links (link budget), 4.7 multipath and delay spread, 4.8 radio link interference, 4.9 antenna arrays. Used to supplement the three topics of antenna parameters, wire and array antennas, and radio wave propagation and link budgets.",
+   "access": "Open access via NC State University Libraries, free PDF download. In English; no registration required. Link points to the official NCSU open textbook repository (shows CAPTCHA to scripted access, opens normally in browser); table of contents was verified using the Wayback archive of the same file (see evidence).",
    "publisher": "Michael Steer（North Carolina State University）；NC State University Libraries 开放教材系列",
    "reupload": false,
    "evidence": {
@@ -120,8 +120,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第2章 Transmission Lines：2.2 传输线理论（RLGC 模型到传输线方程）、2.3 无耗端接线、2.4 无耗线特例、2.5 有耗端接线、2.6 界面上反射、2.7 传输线模型、2.8 双导体传输线、2.9 同轴线。用于“传输线理论”的场与路推导（史密斯圆图在 en1 3.4/3.5）。",
-   "access": "NC State University Libraries 开放获取，PDF 免费下载。英文；无需注册。 链接指向 NCSU 官方开放教材库（对脚本访问有人机验证，浏览器正常打开）；目录核对用的是同一文件的 Wayback 存档（见 evidence）。",
+   "covers": "Ch. 2 Transmission Lines: 2.2 transmission line theory (from RLGC model to transmission line equations), 2.3 lossless terminated lines, 2.4 special cases of lossless lines, 2.5 lossy terminated lines, 2.6 reflections at interfaces, 2.7 transmission line models, 2.8 two-conductor transmission lines, 2.9 coaxial lines. Used for field-and-circuit derivations of 'transmission line theory' (the Smith chart is covered in en1 3.4/3.5).",
+   "access": "Open access via NC State University Libraries, free PDF download. In English; no registration required. Link points to the official NCSU open textbook repository (shows CAPTCHA to scripted access, opens normally in browser); table of contents was verified using the Wayback archive of the same file (see evidence).",
    "publisher": "Michael Steer（North Carolina State University）；NC State University Libraries 开放教材系列",
    "reupload": false,
    "evidence": {
@@ -133,7 +133,7 @@
  ],
  "topics": [
   {
-   "topic": "传输线理论与史密斯圆图",
+   "topic": "Transmission-line theory & Smith charts",
    "stage": "core",
    "zh": [
     {
@@ -156,7 +156,7 @@
    ]
   },
   {
-   "topic": "阻抗匹配",
+   "topic": "impedance matching",
    "stage": "core",
    "zh": [
     {
@@ -174,7 +174,7 @@
    ]
   },
   {
-   "topic": "微波网络与S参数",
+   "topic": "microwave networks & S-parameters",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
    ]
   },
   {
-   "topic": "功分器与耦合器",
+   "topic": "power dividers & couplers",
    "stage": "core",
    "zh": [
     {
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "topic": "微波滤波器",
+   "topic": "microwave filters",
    "stage": "core",
    "zh": [
     {
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "topic": "天线参数",
+   "topic": "antenna parameters",
    "stage": "core",
    "zh": [
     {
@@ -251,7 +251,7 @@
    ]
   },
   {
-   "topic": "线天线与阵列天线",
+   "topic": "wire & array antennas",
    "stage": "core",
    "zh": [
     {
@@ -269,7 +269,7 @@
    ]
   },
   {
-   "topic": "电波传播与链路预算",
+   "topic": "wave propagation & link budgets",
    "stage": "core",
    "zh": [
     {
@@ -311,19 +311,19 @@
    "steps": [
     {
      "source": "en4",
-     "read": "先读卷2 第2章（2.2 传输线理论→2.3 无耗端接线→2.5 有耗端接线→2.6 界面反射→2.8/2.9 双导线与同轴线），把传输线方程与特性阻抗的来路弄清楚。"
+     "read": "First read Vol 2 Ch. 2 (2.2 transmission line theory → 2.3 lossless terminated lines → 2.5 lossy terminated lines → 2.6 interface reflections → 2.8/2.9 two-wire and coaxial lines) to clarify the derivation of transmission line equations and characteristic impedance."
     },
     {
      "source": "en1",
-     "read": "再读卷3：第2章（2.2-2.9，S 参数与回波/插入损耗、定向耦合器的 S 参数）→ 第3章（3.4 史密斯圆图、3.5 传输线与圆图）→ 第6章（6.2-6.9 阻抗匹配，L 网络与圆图/分布式匹配都动手算）→ 第5章（5.9/5.11/5.13 混合接头与功分/合成器）。"
+     "read": "Next read Vol 3: Ch. 2 (2.2–2.9, S-parameters, return/insertion loss, and S-parameters of directional couplers) → Ch. 3 (3.4 Smith chart, 3.5 transmission lines and Smith chart) → Ch. 6 (6.2–6.9 impedance matching, working through both L-network and Smith chart/distributed matching by hand) → Ch. 5 (5.9/5.11/5.13 hybrid junctions and power dividers/combiners)."
     },
     {
      "source": "en2",
-     "read": "滤波器单独用卷4：第2章 2.3 低通原型→2.4/2.5 巴特沃斯与切比雪夫逼近→2.7/2.9 变换→2.11 带通，再看第3章 3.2 平行耦合线与 3.4 三阶交指滤波器案例，按案例自己设计一遍。"
+     "read": "For filters specifically, use Vol 4: Ch. 2 2.3 lowpass prototypes → 2.4/2.5 Butterworth and Chebyshev approximations → 2.7/2.9 transformations → 2.11 bandpass, then read Ch. 3 3.2 parallel-coupled lines and 3.4 third-order interdigital filter case study, and design one yourself following the case."
     },
     {
      "source": "en3",
-     "read": "最后读卷1 第4章：4.2 天线与 4.5 天线参数→4.3/4.4 谐振与行波线天线→4.9 阵列→4.6 射频链路预算→4.7/4.8 多径与干扰，用 4.6 的链路方程算一次覆盖距离。"
+     "read": "Finally read Vol 1 Ch. 4: 4.2 antennas and 4.5 antenna parameters → 4.3/4.4 resonant and traveling-wave wire antennas → 4.9 arrays → 4.6 RF link budget → 4.7/4.8 multipath and interference; calculate a coverage range using the link equation in 4.6."
     }
    ],
    "gaps": []

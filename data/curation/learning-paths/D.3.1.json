@@ -1,7 +1,7 @@
 {
  "id": "D.3.1",
  "name": "数据科学导论与工具箱",
- "description": "问题定义、数据获取、清洗、探索分析、Notebook、统计包与工作流；抽样偏差、数据泄漏、评估指标、交叉验证、实验记录与结论的不确定性。",
+ "description": "Problem formulation; data acquisition; cleaning; exploratory analysis; Notebooks; statistical packages & workflows; sampling bias; data leakage; evaluation metrics; cross-validation; experiment tracking & uncertainty of conclusions",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第一单元 数据载入与初步观察、pandas 基础、探索性数据分析；第二单元 数据清洗与特征处理、数据重构、数据可视化；第三单元 数据建模（sklearn）与模型评估。全流程用 Jupyter notebook，覆盖数据获取后的清洗、探索、建模与评估。",
-   "access": "GitHub 开源仓库免费阅读/下载，每节同时给「课程」与「答案」两版 notebook；不含抽样偏差、数据泄漏、交叉验证、不确定性与实验记录的系统讲解。",
+   "covers": "Unit 1 Data Loading and Initial Inspection, pandas Basics, Exploratory Data Analysis; Unit 2 Data Cleaning and Feature Processing, Data Reshaping, Data Visualization; Unit 3 Data Modeling (sklearn) and Model Evaluation. Uses Jupyter notebooks throughout, covering cleaning, exploration, modeling, and evaluation after data acquisition.",
+   "access": "Open-source GitHub repository free to read/download, providing both \"course\" and \"solution\" notebooks for each section; does not systematically cover sampling bias, data leakage, cross-validation, uncertainty, or experiment logging.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://github.com/datawhalechina/hands-on-data-analysis",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "中文讲授数据科学流程、数据获取与清洗、探索分析与建模的入门内容；用于补中文的流程讲解，具体讲次未逐集核对。",
-   "access": "第三方转载，授权未核。B站免费播放；上传者为个人账号，未核实是否作者本人发布，也未核对字幕。",
+   "covers": "Chinese introductory lectures covering the data science workflow, data acquisition and cleaning, exploratory analysis, and modeling; used to supplement Chinese-language workflow explanations, though individual episodes were not checked one-by-one.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; uploader is a personal account, not verified whether posted by the author themselves, subtitles not verified.",
    "publisher": "B站 UP 主「达芬奇祖父」",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1NU4y1A7fJ/",
@@ -55,7 +55,7 @@
     "finding": "B站接口返回标题「数据科学导论」，时长 796 分钟，上传者为个人账号；未逐集核对讲次内容。"
    },
    "reupload": true,
-   "official_search": "（本轮补查）读 B 站页面元信息：owner=达芬奇祖父、标注「自制」、简介仅「数据科学导论，南开大学」，48 个分 P（1.1 什么是数据科学 … 5.2 关联规则），上传者为个人账号，未见南开大学官方号或课程页。本轮用 include_domains 限定 icourse163.org / xuetangx.com / higher.smartedu.cn 检索「数据科学导论/数据科学流程」两次，返回的是西京学院、南京大学《探索数据的奥秘》、东华大学《数据科学技术与应用》、浙江大学《大数据解析与应用导论》，未见南开同名官方课；故保留转载标记。另：该 48 讲的正文范围只到关联规则，不含抽样偏差/数据泄漏/交叉验证/实验记录，因此不再用它覆盖这些知识点。",
+   "official_search": "(Supplemented in this round) Read Bilibili page metadata: owner=\"Dafenqi Zufu\", marked \"original,\" description only says \"Introduction to Data Science, Nankai University,\" 48 parts (1.1 What is Data Science ... 5.2 Association Rules); the uploader is a personal account, and no official Nankai University account or course page was found. Two site-restricted searches using include_domains (icourse163.org / xuetangx.com / higher.smartedu.cn) for \"Introduction to Data Science / Data Science Process\" returned Xijing University, Nanjing University's Exploring the Mysteries of Data, Donghua University's Data Science Technology and Applications, and Zhejiang University's Introduction to Big Data Analytics and Applications, with no official Nankai course of the same name; thus the re-upload tag is retained. Additionally, the 48 lectures only cover up to association rules and do not include sampling bias, data leakage, cross-validation, or experiment logging, so it is no longer used to cover those topics.",
    "updated_by": [
     "review/pi-additions/D.3.1.json"
    ]
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "数据科学的基本概念与规范化流程：问题提出、目标制定、数据收集（含「有偏样本搜集」等错误来源）、探索性数据分析、建立模型、评价模型、结果展示；并专门讨论「结论误导（如有偏样本搜集、p 值操纵等）」，全课代码用 Python 编写，另有专章介绍 Python 使用。配套教材：黄晓林、刘斌等《数据科学导论——探索数据的奥秘（第2版）》清华大学出版社 2025。",
-   "access": "中国大学MOOC 免费注册学习，视频按开课学期开放；认证证书另计费；中文讲授；页面未列逐讲大纲（只有课程概述、预备知识与参考资料），字幕情况未核对。",
+   "covers": "Fundamental concepts and standardized workflow of data science: problem formulation, goal setting, data collection (including error sources such as \"biased sample collection\"), exploratory data analysis, model building, model evaluation, and result presentation; specifically discusses \"misleading conclusions (such as biased sample collection, p-hacking, etc.)\". All course code is written in Python, with a dedicated chapter introducing Python usage. Companion textbook: Xiaolin Huang, Bin Liu et al., Introduction to Data Science: Exploring the Mysteries of Data (2nd ed.), Tsinghua University Press, 2025.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos open by active term; verified certificate charged separately; taught in Chinese; page omits per-lecture syllabus (only overview, prerequisites, and references), subtitle status unchecked.",
    "publisher": "南京大学（中国大学MOOC 平台官方课程）",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程日程与分节：1.x 数据获取/网页抓取/数据标注、2.1 探索性数据分析–2.4 特征工程、2.5 数据科学家的日常、3.x 机器学习回顾、4.1 模型评估、4.2 过拟合和欠拟合、4.3 模型验证、5.1 方差和偏差、5.2–5.4 Bagging/Boosting/Stacking、8–11 协变量偏移/标签偏移/非 IID 数据、12 模型调参。",
-   "access": "课程主页免费（CC-BY-SA-4.0/MIT-0），无注册；视频为中文讲授（作者本人在 B 站「跟李沐学AI」逐节发布，如 av675507034「1.1 课程介绍」页面标注「自制」并回链课程主页）；字幕未核对。",
+   "covers": "Course schedule and sections: 1.x data acquisition / web scraping / data labeling, 2.1 exploratory data analysis - 2.4 feature engineering, 2.5 a day in the life of a data scientist, 3.x machine learning review, 4.1 model evaluation, 4.2 overfitting and underfitting, 4.3 model validation, 5.1 bias and variance, 5.2-5.4 Bagging/Boosting/Stacking, 8-11 covariate shift / label shift / non-IID data, 12 hyperparameter tuning.",
+   "access": "Course homepage is free (CC-BY-SA-4.0/MIT-0), no registration; videos are taught in Chinese (published section by section by the author himself on Bilibili under \"Learn AI with Mu Li\", e.g., av675507034 \"1.1 Course Introduction\" labeled \"self-made\" and linking back to the course homepage); subtitles not verified.",
    "publisher": "斯坦福 CS329P（2021 秋，Qingqing Huang / Mu Li / Alex Smola）；中文视频由李沐本人账号发布",
    "reupload": false,
    "evidence": {
@@ -106,8 +106,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "用 UCI Bike Sharing 17,379 条逐小时数据演示时间序列场景的数据泄漏：随机切分为何破坏时间顺序而把未来信息带进训练集（时间信息泄漏/前视偏差）、留后法（前 80% 训练后 20% 测试）、滚动验证的基本逻辑、预测起点与特征可用性、样本内拟合与样本外预测的区别。属“时间/未来信息型泄漏”的实例教学，与预处理型泄漏互补。",
-   "access": "B 站免费，单集约 8 分钟，中文讲授、有分段时间轴；个人账号自制（非机构课程）。本轮判定：虽为短视频，但按时间轴逐段讲清了泄漏如何发生、怎么用留后法与滚动验证避免，属该知识点的一类实际教学，不再以“时长不足”排除。",
+   "covers": "Demonstrates time-series data leakage using 17,379 hourly records from UCI Bike Sharing: why random splitting breaks temporal ordering and leaks future information into the training set (temporal leakage/look-ahead bias), holdout by time (first 80% train, last 20% test), basic logic of rolling validation, forecast origin and feature availability, and the difference between in-sample fit and out-of-sample prediction. Serves as a hands-on example of 'temporal/future-information leakage', complementing preprocessing leakage.",
+   "access": "Free on Bilibili, single ~8-minute episode, taught in Chinese with chapter timestamps; self-produced by a personal account (not an institutional course). Current ruling: although a short video, it clearly explains step-by-step via timestamps how leakage occurs and how to prevent it using holdout and rolling validation, constituting practical instruction for this topic and no longer excluded for \"insufficient duration\".",
    "publisher": "B 站个人账号 Claire_xihan（自制，非机构课程）",
    "reupload": false,
    "evidence": {
@@ -128,8 +128,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "面向数据科学项目的可复现与协作实操：研究数据管理、可复现的计算环境、开放笔记本/记录（open notebooks）、项目设计与计划、结果沟通（含不确定性表述与可视化），以及协作与伦理审查流程。",
-   "access": "全书在线免费，CC-BY-4.0，可下载；英文；社区协作维护（Alan Turing Institute 发起）；无注册。",
+   "covers": "Practical reproducibility and collaboration for data science projects: research data management, reproducible computational environments, open notebooks, project design and planning, communicating results (including uncertainty reporting and visualization), and collaboration and ethics review workflows.",
+   "access": "Full book free online, CC-BY-4.0, downloadable; in English; collaboratively maintained by the community (initiated by the Alan Turing Institute); no registration required.",
    "publisher": "The Turing Way Community（Alan Turing Institute 发起的开源手册项目）",
    "reupload": false,
    "evidence": {
@@ -147,8 +147,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把“数据泄露”当作独立小节系统讲：定义（构模时用到了预测时拿不到的信息）、后果（交叉验证等性能估计过于乐观、上线后变差）、成因（没先分开训练/测试；预处理只在全部数据上做，均值/缩放/填补/PCA/特征选择把测试集信息带进模型）、避免办法（先划分；fit 只在训练子集、transform 在两个子集；用 Pipeline 串起来并放进 cross_val_score）；12.2.2 用 10,000 个随机特征做二分类给出可运行的错误/正确对照：用全部数据先做 SelectKBest(k=25) 特征选择，测试准确率 0.76；先 train_test_split 再用训练集 fit_transform、测试集 transform，准确率回到 0.5（接近纯随机）；再给 make_pipeline(SelectKBest(25), HistGradientBoostingClassifier) 版本与 cross_val_score 写法。12.1 另讲训练集缩放了、测试集没缩放的错误示例与正确示例（MSE 62.80 → 0.90）。",
-   "access": "免费中文网页，无需注册、无需下载；中文；代码块可直接复制运行（numpy/sklearn）。本页与上游 scikit-learn 1.9 官方文档的 stable 版同章号、同小节标题，是中文译本（scikit-learn.cn）。站点是社区维护的中文文档站，本轮未在其页面找到编者署名或与 scikit-learn 项目的关系说明，故只按“官方文档的中文译本”引用其正文内容，未核对其编辑流程。",
+   "covers": "Treats \"data leakage\" as a dedicated standalone subsection: definition (using information during model construction that is unavailable at prediction time), consequences (overly optimistic performance estimates in cross-validation that degrade in production), causes (not splitting train/test first; applying preprocessing on the full dataset so mean/scaling/imputation/PCA/feature selection leak test-set information into the model), and prevention (split first; call fit only on the training subset and transform on both subsets; chain steps with Pipeline and pass into cross_val_score); 12.2.2 gives a runnable wrong-vs.-right contrast on binary classification with 10,000 random features: running SelectKBest(k=25) on all data first yields 0.76 test accuracy, whereas splitting with train_test_split first, fit_transform on train, and transform on test brings accuracy back to 0.5 (near pure chance), followed by make_pipeline(SelectKBest(25), HistGradientBoostingClassifier) and cross_val_score usage. 12.1 also contrasts scaling only the training set and forgetting to scale the test set vs. the correct way (MSE 62.80 → 0.90).",
+   "access": "Free Chinese webpage, no registration or download required; in Chinese; code blocks can be copied and run directly (numpy/sklearn). Same chapter numbers and subsection titles as the stable branch of upstream scikit-learn 1.9 official docs; Chinese translation (scikit-learn.cn). Community-maintained Chinese doc site with no editor credits or stated relationship to the scikit-learn project found on the page, so cited solely as \"Chinese translation of official docs\" without verifying its editorial process.",
    "publisher": "scikit-learn 中文文档站（scikit-learn.cn），内容为 scikit-learn 官方文档 common_pitfalls（英文 stable 版 1.9.1）的中文译本",
    "reupload": false,
    "evidence": {
@@ -166,8 +166,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "以合成二分类数据（make_classification，2000 样本 20 特征）讲数据准备阶段的数据泄漏：先讲“常见但不正确”的做法（先对整个数据集做 MinMaxScaler/特征选择等变换，再划分训练-测试或用 K 折交叉验证），再讲正确做法（先划分，只在训练集 fit，transform 同时作用于训练集与测试集）；给了四份可运行 Python 代码与结果对照：原始方法训练-测试评估（泄漏，约 84.848%）、正确方法训练-测试评估（约 85.455%）、原始方法 K 折评估、正确方法 K 折评估；并专门讨论“为什么这次泄漏没让分数变高”以及如何用泄漏识别（分数好得可疑、训练与验证分数差、事后上线掉分）。",
-   "access": "免费中文正文（约 5000 字），无需注册登录即可读全文；中文；含完整代码块。译文：正文保留原作者口吻（“在我的新书……中了解”），并链到 machinelearningmastery.com 的原书页，属 Jason Brownlee 英文教程的中译，译者署名 Sam Gor；非原创中文教材。",
+   "covers": "Explains data leakage during data preparation using synthetic binary classification data (make_classification, 2000 samples, 20 features): first shows the 'common but incorrect' approach (applying MinMaxScaler/feature selection to the entire dataset before train-test splitting or K-fold cross-validation), then the correct approach (splitting first, fitting only on the training set, and applying transform to both training and test sets); provides four runnable Python examples with comparative results: naive train-test evaluation (leaked, ~84.848%), proper train-test evaluation (~85.455%), naive K-fold evaluation, and proper K-fold evaluation; and specifically discusses 'why the leakage did not inflate the score here' and how to spot leakage (suspiciously good scores, train-vs.-validation gap, post-deployment drop).",
+   "access": "Free Chinese body text (~5,000 characters), full text readable without registration or login; in Chinese; includes complete code blocks. Translation: retains the original author's voice (\"learn more in my new book...\") and links to the original book page on machinelearningmastery.com; Chinese translation of Jason Brownlee's English tutorial by Sam Gor, not an original Chinese textbook.",
    "publisher": "腾讯云开发者社区（文章作者 Sam Gor，译自 Machine Learning Mastery 数据准备系列）",
    "reupload": false,
    "evidence": {
@@ -180,7 +180,7 @@
  ],
  "topics": [
   {
-   "topic": "问题定义",
+   "topic": "Problem formulation",
    "stage": "core",
    "zh": [
     {
@@ -201,10 +201,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文教程直接从数据载入开始，问题定义只有项目背景，没有生命周期方法。；这门中文 MOOC 明确按七步流程组织，前两步就是问题定义（提出问题、定目标），并要求学生按该流程完成模拟项目；比只讲工具的教程更对口这条必学点。"
+   "note": "The Chinese tutorial jumped straight into data loading, with problem definition limited to project background and no lifecycle methodology; this Chinese MOOC explicitly organizes around a seven-step process whose first two steps are problem definition (posing the question, setting goals), requiring students to complete a simulated project following that process—much better aligned with this required point than tool-only tutorials."
   },
   {
-   "topic": "数据获取",
+   "topic": "data acquisition",
    "stage": "core",
    "zh": [
     {
@@ -220,10 +220,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都偏文件读取，不含爬虫/API/数据库获取。"
+   "note": "Both sides lean toward file reading and do not cover web scraping / API / database acquisition."
   },
   {
-   "topic": "清洗",
+   "topic": "cleaning",
    "stage": "core",
    "zh": [
     {
@@ -242,7 +242,7 @@
    "note": ""
   },
   {
-   "topic": "探索分析",
+   "topic": "exploratory analysis",
    "stage": "core",
    "zh": [
     {
@@ -261,7 +261,7 @@
    "note": ""
   },
   {
-   "topic": "Notebook",
+   "topic": "Notebooks",
    "stage": "core",
    "zh": [
     {
@@ -280,7 +280,7 @@
    "note": ""
   },
   {
-   "topic": "统计包与工作流",
+   "topic": "statistical packages & workflows",
    "stage": "core",
    "zh": [
     {
@@ -299,7 +299,7 @@
    "note": ""
   },
   {
-   "topic": "抽样偏差",
+   "topic": "sampling bias",
    "stage": "core",
    "zh": [
     {
@@ -320,10 +320,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文教程没有抽样方法/抽样偏差章节。；课程把「有偏样本搜集」列为首要的结论误导来源，并在数据收集环节讲规范；CS329P（r7-zh2）第 8–10 讲的协变量偏移/标签偏移可作分布层面的补充。"
+   "note": "The Chinese tutorial lacked a chapter on sampling methods / sampling bias; the course identifies \"biased sample collection\" as the primary source of misleading conclusions and teaches protocols at the data-collection stage; CS329P (r7-zh2) Lectures 8–10 on covariate shift / label shift serve as a distribution-level supplement."
   },
   {
-   "topic": "数据泄漏",
+   "topic": "data leakage",
    "stage": "core",
    "zh": [
     {
@@ -359,10 +359,10 @@
      "extent": "covered"
     }
    ],
-   "note": "这条中文视频用真实数据分步讲了泄漏（前视偏差）如何产生、怎么用留后法与滚动验证避免，能作为「数据泄漏」的实例教学；但它是单集短视频，没有课程单元级的系统讲解，故记为 partial 并列入 unresolved。；中文侧此前只有 8 分钟视频，被记成 partial。scikit-learn 中文文档这一节把泄漏的定义、为什么交叉验证分数会过于乐观、以及“先划分→只在训练集 fit→测试集 transform→用 Pipeline 包起来”的正确写法，全部落成可运行的错误/正确对照代码（y 完全随机，泄漏版 0.76、正确版 0.5），属于分步例子充足的短文教学，可直接支撑“预处理/特征选择型泄漏”这一面。；补上 K 折交叉验证场景下的泄漏演示：这份中文教程把“先全量归一化再 K 折”与“先划分、只在训练折上 fit”写成两段可直接跑的代码并对比分数，还解释了泄漏没让分数变高时的判读，正好补 sklearn 文档只讲单次划分的那一面。；三类泄漏分工：final-zh1 负责预处理与特征选择型（含 Pipeline 正确做法），final-zh2 负责 K 折评估下的数据准备型，这条 8 分钟中文实战视频负责时间序列的前视偏差/未来信息型（随机切分 vs 留后法 vs 滚动验证）。它按时间轴分步讲了泄漏怎么产生、怎么避免，是一类具体泄漏的完整实例教学，不再按“短视频不算课程单元”排除。三份合起来，中文侧对“数据泄漏”这条必学点的教学是完整的。"
+   "note": "This Chinese video used real data to explain step by step how leakage (look-ahead bias) arises and how to avoid it with holdout and rolling validation, serving as a worked example of \"data leakage\", though as a single short video it lacked course-unit-level systematicity and was marked partial and listed in unresolved; Chinese previously only had the 8-minute video and was rated partial. This section of scikit-learn's Chinese docs turns the definition of leakage, why CV scores become overly optimistic, and the right pattern (\"split first -> fit only on train -> transform test -> wrap in a Pipeline\") into runnable buggy vs. fixed comparison code (with completely random y: 0.76 leaked vs. 0.50 fixed), serving as well-exemplified short-article instruction supporting \"preprocessing/feature-selection leakage\"; adds a leakage demo under K-fold cross-validation: this Chinese tutorial writes \"normalize everything first then K-fold\" vs. \"split first and fit only on training folds\" as two runnable snippets, compares scores, and explains how to interpret cases where leakage does not raise the score—filling the K-fold gap left by sklearn's single-split doc; division of labor across three leakage types: final-zh1 covers preprocessing/feature-selection leakage (including proper Pipeline use), final-zh2 covers data-preparation leakage under K-fold evaluation, and this 8-minute hands-on Chinese video covers time-series look-ahead/future-information bias (random split vs. holdout vs. rolling validation)—walking chronologically through how leakage arises and how to prevent it as a complete example of one concrete leakage class rather than excluding it as \"a short video isn't a course unit\". Together the three provide complete Chinese instruction on the required \"data leakage\" point."
   },
   {
-   "topic": "评估指标",
+   "topic": "evaluation metrics",
    "stage": "core",
    "zh": [
     {
@@ -381,7 +381,7 @@
    "note": ""
   },
   {
-   "topic": "交叉验证",
+   "topic": "cross-validation",
    "stage": "core",
    "zh": [
     {
@@ -402,10 +402,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文视频分节到「模型验证」，讲训练/验证/测试划分与验证方法；再配合第 7 讲的偏差-方差与 5.1 方差和偏差，能把交叉验证为什么能估计泛化误差讲清。"
+   "note": "Chinese video sections go up to \"Model Validation\", covering train/validation/test splits and validation methods; combined with Lecture 7 on bias-variance and 5.1 Variance and Bias, it clearly explains why cross-validation estimates generalization error."
   },
   {
-   "topic": "实验记录与结论的不确定性",
+   "topic": "experiment tracking & uncertainty of conclusions",
    "stage": "core",
    "zh": [
     {
@@ -422,7 +422,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Parameter Inference and Bootstrapping；只在示例中固定随机种子",
+     "section": "Parameter Inference and Bootstrapping; random seed is fixed only in examples",
      "extent": "partial"
     },
     {
@@ -432,11 +432,11 @@
     },
     {
      "source": "r7-en1",
-     "section": "Guide for Reproducible Research（研究数据管理、可复现环境、open notebooks）＋ Guide for Project Design ＋ Guide for Communication",
+     "section": "Guide for Reproducible Research (research data management, reproducible environments, open notebooks) + Guide for Project Design + Guide for Communication",
      "extent": "covered"
     }
    ],
-   "note": "两边都缺实验记录/可复现流程；不确定性只有英文的 bootstrap 讲次。；南大课把「评价模型—结果展示」作为独立环节，并把 p 值操纵作为结论不可靠的典型，直接对应「结论的不确定性」；「实验记录」一面由该课的规范化流程与模拟项目要求承担（按流程记录每一步），中文侧仍偏流程规范而非电子实验记录工具。；这两节讲估计量的偏差/方差与自助法/区间推断，是「结论的不确定性」的统计侧正课内容（此前未映射到本条）。；「实验记录」一面由可复现研究指南（如何记录环境、数据与过程、开放笔记本）承担，与 en1 的统计推断合起来覆盖整条必学点。"
+   "note": "Both sides lack experiment logging / reproducibility workflows; uncertainty only has an English lecture on bootstrap.; The NJU course makes \"evaluating models — presenting results\" a standalone step and uses p-hacking as a classic example of unreliable conclusions, directly corresponding to \"uncertainty of conclusions\"; the \"experiment logging\" side is handled by the course's standardized workflow and simulation project requirements (logging every step per workflow), though the Chinese side still leans toward procedural standards rather than electronic experiment-logging tools.; These two sections cover estimator bias/variance and bootstrap/interval inference, which are the core statistical lecture content for \"uncertainty of conclusions\" (previously unmapped to this item).; The \"experiment logging\" side is handled by a reproducible research guide (how to record environments, data, and workflows; open notebooks), combining with en1's statistical inference to cover the entire required point."
   }
  ],
  "routes": {

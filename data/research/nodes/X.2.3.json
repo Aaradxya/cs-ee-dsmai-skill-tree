@@ -2,11 +2,11 @@
  "id": "X.2.3",
  "resource": {
   "tier": "website",
-  "title": "Learning Analytics Methods（lamethods.org，配套两本开放获取教材 + R 教程与真实教育数据集）",
+  "title": "Learning Analytics Methods (lamethods.org, paired with two open-access textbooks + R tutorials and real educational datasets)",
   "url": "https://lamethods.org/",
   "lang": "en",
   "free": true,
-  "covers": "面向学习分析（LA）的免费教程型网站，站上两本书都开放获取：第 1 本《Learning Analytics Methods and Tutorials: A Practical Guide Using R》从 R 语言基础、数据清洗、统计与数据操作讲起，再逐种方法讲聚类、序列/过程挖掘、网络分析、预测建模等主流 LA 方法，每章都带 step-by-step 教程、可运行 R 代码和真实教育数据集；第 2 本《Advanced Learning Analytics Methods: AI, Precision and Complexity》接上 AI 与复杂系统方法。对应节点里'学习分析'与'测量/效果评估的计算方法'这块主干。",
+  "covers": "A free tutorial-style website for learning analytics (LA) hosting two open-access books: Book 1, Learning Analytics Methods and Tutorials: A Practical Guide Using R, starts from R basics, data cleaning, statistics, and data manipulation, then covers major LA methods such as clustering, sequence/process mining, network analysis, and predictive modeling, with step-by-step tutorials, runnable R code, and real educational datasets in every chapter; Book 2, Advanced Learning Analytics Methods: AI, Precision and Complexity, continues with AI and complex systems methods. Directly covers the \"learning analytics\" and \"computational methods for measurement/impact evaluation\" backbone of this node.",
   "verified": true
  },
  "zh_alt": null,

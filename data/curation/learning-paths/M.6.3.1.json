@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lecture 2 离散马尔可夫链、Metropolis–Hastings；Lecture 3 马尔可夫链基本定理、耦合；Lecture 4 无限状态马尔可夫链、常返与正常返；Lecture 5 基本定理一般形式、2-CNF 随机游走；Lecture 8 连续时间离散空间马尔可夫过程；Lecture 14 马尔可夫过程、Langevin 与扩散模型。",
-   "access": "教师课程站逐讲中文 PDF 公开，免费；无需注册；无影片（PDF）。",
+   "covers": "Lecture 2 discrete Markov chains, Metropolis–Hastings; Lecture 3 fundamental theorem of Markov chains, coupling; Lecture 4 infinite-state Markov chains, recurrence and positive recurrence; Lecture 5 general form of the fundamental theorem, 2-CNF random walks; Lecture 8 continuous-time discrete-space Markov processes; Lecture 14 Markov processes, Langevin dynamics, and diffusion models.",
+   "access": "Lecture-by-lecture Chinese PDFs publicly posted on the instructor's course site, free; no registration required; no videos (PDF).",
    "publisher": "张驰豪（上海交通大学）",
    "evidence": {
     "url": "https://chihaozhang.com/teaching/SP2025/",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Markov Chains and Mixing Times, 2nd Edition — David A. Levin & Yuval Peres（作者主页提供全书免费 PDF）",
+   "title": "Markov Chains and Mixing Times, 2nd Edition — David A. Levin & Yuval Peres (full-book free PDF provided on authors' homepage)",
    "url": "https://pages.uoregon.edu/dlevin/MARKOV/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "有限状态离散时间 Markov 链：转移矩阵、类结构与不可约性、首达时间与吸收概率、强 Markov 性、常返与瞬态、平稳分布与极限定理、可逆性、遍历定理、混合时间（coupling、谱隙、对数 Sobolev 等）、MCMC 与 Coupling from the Past。",
-   "access": "作者主页可直接下载第二版与第一版全书 PDF（另有勘误表）；免费；英文。连续时间链只在书末／附录提及。",
+   "covers": "Finite-state discrete-time Markov chains: transition matrices, class structure and irreducibility, hitting times and absorption probabilities, strong Markov property, recurrence and transience, stationary distributions and limit theorems, reversibility, ergodic theorem, mixing times (coupling, spectral gap, log-Sobolev, etc.), MCMC, and Coupling from the Past.",
+   "access": "Full 2nd and 1st edition book PDFs directly downloadable from the author's homepage (plus errata); free; in English. Continuous-time chains are mentioned only at the end of the book / appendix.",
    "publisher": "David A. Levin & Yuval Peres（AMS）",
    "evidence": {
     "url": "https://pages.uoregon.edu/dlevin/MARKOV/",
@@ -39,13 +39,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "STAT 150: Stochastic Processes — Prof. David Aldous, UC Berkeley（公开课程主页）",
+   "title": "STAT 150: Stochastic Processes — Prof. David Aldous, UC Berkeley (public course homepage)",
    "url": "https://www.stat.berkeley.edu/~aldous/150/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Markov 链入门与长期行为、Poisson 过程、连续时间 Markov 链、鞅、Brown 运动；补 Levin–Peres 只讲离散时间链的缺口。",
-   "access": "UC Berkeley 课程主页公开逐次课提要、阅读任务、作业与考试；免费；英文。",
+   "covers": "Introductory Markov chains and long-term behavior, Poisson processes, continuous-time Markov chains, martingales, and Brownian motion; fills the gap where Levin–Peres only covers discrete-time chains.",
+   "access": "UC Berkeley course homepage publicly provides per-lecture summaries, reading assignments, homework, and exams; free; in English.",
    "publisher": "David Aldous（UC Berkeley）",
    "evidence": {
     "url": "https://www.stat.berkeley.edu/~aldous/150/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "离散/连续时间链",
+   "topic": "Discrete/continuous-time chains",
    "stage": "core",
    "zh": [
     {
@@ -68,7 +68,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "离散时间 Markov 链（全书主体）",
+     "section": "Discrete-time Markov chains (main body of the book)",
      "extent": "covered"
     },
     {
@@ -77,10 +77,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文张驰豪同时讲离散与连续时间链；英文 Levin–Peres 主讲离散时间，连续时间由 Aldous STAT 150 补。"
+   "note": "Chinese Zhang Chihao covers both discrete- and continuous-time chains; English Levin–Peres mainly covers discrete time, while continuous time is supplemented by Aldous STAT 150."
   },
   {
-   "topic": "转移",
+   "topic": "transitions",
    "stage": "core",
    "zh": [
     {
@@ -101,10 +101,10 @@
      "extent": "covered"
     }
    ],
-   "note": "转移矩阵与 C-K 方程在中文第 2 讲与英文 Levin–Peres 的 transition matrices 章；连续时间转移率由 Aldous 补。"
+   "note": "Transition matrices and C-K equations are in Chinese Lecture 2 and English Levin–Peres's transition matrices chapter; continuous-time transition rates are supplemented by Aldous."
   },
   {
-   "topic": "平稳分布",
+   "topic": "stationary distributions",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 3–4 讲讲平稳分布与极限定理；英文 Levin–Peres 有 stationary distributions 章，Aldous 的长期行为主题对应。"
+   "note": "Chinese Lectures 3–4 cover stationary distributions and limit theorems; English Levin–Peres has a stationary distributions chapter, and Aldous's long-run behavior topic corresponds."
   },
   {
-   "topic": "混合与遍历性",
+   "topic": "mixing & ergodicity",
    "stage": "core",
    "zh": [
     {
@@ -144,7 +144,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文用耦合与常返讲收敛；英文 Levin–Peres 的 mixing times／ergodic theorem 是主线，覆盖 coupling 与谱隙。"
+   "note": "Chinese teaches convergence via coupling and recurrence; English Levin–Peres centers on mixing times / ergodic theorem, covering coupling and spectral gaps."
   }
  ],
  "routes": {
@@ -207,6 +207,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "马尔可夫链",
- "description": "离散/连续时间链、转移、平稳分布、混合与遍历性。",
+ "description": "Discrete/continuous-time chains; transitions; stationary distributions; mixing & ergodicity",
  "applied_additions": []
 }

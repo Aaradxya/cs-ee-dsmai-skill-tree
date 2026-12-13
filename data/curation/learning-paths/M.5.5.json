@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "图的基本概念（第一章 5 次课）；欧拉图、哈密尔顿图、度极大哈密尔顿与 TSP；偶图匹配、因子分解、Tutte 定理、匈牙利最优匹配算法；平面图、对偶图、平面性判定；边着色、点着色、色多项式；独立集与覆盖；有向图。",
-   "access": "第三方转载，授权未核。B 站免费观看，28 讲（约 32 小时），中文授课。上传者 Wesleyi 非电子科技大学官方账号；课程说明称杨春教授主讲并提供 PPT 网盘，转载授权未核。字幕未核对。",
+   "covers": "Basic concepts of graphs (Ch. 1, 5 lectures); Eulerian graphs, Hamiltonian graphs, degree-maximal Hamiltonian graphs and TSP; bipartite graph matching, factorization, Tutte's theorem, Hungarian optimal matching algorithm; planar graphs, dual graphs, planarity testing; edge coloring, vertex coloring, chromatic polynomials; independent sets and coverings; directed graphs.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 28 lectures (approx. 32 hours), taught in Chinese. Uploader Wesleyi is not an official UESTC account; course description states Prof. Chun Yang teaches it and provides a PPT cloud drive link; re-upload license unverified. Subtitles not verified.",
    "publisher": "电子科技大学 杨春；B 站上传者：Wesleyi",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1nv411a7Zv/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 28 个分 P 标题；图论基本概念、匹配、着色、平面图与有向图都有对应讲次。"
    },
    "reupload": true,
-   "official_search": "查到电子科技大学官方课程站 i.study.uestc.edu.cn/GTA（课程思政示范课程，杨春为课程组负责人）：教学视频只有第一至第五次课 9 段，未覆盖全课程；中国大学 MOOC 另有一门《图论及其应用》（cid=1450287327，授课大纲完整：图的基本概念、树与割集、连通度、着色、匹配、平面图、图论算法与网络），但课程页静态 HTML 不显示授课学校与主讲，无法确认是否为杨春这门课，故未登记为官方版。B 站 28 讲为完整课堂录像的第三方转载，保留 primary。",
+   "official_search": "Found UESTC's official course site i.study.uestc.edu.cn/GTA (Ideological and Political Demonstration Course, Yang Chun as course team lead): there are only 9 video clips for sessions 1–5, not covering the full course; iCourse163 also has a Graph Theory and Its Applications (cid=1450287327, complete syllabus: basic graph concepts, trees and cut-sets, connectivity, coloring, matching, planarity, graph algorithms and networks), but the course page's static HTML does not display the offering university or instructor, so it cannot be confirmed whether it is Yang Chun's course and was not registered as official. The 28-lecture Bilibili set is a third-party re-upload of complete classroom recordings and is retained as primary.",
    "updated_by": [
     "review/pi-additions/M.5.5.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "图的概念与存储、DFS/BFS 遍历、最短路、最小生成树、二分图匹配、网络流（最大流／最小割）等演算法条目，附代码与复杂度。",
-   "access": "免费在线阅读（CC BY-SA 4.0）；中文；偏竞赛与工程算法。",
+   "covers": "Algorithm entries on graph concepts and representation, DFS/BFS traversal, shortest paths, minimum spanning trees, bipartite matching, and network flow (max-flow / min-cut), with code and complexity analysis.",
+   "access": "Free online reading (CC BY-SA 4.0); in Chinese; oriented toward competitive programming and engineering algorithms.",
    "publisher": "OI Wiki 社群",
    "evidence": {
     "url": "https://oi-wiki.org/graph/",
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "线性代数复习、图论基础、邻接矩阵、圈／路／完全二分图的特徵值、Perron–Frobenius、直径与特徵值、自同构、公平划分、强正则图、覆盖、Seidel 交换、张量积、特徵多项式、拉普拉斯矩阵、矩阵树定理、无符号拉普拉斯、随机游走、归一化拉普拉斯、Cheeger 常数、距离矩阵、交错与色数。",
-   "access": "第三方转载，授权未核。B 站免费观看，29 讲（约 22 小时），中配＋中字（原课程为英语，经中文配音与字幕；翻译品质未核）。上传者「脑袋要有光」非官方；原课程网站 stevebutler.org/spectral2023。字幕为中字，是否人工未核。",
+   "covers": "Linear algebra review, graph theory basics, adjacency matrices, eigenvalues of cycles/paths/complete bipartite graphs, Perron–Frobenius, diameter and eigenvalues, automorphisms, equitable partitions, strongly regular graphs, coverings, Seidel switching, tensor products, characteristic polynomials, Laplacian matrices, Matrix-Tree Theorem, signless Laplacian, random walks, normalized Laplacian, Cheeger constant, distance matrices, interlacing and chromatic number.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 29 lectures (approx. 22 hours), Chinese dub + Chinese subtitles (original course in English, dubbed and subtitled in Chinese; translation quality not verified). Uploader \"Naodai Yao You Guang\" is unofficial; original course site is stevebutler.org/spectral2023. Subtitles are in Chinese; whether human-made not verified.",
    "publisher": "Steve Butler（Iowa State University，2023 课程）；B 站中配：脑袋要有光",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV11kga6FEez/",
@@ -58,7 +58,7 @@
     "finding": "实际打开 B 站页并读取 29 个分 P 标题；频谱图论的邻接／拉普拉斯矩阵、特徵值、随机游走与 Cheeger 常数都有讲次；标题明示中配＋中字。"
    },
    "reupload": true,
-   "official_search": "原课程官方版为 Steve Butler 课程站 stevebutler.org/spectral2023（英文授课，29 讲录影+PDF 讲义，已作为 en3）；B 站版本是中文配音＋中文字幕的翻译转载，上传者「脑袋要有光」非作者/学校账号，未见官方中文版；配音与字幕质量未核。",
+   "official_search": "The official version of the original course is Steve Butler's course site stevebutler.org/spectral2023 (taught in English, 29 lecture recordings + PDF notes, already included as en3); the Bilibili version is a translated re-upload with Chinese dubbing + Chinese subtitles, uploader \"Naodai yao you guang\" is not the author or university account, and no official Chinese version was found; dubbing and subtitle quality were not verified.",
    "updated_by": [
     "review/pi-additions/M.5.5.json"
    ]
@@ -66,13 +66,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Combinatorics and Graph Theory（David Guichard, Whitman College，免费在线教材）",
+   "title": "Combinatorics and Graph Theory (David Guichard, Whitman College, free online textbook)",
    "url": "https://www.whitman.edu/mathematics/cgt_online/book/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 5 章图论：图的基本概念（度、同构、路与圈）、Euler 回路与迹、Hamilton 圈与路、二分图、树与最优生成树（Kruskal/Prim）、连通性、点／边着色与色多项式、平面图着色（Euler 公式）、有向图；第 4 章 Systems of Distinct Representatives 讲 Hall 定理与匹配。",
-   "access": "免费在线 HTML，含例题与习题，另有 PDF/LaTeX 源；CC BY-NC-SA；英文。",
+   "covers": "Ch. 5 Graph Theory: basic graph concepts (degrees, isomorphism, paths and cycles), Eulerian circuits and trails, Hamiltonian cycles and paths, bipartite graphs, trees and optimal spanning trees (Kruskal/Prim), connectivity, vertex/edge coloring and chromatic polynomials, planar graph coloring (Euler's formula), directed graphs; Ch. 4 Systems of Distinct Representatives covers Hall's theorem and matchings.",
+   "access": "Free online HTML with worked examples and exercises, plus PDF/LaTeX sources; CC BY-NC-SA; in English.",
    "publisher": "David Guichard（Whitman College）",
    "evidence": {
     "url": "https://www.whitman.edu/mathematics/cgt_online/book/",
@@ -83,13 +83,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Reinhard Diestel, Graph Theory (6th edition, 2025) — 作者网站免费预览主文",
+   "title": "Reinhard Diestel, Graph Theory (6th edition, 2025) — free preview of main text on author's website",
    "url": "https://diestel-graph-theory.com/basic.html",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 1 章 The Basics、第 2 章 Matching/covering/packing、第 3 章 Connectivity、第 4 章 Planar graphs、第 5 章 Colouring、第 6 章 Flows（网络流）、第 7 章 Extremal graph theory 等；补 Guichard 没有的网络流。",
-   "access": "作者网站免费预览各章主文（Standard eBook 另售）；英文。",
+   "covers": "Ch. 1 The Basics, Ch. 2 Matching/covering/packing, Ch. 3 Connectivity, Ch. 4 Planar graphs, Ch. 5 Colouring, Ch. 6 Flows (network flows), Ch. 7 Extremal graph theory, etc.; supplements network flows missing from Guichard.",
+   "access": "Free preview of main chapter text on the author's website (Standard eBook sold separately); in English.",
    "publisher": "Reinhard Diestel（Springer）",
    "evidence": {
     "url": "https://diestel-graph-theory.com/basic.html",
@@ -100,13 +100,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Steve Butler, Spectral Graph Theory class (2023, Iowa State University) — 录影、讲义与作业",
+   "title": "Steve Butler, Spectral Graph Theory class (2023, Iowa State University) — recordings, lecture notes, and assignments",
    "url": "https://www.stevebutler.org/spectral2023",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "邻接矩阵、特徵值、Perron–Frobenius、强正则图、覆盖、拉普拉斯矩阵、矩阵树定理、无符号拉普拉斯、随机游走、归一化拉普拉斯、Cheeger 常数、距离矩阵、交错与色数；29 讲录影与 PDF 讲义。",
-   "access": "课程网站免费提供 29 讲 PDF、Vimeo/YouTube 录影、作业与考试；英文。",
+   "covers": "Adjacency matrices, eigenvalues, Perron–Frobenius, strongly regular graphs, coverings, Laplacian matrices, matrix-tree theorem, signless Laplacian, random walks, normalized Laplacian, Cheeger constant, distance matrices, interlacing and chromatic number; 29 recorded lectures and PDF notes.",
+   "access": "Course website provides 29 lecture PDFs, Vimeo/YouTube recordings, assignments, and exams for free; English.",
    "publisher": "Steve Butler（Iowa State University）",
    "evidence": {
     "url": "https://www.stevebutler.org/spectral2023",
@@ -122,8 +122,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "官方课程站公开：课程介绍、课程目标、教学大纲、教学课件、教学视频（第一至第五次课共 9 段可播放录影，对应第一章图的基本概念）、习题解答、参考资料。视频只覆盖课程开头，后续章节未公开。",
-   "access": "网站公开可看，视频为校内课堂录像（mp4/avi 直链，无需登录即可点开）；中文授课。教学大纲页正文为空（只有标题），逐章文字大纲未公开。字幕未核对。",
+   "covers": "Official course website publicly provides: course introduction, course objectives, syllabus, lecture slides, lecture videos (9 playable recordings from Lectures 1–5 covering Ch. 1 Basic Concepts of Graphs), exercise solutions, and references. Videos only cover the beginning of the course; subsequent chapters are not publicly available.",
+   "access": "Website is publicly viewable, videos are on-campus classroom recordings (direct mp4/avi links, clickable without login); taught in Chinese. Syllabus page body is empty (titles only), and a chapter-by-chapter text syllabus is not public. Subtitles not verified.",
    "publisher": "电子科技大学 数学科学学院（课程站自述「《图论及其应用》课程由数学科学学院9位老师共同开设，杨春副教授担任课程组负责人」，站点域名 uestc.edu.cn）",
    "reupload": false,
    "evidence": {
@@ -136,7 +136,7 @@
  ],
  "topics": [
   {
-   "topic": "图",
+   "topic": "Graphs",
    "stage": "core",
    "zh": [
     {
@@ -162,10 +162,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文杨春第一章与 OI Wiki 图论基础，英文 Guichard 5.1 对应。；官方课程站公开的第一至第五次课录像正是第一章图的基本概念（与 B 站转载分 P「第一章第一次课–第五次课」对应），加上课件和习题解答足以覆盖「图」这一知识点；其余章节官方站没有录像，仍靠 B 站完整转载。"
+   "note": "Chinese Yang Chun Ch. 1 and OI Wiki graph-theory basics correspond to English Guichard 5.1; the official course site's public recordings for classes 1–5 are precisely Ch. 1 basic graph concepts (matching the Bilibili re-upload episodes \"Ch. 1 Class 1–Class 5\"), which together with slides and exercise solutions suffice to cover \"graphs\"; the official site lacks recordings for the remaining chapters, which still rely on the full Bilibili re-upload."
   },
   {
-   "topic": "树",
+   "topic": "trees",
    "stage": "core",
    "zh": [
     {
@@ -186,10 +186,10 @@
      "extent": "covered"
     }
    ],
-   "note": "树的定义在中文第一章，生成树算法由 OI Wiki 补；英文 Guichard 5.5–5.6 对应。"
+   "note": "Definition of trees is in Chinese Ch. 1, with spanning-tree algorithms supplemented by OI Wiki; English Guichard 5.5–5.6 corresponds."
   },
   {
-   "topic": "连通性",
+   "topic": "connectivity",
    "stage": "core",
    "zh": [
     {
@@ -210,10 +210,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文杨春第一章与 OI Wiki 连通性条目，英文 Guichard 5.7 对应。"
+   "note": "Chinese Yang Chun Ch. 1 and OI Wiki connectivity entries correspond to English Guichard 5.7."
   },
   {
-   "topic": "匹配",
+   "topic": "matchings",
    "stage": "core",
    "zh": [
     {
@@ -234,10 +234,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文杨春 ppt17–19 讲匹配、Tutte 与匈牙利算法，OI Wiki 补代码；英文 Guichard 第 4 章 SDR／matchings 对应。"
+   "note": "Chinese Yang Chun ppt17–19 cover matchings, Tutte's theorem, and the Hungarian algorithm, with OI Wiki supplementing code; English Guichard Ch. 4 SDR/matchings corresponds."
   },
   {
-   "topic": "着色",
+   "topic": "colorings",
    "stage": "core",
    "zh": [
     {
@@ -258,10 +258,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文杨春 ppt24–27 与 OI Wiki 着色条目，英文 Guichard 5.8–5.10 对应。"
+   "note": "Chinese Yang Chun ppt24–27 and OI Wiki coloring entries correspond to English Guichard 5.8–5.10."
   },
   {
-   "topic": "网络流与谱图理论",
+   "topic": "network flows & spectral graph theory",
    "stage": "core",
    "zh": [
     {
@@ -287,7 +287,7 @@
      "extent": "covered"
     }
    ],
-   "note": "网络流由中文 OI Wiki 与英文 Diestel 第 6 章覆盖；谱图理论由中文中配课程（Butler 29 讲）与英文原课程网站覆盖。中文谱图论是翻译配音，已在 access 标明，不是原生中文课。"
+   "note": "Network flows are covered by Chinese OI Wiki and English Diestel Ch. 6; spectral graph theory is covered by a Chinese-dubbed course (Butler, 29 lectures) and the original English course site. Note Chinese spectral graph theory is translated/dubbed, marked in access, rather than a native Chinese course."
   }
  ],
  "routes": {
@@ -405,7 +405,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "图论",
- "description": "图、树、连通性、匹配、着色、网络流与谱图理论。",
+ "description": "Graphs; trees; connectivity; matchings; colorings; network flows & spectral graph theory",
  "applied_additions": [
   "review/pi-additions/M.5.5.json@4c834f431a"
  ]

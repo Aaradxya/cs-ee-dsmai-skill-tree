@@ -2,11 +2,11 @@
  "id": "C.3.2",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS 144: Introduction to Computer Networking（公开课程主页、讲义与 lab）",
+  "title": "Stanford CS 144: Introduction to Computer Networking (public course homepage, lecture notes, and labs)",
   "url": "https://cs144.github.io/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页公开讲义（slides + lecture notes PDF）、按周日程与 handout，主题依次是数据报与封装/复用、从不可靠到可靠传输、TCP（收/发端）、分组交换、拥塞控制（why/what/how）、路由入门；配套 8 个 checkpoint 的 lab 用 C++ 自己实现字节流、TCP receiver/sender 与拥塞窗口，正好对应链路/IP/TCP/UDP、路由、拥塞控制与应用协议这些内容。",
+  "covers": "Course homepage publicly provides lecture materials (slides + lecture notes PDF), weekly schedule, and handouts; topics proceed sequentially through datagrams and encapsulation/multiplexing, from unreliable to reliable transport, TCP (receiver/sender), packet switching, congestion control (why/what/how), and introduction to routing; the accompanying 8-checkpoint lab asks students to implement byte streams, a TCP receiver/sender, and congestion windows in C++, directly matching link/IP/TCP/UDP, routing, congestion control, and application protocols.",
   "verified": true
  },
  "zh_alt": null,

@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "赋范空间与完备性、有界线性泛函、Hahn–Banach 定理、对偶空间、算子、L^p 空间的完备性、Hilbert 空间、紧算子与自伴算子、谱定理；附讲义与录播讲座。",
+  "covers": "Normed spaces and completeness, bounded linear functionals, Hahn–Banach theorem, dual spaces, operators, completeness of L^p spaces, Hilbert spaces, compact and self-adjoint operators, spectral theorem; includes lecture notes and recorded lectures.",
   "verified": true
  },
  "zh_alt": null,

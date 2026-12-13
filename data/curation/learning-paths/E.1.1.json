@@ -2,7 +2,7 @@
  "id": "E.1.1",
  "checkedAt": "2026-11-22",
  "name": "电磁场与电磁波",
- "description": "静电场、恒定电流与静磁场、时变电磁场与麦克斯韦方程组、均匀平面波、反射与折射、传输线、波导与谐振腔、电磁辐射基础。",
+ "description": "Electrostatics; steady currents & magnetostatics; time-varying fields & Maxwell's equations; uniform plane waves; reflection & refraction; transmission lines; waveguides & resonant cavities; fundamentals of electromagnetic radiation",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐章列出：矢量分析和场论；宏观电磁场现象的基本定律（麦克斯韦方程组、时变电磁场边界条件）；静电场及其边值问题（直接积分法、分离变量法、镜像法）；恒定电场与恒定磁场；电磁波的辐射（对称天线与直线阵的辐射特性）；均匀平面波的传播（传播特性与参数、对分界面垂直入射与斜入射）；均匀波导中的导行电磁波（一般分析方法、矩形波导、圆形波导、传输功率与损耗）；均匀传输线中的导行电磁波（传输线理论的基本概念和特征参数、稳态解与工作参数、无耗线三种工作状态、史密斯圆图）。简介 8 项中 7 项有对应讲次；谐振腔未单列（由 zh2 补）。",
-   "access": "国家高等教育智慧教育平台（教育部平台，高教社运维）免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录。开课时间 2026/09/07-2026/12/30（17 周，开课中），2 万+ 人选课。中文授课；平台不显示字幕信息，字幕未核对。",
+   "covers": "Course syllabus listed chapter by chapter: Vector Analysis and Field Theory; Fundamental Laws of Macroscopic Electromagnetic Phenomena (Maxwell's equations, boundary conditions for time-varying electromagnetic fields); Electrostatic Fields and Boundary-Value Problems (direct integration, separation of variables, method of images); Steady Electric and Magnetic Fields; Electromagnetic Wave Radiation (radiation characteristics of symmetric dipole antennas and linear arrays); Uniform Plane Wave Propagation (propagation characteristics and parameters, normal and oblique incidence at interfaces); Guided Electromagnetic Waves in Uniform Waveguides (general analysis methods, rectangular waveguides, circular waveguides, transmitted power and attenuation); Guided Electromagnetic Waves in Uniform Transmission Lines (basic concepts and characteristic parameters of transmission line theory, steady-state solutions and operating parameters, three operating states of lossless lines, Smith chart). Seven of the eight syllabus items have corresponding lectures; resonant cavities are not listed separately (supplemented by zh2).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education (MOE platform, operated by Higher Education Press) without login; study portal is Chinese University MOOC, registration and login required. Term dates 2026/09/07-2026/12/30 (17 weeks, in progress), 20k+ enrolled. Taught in Chinese; platform does not display subtitle info, subtitles not verified.",
    "publisher": "南京邮电大学（程勇、张华美、徐立勤、李双德）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只作“波导与谐振腔”中谐振腔部分的补充：第十一周第三章微波元件 3.12 微波谐振器的一般概念与特性参数、3.13 传输线型谐振器的等效电路分析、3.14 几种实用的微波谐振器简介。课程其余章节属于 E.1.2（微波工程与天线）主线，不作为本技能的必读。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（20 周，2026/08/17-2027/01/03 开课中，4 万+ 人选课）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Used solely as a supplement for the resonant cavity portion of \"Waveguides and Resonant Cavities\": Week 11 Ch. 3 Microwave Components—3.12 General Concepts and Characteristic Parameters of Microwave Resonators, 3.13 Equivalent Circuit Analysis of Transmission-Line Resonators, 3.14 Brief Introduction to Practical Microwave Resonators. The remaining chapters belong to the E.1.2 (Microwave Engineering and Antennas) main track and are not required reading for this skill.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (20 weeks, 2026/08/17-2027/01/03, in progress, 40k+ enrolled). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "西安电子科技大学（陈曦、王楠、杨熙、樊芳芳、侯建强、李勇、李延平、王新稳）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Electromagnetics and Applications（MIT 6.013 Electromagnetics and Applications, Spring 2009 课程自带的开放教材，David H. Staelin）",
+   "title": "Electromagnetics and Applications (open textbook bundled with MIT 6.013 Electromagnetics and Applications, Spring 2009, David H. Staelin)",
    "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "开放教材按章对齐全 8 项：第1章 1.3 高斯定律与静电场/电势、1.4 安培定律与静磁场；第2章 2.1 时域麦克斯韦微分方程、2.2 时域电磁波、2.3 频域麦克斯韦方程与极化、2.4 积分形式与微分形式的关系、2.5 介质中的场、2.6 边界条件；第4章 4.3 场的弛豫与趋肤深度（恒定电流）；第7章 7.1-7.4 TEM 传输线（含匹配）；第9章 9.1 垂直入射、9.2 斜入射（反射与折射）、9.3 直角边界内的导波（矩形波导）、9.4 腔体谐振器；第10章 10.1 电荷与电流的辐射、10.2 短偶极子天线。不含深入的波导模场数值求解与复杂谐振腔设计。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；课程页给出讲义、开放教材 PDF（mit6_013_s09_coursetextbook.pdf）、习题与解答、考试。英文。无讲课录像（6.013 在 OCW 上只有讲义与教材）。",
+   "covers": "Open textbook aligned chapter-by-chapter with all 8 items: Ch. 1—1.3 Gauss's law and electrostatic fields/potential, 1.4 Ampère's law and magnetostatic fields; Ch. 2—2.1 time-domain Maxwell differential equations, 2.2 time-domain electromagnetic waves, 2.3 frequency-domain Maxwell equations and polarization, 2.4 relation between integral and differential forms, 2.5 fields in media, 2.6 boundary conditions; Ch. 4—4.3 field relaxation and skin depth (steady currents); Ch. 7—7.1–7.4 TEM transmission lines (including matching); Ch. 9—9.1 normal incidence, 9.2 oblique incidence (reflection and refraction), 9.3 guided waves within rectangular boundaries (rectangular waveguides), 9.4 cavity resonators; Ch. 10—10.1 radiation from charges and currents, 10.2 short dipole antennas. Does not include in-depth numerical solving of waveguide mode fields or complex cavity resonator design.",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; course page provides lecture notes, open textbook PDF (mit6_013_s09_coursetextbook.pdf), problem sets with solutions, and exams. In English. No lecture recordings (6.013 on OCW has only lecture notes and textbook).",
    "publisher": "MIT OpenCourseWare（教材作者 David H. Staelin，MIT 电子工程系）",
    "reupload": false,
    "evidence": {
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "静电场",
+   "topic": "Electrostatics",
    "stage": "core",
    "zh": [
     {
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "topic": "恒定电流与静磁场",
+   "topic": "steady currents & magnetostatics",
    "stage": "core",
    "zh": [
     {
@@ -97,7 +97,7 @@
    ]
   },
   {
-   "topic": "时变电磁场与麦克斯韦方程组",
+   "topic": "time-varying fields & Maxwell's equations",
    "stage": "core",
    "zh": [
     {
@@ -115,7 +115,7 @@
    ]
   },
   {
-   "topic": "均匀平面波",
+   "topic": "uniform plane waves",
    "stage": "core",
    "zh": [
     {
@@ -133,7 +133,7 @@
    ]
   },
   {
-   "topic": "反射与折射",
+   "topic": "reflection & refraction",
    "stage": "core",
    "zh": [
     {
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "topic": "传输线",
+   "topic": "transmission lines",
    "stage": "core",
    "zh": [
     {
@@ -169,7 +169,7 @@
    ]
   },
   {
-   "topic": "波导与谐振腔",
+   "topic": "waveguides & resonant cavities",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
    ]
   },
   {
-   "topic": "电磁辐射基础",
+   "topic": "fundamentals of electromagnetic radiation",
    "stage": "core",
    "zh": [
     {
@@ -230,7 +230,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按教材顺序读：第1章 1.3（静电场与电势）、1.4（静磁场）→ 第4章 4.3（场弛豫与趋肤深度，补恒定电流）→ 第2章 2.1-2.6（时域/频域麦克斯韦方程、介质中的场、边界条件）→ 第9章 9.1/9.2（垂直与斜入射、反射折射）→ 第7章 7.1-7.4（TEM 传输线、结点、匹配、谐振）→ 第9章 9.3/9.4（矩形波导与腔体谐振器）→ 第10章 10.1/10.2（辐射与短偶极子）。每章做 OCW 上的习题，6.013 的作业与解答免费。"
+     "read": "Read in textbook order: Ch. 1 1.3 (electrostatic fields and potential), 1.4 (magnetostatic fields) → Ch. 4 4.3 (field relaxation and skin depth, supplementing steady currents) → Ch. 2 2.1–2.6 (time/frequency-domain Maxwell's equations, fields in media, boundary conditions) → Ch. 9 9.1/9.2 (normal and oblique incidence, reflection and refraction) → Ch. 7 7.1–7.4 (TEM transmission lines, junctions, matching, resonance) → Ch. 9 9.3/9.4 (rectangular waveguides and cavity resonators) → Ch. 10 10.1/10.2 (radiation and short dipoles). Solve the OCW problems for each chapter; 6.013 assignments and solutions are free."
     }
    ],
    "gaps": []

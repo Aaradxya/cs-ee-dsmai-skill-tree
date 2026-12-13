@@ -2,11 +2,11 @@
  "id": "C.1.3",
  "resource": {
   "tier": "website",
-  "title": "Dive into Systems (Suzanne J. Matthews, Tia Newhall, Kevin C. Webb；免费在线教材)",
+  "title": "Dive into Systems (Suzanne J. Matthews, Tia Newhall, Kevin C. Webb; free online textbook)",
   "url": "https://diveintosystems.org/book/",
   "lang": "en",
   "free": true,
-  "covers": "第 5 章讲指令集/处理器执行与流水线；第 7-9 章分别用 64 位 x86、32 位 x86、ARMv8 (AArch64) 讲汇编基础、常用指令、条件与循环、函数调用（栈帧 sp/x29、参数传递）、递归、数组/结构体与缓冲区溢出；第 10 章汇总几种汇编的异同，可对照 CISC/RISC 思路。",
+  "covers": "Ch. 5 covers instruction sets / processor execution and pipelining; Chs. 7–9 cover assembly basics, common instructions, conditionals and loops, function calls (stack frames sp/x29, argument passing), recursion, arrays/structs, and buffer overflows using 64-bit x86, 32-bit x86, and ARMv8 (AArch64) respectively; Ch. 10 summarizes similarities and differences across several assembly languages, allowing comparison of CISC/RISC philosophies.",
   "verified": true
  },
  "zh_alt": null,

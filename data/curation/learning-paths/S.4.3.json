@@ -1,19 +1,19 @@
 {
  "id": "S.4.3",
  "name": "逆向工程与恶意软件分析",
- "description": "二进制结构、行为分析、反汇编、动态观测与检测特征。",
+ "description": "Binary structure; behavioral analysis; disassembly; dynamic observation & detection signatures",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Malware Analysis — CSCI 4976（Rensselaer Polytechnic Institute，RPISEC；12 讲讲义 + 实验，GitHub 公开）",
+   "title": "Malware Analysis — CSCI 4976 (Rensselaer Polytechnic Institute, RPISEC; 12 lectures of notes + labs, public on GitHub)",
    "url": "https://github.com/RPISEC/Malware",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "01 Introduction（Basic Static/Dynamic Analysis）、02 Advanced Static Analysis（x86、IDA、code constructs）、03 Analyzing Windows Programs（WinAPI、handles、Windows internals、networking、COM）、04 Advanced Dynamic Analysis（调试）、05 Malware Behavior、06 Data Encoding & Countermeasures、07 Covert Launching、08 Anti-Analysis（anti-disassembly/anti-VM/anti-debugging/anti-AV）、09 Packing and Unpacking、10 Intro to Windows Kernel、11 Rootkit Techniques、12 Rootkit Anti-Forensics；配套 lab 用真实样本（口令 infected）。",
-   "access": "免费公开 GitHub（讲义 PDF + lab）；样本为加密压缩的恶意软件，必须在隔离环境分析。英文。",
+   "covers": "01 Introduction (Basic Static/Dynamic Analysis), 02 Advanced Static Analysis (x86, IDA, code constructs), 03 Analyzing Windows Programs (WinAPI, handles, Windows internals, networking, COM), 04 Advanced Dynamic Analysis (debugging), 05 Malware Behavior, 06 Data Encoding & Countermeasures, 07 Covert Launching, 08 Anti-Analysis (anti-disassembly/anti-VM/anti-debugging/anti-AV), 09 Packing and Unpacking, 10 Intro to Windows Kernel, 11 Rootkit Techniques, 12 Rootkit Anti-Forensics; companion labs use real samples (password: infected).",
+   "access": "Free public GitHub repo (lecture note PDFs + labs); samples are encrypted malware archives that must be analyzed in an isolated environment. In English.",
    "publisher": "RPISEC / Rensselaer Polytechnic Institute（学生社团课程，基于《Practical Malware Analysis》）",
    "evidence": {
     "url": "https://raw.githubusercontent.com/RPISEC/Malware/master/README.md",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "软件安全基础（磁盘结构与系统启动、内存管理机制、PE 文件结构）；典型恶意软件（PE 病毒、宏病毒、脚本病毒、网络蠕虫、网络木马）的功能与实现机制；防护手段、分析技术与恶意代码检测机理。",
-   "access": "中国大学MOOC 免费注册学习；2018 国家精品在线开放课程、2020 国家级一流本科课程；视频按学期开放，字幕未核对。",
+   "covers": "Software security fundamentals (disk structure and system boot, memory management mechanisms, PE file structure); functionality and implementation mechanisms of typical malware (PE viruses, macro viruses, script viruses, network worms, network Trojans); defense measures, analysis techniques, and malicious code detection mechanisms.",
+   "access": "Free to study on Chinese University MOOC upon registration; 2018 National High-Quality Online Open Course and 2020 National First-Class Undergraduate Course; videos open by term, subtitles unchecked.",
    "publisher": "武汉大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/WHU-1460833161",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "恶意代码概述、分类、传播机制、12.7 恶意代码检测与分析技术、恶意活动代码的防御；补“行为分析”的中文正文，但不含 IDA 反汇编与调试的系统训练。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "Overview, classification, and propagation mechanisms of malicious code, 12.7 malicious code detection and analysis techniques, and defense against malicious active code; supplements the Chinese text on \"behavioral analysis\", but does not include systematic training in IDA disassembly or debugging.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec12.pdf",
@@ -55,7 +55,7 @@
     "finding": "infoSec12 目录含 12.1 恶意代码概述、12.7 恶意代码检测与分析技术；infoSec13 为 12.7 恶意活动代码的防御与第13章 内容安全。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认章节表列出“11 恶意代码”“12 内容安全”与实验，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：恶意代码两章只有学生上传 PDF，无官方版本，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed chapter table lists \"11 Malicious Code,\" \"12 Content Security,\" and labs, but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for the two chapters on malicious code, only student-uploaded PDFs exist with no official version; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.4.3.json"
    ]
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "反汇编工具与工作流：IDA Pro 是 Hex-Rays 的交互式反汇编器（interactive Disassembler Professional），是逆向最常用的静态分析工具；界面各视图的含义（Function Windows 函数列表、IDA-View 以汇编形式呈现单个函数的反汇编结果并可切换为按基本块构成的控制流图或原始汇编、Hex View 原始数据、Structures/Enums、Imports/Exports）；函数反编译（F5）、函数范围识别出错时用 alt+p/u/p 修复、代码混淆导致无法建函数时的处理；IDAPython（idc.get_db_byte 等 API）与插件扩展。",
-   "access": "免费网页，无需注册；简体中文（另有英文/繁中版）；示例截图齐全；文中提示 IDA Pro 本体与反编译引擎为付费（2024-04 时价 1975/2765 USD），IDA Free 仅支持 x86。",
+   "covers": "Disassembly tools and workflow: IDA Pro is Hex-Rays' Interactive Disassembler Professional, the most commonly used static analysis tool for reverse engineering; meanings of UI views (Function Windows function list, IDA-View displaying disassembly of a single function with toggling between basic-block control-flow graph and raw assembly, Hex View raw data, Structures/Enums, Imports/Exports); function decompilation (F5), fixing misidentified function boundaries using alt+p/u/p, handling obfuscated code that prevents function creation; IDAPython (APIs such as idc.get_db_byte) and plugin extensions.",
+   "access": "Free webpage, no registration required; Simplified Chinese (English and Traditional Chinese versions also available); complete example screenshots; notes that IDA Pro itself and decompilers are paid (2024-04 prices 1975/2765 USD) while IDA Free supports x86 only.",
    "publisher": "CTF Wiki（中文 CTF 知识库，社区维护）",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把反汇编放进恶意代码分析流程：反病毒技术人员/病毒分析师的工作方法，静态分析阶段用“反汇编器”查看病毒由哪些模块组成、调用了哪些系统调用、用了哪些技巧、如何把感染过程变成清除病毒与修复文件的过程；与同一课程的缓冲区溢出（ch03）与恶意代码实验（Writing Win32 Virus、Virus.pdf）配套。",
-   "access": "免费 PDF（教师课程主页直接下载），无需注册；简体中文；2014 春季版，内容偏旧。",
+   "covers": "Places disassembly into the malware analysis workflow: working methods of antivirus engineers / virus analysts, using a \"disassembler\" during static analysis to inspect which modules a virus consists of, which system calls it invokes, what techniques it uses, and how to turn the infection process into a virus-removal and file-repair procedure; paired with the same course's buffer overflow (ch03) and malware labs (Writing Win32 Virus, Virus.pdf).",
+   "access": "Free PDF (direct download from instructor's course homepage), no registration required; Simplified Chinese; Spring 2014 edition, somewhat dated content.",
    "publisher": "中国科学技术大学 程绍银（教师个人课程主页 staff.ustc.edu.cn/~sycheng/sst）",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "二进制结构",
+   "topic": "Binary structure",
    "stage": "core",
    "zh": [
     {
@@ -113,14 +113,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "01 Basic Static Analysis；02 x86 与 code constructs；03 Analyzing Windows Programs（PE/Windows internals）",
+     "section": "01 Basic Static Analysis; 02 x86 and code constructs; 03 Analyzing Windows Programs (PE/Windows internals)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "行为分析",
+   "topic": "behavioral analysis",
    "stage": "core",
    "zh": [
     {
@@ -144,7 +144,7 @@
    "note": ""
   },
   {
-   "topic": "反汇编",
+   "topic": "disassembly",
    "stage": "core",
    "zh": [
     {
@@ -166,14 +166,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "02 Advanced Static Analysis（x86、IDA、code constructs）；08 Anti-Analysis 中的 anti-disassembly",
+     "section": "02 Advanced Static Analysis (x86, IDA, code constructs); anti-disassembly in 08 Anti-Analysis",
      "extent": "covered"
     }
    ],
-   "note": "中文课程有恶意代码分析技术，但没有可核对的反汇编器使用（IDA/x86 汇编阅读）教学章节；英文第 2 讲专门讲 IDA 与代码构造。；旧结论说中文课程没有单列反汇编/IDA 的教学。这条目把反汇编做成可操作的工作流：先明确反汇编器是什么（把二进制还原为汇编视图），再讲怎么看（函数列表 → 汇编视图/控制流图 → 交叉引用与导入导出表），怎么修（函数范围识别错误、混淆导致建不出函数时的处理），最后用 IDAPython 与插件扩展——这是从“打开工具”到“读懂一个函数”的完整路径。；负责“反汇编在分析流程中的位置与目的”：不是为读汇编而读汇编，而是用反汇编器回答四个具体问题（有哪些模块、调了哪些系统调用、用了什么技巧、如何把感染过程反推成清除与修复步骤）。与 r7-zh1 的工具操作合起来，构成“目的—工具—产出”的闭环。注意：指令级 x86 汇编阅读的中文系统材料本轮只找到付费译本（《恶意代码分析实战》第4章“x86 反汇编速成班”，电子工业出版社 2014，ISBN 9787121224683），出版社目录页未核到，未登记。"
+   "note": "The Chinese course covered malware analysis techniques, lacking verifiable instructional chapters on using disassemblers (IDA / reading x86 assembly); English Lecture 2 specifically teaches IDA and code constructs; an earlier conclusion said the Chinese course lacked standalone disassembler/IDA instruction. This entry turns disassembly into an actionable workflow: first defining what a disassembler is (restoring binaries to an assembly view), then how to read it (function list -> disassembly view / CFG -> xrefs and import/export tables), how to fix it (handling misidentified function bounds or obfuscation preventing function creation), and finally extending with IDAPython and plugins—a complete path from \"opening the tool\" to \"understanding a function\"; covers \"the role and purpose of disassembly in the analysis workflow\": not reading assembly for its own sake, but using a disassembler to answer four concrete questions (which modules exist, which syscalls are invoked, what techniques are used, and how to reverse-engineer the infection chain into cleanup and remediation steps). Combined with r7-zh1's tool operation, this closes the \"purpose—tool—output\" loop. Note: systematic Chinese material on instruction-level x86 assembly reading was only found in a paid translation this round (Practical Malware Analysis Ch. 4 \"x86 Disassembly Crash Course\", PHEI 2014, ISBN 9787121224683), whose publisher TOC page could not be verified and was not registered."
   },
   {
-   "topic": "动态观测与检测特征",
+   "topic": "dynamic observation & detection signatures",
    "stage": "core",
    "zh": [
     {
@@ -194,7 +194,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲检测机理（特征/行为），英文讲具体动态观测工具与反分析对抗；两边互补。"
+   "note": "Chinese teaches detection mechanisms (signatures/behaviors), while English teaches concrete dynamic observation tools and anti-analysis countermeasures; both sides complement each other."
   }
  ],
  "routes": {
@@ -225,15 +225,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "01–02：基础静态分析 → x86/IDA 反汇编与代码构造，能在 IDA 里标注一个样本的关键函数。"
+     "read": "01–02: Basic static analysis → x86/IDA disassembly and code constructs; be able to annotate key functions of a sample in IDA."
     },
     {
      "source": "en1",
-     "read": "03–07：Windows 程序分析、动态调试、恶意行为、编码与隐蔽启动；每个 lab 写行为报告。"
+     "read": "03–07: Windows program analysis, dynamic debugging, malicious behavior, encoding, and covert startup; write a behavioral report for each lab."
     },
     {
      "source": "en1",
-     "read": "08–12：反分析对抗、加壳脱壳、内核与 rootkit 技术，最后给出检测特征（字符串/行为/YARA 思路）。"
+     "read": "08–12: Anti-analysis countermeasures, packing/unpacking, kernel and rootkit techniques, ending with detection signatures (strings/behaviors/YARA approach)."
     }
    ],
    "gaps": []

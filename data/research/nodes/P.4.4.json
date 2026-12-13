@@ -2,11 +2,11 @@
  "id": "P.4.4",
  "resource": {
   "tier": "website",
-  "title": "The University of Queensland — CSSE6400 Software Architecture（完整课程站，每周主题 + 讲义 handout）",
+  "title": "The University of Queensland — CSSE6400 Software Architecture (complete course site, weekly topics + handouts)",
   "url": "https://csse6400.uqcloud.net/",
   "lang": "en",
   "free": true,
-  "covers": "按周组织的课程内容：架构与组件边界、分层架构、管道架构、微内核与容器、架构视图（Architectural Views）、架构决策记录（ADR）、安全原则、基础设施即代码，覆盖组件与边界、架构风格、质量属性与架构决策。",
+  "covers": "Weekly course content: architecture and component boundaries, layered architecture, pipeline architecture, microkernels and containers, Architectural Views, Architecture Decision Records (ADRs), security principles, and infrastructure as code; covers components and boundaries, architectural styles, quality attributes, and architectural decisions.",
   "verified": true
  },
  "zh_alt": null,

@@ -1,13 +1,13 @@
 {
  "id": "X.2.2",
  "resource": {
-  "title": "18.S096 Topics in Mathematics with Applications in Finance（MIT OpenCourseWare，含讲课视频、讲义、习题与 case studies）",
+  "title": "18.S096 Topics in Mathematics with Applications in Finance (MIT OpenCourseWare, with lecture videos, lecture notes, problem sets, and case studies)",
   "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "以线性代数、概率、统计、随机过程与数值方法讲金融应用：价格-收益率关系与凸性、收益率曲线 bootstrap、Value at Risk 及其假设、期权波动率估计、用风险中性论证推 Black-Scholes、统计视角的矩阵分解（PCA）、极限定理、Itô 引理与 Girsanov；数学课与 Morgan Stanley 等业界讲者的应用课交替，另有 case studies 与期末论文。正好对应收窄后的“建模/定价/风险度量”三项；支付、账本、清结算等金融科技系统不在本课（已移出本技能）。",
-  "access": "免费：OCW 公开讲义、视频、习题与项目，无需注册；课程明写不要求经济/金融先修（15.450 才要求 15.401 金融理论）。"
+  "covers": "Teaches financial applications using linear algebra, probability, statistics, stochastic processes, and numerical methods: price–yield relationship and convexity, yield curve bootstrapping, Value at Risk and its assumptions, option volatility estimation, deriving Black–Scholes via risk-neutral arguments, statistical matrix decomposition (PCA), limit theorems, Itô's lemma, and Girsanov's theorem; alternates mathematics lectures with practitioner talks from Morgan Stanley and others, plus case studies and a term paper. Matches the narrowed trio of 'modeling/pricing/risk measurement'; fintech systems such as payments, ledgers, and clearing/settlement are outside this course (moved out of this skill).",
+  "access": "Free: OCW publicly provides lecture notes, videos, problem sets, and projects, no registration required; course explicitly states no prior economics/finance required (only 15.450 requires 15.401 financial theory)."
  },
  "zh_alt": {
   "title": "金融数学（常州工学院，中国大学MOOC）",
@@ -15,15 +15,15 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "中国大学MOOC 免费注册学习；完整视频与作业按开放学期提供，证书可能收费；预备知识为概率统计、随机过程、微分方程、数值计算与金融市场学。",
-  "covers": "中文慕课，课程概述列出：金融数学基础、投资组合理论、资本资产定价模型、套利定价理论、二叉树模型、Black-Scholes 期权定价、希腊字母、隐含波动率、奇异期权、期权定价数值方法、债券与随机利率模型；授课目标写明“对远期/期货/互换/期权定价”和“用衍生品管理金融风险”。对应收窄后的建模/定价/风险度量；支付与金融科技系统不在其中。"
+  "access": "Free to study on Chinese University MOOC upon registration; full videos and assignments offered by open term, certificate may charge a fee; prerequisites are probability & statistics, stochastic processes, differential equations, numerical computation, and financial markets.",
+  "covers": "Chinese MOOC whose course overview lists: fundamentals of financial mathematics, portfolio theory, CAPM, arbitrage pricing theory, binomial tree models, Black-Scholes option pricing, the Greeks, implied volatility, exotic options, numerical methods for option pricing, bonds and stochastic interest rate models; course objectives specify 'pricing forwards/futures/swaps/options' and 'managing financial risk with derivatives'. Matches the narrowed scope of modeling/pricing/risk measurement; payments and fintech systems are excluded."
  },
  "courses": [
   {
    "school": "MIT",
    "course": "18.S096 Topics in Mathematics with Applications in Finance (Fall 2013)",
    "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/syllabus/",
-   "prereq_text": "Prerequisites: 18.01 Single Variable Calculus; 18.02 Multivariable Calculus; 18.03 Differential Equations; 18.05 Introduction to Probability and Statistics or 18.440 Probability and Random Variables; 18.06 Linear Algebra。同页另写 'Prior knowledge of economics or finance is not required but may be helpful for some lectures.'",
+   "prereq_text": "Prerequisites: 18.01 Single Variable Calculus; 18.02 Multivariable Calculus; 18.03 Differential Equations; 18.05 Introduction to Probability and Statistics or 18.440 Probability and Random Variables; 18.06 Linear Algebra. Same page notes: 'Prior knowledge of economics or finance is not required but may be helpful for some lectures.'",
    "prereq_kind": "required",
    "mapped_ids": [
     "M.1.2",

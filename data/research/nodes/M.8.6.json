@@ -2,11 +2,11 @@
  "id": "M.8.6",
  "resource": {
   "tier": "website",
-  "title": "MACM 401 Introduction to Computer Algebra (Michael Monagan, Simon Fraser University) — 全课程视频 + 讲义 + Maple 工作表",
+  "title": "MACM 401 Introduction to Computer Algebra (Michael Monagan, Simon Fraser University) — full course videos + lecture notes + Maple worksheets",
   "url": "https://www.cecm.sfu.ca/~mmonagan/teaching/MACM401/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页公开全套 mp4 讲课视频、讲义（handouts）、填写版笔记与 Maple 工作表，按模块组织：Introduction to Computer Algebra（整数乘法 Karatsuba、算法复杂度、整数 gcd、Euclid 环）、Polynomial Algorithms（扩展欧几里得、F[x] 除法与 gcd 代价、多元多项式与内容/伪除法、结式）、Modular Algorithms and the FFT（模算法乘法、插值、FFT、模 gcd）、p-adic/Hensel 提升（多项式平方根、gcd）、Polynomial Factorization（Z[x] 与有限域上分解）、以及符号积分（Risch 算法）。对应节点的表达式化简、精确运算、多项式算法与 CAS 使用；D2 到 D4 都有内容（复杂度分析、模算法）。",
+  "covers": "Course homepage publicly provides full mp4 lecture videos, handouts, filled-in notes, and Maple worksheets, organized by module: Introduction to Computer Algebra (Karatsuba integer multiplication, algorithmic complexity, integer gcd, Euclidean domains), Polynomial Algorithms (extended Euclidean algorithm, F[x] division and gcd cost, multivariate polynomials and content/pseudo-division, resultants), Modular Algorithms and the FFT (modular multiplication, interpolation, FFT, modular gcd), p-adic/Hensel lifting (polynomial square roots, gcd), Polynomial Factorization (factorization over Z[x] and finite fields), and symbolic integration (Risch algorithm). Matches the node's expression simplification, exact arithmetic, polynomial algorithms, and CAS usage; covers D2 through D4 (complexity analysis, modular algorithms).",
   "verified": true
  },
  "zh_alt": null,

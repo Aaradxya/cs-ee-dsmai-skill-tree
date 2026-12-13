@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "抽象测度与 Lebesgue 积分、主要收敛定理、R^n 上的 Lebesgue 测度、L^p 空间、Radon–Nikodym 定理、Lebesgue 微分定理、Fubini 定理（乘积测度）、Hausdorff 测度与面积/余面积公式。附讲义与习题。",
+  "covers": "Abstract measure and Lebesgue integration, major convergence theorems, Lebesgue measure on R^n, L^p spaces, Radon–Nikodym theorem, Lebesgue differentiation theorem, Fubini's theorem (product measures), Hausdorff measure, and area/coarea formulas. Includes lecture notes and problem sets.",
   "verified": true
  },
  "zh_alt": null,

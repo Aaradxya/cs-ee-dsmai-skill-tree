@@ -6,8 +6,8 @@
   "url": "https://nptel.ac.in/courses/108105191",
   "lang": "en",
   "free": true,
-  "access": "NPTEL 课程页免费查看；同一课程另有 nptelhrd YouTube 合辑（https://www.youtube.com/playlist?list=PLEE3BA3C8CB606B8C，该 YouTube 页未打开核对；NPTEL 页面未标注价格，SWAYAM 认证考试一般收费，也未在本页核实）",
-  "covers": "NPTEL 课程页为 JS 渲染（fetch 只抓到标题与非正文导航），课程标题为 “NOC: Introduction to Adaptive Signal Processing, IIT Kharagpur”。搜索结果摘要里出现的讲次（Lecture 1 Introduction to Adaptive Filters、Lecture 2 Probability and Random...）未能在打开的页面里逐条核实，因此只能确认课程覆盖“自适应滤波器入门与随机信号基础”这一层面；维纳滤波/最速下降/LMS/RLS/格型滤波器是否逐项覆盖、自适应噪声对消与回声消除应用是否讲到，均未核实。",
+  "access": "Free to view on the NPTEL course page; same course also has an nptelhrd YouTube playlist (https://www.youtube.com/playlist?list=PLEE3BA3C8CB606B8C, YouTube page not opened for verification; NPTEL page lists no price, SWAYAM certification exams are generally paid and not verified on this page).",
+  "covers": "The NPTEL course page is JS-rendered (fetch only retrieved the title and non-body navigation); the course title is 'NOC: Introduction to Adaptive Signal Processing, IIT Kharagpur'. Lecture titles appearing in search snippets (Lecture 1 Introduction to Adaptive Filters, Lecture 2 Probability and Random...) could not be verified item-by-item on the opened page, so it can only be confirmed at the level that the course covers 'introductory adaptive filters and random signal fundamentals'; whether Wiener filtering, steepest descent, LMS, RLS, lattice filters, and applications like adaptive noise cancellation and echo cancellation are each covered has not been verified.",
   "publisher": "NPTEL（印度国家技术增强学习计划）/ IIT Kharagpur；课程页原文标注 “NOC: Introduction to Adaptive Signal Processing, IIT Kharagpur, Prof. Mrityunjoy Chakraborty”",
   "subtitles": "未核对",
   "verified": true

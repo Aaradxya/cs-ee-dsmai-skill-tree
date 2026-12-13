@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Cornell CS 5150: Software Engineering（Spring 2026 课程站，Schedule 与 slides 公开）",
+   "title": "Cornell CS 5150: Software Engineering (Spring 2026 course site, Schedule and slides public)",
    "url": "https://www.cs.cornell.edu/courses/cs5150/2026sp/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Schedule 逐讲核对：Lecture 2 Projects and process（Stakeholders、risk、development methodologies）、Lecture 3 Requirements、Lecture 4 Models（并指定读 Sommerville《Software Engineering》第 4/5 章）、Week 4 In-Class Activity: Requirements and Project Plan。覆盖需求获取（干系人）、需求规格与 UML 建模（用例/活动/状态/类/顺序图）；可追踪性只在课程项目文档要求里涉及。",
-   "access": "免费公开课程站（schedule、slides、projects、references），无需注册；无公开录像。",
+   "covers": "Schedule checked lecture-by-lecture: Lecture 2 Projects and process (Stakeholders, risk, development methodologies), Lecture 3 Requirements, Lecture 4 Models (with assigned reading from Sommerville's Software Engineering Chapters 4/5), Week 4 In-Class Activity: Requirements and Project Plan. Covers requirements elicitation (stakeholders), requirements specification, and UML modeling (use case/activity/state/class/sequence diagrams); traceability is touched on only within course project documentation requirements.",
+   "access": "Free public course site (schedule, slides, projects, references), no registration required; no public recordings.",
    "publisher": "Cornell University（CS 5150 教学团队）",
    "evidence": {
     "url": "https://www.cs.cornell.edu/courses/cs5150/2026sp/schedule",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "课程页引述的教材目录里，第 3 章即“软件需求工程”（第 4 章结构化开发方法、第 5 章面向对象开发方法随后）。章节标题可核，但书页正文未打开，用例、约束、验收标准、领域模型与可追踪性在章内的具体小节无法核对。",
-   "access": "教材需购买（北京大学出版社 2024，价格未核、未购买）；章节表引自北大 MOOC 课页的“参考资料”段。",
+   "covers": "In the textbook table of contents cited on the course page, Chapter 3 is \"Software Requirements Engineering\" (followed by Chapter 4 Structured Development Methods and Chapter 5 Object-Oriented Development Methods). The chapter title is verifiable, but the book body has not been opened, so specific sections on use cases, constraints, acceptance criteria, domain models, and traceability within the chapter cannot be verified.",
+   "access": "Textbook requires purchase (Peking University Press, 2024; price not verified, not purchased); chapter list cited from the \"References\" section of the PKU MOOC course page.",
    "publisher": "北京大学出版社（“101 计划”软件工程课程主教材）",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程概述点名“软件需求”与“结构化分析和设计方法、面向对象分析和设计方法”，并配有小型项目实践；页面没有分讲大纲，需求部分的讲次与深度未核。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Course overview explicitly names \"software requirements\" as well as \"structured analysis and design methods and object-oriented analysis and design methods\", paired with a small project practicum; the page has no lecture-by-lecture syllabus, so lecture coverage and depth of requirements are unverified.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "北京大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "高教社官方书目页给出完整目录：第 7 章“基于用例/场景模型展开用户需求获取”（7.2 用例/场景、7.3 用例/场景模型、7.5 用例文档）、第 14 章“面向对象建模”（14.2 UML 与面向对象分析、14.4 建立领域模型、14.9 对象约束语言）、第 16 章“需求验证”（16.1 验证与确认、16.2 需求验证的方法）、第 17 章“需求管理”（17.2 维护需求基线、17.3 实现需求跟踪），另有附录 1 IEEE SRS 模板。",
-   "access": "需购买，高教社玄书平台标价 46.00 元（未购买，仅核对官方目录与定价）；简体中文。",
+   "covers": "Full TOC from the official Higher Education Press catalog page: Ch. 7 \"User Requirements Elicitation Based on Use Case/Scenario Models\" (7.2 Use Cases/Scenarios, 7.3 Use Case/Scenario Models, 7.5 Use Case Documentation), Ch. 14 \"Object-Oriented Modeling\" (14.2 UML and Object-Oriented Analysis, 14.4 Building Domain Models, 14.9 Object Constraint Language), Ch. 16 \"Requirements Verification\" (16.1 Verification and Validation, 16.2 Methods of Requirements Verification), Ch. 17 \"Requirements Management\" (17.2 Maintaining Requirements Baselines, 17.3 Implementing Requirements Traceability), plus Appendix 1 IEEE SRS template.",
+   "access": "Requires purchase, Higher Education Press Xuanshu platform lists 46.00 CNY (not purchased, only verified official TOC and pricing); Simplified Chinese.",
    "publisher": "高等教育出版社（玄书平台为高教社官方产品信息检索系统）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "本讲在需求分类处单列“非功能需求”“约束条件”，并给出“设计约束（Design Constraints）”一节（一项需求允许多种设计方案，没有选择的需求就是设计约束，含 OS／环境等）；需求特性部分列出“一致性”“可跟踪性”；需求管理部分讲需求跟踪的三种记录方式——跟踪矩阵、跟踪树、跟踪链，并给出矩阵示例（用户需求—用例—设计—测试用例的链）与跟踪树报告。",
-   "access": "免费公开 PDF（上海交大课程站），无需注册；简体中文。",
+   "covers": "In requirements classification, this lecture lists 'non-functional requirements' and 'constraints' separately, with a dedicated section on 'Design Constraints' (a requirement that allows multiple design options vs. one with no choice, i.e., a design constraint, including OS/environment, etc.); the requirements characteristics section lists 'consistency' and 'traceability'; the requirements management section covers three ways to record requirements traceability—traceability matrix, traceability tree, and traceability chain—and provides a matrix example (user requirement–use case–design–test case chain) and a traceability tree report.",
+   "access": "Free public PDF (SJTU course site), no registration required; Simplified Chinese.",
    "publisher": "上海交通大学软件学院 沈备军（课程站 base.sjtu.edu.cn/~bjshen/spm/）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "区分“完成定义（DoD）”与“验收标准”，说明验收标准要由用户、产品负责人和团队共同商定、要能验证是否满足用户期望，并给出 Given/When/Then 格式的编写方法与一个注册功能的完整例子（用户故事 + 场景 + 验收条件）。",
-   "access": "免费阅读，无需注册；简体中文。",
+   "covers": "Distinguishes \"Definition of Done (DoD)\" from \"Acceptance Criteria\", explains that acceptance criteria must be agreed upon by the user, product owner, and team and must verify whether user expectations are met, and provides the Given/When/Then authoring format along with a complete registration feature example (user story + scenarios + acceptance conditions).",
+   "access": "Free to read, no registration required; Simplified Chinese.",
    "publisher": "敏捷开发网（minjiekaifa.com）技术文章",
    "reupload": false,
    "evidence": {
@@ -113,13 +113,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Requirements Traceability Matrix (RTM) for Systems Engineers（ReqView 官方指南）",
+   "title": "Requirements Traceability Matrix (RTM) for Systems Engineers (ReqView official guide)",
    "url": "https://www.reqview.com/blog/requirements-traceability-matrix",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以目录形式分节讲：需求可追踪性在软硬件产品开发中的作用、V 模型中的可追踪性、可追踪性矩阵（RTM）的建立与用法、覆盖分析（requirements coverage analysis）与影响分析（impact analysis）、镀金分析。给出矩阵列（需求—设计—测试）与安全关键项目的 V 模型示例。属工具厂商的官方教学指南，不是课程。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Section-by-section guide covering the role of requirements traceability in hardware/software development, traceability in the V-model, building and using a Requirements Traceability Matrix (RTM), requirements coverage analysis, impact analysis, and gold-plating analysis. Provides matrix columns (Requirements—Design—Test) and a V-model example for safety-critical projects. Official vendor documentation rather than an academic course.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "ReqView（需求管理工具厂商）官方博客/指南",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "第三章 软件需求：3.1 什么是需求、3.2 获取需求、3.3 快速原型、3.4 需求案例；第五章 面向对象分析：5.1 用例建模、5.2 用例图、5.3 类建模（领域类模型）、5.4 动态建模、5.5 测试 OOA。",
-   "access": "中国大学MOOC 页面只有课程概述与授课大纲，本轮未确认注册入口、当前学期是否开放及免费状态，free 置 null，条件待核；大纲可用于核对讲次。",
+   "covers": "Chapter 3 Software Requirements: 3.1 What Are Requirements, 3.2 Requirements Elicitation, 3.3 Rapid Prototyping, 3.4 Requirements Case Study; Chapter 5 Object-Oriented Analysis: 5.1 Use Case Modeling, 5.2 Use Case Diagrams, 5.3 Class Modeling (domain class model), 5.4 Dynamic Modeling, 5.5 Testing OOA.",
+   "access": "Chinese University MOOC page only shows course overview and syllabus; registration entry, current term availability, and free status were not confirmed in this round, so free is set to null with conditions pending verification; syllabus can be used to verify lecture topics.",
    "publisher": "东北大学《软件工程》课程团队（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -156,8 +156,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "用例图的用途与构成；参与者（Actor）概念、如何识别参与者、参与者之间的泛化；用例概念、如何识别用例；用例之间的关系（包含/扩展/泛化）与常见建模错误；图书馆借阅系统等示例。",
-   "access": "ProcessOn 知识社区公开中文教程，无需注册；图文教程，不是视频课程。",
+   "covers": "Purpose and components of use case diagrams; the Actor concept, how to identify actors, generalization between actors; the use case concept, how to identify use cases; relationships between use cases (include/extend/generalization) and common modeling mistakes; examples such as a library borrowing system.",
+   "access": "Public Chinese tutorial on the ProcessOn knowledge community, no registration required; text-and-image tutorial, not a video course.",
    "publisher": "ProcessOn 知识社区",
    "reupload": false,
    "evidence": {
@@ -175,8 +175,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "领域模型/分析模型/核心域模型的区别；分析类图的讲解顺序：识别类和属性 → 审查类和属性 → 识别类之间的泛化 → 识别类之间的关联；用案例逐步加关系；领域类图/领域 ER 图/分析类图等表示法。",
-   "access": "腾讯云开发者社区公开中文书摘，无需注册；文章不是课程。",
+   "covers": "Distinctions among domain models, analysis models, and core domain models; teaching sequence for analysis class diagrams: identify classes and attributes → review classes and attributes → identify generalizations between classes → identify associations between classes; incrementally adding relationships via a case study; notations such as domain class diagrams, domain ER diagrams, and analysis class diagrams.",
+   "access": "Public Chinese book excerpt on Tencent Cloud Developer Community, no registration required; article, not a course.",
    "publisher": "腾讯云开发者社区（《软件方法》书摘）",
    "reupload": false,
    "evidence": {
@@ -189,7 +189,7 @@
  ],
  "topics": [
   {
-   "topic": "需求获取",
+   "topic": "Requirements elicitation",
    "stage": "core",
    "zh": [
     {
@@ -215,10 +215,10 @@
      "extent": "covered"
     }
    ],
-   "note": "教材章节标题与 MOOC 概述可核，正文小节未打开。；SJTU 第5讲把需求获取方法、需求原型/界面原型与「原型法：构建需求原型，进行测试和用户反馈」讲成一条链，补上了「怎么问、怎么用原型验证」；东北大学 3.2/3.3 可作扩展，但其 free 已置 null、条件待核。"
+   "note": "Textbook chapter titles and MOOC overview are verifiable, while body subsections are unopened; SJTU Lecture 5 connects requirements elicitation, requirements/UI prototypes, and \"prototyping: building requirements prototypes for testing and user feedback\" into a single chain, filling in \"how to elicit and how to validate with prototypes\"; NEU 3.2/3.3 can serve as extensions, though their free field is set to null with conditions pending verification."
   },
   {
-   "topic": "用例",
+   "topic": "use cases",
    "stage": "core",
    "zh": [
     {
@@ -240,14 +240,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 4 Models（UML 用例/活动/状态/类/顺序图）",
+     "section": "Lecture 4 Models (UML use case / activity / state / class / sequence diagrams)",
      "extent": "covered"
     }
    ],
-   "note": "旧记录只知道“教材第 3 章可能有用例”。本轮查到骆斌《需求工程》第 2 版把用例/场景模型单独成章，并用一整节讲用例文档的写法，正好补“用例”这一必学点。B 站只有“一分钟学会用例图”“系统用例图怎么画”这类单集片段，不足以覆盖，故以这本教材为中文主线。；用例先用 ProcessOn 第4讲把「找参与者—找用例—画关系（包含/扩展/泛化）—避免把系统活动当用例」走一遍，并照着图书馆借阅系统示例画一次；东北大学 5.1/5.2 的用例建模/用例图可作扩展，但其 free 已置 null、条件待核，不再作为免费覆盖的前提。"
+   "note": "Old records only knew \"textbook Ch. 3 might have use cases\". This round found that Luo Bin's Requirements Engineering 2nd ed. devotes a standalone chapter to use-case/scenario models and a full section to writing use-case documents, filling the required \"use cases\" point. Bilibili only has isolated clips like \"Learn Use Case Diagrams in One Minute\", insufficient for coverage, so this textbook serves as the Chinese main track; for use cases, first walk through \"find actors -> find use cases -> draw relationships (include/extend/generalization) -> avoid treating system activities as use cases\" with ProcessOn Lecture 4 and follow the library-borrowing example; NEU 5.1/5.2 on use-case modeling/diagrams can serve as extensions, though their free field is set to null with conditions pending verification and is no longer a prerequisite for free coverage."
   },
   {
-   "topic": "约束",
+   "topic": "constraints",
    "stage": "core",
    "zh": [
     {
@@ -269,14 +269,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 3 Requirements（功能/非功能需求与可验证需求）",
+     "section": "Lecture 3 Requirements (functional/non-functional requirements and verifiable requirements)",
      "extent": "covered"
     }
    ],
-   "note": "两部分合起来覆盖“约束”：5.4 讲非功能需求这类系统级约束，14.9–14.10 讲用 OCL 把领域对象上的约束写成可检查的契约。配合 r7-zh2（上海交大第 5 讲）把“设计约束”定义讲清：一项需求若已排除了其它设计方案，它就是设计约束。；约束最容易被混进「非功能需求」：这份交大讲义把约束条件单列，并明确「一项需求允许多种设计方案，没有选择的需求就是设计约束」，还举了 OS/环境等例子。它把约束与可追踪性放在同一讲，便于后面把约束追到设计/测试；已有 r7-zh1 第 14 章的对象约束语言（OCL）可作形式化补充，但入门阶段这一节已够。"
+   "note": "Together the two parts cover \"constraints\": 5.4 teaches system-level constraints such as non-functional requirements, and 14.9–14.10 teach writing verifiable contracts over domain objects in OCL. Paired with r7-zh2 (SJTU Lecture 5) to clarify the definition of \"design constraints\": a requirement that already rules out other design alternatives is a design constraint.; Constraints are most easily confused with \"non-functional requirements\": this SJTU handout lists constraints separately, explicitly states \"a requirement allows multiple design alternatives, whereas a requirement with no choice is a design constraint,\" and gives examples like OS/environment. It places constraints and traceability in the same lecture, making it easy to trace constraints to design/tests later; Object Constraint Language (OCL) in existing r7-zh1 Ch. 14 can serve as a formal supplement, though at the introductory stage this section is sufficient."
   },
   {
-   "topic": "验收标准",
+   "topic": "acceptance criteria",
    "stage": "core",
    "zh": [
     {
@@ -293,14 +293,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 3 Requirements（需求的可验证性/验收）",
+     "section": "Lecture 3 Requirements (requirements verifiability / acceptance)",
      "extent": "covered"
     }
    ],
-   "note": "这一节给的是验收标准本身：为什么 DoD 不等于验收标准、验收标准由谁商定、以及 Given/When/Then 的写法与完整例子。教材侧 r7-zh1 第 16 章（16.1 验证与确认、16.2 需求验证的方法）提供“怎样的需求才算通过”的验证框架，两者合起来覆盖该点。"
+   "note": "This section provides acceptance criteria themselves: why DoD does not equal acceptance criteria, who agrees upon acceptance criteria, and Given/When/Then syntax with full examples. On the textbook side, r7-zh1 Ch. 16 (16.1 Verification and Validation, 16.2 Methods for Requirements Validation) provides the validation framework for \"what requirements count as passing\", and together they cover this point."
   },
   {
-   "topic": "领域模型与可追踪性",
+   "topic": "domain models & traceability",
    "stage": "core",
    "zh": [
     {
@@ -322,16 +322,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 4 Models（领域概念与 UML 类图）；可追踪性只在项目文档要求中出现",
+     "section": "Lecture 4 Models (domain concepts and UML class diagrams); traceability appears only in project documentation requirements",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Requirements Traceability Matrix (RTM)、Coverage and Impact Analysis 各节",
+     "section": "Requirements Traceability Matrix (RTM), Coverage and Impact Analysis sections",
      "extent": "covered"
     }
    ],
-   "note": "两语言对“可追踪性”（需求到设计/测试的双向追踪矩阵）都没有专门讲次：英文课只在项目交付物里要求，中文教材章节未核。；这一条要求的两半在同一本书里各有专节：14.4 讲怎么从需求与领域知识抽出领域模型（概念类、属性、关联），17.3 讲怎么实现需求跟踪（基线 + 跟踪链）。r7-zh2 再补跟踪矩阵/跟踪树/跟踪链的具体表格做法与例子，中文侧不再缺口。；英文侧原记录只有 Lecture 4 Models 覆盖“领域模型”（UML 类图表达领域概念），缺的是可追踪性。ReqView 的 RTM 指南给的是从需求到设计到测试的矩阵列、覆盖分析与影响分析的做法与示例，补上后半；两半合起来该知识点在英文侧成立。指南是工具厂商官方文档而非课程，这一点在 access/publisher 里写明。；领域模型用《软件方法》第8章的四步（识别类/属性→审查→泛化→关联）从需求里建分析类图；可追踪性用 SJTU 第5讲的跟踪矩阵/树/链把「用户需求—用例—设计—测试用例」连起来。东北大学 5.3 类建模可作扩展，但其 free 已置 null、条件待核；免费正文由这两份公开材料承担。"
+   "note": "Neither language has a dedicated lecture on \"traceability\" (bidirectional traceability matrices from requirements to design/testing): the English course only requires it in project deliverables, and the Chinese textbook chapters were not verified.; Both halves required by this item have dedicated sections in the same book: 14.4 explains how to extract a domain model (conceptual classes, attributes, associations) from requirements and domain knowledge, and 17.3 explains how to implement requirements tracing (baselines + trace links). r7-zh2 adds concrete table practices and examples for traceability matrices/trees/chains, leaving no gap on the Chinese side.; Previously the English record only had Lecture 4 Models covering \"domain models\" (expressing domain concepts via UML class diagrams) and lacked traceability. ReqView's RTM guide provides practices and examples for matrix columns from requirements to design to tests, coverage analysis, and impact analysis, filling in the second half; together both halves establish this topic on the English side. Note that the guide is official tool-vendor documentation rather than a course, which is stated under access/publisher.; Domain modeling uses the four steps in Ch. 8 of Software Methods (identify classes/attributes → review → generalize → associate) to build analysis class diagrams from requirements; traceability uses SJTU Lecture 5's traceability matrix/tree/chain to link \"user requirements — use cases — design — test cases.\" NEU 5.3 class modeling can serve as an extension, but with free set to null and terms pending verification, these two public materials carry the free body content."
   }
  ],
  "routes": {
@@ -370,11 +370,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Lecture 2（干系人与风险）→Lecture 3 Requirements→Lecture 4 Models，配 Sommerville 第 4/5 章，完成 Requirements and Project Plan 课堂活动"
+     "read": "Lecture 2 (stakeholders and risks) → Lecture 3 Requirements → Lecture 4 Models, paired with Sommerville Ch. 4/5; complete the Requirements and Project Plan in-class activity."
     },
     {
      "source": "r7-en1",
-     "read": "读 RTM 指南的 V 模型、矩阵、覆盖分析与影响分析各节，照着建一张需求—设计—测试矩阵，再故意删掉一条测试链接，练习用覆盖分析找出未测试需求"
+     "read": "Read the V-model, matrix, coverage analysis, and impact analysis sections of the RTM guide, build a requirements–design–test matrix following it, then deliberately delete one test link to practice finding untested requirements via coverage analysis."
     }
    ],
    "gaps": []
@@ -511,7 +511,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "需求工程与领域建模",
- "description": "需求获取、用例、约束、验收标准、领域模型与可追踪性。",
+ "description": "Requirements elicitation; use cases; constraints; acceptance criteria; domain models & traceability",
  "applied_additions": [
   "review/pi-additions/P.4.2.json",
   "review/video-engineering-additions/P.4.2.json@bc4895b43e"

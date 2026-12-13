@@ -2,11 +2,11 @@
  "id": "F.3.4",
  "resource": {
   "tier": "website",
-  "title": "Software Foundations（University of Pennsylvania，Benjamin C. Pierce 等，6 卷全免费在线，Rocq/Coq）",
+  "title": "Software Foundations (University of Pennsylvania, Benjamin C. Pierce et al., all 6 volumes free online, Rocq/Coq)",
   "url": "https://softwarefoundations.cis.upenn.edu/",
   "lang": "en",
   "free": true,
-  "covers": "官方描述逐句核对：整套书『every detail is one hundred percent formalized and machine-checked: the entire text of each volume, including the exercises, is literally a proof script for the Rocq proof assistant』；Vol 1 Logical Foundations（函数式编程、逻辑基础、machine-checked 定理证明、Rocq，含命题/谓词逻辑的 Curry-Howard 式处理）、Vol 2 Programming Language Foundations（operational semantics、Hoare logic、static type systems，与 F.3.2 接得上）、Vol 3 Verified Functional Algorithms（数据结构的形式化验证）、Vol 5 Verifiable C（用 Princeton Verified Software Toolchain 验证真实 C 程序，正是『精化 + 可信计算基』的实战）；官方还写明『No specific background in logic or programming languages is assumed』。",
+  "covers": "Official description verified sentence-by-sentence: for the entire series, \"every detail is one hundred percent formalized and machine-checked: the entire text of each volume, including the exercises, is literally a proof script for the Rocq proof assistant\"; Vol 1 Logical Foundations (functional programming, logical foundations, machine-checked theorem proving, Rocq, including a Curry-Howard treatment of propositional/predicate logic), Vol 2 Programming Language Foundations (operational semantics, Hoare logic, static type systems, connecting directly to F.3.2), Vol 3 Verified Functional Algorithms (formal verification of data structures), Vol 5 Verifiable C (verifying real C programs with the Princeton Verified Software Toolchain—practical \"refinement + trusted computing base\"); the official description also states \"No specific background in logic or programming languages is assumed\".",
   "verified": true
  },
  "zh_alt": null,

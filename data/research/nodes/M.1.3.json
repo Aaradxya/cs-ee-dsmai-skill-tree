@@ -6,7 +6,7 @@
   "url": "https://openstax.org/books/calculus-volume-2/pages/1-introduction",
   "lang": "en",
   "free": true,
-  "covers": "定积分与微积分基本定理（第 1 章）、原函数/不定积分与换元（第 1 章）、分部积分等积分技巧（第 3 章）、反常积分（3.7 节）。",
+  "covers": "Definite integrals and the Fundamental Theorem of Calculus (Ch. 1), antiderivatives/indefinite integrals and substitution (Ch. 1), integration techniques such as integration by parts (Ch. 3), and improper integrals (Section 3.7).",
   "verified": true
  },
  "zh_alt": null,

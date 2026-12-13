@@ -2,11 +2,11 @@
  "id": "X.2.5",
  "resource": {
   "tier": "website",
-  "title": "Geographic Data Science with Python（Sergio J. Rey / Dani Arribas-Bel / Levi J. Wolf，免费开放在线教材）",
+  "title": "Geographic Data Science with Python (Sergio J. Rey / Dani Arribas-Bel / Levi J. Wolf, free open online textbook)",
   "url": "https://geographicdata.science/book/",
   "lang": "en",
   "free": true,
-  "covers": "整本在线书可逐章读，代码全用 Python（geopandas / libpysal / PySAL）：Part I 打底（面向数据科学家的地理思维、地理数据科学的计算工具、空间数据模型、空间权重矩阵）；Part II 空间数据分析（分级设色制图、全局空间自相关、局部空间自相关、点模式分析）；Part III 进阶（空间不平等动态、聚类与区域化、空间回归、空间特征工程），并附十几个真实数据集（AirBnb、机场、NASA DEM、美国县收入等）的读取与练习。对应节点里'时空数据 + 空间统计计算'这条主干。",
+  "covers": "The entire online book can be read chapter by chapter, with all code in Python (geopandas / libpysal / PySAL): Part I foundations (geographic thinking for data scientists, computational tools for geographic data science, spatial data models, spatial weights matrices); Part II spatial data analysis (choropleth mapping, global spatial autocorrelation, local spatial autocorrelation, point pattern analysis); Part III advanced topics (spatial inequality dynamics, clustering and regionalization, spatial regression, spatial feature engineering), accompanied by data loading and exercises for over a dozen real datasets (Airbnb, airports, NASA DEM, US county incomes, etc.). Maps to the node's core backbone of 'spatiotemporal data + spatial statistical computing'.",
   "verified": true
  },
  "zh_alt": null,

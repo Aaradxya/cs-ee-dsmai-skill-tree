@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程页含 Lecture Notes、Assignments、Tools（本科 Level: Undergraduate）。Syllabus 的 Topics 明确写：'Series expansions: from calculus to computation'、'Integrals as sums and derivatives as differences'、'Interpolation, splines, and a second look at numerical calculus'、'Least-squares approximation'、'Fourier transform, Fourier series, Shannon sampling theory'、'Bandlimited interpolation, spectral methods'、以及 ODE 初值/边值问题的数值方法；Summary 强调 'understanding of the speed of convergence of Taylor, Fourier, and other series expansions' 即误差估计。对应节点的多项式/样条插值、函数逼近、数值积分（integrals as sums）与误差估计；自适应求积（adaptive quadrature）没有单列，属部分缺口。",
+  "covers": "OCW course page includes Lecture Notes, Assignments, and Tools (Level: Undergraduate). Syllabus Topics explicitly list: 'Series expansions: from calculus to computation', 'Integrals as sums and derivatives as differences', 'Interpolation, splines, and a second look at numerical calculus', 'Least-squares approximation', 'Fourier transform, Fourier series, Shannon sampling theory', 'Bandlimited interpolation, spectral methods', and numerical methods for ODE initial/boundary value problems; the Summary emphasizes 'understanding of the speed of convergence of Taylor, Fourier, and other series expansions', i.e., error estimation. Maps to polynomial/spline interpolation, function approximation, numerical integration (integrals as sums), and error estimation; adaptive quadrature is not listed separately, leaving a partial gap.",
   "verified": true
  },
  "zh_alt": null,

@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/",
   "lang": "en",
   "free": true,
-  "covers": "点集拓扑的完整一轮：逻辑与基础、关系/基数/选择公理、拓扑空间与闭集、连续函数与任意乘积、度量拓扑、商拓扑、连通与紧致、可数性与分离公理、Urysohn 引理与度量化、Tietze 定理、Tychonoff 定理与 Stone-Čech 紧化、Baire 空间、维数论、欧氏空间嵌入。有讲义（lecture notes）与习题，教材为 Munkres《Topology》2nd ed.（需自备）。节点里的‘基本群与同调初步’不在此课范围，属 D4，需要 MIT 18.905 Algebraic Topology I（https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/ ，已确认可打开）等后续课程。",
+  "covers": "A complete pass through point-set topology: logic and foundations, relations/cardinals/Axiom of Choice, topological spaces and closed sets, continuous functions and arbitrary products, metric topology, quotient topology, connectedness and compactness, countability and separation axioms, Urysohn's lemma and metrization, Tietze extension theorem, Tychonoff's theorem and Stone-Čech compactification, Baire spaces, dimension theory, and embeddings into Euclidean space. Includes lecture notes and exercises; textbook is Munkres's Topology (2nd ed., self-provided). The node's 'introduction to fundamental groups and homology' is outside this course's scope (belongs to D4) and requires follow-on courses such as MIT 18.905 Algebraic Topology I (https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/ , verified accessible).",
   "verified": true
  },
  "zh_alt": null,

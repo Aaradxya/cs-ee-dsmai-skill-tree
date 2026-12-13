@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "UC Berkeley CS 61B Data Structures (Spring 2021, Josh Hug) 课程网站",
+   "title": "UC Berkeley CS 61B Data Structures (Spring 2021, Josh Hug) course website",
    "url": "https://sp21.datastructur.es/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "整门课 1–38 讲（逐讲页面标题已核对，缺 lec12/39）：1–2 Intro、3–6 Lists1–4（引用、数组、IntList/DLList/AList、扩容、不变量与断言）、13/15 Asymptotics、14 Disjoint Sets、16 ADTs and BST、17 B-Trees、18 Red Black Trees、19 Multi-Dimensional Data、20 Hashing、21 Heaps and Priority Queues、22 Tries、23–24 Trees/Graph Traversals 与 Graph Implementation、25–26 Shortest Paths、MST、29–36 排序，另配 lab/proj 与学习指南。节点简介的数组、链表、哈希、树、堆、图的存储与遍历全覆盖；栈与队列没有单列讲次（作为遍历与递归的工具出现）。",
-   "access": "免费公开，无需注册：每讲页面有 study guide、slides 与录播入口，lab/hw/proj 说明公开。视频在课程站内嵌（英文讲解），字幕状态未逐讲核对。",
+   "covers": "Lectures 1–38 of the full course (page titles verified lecture by lecture; lec12 and lec39 missing): 1–2 Intro, 3–6 Lists1–4 (references, arrays, IntList/DLList/AList, resizing, invariants and assertions), 13/15 Asymptotics, 14 Disjoint Sets, 16 ADTs and BST, 17 B-Trees, 18 Red Black Trees, 19 Multi-Dimensional Data, 20 Hashing, 21 Heaps and Priority Queues, 22 Tries, 23–24 Trees/Graph Traversals and Graph Implementation, 25–26 Shortest Paths, MST, 29–36 sorting, plus labs/projects and study guides. Fully covers arrays, linked lists, hashing, trees, heaps, and graph storage and traversal from the node overview; stacks and queues do not have standalone lectures (they appear as tools for traversal and recursion).",
+   "access": "Free and public, no registration required: each lecture page has a study guide, slides, and recording entry, with lab/hw/proj specs public. Videos embedded on the course site (taught in English), subtitle status not checked per lecture.",
    "publisher": "UC Berkeley CS 61B（Josh Hug）",
    "evidence": {
     "url": "https://sp21.datastructur.es/materials/lectures/lec16/lec16",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Algorithms, 4th Edition 配套站（Sedgewick & Wayne, Princeton）：§1.3 Bags, Queues, and Stacks、§4.1 Undirected Graphs",
+   "title": "Algorithms, 4th Edition companion site (Sedgewick & Wayne, Princeton): §1.3 Bags, Queues, and Stacks, §4.1 Undirected Graphs",
    "url": "https://algs4.cs.princeton.edu/13stacks/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "§1.3 用可运行代码讲 bag/queue/stack 的 API、链表与可变数组两种实现及其代价；§4.1 讲无向图的邻接表/邻接矩阵表示与 DFS/BFS。补 61B 没有单列讲次的栈队列，以及图存储的实现对比。",
-   "access": "免费在线正文与代码，无需注册；同站 §4.1 为 https://algs4.cs.princeton.edu/41graph/ 。",
+   "covers": "§1.3 teaches bag/queue/stack APIs with runnable code, both linked-list and resizing-array implementations, and their costs; §4.1 teaches adjacency-list/adjacency-matrix representations of undirected graphs along with DFS/BFS. Fills in stacks/queues (which lack a standalone lecture in 61B) and the comparison of graph representations.",
+   "access": "Free online body text and code, no registration required; §4.1 on the same site is https://algs4.cs.princeton.edu/41graph/ .",
    "publisher": "Robert Sedgewick / Kevin Wayne，Princeton University",
    "evidence": {
     "url": "https://algs4.cs.princeton.edu/13stacks/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第 3 章 数据结构、第 4 章 数组与链表、第 5 章 栈与队列、第 6 章 哈希表、第 7 章 树（二叉树、二叉搜索树、AVL、堆之外的红黑树仅有简介）、第 8 章 堆、第 9 章 图（图的表示：邻接矩阵/邻接表，图的操作与遍历）。覆盖数组、链表、栈队列、哈希、树、堆与图的存储与遍历；不把“不变量”作为独立概念讲，只在二叉搜索树/堆的性质处隐含。",
-   "access": "免费在线阅读（也可下载 PDF、跑 14 种语言代码）。2026-11-01 用 plain fetch 打开各章返回 429（Vercel 机器人校验），改用 Tavily extract 读到章标题与正文，链接本身有效。",
+   "covers": "Ch. 3 Data Structures, Ch. 4 Arrays and Linked Lists, Ch. 5 Stacks and Queues, Ch. 6 Hash Tables, Ch. 7 Trees (binary trees, binary search trees, AVL, with only a brief overview of red-black trees beyond heaps), Ch. 8 Heaps, Ch. 9 Graphs (graph representations: adjacency matrix/adjacency list, graph operations and traversals). Covers arrays, linked lists, stacks/queues, hashing, trees, heaps, and graph storage and traversal; does not teach 'invariants' as an explicit standalone concept, keeping them implicit in BST/heap properties.",
+   "access": "Free online reading (PDF also downloadable, code runnable in 14 languages). On 2026-11-01 plain fetch returned 429 on chapters (Vercel bot check); chapter titles and text were read via Tavily extract, and the link itself is valid.",
    "publisher": "krahets（社区作者，清华大学邓俊辉、李沐作推荐语）",
    "evidence": {
     "url": "https://www.hello-algo.com/chapter_graph/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程概述写明从实际应用问题导出每种经典数据结构的定义、实现（存储）方法与操作实现，并用综合案例与练习强化；参考教材为陈越等《数据结构》（第 2 版，高教社）。页面没有渲染出分讲大纲，因此只按概述认定为“数据结构实现与存储”的中文系统课，不据此声明具体讲次覆盖。",
-   "access": "中国大学MOOC 免费注册后可随开放学期学习，认证证书另计；页面显示“认证学习”。分讲视频与字幕需登录，未核对。",
+   "covers": "Course overview states that it derives the definition, implementation (storage) methods, and operation implementations of each classic data structure from practical application problems, reinforced with comprehensive case studies and exercises; reference textbook is Yue Chen et al., Data Structures (2nd ed., Higher Education Press). The page does not render a lecture-by-lecture syllabus, so based on the overview alone it is designated as a systematic Chinese course on \"data structure implementation and storage\", without claiming coverage of specific lectures.",
+   "access": "Free to study during open terms on Chinese University MOOC after registration, verified certificate priced separately; page displays \"Certified Learning\". Per-lecture videos and subtitles require login and were unchecked.",
    "publisher": "浙江大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZJU-93001",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "数组",
+   "topic": "Arrays",
    "stage": "core",
    "zh": [
     {
@@ -89,10 +89,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言都讲连续存储、随机访问代价与扩容。"
+   "note": "Both languages cover contiguous storage, random-access cost, and resizing."
   },
   {
-   "topic": "链表",
+   "topic": "linked lists",
    "stage": "core",
    "zh": [
     {
@@ -104,14 +104,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "lec3–6 Lists1–4（IntList/DLList、sentinel、不变量与断言）",
+     "section": "lec3–6 Lists1–4 (IntList/DLList, sentinels, invariants, and assertions)",
      "extent": "covered"
     }
    ],
-   "note": "61B 用 DLList 讲哨兵结点与不变式，Hello 算法讲单/双链表与增删代价。"
+   "note": "61B uses DLList to teach sentinel nodes and invariants; Hello Algo covers singly/doubly linked lists and insertion/deletion costs."
   },
   {
-   "topic": "栈队列",
+   "topic": "stacks & queues",
    "stage": "core",
    "zh": [
     {
@@ -123,19 +123,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "lec23–24 以栈/队列实现 DFS 与 BFS；无单列讲次",
+     "section": "lec23–24 implement DFS and BFS using stacks/queues; no standalone lecture",
      "extent": "partial"
     },
     {
      "source": "en2",
-     "section": "§1.3 Bags, Queues, and Stacks（链表与可变数组两种实现）",
+     "section": "§1.3 Bags, Queues, and Stacks (linked-list and resizing-array implementations)",
      "extent": "covered"
     }
    ],
-   "note": "英文侧 61B 把栈队列当遍历工具，补 algs4 §1.3 才有 API/实现/代价的系统讲解。"
+   "note": "English 61B treats stacks and queues as traversal utilities; adding algs4 §1.3 provides systematic instruction on APIs, implementations, and costs."
   },
   {
-   "topic": "哈希",
+   "topic": "hash tables",
    "stage": "core",
    "zh": [
     {
@@ -147,14 +147,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "lec20 Hashing（哈希函数、冲突处理、负载因子与扩容）",
+     "section": "lec20 Hashing (hash functions, collision resolution, load factor, and resizing)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "树",
+   "topic": "trees",
    "stage": "core",
    "zh": [
     {
@@ -170,10 +170,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧多了 B 树/红黑树/空间索引，中文侧红黑树只在 Hello 算法里简要提及。"
+   "note": "English covers extra topics like B-trees, red-black trees, and spatial indexes; Chinese only briefly mentions red-black trees in Hello Algo."
   },
   {
-   "topic": "堆",
+   "topic": "heaps",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
    "note": ""
   },
   {
-   "topic": "图存储与不变量",
+   "topic": "graph representations & invariants",
    "stage": "core",
    "zh": [
     {
@@ -209,11 +209,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "lec24 Graphs Traversals and Implementation（邻接表/矩阵与实现）、lec3–6/16/21 的结构不变式与断言",
+     "section": "lec24 Graphs Traversals and Implementation (adjacency list/matrix and implementation), structural invariants and assertions in lec3–6/16/21",
      "extent": "covered"
     }
    ],
-   "note": "组合覆盖：图的存储表示由Hello算法讲解，实现应保持的结构条件由北大队列课件显式讲解。无需转读英文。；不变量部分改由主资源 Hello 算法自己的章节承担：二叉搜索树一节逐个讲插入、删除（0/1/2 个子节点三种情况）如何保持有序性质，堆一节讲成立条件被破坏后从底至顶、从顶至底堆化修复，都是“结构应满足的条件 + 操作如何维持它”的教学，与英文 CS 61B 的结构不变式对应。图的存储仍是第 9 章。"
+   "note": "Combined coverage: graph storage representations are explained by Hello Algo, and structural invariants to preserve in implementations are explicitly explained by PKU's queue slides—no need to switch to English; the invariants part is reassigned to the main resource Hello Algo's own chapters: the binary-search-tree section explains step by step how insertion and deletion (all three cases: 0/1/2 children) preserve the ordering property, and the heap section explains bottom-up and top-down heapify restoration when the invariant is violated—both teaching \"conditions a structure must satisfy + how operations maintain them\", matching English CS 61B's structural invariants. Graph storage remains in Ch. 9."
   }
  ],
  "routes": {
@@ -232,11 +232,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 lec3–6（Lists/不变量）→13–16（渐近、ADT/BST）→17–22（B 树、红黑树、哈希、堆、trie）→23–24（树/图遍历与图实现）顺序学，做完 lab 与 proj1/proj2"
+     "read": "Study in order: lec3–6 (Lists/invariants) → 13–16 (asymptotics, ADT/BST) → 17–22 (B-trees, red-black trees, hashing, heaps, tries) → 23–24 (tree/graph traversals and graph representations); complete labs and proj1/proj2."
     },
     {
      "source": "en2",
-     "read": "lec23 之前补 §1.3 栈队列与 §4.1 图表示，对照两种实现的代价"
+     "read": "Before lec23, review §1.3 stacks and queues and §4.1 graph representations, comparing the trade-offs of the two implementations."
     }
    ],
    "gaps": []
@@ -280,7 +280,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数据结构",
- "description": "数组、链表、栈队列、哈希、树、堆、图存储与不变量。",
+ "description": "Arrays; linked lists; stacks & queues; hash tables; trees; heaps; graph representations & invariants",
  "applied_additions": [
   "review/main-additions/F.1.1.json"
  ]

@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "A Course in Graduate Algorithms（Bo Waggoner, CU Boulder CSCI 5454）讲义与视频",
+   "title": "A Course in Graduate Algorithms (Bo Waggoner, CU Boulder CSCI 5454) lecture notes and videos",
    "url": "https://bowaggoner.com/courses/gradalg/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "16 讲，逐讲列出 Videos/Notes。Module 2 直接对应本节点：Lecture 6 Intro to Approximation Algorithms（近似比、顶点覆盖/集合覆盖/背包）、Lecture 7 Intro to Online Algorithms（竞争比、ski rental、确定性下界）、Lecture 8 Intro to Randomized Algorithms（期望/高概率保证、随机化舍入）、Lecture 9 Hash Tables、Lecture 10 Streaming Algorithms；Lecture 1 讲 Word-RAM 与 Big-O，2–5 讲 DFS/拓扑、最短路、DP、最大流最小割作前置。",
-   "access": "免费：每讲的 notes 与视频链接公开（视频托管在课程页），无需注册；讲义比视频多出部分证明。英文字幕状态未核对。",
+   "covers": "16 lectures, listing Videos/Notes lecture by lecture. Module 2 directly corresponds to this node: Lecture 6 Intro to Approximation Algorithms (approximation ratio, vertex cover/set cover/knapsack), Lecture 7 Intro to Online Algorithms (competitive ratio, ski rental, deterministic lower bounds), Lecture 8 Intro to Randomized Algorithms (expectation/high-probability guarantees, randomized rounding), Lecture 9 Hash Tables, Lecture 10 Streaming Algorithms; Lecture 1 covers Word-RAM and Big-O, and Lectures 2–5 cover DFS/topological sort, shortest paths, DP, and max-flow min-cut as prerequisites.",
+   "access": "Free: per-lecture notes and video links are public (videos hosted on the course page), no registration required; lecture notes include additional proofs not in the videos. English subtitle status unchecked.",
    "publisher": "Bo Waggoner（University of Colorado Boulder）",
    "evidence": {
     "url": "https://bowaggoner.com/courses/gradalg/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "授课目标原文列出的方法：枚举、递推、贪心、分治、动态规划、回溯、分支限界、网络流、图算法、随机算法、近似算法；先修为高级语言程序设计与数据结构。页面未渲染分讲大纲，“随机算法”“近似算法”只到目标点名，没有可核的讲次与深度。",
-   "access": "中国大学MOOC 注册后按开放学期免费学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Methods listed verbatim in the teaching objectives: brute-force enumeration, recurrence, greedy, divide-and-conquer, dynamic programming, backtracking, branch-and-bound, network flow, graph algorithms, randomized algorithms, and approximation algorithms; prerequisites are high-level programming and data structures. The page does not render a lecture-by-lecture outline; \"randomized algorithms\" and \"approximation algorithms\" are only named in the objectives without verifiable lectures or depth.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "山东财经大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/SDCJDX-1206671828",
@@ -47,8 +47,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程概述原文按模块写清三条线：近似算法模块“给出可证明质量的近似解与近似比分析”，随机算法模块“提升期望效率并加强概率论证”，在线算法模块“引入竞争分析应对实时决策”；另含线性规划、高级图算法、NP 问题与启发式算法。以主讲教师教材《高级算法》为依托，“MOOC 与教材章节相互对应”。页面“课程大纲”栏只列了预备知识（算法设计与分析），未渲染分讲标题。",
-   "access": "中国大学MOOC 免费注册学习，认证证书需付费申请；中文授课（课程为依据课堂实录剪辑）；视频与字幕需登录，分讲标题未核对。",
+   "covers": "Course overview verbatim clarifies three tracks by module: the approximation algorithms module \"gives provable-quality approximate solutions and approximation ratio analysis\", the randomized algorithms module \"improves expected efficiency and strengthens probabilistic arguments\", and the online algorithms module \"introduces competitive analysis for real-time decision-making\"; also includes linear programming, advanced graph algorithms, NP problems, and heuristic algorithms. Based on the lead instructor's textbook Advanced Algorithms, \"the MOOC and textbook chapters correspond to each other\". The page's \"Syllabus\" tab only lists prerequisites (algorithm design and analysis) without rendering lecture titles.",
+   "access": "Free to study on Chinese University MOOC upon registration, verified certificate requires paid application; taught in Chinese (course edited from classroom recordings); videos and subtitles require login, episode titles unchecked.",
    "publisher": "武汉大学 / 中国大学MOOC（高等教育出版社·网易），主讲林海（武汉大学国家网络安全学院副教授）",
    "reupload": false,
    "official_search": "",
@@ -67,8 +67,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "随机化算法的两类保证及其定义：蒙特卡洛（“只以高概率给出正确答案”，用于近似解/估算）与拉斯维加斯（“总是正确、期望时间高效”）；雇佣问题的指示器随机变量期望分析；随机化快速排序的期望 O(n log n) 分析（按 type j 子问题计数推出 E[T]=O(N)）。",
-   "access": "免费网页正文，无需注册；简体中文；作者自述讲义整理自“吴一航学长的 ADS 讲义”。",
+   "covers": "Two types of guarantees for randomized algorithms and their definitions: Monte Carlo (\"returns the right answer with high probability\", used for approximation/estimation) vs. Las Vegas (\"always correct, expected time efficient\"); expected-value analysis of the hiring problem via indicator random variables; expected O(n log n) analysis of randomized quicksort (counting type-j subproblems to derive E[T]=O(N)).",
+   "access": "Free web body text, no registration required; Simplified Chinese; author states notes were compiled from \"senior student Wu Yihang's ADS lecture notes\".",
    "publisher": "xestray（个人整理的《高级数据结构与算法分析》课程讲义站点）",
    "reupload": false,
    "official_search": "",
@@ -87,8 +87,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "近似比 ρ(n)（A(I) ≤ ρ(n)·OPT(I)）与渐近近似比（A(I) ≤ α·OPT(I)+k）的定义与区别；一维装箱 Next Fit/Any Fit 的近似比；装箱问题 3/2 近似比下界的反证证明（若存在 <3/2 的多项式近似算法则可判定“能否装入两箱”这一 NPC 问题）；0-1 背包的 2-近似与 FPTAS；K-Center 的 2-近似与“最优近似比”论证。",
-   "access": "免费网页正文含 LaTeX 公式与证明，无需注册；简体中文。",
+   "covers": "Definition and distinction between approximation ratio ρ(n) (A(I) ≤ ρ(n)·OPT(I)) and asymptotic approximation ratio (A(I) ≤ α·OPT(I)+k); approximation ratios of Next Fit/Any Fit for 1D bin packing; proof by contradiction for the 3/2 approximation lower bound of bin packing (if a polynomial <3/2-approximation algorithm existed, it could decide the NPC problem of \"whether items fit into two bins\"); 2-approximation and FPTAS for 0-1 knapsack; 2-approximation and \"best possible approximation ratio\" argument for K-Center.",
+   "access": "Free web body text with LaTeX formulas and proofs, no registration required; Simplified Chinese.",
    "publisher": "xestray（个人整理的《高级数据结构与算法分析》课程讲义站点）",
    "reupload": false,
    "official_search": "",
@@ -107,8 +107,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "在线与离线算法的定义差异、对手模型（自适应/ oblivious）、确定性竞争比与随机化竞争比的形式定义、竞争比与近似比的区别；滑雪租赁的确定性最优策略与确定性下界、随机化策略；分页问题 LRU 的 k-竞争性证明、确定性下界（对手每次请求缺页页）、随机化标记算法与随机化下界；k-server 与 Work Function 算法；在线二分搜索/单向交易；Yao 原理（minimax 定理、随机化下界证明方法）；在线负载均衡与 Adwords 的贪心/BALANCE。",
-   "access": "免费网页正文，含公式推导、定理与证明、Python 模拟代码，无需注册；简体中文。",
+   "covers": "Definitional differences between online and offline algorithms, adversary models (adaptive / oblivious), formal definitions of deterministic and randomized competitive ratios, and distinction between competitive ratio and approximation ratio; deterministic optimal strategy and deterministic lower bound for ski rental, randomized strategy; k-competitiveness proof for LRU paging, deterministic lower bound (adversary always requests the missing page), randomized marking algorithm and randomized lower bound; k-server and Work Function algorithms; online binary search / one-way trading; Yao's principle (minimax theorem, method for proving randomized lower bounds); greedy/BALANCE for online load balancing and Adwords.",
+   "access": "Free web body text with formula derivations, theorems and proofs, and Python simulation code, no registration required; Simplified Chinese.",
    "publisher": "《土法炼钢 · 系统与基础设施》算法系列（个人技术长文站点，2025-07-15 发布）",
    "reupload": false,
    "official_search": "",
@@ -127,8 +127,8 @@
    "tier": "book",
    "free": false,
    "role": "reference",
-   "covers": "官方内容简介明确本书含“困难问题的常用算法，如近似算法、随机算法、在线算法、启发式算法”，并含困难问题（NPC）的概念与证明、线性规划/整数规划模型、高级图算法（中心性、社群发现）；每章给应用实例。出版社页面注明配套资源含电子课件、教学大纲、微课视频与 B 站（账号 foretmer）录课。页面未展示章节目录。",
-   "access": "需购买，定价 59.0 元（2024-11-29 出版，1-2 印次）；无免费电子版；未购买。",
+   "covers": "The official book description explicitly states that it covers \"common algorithms for hard problems, such as approximation algorithms, randomized algorithms, online algorithms, and heuristic algorithms\", as well as concepts and proofs of hard problems (NPC), linear/integer programming models, and advanced graph algorithms (centrality, community detection), with application examples in every chapter. The publisher page notes accompanying resources including electronic slides, syllabus, micro-lecture videos, and recorded lectures on Bilibili (account foretmer). The page does not display a chapter table of contents.",
+   "access": "Requires purchase, list price 59.0 CNY (published 2024-11-29, printings 1-2); no free electronic edition; not purchased.",
    "publisher": "机械工业出版社（机工教育服务网），作者林海（武汉大学国家网络安全学院）",
    "reupload": false,
    "official_search": "",
@@ -142,7 +142,7 @@
  ],
  "topics": [
   {
-   "topic": "随机化保证",
+   "topic": "Randomized guarantees",
    "stage": "core",
    "zh": [
     {
@@ -159,14 +159,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 8 Intro to Randomized Algorithms（期望/高概率界、随机化舍入）",
+     "section": "Lecture 8 Intro to Randomized Algorithms (expectation / high-probability bounds, randomized rounding)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有课程目标层面的点名，没有可核的讲次与正文；英文有讲义＋视频。；“随机化保证”要的是随机算法给出什么样的保证（总正确但期望时间、或以高概率正确）。r7-zh2 正是按这两类保证组织：先给 Monte Carlo（high probability 正确）与 Las Vegas（always correct, efficiently in expectation）的定义，再用雇佣问题算期望成本、用子问题分类计数证明随机化快排只是期望 O(n log n)（即拉斯维加斯型保证）。r7-zh1 的随机算法模块（“提升期望效率并加强概率论证”）提供成体系课程与练习。"
+   "note": "Chinese only had course-objective-level mentions without verifiable lectures or body text; English has lecture notes + videos; \"randomized guarantees\" requires what guarantees randomized algorithms provide (always correct with expected time, or correct with high probability). r7-zh2 organizes directly around these two guarantees: defining Monte Carlo (correct with high probability) and Las Vegas (always correct, efficient in expectation), computing expected cost via the hiring problem, and proving via subproblem counting that randomized quicksort has expected O(n log n) time (a Las Vegas guarantee). r7-zh1's randomized-algorithms module (\"improving expected efficiency and strengthening probabilistic arguments\") provides a systematic course and exercises."
   },
   {
-   "topic": "近似比",
+   "topic": "approximation ratios",
    "stage": "core",
    "zh": [
     {
@@ -187,10 +187,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧未核到近似比定义与分析的正文/讲次。；r7-zh3 先给 ρ(n) 与渐近近似比 α·OPT+k 的定义（并区分二者），再用四类问题做“设计—分析—下界”的完整训练：装箱的 Any Fit 与“小于 3/2 则 P=NP”的下界证明、背包的 2-近似与 FPTAS、K-Center 的 2-近似与最优近似比。这已包含近似比的定义、证明与不可改进性判断，超出“入门比较”要求。r7-zh1 的近似算法模块（“可证明质量的近似解与近似比分析”）提供配套课程。"
+   "note": "Chinese had no verified body text/lectures on the definition and analysis of approximation ratios; r7-zh3 first defines ρ(n) and asymptotic approximation ratio α·OPT+k (and distinguishes them), then trains the full \"design—analysis—lower bound\" cycle on four problem classes: bin packing Any Fit and the \"less than 3/2 implies P=NP\" lower-bound proof, knapsack 2-approximation and FPTAS, and K-Center 2-approximation and optimal approximation ratio. This already includes definitions, proofs, and inapproximability arguments beyond the \"introductory comparison\" requirement. The approximation-algorithms module in r7-zh1 (\"provably good approximate solutions and approximation-ratio analysis\") provides a companion course."
   },
   {
-   "topic": "竞争分析与下界",
+   "topic": "competitive analysis & lower bounds",
    "stage": "core",
    "zh": [
     {
@@ -202,11 +202,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 7 Intro to Online Algorithms（竞争比、ski rental、确定性下界）",
+     "section": "Lecture 7 Intro to Online Algorithms (competitive ratio, ski rental, deterministic lower bounds)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧无对应内容：课程目标未列在线算法，B 站定向搜索也没有可核的中文在线算法课程。；旧结论说中文没有系统讲竞争比/在线算法的材料。r7-zh4 完整给出：竞争比 A(σ) ≤ c·OPT(σ)+α 与 c_A=sup A/OPT 的定义、对手模型、与近似比的区别；滑雪租赁的确定性下界；分页问题 LRU 的 k-竞争性证明、确定性下界（对手总请求缺页页 + OPT 的 lazy 分析）与随机化标记算法的下界（Yao 原理）。定义、上界证明、下界证明三件都在，构成本知识点所需的“竞争分析＋下界”。r7-zh1 的在线算法模块与 r7-zh5 的在线算法章提供成体系课程与教材对照。"
+   "note": "No corresponding content on the Chinese side: course objectives did not list online algorithms, and targeted Bilibili searches yielded no verifiable Chinese online-algorithms course; an earlier conclusion stated Chinese lacked systematic materials on competitive ratio/online algorithms. r7-zh4 completely provides: definitions of competitive ratio A(σ) ≤ c·OPT(σ)+α and c_A = sup A/OPT, adversary models, and distinction from approximation ratios; deterministic lower bound for ski rental; k-competitiveness proof for LRU paging, deterministic lower bound (adversary always requests the evicted page + lazy analysis of OPT), and lower bound for randomized marking algorithms (Yao's principle). Definition, upper-bound proof, and lower-bound proof are all present, forming the \"competitive analysis + lower bounds\" required by this item. The online-algorithms module in r7-zh1 and the online-algorithms chapter in r7-zh5 provide systematic course and textbook references."
   }
  ],
  "routes": {
@@ -237,11 +237,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "若基础生疏，先过 Lecture 1–5（Word-RAM/Big-O、DFS、最短路、DP、最大流）"
+     "read": "If fundamentals are rusty, review Lectures 1–5 first (Word-RAM/Big-O, DFS, shortest paths, DP, max flow)."
     },
     {
      "source": "en1",
-     "read": "按 Lecture 6 近似 → 7 在线 → 8 随机化顺序读 notes 并跟视频，完成讲义里的证明与练习"
+     "read": "Read notes and follow videos in order: Lecture 6 approximation → 7 online → 8 randomization; complete the proofs and exercises in the notes."
     }
    ],
    "gaps": []
@@ -320,7 +320,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "随机、近似与在线算法",
- "description": "随机化保证、近似比、竞争分析与下界。",
+ "description": "Randomized guarantees; approximation ratios; competitive analysis & lower bounds",
  "applied_additions": [
   "review/pi-additions/F.1.4.json@340bd35000"
  ]

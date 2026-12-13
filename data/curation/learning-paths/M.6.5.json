@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "信息的定义与度量、信源熵、互信息、信道容量、信息率失真函数；信源编码（Huffman、字典编码、算术编码）；信道编码（线性分组码、循环码、卷积码的编译码）；按香农三大定理组织。",
-   "access": "中文课程介绍与大纲可读；完整视频与作业按注册和开放学期提供，证书条件以平台为准；字幕未核对。",
+   "covers": "Definition and measurement of information, source entropy, mutual information, channel capacity, rate-distortion function; source coding (Huffman, dictionary, arithmetic coding); encoding and decoding for channel coding (linear block codes, cyclic codes, convolutional codes); structured around Shannon's three theorems.",
+   "access": "Chinese course intro and syllabus readable; full videos and assignments offered by registration and open term, certificate terms follow the platform; subtitles unchecked.",
    "publisher": "中国地质大学（武汉）／中国大学 MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/CUG-1205977806",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Information Theory, Inference, and Learning Algorithms — David J. C. MacKay（作者主页，全书免费下载 + 16 讲视频）",
+   "title": "Information Theory, Inference, and Learning Algorithms — David J. C. MacKay (author's homepage, full book free to download + 16 lecture videos)",
    "url": "https://www.inference.org.uk/itila/book.html",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "熵、互信息、KL 散度、信源编码、信道容量与香农定理；并延伸到 LDPC 等现代纠错码与机器学习。全书 640 页 PDF 免费，另有作者 16 讲视频。",
-   "access": "作者主页提供全书 PDF/PS/DJVU/EPUB 免费下载与逐章入口；英文；视频免费。",
+   "covers": "Entropy, mutual information, KL divergence, source coding, channel capacity, and Shannon's theorems; extends to modern error-correcting codes such as LDPC and machine learning. Full 640-page PDF is free, plus 16 lecture videos by the author.",
+   "access": "Author's homepage offers free full-book downloads in PDF/PS/DJVU/EPUB and per-chapter entry points; in English; videos free.",
    "publisher": "David J. C. MacKay（Cambridge University Press 2003）",
    "evidence": {
     "url": "https://www.inference.org.uk/itila/book.html",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "信息熵、无损数据压缩、二元假设检验、信道编码、有损数据压缩（lossy data compression／rate-distortion）；补 MacKay 书率失真不是主线的缺口。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments、Exams。无影片；影片字幕不适用。",
+   "covers": "Information entropy, lossless data compression, binary hypothesis testing, channel coding, and lossy data compression (rate-distortion); fills the gap where rate-distortion is not the main thread in MacKay's book.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments, Exams. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Yury Polyanskiy）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "信息量、熵、交叉熵与 KL 散度（相对熵）的定义、直观与相互关系；补 CUG 课程大纲没有逐字列出 KL 的缺口。",
-   "access": "B 站免费观看，约 30 分钟，中文授课；上传者「王木头学科学」为个人科普频道，不是大学课程；字幕未核对。",
+   "covers": "Definitions, intuition, and relationships among information content, entropy, cross-entropy, and KL divergence (relative entropy); fills the gap where the CUG syllabus does not explicitly list KL.",
+   "access": "Free to watch on Bilibili, approx. 30 minutes, taught in Chinese; uploader \"Wang Mutou Learns Science\" is a personal popular-science channel, not a university course; subtitles unchecked.",
    "publisher": "王木头学科学（B 站个人科普频道）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV15V411W7VB/",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "熵",
+   "topic": "Entropy",
    "stage": "core",
    "zh": [
     {
@@ -85,14 +85,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Entropy（书中信息论主线）",
+     "section": "Entropy (main information-theory thread of the book)",
      "extent": "covered"
     }
    ],
-   "note": "中文课程概述明列信源熵与信息度量；英文 MacKay 以 entropy 为全书起点。"
+   "note": "The Chinese course overview explicitly lists source entropy and information measures; English MacKay starts the entire book with entropy."
   },
   {
-   "topic": "互信息",
+   "topic": "mutual information",
    "stage": "core",
    "zh": [
     {
@@ -108,10 +108,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程概述列互信息，英文 MacKay 的互信息与 KL 散度章节对应。"
+   "note": "The Chinese course overview lists mutual information; English MacKay's chapters on mutual information and KL divergence correspond."
   },
   {
-   "topic": "KL散度",
+   "topic": "KL divergence",
    "stage": "core",
    "zh": [
     {
@@ -132,10 +132,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 CUG 课程概述只列「信息的度量、互信息」，没有逐字写 KL 散度；另补一支 30 分钟中文科普单讲明确讲 KL 散度，故中文由 zh2 补上定义层次。完整信息论教材仍以课程为主。"
+   "note": "The Chinese CUG course overview only lists \"measures of information, mutual information\" without explicitly writing KL divergence; a separate 30-minute Chinese popular-science lecture that explicitly teaches KL divergence is added, so zh2 fills in the definition level on the Chinese side. The course remains primary as the complete information-theory textbook."
   },
   {
-   "topic": "信源/信道编码",
+   "topic": "source/channel coding",
    "stage": "core",
    "zh": [
     {
@@ -147,14 +147,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Source coding；channel coding；LDPC 等纠错码",
+     "section": "Source coding; channel coding; LDPC and other error-correcting codes",
      "extent": "covered"
     }
    ],
-   "note": "中文课程概述明确列信源／信道编码与具体算法；英文 MacKay 从香农定理讲到 LDPC。"
+   "note": "The Chinese course overview explicitly lists source/channel coding and concrete algorithms; English MacKay progresses from Shannon's theorems to LDPC."
   },
   {
-   "topic": "容量与率失真",
+   "topic": "channel capacity & rate-distortion",
    "stage": "core",
    "zh": [
     {
@@ -166,7 +166,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Channel capacity（率失真非主线）",
+     "section": "Channel capacity (rate-distortion is not the main thread)",
      "extent": "partial"
     },
     {
@@ -175,7 +175,7 @@
      "extent": "covered"
     }
    ],
-   "note": "容量与率失真合并映射：中文课程两者都列；英文 MacKay 容量完整但率失真不是主线，故补 MIT 6.441 的 lossy data compression。"
+   "note": "Channel capacity and rate-distortion are mapped together: the Chinese course lists both; English MacKay covers capacity completely, while rate-distortion is not its main thread, so MIT 6.441's lossy data compression supplements it."
   }
  ],
  "routes": {
@@ -250,6 +250,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "信息论与编码理论",
- "description": "熵、互信息、KL散度、信源/信道编码、容量与率失真。",
+ "description": "Entropy; mutual information; KL divergence; source/channel coding; channel capacity & rate-distortion",
  "applied_additions": []
 }

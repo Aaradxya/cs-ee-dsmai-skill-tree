@@ -44,15 +44,15 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第17讲 数据库物理存储；第18讲 数据库索引技术；第19–20讲 查询实现算法（一趟/两趟扫描）；第21讲 查询优化技术；第22讲 并发控制；第23讲 故障恢复。覆盖索引、执行计划与代价估算、并发控制、日志与恢复。",
-   "access": "第三方转载，授权未核。B站免费播放，分P 17–23 共约 12 小时；上传者「农夫CC」是搬运账号，非哈工大官方号；无字幕轨信息，字幕未核对。",
+   "covers": "Lec 17 Physical Database Storage; Lec 18 Database Indexing Techniques; Lecs 19–20 Query Execution Algorithms (one-pass/two-pass scans); Lec 21 Query Optimization Techniques; Lec 22 Concurrency Control; Lec 23 Crash Recovery. Covers indexing, execution plans and cost estimation, concurrency control, and logging and recovery.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, parts 17–23 totaling approx. 12 hours; uploader \"Nongfu CC\" is a re-upload account, not an official HIT account; no subtitle track info, subtitles not verified.",
    "publisher": "哈尔滨工业大学 战德臣 主讲（B站 UP 主「农夫CC」搬运）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1HY4y1b72A/",
     "location": "分 P 列表第 17–23 讲",
     "finding": "分P标题依次为数据库物理存储、数据库索引技术、一趟扫描算法、两趟扫描算法、查询优化技术、并发控制、故障恢复。"
    },
-   "official_search": "（本轮补查）哈工大《数据库系统》系列第三门《数据库系统（下）：管理与技术》的官方版在中国大学MOOC：https://www.icourse163.org/learn/HIT-1001578001 （已打开，正文写明「本课程《数据库系统（下）-管理与技术》将包括第四部分内容」，参考资料指定《数据库系统实现》为主教材，属管理系统实现技术）。但该页「课程大纲」只显示预备知识与参考资料，未列第17–23讲讲次；另查国家高等教育智慧教育平台同一系列只检索到「上」与「中」两门的课程页（见 D.1.1 的 r7-zh1/r7-zh2），未检索到「下」的平台页。因此官方版确认存在、但讲次仍只能用本转载核对，保留 reupload=true。",
+   "official_search": "(Supplemented in this round) The official version of the third course in HIT's Database Systems series, Database Systems (Part III): Management and Technology, is on iCourse163: https://www.icourse163.org/learn/HIT-1001578001 (opened; body text states \"This course Database Systems (Part III) - Management and Technology will cover Part IV content\" and designates Database System Implementation as the main reference textbook, covering DBMS implementation techniques). However, the \"Course Syllabus\" on that page only shows prerequisites and references without listing Lectures 17–23; searching the National Higher Education Smart Education Platform for the same series only returned course pages for Part I and Part II (see r7-zh1/r7-zh2 in D.1.1), not Part III. Thus the official version is confirmed to exist, while lectures must still be verified via this re-upload, retaining reupload=true.",
    "updated_by": [
     "review/pi-additions/D.1.2.json"
    ],
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "第5章 数据库存储、第6章 事务管理、第7章 原子性和持久性实现及故障恢复、第8章 并发控制、第9章 数据库索引、第10章 查询处理、第11章 查询优化、第12章 查询执行。比 zh1 多出「查询执行/执行计划」的系统讲次，正好补执行计划与代价模型的细节。",
-   "access": "第三方转载，授权未核。B站免费播放；上传者「Miss_2026」为个人搬运账号，简介写明这是「101计划」教材《数据库管理系统》的配套教学视频、由清华大学李国良教授主讲；未核对字幕。",
+   "covers": "Ch. 5 Database Storage, Ch. 6 Transaction Management, Ch. 7 Implementation of Atomicity/Durability and Crash Recovery, Ch. 8 Concurrency Control, Ch. 9 Database Indexing, Ch. 10 Query Processing, Ch. 11 Query Optimization, Ch. 12 Query Execution. Compared to zh1, adds systematic lectures on 'query execution/execution plans', cleanly filling in details on execution plans and cost models.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; uploader \"Miss_2026\" is a personal re-upload account, description states these are companion instructional videos for the \"101 Plan\" textbook Database Management Systems taught by Prof. Guoliang Li of Tsinghua University; subtitles not verified.",
    "publisher": "清华大学 李国良（B站 UP 主「Miss_2026」搬运）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV16Ra4zGEqA/",
@@ -75,7 +75,7 @@
     "finding": "分P包括第5章数据库存储、第6章事务管理、第7章故障恢复、第8章并发控制、第9章数据库索引、第10章查询处理、第11章查询优化、第12章查询执行。"
    },
    "reupload": true,
-   "official_search": "（本轮补查）已找到官方版并改成 alternative：①作者/课题组课程主页 https://dbgroup.cs.tsinghua.edu.cn/ligl/courses_cn.html 列出第01–16讲课件与视频链接（新增 r7-zh1）；②作者页的视频链接全部指向 B 站 BV15u4y1Q71R，该视频 UP 主为 THUDBGroup、标注「自制」，简介首行即课程主页地址（新增 r7-zh2）。本 key（BV16Ra4zGEqA）是他人上传的 23 条同名合集，保留作转载并只用于核对章节标题。",
+   "official_search": "(Supplemented in this round) Found the official version and changed this to alternative: (1) the author/research group's course homepage https://dbgroup.cs.tsinghua.edu.cn/ligl/courses_cn.html lists slides and video links for Lectures 01–16 (added as r7-zh1); (2) all video links on the author's page point to Bilibili BV15u4y1Q71R, uploaded by THUDBGroup, marked \"original,\" with the course homepage URL on the first line of the description (added as r7-zh2). This key (BV16Ra4zGEqA) is a 23-item compilation of the same name uploaded by someone else, retained as a re-upload solely for verifying chapter titles.",
    "updated_by": [
     "review/pi-additions/D.1.2.json"
    ]
@@ -88,8 +88,8 @@
    "tier": "book",
    "free": false,
    "role": "reference",
-   "covers": "第三篇系统篇：关系数据库存储管理、关系查询处理和查询优化、数据库恢复技术、并发控制、数据库管理系统概述。适合做纸面推导与习题。",
-   "access": "付费纸书 59.00 元（ISBN 9787040591255，2023-03）；无免费全文。",
+   "covers": "Part 3 Systems: relational database storage management, relational query processing and query optimization, database recovery techniques, concurrency control, and overview of database management systems. Suitable for paper-and-pencil derivations and exercises.",
+   "access": "Paid print book RMB 59.00 (ISBN 9787040591255, 2023-03); no free full text.",
    "publisher": "高等教育出版社",
    "evidence": {
     "url": "https://mall.hep.com.cn/index.php/product-40316.html",
@@ -105,8 +105,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "B+树与静态、动态散列。",
-   "access": "免费中文HTML教学正文，含算法和实例，无须登录；主页署名华中科技大学谢美意、左琼，OceanBase-Partner维护。",
+   "covers": "B+ trees and static/dynamic hashing.",
+   "access": "Free Chinese HTML instructional text with algorithms and examples, no login required; homepage credits Xie Meiyi and Zuo Qiong (HUST), maintained by OceanBase-Partner.",
    "publisher": "谢美意、左琼／OceanBase-Partner",
    "evidence": {
     "url": "https://oceanbase-partner.github.io/lectures-on-dbms-implementation/lecture-3",
@@ -123,8 +123,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "查询处理与算子执行。",
-   "access": "免费中文HTML教学正文，含算法和实例，无须登录；主页署名华中科技大学谢美意、左琼，OceanBase-Partner维护。",
+   "covers": "Query processing and operator execution.",
+   "access": "Free Chinese HTML instructional text with algorithms and examples, no login required; homepage credits Xie Meiyi and Zuo Qiong (HUST), maintained by OceanBase-Partner.",
    "publisher": "谢美意、左琼／OceanBase-Partner",
    "evidence": {
     "url": "https://oceanbase-partner.github.io/lectures-on-dbms-implementation/lecture-4",
@@ -141,8 +141,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "计划树、逻辑与物理优化、基于代价的选择。",
-   "access": "免费中文HTML教学正文，含算法和实例，无须登录；主页署名华中科技大学谢美意、左琼，OceanBase-Partner维护。",
+   "covers": "Query plan trees, logical and physical optimization, cost-based plan selection.",
+   "access": "Free Chinese HTML instructional text with algorithms and examples, no login required; homepage credits Xie Meiyi and Zuo Qiong (HUST), maintained by OceanBase-Partner.",
    "publisher": "谢美意、左琼／OceanBase-Partner",
    "evidence": {
     "url": "https://oceanbase-partner.github.io/lectures-on-dbms-implementation/lecture-5",
@@ -159,8 +159,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "并发控制、锁协议、日志与故障恢复。",
-   "access": "免费中文HTML教学正文，含算法和实例，无须登录；主页署名华中科技大学谢美意、左琼，OceanBase-Partner维护。",
+   "covers": "Concurrency control, locking protocols, logging, and crash recovery.",
+   "access": "Free Chinese HTML instructional text with algorithms and examples, no login required; homepage credits Xie Meiyi and Zuo Qiong (HUST), maintained by OceanBase-Partner.",
    "publisher": "谢美意、左琼／OceanBase-Partner",
    "evidence": {
     "url": "https://oceanbase-partner.github.io/lectures-on-dbms-implementation/lecture-6",
@@ -177,8 +177,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "07–10索引；11–16执行与优化；17–20并发；21–22日志恢复。",
-   "access": "已结束课程公开讲义；已实际打开16-optimization2.pdf和22-recovery.pdf。以正文为主，视频字幕未核对。",
+   "covers": "07–10 Indexing; 11–16 Execution and Optimization; 17–20 Concurrency; 21–22 Logging and Recovery.",
+   "access": "Public lecture notes from a concluded course; actually opened 16-optimization2.pdf and 22-recovery.pdf. Primarily text-based; video subtitles not verified.",
    "publisher": "Carnegie Mellon University／Andy Pavlo",
    "evidence": {
     "url": "https://15445.courses.cs.cmu.edu/fall2025/schedule.html",
@@ -195,8 +195,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第05讲 数据库存储、第06讲 事务管理、第07讲 数据库原子性和持久性实现及故障恢复、第08讲 并发控制、第09讲 数据库索引、第10讲 查询处理、第11讲 查询优化、第12讲 查询执行（另有 01 概述、02 关系模型、03 设计、04 SQL、13 安全、14 高级数据库、15 GaussDB、16 SQLite）；课程实验 1 存储、2 故障恢复、3 并发控制、4 查询执行、5 查询优化，实验文档 thu-db.github.io/huadb-doc、代码 github.com/thu-db/huadb。",
-   "access": "清华大学数据库组/李国良个人主页，免费公开课件 PDF 与视频链接，无需注册；中文授课；每讲视频指向 B 站官方账号 THUDBGroup 的合集（见 r7-zh2）；字幕情况未核对。",
+   "covers": "Lec 05 Database Storage, Lec 06 Transaction Management, Lec 07 Implementation of Atomicity/Durability and Crash Recovery, Lec 08 Concurrency Control, Lec 09 Database Indexing, Lec 10 Query Processing, Lec 11 Query Optimization, Lec 12 Query Execution (plus 01 Overview, 02 Relational Model, 03 Design, 04 SQL, 13 Security, 14 Advanced Databases, 15 GaussDB, 16 SQLite); course labs 1 Storage, 2 Crash Recovery, 3 Concurrency Control, 4 Query Execution, 5 Query Optimization, with lab docs at thu-db.github.io/huadb-doc and code at github.com/thu-db/huadb.",
+   "access": "Tsinghua University Database Group / Guoliang Li's personal homepage, publicly providing slide PDFs and video links free without registration; taught in Chinese; each lecture video points to the collection on official Bilibili account THUDBGroup (see r7-zh2); subtitle status not verified.",
    "publisher": "清华大学数据库组（dbgroup.cs.tsinghua.edu.cn，李国良 liguoliang@tsinghua.edu.cn）",
    "reupload": false,
    "evidence": {
@@ -214,8 +214,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第1讲 数据库概述、2 关系模型、3 数据库设计、4 SQL、5 数据库存储引擎、6 事务处理、7 故障恢复、8 并发控制、9 索引、10 查询处理、11 数据库优化器、12 数据库执行器、13 数据库安全、14 高级数据库（1 分布式/2 OLAP/3 HTAP/4 内存/5 云原生/6 新硬件/7 NoSQL/8 AI与数据库）、15 GaussDB 简介、16 SQLite 简介。",
-   "access": "B 站免费播放，23 个分 P（第14讲拆成 8 个分 P）；UP 主 THUDBGroup、页面标注「自制」，视频简介给出课程主页 dbgroup.cs.tsinghua.edu.cn/ligl/courses_cn.html，与作者页第01–16讲的视频链接 p=1–14/22/23 对应；中文讲授；字幕未核对。",
+   "covers": "Lec 1 database overview, 2 relational model, 3 database design, 4 SQL, 5 database storage engine, 6 transaction processing, 7 crash recovery, 8 concurrency control, 9 indexing, 10 query processing, 11 query optimizer, 12 query executor, 13 database security, 14 advanced databases (1 distributed / 2 OLAP / 3 HTAP / 4 in-memory / 5 cloud-native / 6 new hardware / 7 NoSQL / 8 AI and databases), 15 introduction to GaussDB, 16 introduction to SQLite.",
+   "access": "Free playback on Bilibili, 23 parts (Lecture 14 split into 8 parts); uploader THUDBGroup, marked \"original\"; video description links to course homepage dbgroup.cs.tsinghua.edu.cn/ligl/courses_cn.html, matching video links p=1-14/22/23 for Lectures 01-16 on the author's page; taught in Chinese; subtitles unchecked.",
    "publisher": "清华大学数据库组（B 站账号 THUDBGroup，自制；与作者课程主页互链）",
    "reupload": false,
    "evidence": {
@@ -228,7 +228,7 @@
  ],
  "topics": [
   {
-   "topic": "索引",
+   "topic": "Indexing",
    "stage": "core",
    "zh": [
     {
@@ -264,10 +264,10 @@
      "extent": "covered"
     }
    ],
-   "note": "原中文主线依赖个人搬运视频；补入作者正文的树操作与散列算法，配合原zh1/zh2完成索引教学。；官方课程页有独立一讲讲索引，配套实验 1（存储）可动手实现；B 站官方合集 p=9 同名，覆盖记在官方版名下。"
+   "note": "The original Chinese main track relied on personal re-upload videos; author-written tree operations and hashing algorithms are added alongside original zh1/zh2 to complete indexing instruction; the official course page has a dedicated lecture on indexing with companion Lab 1 (storage) for hands-on implementation; Bilibili official collection p=9 has the same title, so coverage is recorded under the official version."
   },
   {
-   "topic": "执行计划",
+   "topic": "execution plans",
    "stage": "core",
    "zh": [
     {
@@ -303,10 +303,10 @@
      "extent": "covered"
     }
    ],
-   "note": "原zh2查询执行录像配合第4章算子和第5章计划树，串起计划结构、物理算子与执行。；查询处理讲算子与代数，查询执行讲执行器；实验 4 要求自己实现执行算子，覆盖执行计划这一层。"
+   "note": "Original zh2 query-execution videos paired with Ch. 4 operators and Ch. 5 plan trees connect plan structure, physical operators, and execution; query processing covers operators and algebra, query execution covers the executor, and Lab 4 requires implementing execution operators from scratch, covering the execution-plan layer."
   },
   {
-   "topic": "代价模型",
+   "topic": "cost models",
    "stage": "core",
    "zh": [
     {
@@ -342,10 +342,10 @@
      "extent": "covered"
     }
    ],
-   "note": "基数估计、连接顺序与计划代价。；第5章的计划枚举、存取路径和代价比较配合原zh1第21讲，形成中文原理与示例主线。；整讲讲优化器（逻辑/物理优化与计划代价），实验 5 要求实现优化器，比只列术语的章节系统。"
+   "note": "Cardinality estimation, join ordering, and plan cost; Ch. 5's plan enumeration, access paths, and cost comparison paired with original zh1 Lecture 21 form the Chinese main track of principles and examples; an entire lecture covers the optimizer (logical/physical optimization and plan cost), and Lab 5 requires implementing an optimizer—more systematic than chapters that only list terminology."
   },
   {
-   "topic": "并发控制",
+   "topic": "concurrency control",
    "stage": "core",
    "zh": [
     {
@@ -381,10 +381,10 @@
      "extent": "covered"
     }
    ],
-   "note": "可串行化、锁和调度正文配合原zh1并发讲次，覆盖正确性与实现；不将事务简介当全部内容。；事务管理一讲加并发控制一讲，并有实现并发控制的实验。"
+   "note": "Body text on serializability, locking, and scheduling paired with original zh1 concurrency lectures covers correctness and implementation, without treating a transaction overview as the entirety; one lecture on transaction management plus one on concurrency control, accompanied by a lab implementing concurrency control."
   },
   {
-   "topic": "日志与恢复",
+   "topic": "logging & recovery",
    "stage": "core",
    "zh": [
     {
@@ -420,7 +420,7 @@
      "extent": "covered"
     }
    ],
-   "note": "WAL、UNDO/REDO与故障恢复正文配合原zh1第23讲，覆盖日志原则及恢复过程。；原子性/持久性与故障恢复整讲，实验 2 要求实现日志与恢复流程；官方 B 站合集 p=7 同名。"
+   "note": "The WAL, UNDO/REDO, and crash recovery text pairs with Lecture 23 of original zh1 to cover logging principles and recovery procedures.; A full lecture on atomicity/durability and crash recovery, with Lab 2 requiring implementation of logging and recovery flows; official Bilibili compilation p=7 has the same title."
   }
  ],
  "routes": {
@@ -479,7 +479,7 @@
     },
     {
      "source": "fix-en-cmu2025",
-     "read": "原2026主课后半未发布时直接读已结束2025版07–22讲的Notes，特别16与21–22；配合原en2 Berkeley文本，无须等待未来授课。"
+     "read": "When the second half of the 2026 main course is not yet released, read the Notes for Lectures 07–22 from the completed 2025 edition directly, especially 16 and 21–22; pair with the original en2 Berkeley text without waiting for future lectures."
     }
    ],
    "gaps": []
@@ -564,7 +564,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数据库内核与查询优化",
- "description": "索引、执行计划、代价模型、并发控制、日志与恢复。",
+ "description": "Indexing; execution plans; cost models; concurrency control; logging & recovery",
  "applied_additions": [
   "review/data-app-additions/D.1.2.json@9d7a988238",
   "review/pi-additions/D.1.2.json@cf394e93d6"

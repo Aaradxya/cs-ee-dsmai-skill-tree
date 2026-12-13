@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "OR(1) Models and Applications：线性规划、整数规划、非线性规划、案例；OR(2) Optimization Algorithms：单纯形法、分支定界、梯度下降与牛顿法、启发式演算法的设计与评估；OR(3) Theory：对偶、灵敏度与对偶单纯形、网络流、凸分析、Lagrangian 对偶与 KKT。",
-   "access": "免费观看 6＋6＋8 讲影片；中文授课（部分教材英文）。Coursera 版自 2025 年 8 月起免费只能看第一模组，但 NTU OCW 课程页仍提供完整影片。字幕未核对。",
+   "covers": "OR(1) Models and Applications: linear programming, integer programming, nonlinear programming, case studies; OR(2) Optimization Algorithms: simplex method, branch-and-bound, gradient descent and Newton's method, design and evaluation of heuristic algorithms; OR(3) Theory: duality, sensitivity and dual simplex, network flows, convex analysis, Lagrangian duality and KKT.",
+   "access": "Free to watch 6+6+8 lecture videos; taught in Chinese (some materials in English). As of August 2025, the Coursera version only allows free viewing of Module 1, while the NTU OCW course page still provides full videos. Subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（孔令杰 Ling-Chieh Kung）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/mooc0052",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "近似算法的基本概念与例子（近似比、顶点覆盖、集合覆盖、TSP 等）；补中文近似算法的入门。",
-   "access": "第三方转载，授权未核。B 站免费观看，约 352 分钟，中配＋中字（原课程为英语，经中文配音与字幕；翻译品质未核）；上传者「脑袋要有光」非官方；字幕是否人工未核。",
+   "covers": "Basic concepts and examples of approximation algorithms (approximation ratio, vertex cover, set cover, TSP, etc.); supplements Chinese introductory coverage of approximation algorithms.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, approx. 352 minutes, Chinese dub + Chinese subtitles (original course in English, dubbed and subtitled in Chinese; translation quality not verified); uploader \"Naodai Yao You Guang\" is unofficial; whether subtitles are human-made not verified.",
    "publisher": "B 站中配：脑袋要有光（原课程讲者未在页面标明）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1UWJ76EE3S/",
@@ -36,7 +36,7 @@
     "finding": "实际打开 B 站页，看到中配＋中字标题与 352 分钟时长；可作近似算法入门，但不是完整组合优化课。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）：标题「近似算法【中配+中字】」，上传者「脑袋要有光」（与《图谱理论简述》中配同一账号），简介只写「2023年10月24日 / 近似算法」，未标注原课程与作者，11 讲依次为顶点覆盖引入、集合覆盖贪心、最短超串、背包 FPTAS、度量 k-中心、Steiner 树与 TSP、多路割、局部比率、LP 舍入/原始-对偶、最大可满足性、原始-对偶 Steiner 森林——是某门英文近似算法课的翻译配音，未找到官方中文版或原作者发布页。另查中国大学 MOOC，有武汉大学《高级算法》官方课讲近似比分析，但不是这门课。",
+   "official_search": "Original video page (fetched via yt-dlp): title \"Approximation Algorithms [Chinese Dub + Chinese Subtitles],\" uploader \"Naodai yao you guang\" (the same account that dubbed the spectral graph theory overview), description only says \"2023-10-24 / Approximation Algorithms\" without attributing the original course or author; the 11 lectures cover vertex cover intro, set cover greedy, shortest superstring, knapsack FPTAS, metric k-center, Steiner tree & TSP, multiway cut, local ratio, LP rounding / primal-dual, max satisfiability, and primal-dual Steiner forest—clearly a translated/dubbed version of an English approximation algorithms course, with no official Chinese version or original author page found. A separate check on iCourse163 found Wuhan University's official Advanced Algorithms course covering approximation ratio analysis, which is a different course.",
    "updated_by": [
     "review/pi-additions/M.7.5.json"
    ]
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Formulations、complexity、methods to enhance formulations、ideal formulations、duality theory、algorithms for relaxations、robust discrete optimization、lattices、algebraic geometry、geometry、cutting plane methods、enumerative methods、heuristic methods、approximation algorithms I–III、mixed integer optimization I–II；讲义 PDF 与 problem sets。",
-   "access": "OCW 免费，无须注册；Lecture Notes 逐讲 PDF、Assignments、Exams。无影片；影片字幕不适用。",
+   "covers": "Formulations, complexity, methods to enhance formulations, ideal formulations, duality theory, algorithms for relaxations, robust discrete optimization, lattices, algebraic geometry, geometry, cutting plane methods, enumerative methods, heuristic methods, approximation algorithms I–III, mixed integer optimization I–II; lecture note PDFs and problem sets.",
+   "access": "Free on OCW, no registration required; per-lecture Lecture Notes PDFs, Assignments, Exams. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Dimitris Bertsimas & Prof. Andreas Schulz）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/pages/lecture-notes/",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述写明：线性规划（松弛、对偶、分解）、高级图算法（中心性、社区划分）、NP 问题（可解性边界与归约）、近似算法（可证明质量的近似解与近似比分析）、随机算法、在线算法（竞争分析）、启发式算法（工程可用性与效果评估）；基于《高级算法》课堂实录剪辑，教材林海《高级算法》（机械工业出版社 2024）。逐讲大纲需登录，未核对。",
-   "access": "中国大学 MOOC 免费注册学习（认证证书另收费）；中文授课；先修要求算法设计与分析。大纲区需登录。字幕未核对。",
+   "covers": "Course overview specifies: linear programming (relaxation, duality, decomposition), advanced graph algorithms (centrality, community partitioning), NP problems (tractability boundaries and reductions), approximation algorithms (provable-quality approximate solutions and approximation ratio analysis), randomized algorithms, online algorithms (competitive analysis), and heuristic algorithms (engineering usability and effectiveness evaluation); edited from classroom recordings of \"Advanced Algorithms\", textbook Hai Lin's Advanced Algorithms (China Machine Press, 2024). Detailed lecture-by-lecture syllabus requires login and was not verified.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate costs extra); taught in Chinese; prerequisite is Algorithm Design and Analysis. Syllabus section requires login. Subtitles unchecked.",
    "publisher": "武汉大学（课程页标注开课学校；教材作者/主讲林海）",
    "reupload": false,
    "evidence": {
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "整数规划",
+   "topic": "Integer programming",
    "stage": "core",
    "zh": [
     {
@@ -96,10 +96,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(1) 讲整数规划建模，OR(2) 讲分支定界；英文 15.083J 前 7 讲讲建模、复杂性与理想形式。"
+   "note": "Chinese OR(1) covers integer programming modeling and OR(2) covers branch-and-bound; the first 7 lectures of English 15.083J cover modeling, complexity, and ideal formulations."
   },
   {
-   "topic": "分支定界",
+   "topic": "branch-and-bound",
    "stage": "core",
    "zh": [
     {
@@ -115,10 +115,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(2) 有专门分支定界讲次；英文 15.083J 以 enumerative methods 讲分支定界。"
+   "note": "Chinese OR(2) has a dedicated branch-and-bound lecture; English 15.083J teaches branch-and-bound under enumerative methods."
   },
   {
-   "topic": "组合结构",
+   "topic": "combinatorial structure",
    "stage": "core",
    "zh": [
     {
@@ -134,10 +134,10 @@
      "extent": "covered"
     }
    ],
-   "note": "组合结构按网络流、松弛与整数优化的几何结构理解；中文 OR(3) 网络流，英文 15.083J 的 relaxations／lattices／geometry 章节对应。"
+   "note": "Combinatorial structure is understood as network flows, relaxations, and the geometric structure of integer optimization; Chinese OR(3) network flows correspond to English 15.083J's relaxations/lattices/geometry chapters."
   },
   {
-   "topic": "近似与启发式方法",
+   "topic": "approximation & heuristic methods",
    "stage": "core",
    "zh": [
     {
@@ -158,7 +158,7 @@
      "extent": "covered"
     }
    ],
-   "note": "启发式方法中文 OR(2) 有；近似比／近似算法只有中配入门（且非原生中文），故中文此项 partial。英文 15.083J 有 heuristic + approximation I–III。"
+   "note": "Chinese OR(2) covers heuristic methods; approximation ratios / approximation algorithms only have a Chinese-dubbed intro (and not native Chinese), so Chinese is partial here. English 15.083J has heuristic + approximation I–III."
   }
  ],
  "routes": {
@@ -257,7 +257,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "离散与组合优化",
- "description": "整数规划、分支定界、组合结构、近似与启发式方法。",
+ "description": "Integer programming; branch-and-bound; combinatorial structure; approximation & heuristic methods",
  "applied_additions": [
   "review/pi-additions/M.7.5.json@5ab3cd4589"
  ]

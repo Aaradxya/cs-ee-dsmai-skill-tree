@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "高维概率论：集中不等式（Hoeffding、Bernstein、sub-Gaussian/sub-exponential 等）、随机矩阵、随机投影、维度灾难等；为高维统计提供概率工具。",
-   "access": "第三方转载，授权未核。B 站免费观看，22 讲（约 34 小时），中文授课。上传者「小尹不吱声」非北京大学官方账号；转载授权未核。字幕未核对。",
+   "covers": "High-dimensional probability: concentration inequalities (Hoeffding, Bernstein, sub-Gaussian/sub-exponential, etc.), random matrices, random projections, curse of dimensionality, etc.; provides probabilistic tools for high-dimensional statistics.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 22 lectures (approx. 34 hours), taught in Chinese. Uploader \"XiaoYinBuZhiSheng\" is not an official Peking University account; re-upload license unverified. Subtitles not verified.",
    "publisher": "北京大学 张志华；B 站上传者：小尹不吱声",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1HvjK6hEtd/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页，看到 22 讲完整列表与课程标题；分 P 没有小节标题，无法逐讲核对集中不等式／随机矩阵的具体讲次。"
    },
    "reupload": true,
-   "official_search": "查到北京大学媒体资源服务平台官方版《高维概率论（2024）》（resource.pku.edu.cn id=495，张志华，中文，开放范围全网）；B 站 BV1HvjK6hEtd 为上传者「小尹不吱声」2026-07 发布的「4K 超清重置完整版」转载，非学校/作者账号。官方版分讲目录需 dmss.pku.edu.cn 接口，本机超时未能读取，故讲次仍沿用转载分 P（仅「第一讲…第二十二讲」，无讲题）。",
+   "official_search": "Found Peking University Media Resource Service Platform's official High-Dimensional Probability (2024) (resource.pku.edu.cn id=495, Zhihua Zhang, Chinese, open to the entire web); Bilibili BV1HvjK6hEtd is a \"4K Ultra-HD Remastered Complete Edition\" re-upload published in 2026-07 by uploader \"Xiaoyin bu zhisheng,\" not a university/author account. The official lecture-by-lecture directory requires the dmss.pku.edu.cn API, which timed out locally and could not be read, so the lecture list still uses the re-uploaded parts (labeled only \"Lecture 1 ... Lecture 22\" without topic titles).",
    "updated_by": [
     "review/pi-additions/M.6.2.4.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "概率基础、随机变量、多元分布、统计量、熵／KL、概率不等式 1–3、John 引理、随机投影、随机收敛（Stochastic Convergence）概念／性质／应用、EM、MCMC。",
-   "access": "第三方转载，授权未核。B 站免费观看，39 讲（约 24 小时），中文授课。上传者「半途不而废的程序猿」非官方账号；字幕未核对。",
+   "covers": "Probability fundamentals, random variables, multivariate distributions, statistics, entropy/KL divergence, probability inequalities 1–3, Johnson–Lindenstrauss lemma, random projection, concepts/properties/applications of Stochastic Convergence, EM, and MCMC.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 39 lectures (approx. 24 hours), taught in Chinese. Uploader \"Bantu Bu Erfei de Chengxuyuan\" is an unofficial account; subtitles not verified.",
    "publisher": "张志华（北京大学／上海交通大学课程）；B 站上传者：半途不而废的程序猿",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1s8mQB6ER3/",
@@ -41,7 +41,7 @@
     "finding": "实际打开 B 站页，看到概率不等式与随机收敛的讲次；可补集中不等式与一致性，但没有稀疏估计／高维风险界的专门章节。"
    },
    "reupload": true,
-   "official_search": "北大官方版《统计机器学习》（resource.pku.edu.cn id=381，张志华，中文，32 学时，全网开放）内容简介与 B 站 39 讲高度一致；B 站上传者「半途不而废的程序猿」在简介里用公众号引流，属第三方转载，非作者/学校账号。官方视频目录同样动态加载未读取。",
+   "official_search": "PKU's official Statistical Machine Learning (resource.pku.edu.cn id=381, Zhihua Zhang, Chinese, 32 credit hours, open to the entire web) has a course description highly consistent with the 39 Bilibili lectures; the Bilibili uploader \"Bantubuerfei de Chengxuyuan\" drives traffic to a WeChat public account in the description and is a third-party re-uploader, not the author or university account. The official video directory is likewise dynamically loaded and could not be read.",
    "updated_by": [
     "review/pi-additions/M.6.2.4.json"
    ]
@@ -49,13 +49,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "36-708 Statistical Methods for Machine Learning — Prof. Larry Wasserman, Carnegie Mellon University（公开课程主页 + 全套讲义）",
+   "title": "36-708 Statistical Methods for Machine Learning — Prof. Larry Wasserman, Carnegie Mellon University (public course homepage + full set of lecture notes)",
    "url": "https://www.stat.cmu.edu/~larry/=sml/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "回顾、密度估计、非参数回归、线性回归、Sparsity、Nonparametric Sparsity、线性与非线性分类器、随机森林、聚类、图模型、因果推断、Minimax Theory、非参数贝叶斯、Conformal Prediction、差分隐私。",
-   "access": "CMU 统计系研究生课主页，讲义 PDF 可直接点开；免费；英文。",
+   "covers": "Review, density estimation, nonparametric regression, linear regression, Sparsity, Nonparametric Sparsity, linear and nonlinear classifiers, random forests, clustering, graphical models, causal inference, Minimax Theory, nonparametric Bayes, Conformal Prediction, and differential privacy.",
+   "access": "CMU Department of Statistics graduate course homepage, lecture note PDFs directly openable; free; in English.",
    "publisher": "Larry Wasserman（Carnegie Mellon University）",
    "evidence": {
     "url": "https://www.stat.cmu.edu/~larry/=sml/",
@@ -71,8 +71,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "整门课（2024 版，中文授课）：集中不等式、高维随机向量与随机矩阵、经验过程等；分讲目录由平台脚本调用 dmss.pku.edu.cn 动态加载，本机接口不可达，未逐讲核对。",
-   "access": "北京大学媒体资源服务平台，课程页标注「开放范围：全网」「课程语言：中文」，观看不需北大账号（未实际播放核对）；分讲标题未能读取。",
+   "covers": "Full course (2024 edition, taught in Chinese): concentration inequalities, high-dimensional random vectors and random matrices, empirical processes, etc.; the lecture-by-lecture directory is dynamically loaded by a platform script calling dmss.pku.edu.cn, which is unreachable locally and thus not verified lecture by lecture.",
+   "access": "Peking University Media Resource Service Platform; course page is labeled \"Access Scope: Public Web\", \"Course Language: Chinese\", and viewing does not require a PKU account (not verified by actual playback); lecture titles could not be retrieved.",
    "publisher": "北京大学 数学学院 张志华（课程页标注授课老师张志华、数学学院、院系重点课）",
    "reupload": false,
    "evidence": {
@@ -90,8 +90,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "机器学习的统计学基础：基本概率论概念、常用随机分布、指数族分布与统计量、信息度量、概率不等式、随机变量收敛、贝叶斯推理等（官方内容简介原文）；同样不含稀疏估计专章。",
-   "access": "北京大学媒体资源服务平台，标注「开放范围：全网」「课程语言：中文」「课程学时：32」；分讲目录同样由平台动态加载，未逐讲核对。",
+   "covers": "Statistical foundations of machine learning: basic probability concepts, common probability distributions, exponential family distributions and statistics, information measures, probability inequalities, convergence of random variables, Bayesian inference, etc. (verbatim official synopsis); likewise has no dedicated chapter on sparse estimation.",
+   "access": "Peking University Media Resource Service Platform, labeled \"Access Scope: Public Web\", \"Course Language: Chinese\", \"Course Hours: 32\"; the lecture-by-lecture directory is also dynamically loaded by the platform and was not verified lecture by lecture.",
    "publisher": "北京大学 数学学院 张志华（教授）",
    "reupload": false,
    "evidence": {
@@ -109,8 +109,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "先学第4章一致收敛；接第7章稀疏线性模型、Lasso相合性、估计和预测误差；第9章扩展到正则化M估计。",
-   "access": "出版社公开目录用于核对范围；完整中文教材需购买或通过合法馆藏借阅。本轮未购买、未读收费全文。",
+   "covers": "Study Ch. 4 on uniform convergence first; proceed to Ch. 7 on sparse linear models, Lasso consistency, and estimation/prediction error; Ch. 9 extends to regularized M-estimators.",
+   "access": "Publisher's public table of contents is used to verify scope; the complete Chinese textbook must be purchased or borrowed through a legitimate library collection. Not purchased and paid full text not read in this round.",
    "publisher": "出版社官方页面",
    "evidence": {
     "url": "https://www.cmpedu.com/books/book/5606424.htm",
@@ -127,8 +127,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分 P：背景（2:49）、LASSO 与 variable selection consistency（14:13）、不一致的证明（34:44）、一致性与收敛速率不能兼得（31:44）、Adaptive LASSO 的意义（6:09）。从 Lasso 的变量选择相合性定义讲到不相合的反例证明、相合性与收敛速率的权衡，以及 Adaptive Lasso 如何修正。",
-   "access": "B 站免费观看；中文标题与中文简介，上传者为统计教学账号「徐芝兰」；讲解语言未逐字核听，字幕未核。",
+   "covers": "Episodes: Background (2:49), LASSO and variable selection consistency (14:13), Proof of inconsistency (34:44), Inability to achieve both consistency and convergence rate simultaneously (31:44), Significance of Adaptive LASSO (6:09). Covers the definition of variable selection consistency for Lasso, a counterexample proof of inconsistency, the tradeoff between consistency and convergence rate, and how Adaptive Lasso fixes it.",
+   "access": "Free to watch on Bilibili; Chinese title and description, uploaded by statistics teaching account \"Xu Zhilan\"; spoken language not verified word-for-word, subtitles unchecked.",
    "publisher": "徐芝兰（B 站统计教学账号）",
    "reupload": false,
    "official_search": "",
@@ -147,8 +147,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分 P：power one bound（15:42）、LASSO 的预测误差（12:29）。用集中不等式/幂一界推导 Lasso 的预测误差上界，属于高维线性模型的风险界。",
-   "access": "B 站免费观看；中文标题与中文简介，上传者为「徐芝兰」；讲解语言未逐字核听，字幕未核。",
+   "covers": "Episodes: power one bound (15:42), LASSO prediction error (12:29). Uses concentration inequalities / power-one bounds to derive upper bounds on the prediction error of Lasso, belonging to risk bounds for high-dimensional linear models.",
+   "access": "Free to watch on Bilibili; Chinese title and description, uploader \"Xu Zhilan\"; spoken language not verified word-for-word, subtitles unchecked.",
    "publisher": "徐芝兰（B 站统计教学账号）",
    "reupload": false,
    "official_search": "",
@@ -162,7 +162,7 @@
  ],
  "topics": [
   {
-   "topic": "集中不等式",
+   "topic": "Concentration inequalities",
    "stage": "core",
    "zh": [
     {
@@ -184,14 +184,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Review／Sparsity 讲义中的 concentration inequalities（散在，不是单独一章）",
+     "section": "Concentration inequalities in Review / Sparsity lecture notes (scattered, not a standalone chapter)",
      "extent": "covered"
     }
    ],
-   "note": "中文张志华高维概率论整门课以集中不等式与随机矩阵为主，统计机器学习另有三讲概率不等式；英文 CMU 36-708 把集中不等式散在回顾与 minimax 讲义中，不是单独一章。；官方版与 B 站转载是同一门课（同一位张志华、同一课程名，B 站写明「4K 超清重置完整版」），课程主题就是集中不等式与随机矩阵；覆盖记在官方版名下，讲次细节用转载分 P 核对。"
+   "note": "Zhang Zhihua's Chinese High-Dimensional Probability course focuses mainly on concentration inequalities and random matrices, and Statistical Machine Learning has three more lectures on probability inequalities; English CMU 36-708 scatters concentration inequalities across review and minimax notes rather than a standalone chapter; the official version and Bilibili re-upload are the same course (same instructor Zhang Zhihua, same course title; Bilibili explicitly states \"4K Remastered Complete Edition\"), with course focus on concentration inequalities and random matrices; coverage is recorded under the official version, with Bilibili episode splits used to verify lecture-level details."
   },
   {
-   "topic": "稀疏性",
+   "topic": "sparsity",
    "stage": "core",
    "zh": [
     {
@@ -217,10 +217,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文两门课偏概率工具与一般统计学习，没有 lasso／稀疏高维估计的专门章节；此项中文 partial。英文 36-708 有 Sparsity 与 Nonparametric Sparsity 讲义。；补充到同语言教学材料；按所列章节与现有主课组合学习。；现有中文 zh2 明确说「高维概率/统计机器学习没有稀疏估计专章」，r7-zh1 是付费译本。徐芝兰专题用 Lasso 的变量选择、稀疏性假设、不相合反例与 Adaptive Lasso 讲清「稀疏性为什么使高维估计可行、何时会失效」；与 zh1 的随机矩阵/集中不等式、zh2 的高维直观组合后，稀疏性有免费中文专题讲解，付费书可留作系统备选。"
+   "note": "Both Chinese courses lean toward probability tools and general statistical learning without a dedicated chapter on lasso / sparse high-dimensional estimation, making this item partial in Chinese. English 36-708 has lecture notes on Sparsity and Nonparametric Sparsity.; Added to same-language instructional materials; study the listed chapters together with the existing main course.; Existing Chinese zh2 explicitly notes \"high-dimensional probability / statistical machine learning lacks a dedicated chapter on sparse estimation,\" and r7-zh1 is a paid translation. Xu Zhilan's topic lecture uses Lasso variable selection, sparsity assumptions, inconsistency counterexamples, and Adaptive Lasso to clarify \"why sparsity makes high-dimensional estimation tractable and when it fails\"; combined with zh1's random matrices / concentration inequalities and zh2's high-dimensional intuition, sparsity now has a free Chinese topic lecture, while the paid book can remain a systematic optional alternative."
   },
   {
-   "topic": "一致性",
+   "topic": "consistency",
    "stage": "core",
    "zh": [
     {
@@ -242,14 +242,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "非参数回归／Sparsity 讲义中的 consistency 与收敛率",
+     "section": "Consistency and convergence rates in nonparametric regression / Sparsity lecture notes",
      "extent": "covered"
     }
    ],
-   "note": "中文只有随机收敛的一般工具，没有针对高维估计一致性的完整章节；英文 36-708 在非参数回归与稀疏性讲义中处理 consistency。；补充到同语言教学材料；按所列章节与现有主课组合学习。；现有中文 zh2 只讲随机收敛的一般概念，zh1 讲高维概率工具，付费的 Wainwright 中译本才系统讲高维估计的相合性。徐芝兰的 5 段专题从 Lasso 变量选择相合性的定义讲到不相合的反例证明、相合性与收敛速率的权衡，并说明 Adaptive Lasso 的修正；与 zh2 的收敛概念、zh1 的集中不等式组合后，高维稀疏估计的相合性这一核心情形有免费中文讲解，不再只靠付费书。"
+   "note": "Chinese only had general tools for stochastic convergence without a dedicated chapter on consistency of high-dimensional estimators; English 36-708 handles consistency in its nonparametric regression and sparsity lecture notes; supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; existing Chinese zh2 only covers general concepts of stochastic convergence and zh1 covers high-dimensional probability tools, while only the paid translation of Wainwright systematically treats consistency of high-dimensional estimation. Xu Zhilan's 5-part special topic progresses from the definition of Lasso variable-selection consistency to counterexample proofs of inconsistency and tradeoffs between consistency and convergence rates, and explains the Adaptive Lasso fix; combined with zh2's convergence concepts and zh1's concentration inequalities, there is free Chinese instruction for the core case of high-dimensional sparse-estimation consistency, no longer relying solely on paid books."
   },
   {
-   "topic": "风险界与高维估计",
+   "topic": "risk bounds & high-dimensional estimation",
    "stage": "core",
    "zh": [
     {
@@ -271,11 +271,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Minimax Theory；Sparsity 的风险界；高维估计",
+     "section": "Minimax Theory; risk bounds for Sparsity; high-dimensional estimation",
      "extent": "covered"
     }
    ],
-   "note": "中文有高维概率与随机收敛工具，但没有 minimax 下界／高维估计风险界的完整课程；此项中文 partial，英文 36-708 的 Minimax Theory 与 Sparsity 讲义 covered。；补充到同语言教学材料；按所列章节与现有主课组合学习。"
+   "note": "Chinese had high-dimensional probability and stochastic convergence tools without a complete course on minimax lower bounds / high-dimensional estimation risk bounds, so Chinese is partial while English 36-708's Minimax Theory and Sparsity notes are covered; supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters."
   }
  ],
  "routes": {
@@ -485,7 +485,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "高维统计与统计学习理论",
- "description": "集中不等式、稀疏性、一致性、风险界与高维估计。",
+ "description": "Concentration inequalities; sparsity; consistency; risk bounds & high-dimensional estimation",
  "applied_additions": [
   "review/pi-additions/M.6.2.4.json@c6d0a38354",
   "review/verified-additions/M.6.2.4.json@6022909c61",

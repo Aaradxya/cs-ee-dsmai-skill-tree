@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Calendar、Readings、Open Textbook、Assignments、Quizzes 与考试解答",
-  "covers": "只在 Calendar 里覆盖继电保护的一小块：“Symmetrical components, transformers, faults, protection”“Protection, load flow”两次课，即对称分量与故障分析、保护与潮流。对应简介里的故障分析与保护的基本概念；不覆盖：电流保护整定、距离保护、纵联保护、变压器/发电机/母线保护、自动重合闸、微机保护、互感器与保护装置（这本是一门电力系统导论课，不是继电保护课）。",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Calendar, Readings, Open Textbook, Assignments, Quizzes, and exam solutions.",
+  "covers": "Only covers a small piece of relay protection in the Calendar: two lectures, \"Symmetrical components, transformers, faults, protection\" and \"Protection, load flow\"—i.e., symmetrical components & fault analysis, and protection & load flow. Corresponds to fault analysis and basic protection concepts in the summary; does not cover overcurrent protection settings, distance protection, pilot protection, transformer/generator/busbar protection, auto-reclosing, microprocessor-based protection, or instrument transformers and protection devices (this is an intro power systems course, not a relay protection course).",
   "publisher": "",
   "subtitles": "",
   "verified": true

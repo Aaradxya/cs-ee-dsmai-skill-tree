@@ -1,13 +1,13 @@
 {
  "id": "M.4.5",
  "resource": {
-  "title": "Introduction to Topological Data Analysis — ETH Zürich 讲义（FS 2026，P. Schnider / L. Slot / S. Weber）",
+  "title": "Introduction to Topological Data Analysis — ETH Zürich lecture notes (FS 2026, P. Schnider / L. Slot / S. Weber)",
   "url": "https://ti.inf.ethz.ch/ew/courses/TDA26/Script.pdf",
   "tier": "material",
   "lang": "en",
   "free": true,
-  "covers": "点集/度量空间、代数基础、同调（单纯复形、链、边界映射、同调群、奇异同调）、持续同调（过滤、持久模、条形码、配对与矩阵约化算法）、点云复形（Čech/Vietoris–Rips、Delaunay/Alpha）、持续图距离与稳定性（bottleneck/Wasserstein、interleaving 距离与稳定性定理）、Reeb 图与 Mapper（数据拓扑摘要）、最优生成元、多参数持续。对应收窄后的单纯复形/同调/持续同调/数据拓扑摘要与稳定性；不含几何深度学习。",
-  "access": "ETH 课程站点直接公开整本讲义 PDF（FS 2026 版），无需登录；无视频；只需线性代数，不要求先修拓扑。"
+  "covers": "Point-set/metric spaces, algebraic foundations, homology (simplicial complexes, chains, boundary maps, homology groups, singular homology), persistent homology (filtrations, persistence modules, barcodes, pairing and matrix reduction algorithms), point-cloud complexes (Čech/Vietoris–Rips, Delaunay/Alpha), persistence diagram distances and stability (bottleneck/Wasserstein, interleaving distance and stability theorems), Reeb graphs and Mapper (topological data summaries), optimal generators, and multiparameter persistence. Maps to the narrowed topics of simplicial complexes/homology/persistent homology/topological data summaries and stability; excludes geometric deep learning.",
+  "access": "ETH course site directly publishes the full lecture notes PDF (FS 2026 edition), no login required; no videos; requires only linear algebra, no topology prerequisite."
  },
  "zh_alt": {
   "title": "齐天博《拓扑学与拓扑数据分析》（作者公开中文讲义）",
@@ -15,8 +15,8 @@
   "tier": "material",
   "lang": "zh",
   "free": true,
-  "access": "作者个人网站公开 PDF，含中文目录与正文；需要点集拓扑、线性代数与证明基础；无视频。",
-  "covers": "点集拓扑基础、单纯形与单纯复形（拓扑空间的三角剖分）、单纯链群与单纯同调、持续同调（从数据构建复形、Z2 上的持续同调及计算）、持续同调算法实践（调包实现）；不含 bottleneck 稳定性定理、Reeb/Mapper，也不含几何深度学习。"
+  "access": "Public PDF on the author's personal website, including Chinese TOC and body text; requires point-set topology, linear algebra, and proof background; no videos.",
+  "covers": "Point-set topology basics, simplices and simplicial complexes (triangulation of topological spaces), simplicial chain groups and simplicial homology, persistent homology (constructing complexes from data, persistent homology over Z2 and its computation), and practical persistent homology algorithms (library-based implementation); excludes the bottleneck stability theorem, Reeb/Mapper, and geometric deep learning."
  },
  "courses": [
   {

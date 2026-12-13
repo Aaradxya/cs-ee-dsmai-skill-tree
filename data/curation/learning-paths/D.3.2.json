@@ -1,7 +1,7 @@
 {
  "id": "D.3.2",
  "name": "知识发现与数据挖掘",
- "description": "关联、聚类、异常、模式挖掘、数据选择与发现过程。",
+ "description": "Association rules; clustering; anomaly detection; pattern mining; data selection & discovery process",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "聚类（原型/密度/层次聚类）、降维（PCA）、特征选择与稀疏学习的推导，以及模型评估与比较；用于补中文的聚类与降维数学细节，需配合周志华《机器学习》原书章节。",
-   "access": "免费开放的中文笔记；不是原书全文，也不含关联规则/异常检测。",
+   "covers": "Derivations of clustering (prototype/density/hierarchical clustering), dimensionality reduction (PCA), feature selection and sparse learning, as well as model evaluation and comparison; used to supplement Chinese mathematical details for clustering and dimensionality reduction, to be paired with the corresponding chapters of Zhihua Zhou's Machine Learning.",
+   "access": "Free open Chinese notes; not the full text of the original book, and excludes association rules / anomaly detection.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://datawhalechina.github.io/pumpkin-book/",
@@ -46,15 +46,15 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "28 个分 P：K-means 与 DBSCAN 原理/流程/可视化、K-means 代码实现（含鸢尾花案例）、聚类实验分析（Inertia、K 值选择、轮廓系数、存在问题）、层次聚类概述/流程/实例、聚类算法实战。只覆盖聚类，不含关联规则、模式挖掘、异常检测与数据挖掘过程。",
-   "access": "第三方转载，授权未核。B站免费播放；个人账号课程，未核对字幕。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）",
+   "covers": "28 parts: K-means and DBSCAN principles/workflows/visualization, K-means code implementation (including Iris case), clustering experimental analysis (Inertia, choosing K, silhouette coefficient, issues), hierarchical clustering overview/workflow/examples, and hands-on clustering practice. Covers only clustering; excludes association rules, pattern mining, anomaly detection, and the data mining process.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; personal account course, subtitles not verified. (Originally a supplement; promoted to primary track for this language due to lack of more complete course-level material; see topics/routes for coverage and gaps.)",
    "publisher": "B 站账号「神经网络与深度学习」（页面标注自制），视频简介为「咕泡AI」公众号引流资料包，属商业培训课程内容，非高校或平台官方课",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1ST411w7De/",
     "location": "标题与时长（257 分钟）",
     "finding": "B站接口返回标题「我居然三小时学懂了【三大聚类算法kmeans/DBSCAN/层次】」，时长 257 分钟。"
    },
-   "official_search": "（本轮补查）用 bvinfo 读页面元信息：owner=神经网络与深度学习、标注自制，简介是咕泡 AI 公众号引流，属培训机构内容；未找到高校或 MOOC 平台的官方免费版（该课疑为咕泡付费课程剪辑）。本轮另用 include_domains 限定 icourse163/xuetangx/智慧高教检索「数据挖掘 关联规则 Apriori 异常检测」，找到北京理工大学《数据仓库与数据挖掘》官方 MOOC（新增 r7-zh1），中文主资源改记在 r7-zh1 名下，本 key 降为 alternative，只作聚类部分的补充。",
+   "official_search": "(Supplemented in this round) Read page metadata via bvinfo: owner=\"Shenjing Wangluo yu Shendu Xuexi\", marked original, description drives traffic to Gupao AI WeChat public account, belonging to a training institution; no free official version from a university or MOOC platform was found (suspected to be clips from a paid Gupao course). In this round, site-restricted searches on icourse163/xuetangx/Smart Education for \"data mining association rules Apriori anomaly detection\" found BIT's official Data Warehousing and Data Mining MOOC (added as r7-zh1); the primary Chinese resource is reassigned to r7-zh1, and this key is downgraded to alternative as a clustering supplement only.",
    "updated_by": [
     "review/pi-additions/D.3.2.json"
    ],
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第1章 Introduction：What Is Data Mining、Data Mining Process、Data to be Mined、Data Mining Tasks、Evaluation of Knowledge；第2章 Data（数据对象与属性类型、统计描述、相似性度量）；第3章 Data Preprocessing（Overview、Cleaning、Integration、Transformation、Data Reduction）；第4章 Association Rule Mining（Basic Concept、Frequent Itemset Generation、Rule Generation、Apriori 复杂度因素、频繁项集紧凑表示、Pattern Evaluation）；第5章 Classification（含模型评估与选择、类不平衡）；第6章 Cluster Analysis（划分/层次/密度与网格、聚类评价）；第7章 Outlier Analysis（离群点与离群分析、检测方法、统计方法、基于邻近度、基于聚类与分类的方法）；第8章 数据可视化；第9章 数据仓库；第10章 数据资源/使用/生态。",
-   "access": "中国大学MOOC 与智慧高教平台免费注册学习，视频按学期开放；中文课程（课程概述为中文，章节标题用英文），讲解语言未逐节核对，字幕未核对。",
+   "covers": "Ch. 1 Introduction: What Is Data Mining, Data Mining Process, Data to be Mined, Data Mining Tasks, Evaluation of Knowledge; Ch. 2 Data (data objects and attribute types, statistical descriptions, similarity measures); Ch. 3 Data Preprocessing (Overview, Cleaning, Integration, Transformation, Data Reduction); Ch. 4 Association Rule Mining (Basic Concept, Frequent Itemset Generation, Rule Generation, Apriori complexity factors, compact representations of frequent itemsets, Pattern Evaluation); Ch. 5 Classification (including model evaluation/selection, class imbalance); Ch. 6 Cluster Analysis (partitioning/hierarchical/density and grid methods, clustering evaluation); Ch. 7 Outlier Analysis (outliers and outlier analysis, detection methods, statistical methods, proximity-based, clustering- and classification-based methods); Ch. 8 data visualization; Ch. 9 data warehousing; Ch. 10 data resources/usage/ecosystem.",
+   "access": "Free to study upon registration on Chinese University MOOC and the Smart Higher Education platform, videos open by semester; Chinese course (course overview in Chinese, chapter titles in English), spoken language not verified per section, subtitles unchecked.",
    "publisher": "北京理工大学（中国大学MOOC 官方课程；智慧高教平台同步）",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "新颖性检测与离群点检测的完整流程与对比：One-Class SVM（含线性近似 SGDOneClassSVM）、Isolation Forest、Local Outlier Factor（含 novelty=True 的正确用法警告）、Elliptic Envelope（协方差估计），以及各方法适用场景与示例代码。",
-   "access": "官方文档免费、无需注册；英文；含可直接运行的示例。",
+   "covers": "Complete workflow and comparison of novelty detection and outlier detection: One-Class SVM (including linear approximation SGDOneClassSVM), Isolation Forest, Local Outlier Factor (including warnings on proper usage of novelty=True), and Elliptic Envelope (covariance estimation), along with use cases and example code for each method.",
+   "access": "Official documentation is free, no registration required; English; includes directly runnable examples.",
    "publisher": "scikit-learn developers（官方文档）",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "关联",
+   "topic": "Association rules",
    "stage": "core",
    "zh": [
     {
@@ -118,14 +118,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch6 Frequent Itemsets（Apriori、FP-growth、关联规则）",
+     "section": "Ch6 Frequent Itemsets (Apriori, FP-growth, association rules)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有零散 Apriori 短视频，未达到课程级，未登记为来源。；整章从支持度/置信度定义讲到 Apriori 逐层生成、规则生成与模式评价，是课程级的关联规则教学，此前中文只有聚类课的零散材料。"
+   "note": "Chinese only had scattered short Apriori videos that did not reach course level and were not registered as sources; an entire chapter progresses from support/confidence definitions to Apriori level-wise generation, rule generation, and pattern evaluation, providing course-level association-rule instruction where Chinese previously only had scattered clustering-course materials."
   },
   {
-   "topic": "聚类",
+   "topic": "clustering",
    "stage": "core",
    "zh": [
     {
@@ -149,7 +149,7 @@
    "note": ""
   },
   {
-   "topic": "异常",
+   "topic": "anomaly detection",
    "stage": "core",
    "zh": [
     {
@@ -166,7 +166,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "未设异常检测章（教材无此章）",
+     "section": "No anomaly detection chapter (no such chapter in the textbook)",
      "extent": "partial"
     },
     {
@@ -175,10 +175,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有课程级异常检测材料；本项目 A.2.1 的聚类/异常条目可作交叉参考。；离群点分析单独成章，按统计、邻近度、聚类/分类三类方法分别讲并有测验，覆盖「异常」这条必学点。；MMDS 全书（含第 3 版第13章深度学习）没有异常检测章（已核对 mmds.org 的章节表），英文侧缺的这一点用 scikit-learn 官方指南的分步讲解＋可运行示例补上；与 en1 的聚类/关联章节合起来仍以 MMDS 为主资源。"
+   "note": "Neither language has course-level anomaly detection material; the clustering/anomaly entry in A.2.1 of this project can serve as a cross-reference.; Outlier analysis forms a standalone chapter covering statistical, proximity-based, and clustering/classification methods with quizzes, covering the required \"anomalies\" point.; The entire MMDS book (including Ch. 13 Deep Learning in the 3rd edition) has no anomaly detection chapter (verified against mmds.org's chapter list); this gap on the English side is filled by scikit-learn's official user guide with step-by-step explanations and runnable examples, while keeping MMDS as the primary resource alongside en1's clustering/association chapters."
   },
   {
-   "topic": "模式挖掘",
+   "topic": "pattern mining",
    "stage": "core",
    "zh": [
     {
@@ -199,10 +199,10 @@
      "extent": "covered"
     }
    ],
-   "note": "频繁项集的紧凑表示与模式评价是频繁模式挖掘的核心内容（Apriori 之外的另一条主线），配合第1章的任务分类，构成完整的模式挖掘教学。"
+   "note": "Compact representations of frequent itemsets and pattern evaluation are core topics in frequent-pattern mining (the other main thread besides Apriori), combining with Ch. 1's task taxonomy to form complete instruction on pattern mining."
   },
   {
-   "topic": "数据选择与发现过程",
+   "topic": "data selection & discovery process",
    "stage": "core",
    "zh": [
     {
@@ -219,11 +219,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch1 Data Mining（发现流程与规模问题）；Ch3 Similarity Search",
+     "section": "Ch1 Data Mining (discovery pipeline and scale issues); Ch3 Similarity Search",
      "extent": "covered"
     }
    ],
-   "note": "第1章把 KDD/数据挖掘过程作为独立一节，第3章的数据归约讲选择与降维，两处合起来覆盖「数据选择与发现过程」。"
+   "note": "Ch. 1 makes the KDD / data-mining process a standalone section, and Ch. 3 data reduction covers selection and dimensionality reduction; together the two places cover \"data selection and discovery process\"."
   }
  ],
  "routes": {

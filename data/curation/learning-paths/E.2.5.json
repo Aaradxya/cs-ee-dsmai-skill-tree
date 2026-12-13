@@ -2,7 +2,7 @@
  "id": "E.2.5",
  "checkedAt": "2026-11-22",
  "name": "自适应信号处理",
- "description": "维纳滤波与正交原理、最速下降法、LMS算法及其收敛性、归一化LMS、RLS算法、格型滤波器、自适应噪声对消与均衡、系统辨识与回声消除应用。",
+ "description": "Wiener filtering & orthogonality principle; steepest descent; LMS algorithm & convergence; normalized LMS; RLS algorithm; lattice filters; adaptive noise cancellation & equalization; system identification & echo cancellation",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程大纲逐节带学时：第六章 自适应滤波器原理与应用（6.1 自适应滤波器结构与特点 0.5 学时、6.2 自适应滤波器原理 0.5 学时、6.3 自适应滤波器的应用 0.5 学时、6.4 自适应滤波器的应用实验 0.5 学时）。覆盖：自适应滤波器的结构与特点、基本原理、应用与实验（全部只有 2 学时）。不覆盖：维纳滤波与正交原理（本课没有维纳滤波章）、最速下降法、LMS 的收敛性分析、归一化 LMS、RLS、格型滤波器、均衡与回声消除（6.3“应用”没有细分是哪类应用）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（页面开课时间写作 2026/10/15，课程周期显示异常为“155135 周”，仍在更新）。1000+ 人选课。中文授课；字幕未核对。",
+   "covers": "Course syllabus with class hours per section: Chapter 6 Principles and Applications of Adaptive Filters (6.1 Structure and Characteristics of Adaptive Filters 0.5 hrs, 6.2 Principles of Adaptive Filters 0.5 hrs, 6.3 Applications of Adaptive Filters 0.5 hrs, 6.4 Application Lab on Adaptive Filters 0.5 hrs). Covers: structure and characteristics, basic principles, applications, and lab of adaptive filters (2 class hours in total). Not covered: Wiener filtering and the orthogonality principle (no Wiener filter chapter in this course), steepest descent, convergence analysis of LMS, normalized LMS, RLS, lattice filters, equalization and echo cancellation (6.3 \"Applications\" does not specify which types of applications).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (page lists start date as 2026/10/15, duration anomalously displayed as \"155135 weeks\", still updating). 1000+ enrolled. Taught in Chinese; subtitles not verified.",
    "publisher": "北京工业大学（吴水才）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述（教学内容）列出：绪论、数字信号处理基础、随机信号基础、数字相关和数字卷积、维纳滤波器的设计和应用、参数建模及其应用、自适应滤波器设计和应用，约 30 个知识点。覆盖：维纳滤波器的设计与应用（一章）与自适应滤波器的设计与应用（一章）在课程内容里出现。局限：课程页“课程大纲”栏为空，只读到这份教学内容清单，没有章节目录与小节，因此只是课程内容级证据（本记录据此把“维纳滤波与正交原理”“自适应噪声对消与均衡”记为 partial）。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书付费）。页面标注“智慧慕课”。中文授课；字幕未核对。",
+   "covers": "Course overview (teaching content) lists: introduction, digital signal processing basics, stochastic signal basics, digital correlation and digital convolution, design and applications of Wiener filters, parametric modeling and its applications, and design and applications of adaptive filters, totaling ~30 knowledge points. Coverage: design and applications of Wiener filters (one chapter) and design and applications of adaptive filters (one chapter) appear in the course content. Limitation: the course page's \"Syllabus\" field is empty and only this teaching-content list is readable without chapter or section directories, so it constitutes course-content-level evidence only (accordingly, this record marks \"Wiener filtering and orthogonality principle\" and \"adaptive noise cancellation and equalization\" as partial).",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate paid). Page labeled \"Smart MOOC\". Taught in Chinese; subtitles unchecked.",
    "publisher": "电子科技大学（课程页标注开课学校；教材/参考书：李凌《医学信号处理及 Matlab 应用》电子科技大学出版社 2025、饶妮妮与李凌《生物医学信号处理》、杨福生《生物医学信号处理》高教社等）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Adaptive Filter Theory, Fifth Edition（Simon Haykin, Pearson 2014）— 出版社官方目录 PDF",
+   "title": "Adaptive Filter Theory, Fifth Edition (Simon Haykin, Pearson 2014) — publisher official table of contents PDF",
    "url": "https://www.pearson.com/en-us/subject-catalog/p/adaptive-filter-theory/P200000003258/9780132671453",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "目录（逐节）：Ch.2 Wiener Filters（2.1 Linear Optimum Filtering: Statement of the Problem、2.2 Principle of Orthogonality、2.3 Minimum Mean-Square Error、2.4 Wiener-Hopf Equations、2.5 Error-Performance Surface、2.8 Linearly Constrained Minimum-Variance Filter）；Ch.3 Linear Prediction（3.3 Levinson-Durbin Algorithm、3.6 Autoregressive Modeling、3.8 Lattice Predictors、3.9 All-Pole, All-Pass Lattice Filter）；Ch.4 Method of Steepest Descent（4.1 Basic Idea of the Steepest-Descent Algorithm、4.2 Applied to the Wiener Filter、4.3 Stability、4.5 Viewed as a Deterministic Search Method、4.6 Virtue and Limitation）；Ch.5 Method of Stochastic Gradient Descent（5.1 Principles、5.2 Application 1: Least-Mean-Square (LMS) Algorithm、5.3 Gradient-Adaptive Lattice Filtering Algorithm）；Ch.6 The Least-Mean-Square (LMS) Algorithm（6.1 Signal-Flow Graph、6.3 Applications、6.5 Transient Behavior and Convergence Considerations、6.7 Computer Experiment on Adaptive Prediction、6.8 Computer Experiment on Adaptive Equalization）；Ch.7 Normalized Least-Mean-Square (LMS) Algorithm and Its Generalization（7.1 NLMS as a Constrained Optimization Problem、7.2 Stability of the NLMS Algorithm、7.3 Step-Size Control for Acoustic Echo Cancellation、7.4 Geometric Considerations、7.5 Affine Projection Adaptive Filters）；Ch.10 The Recursive Least-Squares (RLS) Algorithm（10.1 Preliminaries、10.2 Matrix Inversion Lemma、10.3 Exponentially Weighted RLS、10.5 Updated Recursion、10.6 Example: Single-Weight Adaptive Noise Canceller）；Ch.13 Adaptation in Nonstationary Environments（13.2 The System Identification Problem、13.5 Tracking Performance of LMS、13.6 Tracking Performance of RLS）。八项知识点都有专章/专节。",
-   "access": "付费教材：Pearson 只公开目录 PDF（免费），正文需购买或订阅；价格未核，正文未读。英文。",
+   "covers": "Table of Contents (by section): Ch.2 Wiener Filters (2.1 Linear Optimum Filtering: Statement of the Problem, 2.2 Principle of Orthogonality, 2.3 Minimum Mean-Square Error, 2.4 Wiener-Hopf Equations, 2.5 Error-Performance Surface, 2.8 Linearly Constrained Minimum-Variance Filter); Ch.3 Linear Prediction (3.3 Levinson-Durbin Algorithm, 3.6 Autoregressive Modeling, 3.8 Lattice Predictors, 3.9 All-Pole, All-Pass Lattice Filter); Ch.4 Method of Steepest Descent (4.1 Basic Idea of the Steepest-Descent Algorithm, 4.2 Applied to the Wiener Filter, 4.3 Stability, 4.5 Viewed as a Deterministic Search Method, 4.6 Virtue and Limitation); Ch.5 Method of Stochastic Gradient Descent (5.1 Principles, 5.2 Application 1: Least-Mean-Square (LMS) Algorithm, 5.3 Gradient-Adaptive Lattice Filtering Algorithm); Ch.6 The Least-Mean-Square (LMS) Algorithm (6.1 Signal-Flow Graph, 6.3 Applications, 6.5 Transient Behavior and Convergence Considerations, 6.7 Computer Experiment on Adaptive Prediction, 6.8 Computer Experiment on Adaptive Equalization); Ch.7 Normalized Least-Mean-Square (LMS) Algorithm and Its Generalization (7.1 NLMS as a Constrained Optimization Problem, 7.2 Stability of the NLMS Algorithm, 7.3 Step-Size Control for Acoustic Echo Cancellation, 7.4 Geometric Considerations, 7.5 Affine Projection Adaptive Filters); Ch.10 The Recursive Least-Squares (RLS) Algorithm (10.1 Preliminaries, 10.2 Matrix Inversion Lemma, 10.3 Exponentially Weighted RLS, 10.5 Updated Recursion, 10.6 Example: Single-Weight Adaptive Noise Canceller); Ch.13 Adaptation in Nonstationary Environments (13.2 The System Identification Problem, 13.5 Tracking Performance of LMS, 13.6 Tracking Performance of RLS). All eight knowledge points have dedicated chapters/sections.",
+   "access": "Paid textbook: Pearson only publicly provides the TOC PDF (free), body text requires purchase or subscription; price unchecked, body text unread. In English.",
    "publisher": "Simon Haykin（McMaster University, Communications Research Laboratory），Pearson 第 5 版（国际版 ISBN 9780273775720）",
    "reupload": false,
    "evidence": {
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "维纳滤波与正交原理",
+   "topic": "Wiener filtering & orthogonality principle",
    "stage": "core",
    "zh": [
     {
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "topic": "最速下降法",
+   "topic": "steepest descent",
    "stage": "core",
    "zh": [],
    "en": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "topic": "LMS算法及其收敛性",
+   "topic": "LMS algorithm & convergence",
    "stage": "core",
    "zh": [
     {
@@ -114,7 +114,7 @@
    ]
   },
   {
-   "topic": "归一化LMS",
+   "topic": "normalized LMS",
    "stage": "core",
    "zh": [],
    "en": [
@@ -126,7 +126,7 @@
    ]
   },
   {
-   "topic": "RLS算法",
+   "topic": "RLS algorithm",
    "stage": "core",
    "zh": [],
    "en": [
@@ -138,19 +138,19 @@
    ]
   },
   {
-   "topic": "格型滤波器",
+   "topic": "lattice filters",
    "stage": "core",
    "zh": [],
    "en": [
     {
      "source": "en1",
-     "section": "Ch.3 Linear Prediction（3.8 Lattice Predictors、3.9 All-Pole, All-Pass Lattice Filter）；Ch.5 的 5.3 Application 2: Gradient-Adaptive Lattice Filtering Algorithm",
+     "section": "Ch. 3 Linear Prediction (3.8 Lattice Predictors, 3.9 All-Pole, All-Pass Lattice Filter); Ch. 5 Sec. 5.3 Application 2: Gradient-Adaptive Lattice Filtering Algorithm",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "自适应噪声对消与均衡",
+   "topic": "adaptive noise cancellation & equalization",
    "stage": "core",
    "zh": [
     {
@@ -162,19 +162,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.6 的 6.3 Applications、6.8 Computer Experiment on Adaptive Equalization；Ch.10 的 10.6 Example: Single-Weight Adaptive Noise Canceller",
+     "section": "Ch. 6 Sec. 6.3 Applications, 6.8 Computer Experiment on Adaptive Equalization; Ch. 10 Sec. 10.6 Example: Single-Weight Adaptive Noise Canceller",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "系统辨识与回声消除应用",
+   "topic": "system identification & echo cancellation",
    "stage": "core",
    "zh": [],
    "en": [
     {
      "source": "en1",
-     "section": "Ch.13 的 13.2 The System Identification Problem（含 13.5/13.6 LMS 与 RLS 的跟踪性能）；Ch.7 的 7.3 Step-Size Control for Acoustic Echo Cancellation",
+     "section": "Ch. 13 Sec. 13.2 The System Identification Problem (including 13.5/13.6 tracking performance of LMS vs. RLS); Ch. 7 Sec. 7.3 Step-Size Control for Acoustic Echo Cancellation",
      "extent": "covered"
     }
    ]
@@ -194,14 +194,14 @@
     }
    ],
    "gaps": [
-    "维纳滤波与正交原理",
-    "最速下降法",
-    "LMS算法及其收敛性",
-    "归一化LMS",
-    "RLS算法",
-    "格型滤波器",
-    "自适应噪声对消与均衡",
-    "系统辨识与回声消除应用"
+    "Wiener filtering & orthogonality principle",
+    "steepest descent",
+    "LMS algorithm & convergence",
+    "normalized LMS",
+    "RLS algorithm",
+    "lattice filters",
+    "adaptive noise cancellation & equalization",
+    "system identification & echo cancellation"
    ]
   },
   "en": {
@@ -209,7 +209,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Haykin 第 5 版的顺序学（只核到目录，正文需购买）：Ch.2 Wiener Filters（2.1 问题陈述→2.2 正交原理→2.3 最小均方误差→2.4 Wiener-Hopf 方程→2.5 误差性能曲面）→ Ch.3 Linear Prediction（3.3 Levinson-Durbin→3.8 格型预测器→3.9 全极点/全通格型滤波器）→ Ch.4 Method of Steepest Descent（4.1 基本思想→4.2 用于维纳滤波→4.3 稳定性→4.5 作为确定性搜索方法→4.6 优缺点）→ Ch.5 Stochastic Gradient Descent（5.1 原理→5.2 LMS→5.3 梯度自适应格型）→ Ch.6 LMS（6.1 信号流图→6.3 应用→6.5 瞬态行为与收敛性→6.7/6.8 自适应预测与均衡实验）→ Ch.7 NLMS（7.1 约束优化推导→7.2 稳定性→7.3 回声消除的步长控制→7.5 仿射投影）→ Ch.10 RLS（10.1 预备→10.2 矩阵求逆引理→10.3 指数加权 RLS→10.6 单权自适应噪声抵消器）→ Ch.13 非平稳环境（13.2 系统辨识问题→13.5/13.6 LMS 与 RLS 的跟踪性能）。"
+     "read": "Follow Haykin 5th edition order (only TOC verified; full text requires purchase): Ch. 2 Wiener Filters (2.1 problem statement → 2.2 orthogonality principle → 2.3 minimum mean-square error → 2.4 Wiener-Hopf equations → 2.5 error-performance surface) → Ch. 3 Linear Prediction (3.3 Levinson-Durbin → 3.8 lattice predictors → 3.9 all-pole/all-pass lattice filters) → Ch. 4 Method of Steepest Descent (4.1 basic idea → 4.2 application to Wiener filtering → 4.3 stability → 4.5 as a deterministic search method → 4.6 pros and cons) → Ch. 5 Stochastic Gradient Descent (5.1 principles → 5.2 LMS → 5.3 gradient-adaptive lattice) → Ch. 6 LMS (6.1 signal-flow graph → 6.3 applications → 6.5 transient behavior and convergence → 6.7/6.8 adaptive prediction and equalization experiments) → Ch. 7 NLMS (7.1 constrained optimization derivation → 7.2 stability → 7.3 step-size control for echo cancellation → 7.5 affine projection) → Ch. 10 RLS (10.1 preliminaries → 10.2 matrix inversion lemma → 10.3 exponentially weighted RLS → 10.6 single-weight adaptive noise canceller) → Ch. 13 Nonstationary environments (13.2 system identification problem → 13.5/13.6 tracking performance of LMS vs. RLS)."
     }
    ],
    "gaps": []
@@ -283,58 +283,58 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "维纳滤波与正交原理",
+   "topic": "Wiener filtering & orthogonality principle",
    "source": "en1",
-   "reason": "中文只有电子科技大学《生物医学信号处理》教学内容里的一章“维纳滤波器的设计和应用”，没有章节表、也没有正交原理这一条；北京工业大学那门课的第六章直接从自适应滤波器讲起。中文站内四轮检索没有找到讲正交原理与 Wiener-Hopf 方程的公开课，用 Haykin 第 2 章补。",
+   "reason": "Chinese sources only have a chapter titled \"Design and Application of Wiener Filters\" in UESTC's Biomedical Signal Processing syllabus without a section list or the orthogonality principle; the Beijing University of Technology course jumps straight into adaptive filters in Chapter 6. Four rounds of searches on Chinese platforms found no open course covering the orthogonality principle and the Wiener-Hopf equations, so Haykin Chapter 2 is used to supplement.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "最速下降法",
+   "topic": "steepest descent",
    "source": "en1",
-   "reason": "中文免费课程里最接近的只有“自适应滤波器原理”一讲（0.5 学时），没有把最速下降法作为独立一节；检索未命中任何讲最速下降法与误差性能曲面关系的中文课程。Haykin 第 4 章 4.1-4.6 是标准的推导材料。",
+   "reason": "The closest material in free Chinese courses is a single 0.5-hour lecture on \"adaptive filter principles,\" without a standalone section on steepest descent; searches found no Chinese course covering the relationship between steepest descent and the error-performance surface. Haykin Chapter 4 (Sections 4.1–4.6) is the standard derivation source.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "LMS算法及其收敛性",
+   "topic": "LMS algorithm & convergence",
    "source": "en1",
-   "reason": "中文课只到“自适应滤波器原理”入门，不讲 LMS 的收敛性（步长与特征值的关系、失调量）；中文侧的波束形成课程（国防科技大学《阵列信号处理》）讲的是自适应波束形成，不是 LMS 收敛性分析。Haykin 5.2 与 6.5（瞬态行为与收敛性）补这块。",
+   "reason": "The Chinese course only goes up to an introduction to \"adaptive filter principles\" and does not cover LMS convergence (relationship between step size and eigenvalues, misadjustment); the Chinese beamforming course (NUDT Array Signal Processing) covers adaptive beamforming rather than LMS convergence analysis. Haykin 5.2 and 6.5 (transient behavior and convergence) fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "归一化LMS",
+   "topic": "normalized LMS",
    "source": "en1",
-   "reason": "中文检索（三个渠道）都没有出现“归一化 LMS/NLMS”作为课程章节的材料，只有博客与期刊论文提到 NLMS。Haykin 第 7 章把它作为约束优化问题推导并给出稳定性分析。",
+   "reason": "Searches across three Chinese channels yielded no course chapter material on \"Normalized LMS/NLMS\"; only blog posts and journal papers mention NLMS. Haykin Ch. 7 derives it as a constrained optimization problem and provides stability analysis.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "RLS算法",
+   "topic": "RLS algorithm",
    "source": "en1",
-   "reason": "中文课与中文教材目录（图书馆 OPAC 只有书目、没有目录）都没有可核的 RLS 章节；中文侧讲 RLS 的公开材料只有期刊论文与笔记。Haykin 第 10 章（矩阵求逆引理、指数加权 RLS、更新递推）是推导级材料。",
+   "reason": "Neither Chinese courses nor Chinese textbook tables of contents (library OPAC entries only show bibliographic metadata without tables of contents) contain verifiable RLS chapters; public Chinese materials on RLS consist only of journal papers and notes. Haykin Ch. 10 (matrix inversion lemma, exponentially weighted RLS, update recursions) provides derivation-level material.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "格型滤波器",
+   "topic": "lattice filters",
    "source": "en1",
-   "reason": "中文免费课程里没有格型滤波器；北京工业大学那门课只有“结构特点”一讲，未涉及格型结构。Haykin 3.8/3.9（格型预测器、全极点/全通格型滤波器）与 5.3（梯度自适应格型）补这一项。",
+   "reason": "Lattice filters do not appear in free Chinese courses; the Beijing University of Technology course has only one lecture on \"structural characteristics,\" without covering lattice structures. Haykin 3.8/3.9 (lattice predictors, all-pole/all-pass lattice filters) and 5.3 (gradient adaptive lattice) fill this item.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "自适应噪声对消与均衡",
+   "topic": "adaptive noise cancellation & equalization",
    "source": "en1",
-   "reason": "中文课的应用一讲没有说明是哪类应用（更没讲均衡），中文侧也找不到以噪声对消/均衡为章节的公开课；检索命中的都是论文里的应用举例。Haykin 6.3 应用、6.8 自适应均衡实验与 10.6 自适应噪声抵消器示例补这一项。",
+   "reason": "The applications lecture in the Chinese course does not specify which types of applications are covered (nor does it cover equalization), and no public Chinese courses with chapters on noise cancellation or equalization were found; search hits were all application examples in papers. Haykin 6.3 (applications), 6.8 (adaptive equalization experiment), and 10.6 (adaptive noise canceller example) fill this item.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "系统辨识与回声消除应用",
+   "topic": "system identification & echo cancellation",
    "source": "en1",
-   "reason": "中文侧没有任何课程把系统辨识或回声消除列成章节（检索只到论文与博客）。Haykin 13.2 系统辨识问题与 7.3 用于回声消除的步长控制是直接对应的小节。",
+   "reason": "On the Chinese side, no course lists system identification or echo cancellation as a chapter (searches returned only papers and blog posts). Haykin 13.2 (system identification problem) and 7.3 (step-size control for echo cancellation) are directly corresponding subsections.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

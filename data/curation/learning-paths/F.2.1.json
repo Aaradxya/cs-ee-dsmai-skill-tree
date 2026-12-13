@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Calendar 共 27 次课（逐条核对）。本节点只用前 5 讲：1 Introduction, Finite Automata, Regular Expressions；2 Nondeterminism, Closure Properties, Regular Expressions→Finite Automata；3 The Regular Pumping Lemma, Finite Automata→Regular Expressions, CFGs；4 Pushdown Automata, CFG↔PDA；5 The CF Pumping Lemma, Turing Machines。正规语言/正则表达式/封闭性/泵引理、CFG、PDA、CFL 泵引理全在；第 6 讲起进入图灵机与可计算性（属 F.2.2/F.2.3）。配讲义、视频、习题与考试（含解答）。",
-   "access": "OCW 免费，无需注册；有讲课视频与讲义 pdf，部分讲次提供 transcript（英文字幕状态未逐讲核对）。",
+   "covers": "Calendar has 27 lectures total (verified item by item). This node uses only the first 5 lectures: 1 Introduction, Finite Automata, Regular Expressions; 2 Nondeterminism, Closure Properties, Regular Expressions→Finite Automata; 3 The Regular Pumping Lemma, Finite Automata→Regular Expressions, CFGs; 4 Pushdown Automata, CFG↔PDA; 5 The CF Pumping Lemma, Turing Machines. Regular languages/regex/closure properties/pumping lemma, CFGs, PDAs, and CFL pumping lemma are all present; Lecture 6 onward moves to Turing machines and computability (belonging to F.2.2/F.2.3). Includes lecture notes, videos, problem sets, and exams (with solutions).",
+   "access": "Free on OCW, no registration required; lecture videos and note PDFs available, transcripts provided for some lectures (English subtitle status not checked per lecture).",
    "publisher": "MIT OpenCourseWare（Michael Sipser）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/calendar/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "授课目标原文：正则语言与上下文无关语言的形式化描述与识别、有穷自动机与下推自动机、丘奇-图灵论题、可判定性、可规约性、时间复杂性；页面未列分讲大纲，文法的四类分类不在此课程目标里。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；评分含单元测验、期中与期末。视频与字幕需登录，未核对。",
+   "covers": "Verbatim teaching objectives: formal description and recognition of regular languages and context-free languages, finite automata and pushdown automata, Church–Turing thesis, decidability, reducibility, and time complexity; the page does not list a lecture-by-lecture outline, and the four-class Chomsky hierarchy of grammars is not in these course objectives.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; grading includes unit quizzes, midterm, and final. Videos and subtitles require login and were unchecked.",
    "publisher": "北京航空航天大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/BUAA-1473089162",
@@ -47,8 +47,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 章：2-1 形式语言与符号串的基本概念、2-2 文法和语言的形式定义、2-3 短语和简单短语、2-4 文法的二义性和语言的二义性、2-5 文法和语言的分类及文法的其他表示方法；第 3 章用左右线性文法构造状态转换图、正规表达式与正规文法/自动机的等价转换。即“文法—语言—分类（0/1/2/3 型）—正规文法与有穷自动机对应”这一条线。",
-   "access": "免费观看，无需注册即可看；B 站自制投稿（copyright=1），合集“2022/2023编译原理录课”共 24 个分P；中文讲授；字幕未核对。",
+   "covers": "Ch. 2: 2-1 basic concepts of formal languages and strings, 2-2 formal definitions of grammars and languages, 2-3 phrases and simple phrases, 2-4 ambiguity of grammars and languages, 2-5 classification of grammars and languages and alternative grammar representations; Ch. 3 constructing state transition diagrams from left/right-linear grammars and equivalence transformations between regular expressions, regular grammars, and finite automata. Covers the progression 'grammars—languages—Chomsky hierarchy (Types 0/1/2/3)—correspondence between regular grammars and finite automata'.",
+   "access": "Free to watch without registration; original Bilibili upload (copyright=1), playlist \"2022/2023 Compiler Principles Recordings\" with 24 parts; taught in Chinese; subtitles unchecked.",
    "publisher": "B 站账号「蒋老师的课堂」（教师个人录课账号，页面未说明所属学校，故不认定为某教材作者本人）",
    "reupload": false,
    "official_search": "",
@@ -62,7 +62,7 @@
  ],
  "topics": [
   {
-   "topic": "正则/上下文无关语言",
+   "topic": "Regular/context-free languages",
    "stage": "core",
    "zh": [
     {
@@ -74,14 +74,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 1–3（正则语言、RE、封闭性、正则泵引理）与 Session 3–5（CFG、CFL 泵引理）",
+     "section": "Session 1–3 (regular languages, RE, closure properties, regular pumping lemma) and Session 3–5 (CFG, CFL pumping lemma)",
      "extent": "covered"
     }
    ],
-   "note": "北航课程授课目标明确点名这两块，但页面无分讲大纲；按课程级主题计 covered，讲次未核。"
+   "note": "Beihang's course objectives explicitly name both topics, though the page lacks a lecture-by-lecture syllabus; marked covered at the course-topic level with lecture numbers unverified."
   },
   {
-   "topic": "有限/下推自动机",
+   "topic": "finite/pushdown automata",
    "stage": "core",
    "zh": [
     {
@@ -93,14 +93,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 1–2（DFA/NFA、子集构造）、Session 4（PDA 与 CFG 等价）",
+     "section": "Session 1–2 (DFA/NFA, subset construction), Session 4 (equivalence of PDA and CFG)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "文法与形式语言层级",
+   "topic": "grammars & the Chomsky hierarchy",
    "stage": "core",
    "zh": [
     {
@@ -112,11 +112,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Session 3–5 由正则→CFL→图灵机可判定语言的包含关系建立层级（未用 Chomsky 0–3 型文法表）",
+     "section": "Session 3–5 builds the hierarchy via containment from regular → CFL → Turing-decidable languages (does not use the Chomsky Type 0–3 grammar table)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有来源：北航课程目标未列语言层级，B 站只有零散的编译原理“文法和语言的形式定义”单集，不是课程。英文以自动机/语言包含关系讲层级，没有 Chomsky 文法分类表，这一点在 note 里标明。；r7-zh1 的 2-2 先给文法 G=(V,T,P,S) 与语言 L(G) 的形式定义、推导与规约，2-5 直接讲“文法和语言的分类”（即 0/1/2/3 型文法及其生成的语言），第 3 章再把 3 型文法（正规文法）与有穷自动机做等价转换。zh1（北航《计算理论》）提供 2 型/3 型对应的下推自动机与有穷自动机、以及 0 型对应的图灵机模型。两者合起来覆盖“文法与形式语言层级”：分类规则 + 四类语言 + 与自动机的对应关系。旧结论说“中文只有编译原理单集片段”，本轮核到的是成体系的 24 集录课，其中 2-5 就是分类专讲。"
+   "note": "No source on the Chinese side: Beihang's course objectives did not list language hierarchies, and Bilibili only had scattered single-episode clips on \"formal definition of grammars and languages\" from compilers courses rather than a full course. English teaches the hierarchy via automaton/language inclusion without the Chomsky grammar classification table, which is noted here; r7-zh1's 2-2 first gives formal definitions of grammar G=(V,T,P,S), language L(G), derivation, and reduction; 2-5 directly teaches \"classification of grammars and languages\" (Type 0/1/2/3 grammars and the languages they generate); and Ch. 3 establishes equivalence between Type-3 (regular) grammars and finite automata. zh1 (Beihang Theory of Computation) provides pushdown automata and finite automata for Types 2/3, plus Turing machines for Type 0. Together they cover \"grammars and the formal language hierarchy\": classification rules + four language classes + correspondence with automata. An earlier conclusion said \"Chinese only had isolated compiler-course clips\"; this round verified a systematic 24-episode recorded course in which 2-5 is a dedicated lecture on classification."
   }
  ],
  "routes": {
@@ -139,7 +139,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Session 1→2→3（正则语言到 CFG）→4（PDA）→5（CF 泵引理），每讲读完讲义再做作业 1"
+     "read": "Session 1 → 2 → 3 (regular languages to CFG) → 4 (PDA) → 5 (CF pumping lemma); read the notes after each lecture before doing Homework 1."
     }
    ],
    "gaps": []
@@ -224,7 +224,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "形式语言与自动机",
- "description": "正则/上下文无关语言、有限/下推自动机、文法与形式语言层级。",
+ "description": "Regular/context-free languages; finite/pushdown automata; grammars & the Chomsky hierarchy",
  "applied_additions": [
   "review/pi-additions/F.2.1.json@a2d55680a9"
  ]

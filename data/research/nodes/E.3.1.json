@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供讲义（Typed/Handwritten Lecture Notes）、完整讲座视频、作业与解答、考试、设计项目；指定教材 KPVS《Principles of Power Electronics》(Cambridge, 2023) 需自行购买",
-  "covers": "课程概述原文 'covers modeling, analysis, design, control, and application of circuits for energy conversion and control'，对应本技能的功率半导体器件、整流/逆变/DC-DC 变换、变换器建模与控制、PWM 控制与磁性元件（教材 KPVS 主题）；软开关是否讲授未核对（OCW 讲义页只列出 Typed/Handwritten 讲义表，未逐讲标题；目录里的进阶课是 6.6230 Advanced Topics in Power Electronics）",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Lecture Notes (Typed/Handwritten), full lecture videos, assignments with solutions, exams, and design projects; assigned textbook KPVS, Principles of Power Electronics (Cambridge, 2023) requires separate purchase.",
+  "covers": "Course overview verbatim 'covers modeling, analysis, design, control, and application of circuits for energy conversion and control', matching this skill's power semiconductor devices, rectification/inversion/DC-DC conversion, converter modeling and control, PWM control, and magnetic components (topics of the KPVS textbook); whether soft switching is taught was not verified (the OCW lecture notes page only lists a Typed/Handwritten notes table without per-lecture titles; the advanced course in the catalog is 6.6230 Advanced Topics in Power Electronics).",
   "publisher": "",
   "subtitles": "",
   "verified": true

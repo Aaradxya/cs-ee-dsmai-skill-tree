@@ -2,11 +2,11 @@
  "id": "P.4.1",
  "resource": {
   "tier": "website",
-  "title": "Cooperative Software Development（Amy J. Ko，华盛顿大学，免费在线教材）",
+  "title": "Cooperative Software Development (Amy J. Ko, University of Washington, free online textbook)",
   "url": "https://faculty.washington.edu/ajko/books/cooperative-software-development/",
   "lang": "en",
   "free": true,
-  "covers": "Process 章讲瀑布、螺旋、XP/敏捷、Scrum 与 Kanban 及其取舍；Organizations、Communication、Productivity、Quality 等章讲团队协作、沟通与质量观，覆盖生命周期、迭代/敏捷、协作与方法选择。",
+  "covers": "The Process chapter covers Waterfall, Spiral, XP/Agile, Scrum, and Kanban along with their trade-offs; chapters on Organizations, Communication, Productivity, and Quality cover team collaboration, communication, and quality perspectives, covering lifecycle, iterative/agile workflows, collaboration, and methodology selection.",
   "verified": true
  },
  "zh_alt": {

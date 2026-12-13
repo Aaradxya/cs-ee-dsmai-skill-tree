@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "3.1 偏微分方程基本概念与波动／热传导／Laplace 方程的定解问题；3.2 判别式与方程分类、化为三种标准形式；第 4–5 章 D'Alembert 公式、解的适定性与影响区域、Kirchhoff／Poisson 公式；第 6 章 Sturm–Liouville 问题、正交函数系、分离变数解波动／热／位势方程；第 7 章 Fourier 变换解 PDE；第 8 章能量方法证明唯一性、极值原理。比官方 MOOC（六周）多的部分：Sturm–Liouville 与 Fourier 变换解 PDE 的成章推导。",
-   "access": "第三方转载，授权未核。B 站免费观看，60 讲（约 9.2 小时），中文授课。上传者「学研百宝箱」自述「视频转载于网络，仅供学习，无盈利性质，侵权删」，非厦门大学官方账号；课程本身在中国大学MOOC 有官方版（r7-zh1）。字幕未核对。",
+   "covers": "3.1 Basic concepts of PDEs and well-posed problems for wave/heat/Laplace equations; 3.2 Discriminant and classification of equations, reduction to three canonical forms; Chapters 4–5 D'Alembert's formula, well-posedness and domain of influence, Kirchhoff/Poisson formulas; Chapter 6 Sturm–Liouville problems, orthogonal function systems, separation of variables for wave/heat/potential equations; Chapter 7 Solving PDEs via Fourier transform; Chapter 8 Energy methods for uniqueness and maximum principles. Additions beyond the official MOOC (six weeks): full-chapter derivations of Sturm–Liouville and Fourier-transform solutions of PDEs.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 60 lectures (approx. 9.2 hours), taught in Chinese. Uploader \"Xueyan Baibaoxiang\" states \"videos re-uploaded from the internet, for study only, non-profit, delete upon infringement\", not an official Xiamen University account; the course itself has an official version on Chinese University MOOC (r7-zh1). Subtitles not verified.",
    "publisher": "厦门大学 谭忠（国家精品课）；B 站上传者：学研百宝箱",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV14u4y1d7RA/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 60 个分 P 标题；三类方程的分类、定解条件、适定性与分离变数解法都有明确讲次。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①中国大学MOOC 有同名课程 https://www.icourse163.org/course/XMU-1001764006（厦门大学，谭忠，六周；页面标“获得国家精品在线开放课程认定的课程”），已作为 r7-zh1 登记；②厦门大学新闻网 news.xmu.edu.cn/info/1003/9506.htm 写明“我校《偏微分方程》（谭忠教授）等 8 门课程入选”2018 年国家级精品在线开放课程认定；③厦门大学数学科学学院一流课程名单 math.xmu.edu.cn/info/1022/10171.htm 记“偏微分方程 谭忠 国家级 2020 年 线上”；④爱课程网全站检索（限定 icourses.cn）只见厦大在爱课程上线的是谭忠负责的《数学建模》course_3114，没有《偏微分方程》共享课。结论：官方免费版即中国大学MOOC 上的这门课；B 站 60 讲为第三方转载（上传者“学研百宝箱”自述“视频转载于网络，仅供学习…侵权删”），其标题里的“国家精品课”对应的是 2018 年“国家精品在线开放课程”认定，不是“国家级精品资源共享课”。",
+   "official_search": "Official channels checked: (1) iCourse163 has a course with the same name, https://www.icourse163.org/course/XMU-1001764006 (Xiamen University, Tan Zhong, 6 weeks; page states \"Recognized as a National Quality Online Open Course\"), already registered as r7-zh1; (2) Xiamen University News (news.xmu.edu.cn/info/1003/9506.htm) confirms \"Our university's Partial Differential Equations (Prof. Tan Zhong) and 7 other courses were selected\" in the 2018 National Quality Online Open Course recognition; (3) XMU School of Mathematical Sciences First-Class Course list (math.xmu.edu.cn/info/1022/10171.htm) records \"Partial Differential Equations, Tan Zhong, National-level, 2020, Online\"; (4) site-wide search on iCourses (site:icourses.cn) only shows XMU's Mathematical Modeling course_3114 led by Tan Zhong, with no Partial Differential Equations sharing course. Conclusion: the official free version is the course on iCourse163; the 60-lecture Bilibili set is a third-party re-upload (uploader \"Xueyan Baibaoxiang\" states \"Video re-uploaded from the internet, for study only... delete if infringing\"), and \"National Quality Course\" in its title refers to the 2018 \"National Quality Online Open Course\" recognition rather than a \"National Quality Resource-Sharing Course.\"",
    "updated_by": [
     "review/pi-additions/M.2.2.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§58–§62 分布的定义、运算、支集与卷积；§63–§64 微分方程的基本解、位势方程、波动算子基本解；§65 复分析选读；§66–§69 Fourier 变换与缓增分布；§70 波动／热方程基本解；§71–§76 Sobolev 空间、位势方程的弱解与椭圆正则性；§77–§78 紧算子、自伴算子与 Laplace 谱分解。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§58–§62 Definitions, operations, support, and convolution of distributions; §63–§64 Fundamental solutions of differential equations, potential equation, fundamental solution of the wave operator; §65 Selected topics in complex analysis; §66–§69 Fourier transform and tempered distributions; §70 Fundamental solutions of the wave/heat equations; §71–§76 Sobolev spaces, weak solutions of the potential equation, and elliptic regularity; §77–§78 Compact operators, self-adjoint operators, and spectral decomposition of the Laplacian.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "热／扩散方程、波方程、Poisson 方程；线性代数视角的算子伴随、本徵问题、级数解、Green 函数、分离变数；有限差分／有限元、稳定性与收敛、显隐式时间推进。附讲义摘要、作业、考试与项目。",
-   "access": "OCW 免费，无须注册；讲义摘要、作业、考试与项目。影片字幕未逐一核对（此课以讲义与作业为主）。",
+   "covers": "Heat/diffusion equation, wave equation, Poisson equation; operator adjoints from a linear-algebra perspective, eigenproblems, series solutions, Green's functions, separation of variables; finite differences/finite elements, stability and convergence, explicit/implicit time stepping. Includes lecture summaries, homework, exams, and projects.",
+   "access": "Free on OCW, no registration required; lecture note summaries, assignments, exams, and projects. Video subtitles not checked individually (course relies primarily on lecture notes and assignments).",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/",
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "John K. Hunter, Notes on Partial Differential Equations（UC Davis，免费 PDF）",
+   "title": "John K. Hunter, Notes on Partial Differential Equations (UC Davis, free PDF)",
    "url": "https://www.math.ucdavis.edu/~hunter/pdes/pde_notes.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "依 Evans《Partial Differential Equations》组织的两学季 PDE 讲义：三类二阶方程、特徵线、波动／热／椭圆方程、能量方法、极值原理、Sobolev 空间、弱解与椭圆正则性、适定性。",
-   "access": "UC Davis 作者页免费 PDF；英文正文。",
+   "covers": "Two-quarter PDE lecture notes organized around Evans' 'Partial Differential Equations': the three classes of second-order equations, characteristics, wave/heat/elliptic equations, energy methods, maximum principles, Sobolev spaces, weak solutions and elliptic regularity, and well-posedness.",
+   "access": "Free PDF on a UC Davis author page; English text.",
    "publisher": "John K. Hunter（University of California, Davis）",
    "evidence": {
     "url": "https://www.math.ucdavis.edu/~hunter/pdes/pde_notes.pdf",
@@ -83,8 +83,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述原文：“课程共分六周，包括：（1）引言与偏微分方程建模；（2）偏微分方程一般概论；（3）求解波动方程的 Cauchy 问题（D'Alembert 公式）；（4）分离变量法；（5）Fourier 变换法；（6）能量方法与极值原理”；授课目标另列“应用行波法、分离变量方法、Fourier 变换法和 Green 函数法求解三类典型方程”“基本解及其性质、极值原理和能量方法”。与 B 站 60 讲属同一门课的官方在线版（官方版只有 6 周，B 站版额外含 Sturm–Liouville、Fourier 变换解 PDE 等章）。",
-   "access": "中国大学MOOC 免费注册后可学习视频（认证证书另收费）；中文授课；字幕未核对。",
+   "covers": "Course overview verbatim: \"The course spans six weeks, including: (1) Introduction and PDE Modeling; (2) General Introduction to PDEs; (3) Solving the Cauchy Problem for the Wave Equation (D'Alembert's Formula); (4) Separation of Variables; (5) Fourier Transform Methods; (6) Energy Methods and Maximum Principles\"; course objectives also list \"applying traveling-wave methods, separation of variables, Fourier transform methods, and Green's function methods to solve the three canonical types of equations\" and \"fundamental solutions and their properties, maximum principles, and energy methods\". It is the official online version of the same course as the 60-lecture Bilibili version (the official version has only 6 weeks, while the Bilibili version additionally includes chapters like Sturm–Liouville and solving PDEs via Fourier transforms).",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked.",
    "publisher": "厦门大学（课程负责人：谭忠），中国大学MOOC 平台",
    "reupload": false,
    "official_search": "",
@@ -98,7 +98,7 @@
  ],
  "topics": [
   {
-   "topic": "椭圆/抛物/双曲型方程",
+   "topic": "Elliptic/parabolic/hyperbolic equations",
    "stage": "core",
    "zh": [
     {
@@ -115,19 +115,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "heat/diffusion equation, wave equation, Poisson equation（Course Description 与讲义）",
+     "section": "heat/diffusion equation, wave equation, Poisson equation (Course Description and lecture notes)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "三类二阶方程、特徵线、波动／热／椭圆方程章节",
+     "section": "Three classes of second-order equations, characteristics, and chapters on wave/heat/elliptic equations",
      "extent": "covered"
     }
    ],
-   "note": "中文厦大课以判别式分类并化标准形，再逐类求解；英文 18.303 以 heat/wave/Poisson 三类方程组织，Hunter 讲义按三类方程系统讲。"
+   "note": "The Chinese XMU course classifies by discriminant, reduces to canonical form, and solves each type; English 18.303 organizes around heat/wave/Poisson equations, and Hunter's notes cover all three systematically."
   },
   {
-   "topic": "边界条件",
+   "topic": "boundary conditions",
    "stage": "core",
    "zh": [
     {
@@ -139,19 +139,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "boundary conditions 与 eigenproblems／separation of variables（讲义与作业）",
+     "section": "Boundary conditions and eigenproblems / separation of variables (lecture notes and assignments)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "波动／热／椭圆方程的边值问题章节",
+     "section": "Boundary-value problem chapters for wave / heat / elliptic equations",
      "extent": "covered"
     }
    ],
-   "note": "边界条件按 Dirichlet／Neumann／Robin 与初值—边值定解问题理解；中文厦大 3.1 与 6.2 明确讲，英文 18.303 与 Hunter 讲义在分离变数与本徵问题中处理。"
+   "note": "Boundary conditions are understood via Dirichlet/Neumann/Robin and initial-boundary value problems; Chinese XMU 3.1 and 6.2 teach them explicitly, while English 18.303 and Hunter's notes handle them in separation of variables and eigenvalue problems."
   },
   {
-   "topic": "弱解与适定性",
+   "topic": "weak solutions & well-posedness",
    "stage": "extension",
    "zh": [
     {
@@ -168,16 +168,16 @@
    "en": [
     {
      "source": "en2",
-     "section": "Sobolev spaces, weak solutions, well-posedness（PDF 多章）",
+     "section": "Sobolev spaces, weak solutions, well-posedness (multiple PDF chapters)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "稳定性与收敛（数值角度）",
+     "section": "Stability and convergence (numerical perspective)",
      "extent": "partial"
     }
    ],
-   "note": "依 granularity boundary：「弱解与适定性是进阶层，不把研究生理论整体算作入门要求」，故标 extension。中文厦大课只讲适定性（5.1），弱解由于品 §71–§76 补；英文 Hunter 讲义系统讲 weak solution／Sobolev／well-posedness，18.303 只从数值稳定性角度涉及。"
+   "note": "Marked extension per granularity boundary: \"weak solutions and well-posedness are advanced-level and should not treat graduate theory wholesale as introductory requirements\". The Chinese XMU course only covers well-posedness (5.1), with weak solutions supplemented by Yu Pin §71–§76; English Hunter notes systematically teach weak solutions / Sobolev spaces / well-posedness, while 18.303 touches on it only from a numerical-stability perspective."
   }
  ],
  "routes": {
@@ -275,7 +275,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "偏微分方程",
- "description": "椭圆/抛物/双曲型方程、边界条件、弱解与适定性。",
+ "description": "Elliptic/parabolic/hyperbolic equations; boundary conditions; weak solutions & well-posedness",
  "applied_additions": [
   "review/pi-additions/M.2.2.json"
  ]

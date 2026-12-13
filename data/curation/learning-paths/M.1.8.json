@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "Chapter 17 Functions of a Complex Variable（复数、复变函数、解析性）；Chapter 18 Integration in the Complex Plane（复变积分、Cauchy 定理与积分公式）；Chapter 19 Series and Residues（Taylor／Laurent 级数、留数定理）；Chapter 20 Conformal Mappings（保角映射及应用）。",
-   "access": "免费观看与下载 14 讲 MP4；繁体中文授课。课程页标示预修微积分。影片字幕未核对。",
+   "covers": "Chapter 17 Functions of a Complex Variable (complex numbers, complex functions, analyticity); Chapter 18 Integration in the Complex Plane (complex integration, Cauchy's theorem and integral formula); Chapter 19 Series and Residues (Taylor/Laurent series, residue theorem); Chapter 20 Conformal Mappings (conformal mappings and applications).",
+   "access": "Free to watch and download 14 MP4 lectures; taught in Traditional Chinese. Course page specifies calculus as prerequisite. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：陈士元）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/101S209",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "【复变函数论简介 1】全纯函数、Cauchy–Riemann 方程、复变函数线积分、Cauchy 积分定理；2 Cauchy 积分公式；3 极大模原理、孤立奇点、Laurent 展开、留数与留数定理；4 孤立奇点分类；5 Schwarz 引理；6 幅角原理；7 保角性、全纯函数的局部反函数、对数函数；8 开映射原理；9–11 对数／根式、复幂、Goursat 定理。",
-   "access": "免费观看与下载 83 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "[Introduction to Complex Analysis 1] Holomorphic functions, Cauchy–Riemann equations, complex line integrals, Cauchy's integral theorem; 2 Cauchy's integral formula; 3 Maximum modulus principle, isolated singularities, Laurent expansion, residues and residue theorem; 4 Classification of isolated singularities; 5 Schwarz's lemma; 6 Argument principle; 7 Conformality, local inverses of holomorphic functions, logarithm function; 8 Open mapping theorem; 9–11 Logarithms/roots, complex powers, Goursat's theorem.",
+   "access": "Free to watch and download 83 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：齐震宇）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/105S107",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Topic 2 Analytic Functions；Topic 3 Cauchy's Theorem；Topic 4 Cauchy Integral Formula；Topic 5 Harmonic Functions；Topic 7 Taylor and Laurent Series；Topic 8 Residue Theorem；Topic 9 Definite Integrals Using the Residue Theorem；Topic 10 Conformal Transformations；Topic 11 Argument Principle。附讲义、习题与考试。",
-   "access": "OCW 免费，无需注册；Lecture Notes、Problem Sets、Exams。影片字幕未逐一核对（此课以讲义为主）。",
+   "covers": "Topic 2 Analytic Functions; Topic 3 Cauchy's Theorem; Topic 4 Cauchy Integral Formula; Topic 5 Harmonic Functions; Topic 7 Taylor and Laurent Series; Topic 8 Residue Theorem; Topic 9 Definite Integrals Using the Residue Theorem; Topic 10 Conformal Transformations; Topic 11 Argument Principle. Includes lecture notes, exercises, and exams.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Problem Sets, Exams. Video subtitles not checked individually (course relies primarily on lecture notes).",
    "publisher": "MIT OpenCourseWare（Dr. Jeremy Orloff）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/calendar/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "解析函数",
+   "topic": "Analytic functions",
    "stage": "core",
    "zh": [
     {
@@ -77,10 +77,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文主课第 17 章讲复变函数与解析性，齐震宇的复变简介用全纯函数与 C–R 方程给严格定义；英文 18.04 Topic 2 对应。"
+   "note": "Chinese main course Ch. 17 covers complex functions and analyticity, and Qi Zhenyu's complex-analysis intro gives rigorous definitions via holomorphic functions and the Cauchy–Riemann equations; English 18.04 Topic 2 corresponds."
   },
   {
-   "topic": "Cauchy理论",
+   "topic": "Cauchy theory",
    "stage": "core",
    "zh": [
     {
@@ -101,10 +101,10 @@
      "extent": "covered"
     }
    ],
-   "note": "Cauchy 理论按 Cauchy 定理、积分公式与积分路径形变理解；中文第 18 章与齐震宇 1–2 讲、英文 18.04 Topic 3–4 都覆盖。"
+   "note": "Cauchy theory is understood as Cauchy's theorem, Cauchy's integral formula, and contour deformation; both Chinese Ch. 18 plus Qi Zhenyu Lectures 1–2 and English 18.04 Topics 3–4 cover it."
   },
   {
-   "topic": "留数与保角映射",
+   "topic": "residues & conformal mappings",
    "stage": "core",
    "zh": [
     {
@@ -125,7 +125,7 @@
      "extent": "covered"
     }
    ],
-   "note": "留数与保角映射合并映射：中文第 19–20 章、齐震宇 3／7／8 讲，英文 18.04 Topic 7–10。"
+   "note": "Residues and conformal mapping are mapped together: Chinese Ch. 19–20 and Qi Zhenyu Lectures 3/7/8, English 18.04 Topic 7–10."
   }
  ],
  "routes": {
@@ -194,6 +194,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "复分析",
- "description": "解析函数、Cauchy理论、留数与保角映射。",
+ "description": "Analytic functions; Cauchy theory; residues & conformal mappings",
  "applied_additions": []
 }

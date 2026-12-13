@@ -2,7 +2,7 @@
  "id": "N.1.2",
  "checkedAt": "2026-11-22",
  "name": "大学物理：电磁学",
- "description": "库仑定律与电场、高斯定律、电势与电容、电流与电阻、磁场与安培定律、电磁感应、麦克斯韦方程组的积分形式、电磁波初步。",
+ "description": "Coulomb's law & electric fields; Gauss's law; electric potential & capacitance; current & resistance; magnetic fields & Ampere's law; electromagnetic induction; integral form of Maxwell's equations; introductory electromagnetic waves",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "分集目录：1.5 高斯定理（定理/讨论/应用）、1.6 环路定理、1.7 电势（电势/基本特性）、2.3 电容（电容/电容器/电容系统）、2.4 电介质、4.1 电流与电流强度、5.1 磁现象与安培定律（1-3）、5.2 磁场与毕奥-萨伐尔定律、5.3 磁场的基本定律、7.1 电磁感应定律、7.2 动生与感生电动势、7.3 自感和互感、7.4 暂态过程；课程简介另列“电磁介质、直流和交流电路、麦克斯韦方程组”。",
-   "access": "B 站免费观看，无需注册；上传者为“中国科大少年班学院”官方账号（账号简介写明“这里是 bilibili 中国科学技术大学少年班学院官方账号”），属学校官方发布；2020 级少年班课堂实录，未标注字幕。教材为胡友秋、程福臻、叶邦角、刘之景《电磁学》（科学出版社）。",
+   "covers": "Episode list: 1.5 Gauss's law (theorem/discussion/applications), 1.6 circulation theorem, 1.7 electric potential (potential/basic properties), 2.3 capacitance (capacitance/capacitors/capacitor systems), 2.4 dielectrics, 4.1 current and current intensity, 5.1 magnetic phenomena and Ampère's law (1–3), 5.2 magnetic field and Biot–Savart law, 5.3 fundamental laws of the magnetic field, 7.1 law of electromagnetic induction, 7.2 motional and induced EMF, 7.3 self-inductance and mutual inductance, 7.4 transient processes; the course description also lists \"electromagnetic media, DC and AC circuits, Maxwell's equations\".",
+   "access": "Free to watch on Bilibili, no registration required; uploaded by the official \"School of the Gifted Young, USTC\" account (account bio states it is the official Bilibili account of the School of the Gifted Young, USTC), university-official release; 2020 cohort classroom recordings, no subtitles labeled. Textbook is Electromagnetism by Hu Youqiu, Cheng Fuzhen, Ye Bangjiao, and Liu Zhijing (Science Press).",
    "publisher": "中国科学技术大学少年班学院（叶邦角教授）",
    "reupload": false,
    "evidence": {
@@ -30,11 +30,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "电磁学段落：67 电荷、68 库仑定律、69 电场、70 电场叠加原理、71 电通量和高斯定理、73 静电场高斯定理证明、75 利用高斯定理计算电场、78-80 电势、88 电容和电容器、89 电容器储能和电场能、90-97 电介质与电位移矢量 D、98-100 稳恒电流、101-104 静磁场、105 磁力、108-110 磁场中的磁介质、112-115 电磁感应、116 电磁场方程组、117 麦克斯韦方程组和电磁波。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者为个人账号“五味666”，页面简介写明“搬运，侵删”，并标出官方来源 http://www.icourses.cn/sCourse/course_2996.html；主教材为张三慧《大学物理》（清华大学出版社，ISBN 978-7-302-16599-6）。",
+   "covers": "Electromagnetism segments: 67 electric charge, 68 Coulomb's law, 69 electric field, 70 superposition principle for electric fields, 71 electric flux and Gauss's law, 73 proof of Gauss's law for electrostatics, 75 computing electric fields using Gauss's law, 78–80 electric potential, 88 capacitance and capacitors, 89 capacitor energy storage and electric field energy, 90–97 dielectrics and electric displacement vector D, 98–100 steady currents, 101–104 magnetostatics, 105 magnetic force, 108–110 magnetic media in magnetic fields, 112–115 electromagnetic induction, 116 electromagnetic field equations, 117 Maxwell's equations and electromagnetic waves.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader is personal account \"WuWei666\", description states \"re-upload, delete upon infringement\" and cites the official source http://www.icourses.cn/sCourse/course_2996.html; primary textbook is Sanhui Zhang's University Physics (Tsinghua University Press, ISBN 978-7-302-16599-6).",
    "publisher": "清华大学（国家级精品课）；B 站上传者 五味666",
    "reupload": true,
-   "official_search": "先查官方渠道：B 站页面自己标注官方来源为爱课程资源共享课 course_2996（icourses.cn），本轮没有在该站登录核验其大纲；另查 icourse163 北理工《大学物理—电磁学》BIT-20020（国家精品课，可打开但大纲栏不渲染），两点都读不到官方逐章目录，所以章节依据用本转载录像的 191 P 目录。",
+   "official_search": "Official channels checked first: the Bilibili page itself cites iCourses resource-sharing course course_2996 (icourses.cn) as the official source, and its syllabus was not logged in and verified on that site in this round; additionally, BIT's University Physics—Electromagnetism BIT-20020 on icourse163 (National Quality Course, page opens but syllabus tab does not render) could not yield an official chapter-by-chapter directory in either place, so the 191-part episode list of this re-uploaded recording is used as the chapter basis.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Tt411T7Po",
     "location": "分集目录：67-教学录像-电荷、68-库仑定律、69-电场、71-电通量和高斯定理、78-电势、88-电容和电容器、98-稳恒电流1、101-静磁场0、105-磁力1、112-电磁感应、116-电磁场方程组、117-麦克斯韦方程组和电磁波2、118-波动光学前言（几何光学简介）",
@@ -44,13 +44,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "University Physics Volume 2: Thermodynamics, Electricity and Magnetism（OpenStax，LibreTexts 镜像，免费全文）",
+   "title": "University Physics Volume 2: Thermodynamics, Electricity and Magnetism (OpenStax, LibreTexts mirror, free full text)",
    "url": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "Ch.5 Electric Charges and Fields（库仑定律、电场）、Ch.6 Gauss's Law、Ch.7 Electric Potential、Ch.8 Capacitance、Ch.9 Current and Resistance、Ch.10 Direct-Current Circuits、Ch.11 Magnetic Forces and Fields、Ch.12 Sources of Magnetic Fields（含安培定律）、Ch.13 Electromagnetic Induction、Ch.14 Inductance、Ch.15 Alternating-Current Circuits、Ch.16 Electromagnetic Waves（含 Maxwell's Equations）。",
-   "access": "LibreTexts 免费开放（OpenStax CC BY 教材逐章镜像），无需注册；英文。",
+   "covers": "Ch.5 Electric Charges and Fields (Coulomb's law, electric field), Ch.6 Gauss's Law, Ch.7 Electric Potential, Ch.8 Capacitance, Ch.9 Current and Resistance, Ch.10 Direct-Current Circuits, Ch.11 Magnetic Forces and Fields, Ch.12 Sources of Magnetic Fields (incl. Ampère's law), Ch.13 Electromagnetic Induction, Ch.14 Inductance, Ch.15 Alternating-Current Circuits, Ch.16 Electromagnetic Waves (incl. Maxwell's Equations).",
+   "access": "Open and free on LibreTexts (chapter-by-chapter mirror of OpenStax CC BY textbook), no registration required; in English.",
    "publisher": "OpenStax（Rice University）/ Physics LibreTexts",
    "reupload": false,
    "evidence": {
@@ -67,8 +67,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Class Topics 按周列出课堂主题（第 1 周 Introduction to TEAL; Fields; Electric charge; Electric fields; Dipoles; Continuous charge distributions 起），另有 Readings、Class Activities、Experiments、Problem Solving、Class Slides 六类材料；属 MIT 电磁学标准课，覆盖静电场、高斯定律、电势与电容、电流与电阻、磁场与安培定律、电磁感应与麦克斯韦方程组。",
-   "access": "MIT OpenCourseWare 免费开放（讲义、课堂活动、实验、习题与解答、课堂幻灯片），无需注册；英文；讲次页面另可下载视频与 transcript（本轮未逐讲核对字幕）。",
+   "covers": "Class Topics lists weekly classroom themes (starting Week 1 Introduction to TEAL; Fields; Electric charge; Electric fields; Dipoles; Continuous charge distributions), plus six material types: Readings, Class Activities, Experiments, Problem Solving, and Class Slides; standard MIT electromagnetism course covering electrostatics, Gauss's law, electric potential and capacitance, current and resistance, magnetic fields and Ampère's law, electromagnetic induction, and Maxwell's equations.",
+   "access": "Free and open on MIT OpenCourseWare (lecture notes, in-class activities, labs, problem sets with solutions, lecture slides), no registration required; in English; session pages also offer video and transcript downloads (subtitles not checked per lecture in this round).",
    "publisher": "MIT OpenCourseWare（MIT 物理系教学团队）",
    "reupload": false,
    "evidence": {
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "库仑定律与电场",
+   "topic": "Coulomb's law & electric fields",
    "stage": "core",
    "zh": [
     {
@@ -92,13 +92,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.5 Electric Charges and Fields（库仑定律、电场、连续电荷分布的场）",
+     "section": "Ch. 5 Electric Charges and Fields (Coulomb's law, electric field, fields of continuous charge distributions)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "高斯定律",
+   "topic": "Gauss's law",
    "stage": "core",
    "zh": [
     {
@@ -115,13 +115,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.6 Gauss's Law（通量、定理表述与对称性应用）",
+     "section": "Ch. 6 Gauss's Law (flux, statement of the law, and symmetry applications)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "电势与电容",
+   "topic": "electric potential & capacitance",
    "stage": "core",
    "zh": [
     {
@@ -138,13 +138,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.7 Electric Potential；Ch.8 Capacitance（含电介质与储能）",
+     "section": "Ch. 7 Electric Potential; Ch. 8 Capacitance (including dielectrics and energy storage)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "电流与电阻",
+   "topic": "current & resistance",
    "stage": "core",
    "zh": [
     {
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "topic": "磁场与安培定律",
+   "topic": "magnetic fields & Ampere's law",
    "stage": "core",
    "zh": [
     {
@@ -184,13 +184,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.11 Magnetic Forces and Fields；Ch.12 Sources of Magnetic Fields（毕奥-萨伐尔定律与安培定律）",
+     "section": "Ch. 11 Magnetic Forces and Fields; Ch. 12 Sources of Magnetic Fields (Biot-Savart law and Ampère's law)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "电磁感应",
+   "topic": "electromagnetic induction",
    "stage": "core",
    "zh": [
     {
@@ -213,7 +213,7 @@
    ]
   },
   {
-   "topic": "麦克斯韦方程组的积分形式",
+   "topic": "integral form of Maxwell's equations",
    "stage": "core",
    "zh": [
     {
@@ -230,13 +230,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.16 Electromagnetic Waves 中的 Maxwell's Equations 一节（位移电流与四个方程的积分形式）",
+     "section": "Maxwell's Equations section in Ch. 16 Electromagnetic Waves (displacement current and integral form of the four equations)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "电磁波初步",
+   "topic": "introductory electromagnetic waves",
    "stage": "core",
    "zh": [
     {
@@ -248,7 +248,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.16 Electromagnetic Waves（电磁波谱、能量与动量、偏振）",
+     "section": "Ch. 16 Electromagnetic Waves (electromagnetic spectrum, energy and momentum, polarization)",
      "extent": "covered"
     }
    ]
@@ -274,11 +274,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Ch.5 → Ch.6 → Ch.7 → Ch.8 → Ch.9 → Ch.11 → Ch.12 → Ch.13 → Ch.16 读：先静电场（库仑/高斯/电势/电容），再稳恒电流，再磁场与安培定律，最后电磁感应与麦克斯韦方程组、电磁波；Ch.10、Ch.14、Ch.15（直流/交流电路、电感）可略读作背景。"
+     "read": "Read in order: Ch. 5 → Ch. 6 → Ch. 7 → Ch. 8 → Ch. 9 → Ch. 11 → Ch. 12 → Ch. 13 → Ch. 16: first electrostatics (Coulomb/Gauss/potential/capacitance), then steady currents, then magnetic fields and Ampère's law, and finally electromagnetic induction, Maxwell's equations, and electromagnetic waves; Ch. 10, Ch. 14, and Ch. 15 (DC/AC circuits, inductance) can be skimmed as background."
     },
     {
      "source": "en2",
-     "read": "配合 8.02 的 Class Topics 与 Class Slides 做实验/演示对照（如第 1-2 周的场与连续电荷分布），补讲课之外的实验现象与解题训练。"
+     "read": "Paired with 8.02 Class Topics and Class Slides, compare against labs/demos (such as Weeks 1–2 fields and continuous charge distributions) to supplement experimental phenomena and problem-solving practice beyond lectures."
     }
    ],
    "gaps": []

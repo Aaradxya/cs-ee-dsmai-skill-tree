@@ -10,8 +10,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "第 1 章验证全视（流程/周期/检查点）、第 2 章验证策略、第 3 章验证方法（定向/随机/覆盖率驱动随机/TLM/断言；静态检查含语法/语义/跨时钟域/形式验证）、第 4–5 章验证计划与管理、第 6 章验证结构、第 7 章起 SystemVerilog 环境与 UVM。",
-   "access": "电子工业出版社正式商品页，纸质书定价 ¥99.0（2018 年版，560 页）；全文需购买，未购买。目录可公开核对。",
+   "covers": "Ch. 1 verification overview (flow/cycle/checkpoints), Ch. 2 verification strategy, Ch. 3 verification methodologies (directed/random/coverage-driven random/TLM/assertions; static checks including syntax/semantics/CDC/formal verification), Chs. 4–5 verification planning and management, Ch. 6 verification architecture, Ch. 7 onward SystemVerilog environments and UVM.",
+   "access": "Official product page on Publishing House of Electronics Industry, print book priced at ¥99.0 (2018 ed., 560 pages); full text requires purchase, not purchased. TOC publicly verifiable.",
    "publisher": "刘斌（路桑），电子工业出版社",
    "evidence": {
     "url": "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=51890",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以 difftest 协同仿真、波形调试为主的处理器功能验证；不含 SVA/断言、覆盖率驱动随机、UVM 与形式验证/等价性检查。",
-   "access": "讲义与 B 站录播免费；实验需 Linux 与开源 EDA。",
+   "covers": "Processor functional verification centered on difftest co-simulation and waveform debugging; excludes SVA/assertions, coverage-driven randomization, UVM, and formal verification/equivalence checking.",
+   "access": "Lecture notes and Bilibili recordings are free; labs require Linux and open-source EDA.",
    "publisher": "“一生一芯”教学团队",
    "evidence": {
     "url": "https://ysyx.oscc.cc/docs/",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Accellera UVM 1.2 User's Guide（官方完整免费指南）",
+   "title": "Accellera UVM 1.2 User's Guide (official complete free guide)",
    "url": "https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "测试平台架构、事务级建模、driver/monitor/sequencer/agent/env、受约束随机激励、scoreboard/检查、功能覆盖率、验证组件复用；UVM 1.2 API。",
-   "access": "Accellera 官方免费 PDF，无需注册；2015 年版本，需对照 IEEE 1800.2 现代实现。",
+   "covers": "Testbench architecture, transaction-level modeling, driver/monitor/sequencer/agent/env, constrained random stimulus, scoreboard/checking, functional coverage, and verification component reuse; UVM 1.2 API.",
+   "access": "Free official Accellera PDF, no registration required; 2015 edition, should be cross-checked against modern IEEE 1800.2 implementations.",
    "publisher": "Accellera Systems Initiative",
    "evidence": {
     "url": "https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf",
@@ -56,13 +56,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "YosysHQ SBY：Getting started（形式验证入门）",
+   "title": "YosysHQ SBY: Getting started (introduction to formal verification)",
    "url": "https://yosyshq.readthedocs.io/projects/sby/en/latest/quickstart.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "用 SBY 写形式属性、运行 k-induction/ BMC、读反例与覆盖率；以 FIFO 等小设计为例。",
-   "access": "免费文档；需安装 Yosys/SBY 开源工具链。",
+   "covers": "Write formal properties with SBY, run k-induction/BMC, and read counterexamples and coverage; illustrated on small designs such as a FIFO.",
+   "access": "Free documentation; requires installing the Yosys/SBY open-source toolchain.",
    "publisher": "YosysHQ",
    "evidence": {
     "url": "https://yosyshq.readthedocs.io/projects/sby/en/latest/quickstart.html",
@@ -73,13 +73,13 @@
   {
    "key": "r7-en3",
    "lang": "en",
-   "title": "YosysHQ EQY: EQuivalence checking with Yosys — Getting Started（官方文档）",
+   "title": "YosysHQ EQY: EQuivalence checking with Yosys — Getting Started (official documentation)",
    "url": "https://yosyshq.readthedocs.io/projects/eqy/en/latest/quickstart.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "等价性检查（LEC）入门：gold/gate 两个设计的划分、用 .eqy 配置写 Yosys 脚本分别处理参考设计与待检网表、分区匹配、反例定位（以一个综合后功能被改坏的例子演示失配），以及 X 传播与 safe-replacement 等价。",
-   "access": "YosysHQ 官方文档免费；需安装 Yosys/EQY 开源工具链；英文。",
+   "covers": "Introduction to Logic Equivalence Checking (LEC): partitioning of gold/gate designs, writing Yosys scripts via .eqy configurations to process the reference design and netlist under test separately, partition matching, counterexample localization (demonstrating a mismatch with an example whose functionality was corrupted after synthesis), as well as X-propagation and safe-replacement equivalence.",
+   "access": "Official YosysHQ documentation free; requires installing the Yosys/EQY open-source toolchain; in English.",
    "publisher": "YosysHQ GmbH",
    "reupload": false,
    "evidence": {
@@ -97,8 +97,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "读第4章属性验证的组合锁示例，再读第8章形式化等价性验证；比较验证单个实现的属性与验证两个实现功能等价的目标。",
-   "access": "已核中文版本及公开目录；目录免费，完整教材须购买或合法借阅，本轮未读收费全文。",
+   "covers": "Read the Chapter 4 combination-lock example for property verification, then read Chapter 8 on formal equivalence checking; compare the goals of verifying a property of a single implementation versus verifying functional equivalence between two implementations.",
+   "access": "Verified Chinese edition and public table of contents; table of contents is free, complete textbook must be purchased or legally borrowed, paid full text not read in this round.",
    "publisher": "作者或出版社官方来源",
    "evidence": {
     "url": "https://ebooks.cmpbook.com/detail?id=29267",
@@ -115,8 +115,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "SV 系统验证：第五周随机约束-1~4 与随机约束练习、第八周随机约束-1~4、第十周覆盖率概述/覆盖率种类/代码覆盖率/功能覆盖率-1~2 与覆盖率练习、第十二周断言-1~4；V1 Pro：第 7 周代码覆盖和功能覆盖率、第 8 周 UVM 总览和基础结构、第 9 周工厂机制和 TLM 通信、第 10 周从 SV 到 UVM 环境结构的过渡、第 11 周序列发送/序列组织、第 12 周 UVM 测试平台总结。",
-   "access": "B 站「路科芯院」机构号公开多 P 合集，视频可直接播放；中文授课；页面未提供字幕轨，字幕未核。合集标注「试学」，但所列分集均为公开可播的完整单集，不是只给课程介绍。",
+   "covers": "SV System Verification: Week 5 constrained randomization 1–4 and exercises, Week 8 constrained randomization 1–4, Week 10 coverage overview/types/code coverage/functional coverage 1–2 and coverage exercises, Week 12 assertions 1–4; V1 Pro: Week 7 code and functional coverage, Week 8 UVM overview and base structure, Week 9 factory mechanism and TLM communication, Week 10 transitioning from SV to UVM environment structure, Week 11 sequence dispatch and organization, Week 12 UVM testbench summary.",
+   "access": "Public multi-part playlist by the \"Luke Xinyuan\" organizational account on Bilibili, directly playable; taught in Chinese; no subtitle track provided on the page, subtitles unchecked. Labeled \"trial learning\", but all listed episodes are publicly playable full episodes rather than mere course previews.",
    "publisher": "路科芯院（路科验证，刘斌/路桑团队）B 站官方机构号",
    "reupload": false,
    "evidence": {
@@ -134,8 +134,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "形式化验证与仿真的区别、形式化验证适用设计、SVA 三种使用类型（assume/assert/cover）的标准写法与精简写法、property 命名习惯、JasperGold FPV 的验证环境/启动脚本/启动命令、复杂设计的分功能验证与状态空间削减。",
-   "access": "作者博客公开全文，无需注册；中文；文档含代码片段与 Tcl 脚本，不是视频。",
+   "covers": "Differences between formal verification and simulation, designs suited for formal verification, standard and shorthand syntax for the three SVA usage types (assume/assert/cover), property naming conventions, verification environment / startup scripts / launch commands for JasperGold FPV, and partitioned functional verification and state-space reduction for complex designs.",
+   "access": "Full text publicly available on the author's blog, no registration required; in Chinese; document contains code snippets and Tcl scripts, not videos.",
    "publisher": "Wenhui's Rotten Pen（IC 验证从业者技术博客）",
    "reupload": false,
    "evidence": {
@@ -153,8 +153,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "形式验证的两大应用（SVA 检查与 LEC 检查）、LEC 的基本单位逻辑锥、参考设计 Ref 与实现 Imp、综合/后端优化造成的寄存器合并/复制/打平/改名与 keypoint 映射、SVF 记录、Formality 的 setup/match/verify 流程与一份可裁剪的参考脚本。",
-   "access": "IC 技术圈专栏公开全文，无需注册；中文；文档含 Formality Tcl 脚本。",
+   "covers": "Two major applications of formal verification (SVA checks and LEC checks), logic cones as the basic unit of LEC, reference design (Ref) vs. implementation (Imp), register merging/duplication/flattening/renaming and keypoint mapping caused by synthesis/backend optimizations, SVF records, Formality's setup/match/verify flow, and a customizable reference script.",
+   "access": "Full text publicly available on the IC Tech Circle column, no registration required; in Chinese; document includes Formality Tcl scripts.",
    "publisher": "iLoveIC（IC 技术圈专栏）",
    "reupload": false,
    "evidence": {
@@ -167,7 +167,7 @@
  ],
  "topics": [
   {
-   "topic": "仿真与测试平台",
+   "topic": "Simulation & testbenches",
    "stage": "core",
    "zh": [
     {
@@ -188,10 +188,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文书系统讲测试平台；ysyx 提供真实处理器验证案例。"
+   "note": "The Chinese book systematically covers testbenches; YSYX provides a real processor verification case study."
   },
   {
-   "topic": "受约束随机激励",
+   "topic": "constrained-random stimulus",
    "stage": "core",
    "zh": [
     {
@@ -212,10 +212,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲 constrained random 与 sequence。；先看第五周/第八周的随机约束四讲建立 constraint/randomize/约束嵌套，再做第八周练习把约束用到激励生成；V1 Pro 第5周把随机约束与线程控制放在一起，第11周把随机激励组织成 sequence。这样「受约束随机激励」不只停在 randomize 语法，而是走到 sequence 级激励组织；与已有的 Accellera 指南 constrained random/sequences 章节可互相对照。"
+   "note": "Both sides teach constrained random and sequences.; First watch the four Week 5/Week 8 lectures on constrained randomization to build up constraint/randomize/nested constraints, then do the Week 8 exercise to apply constraints to stimulus generation; V1 Pro Week 5 pairs constrained randomization with thread control, and Week 11 organizes random stimulus into sequences. Thus \"constrained random stimulus\" goes beyond randomize syntax to sequence-level stimulus organization, pairing well with the constrained random/sequences chapters of the existing Accellera guide."
   },
   {
-   "topic": "断言与覆盖率",
+   "topic": "assertions & coverage",
    "stage": "core",
    "zh": [
     {
@@ -232,19 +232,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Assertions、functional coverage；SBY 的 SVA 属性",
+     "section": "Assertions, functional coverage; SVA properties in SBY",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "SVA 属性与 cover 语句",
+     "section": "SVA properties and cover statements",
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖 SVA 与覆盖率；SBY 补形式断言。；覆盖率部分从「覆盖率概述/种类」到代码覆盖率、功能覆盖率两讲，再到练习里实际添加并收集功能覆盖率；断言部分连讲四讲，覆盖 SVA 断言的使用。两者合起来覆盖「断言 + 覆盖率」这一项，且能落到练习；与已有 Accellera 指南的 assertions/functional coverage 章节互为中英文对照。"
+   "note": "Both sides cover SVA and coverage; SBY supplements formal assertions.; The coverage portion runs from \"coverage overview/types\" through two lectures on code coverage and functional coverage to actually adding and collecting functional coverage in exercises; the assertions portion spans four consecutive lectures covering SVA usage. Together they cover \"assertions + coverage\" and connect to hands-on exercises, serving as a Chinese/English counterpart to the assertions/functional coverage chapters of the existing Accellera guide."
   },
   {
-   "topic": "UVM 验证流程",
+   "topic": "UVM verification flow",
    "stage": "core",
    "zh": [
     {
@@ -261,14 +261,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "UVM 1.2 User's Guide 全书",
+     "section": "UVM 1.2 User's Guide (entire book)",
      "extent": "covered"
     }
    ],
-   "note": "中文书后段讲 UVM；英文官方指南是完整 UVM 流程。；这五周把 UVM 从「总览与基础结构」推到「工厂+TLM」「SV 环境过渡」「sequence 发送与组织」「测试平台总结」，正好对应 UVM 验证流程的骨架：环境组件与层次、组件创建与通信、sequence 驱动、测试平台收束。它不替代 Accellera 官方 UVM 1.2 指南（已有英文免费全文），但中文侧不再只有一本付费书；可以先用这五周建立可运行的流程，再用官方指南查 API 细节。"
+   "note": "The latter part of the Chinese book covers UVM; the official English guide is the complete UVM workflow.; These five weeks advance UVM from \"overview and infrastructure\" to \"factory + TLM,\" \"SV environment transition,\" \"sequence dispatch and organization,\" and \"testbench wrap-up,\" directly matching the backbone of a UVM verification workflow: environment components and hierarchy, component creation and communication, sequence driving, and testbench convergence. It does not replace Accellera's official UVM 1.2 guide (already available free in full in English), but the Chinese side no longer relies solely on a paid book; learners can use these five weeks to build a runnable workflow and then look up API details in the official guide."
   },
   {
-   "topic": "形式验证与等价性检查入门",
+   "topic": "introductory formal verification & equivalence checking",
    "stage": "core",
    "zh": [
     {
@@ -290,16 +290,16 @@
    "en": [
     {
      "source": "en2",
-     "section": "SBY 形式属性验证；不含 LEC",
+     "section": "SBY formal property verification; excludes LEC",
      "extent": "partial"
     },
     {
      "source": "r7-en3",
-     "section": "EQY Getting Started：gold/gate 划分、.eqy 配置、等价性失配定位、X 传播与 safe-replacement 等价",
+     "section": "EQY Getting Started: gold/gate partitioning, .eqy configuration, equivalence mismatch localization, X-propagation and safe-replacement equivalence",
      "extent": "covered"
     }
    ],
-   "note": "两侧都只有形式属性验证入门，缺等价性检查（LEC）教学。；旧的 en2（SBY）只讲属性检查（k-induction/BMC），缺等价性检查；EQY 官方 quickstart 正是用 gold 设计与被综合改坏的 gate 设计做等价性验证并定位失配，补上 LEC 这一半，两者合起来覆盖“形式验证与等价性检查入门”。；补充同语言具体教学章节，与既有主课组合学习。；这一项有两个概念，必须分开补：video-zh-formal 用 property + assume/assert/cover 和 JasperGold FPV 脚本讲属性验证；video-zh-lec 用 Ref/Imp、逻辑锥、keypoint 映射和 Formality 脚本讲等价性检查。两者合起来才是「形式验证与等价性检查入门」；只读其中一篇会缺另一半。已有英文 SBY/EQY 文档仍可作工具练习，但中文侧现在有可读的完整流程。"
+   "note": "Both sides only have an introduction to formal property verification and lack equivalence checking (LEC) instruction.; The old en2 (SBY) only covered property checking (k-induction/BMC) and lacked equivalence checking; EQY's official quickstart performs equivalence verification between a gold design and a synthesis-corrupted gate design and localizes mismatches, filling in the LEC half so both together cover \"introduction to formal verification and equivalence checking.\"; Supplemented with specific same-language instructional chapters to study alongside the existing main course.; This item has two concepts that must be supplemented separately: video-zh-formal teaches property verification using property + assume/assert/cover and JasperGold FPV scripts; video-zh-lec teaches equivalence checking using Ref/Imp, logic cones, keypoint mapping, and Formality scripts. Only together do they form \"introduction to formal verification and equivalence checking\"; reading only one misses the other half. The existing English SBY/EQY docs remain useful for tool practice, but the Chinese side now has a readable end-to-end workflow."
   }
  ],
  "routes": {
@@ -330,11 +330,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 UVM 指南搭 agent/env/sequence，写 constrained random 与 coverage，跑回归。"
+     "read": "Build an agent/env/sequence following the UVM guide, write constrained-random tests and coverage, and run regressions."
     },
     {
      "source": "en2",
-     "read": "用 SBY quickstart 写 SVA 属性并读反例。"
+     "read": "Use the SBY quickstart to write SVA properties and inspect counterexamples."
     },
     {
      "source": "r7-en3",
@@ -447,7 +447,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "硬件设计验证",
- "description": "仿真与测试平台、受约束随机激励、断言与覆盖率、UVM 验证流程；形式验证与等价性检查入门。",
+ "description": "Simulation & testbenches; constrained-random stimulus; assertions & coverage; UVM verification flow; introductory formal verification & equivalence checking",
  "applied_additions": [
   "review/pi-additions/H.2.2.json@49ba5f2824",
   "review/verified-additions/H.2.2.json@7b68ff2ab1",

@@ -2,11 +2,11 @@
  "id": "I.1.2",
  "resource": {
   "tier": "website",
-  "title": "15.571 Generating Business Value from Information Technology（MIT OpenCourseWare，Sloan，含讲义 PDF、讨论题与项目）",
+  "title": "15.571 Generating Business Value from Information Technology (MIT OpenCourseWare, Sloan, with lecture notes PDF, discussion questions, and projects)",
   "url": "https://ocw.mit.edu/courses/15-571-generating-business-value-from-information-technology-spring-2009/",
   "lang": "en",
   "free": true,
-  "covers": "课程简介：'This course covers what every senior manager needs to know about using IT to enable strategy and get more value from IT... we take the strategic perspective of the general manager and study how leading firms get more value from their IT investments via digitization of business processes.' 讲义目录逐讲给出：Aligning IT with business strategy、business operating models（Unification / Diversification / Replication / Coordination）、IT decision making、'IT governance: decisions, rights and accountability'、IT investment、project governance、enterprise architecture 与 change management——正好覆盖业务对齐、IT 治理、投资（组合）决策与组织变革；采购/服务管理（sourcing、ITIL）没有单独成讲，需要另补。",
+  "covers": "Course description: 'This course covers what every senior manager needs to know about using IT to enable strategy and get more value from IT... we take the strategic perspective of the general manager and study how leading firms get more value from their IT investments via digitization of business processes.' Lecture index gives lecture by lecture: Aligning IT with business strategy, business operating models (Unification / Diversification / Replication / Coordination), IT decision making, 'IT governance: decisions, rights and accountability', IT investment, project governance, enterprise architecture, and change management—directly covering business alignment, IT governance, investment (portfolio) decision-making, and organizational change; procurement/service management (sourcing, ITIL) does not have standalone lectures and needs separate supplementation.",
   "verified": true
  },
  "zh_alt": null,

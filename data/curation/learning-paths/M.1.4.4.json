@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 14 章 重积分 (1)–(5)：二重／三重积分、区域分割、极座标与柱／球座标换元；第 15 章 向量场 (1)–(5)：向量场、线积分、通量与散度；第 16 章 向量微积分 (1)–(4)：Green、Gauss（散度）与 Stokes 定理。",
-   "access": "免费观看与下载 64 讲 MP4，附讲义及参考答案；繁体中文授课。影片字幕未核对。",
+   "covers": "Ch. 14 Multiple Integrals (1)–(5): double/triple integrals, domain partitioning, polar and cylindrical/spherical coordinate substitutions; Ch. 15 Vector Fields (1)–(5): vector fields, line integrals, flux and divergence; Ch. 16 Vector Calculus (1)–(4): Green's, Gauss's (divergence), and Stokes' theorems.",
+   "access": "Free to watch and download 64 MP4 lectures, with lecture notes and reference solutions; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：朱桦）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/100S111",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§43 积分与求导的交换性、乘积空间；§44 乘积测度与 Fubini 定理；§45 抽象换元积分与 Borel 测度正则性；§46 常用换元积分、子流形上的积分；§47 子流形上的积分计算与 Stokes 定理；§49 散度定理与 Green 公式。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§43 Commutativity of integration and differentiation, product spaces; §44 Product measures and Fubini's theorem; §45 Abstract change of variables and regularity of Borel measures; §46 Standard change of variables, integration on submanifolds; §47 Computing integrals on submanifolds and Stokes' theorem; §49 Divergence theorem and Green's formula.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Unit 3：Double Integrals and Line Integrals in the Plane（Part A 二重积分、Part B 向量场与线积分、Part C Green 定理）；Unit 4：Triple Integrals and Surface Integrals in 3-Space（Part A 三重积分、Part B 通量与散度定理、Part C 空间线积分与 Stokes 定理）。",
-   "access": "OCW 免费，无需注册；每讲有录影、讲稿、例题与解答，单元有习题与考试。影片字幕未逐一核对。",
+   "covers": "Unit 3: Double Integrals and Line Integrals in the Plane (Part A double integrals, Part B vector fields and line integrals, Part C Green's theorem); Unit 4: Triple Integrals and Surface Integrals in 3-Space (Part A triple integrals, Part B flux and the divergence theorem, Part C line integrals in space and Stokes' theorem).",
+   "access": "Free on OCW, no registration required; each lecture has recordings, notes, worked examples, and solutions, and units have problem sets and exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Prof. Denis Auroux 等）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第 5 章：5.1 矩形区域二重积分、5.2 一般区域二重积分（区域分割）、5.3 极座标、5.4 三重积分、5.5 柱／球座标、5.7 换元与雅可比行列式；第 6 章：6.1 向量场、6.2 线积分、6.4 Green 定理、6.5 散度与旋度、6.6 曲面积分、6.7 Stokes 定理、6.8 散度定理。",
-   "access": "OpenStax 免费在线全文（CC BY），无需注册；英文正文与习题。",
+   "covers": "Ch. 5: 5.1 double integrals over rectangles, 5.2 double integrals over general regions (domain partitioning), 5.3 polar coordinates, 5.4 triple integrals, 5.5 cylindrical/spherical coordinates, 5.7 change of variables and Jacobian determinants; Ch. 6: 6.1 vector fields, 6.2 line integrals, 6.4 Green's theorem, 6.5 divergence and curl, 6.6 surface integrals, 6.7 Stokes' theorem, 6.8 Divergence Theorem.",
+   "access": "Free online full text on OpenStax (CC BY), no registration required; English text and exercises.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-3/pages/5-introduction",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "二重",
+   "topic": "Double integrals",
    "stage": "core",
    "zh": [
     {
@@ -99,10 +99,10 @@
      "extent": "covered"
     }
    ],
-   "note": "「二重」按二重积分理解（含矩形与一般区域）；中文影片第 14 章与英文 Unit 3 Part A／OpenStax 5.1–5.2 对应。"
+   "note": "\"Double\" is understood as double integrals (over rectangles and general regions); Chinese video Ch. 14 corresponds to English Unit 3 Part A / OpenStax 5.1–5.2."
   },
   {
-   "topic": "三重积分",
+   "topic": "triple integrals",
    "stage": "core",
    "zh": [
     {
@@ -128,10 +128,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 14 章把二重与三重积分放在同一重积分单元；英文 18.02 把三重积分放在 Unit 4 Part A，OpenStax 5.4–5.5 另列。"
+   "note": "Chinese Ch. 14 groups double and triple integrals in the same multiple-integrals unit; English 18.02 places triple integrals in Unit 4 Part A, and OpenStax 5.4–5.5 lists them separately."
   },
   {
-   "topic": "区域分割",
+   "topic": "region decomposition",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "5.2 Double Integrals over General Regions（把一般区域分割成简单区域）",
+     "section": "5.2 Double Integrals over General Regions (partitioning general regions into simple regions)",
      "extent": "covered"
     },
     {
@@ -157,10 +157,10 @@
      "extent": "covered"
     }
    ],
-   "note": "「区域分割」不是独立算法，而是把积分区域切成可累次积分的简单块；中文第 14 章与英文 5.2 都以此方式讲一般区域。"
+   "note": "\"Domain decomposition\" is not an independent algorithm, but rather partitioning the integration region into simple blocks suitable for iterated integrals; both Chinese Ch. 14 and English 5.2 teach general regions this way."
   },
   {
-   "topic": "换元与雅可比行列式",
+   "topic": "change of variables & Jacobian determinant",
    "stage": "core",
    "zh": [
     {
@@ -182,14 +182,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit 3 Part A; Unit 4 Part A（极／柱／球座标）",
+     "section": "Unit 3 Part A; Unit 4 Part A (polar/cylindrical/spherical coordinates)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片按极／柱／球座标的 Jacobian 因子讲换元，于品 §45 给抽象换元定理；英文 OpenStax 5.7 明确讲一般换元与 Jacobian，18.02 的座标换元为应用版本。"
+   "note": "Chinese videos teach change of variables via Jacobian factors in polar/cylindrical/spherical coordinates, and Yu Pin §45 gives the abstract change-of-variables theorem; English OpenStax 5.7 explicitly teaches general substitution and the Jacobian, while 18.02's coordinate substitution is the applied version."
   },
   {
-   "topic": "曲线与曲面积分",
+   "topic": "line & surface integrals",
    "stage": "core",
    "zh": [
     {
@@ -215,10 +215,10 @@
      "extent": "covered"
     }
    ],
-   "note": "曲线积分与曲面积分合并映射；中文第 15–16 章、于品 §46–§47 与英文 18.02 Unit 3 Part B／Unit 4 Part C、OpenStax 6.2／6.6 对应。"
+   "note": "Line integrals and surface integrals are mapped together; Chinese Ch. 15–16 and Yu Pin §46–§47 correspond to English 18.02 Unit 3 Part B / Unit 4 Part C and OpenStax 6.2/6.6."
   },
   {
-   "topic": "梯度/散度/旋度",
+   "topic": "gradient/divergence/curl",
    "stage": "core",
    "zh": [
     {
@@ -240,14 +240,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit 3 Part B（梯度）；Unit 4 Part B（散度）",
+     "section": "Unit 3 Part B (gradient); Unit 4 Part B (divergence)",
      "extent": "covered"
     }
    ],
-   "note": "中文把梯度、散度、旋度分散在向量场与向量微积分两章；英文 OpenStax 6.5 集中讲散度与旋度，18.02 另有梯度与通量。"
+   "note": "Chinese splits gradient, divergence, and curl across two chapters on vector fields and vector calculus; English OpenStax 6.5 covers divergence and curl together, while 18.02 additionally covers gradient and flux."
   },
   {
-   "topic": "Green/Gauss/Stokes定理",
+   "topic": "Green/Gauss/Stokes theorems",
    "stage": "core",
    "zh": [
     {
@@ -273,7 +273,7 @@
      "extent": "covered"
     }
    ],
-   "note": "三大定理分布在中文第 16 章与于品 §47／§49；英文 18.02 三个 Part 与 OpenStax 6.4／6.7／6.8 逐一定位。"
+   "note": "The three major theorems are located in Chinese Ch. 16 and Yu Pin §47/§49, and pinpointed individually in the three Parts of English 18.02 and OpenStax 6.4/6.7/6.8."
   }
  ],
  "routes": {
@@ -338,6 +338,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "多元积分与向量分析",
- "description": "二重、三重积分，区域分割、换元与雅可比行列式，曲线与曲面积分、梯度/散度/旋度、Green/Gauss/Stokes定理。",
+ "description": "Double integrals; triple integrals; region decomposition; change of variables & Jacobian determinant; line & surface integrals; gradient/divergence/curl; Green/Gauss/Stokes theorems",
  "applied_additions": []
 }

@@ -2,11 +2,11 @@
  "id": "C.3.4",
  "resource": {
   "tier": "website",
-  "title": "Software-Defined Networks: A Systems Approach（Peterson, Cascone, O'Connor, Vachuska, Davie；免费在线教材站点）",
+  "title": "Software-Defined Networks: A Systems Approach (Peterson, Cascone, O'Connor, Vachuska, Davie; free online textbook site)",
   "url": "https://sdn.systemsapproach.org/",
   "lang": "en",
   "free": true,
-  "covers": "免费在线书，章节为 Introduction（SDN 的定义与技术景观）、Use Cases（网络虚拟化、交换 fabric、WAN 流量工程、SD-WAN）、Basic Architecture（控制平面/数据平面与控制器接口）、Bare-Metal Switches 与 Switch OS（可编程转发、流水线、P4 式可编程解析/匹配动作）、Network OS 与 Leaf-Spine Fabric（配置与自动化）、Network Virtualization、Access Networks、Future of SDN，另附 Hands-on Programming 实验；覆盖控制/数据平面、配置与自动化、可编程转发，网络测量只在用例中间接涉及。",
+  "covers": "Free online book with chapters on Introduction (SDN definition and technology landscape), Use Cases (network virtualization, switching fabrics, WAN traffic engineering, SD-WAN), Basic Architecture (control/data plane and controller interfaces), Bare-Metal Switches and Switch OS (programmable forwarding, pipelines, P4-style programmable match-action parsing), Network OS and Leaf-Spine Fabric (configuration and automation), Network Virtualization, Access Networks, and Future of SDN, plus Hands-on Programming labs; covers control/data planes, configuration and automation, and programmable forwarding, with network measurement touched on only indirectly in use cases.",
   "verified": true
  },
  "zh_alt": null,

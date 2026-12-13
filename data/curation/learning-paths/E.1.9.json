@@ -2,7 +2,7 @@
  "id": "E.1.9",
  "checkedAt": "2026-11-22",
  "name": "激光原理与技术",
- "description": "受激辐射与粒子数反转、光学谐振腔与模式、高斯光束、增益饱和与激光器速率方程、调Q与锁模、典型激光器、激光调制与偏转、激光应用概述。",
+ "description": "Stimulated emission & population inversion; optical resonators & modes; Gaussian beams; gain saturation & laser rate equations; Q-switching & mode-locking; canonical laser types; laser modulation & deflection; laser applications overview",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程页“课程概述”给出的章节结构：第一部分“激光原理”四章——第 1 章 激光基本原理、第 2 章 开放谐振腔、第 3 章 高斯光束及其特性、第 4 章 光与物质相互作用及激光器的工作特性（1-4 章共 43 个小节视频）；第二部分“激光技术”四章——第 5 章 激光调制技术、第 6 章 激光调Q技术、第 7 章 激光锁模技术、第 8 章 激光非线性效应（5-8 章共 35 个小节视频）。覆盖受激辐射与激光基本原理（第 1 章）、光学谐振腔与模式（第 2 章）、高斯光束（第 3 章）、工作特性（第 4 章）、调Q（第 6 章）、锁模（第 7 章）、激光调制（第 5 章）。局限：课程页的“课程大纲”栏为空，只能读到这八章的章名与每章小节数，没有小节标题；第 4 章章名没有写“速率方程/增益饱和”，第 5 章章名只有“激光调制”没有“偏转”，全课没有讲典型激光器与应用综述的章。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书付费）。页面标注“国家精品在线开放课程认定”“一流课程”“智慧慕课”。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Chapter structure given in \"Course Overview\" on the course page: Part 1 \"Laser Principles\" (4 chapters)—Ch 1 Basic Principles of Lasers, Ch 2 Open Resonators, Ch 3 Gaussian Beams and Their Characteristics, Ch 4 Light-Matter Interaction and Operating Characteristics of Lasers (43 section videos total across Ch 1-4); Part 2 \"Laser Technology\" (4 chapters)—Ch 5 Laser Modulation Technology, Ch 6 Laser Q-Switching Technology, Ch 7 Laser Mode-Locking Technology, Ch 8 Laser Nonlinear Effects (35 section videos total across Ch 5-8). Covers stimulated emission and basic laser principles (Ch 1), optical resonators and modes (Ch 2), Gaussian beams (Ch 3), operating characteristics (Ch 4), Q-switching (Ch 6), mode locking (Ch 7), and laser modulation (Ch 5). Limitation: the \"Syllabus\" field on the course page is empty, so only these eight chapter titles and per-chapter section counts are readable without section titles; Ch 4's title does not mention \"rate equations/gain saturation\", Ch 5's title only has \"laser modulation\" without \"deflection\", and the course has no chapters reviewing typical lasers or applications.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate paid). Page labeled \"National High-Quality Online Open Course\", \"First-Class Course\", and \"Smart MOOC\". Taught in Chinese; subtitles unchecked (platform does not display subtitle info).",
    "publisher": "电子科技大学（课程页标注开课学校；参考资料：余学才、刘志军、李琨《激光原理与技术》科学出版社，A. Yariv《量子电子学》，周炳琨、高以智《激光原理》国防工业出版社）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程页“授课目标”下的知识点目标逐条列出：1 掌握自发辐射、受激辐射和受激吸收等概念，掌握激光产生的基本原理、激光器的基本结构和类型、激光的基本特性；2 掌握激光横模、纵模、谐振腔损耗、Q 值、腔内光子寿命等概念，了解开放式光学谐振腔的结构、稳定性以及激光束特性；3 掌握激光振荡动力学特性，包括激光振荡的建立、驰豫振荡、三能级与四能级激光系统、增益饱和、谱线、阈值特性和斜率效率；4 掌握选模、调Q和锁模等典型激光单元技术的原理和实验实现；5 了解典型激光器件及其典型应用，学科前沿动态。覆盖“典型激光器”（目标 5 与目标 1“激光器的基本结构和类型”）与“激光应用概述”（目标 5），并把增益饱和、阈值特性列进目标 3。局限：该课“课程大纲”栏为空，只有这份 5 条知识点目标，没有章节表，因此这些条目只能算课程目标级证据（本记录据此把“典型激光器”“激光应用概述”记为 partial）。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书付费）。页面标注“国家精品在线开放课程认定”“一流课程”。中文授课；字幕未核对。课程团队在 FAQ 里说明“尽量避免过深的理论分析和过繁杂的公式推导”。",
+   "covers": "Knowledge-point objectives under \"Teaching Objectives\" on the course page listed item by item: 1 Master concepts such as spontaneous emission, stimulated emission, and stimulated absorption, and master basic principles of laser generation, basic structures and types of lasers, and basic laser characteristics; 2 Master concepts such as transverse modes, longitudinal modes, resonator losses, Q-factor, and intracavity photon lifetime, and understand the structure, stability, and beam characteristics of open optical resonators; 3 Master laser oscillation dynamics, including buildup of laser oscillation, relaxation oscillation, three-level and four-level laser systems, gain saturation, spectral lines, threshold characteristics, and slope efficiency; 4 Master principles and experimental implementations of typical laser unit techniques such as mode selection, Q-switching, and mode locking; 5 Understand typical laser devices, their typical applications, and frontier developments in the discipline. Covers \"typical lasers\" (Objective 5 and Objective 1 \"basic structures and types of lasers\") and \"overview of laser applications\" (Objective 5), while listing gain saturation and threshold characteristics under Objective 3. Limitation: the course's \"Syllabus\" field is empty, leaving only these 5 knowledge-point objectives without a chapter directory, so these items serve as course-objective-level evidence only (accordingly, this record marks \"typical lasers\" and \"overview of laser applications\" as partial).",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate paid). Page labeled \"National High-Quality Online Open Course\" and \"First-Class Course\". Taught in Chinese; subtitles unchecked. In the FAQ, the course team notes they try to avoid overly deep theoretical analysis and excessively complex formula derivations.",
    "publisher": "厦门大学（课程页标注开课学校；教材：黄朝红等《激光原理与技术》数字教材，高等教育出版社；参考周炳琨《激光原理》、蓝信钜《激光技术》）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程大纲逐节渲染：二、光辐射与激光原理（2.1 电磁波谱与光辐射、2.2 辐射度与光度学基本知识、2.3 激光原理）；三、光束的传播（3.2 光束在电光晶体中的传播、3.3 光波在声光晶体中的传播、3.4 光波在磁光介质中的传播）；四、光束的调制与扫描技术（4.1 光束调制的原理、4.2 电光调制、4.3 声光调制、4.4 磁光调制、4.5 直接调制、4.6 光束扫描相关技术）。用于覆盖“激光调制与偏转”：调制（电光/声光/磁光/直接调制）与偏转（4.6 光束扫描相关技术）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（24 周，2020/02/18-2020/07/31 已结课，5000+ 人选课）。中文授课；字幕未核对。",
+   "covers": "Rendered section-by-section course syllabus: II. Optical Radiation and Laser Principles (2.1 Electromagnetic Spectrum and Optical Radiation, 2.2 Fundamentals of Radiometry and Photometry, 2.3 Laser Principles); III. Beam Propagation (3.2 Beam Propagation in Electro-Optic Crystals, 3.3 Optical Wave Propagation in Acousto-Optic Crystals, 3.4 Optical Wave Propagation in Magneto-Optic Media); IV. Beam Modulation and Scanning Technology (4.1 Principles of Beam Modulation, 4.2 Electro-Optic Modulation, 4.3 Acousto-Optic Modulation, 4.4 Magneto-Optic Modulation, 4.5 Direct Modulation, 4.6 Technologies Related to Beam Scanning). Used to cover \"laser modulation and deflection\": modulation (electro-optic/acousto-optic/magneto-optic/direct modulation) and deflection (4.6 beam scanning technologies).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (24 weeks, 2020/02/18-2020/07/31, concluded, 5000+ enrolled). Taught in Chinese; subtitles not verified.",
    "publisher": "西南科技大学（周自刚、陈浩、穆俊儒）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Principles of Lasers, Fifth Edition（Orazio Svelto, Springer 2010）— 出版社官方前置页 PDF（含完整目录）",
+   "title": "Principles of Lasers, Fifth Edition (Orazio Svelto, Springer 2010) — publisher official front-matter PDF (with full table of contents)",
    "url": "https://link.springer.com/book/10.1007/978-1-4419-1302-9",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "目录（逐节）：1 Introductory Concepts（1.1 Spontaneous and Stimulated Emission, Absorption、1.2 The Laser Idea、1.3 Pumping Schemes、1.4 Properties of Laser Beams、1.5 Types of Lasers）；2 Interaction of Radiation with Atoms and Ions（2.3 Spontaneous Emission、2.4 Absorption and Stimulated Emission、2.5 Line Broadening Mechanisms、2.8 Saturation——2.8.1 Saturation of Absorption: Homogeneous Line、2.8.2 Gain Saturation: Homogeneous Line）；4 Ray and Wave Propagation Through Optical Media（4.5 Fabry-Perot Interferometer、4.6 Diffraction Optics in the Paraxial Approximation、4.7 Gaussian Beams）；5 Passive Optical Resonators（5.2 Eigenmodes and Eigenvalues、5.3 Photon Lifetime and Cavity Q、5.4 Stability Condition、5.5 Stable Resonators、5.6 Unstable Resonators）；7 Continuous Wave Laser Behavior（7.1 Introduction、7.2 Rate Equations、7.3 Threshold Conditions and Output Power: Four-Level Laser、7.4 Threshold Condition and Output Power: Quasi-Three-Level Laser、7.5 Optimum Output Coupling、7.7 Reasons for Multimode Oscillation、7.8 Single-Mode Selection）；8 Transient Laser Behavior（8.2 Relaxation Oscillations、8.4 Q-Switching、8.5 Gain Switching、8.6 Mode-Locking、8.7 Cavity Dumping）；9 Solid-State, Dye, and Semiconductor Lasers（9.2 Solid-State Lasers、9.3 Dye Lasers、9.4 Semiconductor Lasers）；10 Gas, Chemical, Free Electron, and X-Ray Lasers（10.2 Gas Lasers、10.3 Chemical Lasers、10.4 The Free-Electron Laser）；12 Laser Beam Transformation（12.3 Laser Amplification、12.4 Second-Harmonic Generation、12.5 Pulse Compression/Expansion）。不覆盖：激光调制与偏转（只有 8.4.2 调Q 里用到电光/声光效应），也没有应用综述章（只有 9.4.8 半导体激光器应用一小节）。",
-   "access": "付费教材：Springer 只公开前置页与完整目录 PDF（免费），正文需购买或按章订阅；价格未核，正文未读。英文。",
+   "covers": "Table of Contents (by section): 1 Introductory Concepts (1.1 Spontaneous and Stimulated Emission, Absorption, 1.2 The Laser Idea, 1.3 Pumping Schemes, 1.4 Properties of Laser Beams, 1.5 Types of Lasers); 2 Interaction of Radiation with Atoms and Ions (2.3 Spontaneous Emission, 2.4 Absorption and Stimulated Emission, 2.5 Line Broadening Mechanisms, 2.8 Saturation—2.8.1 Saturation of Absorption: Homogeneous Line, 2.8.2 Gain Saturation: Homogeneous Line); 4 Ray and Wave Propagation Through Optical Media (4.5 Fabry-Perot Interferometer, 4.6 Diffraction Optics in the Paraxial Approximation, 4.7 Gaussian Beams); 5 Passive Optical Resonators (5.2 Eigenmodes and Eigenvalues, 5.3 Photon Lifetime and Cavity Q, 5.4 Stability Condition, 5.5 Stable Resonators, 5.6 Unstable Resonators); 7 Continuous Wave Laser Behavior (7.1 Introduction, 7.2 Rate Equations, 7.3 Threshold Conditions and Output Power: Four-Level Laser, 7.4 Threshold Condition and Output Power: Quasi-Three-Level Laser, 7.5 Optimum Output Coupling, 7.7 Reasons for Multimode Oscillation, 7.8 Single-Mode Selection); 8 Transient Laser Behavior (8.2 Relaxation Oscillations, 8.4 Q-Switching, 8.5 Gain Switching, 8.6 Mode-Locking, 8.7 Cavity Dumping); 9 Solid-State, Dye, and Semiconductor Lasers (9.2 Solid-State Lasers, 9.3 Dye Lasers, 9.4 Semiconductor Lasers); 10 Gas, Chemical, Free Electron, and X-Ray Lasers (10.2 Gas Lasers, 10.3 Chemical Lasers, 10.4 The Free-Electron Laser); 12 Laser Beam Transformation (12.3 Laser Amplification, 12.4 Second-Harmonic Generation, 12.5 Pulse Compression/Expansion). Not covered: laser modulation and deflection (electro-optic/acousto-optic effects only appear in 8.4.2 Q-switching), nor an applications survey chapter (only a short subsection 9.4.8 on semiconductor laser applications).",
+   "access": "Paid textbook: Springer only publicly provides front matter and full TOC PDFs (free), body text requires purchase or per-chapter subscription; price unchecked, body text unread. In English.",
    "publisher": "Orazio Svelto（Politecnico di Milano），Springer 第 5 版 2010",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Lasers: Fundamentals and Applications, Second Edition（K. Thyagarajan, Ajoy Ghatak；Springer 2010, Graduate Texts in Physics）— 出版社官方前置页 PDF（含完整目录）",
+   "title": "Lasers: Fundamentals and Applications, Second Edition (K. Thyagarajan, Ajoy Ghatak; Springer 2010, Graduate Texts in Physics) — publisher official front-matter PDF (with full table of contents)",
    "url": "https://link.springer.com/book/10.1007/978-1-4419-6442-7",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录：Part I 4 Einstein Coefficients and Light Amplification、5 Laser Rate Equations（5.2 The Two-Level System）、6 Semiclassical Theory of the Laser（6.2 Cavity Modes）、7 Optical Resonators（7.2 Modes of a Rectangular Cavity and the Open Planar Resonator、7.6 Longitudinal Mode Selection、7.7 Pulsed Operation of Lasers——7.7.1 Q-Switching、7.7.2 Techniques for Q-Switching、7.7.3 Mode Locking、7.8 Modes of Confocal Resonator System）；10 Properties of Lasers；11 Some Laser Systems（11.2 Ruby Lasers、11.3 Neodymium-Based Lasers——Nd:YAG/Nd:Glass、11.4 Titanium Sapphire Laser、11.5 He-Ne Laser、11.6 Argon Ion Laser、11.7 CO2 Laser、11.8 Dye Lasers）；12 Doped Fiber Amplifiers and Lasers；13 Semiconductor Lasers（含 13.8 VCSELs）；14 Optical Parametric Oscillators；Part II Some Important Applications of Lasers——15 Spatial Frequency Filtering and Holography、16 Laser-Induced Fusion、17 Light Wave Communications（17.2.1 Analog Modulation、17.2.2 Digital Modulation、17.3 Optical Fibers in Communication）。覆盖典型激光器（第 11-13 章）与激光应用（第 15-17 章），并在 17.2 讲光载波的模拟/数字调制。不覆盖：光束偏转（deflection/扫描）没有章节。",
-   "access": "付费教材：Springer 只公开前置页与目录（免费），正文需购买；价格未核，正文未读。英文。",
+   "covers": "Table of Contents: Part I 4 Einstein Coefficients and Light Amplification, 5 Laser Rate Equations (5.2 The Two-Level System), 6 Semiclassical Theory of the Laser (6.2 Cavity Modes), 7 Optical Resonators (7.2 Modes of a Rectangular Cavity and the Open Planar Resonator, 7.6 Longitudinal Mode Selection, 7.7 Pulsed Operation of Lasers—7.7.1 Q-Switching, 7.7.2 Techniques for Q-Switching, 7.7.3 Mode Locking, 7.8 Modes of Confocal Resonator System); 10 Properties of Lasers; 11 Some Laser Systems (11.2 Ruby Lasers, 11.3 Neodymium-Based Lasers—Nd:YAG/Nd:Glass, 11.4 Titanium Sapphire Laser, 11.5 He-Ne Laser, 11.6 Argon Ion Laser, 11.7 CO2 Laser, 11.8 Dye Lasers); 12 Doped Fiber Amplifiers and Lasers; 13 Semiconductor Lasers (including 13.8 VCSELs); 14 Optical Parametric Oscillators; Part II Some Important Applications of Lasers—15 Spatial Frequency Filtering and Holography, 16 Laser-Induced Fusion, 17 Light Wave Communications (17.2.1 Analog Modulation, 17.2.2 Digital Modulation, 17.3 Optical Fibers in Communication). Covers typical lasers (Chapters 11–13) and laser applications (Chapters 15–17), and covers analog/digital modulation of optical carriers in 17.2. Not covered: beam deflection/scanning has no chapter.",
+   "access": "Paid textbook: Springer only publicly provides front matter and TOC (free), body text requires purchase; price unchecked, body text unread. In English.",
    "publisher": "K. Thyagarajan, Ajoy Ghatak（Indian Institute of Technology Delhi），Springer 第 2 版 2010",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "受激辐射与粒子数反转",
+   "topic": "Stimulated emission & population inversion",
    "stage": "core",
    "zh": [
     {
@@ -114,7 +114,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "1.1 Spontaneous and Stimulated Emission, Absorption、2.4 Absorption and Stimulated Emission、7.2 Rate Equations（粒子数反转条件）",
+     "section": "1.1 Spontaneous and Stimulated Emission, Absorption; 2.4 Absorption and Stimulated Emission; 7.2 Rate Equations (population inversion conditions)",
      "extent": "covered"
     },
     {
@@ -125,7 +125,7 @@
    ]
   },
   {
-   "topic": "光学谐振腔与模式",
+   "topic": "optical resonators & modes",
    "stage": "core",
    "zh": [
     {
@@ -153,7 +153,7 @@
    ]
   },
   {
-   "topic": "高斯光束",
+   "topic": "Gaussian beams",
    "stage": "core",
    "zh": [
     {
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "topic": "增益饱和与激光器速率方程",
+   "topic": "gain saturation & laser rate equations",
    "stage": "core",
    "zh": [
     {
@@ -199,7 +199,7 @@
    ]
   },
   {
-   "topic": "调Q与锁模",
+   "topic": "Q-switching & mode-locking",
    "stage": "core",
    "zh": [
     {
@@ -227,7 +227,7 @@
    ]
   },
   {
-   "topic": "典型激光器",
+   "topic": "canonical laser types",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "topic": "激光调制与偏转",
+   "topic": "laser modulation & deflection",
    "stage": "core",
    "zh": [
     {
@@ -267,13 +267,13 @@
    "en": [
     {
      "source": "en2",
-     "section": "17.2 Carrier Wave Communication（17.2.1 Analog Modulation、17.2.2 Digital Modulation）——只讲光载波调制，没有光束偏转/扫描",
+     "section": "17.2 Carrier Wave Communication (17.2.1 Analog Modulation, 17.2.2 Digital Modulation)—covers only optical carrier modulation, without beam deflection/scanning",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "激光应用概述",
+   "topic": "laser applications overview",
    "stage": "core",
    "zh": [
     {
@@ -290,7 +290,7 @@
     },
     {
      "source": "en1",
-     "section": "9.4.8 Applications of Semiconductor Lasers（只有半导体激光器的应用一小节）",
+     "section": "9.4.8 Applications of Semiconductor Lasers (only one brief subsection on semiconductor laser applications)",
      "extent": "partial"
     }
    ]
@@ -314,9 +314,9 @@
     }
    ],
    "gaps": [
-    "增益饱和与激光器速率方程",
-    "典型激光器",
-    "激光应用概述"
+    "gain saturation & laser rate equations",
+    "canonical laser types",
+    "laser applications overview"
    ]
   },
   "en": {
@@ -324,15 +324,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先按 Svelto 教材的顺序学（只核到目录，正文需购买）：1.1 自发与受激辐射 → 2.4 吸收与受激辐射、2.5 谱线加宽、2.8 饱和（2.8.2 增益饱和）→ 4.6 傍轴衍射、4.7 高斯光束 → 5.2 本征模、5.3 光子寿命与腔 Q、5.4 稳定条件、5.5 稳定腔、5.6 非稳腔 → 7.2 速率方程、7.3 四能级阈值与输出功率、7.4 准三能级、7.5 最佳输出耦合、7.7 多模振荡、7.8 单模选择 → 8.2 弛豫振荡、8.4 调Q、8.5 增益开关、8.6 锁模、8.7 腔倒空 → 第 9、10 章典型激光器 → 12.3 激光放大、12.4 倍频。"
+     "read": "Follow Svelto's textbook sequence first (only TOC verified; full text requires purchase): 1.1 spontaneous and stimulated emission → 2.4 absorption and stimulated emission, 2.5 line broadening, 2.8 saturation (2.8.2 gain saturation) → 4.6 paraxial diffraction, 4.7 Gaussian beams → 5.2 eigenmodes, 5.3 photon lifetime and cavity Q, 5.4 stability conditions, 5.5 stable resonators, 5.6 unstable resonators → 7.2 rate equations, 7.3 four-level threshold and output power, 7.4 quasi-three-level, 7.5 optimum output coupling, 7.7 multimode oscillation, 7.8 single-mode selection → 8.2 relaxation oscillations, 8.4 Q-switching, 8.5 gain switching, 8.6 mode locking, 8.7 cavity dumping → Ch. 9–10 typical lasers → 12.3 laser amplification, 12.4 frequency doubling."
     },
     {
      "source": "en2",
-     "read": "再用 Thyagarajan & Ghatak 补器件与应用（只核到目录，正文需购买）：4 爱因斯坦系数 → 5 激光速率方程 → 7.7 脉冲运转（7.7.1 调Q、7.7.3 锁模）→ 11 Some Laser Systems（红宝石、Nd:YAG/Nd:玻璃、Ti:Sapphire、He-Ne、氩离子、CO2、染料）→ 12 光纤放大器与激光器 → 13 半导体激光器（含 VCSEL）→ Part II 应用三章：15 空间滤波与全息、16 激光聚变、17 光通信（17.2 光载波调制、17.10 光纤色散）。光束偏转英文材料缺，转中文 zh3 的 4.6 光束扫描相关技术。"
+     "read": "Next use Thyagarajan & Ghatak to cover devices and applications (only TOC verified; full text requires purchase): 4 Einstein coefficients → 5 laser rate equations → 7.7 pulsed operation (7.7.1 Q-switching, 7.7.3 mode locking) → 11 Some Laser Systems (ruby, Nd:YAG/Nd:glass, Ti:Sapphire, He-Ne, argon ion, CO2, dye) → 12 fiber amplifiers and lasers → 13 semiconductor lasers (including VCSELs) → Part II three application chapters: 15 spatial filtering and holography, 16 laser fusion, 17 optical communications (17.2 optical carrier modulation, 17.10 fiber dispersion). Beam deflection is missing in English materials; switch to Chinese zh3 Section 4.6 on beam scanning techniques."
     }
    ],
    "gaps": [
-    "激光调制与偏转"
+    "laser modulation & deflection"
    ]
   }
  },
@@ -397,30 +397,30 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "增益饱和与激光器速率方程",
+   "topic": "gain saturation & laser rate equations",
    "source": "en1",
-   "reason": "中文课把“光与物质相互作用及激光器的工作特性”合成一章（zh1 第 4 章），章名没有写速率方程与增益饱和，课程大纲栏为空、看不到小节；厦门大学课只在知识点目标 3 里提到增益饱和与阈值特性。中文站内四轮检索都没有找到把速率方程单列成章的公开课。Svelto 的 2.8.2 增益饱和与 7.2-7.5 速率方程、阈值、输出耦合是标准的推导级材料。",
+   "reason": "The Chinese course combines \"light-matter interaction and operating characteristics of lasers\" into a single chapter (zh1 Ch. 4), whose title does not mention rate equations or gain saturation, and the syllabus tab is empty so subsections cannot be viewed; the Xiamen University course only mentions gain saturation and threshold characteristics in knowledge objective 3. Four rounds of Chinese in-site searches found no public courses with a dedicated chapter on rate equations. Svelto 2.8.2 (gain saturation) and 7.2–7.5 (rate equations, threshold, output coupling) are standard derivation-level material.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "典型激光器",
+   "topic": "canonical laser types",
    "source": "en2",
-   "reason": "中文激光课里没有把“典型激光器”列成章的：电子科大 8 章只到激光原理与激光技术，厦门大学只在知识点目标 5 写“了解典型激光器件”，常州工学院的内容概述也只有“激光器的工作特性”。中文站内检索（含 higher.smartedu.cn 限定）没有命中逐种器件成章的课程。Thyagarajan & Ghatak 第 11 章按红宝石/Nd:YAG/Ti:Sapphire/He-Ne/氩离子/CO2/染料逐个讲，第 12、13 章是光纤与半导体激光器。",
+   "reason": "None of the Chinese laser courses dedicate a chapter to \"typical lasers\": UESTC's 8 chapters stop at laser principles and laser technology, Xiamen University only writes \"understand typical laser devices\" in knowledge objective 5, and Changzhou Institute of Technology's content summary only lists \"operating characteristics of lasers.\" In-site Chinese searches (including site-restricted higher.smartedu.cn) found no courses organized chapter-by-chapter by device type. Thyagarajan & Ghatak Ch. 11 covers ruby, Nd:YAG, Ti:Sapphire, He-Ne, argon-ion, CO2, and dye lasers one by one, and Ch. 12 and 13 cover fiber and semiconductor lasers.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "激光应用概述",
+   "topic": "laser applications overview",
    "source": "en2",
-   "reason": "中文侧只有课程目标级材料：厦门大学知识点目标 5“了解…及其典型应用，学科前沿动态”、常州工学院概述里列举加工/通信/测距/存储等应用，都不是章节。中文没有以激光应用为章的公开课。Thyagarajan & Ghatak 的 Part II（15 空间滤波与全息、16 激光聚变、17 光通信）是应用综述章。",
+   "reason": "On the Chinese side, only course-objective-level descriptions exist: Xiamen University's knowledge objective 5 (\"understand ... and its typical applications, frontier trends\") and Changzhou Institute of Technology's overview listing applications such as machining, communications, ranging, and storage—none of these are chapters. There is no open Chinese course dedicating a chapter to laser applications. Part II of Thyagarajan & Ghatak (15 Spatial Filtering and Holography, 16 Laser-Induced Fusion, 17 Optical Communication) serves as an application overview.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "en",
-   "topic": "激光调制与偏转",
+   "topic": "laser modulation & deflection",
    "source": "zh3",
-   "reason": "英文侧两本教材都只讲光载波调制：Thyagarajan & Ghatak 17.2 有模拟/数字调制，Svelto 全书的电光/声光只出现在调Q 方法里（8.4.2），两本都没有光束偏转/扫描的章节；想补的 Saleh & Teich《Fundamentals of Photonics》Wiley 产品页 404，没核到目录。中文《光电子技术》第四部分 4.1-4.6 把调制（电光/声光/磁光/直接）与“光束扫描相关技术”都列成小节，是两侧唯一把偏转讲到的教学材料。",
+   "reason": "Both English textbooks only cover optical carrier modulation: Thyagarajan & Ghatak 17.2 covers analog/digital modulation, and electro-optic/acousto-optic effects in Svelto only appear under Q-switching methods (8.4.2), with neither having a chapter on optical beam deflection/scanning; the Wiley product page for Saleh & Teich's Fundamentals of Photonics (intended as a supplement) returned 404, so its table of contents could not be verified. Part 4 (4.1–4.6) of Chinese Optoelectronic Technology lists both modulation (electro-optic/acousto-optic/magneto-optic/direct) and \"optical beam scanning technologies\" as subsections, making it the only instructional material on either side that covers deflection.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

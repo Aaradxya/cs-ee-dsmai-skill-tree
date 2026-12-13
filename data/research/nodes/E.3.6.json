@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/2-627-fundamentals-of-photovoltaics-fall-2013/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Calendar & Readings、IV Curve Measurement、Lecture Videos & Slides、Tutorial Videos、Assignments、Quizzes 与配套资源",
-  "covers": "课程站提供讲义与讲课录像，主题为光伏基础（含 IV 曲线测量实验、tutorial 视频）。对应简介的“光伏电池与光伏系统”基本原理；不覆盖：最大功率点跟踪（MPPT）的算法（扰动观察法/电导增量法）、风力机与风电机组、并网变流器、储能与电池模型、BMS、微电网与能量管理——这些都是本课程没有的（页面只到光伏器件与系统基础）。",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Calendar & Readings, IV Curve Measurement, Lecture Videos & Slides, Tutorial Videos, Assignments, Quizzes, and companion resources.",
+  "covers": "Course site provides lecture notes and lecture recordings on photovoltaics fundamentals (including IV-curve measurement labs and tutorial videos). Covers basic principles of \"photovoltaic cells and PV systems\" from the overview; does not cover: Maximum Power Point Tracking (MPPT) algorithms (perturb-and-observe / incremental conductance), wind turbines and wind generators, grid-connected converters, energy storage and battery models, BMS, microgrids and energy management—none of these are in the course (the page stops at PV device and system basics).",
   "publisher": "",
   "subtitles": "",
   "verified": true

@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "MIT 6.102 Software Construction（Spring 2025 课程站，19 个 class readings 全公开）",
+   "title": "MIT 6.102 Software Construction (Spring 2025 course site, all 19 class readings public)",
    "url": "https://web.mit.edu/6.102/www/sp25/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "classes/ 目录逐条核对：01 static-checking、02 testing、03 code-review、04 specifications、05 designing-specs、06 abstract-data-types、07 abstraction-functions-rep-invariants、08 interfaces-subtyping、09 functional-programming、10 equality、11 recursive-data-types、12 grammars-parsing、13 debugging、14 concurrency、15 promises、16 mutual-exclusion、17 callbacks-guis、18 message-passing-networking、19 little-languages。覆盖异步/并发（14–18）、性能剖析（13 debugging）与工程化抽象（04–08 规格、ADT、表示不变量）；泛型靠 TypeScript 泛型贯穿；RAII/析构这类资源管理不系统讲。",
-   "access": "免费公开课程站与全部 readings，无需注册；有 PS0–PS4 与项目说明。视频未公开。",
+   "covers": "classes/ directory checked item-by-item: 01 static-checking, 02 testing, 03 code-review, 04 specifications, 05 designing-specs, 06 abstract-data-types, 07 abstraction-functions-rep-invariants, 08 interfaces-subtyping, 09 functional-programming, 10 equality, 11 recursive-data-types, 12 grammars-parsing, 13 debugging, 14 concurrency, 15 promises, 16 mutual-exclusion, 17 callbacks-guis, 18 message-passing-networking, 19 little-languages. Covers async/concurrency (14–18), debugging/profiling context (13 debugging), and engineered abstraction (04–08 specs, ADTs, representation invariants); generics run throughout via TypeScript generics; RAII/destructor-style resource management is not covered systematically.",
+   "access": "Free public course site and all readings, no registration required; includes PS0-PS4 and project descriptions. Videos not public.",
    "publisher": "MIT（6.102 教学团队）",
    "evidence": {
     "url": "https://web.mit.edu/6.102/www/sp25/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "The Rust Programming Language（官方书，doc.rust-lang.org）",
+   "title": "The Rust Programming Language (official book, doc.rust-lang.org)",
    "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "ch4 Understanding Ownership（所有权、借用、生命周期——资源管理的语言机制）、ch10 Generic Types, Traits, and Lifetimes（泛型与 trait 约束）、ch20-05 Macros（声明式/过程宏，即泛型元编程）。补 6.102 不讲的 RAII/析构与宏。",
-   "access": "免费官方在线书（HTML），无需注册。",
+   "covers": "ch4 Understanding Ownership (ownership, borrowing, lifetimes—language mechanisms for resource management), ch10 Generic Types, Traits, and Lifetimes (generics and trait bounds), ch20-05 Macros (declarative/procedural macros, i.e., generic metaprogramming). Fills in RAII/destructors and macros not covered in 6.102.",
+   "access": "Free official online book (HTML), no registration required.",
    "publisher": "Steve Klabnik、Carol Nichols、Chris Krycho（Rust 项目官方）",
    "evidence": {
     "url": "https://doc.rust-lang.org/book/ch20-05-macros.html",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第 5 章 反射（Class、访问字段/方法、动态代理）、第 7 章 泛型（擦拭法、extends/super 通配符、泛型与反射）、第 14 章 多线程（同步、死锁、ReentrantLock/Condition/ReadWriteLock、并发集合、Atomic、线程池、Future/CompletableFuture、ForkJoin）。对应泛型元编程与异步/并发的语言实践。",
-   "access": "免费在线阅读，无需注册。",
+   "covers": "Ch. 5 Reflection (Class, accessing fields/methods, dynamic proxies), Ch. 7 Generics (type erasure, extends/super wildcards, generics and reflection), Ch. 14 Multithreading (synchronization, deadlocks, ReentrantLock/Condition/ReadWriteLock, concurrent collections, Atomic classes, thread pools, Future/CompletableFuture, ForkJoin). Maps to language-level practice in generic metaprogramming and async/concurrency.",
+   "access": "Free online reading, no registration required.",
    "publisher": "廖雪峰",
    "evidence": {
     "url": "https://liaoxuefeng.com/books/java/introduction/index.html",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 4 章 认识所有权（所有权、借用、切片，对应资源生命周期管理）、第 3 章 变量与可变性、第 6 章 枚举和模式匹配。补中文侧“资源管理”的语言级机制（与 Java 的 GC 型资源管理形成对照）。",
-   "access": "免费在线（官方书社区中译），无需注册。",
+   "covers": "Ch. 4 Understanding Ownership (ownership, borrowing, slices, corresponding to resource lifetime management), Ch. 3 Variables and Mutability, Ch. 6 Enums and Pattern Matching. Supplements language-level mechanisms for 'resource management' on the Chinese side (contrasting with Java's GC-based resource management).",
+   "access": "Free online (community Chinese translation of the official book), no registration required.",
    "publisher": "Steve Klabnik 等原着，Rust 中文社区译",
    "evidence": {
     "url": "https://kaisery.github.io/trpl-zh-cn/ch04-00-understanding-ownership.html",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "2026 课程安排中的“Debugging and Profiling”一讲（调试与性能剖析）；另有 Version Control and Git、Packaging and Shipping Code、代码质量等。补中文侧“性能剖析”。",
-   "access": "免费在线（正文与视频），无需注册；该讲标题仍为英文，页面为中文。",
+   "covers": "The \"Debugging and Profiling\" lecture in the 2026 course schedule; also includes Version Control and Git, Packaging and Shipping Code, Code Quality, etc. Supplements the Chinese side on \"profiling\".",
+   "access": "Free online (body text and videos), no registration required; this lecture's title remains in English while the page is in Chinese.",
    "publisher": "MIT（Anish Athalye 等），中文译者社区",
    "evidence": {
     "url": "https://missing-semester-cn.github.io/",
@@ -90,7 +90,7 @@
  ],
  "topics": [
   {
-   "topic": "资源管理",
+   "topic": "Resource management",
    "stage": "core",
    "zh": [
     {
@@ -102,14 +102,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "ch4 Understanding Ownership（所有权与借用）",
+     "section": "ch4 Understanding Ownership (ownership and borrowing)",
      "extent": "covered"
     }
    ],
-   "note": "两语言都用 Rust 的所有权机制讲资源生命周期；6.102/廖雪峰 Java 侧都是 GC 语言，不讲析构/RAII。"
+   "note": "Both languages use Rust's ownership mechanism to teach resource lifetimes; 6.102 and Liao Xuefeng's Java track both use GC languages and do not teach destructors/RAII."
   },
   {
-   "topic": "泛型元编程",
+   "topic": "generic metaprogramming",
    "stage": "core",
    "zh": [
     {
@@ -121,19 +121,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "ch10 Generics, Traits, and Lifetimes、ch20-05 Macros（声明式与过程宏）",
+     "section": "ch10 Generics, Traits, and Lifetimes, ch20-05 Macros (declarative and procedural macros)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "TypeScript 泛型贯穿 19 个 reading（无宏/模板元编程）",
+     "section": "TypeScript generics run through all 19 readings (no macros or template metaprogramming)",
      "extent": "partial"
     }
    ],
-   "note": "中文侧是 Java 泛型＋反射（运行时元编程）；英文侧是 Rust 泛型＋宏（编译期元编程），另有 6.102 的 TS 泛型实践。"
+   "note": "Chinese uses Java generics + reflection (runtime metaprogramming); English uses Rust generics + macros (compile-time metaprogramming), plus 6.102 TS generics practice."
   },
   {
-   "topic": "异步/并发",
+   "topic": "async/concurrency",
    "stage": "core",
    "zh": [
     {
@@ -152,7 +152,7 @@
    "note": ""
   },
   {
-   "topic": "性能剖析与工程化抽象",
+   "topic": "profiling & engineering abstractions",
    "stage": "core",
    "zh": [
     {
@@ -164,11 +164,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "13 debugging；工程化抽象见 04–08 specifications/ADT/abstraction functions/rep invariants",
+     "section": "13 debugging; for engineering abstraction see 04–08 specifications/ADT/abstraction functions/rep invariants",
      "extent": "covered"
     }
    ],
-   "note": "中文侧的“工程化抽象”没有对应正文（廖雪峰是语言教程，不讲规格与表示不变量），故中文这一半只到性能剖析；英文侧两块都齐。"
+   "note": "Chinese has no corresponding body text for \"engineering abstraction\" (Liao Xuefeng is a language tutorial and does not cover specifications or representation invariants), so the Chinese half only reaches performance profiling; English has both halves complete."
   }
  ],
  "routes": {
@@ -195,11 +195,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "01–02（静态检查与测试）→04–08（规格/ADT/抽象函数与表示不变量/接口）→13 debugging→14–18（并发、promises、互斥、回调、消息传递）"
+     "read": "01–02 (static checking and testing) → 04–08 (specifications/ADT/abstraction functions and representation invariants/interfaces) → 13 debugging → 14–18 (concurrency, promises, mutual exclusion, callbacks, message passing)"
     },
     {
      "source": "en2",
-     "read": "ch4（所有权）→ch10（泛型/trait）→ch20-05（宏），补资源管理与元编程"
+     "read": "ch4 (ownership) → ch10 (generics/traits) → ch20-05 (macros) to cover resource management and metaprogramming"
     }
    ],
    "gaps": []
@@ -238,6 +238,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "高级程序设计",
- "description": "资源管理、泛型元编程、异步/并发、性能剖析与工程化抽象。",
+ "description": "Resource management; generic metaprogramming; async/concurrency; profiling & engineering abstractions",
  "applied_additions": []
 }

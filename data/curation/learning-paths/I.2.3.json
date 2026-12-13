@@ -1,19 +1,19 @@
 {
  "id": "I.2.3",
  "name": "研究设计、可复现性与学术规范",
- "description": "假设、基线、实验设计、误差与效度、复现、数据/代码和学术诚信。",
+ "description": "Hypotheses; baselines; experimental design; error & validity; reproducibility; data/code sharing & academic integrity",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "The Turing Way: A handbook for reproducible, ethical and collaborative data science（社区维护，CC-BY，网页版全书）",
+   "title": "The Turing Way: A handbook for reproducible, ethical and collaborative data science (community-maintained, CC-BY, full web book)",
    "url": "https://book.the-turing-way.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Guide for Reproducible Research、Guide for Project Design、Guide for Communication、Guide for Collaboration、Guide for Ethical Research、Community Handbook；讲可复现研究、项目/实验设计、数据与代码开放、伦理与协作规范。假设检验/误差与效度的统计细节需另配教材。",
-   "access": "CC-BY 4.0，网页全书免费；可下载。英文。",
+   "covers": "Guide for Reproducible Research, Guide for Project Design, Guide for Communication, Guide for Collaboration, Guide for Ethical Research, Community Handbook; covers reproducible research, project/experimental design, open data and code, and ethics and collaboration norms. Statistical details of hypothesis testing, errors, and validity require separate textbooks.",
+   "access": "CC-BY 4.0, full book free on the web; downloadable. In English.",
    "publisher": "The Turing Way Community / Alan Turing Institute",
    "evidence": {
     "url": "https://book.the-turing-way.org/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "17-803 Empirical Methods（CMU，Spring 2026，Bogdan Vasilescu；课程主页 + slides）",
+   "title": "17-803 Empirical Methods (CMU, Spring 2026, Bogdan Vasilescu; course homepage + slides)",
    "url": "https://bvasiles.github.io/empirical-methods/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "面向 CS 博士的实证方法综述：访谈与定性编码、问卷设计、定量统计分析与研究设计；明确要求判断 study design 是否能支持结论、是否存在 threats to validity；补 Turing Way 缺的误差与效度。",
-   "access": "课程主页与 slides 免费公开；reading 在需 CMU 登录的共享盘。英文。",
+   "covers": "Survey of empirical methods for CS PhD students: interviews and qualitative coding, survey design, quantitative statistical analysis, and research design; explicitly requires evaluating whether a study design supports its conclusions and whether threats to validity exist; fills the gap in Turing Way regarding error and validity.",
+   "access": "Course homepage and slides are publicly free; readings are on a shared drive requiring CMU login. English.",
    "publisher": "Carnegie Mellon University / Bogdan Vasilescu",
    "evidence": {
     "url": "https://bvasiles.github.io/empirical-methods/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "上篇 科学研究方法（以“科学假设为驱动”、实验设计能力）、中篇 学术论文写作方法、下篇 投稿与发表；大纲含学术诚信。",
-   "access": "中国大学MOOC 免费注册学习，页面标注“随到随学”；视频按学期/随学开放；字幕未核对。",
+   "covers": "Part 1 Scientific Research Methods (hypothesis-driven research and experimental design skills), Part 2 Academic Paper Writing Methods, Part 3 Submission and Publication; syllabus includes academic integrity.",
+   "access": "Free to study on Chinese University MOOC upon registration, page labeled \"Self-paced\"; videos open by term/self-paced; subtitles unchecked.",
    "publisher": "复旦大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/FUDAN-1206362806",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程以“选题→设计→实施→分析→写作”全程训练为目标，覆盖调查研究、实验设计、数据分析与论文写作；课程问答中明确讲信度与效度的定义与检验：“信度指测量结果的稳定性和一致性，效度指测量是否真正测到了想测的东西。它们决定了您的研究结论是否可信，是问卷和测量工具的‘生命线’。课程会用通俗案例帮您理解并掌握基本检验方法”，问卷设计部分要求“注意问卷的整体结构与信效度检验”并做师生评议修改。",
-   "access": "中国大学MOOC 免费注册学习，认证证书另计；中文授课；大纲需登录，字幕未核对。",
+   "covers": "The course aims at end-to-end training in \"topic selection -> design -> implementation -> analysis -> writing\", covering survey research, experimental design, data analysis, and paper writing; the course Q&A explicitly teaches definitions and testing of reliability and validity: \"Reliability refers to the stability and consistency of measurement results, while validity refers to whether a measurement actually measures what it intends to measure. They determine whether your research conclusions are trustworthy and are the 'lifeline' of questionnaires and measurement instruments. The course uses accessible case studies to help you understand and master basic testing methods\", and the questionnaire design section requires \"paying attention to overall questionnaire structure and reliability/validity testing\" with instructor-student review and revision.",
+   "access": "Free to study on Chinese University MOOC upon registration, verified certificate priced separately; taught in Chinese; syllabus requires login, subtitles unchecked.",
    "publisher": "湖南师范大学 / 中国大学MOOC（高等教育出版社·网易）",
    "reupload": false,
    "official_search": "",
@@ -83,8 +83,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "内部效度（研究结果反映真实效应而非混杂因素与方法缺陷的程度）、外部效度（结果推广到其他测量、情境、人群、地点和时间的程度及其受交互作用与非代表性样本的影响），附原始参考文献。",
-   "access": "开放科学社区 FORRT 的中文译本，免费；条目经多人审阅，属术语表级的定义与说明。",
+   "covers": "Internal validity (the extent to which study results reflect true effects rather than confounding factors and methodological flaws) and external validity (the extent to which results generalize to other measures, settings, populations, places, and times, and how they are affected by interactions and non-representative samples), with original references attached.",
+   "access": "Chinese translation by the open-science community FORRT, free; entries reviewed by multiple contributors, providing glossary-level definitions and explanations.",
    "publisher": "FORRT（Framework for Open and Reproducible Research Training）",
    "reupload": false,
    "evidence": {
@@ -102,8 +102,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把「复现」拆成可执行的逐步对齐清单：3.1 模型结构对齐 → 3.2 准备小数据集、验证集数据读取对齐 → 3.3 评估指标对齐 → 3.4 损失函数对齐 → 3.5 优化器对齐 → 3.6 学习率对齐 → 3.7 正则化策略对齐 → 3.8 反向对齐 → 3.9 训练集数据读取对齐 → 3.10 网络初始化对齐 → 3.11 模型训练对齐 → 3.12 规范训练日志 → 3.13 预测程序开发 → 3.14 单机多卡训练；第 4 章逐项给注意事项与 FAQ（4.15 常见 bug 汇总）。方法上要求：先用 fake data 与前向对齐把结构/算子对上，再逐层（指标、loss、反向、初始化、训练）用 reprod_log 把两边结果存成 npy 文件对（forward_/metric_/loss_/bp_align_/train_align_）并跑 check_log_diff 打印 diff 日志，按「check passed: True/False」与 diff 值判定是否对齐，未通过就定位到那一层。",
-   "access": "免费中文网页（GitBook），无需注册；中文；含命令行、日志样例与目录结构示例。内容来自论文复现赛/复现工程的实践文档（reprod_log 工具 + 对齐流程），但站点为个人 GitBook，未标注作者任职与更新时间，属工程实践文档而非教材。",
+   "covers": "Breaks \"reproducibility\" into an actionable step-by-step alignment checklist: 3.1 Model architecture alignment → 3.2 Small dataset prep & validation data-loading alignment → 3.3 Evaluation metric alignment → 3.4 Loss function alignment → 3.5 Optimizer alignment → 3.6 Learning rate alignment → 3.7 Regularization strategy alignment → 3.8 Backward-pass alignment → 3.9 Training data-loading alignment → 3.10 Weight initialization alignment → 3.11 Model training alignment → 3.12 Standardizing training logs → 3.13 Inference script development → 3.14 Single-node multi-GPU training; Ch. 4 gives item-by-item precautions and an FAQ (4.15 summary of common bugs). Methodologically, it requires first aligning architecture/operators using fake data and forward-pass checks, then saving outputs from both sides as .npy file pairs (forward_/metric_/loss_/bp_align_/train_align_) layer-by-layer via reprod_log and running check_log_diff to print diff logs, determining alignment via \"check passed: True/False\" and diff values, and pinpointing the exact failing layer if not aligned.",
+   "access": "Free Chinese webpage (GitBook), no registration required; in Chinese; includes command-line, log, and directory-structure examples. Content comes from practical docs for paper reproduction competitions/engineering (reprod_log tool + alignment workflow), though hosted on a personal GitBook without author affiliation or update date—an engineering practice doc rather than a textbook.",
    "publisher": "PaperReadNotes（xu-lin.gitbook.io，个人 GitBook 文档站）",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "复现里的随机性控制：为什么「为了复现或者公平比较其他算法的实验结果，我们需要使用相同的随机种子」；入口函数的全局 seed 参数与 set_pkg_seed（random / numpy / torch / torch.cuda 一并设种）；collector/evaluator 的环境种子如何由单一 seed 生成为列表（seed + i），以及 seed(list) 的长度校验；dynamic_seed 在训练时让每个 episode 不同、在评估时关闭以保证「每次评估策略时是在一组相同的随机种子上评估，增加不同训练步数上模型评估结果的可比性」；多进程场景下子进程不继承父进程种子、需要给每个环境重置种子的注意事项。",
-   "access": "免费中文文档（GitHub raw 的 .rst 源文件，无渲染）；中文；代码片段可直接对照。属框架官方文档的一节（最佳实践），只覆盖「种子/评估可比性」这一面，不含数据版本与依赖锁定。",
+   "covers": "Controlling randomness for reproducibility: why \"to reproduce or fairly compare experimental results of other algorithms, we need to use the same random seed\"; the entry function's global seed parameter and set_pkg_seed (seeding random / numpy / torch / torch.cuda together); how collector/evaluator environment seeds are generated as a list from a single seed (seed + i) and length validation for seed(list); enabling dynamic_seed during training so each episode differs while disabling it during evaluation to ensure \"each policy evaluation runs on the same set of random seeds, improving comparability across training steps\"; and the caveat that child processes in multiprocessing do not inherit the parent seed and require resetting seeds per environment.",
+   "access": "Free Chinese documentation (raw .rst source on GitHub, unrendered); in Chinese; code snippets can be followed directly. Part of a best-practices section in official framework docs covering only the seed/evaluation-comparability aspect, excluding data versioning and dependency locking.",
    "publisher": "OpenDILab / DI-engine 官方文档（04_best_practice）",
    "reupload": false,
    "evidence": {
@@ -140,8 +140,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "「基线」到底怎么设、对照怎么做：理想的一组 ablation 应当「所有实验尽量使用一份代码实现，和相同的实验 recipe，这样才算是真的 ablation」，并强调实现的影响（TensorFlow 跑的实验和 PyTorch 跑的实验不能放进同一组 ablation）；举反例说明只有 system-level 结果、没有跟已有结构做 ablation 的新模型说明不了问题（EfficientNet vs Revisiting ResNets、FCOS vs ATSS）；指出「控制变量」并不美好——变量之间存在未知相关性，结论可能只在某个 baseline 下成立；因此「要缓解这个 concern，应当选择常用的、有代表性的实验 recipe（包括 baseline、hyperparameter、evaluation protocol 等）」，并明确「一个好的 baseline 并不需要是 SOTA，但是需要是一个领域内大家公认具有代表性的结果」；还讨论不同变量的效果常常不可叠加（loss 与它的系数可互相替代的例子）。",
-   "access": "免费中文网页，无需注册；正文中文（站点有 English Only / English + 中文 切换）；作者为 FAIR 研究者 Yuxin Wu 的个人博客，属研究者经验文而非教材，无作业与习题。",
+   "covers": "How 'baselines' should be set and how controlled comparisons should be run: an ideal ablation should 'use a single codebase and the same experimental recipe across all experiments so it is a true ablation', emphasizing implementation effects (experiments run in TensorFlow cannot be placed in the same ablation group as PyTorch runs); gives counterexamples where new models reporting only system-level results without ablations against existing architectures prove nothing (EfficientNet vs. Revisiting ResNets, FCOS vs. ATSS); notes that 'controlling variables' is messy because unknown correlations exist among variables and conclusions may hold only under a specific baseline; therefore 'to mitigate this concern, one should choose commonly used, representative experimental recipes (including baseline, hyperparameters, evaluation protocol, etc.)', explicitly noting that 'a good baseline does not need to be SOTA, but must be a result widely recognized in the field as representative'; also discusses how effects of different variables are often non-additive (example where a loss term and its coefficient can substitute for each other).",
+   "access": "Free Chinese webpage, no registration required; body in Chinese (site has an English Only / English + Chinese toggle); personal blog of FAIR researcher Yuxin Wu—a researcher experience post rather than a textbook, with no assignments or exercises.",
    "publisher": "Yuxin's Blog（ppwwyyxx.com，作者 Yuxin Wu，Facebook AI Research）",
    "reupload": false,
    "evidence": {
@@ -154,7 +154,7 @@
  ],
  "topics": [
   {
-   "topic": "假设",
+   "topic": "Hypotheses",
    "stage": "core",
    "zh": [
     {
@@ -166,14 +166,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Guide for Project Design（研究问题与假设的设计）",
+     "section": "Guide for Project Design (designing research questions and hypotheses)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "基线",
+   "topic": "baselines",
    "stage": "core",
    "zh": [
     {
@@ -190,14 +190,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Guide for Project Design 中对照与可比较设置（baseline 作为设计选择）",
+     "section": "Controls and comparable setups in Guide for Project Design (baselines as a design choice)",
      "extent": "covered"
     }
    ],
-   "note": "中文强调假设与实验设计能力，但没有把“基线/对照怎么选、怎么报告”讲成独立步骤。；此前中文「基线」被记成 partial 并 fallback 到英文。这篇中文长文正面回答了「基线该怎么选、对照怎么才算公平」：baseline 的判据是「领域内公认有代表性的结果」而不是 SOTA，一组 ablation 必须同一份实现同一 recipe，还要挑已被 well-tuned 的常用 recipe 以免结论只在自家设定下成立；并给出 EfficientNet/Revisiting ResNets、FCOS/ATSS 两组反例说明只报 system-level 结果不算对照。配上既有 zh1（复旦《科学研究方法与论文写作》）的实验设计部分，中文侧对「基线」的教学是完整的。"
+   "note": "Chinese emphasizes hypothesis and experimental design skills, but did not present \"how to choose and report baselines/controls\" as a standalone step; previously \"baselines\" in Chinese was marked partial with fallback to English. This long Chinese article directly addresses \"how to choose baselines and what makes a control fair\": the criterion for a baseline is \"a recognized representative result in the field\" rather than SOTA, an ablation group must share the same implementation and recipe, and a well-tuned common recipe should be chosen so conclusions do not hold only under one's own setup; it also gives two counterexamples—EfficientNet/Revisiting ResNets and FCOS/ATSS—showing why reporting only system-level results is not a valid control. Combined with existing zh1's experimental design section (Fudan's Scientific Research Methods and Paper Writing), Chinese instruction on \"baselines\" is complete."
   },
   {
-   "topic": "实验设计",
+   "topic": "experimental design",
    "stage": "core",
    "zh": [
     {
@@ -214,14 +214,14 @@
     },
     {
      "source": "en2",
-     "section": "研究设计与定量/定性方法讲次",
+     "section": "Lectures on research design and quantitative/qualitative methods",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "误差与效度",
+   "topic": "error & validity",
    "stage": "core",
    "zh": [
     {
@@ -243,19 +243,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "Overview 中的 study design / threats to validity 与统计方法讲次",
+     "section": "Study design / threats to validity in Overview and lectures on statistical methods",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Guide for Reproducible Research 的偏差讨论",
+     "section": "Discussion of bias in Guide for Reproducible Research",
      "extent": "partial"
     }
    ],
-   "note": "两边都不是统计课：误差类型、效度威胁与统计推断需要另配教材（本项目 M.6.x）。；本知识点在研究方法语境里要的是测量误差与内部/外部效度的判断。r7-zh1 给了信度（测量结果的稳定性与一致性，对应随机误差）与效度（是否测到想测的东西）的定义和基本检验方法，并要求在问卷设计中做信效度检验；但课程问答没有涉及内部效度/外部效度与威胁因素（选择偏差、历史效应等）的系统讲解，故记 partial 并在 unresolved 中说明。；测量误差与信度、效度检验由湖南师大《体育科学研究方法》讲；研究设计层面的内部效度、外部效度由 FORRT 中文术语表给出定义与影响因素。术语表只到定义层，系统的效度威胁清单中文仍薄。"
+   "note": "Neither side is a statistics course: error types, validity threats, and statistical inference require pairing with another textbook (M.6.x in this project).; In a research-methods context, this topic requires assessing measurement error and internal/external validity. r7-zh1 provides definitions and basic testing methods for reliability (stability and consistency of measurement results, corresponding to random error) and validity (whether what is intended is actually measured), and requires reliability/validity testing in questionnaire design; however, the course Q&A does not systematically explain internal/external validity and threat factors (selection bias, history effects, etc.), so it is marked partial and noted under unresolved.; Measurement error and reliability/validity testing are taught by Hunan Normal University's Sports Science Research Methods; internal validity and external validity at the research-design level are given definitions and influencing factors by the FORRT Chinese glossary. The glossary stops at the definition level, so systematic checklists of validity threats remain thin in Chinese."
   },
   {
-   "topic": "复现",
+   "topic": "reproducibility",
    "stage": "core",
    "zh": [
     {
@@ -277,14 +277,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Guide for Reproducible Research（数据/代码/环境/CI）",
+     "section": "Guide for Reproducible Research (data/code/environment/CI)",
      "extent": "covered"
     }
    ],
-   "note": "此前中文「复现」被记成 partial 并 fallback 到 The Turing Way。这份中文指南把复现讲成一条可执行流水线：先用 fake data 与前向对齐锁住结构，再按指标→损失→反向→初始化→训练的顺序逐层对齐，每层用 reprod_log 存成成对 npy 并跑 diff 打印 passed/False 与差值，最后规范训练日志与预测程序；FAQ 还列了常见 bug。这正是「怎么复现出别人的结果」的分步教学。；补上复现里最容易被忽略的随机性控制：不仅要知道「设种子」，还要知道要同时设哪些库的种子、环境种子怎么按 env 数生成、为什么评估时必须关掉 dynamic_seed（否则不同步数的评估不可比）、以及多进程下子进程不继承父进程种子这个坑。与 closure-zh1 的逐层对齐流程合起来，中文侧对「复现」从随机性到结构/数值对齐都有落地的做法。"
+   "note": "Previously \"reproducibility\" in Chinese was marked partial with fallback to The Turing Way. This Chinese guide turns reproducibility into an executable pipeline: first locking down structure with fake data and forward-pass alignment, then aligning layer by layer in the order metric -> loss -> backward -> initialization -> training, saving pairwise npy files via reprod_log at each layer and running diffs to print passed/False and deltas, and finally standardizing training logs and inference scripts, with an FAQ listing common bugs—step-by-step instruction on \"how to reproduce someone else's results\"; fills in the most easily overlooked aspect of reproducibility—randomness control: not only knowing to \"set seeds\", but knowing which libraries' seeds to set simultaneously, how environment seeds are generated per env count, why dynamic_seed must be disabled during evaluation (otherwise evaluations at different steps are incomparable), and the pitfall that subprocesses do not inherit parent-process seeds under multiprocessing. Combined with closure-zh1's layer-by-layer alignment workflow, Chinese has practical methods for \"reproducibility\" from randomness to structural/numerical alignment."
   },
   {
-   "topic": "数据/代码和学术诚信",
+   "topic": "data/code sharing & academic integrity",
    "stage": "core",
    "zh": [
     {
@@ -296,7 +296,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Guide for Ethical Research + Guide for Reproducible Research（数据与代码共享）",
+     "section": "Guide for Ethical Research + Guide for Reproducible Research (data and code sharing)",
      "extent": "covered"
     }
    ],
@@ -339,27 +339,27 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先判断 study design 能否支持结论：把 threats to validity（构念/内部/外部/统计）逐条写下来，再选对应方法。"
+     "read": "First evaluate whether the study design can support its conclusions: list threats to validity (construct/internal/external/statistical) one by one before choosing corresponding methods."
     },
     {
      "source": "en1",
-     "read": "先读 Guide for Project Design 把研究问题写成可检验假设，并定基线与对照。"
+     "read": "First read the Guide for Project Design to formulate research questions into testable hypotheses and define baselines and controls."
     },
     {
      "source": "en1",
-     "read": "读 Guide for Reproducible Research，把数据、代码、环境与 CI 配起来，产出可复现的 artifact。"
+     "read": "Read Guide for Reproducible Research, wire together data, code, environment, and CI, and produce a reproducible artifact."
     },
     {
      "source": "en1",
-     "read": "读 Guide for Ethical Research 与 Communication，写数据/代码共享声明与学术诚信说明。"
+     "read": "Read Guide for Ethical Research and Communication, and write a data/code sharing statement and an academic integrity statement."
     },
     {
      "source": "en2",
-     "read": "基线（baseline 与对照的选择与报告）按 CMU 17-803 Empirical Methods 的 experiment design/baseline 讲次学习。"
+     "read": "Study baselines (selecting and reporting baselines and controls) via the experiment design/baseline lectures of CMU 17-803 Empirical Methods."
     },
     {
      "source": "en1",
-     "read": "复现按 The Turing Way 的 Reproducible Research 指南做：数据与代码的版本控制、环境固定、可执行的分析流水线与 CI、以及复现结果与文档的发布。"
+     "read": "Follow The Turing Way's Reproducible Research guide for reproducibility: version control of data and code, environment pinning, executable analysis pipelines with CI, and publishing reproducible results and documentation."
     }
    ],
    "gaps": []

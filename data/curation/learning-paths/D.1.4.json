@@ -1,7 +1,7 @@
 {
  "id": "D.1.4",
  "name": "数据库管理与安全",
- "description": "备份恢复、授权、审计、加密、监控与数据库运维；安全理论见安全领域。",
+ "description": "Backup & recovery; authorization; auditing; encryption; monitoring & DB operations; see Security domain for security theory",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,7 +29,7 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Explains why plain log_statement is not an audit trail, then documents session and object audit logging, audit roles/privileges and configuration. Supplies the dedicated 审计 topic that en1 lacks.",
+   "covers": "Explains why plain log_statement is not an audit trail, then documents session and object audit logging, audit roles/privileges and configuration. Supplies the dedicated auditing topic that en1 lacks.",
    "access": "Free open-source documentation on GitHub; installing the extension requires a PostgreSQL server build with pgAudit.",
    "publisher": "pgAudit project (PostgreSQL Global Development Group-affiliated extension)",
    "evidence": {
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "与英文官方手册同构的完整中文正文：18.8 加密选项、18.9 SSL、18.10 GSSAPI、18.11 SSH 隧道；19.3 连接与认证、19.8 错误报告和日志、19.9 运行时统计、19.10 清理；20 客户端认证；21 数据库角色；24 日常维护（清理、重建索引、日志文件维护）；25 备份和恢复（SQL Dump、文件系统级备份、连续归档与 PITR）；26 高可用与复制；27 监控数据库活动；28 可靠性和 WAL；29 逻辑复制。",
-   "access": "免费在线阅读；社区翻译，页面注明基于上一版增量翻译并全文校对，最后更新 2026-04-27。无审计专章，审计只到日志维护与日志配置。",
+   "covers": "Complete Chinese text isomorphic to the English official manual: 18.8 Encryption Options, 18.9 SSL, 18.10 GSSAPI, 18.11 SSH Tunnels; 19.3 Connections and Authentication, 19.8 Error Reporting and Logging, 19.9 Run-time Statistics, 19.10 Vacuuming; 20 Client Authentication; 21 Database Roles; 24 Routine Database Maintenance Tasks (vacuuming, reindexing, log file maintenance); 25 Backup and Restore (SQL Dump, File System Level Backup, Continuous Archiving and PITR); 26 High Availability, Load Balancing, and Replication; 27 Monitoring Database Activity; 28 Reliability and the Write-Ahead Log; 29 Logical Replication.",
+   "access": "Free online reading; community translation, page notes incremental translation from the previous release and full proofreading, last updated 2026-04-27. No dedicated auditing chapter; auditing covers only log maintenance and configuration.",
    "publisher": "PostgreSQL 中文社区（彭煜玮等翻译）",
    "evidence": {
     "url": "http://www.postgres.cn/docs/18/admin.html",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文审计专章：审计总开关 audit_enabled、各审计项（登录/注销、启停与恢复、锁定解锁、越权、授权与回收、全量审计用户、对象 CREATE/ALTER/DROP）、审计日志与结果查询；补齐 zh1 没有的审计主题。",
-   "access": "openGauss 官方文档仓库的 Markdown 源文免费可读；产品文档站为 JS 渲染，本次直接读官方仓库源文。示例需 openGauss 实例。",
+   "covers": "Dedicated Chinese auditing chapter: master switch audit_enabled, individual audit items (login/logout, startup/shutdown and recovery, lock/unlock, privilege escalation, grant and revoke, full user auditing, object CREATE/ALTER/DROP), audit logs and result queries; fills the auditing gap missing in zh1.",
+   "access": "Markdown source files in the official openGauss documentation repository are free to read; the product doc site is JS-rendered, so official repository sources were read directly in this check. Examples require an openGauss instance.",
    "publisher": "openGauss 社区（官方文档镜像仓库）",
    "evidence": {
     "url": "https://raw.githubusercontent.com/opengauss-mirror/docs/master/docs/zh/database_administration_guide/audit_overview.md",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "审计类型选择、事件字段解读、大小/数量维护及参数查询实例；限oGRAC，不混作普通openGauss或PostgreSQL命令。",
-   "access": "免费中文教学正文；已打开。原zh2 GitHub路径本轮无法读取，改用可读官方实例。未安装数据库或运行SQL。",
+   "covers": "Audit type selection, interpretation of event fields, size/count maintenance, and parameter query examples; specific to oGRAC and not to be confused with standard openGauss or PostgreSQL commands.",
+   "access": "Free Chinese instructional text; opened. Original zh2 GitHub path was unreadable in this round, so a readable official example was used instead. No database installed or SQL executed.",
    "publisher": "openGauss社区",
    "evidence": {
     "url": "https://docs.opengauss.org/zh/docs/latest/ograc/database_administration_guide/data_object_management/log_management.html",
@@ -93,7 +93,7 @@
  ],
  "topics": [
   {
-   "topic": "备份恢复",
+   "topic": "Backup & recovery",
    "stage": "core",
    "zh": [
     {
@@ -112,7 +112,7 @@
    "note": ""
   },
   {
-   "topic": "授权",
+   "topic": "authorization",
    "stage": "core",
    "zh": [
     {
@@ -131,7 +131,7 @@
    "note": ""
   },
   {
-   "topic": "审计",
+   "topic": "auditing",
    "stage": "core",
    "zh": [
     {
@@ -163,14 +163,14 @@
     },
     {
      "source": "en2",
-     "section": "Why pgAudit?；Session/Object Audit Logging的Configuration与Example；Format",
+     "section": "Why pgAudit?; Configuration and Example of Session/Object Audit Logging; Format",
      "extent": "covered"
     }
    ],
-   "note": "两套 PostgreSQL 手册都只有日志，没有审计专章；中文审计由 openGauss 审计章补齐，英文由 pgAudit 文档补齐。；原zh1仅日志层为partial，原zh2概述路径本轮不可读；现用官方审计实例补上事件选择、身份及操作追踪和记录维护。与原zh1日志基础合起来完成数据库审计实践，不把普通日志等同审计。；原en1仅日志层为partial；原en2的实际示例已重新核实，按配置→SQL→预期日志→字段解读完成审计教学，与原PostgreSQL日志管理组合覆盖此项。保留原已覆盖其他主题。"
+   "note": "Both PostgreSQL manuals only have logging without a dedicated auditing chapter; Chinese auditing is filled in by openGauss's auditing chapter, and English by pgAudit docs.; Original zh1 was partial with only logging, and original zh2's overview path was unreadable in this round; official auditing examples now fill in event selection, identity and operation tracking, and record maintenance. Combined with original zh1's logging basics, this completes database auditing practice without equating ordinary logs with auditing.; Original en1 was partial with only logging; original en2's actual examples were re-verified and complete auditing instruction via configuration → SQL → expected logs → field interpretation, combining with original PostgreSQL log management to cover this item. Other previously covered topics remain unchanged."
   },
   {
-   "topic": "加密",
+   "topic": "encryption",
    "stage": "core",
    "zh": [
     {
@@ -189,7 +189,7 @@
    "note": ""
   },
   {
-   "topic": "监控与数据库运维",
+   "topic": "monitoring & DB operations",
    "stage": "core",
    "zh": [
     {
@@ -248,7 +248,7 @@
     },
     {
      "source": "en2",
-     "read": "原服务器管理路线后读Why pgAudit及两套Example；在匹配扩展版本的练习实例重现SQL与日志差异，识别哪些事件没有被记录。"
+     "read": "After the server administration track, read Why pgAudit and the two Examples; reproduce SQL and logging differences on a practice instance with a matching extension version, and identify which events are not recorded."
     }
    ],
    "gaps": []

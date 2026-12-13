@@ -2,7 +2,7 @@
  "id": "N.1.1",
  "checkedAt": "2026-11-22",
  "name": "大学物理：力学与热学",
- "description": "质点运动学、牛顿定律、动量与角动量守恒、功与能量、刚体转动、热力学定律、气体动理论。",
+ "description": "Particle kinematics; Newton's laws; conservation of momentum & angular momentum; work & energy; rigid-body rotation; laws of thermodynamics; kinetic theory of gases",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程概述原文『本课程所讲授的力学和热学是大学物理的一部分』：力学（质点运动学、牛顿定律、动量与角动量、功与能量、刚体转动）与热学（气体动理论、热力学定律）两半都在本课内，配套教材为刘兆龙等《大学物理(第二版·第一卷) 力学与热学》。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书收费）；页面标注“获得国家精品在线开放课程认定”。静态页的“课程大纲”栏为空（大纲由脚本渲染、未登录读不到），逐章大纲只能以同课录像的分集目录为准（见 zh2）。",
+   "covers": "Course overview verbatim states 'the mechanics and thermodynamics taught in this course are part of university physics': both halves—mechanics (particle kinematics, Newton's laws, momentum and angular momentum, work and energy, rigid-body rotation) and thermodynamics (kinetic theory of gases, laws of thermodynamics)—are within this course, accompanied by Zhaolong Liu et al.'s textbook University Physics (2nd ed., Vol. 1): Mechanics and Thermodynamics.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate charged); page labeled \"Certified as National High-Quality Online Open Course\". Static page's \"Course Syllabus\" section is empty (script-rendered, unreadable without login), so chapter-by-chapter syllabus can only follow the episode list of the same course's recordings (see zh2).",
    "publisher": "北京理工大学（中国大学MOOC/爱课程，高教社与网易合办）",
    "reupload": false,
    "evidence": {
@@ -30,11 +30,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分集目录逐条给出：质点运动学（位矢/速度/加速度）、牛顿运动定律与惯性力、动量与角动量（冲量/质心/角动量定理/守恒）、功与能量（动能定理/势能/机械能守恒）、刚体（运动描述/转动惯量/定轴转动定律/角动量/进动/滚动）、气体动理论（压强与温度的微观解释/自由度与能量均分/麦克斯韦速率分布/玻尔兹曼分布/平均自由程）、热力学（第一定律/等值过程/循环与卡诺/第二定律/熵），共 171 P。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者为个人账号“夜色の清歌”，页面未见转载授权说明，也未标注字幕；官方版在 icourse163（见 zh1）。",
+   "covers": "Episode list item-by-item: Particle Kinematics (position vector/velocity/acceleration), Newton's Laws of Motion and Inertial Forces, Momentum and Angular Momentum (impulse/center of mass/angular momentum theorem/conservation), Work and Energy (work-energy theorem/potential energy/conservation of mechanical energy), Rigid Bodies (motion description/moment of inertia/fixed-axis rotation law/angular momentum/precession/rolling), Kinetic Theory of Gases (microscopic interpretation of pressure and temperature/degrees of freedom and equipartition of energy/Maxwell speed distribution/Boltzmann distribution/mean free path), Thermodynamics (First Law/isoprocesses/cycles and Carnot/Second Law/entropy), 171 episodes total.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader is personal account \"Yese de Qingge\", page shows no re-upload license note and no subtitle label; official version is on icourse163 (see zh1).",
    "publisher": "北京理工大学（国家精品课）；B 站上传者 夜色の清歌",
    "reupload": true,
-   "official_search": "先查官方渠道：icourse163 课程页 BIT-46002 可打开（国家精品课，免费需注册），但其大纲栏不渲染，无法据此列章节；爱课程/icourses 的同一门课未再检索。因此用官方课的 B 站同课录像目录做章节依据。",
+   "official_search": "Official channels checked first: the icourse163 course page BIT-46002 opens (National Quality Course, free with registration), but its syllabus tab does not render, preventing chapter listing from it; the corresponding course on iCourses/icourses was not searched again. Therefore, the Bilibili episode directory of the same official course's recordings is used as the chapter basis.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1E7411u7td",
     "location": "分集目录（共 171 P）：[1.1.2] 位矢与位移、[1.2.1] 速度、[1.2.2] 加速度、[2.2.2] 牛顿运动定律、[3.1.1]-[3.1.6] 惯性力、[3.2] 冲量/动量定理、[3.3] 动量守恒/质心、[3.4] 角动量定理/守恒、[4.1] 功与功率/动能定理、[4.2] 保守力与势能/机械能守恒、[4.3]-[5.4] 刚体（转动惯量/定轴转动定律/角动量/能量）、[6.1] 滚动、[6.2] 进动、[6.4] 压强的微观解释/温度的微观意义、[7.1]-[7.4] 自由度/能量均分/麦克斯韦速率分布、[8.1] 玻尔兹曼分布、[8.2] 平均碰撞频率和平均自由程、[8.3] 热力学第一定律、[8.4] 等值过程、[9.1]-[9.4] 绝热/循环/卡诺/制冷、[10.1]-[10.4] 热力学第二定律/玻尔兹曼熵/克劳修斯熵",
@@ -44,13 +44,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "University Physics Volume 1: Mechanics, Sound, Oscillations, and Waves（OpenStax，LibreTexts 镜像，免费全文）",
+   "title": "University Physics Volume 1: Mechanics, Sound, Oscillations, and Waves (OpenStax, LibreTexts mirror, free full text)",
    "url": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "力学部分：Ch.3 Motion Along a Straight Line、Ch.4 Motion in Two and Three Dimensions、Ch.5 Newton's Laws of Motion、Ch.6 Applications of Newton's Laws、Ch.7 Work and Kinetic Energy、Ch.8 Potential Energy and Conservation of Energy、Ch.9 Linear Momentum and Collisions、Ch.10 Fixed-Axis Rotation、Ch.11 Angular Momentum、Ch.12 Static Equilibrium。热学不在本卷。",
-   "access": "LibreTexts 免费开放（OpenStax CC BY 教材的逐章镜像），无需注册；英文。",
+   "covers": "Mechanics portion: Ch.3 Motion Along a Straight Line, Ch.4 Motion in Two and Three Dimensions, Ch.5 Newton's Laws of Motion, Ch.6 Applications of Newton's Laws, Ch.7 Work and Kinetic Energy, Ch.8 Potential Energy and Conservation of Energy, Ch.9 Linear Momentum and Collisions, Ch.10 Fixed-Axis Rotation, Ch.11 Angular Momentum, Ch.12 Static Equilibrium. Thermodynamics is not in this volume.",
+   "access": "Open and free on LibreTexts (chapter-by-chapter mirror of OpenStax CC BY textbook), no registration required; in English.",
    "publisher": "OpenStax（Rice University）/ Physics LibreTexts",
    "reupload": false,
    "evidence": {
@@ -62,13 +62,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "University Physics Volume 2: Thermodynamics, Electricity and Magnetism（OpenStax，LibreTexts 镜像，免费全文）",
+   "title": "University Physics Volume 2: Thermodynamics, Electricity and Magnetism (OpenStax, LibreTexts mirror, free full text)",
    "url": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "热学部分：Ch.1 Temperature and Heat、Ch.2 The Kinetic Theory of Gases（含理想气体微观模型、速率分布、平均自由程）、Ch.3 The First Law of Thermodynamics、Ch.4 The Second Law of Thermodynamics（含热机、卡诺循环、熵）。",
-   "access": "LibreTexts 免费开放，无需注册；英文。",
+   "covers": "Thermodynamics section: Ch. 1 Temperature and Heat, Ch. 2 The Kinetic Theory of Gases (including ideal-gas microscopic model, speed distribution, mean free path), Ch. 3 The First Law of Thermodynamics, Ch. 4 The Second Law of Thermodynamics (including heat engines, Carnot cycle, entropy).",
+   "access": "Open and free on LibreTexts, no registration required; in English.",
    "publisher": "OpenStax（Rice University）/ Physics LibreTexts",
    "reupload": false,
    "evidence": {
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "质点运动学",
+   "topic": "Particle kinematics",
    "stage": "core",
    "zh": [
     {
@@ -92,13 +92,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.3 Motion Along a Straight Line；Ch.4 Motion in Two and Three Dimensions（含圆周运动与相对运动）",
+     "section": "Ch. 3 Motion Along a Straight Line; Ch. 4 Motion in Two and Three Dimensions (including circular motion and relative motion)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "牛顿定律",
+   "topic": "Newton's laws",
    "stage": "core",
    "zh": [
     {
@@ -110,13 +110,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.5 Newton's Laws of Motion；Ch.6 Applications of Newton's Laws（含摩擦、圆周运动、非惯性系）",
+     "section": "Ch. 5 Newton's Laws of Motion; Ch. 6 Applications of Newton's Laws (including friction, circular motion, non-inertial frames)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "动量与角动量守恒",
+   "topic": "conservation of momentum & angular momentum",
    "stage": "core",
    "zh": [
     {
@@ -128,13 +128,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.9 Linear Momentum and Collisions；Ch.11 Angular Momentum（含角动量守恒、开普勒问题）",
+     "section": "Ch. 9 Linear Momentum and Collisions; Ch. 11 Angular Momentum (including angular momentum conservation, Kepler problem)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "功与能量",
+   "topic": "work & energy",
    "stage": "core",
    "zh": [
     {
@@ -152,7 +152,7 @@
    ]
   },
   {
-   "topic": "刚体转动",
+   "topic": "rigid-body rotation",
    "stage": "core",
    "zh": [
     {
@@ -164,13 +164,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.10 Fixed-Axis Rotation（转动惯量、平行轴定理、转动动能）、Ch.11 Angular Momentum（滚动、陀螺进动）",
+     "section": "Ch. 10 Fixed-Axis Rotation (moment of inertia, parallel-axis theorem, rotational kinetic energy), Ch. 11 Angular Momentum (rolling, gyroscopic precession)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "热力学定律",
+   "topic": "laws of thermodynamics",
    "stage": "core",
    "zh": [
     {
@@ -182,13 +182,13 @@
    "en": [
     {
      "source": "en2",
-     "section": "Ch.3 The First Law of Thermodynamics；Ch.4 The Second Law of Thermodynamics（热机、卡诺循环、熵与熵增原理）",
+     "section": "Ch. 3 The First Law of Thermodynamics; Ch. 4 The Second Law of Thermodynamics (heat engines, Carnot cycle, entropy and entropy increase principle)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "气体动理论",
+   "topic": "kinetic theory of gases",
    "stage": "core",
    "zh": [
     {
@@ -200,7 +200,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "Ch.2 The Kinetic Theory of Gases（理想气体微观模型、分子速率分布、平均自由程；Ch.1 Temperature and Heat 为温度与热膨胀预备）",
+     "section": "Ch. 2 The Kinetic Theory of Gases (microscopic ideal gas model, molecular speed distribution, mean free path; Ch. 1 Temperature and Heat prepares temperature and thermal expansion)",
      "extent": "covered"
     }
    ]
@@ -226,11 +226,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Ch.3-4（运动学）→ Ch.5-6（牛顿定律）→ Ch.9、Ch.11（动量与角动量）→ Ch.7-8（功与能量）→ Ch.10（定轴转动）顺序读，每章做完章末习题；Ch.10-11 的滚动与进动与中文课 [6.1]/[6.2] 对照。"
+     "read": "Read in order: Ch. 3–4 (kinematics) → Ch. 5–6 (Newton's laws) → Ch. 9, Ch. 11 (momentum and angular momentum) → Ch. 7–8 (work and energy) → Ch. 10 (fixed-axis rotation), solving end-of-chapter problems for each; cross-check rolling and precession in Ch. 10–11 with Chinese course sections [6.1]/[6.2]."
     },
     {
      "source": "en2",
-     "read": "接着读 Vol 2 的 Ch.1-4：Ch.2 气体动理论（分子速率分布、平均自由程）→ Ch.3 第一定律 → Ch.4 第二定律与熵；这套教材把热学放在独立卷，读之前先看 Ch.1 温度与热膨胀。"
+     "read": "Next read Vol 2 Ch. 1–4: Ch. 2 Kinetic Theory of Gases (molecular speed distribution, mean free path) → Ch. 3 First Law → Ch. 4 Second Law and Entropy; this textbook puts thermodynamics in a separate volume—read Ch. 1 on temperature and thermal expansion beforehand."
     }
    ],
    "gaps": []

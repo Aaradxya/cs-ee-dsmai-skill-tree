@@ -2,11 +2,11 @@
  "id": "C.2.1",
  "resource": {
   "tier": "website",
-  "title": "Operating Systems: Three Easy Pieces（Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau, University of Wisconsin-Madison；免费在线教材）",
+  "title": "Operating Systems: Three Easy Pieces (Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau, University of Wisconsin-Madison; free online textbook)",
   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
   "lang": "en",
   "free": true,
-  "covers": "全书按 virtualization / concurrency / persistence 三部分组织：进程与地址空间、CPU 调度（MLFQ、多处理器调度）、虚拟内存与分页/TLB/置换策略、线程与锁/条件变量/信号量、并发 bug、I/O 设备与磁盘、RAID、文件系统实现与日志/崩溃一致性，正好覆盖进程线程、调度、虚拟内存、文件系统、I/O、同步与隔离。",
+  "covers": "Organized into virtualization, concurrency, and persistence: processes and address spaces, CPU scheduling (MLFQ, multiprocessor scheduling), virtual memory and paging/TLB/replacement policies, threads and locks/condition variables/semaphores, concurrency bugs, I/O devices and disks, RAID, and file system implementation with journaling/crash consistency—directly covering processes/threads, scheduling, virtual memory, file systems, I/O, synchronization, and isolation.",
   "verified": true
  },
  "zh_alt": null,
@@ -72,8 +72,8 @@
      "quote": "CS61C Fall 2026: Lecture 3: C Intro - Basics ／ Lecture 4: C Intro - Pointers, Arrays, Strings ／ Lecture 5: C Memory Management"
     }
    ],
-   "reason": "Berkeley CS 162 官方课程页先修写 COMPSCI 61B/61C/70。61C（Machine Structures）的 Fall 2026 课表前几讲就是 C、指针/数组/字符串、内存管理（L3 C Intro - Basics、L4 C Intro - Pointers, Arrays, Strings、L5 C Memory Management）。OS 的进程/内存/文件系统作业要用 C 写，P.2.2 属入门层必需。",
-   "limits": "这是「先修课内容覆盖 Q」的 course 型映射，与项目既有做法一致（CMU 15-213、15-122 也被节点映射到 P.2.2）。注意 Berkeley 目录对 61C 的官方描述没有逐字写 C，C 语言部分取自 61C 课程站课表。CMU 15-410 只把 15-213 写成建议准备（Preparatory coursework），不作必须依据。"
+   "reason": "The official Berkeley CS 162 course page lists COMPSCI 61B/61C/70 as prerequisites. The first few lectures of 61C (Machine Structures, Fall 2026 schedule) cover C, pointers/arrays/strings, and memory management (L3 C Intro - Basics, L4 C Intro - Pointers, Arrays, Strings, L5 C Memory Management). OS assignments on processes, memory, and file systems require writing in C, so P.2.2 is essential at the introductory level.",
+   "limits": "This is a course-type mapping of \"prerequisite content covers Q,\" consistent with existing project practice (CMU 15-213 and 15-122 are also mapped to P.2.2 at nodes). Note that the official Berkeley catalog description of 61C does not verbatim mention C, so the C language portion is taken from the 61C course site schedule. CMU 15-410 only lists 15-213 as suggested preparation (\"Preparatory coursework\") and is not used as required evidence."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

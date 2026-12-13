@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "半导体能带论、载流子统计与输运、非平衡载流子、pn 结、金属-半导体接触、MIS 结构；BJT 的直流/频率/开关特性；MOSFET 阈值电压、直流/频率/开关特性、小尺寸效应与非理想效应。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；课程建议连续六周集中学习。",
+   "covers": "Semiconductor band theory, carrier statistics and transport, non-equilibrium carriers, pn junctions, metal-semiconductor contacts, MIS structures; DC/frequency/switching characteristics of BJTs; MOSFET threshold voltage, DC/frequency/switching characteristics, small-dimension effects and non-ideal effects.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; the course recommends six consecutive weeks of focused study.",
    "publisher": "复旦大学（蒋玉龙等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/FUDAN-1003164004",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "半导体基础、PN 结、MOS 电容、MOSFET 与非挥发存储器；繁体中文与英文术语混用。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Semiconductor fundamentals, PN junctions, MOS capacitors, MOSFETs, and non-volatile memory; mixes Traditional Chinese and English terminology.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "新竹交通大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/NCTU-1001615018",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "微电子器件建模、pn 结与 MOS 器件的物理电子学、端特性、大/小信号模型、单级放大器、电流源/电流镜、频率响应与反馈入门，以及器件行为对电路实现的约束。",
-   "access": "MIT OCW 免费公开讲义、习题与 project；英文，字幕未核对。",
+   "covers": "Microelectronic device modeling, physical electronics of pn junctions and MOS devices, terminal characteristics, large/small-signal models, single-stage amplifiers, current sources/current mirrors, introduction to frequency response and feedback, and constraints of device behavior on circuit implementation.",
+   "access": "MIT OCW publicly provides lecture notes, exercises, and projects free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-spring-2009/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "芯片制造单项工艺：外延、热氧化、扩散、离子注入、化学汽相淀积（CVD）、物理汽相淀积（PVD）、光刻、刻蚀；以及金属互连、典型工艺集成、关键工艺设备与工艺发展趋势；含关键工艺参数测试的实验视频。",
-   "access": "中国大学 MOOC 课程页公开概述与授课目标；视频需注册选课、按学期开放，认证证书收费；中文。",
+   "covers": "Individual IC fabrication unit processes: epitaxy, thermal oxidation, diffusion, ion implantation, chemical vapor deposition (CVD), physical vapor deposition (PVD), photolithography, etching; plus metallization interconnects, typical process integration, key process equipment, and process development trends; includes lab videos on testing key process parameters.",
+   "access": "Chinese University MOOC course page publicly shows overview and teaching objectives; videos require registration/enrollment and open by semester, verified certificate is paid; in Chinese.",
    "publisher": "哈尔滨工业大学（王蔚、田丽等）／中国大学 MOOC",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "电路实现的工艺约束落地：综合网表→布局布线→时序（STA）、DRC、LVS 等签核检查项，不达标时如何调整目标频率/利用率；说明版图必须满足代工厂的物理与电学规则才能流片。",
-   "access": "官方讲义免费，中文；需 Linux 与开源 EDA 工具链。",
+   "covers": "Implementation of process constraints in circuit realization: synthesized netlist → place and route → signoff checks such as timing (STA), DRC, and LVS, and how to adjust target frequency/utilization when signoff fails; explains that layouts must satisfy the foundry's physical and electrical rules before tape-out.",
+   "access": "Official lecture notes are free, Chinese; requires Linux and an open-source EDA toolchain.",
    "publisher": "“一生一芯”教学团队（中国科学院大学等）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "微纳加工工艺：扩散、氧化、光刻、化学气相沉积、刻蚀等单项工艺的原理与设备，以及这些工艺如何组合成器件制造流程（process integration）；配实验室模块。",
-   "access": "MIT OCW 免费公开讲义与实验材料；英文。",
+   "covers": "Micro/nanofabrication processes: principles and equipment of individual processes such as diffusion, oxidation, photolithography, chemical vapor deposition, and etching, and how these processes combine into device manufacturing flows (process integration); paired with laboratory modules.",
+   "access": "MIT OCW publicly provides lecture notes and lab materials free of charge; in English.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "reupload": false,
    "evidence": {
@@ -113,7 +113,7 @@
  ],
  "topics": [
   {
-   "topic": "晶体管模型",
+   "topic": "Transistor models",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从物理特性推到电路模型。"
+   "note": "Both sides derive circuit models from physical characteristics."
   },
   {
-   "topic": "器件物理",
+   "topic": "device physics",
    "stage": "core",
    "zh": [
     {
@@ -148,10 +148,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖能带/载流子/pn 结/MOS。"
+   "note": "Both sides cover energy bands / carriers / pn junctions / MOS."
   },
   {
-   "topic": "工艺与电路实现约束",
+   "topic": "process & circuit implementation constraints",
    "stage": "core",
    "zh": [
     {
@@ -173,21 +173,21 @@
    "en": [
     {
      "source": "en1",
-     "section": "器件行为对电路实现的约束；工艺集成只在结构处提及",
+     "section": "Device-behavior constraints on circuit implementation; process integration mentioned only under structure",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "6.152J 单项工艺与 process integration（扩散、氧化、光刻、CVD、刻蚀）",
+     "section": "6.152J individual unit processes and process integration (diffusion, oxidation, lithography, CVD, etching)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "6.012：器件模型与器件行为对电路实现的约束（阈值、跨导、寄生、速度）",
+     "section": "6.012: device models and constraints of device behavior on circuit implementation (threshold voltage, transconductance, parasitics, speed)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都缺制造工艺集成（光刻/刻蚀/掺杂/良率）的系统教学。；复旦《半导体物理与器件原理》只讲器件物理，不涉及怎么做出来；哈工大《微电子工艺》系统讲单项工艺与工艺集成，补上“工艺”这一半。；“电路实现约束”需要落到版图/流片规则上；一生一芯 E8 把 DRC、LVS、STA 作为签核门槛讲清，说明工艺规则如何约束电路实现，与哈工大工艺课合起来覆盖整个知识点。；6.012 只从器件端讲“器件行为约束电路”，没有制造工艺；6.152J 讲清工艺步骤与集成，补上英文“工艺”部分。；英文侧“电路实现约束”由 6.012 的器件-电路约束承担：工艺参数（氧化层厚度、掺杂）决定 Vt、gm 与寄生，从而约束电路能做成什么样；与 6.152J 的工艺侧合起来覆盖。"
+   "note": "Both sides lack systematic instruction on manufacturing process integration (lithography/etching/doping/yield).; Fudan's Semiconductor Physics and Device Principles only teaches device physics without covering how devices are fabricated; HIT's Microelectronics Fabrication Process systematically covers unit processes and process integration, filling in the \"fabrication process\" half.; \"Circuit implementation constraints\" need to be grounded in layout/tapeout rules; YSYX E8 clearly teaches DRC, LVS, and STA as sign-off gates, explaining how process rules constrain circuit implementation and combining with HIT's process course to cover the whole topic.; 6.012 only teaches \"device behavior constrains circuits\" from the device side without manufacturing processes; 6.152J clearly teaches process steps and integration, filling in the English \"process\" portion.; On the English side, \"circuit implementation constraints\" are handled by 6.012's device–circuit constraints: process parameters (oxide thickness, doping) determine Vt, gm, and parasitics, thereby constraining what circuits can be built; combined with 6.152J's process side for full coverage."
   }
  ],
  "routes": {
@@ -218,7 +218,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按器件物理→端特性→大/小信号模型→单级放大器/电流镜→频率响应学习，完成习题与 project。"
+     "read": "Study device physics → terminal characteristics → large/small-signal models → single-stage amplifiers/current mirrors → frequency response, completing problem sets and the project."
     },
     {
      "source": "r7-en1",
@@ -275,7 +275,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "半导体器件与微电子基础",
- "description": "晶体管模型、器件物理、工艺与电路实现约束。",
+ "description": "Transistor models; device physics; process & circuit implementation constraints",
  "applied_additions": [
   "review/pi-additions/H.2.5.json@76c736696d"
  ]

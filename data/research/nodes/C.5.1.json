@@ -2,11 +2,11 @@
  "id": "C.5.1",
  "resource": {
   "tier": "website",
-  "title": "CMU 15-418/618 Parallel Computer Architecture and Programming（Fall 2026 课程主页）",
+  "title": "CMU 15-418/618 Parallel Computer Architecture and Programming (Fall 2026 course homepage)",
   "url": "https://www.cs.cmu.edu/~418/",
   "lang": "en",
   "free": true,
-  "covers": "主页与 schedule 页公开逐讲 topic、slides 链接、作业与考试安排。已核实的讲次：Why Parallelism、Out-of-order 与多核处理器、Parallel Programming Models、Parallel Programming Basics、GPU Architecture and CUDA Programming、Performance Optimization I/II、Interconnection Networks、Snooping/Directory-Based Cache Coherence、Performance Analysis/Profiling、Implementing Synchronization、Fine-Grained Synchronization 与 Lock-Free Programming、Transactional Memory、Heterogeneous Parallelism、Memory Consistency、Parallel Deep Learning；配合 4 次作业与期末项目，要求学生自己并行化并调优代码，覆盖线程与任务、同步、性能剖析、数据划分与负载均衡。",
+  "covers": "Homepage and schedule page publicly list lecture-by-lecture topics, slide links, assignments, and exam schedules. Verified lectures: Why Parallelism, Out-of-order and multicore processors, Parallel Programming Models, Parallel Programming Basics, GPU Architecture and CUDA Programming, Performance Optimization I/II, Interconnection Networks, Snooping/Directory-Based Cache Coherence, Performance Analysis/Profiling, Implementing Synchronization, Fine-Grained Synchronization and Lock-Free Programming, Transactional Memory, Heterogeneous Parallelism, Memory Consistency, and Parallel Deep Learning; paired with 4 assignments and a final project requiring students to parallelize and tune code themselves, covering threads and tasks, synchronization, profiling, data partitioning, and load balancing.",
   "verified": true
  },
  "zh_alt": null,

@@ -2,11 +2,11 @@
  "id": "H.2.3",
  "resource": {
   "tier": "website",
-  "title": "The Art and Science of PCB Design（MIT IAP 课程 6.S092 / EC.S03，课程站点公开）",
+  "title": "The Art and Science of PCB Design (MIT IAP course 6.S092 / EC.S03, public course site)",
   "url": "https://pcb.mit.edu/",
   "lang": "en",
   "free": true,
-  "covers": "从系统需求到量产的完整板级流程：系统设计与参数建模、SPICE 仿真、原理图绘制、器件选型与数据手册阅读、PCB 布局布线、EDA 工具（Altium / KiCad / LTspice）、板厂制造工艺（DFM）、以及手工贴装焊接；课程站点开放讲义、lab 与历年归档，非 MIT 学生也能看。供电完整性、信号完整性与 EMC 只在高级仿真与客座讲座里点到，不是主线。",
+  "covers": "Full board-level flow from system requirements to volume production: system design and parameter modeling, SPICE simulation, schematic capture, component selection and datasheet reading, PCB layout and routing, EDA tools (Altium / KiCad / LTspice), fab DFM processes, and hand assembly/soldering; course site opens lecture notes, labs, and past archives to non-MIT learners. Power integrity, signal integrity, and EMC are touched on only in advanced simulations and guest lectures rather than as main threads.",
   "verified": true
  },
  "zh_alt": null,

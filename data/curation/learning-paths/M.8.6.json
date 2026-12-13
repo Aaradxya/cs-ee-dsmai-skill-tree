@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "多项式基础与计算机代数入门、多项式消元与方程求解（结式、Gröbner 基、特徵列）、计算交换代数与代数几何、计算实代数几何、几何定理的机器证明；教材为王东明等《多项式代数》。",
-   "access": "B 站免费观看，22 讲（每次约 1.5 小时，约 29 小时），中文授课；上传者「北航牟老师」为教师本人账号，课程说明提供个人主页与课件下载；字幕未核对。",
+   "covers": "Polynomial foundations and introduction to computer algebra, polynomial elimination and equation solving (resultants, Gröbner bases, characteristic sets), computational commutative algebra and algebraic geometry, computational real algebraic geometry, and automated theorem proving in geometry; uses \"Polynomial Algebra\" by Dongming Wang et al. as the textbook.",
+   "access": "Free to watch on Bilibili, 22 lectures (approx. 1.5 hours each, ~29 hours total), taught in Chinese; uploader \"Beihang Teacher Mou\" is the instructor's own account, with personal homepage and slide downloads in the description; subtitles unchecked.",
    "publisher": "北京航空航天大学 牟晨琪（B 站账号：北航牟老师）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1p7411c7mz/",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第一章多项式基础；第二章多项式消元与方程求解（结式、Gröbner 基、特徵列）；第三章计算交换代数与代数几何；第四章计算实代数几何；第六章几何定理的机器证明。",
-   "access": "教师个人主页免费提供各章 PDF（第一章、第二章、第三章、第四章、第六章）；中文。",
+   "covers": "Chapter 1 Polynomial Basics; Chapter 2 Polynomial Elimination and Equation Solving (resultants, Gröbner bases, characteristic sets); Chapter 3 Computational Commutative Algebra and Algebraic Geometry; Chapter 4 Computational Real Algebraic Geometry; Chapter 6 Mechanical Theorem Proving in Geometry.",
+   "access": "Instructor's personal homepage provides chapter PDFs free of charge (Chapters 1, 2, 3, 4, and 6); Chinese.",
    "publisher": "牟晨琪（北京航空航天大学）",
    "evidence": {
     "url": "http://cmou.net/files/PolyAlg2-2020.pdf",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "导览、基本代数和微积分、基本环、线性代数、多项式；多项式一节有理想与 groebner_basis() 的例子，「一些更高级的数学」有簇与 Gröbner fan 的例子。",
-   "access": "官方中文 HTML 与 PDF 免费；少量未翻译内容或函数名可能为英文，需 Python 基础。",
+   "covers": "Tour, basic algebra and calculus, basic rings, linear algebra, and polynomials; the polynomials section includes examples of ideals and groebner_basis(), and \"Some more advanced mathematics\" includes examples of varieties and Gröbner fans.",
+   "access": "Official Chinese HTML and PDF are free; minor untranslated text or function names may remain in English; requires Python basics.",
    "publisher": "SageMath 官方文档（中文翻译）",
    "evidence": {
     "url": "https://doc.sagemath.org/html/zh/tutorial/",
@@ -56,13 +56,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "MACM 401 Introduction to Computer Algebra (Michael Monagan, Simon Fraser University) — 全课程视频 + 讲义 + Maple 工作表",
+   "title": "MACM 401 Introduction to Computer Algebra (Michael Monagan, Simon Fraser University) — full course videos + lecture notes + Maple worksheets",
    "url": "https://www.cecm.sfu.ca/~mmonagan/teaching/MACM401/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "整数运算与 Karatsuba、整数 gcd、欧几里得环、F[x] 与多元多项式 gcd（content、伪除法、结式）、模算法与 FFT、Hensel 提升、Z[x] 与有限域上的多项式因式分解、Maple 中的公式表示与求导、符号积分（Hermite 归约、Rothstein–Trager、Risch 算法）。",
-   "access": "SFU 课程站公开全课程视频、讲义与 Maple 工作表；免费；英文。没有 Gröbner 基与消元。",
+   "covers": "Integer arithmetic and Karatsuba multiplication, integer gcd, Euclidean domains, F[x] and multivariate polynomial gcd (content, pseudo-division, resultants), modular algorithms and FFT, Hensel lifting, polynomial factorization over Z[x] and finite fields, formula representation and differentiation in Maple, and symbolic integration (Hermite reduction, Rothstein–Trager, Risch algorithm).",
+   "access": "SFU course site publicly provides full course videos, lecture notes, and Maple worksheets; free; in English. Does not cover Gröbner bases or elimination.",
    "publisher": "Michael Monagan（Simon Fraser University）",
    "evidence": {
     "url": "https://www.cecm.sfu.ca/~mmonagan/teaching/MACM401/",
@@ -73,13 +73,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Cox, Little & O'Shea, Ideals, Varieties, and Algorithms (4th ed., Springer 2015) — 出版社页",
+   "title": "Cox, Little & O'Shea, Ideals, Varieties, and Algorithms (4th ed., Springer 2015) — publisher page",
    "url": "https://link.springer.com/book/10.1007/978-3-319-16721-3",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "Gröbner 基、Buchberger 算法、消元定理与扩张定理、代数簇与理想、Nullstellensatz；补 MACM401 没有 Gröbner／消元的缺口。",
-   "access": "Springer 付费电子书 EUR 38.51（含 VAT，马来西亚价；纸本另计）；只登记不购买；出版社页公开目录与介绍。",
+   "covers": "Gröbner bases, Buchberger's algorithm, elimination theorem and extension theorem, algebraic varieties and ideals, Nullstellensatz; fills the gap where MACM401 lacks Gröbner bases/elimination.",
+   "access": "Paid Springer e-book at EUR 38.51 (incl. VAT, Malaysia price; print sold separately); cataloged only without purchasing; publisher page publicly displays TOC and overview.",
    "publisher": "David A. Cox, John Little, Donal O'Shea（Springer, Undergraduate Texts in Mathematics）",
    "evidence": {
     "url": "https://link.springer.com/book/10.1007/978-3-319-16721-3",
@@ -130,7 +130,7 @@
  ],
  "topics": [
   {
-   "topic": "表达式化简",
+   "topic": "Expression simplification",
    "stage": "core",
    "zh": [
     {
@@ -147,14 +147,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Maple 中的公式表示与求导；多项式运算",
+     "section": "Formula representation and differentiation in Maple; polynomial operations",
      "extent": "covered"
     }
    ],
-   "note": "中文课程第一章与课件讲多项式表示与化简；英文 MACM401 的 Maple representation 章节对应。"
+   "note": "Chinese course Ch. 1 and slides cover polynomial representation and simplification; English MACM401's Maple representation chapter corresponds."
   },
   {
-   "topic": "精确运算",
+   "topic": "exact arithmetic",
    "stage": "core",
    "zh": [
     {
@@ -175,10 +175,10 @@
      "extent": "covered"
     }
    ],
-   "note": "精确运算按整数与多项式的精确 gcd／因式分解理解；中文课程与 Sage 教程、英文 MACM401 都有。"
+   "note": "Exact arithmetic is understood as exact gcd / factorization for integers and polynomials; present in the Chinese course and Sage tutorial as well as English MACM401."
   },
   {
-   "topic": "多项式算法",
+   "topic": "polynomial algorithms",
    "stage": "core",
    "zh": [
     {
@@ -199,10 +199,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程第二章与英文 MACM401 都讲多项式算法；中文偏消元／方程求解，英文偏 gcd／因式分解／模算法。"
+   "note": "Both Chinese course Ch. 2 and English MACM401 cover polynomial algorithms; Chinese leans toward elimination/equation solving, while English leans toward gcd/factorization/modular algorithms."
   },
   {
-   "topic": "Gröbner 基与消元",
+   "topic": "Gröbner bases & elimination",
    "stage": "core",
    "zh": [
     {
@@ -224,7 +224,7 @@
     },
     {
      "source": "en1",
-     "section": "MACM401 没有 Gröbner 基与消元",
+     "section": "MACM401 does not cover Gröbner bases or elimination",
      "extent": "partial"
     },
     {
@@ -233,10 +233,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程与第二章课件明确讲 Gröbner 基与消元；英文 MACM401 不讲，故补 Cox–Little–O'Shea 第 2–3 章（付费）。这是本节英文的付费补充，不是免费完整路线。；The existing English route had MACM401 for polynomial algorithms and symbolic integration, but MACM401 explicitly has no Gröbner bases or elimination; the only English coverage was the paid Cox–Little–O'Shea book (en2). Boocher's free lecture notes give term orders, initial ideals, the division algorithm, Buchberger's algorithm and the elimination-order application, with exercises; Sturmfels's author-hosted free book gives elimination ideals, resultants, zero-dimensional Gröbner bases and worked Singular/Macaulay2 examples. Together they cover the definition, construction and elimination use of Gröbner bases, so the paid book is no longer needed for this topic."
+   "note": "The Chinese course and Ch. 2 slides explicitly teach Gröbner bases and elimination; English MACM401 omits them, so Cox–Little–O'Shea Ch. 2–3 (paid) were added as a paid English supplement rather than a free complete track; The existing English route had MACM401 for polynomial algorithms and symbolic integration, but MACM401 explicitly has no Gröbner bases or elimination; the only English coverage was the paid Cox–Little–O'Shea book (en2). Boocher's free lecture notes give term orders, initial ideals, the division algorithm, Buchberger's algorithm and the elimination-order application, with exercises; Sturmfels's author-hosted free book gives elimination ideals, resultants, zero-dimensional Gröbner bases and worked Singular/Macaulay2 examples. Together they cover the definition, construction and elimination use of Gröbner bases, so the paid book is no longer needed for this topic."
   },
   {
-   "topic": "计算机代数系统",
+   "topic": "computer algebra systems",
    "stage": "core",
    "zh": [
     {
@@ -248,11 +248,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Maple 工作表与公式表示、求导、符号积分",
+     "section": "Maple worksheets and formula representation, differentiation, and symbolic integration",
      "extent": "covered"
     }
    ],
-   "note": "计算机代数系统按实际使用 CAS 理解：中文 Sage 教程、英文 MACM401 的 Maple 工作表。"
+   "note": "Computer algebra systems are understood via hands-on CAS usage: Chinese Sage tutorial and English MACM401's Maple worksheets."
   }
  ],
  "routes": {
@@ -357,7 +357,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "符号计算与计算代数",
- "description": "表达式化简、精确运算、多项式算法、Gröbner 基与消元、计算机代数系统。",
+ "description": "Expression simplification; exact arithmetic; polynomial algorithms; Gröbner bases & elimination; computer algebra systems",
  "applied_additions": [
   "review/video-math-additions/M.8.6.json@6352bc9ff2"
  ]

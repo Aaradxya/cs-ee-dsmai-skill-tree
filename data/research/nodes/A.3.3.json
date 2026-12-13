@@ -2,11 +2,11 @@
  "id": "A.3.3",
  "resource": {
   "tier": "website",
-  "title": "Hugging Face Audio Course（官方免费教程站）",
+  "title": "Hugging Face Audio Course (official free tutorial site)",
   "url": "https://huggingface.co/learn/audio-course/chapter0/introduction",
   "lang": "en",
   "free": true,
-  "covers": "官方 8 个单元的免费教程，浏览器里边读边跑代码：Unit 1 音频数据与表征（采样、波形、频谱图/特征、数据准备与切分）、Unit 2 音频任务总览（音频分类、语音识别、语音合成、语音翻译）、Unit 3 用于音频的 Transformer 架构（Wav2Vec2、Whisper、CTC）、Unit 4 训练音乐流派分类器、Unit 5 自动语音识别（用预训练模型转写、WER 等评测指标、微调 Whisper）、Unit 6 文本转语音（SpeechT5、微调与声码器）、Unit 7 综合项目（语音到语音翻译）、Unit 8 收尾。对应节点的音频表征、声学建模（Transformer/CTC）、语音识别、语音合成与语音交互应用。",
+  "covers": "Official 8-unit free tutorial where you read and run code in the browser: Unit 1 Audio Data and Representations (sampling, waveforms, spectrograms/features, data preparation and splitting), Unit 2 Audio Tasks Overview (audio classification, speech recognition, text-to-speech, speech translation), Unit 3 Transformer Architectures for Audio (Wav2Vec2, Whisper, CTC), Unit 4 Training a Music Genre Classifier, Unit 5 Automatic Speech Recognition (transcribing with pretrained models, evaluation metrics like WER, fine-tuning Whisper), Unit 6 Text-to-Speech (SpeechT5, fine-tuning and vocoders), Unit 7 Capstone Project (speech-to-speech translation), Unit 8 Wrap-up. Corresponds to the node's audio representation, acoustic modeling (Transformer/CTC), speech recognition, speech synthesis, and voice-interaction applications.",
   "verified": true
  },
  "zh_alt": null,

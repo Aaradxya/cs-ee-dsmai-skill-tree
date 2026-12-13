@@ -2,11 +2,11 @@
  "id": "S.3.1",
  "resource": {
   "tier": "website",
-  "title": "Web Security Academy（PortSwigger，免费在线，含学习路径 + 逐主题文字/视频 + 交互式 labs）",
+  "title": "Web Security Academy (PortSwigger, free online, with learning paths + per-topic text/videos + interactive labs)",
   "url": "https://portswigger.net/web-security",
   "lang": "en",
   "free": true,
-  "covers": "All topics 覆盖本节点全部子项：输入/输出边界与注入（SQL injection、NoSQL injection、command injection、SSTI、XXE、path traversal、file upload、insecure deserialization）；认证与会话（Authentication、OAuth authentication、JWT attacks、race conditions）；访问控制（Access control、Business logic vulnerabilities）；客户端与服务端安全（XSS、CSRF、CORS、clickjacking、DOM-based、request smuggling、cache poisoning、Host header、information disclosure）；接口安全（API testing、GraphQL API vulnerabilities、WebSockets）。每个主题都有讲解 + 分级 lab（Apprentice/Practitioner/Expert），从 D2 入门到 D4 深入都能顺着学。",
+  "covers": "All topics cover every sub-item of this node: input/output boundaries & injection (SQL injection, NoSQL injection, command injection, SSTI, XXE, path traversal, file upload, insecure deserialization); authentication & sessions (Authentication, OAuth authentication, JWT attacks, race conditions); access control (Access control, Business logic vulnerabilities); client-side & server-side security (XSS, CSRF, CORS, clickjacking, DOM-based, request smuggling, cache poisoning, Host header, information disclosure); API security (API testing, GraphQL API vulnerabilities, WebSockets). Each topic has explanations + tiered labs (Apprentice/Practitioner/Expert), supporting progression from D2 introductory to D4 advanced.",
   "verified": true
  },
  "zh_alt": null,

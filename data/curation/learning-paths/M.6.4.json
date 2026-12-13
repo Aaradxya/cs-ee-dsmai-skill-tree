@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章时间序列图形（2.7 滞後图、2.8 自相关图 ACF）；第 3 章预测者的工具集（精度指标、训练／测试集、时间序列交叉验证、预测区间、残差检验）；第 6 章时间序列分解；第 7 章指数平滑（7.4 方法分类、7.5 创新的指数平滑状态空间模型）；第 8 章 ARIMA（8.1 平稳性和差分、模型识别与估计）；第 9 章动态回归；第 10 章分层／分组预测；第 11 章高级预测方法；第 12 章实际预测问题。",
-   "access": "免费在线阅读全文（作者授权中文译本，OTEtexts 平台）；界面与正文中文，示例代码为 R；纸质版另售。",
+   "covers": "Ch. 2 Time series graphics (2.7 lag plots, 2.8 autocorrelation function ACF); Ch. 3 The forecaster's toolbox (accuracy metrics, train/test sets, time series cross-validation, prediction intervals, residual diagnostics); Ch. 6 Time series decomposition; Ch. 7 Exponential smoothing (7.4 taxonomy of methods, 7.5 innovations state space models for exponential smoothing); Ch. 8 ARIMA (8.1 stationarity and differencing, model identification and estimation); Ch. 9 Dynamic regression; Ch. 10 Forecasting hierarchical or grouped time series; Ch. 11 Advanced forecasting methods; Ch. 12 Some practical forecasting issues.",
+   "access": "Free online full text (author-authorized Chinese translation, OTexts platform); UI and text in Chinese, example code in R; print edition sold separately.",
    "publisher": "Rob J Hyndman & George Athanasopoulos（Monash University；中文译本 OTEtexts）",
    "evidence": {
     "url": "https://otexts.com/fppcn/",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Forecasting: Principles and Practice, 3rd Edition — Hyndman & Athanasopoulos（OTEtexts，全文免费）",
+   "title": "Forecasting: Principles and Practice, 3rd Edition — Hyndman & Athanasopoulos (OTexts, free full text)",
    "url": "https://otexts.com/fpp3/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章时间序列图形（ACF、滞後图、白噪声）；第 3 章时间序列分解；第 4 章时间序列特徵（ACF/PACF、单位根检验）；第 5 章预测精度（点预测指标、时间序列交叉验证、预测区间、Ljung–Box）；第 8 章指数平滑（ETS 状态空间）；第 9 章 ARIMA（平稳性／差分／识别／估计／与 ETS 关系）；第 10 章动态回归。",
-   "access": "免费在线全文（Quarto 逐章 HTML，每章配 R 代码与真实数据）；英文；纸质版另售。",
+   "covers": "Ch. 2 Time series graphics (ACF, lag plots, white noise); Ch. 3 Time series decomposition; Ch. 4 Time series features (ACF/PACF, unit root tests); Ch. 5 Forecasting accuracy (point forecast metrics, time series cross-validation, prediction intervals, Ljung–Box); Ch. 8 Exponential smoothing (ETS state space); Ch. 9 ARIMA (stationarity/differencing/identification/estimation/relationship with ETS); Ch. 10 Dynamic regression.",
+   "access": "Free online full text (Quarto chapter-by-chapter HTML, each chapter with R code and real data); in English; print edition sold separately.",
    "publisher": "Rob J Hyndman & George Athanasopoulos（Monash University）",
    "evidence": {
     "url": "https://otexts.com/fpp3/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "自相关与平稳性",
+   "topic": "Autocorrelation & stationarity",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第二版没有英文第三版新增的第 4 章特徵提取，但 ACF、滞後图与 8.1 平稳性／差分仍在；英文第三版另有第 4 章单位根检验。"
+   "note": "The Chinese 2nd ed. lacks Ch. 4 on feature extraction added in the English 3rd ed., though ACF, lag plots, and 8.1 stationarity/differencing remain; the English 3rd ed. also has unit-root tests in Ch. 4."
   },
   {
-   "topic": "预测方法与评价",
+   "topic": "forecasting methods & evaluation",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 3 章与英文第 5 章对应；英文章节编号不同，但内容相同（中文第二版、英文第三版）。"
+   "note": "Chinese Ch. 3 corresponds to English Ch. 5; chapter numbering differs because Chinese is the 2nd edition and English is the 3rd edition, while the content is the same."
   },
   {
-   "topic": "指数平滑",
+   "topic": "exponential smoothing",
    "stage": "core",
    "zh": [
     {
@@ -89,14 +89,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 8 Exponential smoothing（8.4 方法分类、8.5 ETS 状态空间模型）",
+     "section": "Chapter 8 Exponential smoothing (8.4 taxonomy of methods, 8.5 ETS state space models)",
      "extent": "covered"
     }
    ],
-   "note": "中文第 7 章与英文第 8 章对应；ETS 状态空间形式在两边都有。"
+   "note": "Chinese Ch. 7 corresponds to English Ch. 8; ETS state-space forms appear on both sides."
   },
   {
-   "topic": "ARIMA 模型",
+   "topic": "ARIMA models",
    "stage": "core",
    "zh": [
     {
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 8 章与英文第 9 章对应；ARIMA 与 ETS 的关系在英文 9.7，中文第二版没有同一节但仍有 ARIMA 主干。"
+   "note": "Chinese Ch. 8 corresponds to English Ch. 9; the relationship between ARIMA and ETS is in English 9.7, and while the Chinese 2nd ed. lacks that specific section, the ARIMA backbone is still present."
   },
   {
-   "topic": "状态空间形式的预测",
+   "topic": "state-space forecasting",
    "stage": "core",
    "zh": [
     {
@@ -127,11 +127,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 8.5 ETS state space models；Chapter 9 ARIMA 的等价状态空间形式",
+     "section": "Chapter 8.5 ETS state space models; Chapter 9 equivalent state-space form of ARIMA",
      "extent": "covered"
     }
    ],
-   "note": "此项按 ETS 的创新状态空间形式与 ARIMA 等价形式理解；不包含一般卡尔曼滤波／结构化状态空间模型，两本书都没有教完整 Kalman 框架，这是本节的深度限制。"
+   "note": "This item is understood as ETS innovations state-space forms and ARIMA equivalences; it excludes general Kalman filtering / structural state-space models, as neither book teaches the full Kalman framework—this is the depth limit of this section."
   }
  ],
  "routes": {
@@ -202,6 +202,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "时间序列分析",
- "description": "自相关与平稳性、预测方法与评价、指数平滑、ARIMA 模型、状态空间形式的预测。",
+ "description": "Autocorrelation & stationarity; forecasting methods & evaluation; exponential smoothing; ARIMA models; state-space forecasting",
  "applied_additions": []
 }

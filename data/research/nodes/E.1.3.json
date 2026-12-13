@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-976-high-speed-communication-circuits-and-systems-spring-2003/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 19 讲 Lecture Notes（PDF）、6 次作业、考试与两个设计项目，课程指定教材需自行购买（Lee《The Design of CMOS RF ICs》、Razavi《RF Microelectronics》）",
-  "covers": "讲义目录原文含：Transmission Line Theory、S-parameters and Impedance Transformers、Generalized Reflection Coefficient, Smith Chart, Passives、High Speed Broadband Amplifiers、Narrowband Amplifiers（谐振/调谐放大器）、Noise Modeling、Low Noise Amplifiers、Mixers（混频器）、Voltage Controlled Oscillators 及振荡器噪声、High Speed Frequency Dividers、Integer-N/Advanced Frequency Synthesizers（锁相环与频率合成）、Basics of Wireless Communication（收发机结构概述）。不覆盖：高频功率放大器（PA）、调幅检波与调频鉴频（仅作为收发机概念提到，未单列）——这两块简介内容要靠 Stanford EE 133 方向补",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides 19 Lecture Notes (PDF), 6 assignments, exams, and two design projects; assigned textbooks require separate purchase (Lee, The Design of CMOS RF ICs; Razavi, RF Microelectronics).",
+  "covers": "Lecture note topics verbatim include: Transmission Line Theory, S-parameters and Impedance Transformers, Generalized Reflection Coefficient, Smith Chart, Passives, High Speed Broadband Amplifiers, Narrowband Amplifiers (resonant/tuned amplifiers), Noise Modeling, Low Noise Amplifiers, Mixers, Voltage Controlled Oscillators and oscillator noise, High Speed Frequency Dividers, Integer-N/Advanced Frequency Synthesizers (PLLs and frequency synthesis), Basics of Wireless Communication (transceiver architecture overview). Not covered: high-frequency power amplifiers (PA), AM detection and FM discrimination (only mentioned as transceiver concepts, not listed separately)—these two overview items must be supplemented via Stanford EE 133.",
   "publisher": "",
   "subtitles": "",
   "verified": true

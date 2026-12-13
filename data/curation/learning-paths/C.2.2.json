@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "文件 I/O 与系统调用、ext2 文件系统、进程（fork/exec）、进程间通信（pipe/FIFO/mmap/Unix domain socket）、信号、线程、socket 网络编程、select/poll/epoll、线程池并发服务器；共 20 章并有习题。",
-   "access": "USTC 学生主页公开 PDF，免费；2014 年讲义，示例以 Linux/x86 为主。",
+   "covers": "File I/O and system calls, ext2 filesystem, processes (fork/exec), inter-process communication (pipe/FIFO/mmap/Unix domain socket), signals, threads, socket network programming, select/poll/epoll, and thread-pool concurrent servers; 20 chapters total with exercises.",
+   "access": "Public PDF on a USTC student homepage, free; 2014 lecture notes, examples mainly target Linux/x86.",
    "publisher": "邢文鹏（传智播客）",
    "evidence": {
     "url": "http://home.ustc.edu.cn/~kd2512674094/tutorial/linux-sys.zh.pdf",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 26–34 章：线程、锁、硬件原子指令（test-and-set/compare-and-swap/fetch-and-add）、条件变量、信号量、并发 bug；讲清锁的实现与原子操作语义。",
-   "access": "作者站点免费 PDF；中文译文对应较早期版本。",
+   "covers": "Chs. 26–34: threads, locks, hardware atomic instructions (test-and-set/compare-and-swap/fetch-and-add), condition variables, semaphores, concurrency bugs; clearly explains lock implementations and atomic operation semantics.",
+   "access": "Free PDF on the author's site; Chinese translation corresponds to an earlier edition.",
    "publisher": "Arpaci-Dusseau（威斯康星大学）；中文译本",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/28.pdf",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "C 内存与指针、动态内存、链接与 OS 服务、shell/进程、socket 客户端/服务器、并发入门、线程（pthreads/C++ threads）、进程、OS 组件、性能剖析；作业实现 shell、HTTP 服务器等。",
-   "access": "课程日程、讲义 PDF 与代码免费公开；英文授课，视频/字幕未核对。",
+   "covers": "C memory and pointers, dynamic memory, linking and OS services, shell/processes, socket client/server, concurrency intro, threads (pthreads/C++ threads), processes, OS components, profiling; assignments implement a shell, HTTP server, etc.",
+   "access": "Course schedule, lecture note PDFs, and code are publicly free; taught in English, videos/subtitles not verified.",
    "publisher": "University of Washington Paul G. Allen School",
    "evidence": {
     "url": "https://courses.cs.washington.edu/courses/cse333/25au/schedule.html",
@@ -56,13 +56,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Operating Systems: Three Easy Pieces（OSTEP，免费在线教材）",
+   "title": "Operating Systems: Three Easy Pieces (OSTEP, free online textbook)",
    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 26–34 章线程与并发：锁、硬件原子指令、条件变量、信号量、并发 bug；可补 CSE333 未展开的锁实现与原子操作。",
-   "access": "免费 PDF；英文。",
+   "covers": "Chs. 26–34 threads and concurrency: locks, hardware atomic instructions, condition variables, semaphores, concurrency bugs; supplements lock implementations and atomic operations not expanded in CSE333.",
+   "access": "Free PDF; in English.",
    "publisher": "Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
@@ -78,8 +78,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "从顺序一致性讲到 x86、ARM/POWER 的弱内存模型，第 4 节专讲 C++11 内存模型与 relaxed/acquire-release 用法。",
-   "access": "arXiv 免费 PDF/HTML；教学性综述，不是完整课程。",
+   "covers": "Progresses from sequential consistency to weak memory models on x86 and ARM/POWER; Section 4 specifically covers the C++11 memory model and relaxed/acquire-release usage.",
+   "access": "Free PDF/HTML on arXiv; pedagogical survey, not a full course.",
    "publisher": "Manuel Pöter, Jesper Larsson Träff",
    "evidence": {
     "url": "https://arxiv.org/abs/1803.04432",
@@ -95,8 +95,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "11.2.2 存储一致性模型：先给出三处理器共享变量（表 11.2）的读写次序反例，说明为什么需要一致性模型；再逐个定义顺序一致性（SC）、处理器一致性（PC）、弱一致性（WC）、释放一致性（RC）四种模型对访存次序的约束，并说明“限制越弱性能越好但编程越难”、龙芯 3 号采用处理器一致性；11.2.3 Cache 一致性协议；11.6 小结把“存储一致性模型”与 Cache 协议、片上互连、同步机制（互斥锁 lock、路障 barrier）并列为分析多核结构的五个维度；11.7 习题要求列出两个线程在顺序一致性与弱一致性下各有几种正确执行顺序。",
-   "access": "GitBook 在线免费全文，无需注册；简体中文；含表 11.2 例子与习题。",
+   "covers": "11.2.2 Memory Consistency Models: starts with a three-processor shared-variable read/write ordering counterexample (Table 11.2) explaining why consistency models are needed; then defines constraints on memory access ordering for Sequential Consistency (SC), Processor Consistency (PC), Weak Consistency (WC), and Release Consistency (RC), noting \"weaker constraints yield higher performance but harder programming\" and that Loongson-3 adopts Processor Consistency; 11.2.3 Cache Coherence Protocols; 11.6 Summary lists \"memory consistency models\" alongside cache protocols, on-chip interconnects, and synchronization mechanisms (locks, barriers) as the five dimensions for analyzing multicore architectures; 11.7 Exercises ask to enumerate how many valid execution orders exist for two threads under sequential consistency vs. weak consistency.",
+   "access": "Full text free online on GitBook, no registration required; Simplified Chinese; includes the Table 11.2 example and exercises.",
    "publisher": "胡伟武（中国科学院计算技术研究所/龙芯）等，机械工业出版社原书，作者授权在线版",
    "reupload": false,
    "official_search": "",
@@ -115,8 +115,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "7.5 原子操作与内存模型：用“a=5 / flag=1 被编译器或 CPU 重排导致读到 0”的例子引出内存模型；讲 std::atomic、compare_exchange_strong/weak；逐个给出 memory_order_relaxed（宽松）、memory_order_acquire/memory_order_release（获取/释放，含 flag.store(release)/flag.load(acquire) 的完整例子）、memory_order_seq_cst（顺序一致）三种内存顺序模型的语义与性能取舍；并用原子操作手写自旋锁、说明互斥锁的两条基本原理（原子性 + 内存序）。",
-   "access": "在线免费阅读（作者自建站点，另有 PDF/EPUB 免费下载）；简体中文；示例代码可直接编译。",
+   "covers": "7.5 Atomic Operations and Memory Models: motivates the memory model with the example of \"a=5 / flag=1 reordered by compiler or CPU causing 0 to be read\"; covers std::atomic, compare_exchange_strong/weak; details semantics and performance trade-offs of the three memory orderings memory_order_relaxed, memory_order_acquire/memory_order_release (with a complete flag.store(release)/flag.load(acquire) example), and memory_order_seq_cst; implements a spinlock by hand with atomic operations and explains the two fundamental principles of mutexes (atomicity + memory ordering).",
+   "access": "Free to read online (author's self-hosted site, plus free PDF/EPUB downloads); Simplified Chinese; sample code can be compiled directly.",
    "publisher": "欧长坤（Changkun Ou），开源在线书，GitHub 仓库 changkun/modern-cpp-tutorial",
    "reupload": false,
    "official_search": "",
@@ -130,7 +130,7 @@
  ],
  "topics": [
   {
-   "topic": "系统调用",
+   "topic": "System calls",
    "stage": "core",
    "zh": [
     {
@@ -142,14 +142,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "LEC 26 Processes、LEC 27 OS Components；作业实现 shell",
+     "section": "LEC 26 Processes, LEC 27 OS Components; homework implements a shell",
      "extent": "covered"
     }
    ],
-   "note": "中文侧以 read/write/open/fork/exec 等具体系统调用为主线。"
+   "note": "Chinese centers on concrete system calls such as read/write/open/fork/exec."
   },
   {
-   "topic": "锁",
+   "topic": "locks",
    "stage": "core",
    "zh": [
     {
@@ -161,14 +161,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "Ch.28 Locks（自旋锁/两阶段锁与原子指令）",
+     "section": "Ch. 28 Locks (spinlocks/two-phase locks and atomic instructions)",
      "extent": "covered"
     }
    ],
-   "note": "CSE333 讲义标题未列“锁”，但线程课件与 total_locking.cc 示例覆盖互斥；OSTEP 提供系统讲解。"
+   "note": "CSE333 lecture titles do not list \"locks,\" but the threading slides and total_locking.cc example cover mutual exclusion; OSTEP provides systematic instruction."
   },
   {
-   "topic": "原子操作",
+   "topic": "atomics",
    "stage": "core",
    "zh": [
     {
@@ -184,10 +184,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从硬件原子指令讲到用其构造锁。"
+   "note": "Both sides progress from hardware atomic instructions to building locks with them."
   },
   {
-   "topic": "内存模型",
+   "topic": "memory models",
    "stage": "core",
    "zh": [
     {
@@ -209,14 +209,14 @@
    "en": [
     {
      "source": "en3",
-     "section": "Section 4 C++11 memory model；x86/ARM/POWER 模型",
+     "section": "Section 4 C++11 memory model; x86/ARM/POWER models",
      "extent": "covered"
     }
    ],
-   "note": "中文缺正式内存模型教学；英文有专门教学综述，但不是课程。；补上原记录缺的“语言层内存模型”：为什么需要内存模型（重排导致可见性问题）、C++11 的 std::atomic 与四种 memory_order 语义、acquire/release 同步对（配完整生产者-消费者代码），以及用原子操作实现互斥锁时内存序起什么作用。这正对应英文 en3《Memory Models for C/C++ Programmers》第 4 节讲的内容。；补体系结构侧的内存一致性模型：为什么弱一致性能换性能、四种模型各放松了哪条次序约束、release/acquire 在硬件层的含义，以及一致性模型与 Cache 一致性协议的区别（前者约束访存次序，后者传播新值）。与 r7-zh2 的语言层语义（memory_order 落在哪一种一致性模型上）正好互补，并用章末习题检验是否真懂。"
+   "note": "Chinese lacked formal memory-model instruction; English had a dedicated pedagogical survey, though not a course; fills the missing \"language-level memory model\": why a memory model is needed (reordering causing visibility bugs), C++11's std::atomic and four memory_order semantics, acquire/release synchronization pairs (with complete producer-consumer code), and what role memory ordering plays when implementing mutexes with atomics—matching Section 4 of English en3 Memory Models for C/C++ Programmers; fills the architecture-side memory consistency model: why weak consistency trades order for performance, which ordering constraints each of four models relaxes, hardware meaning of release/acquire, and the difference between consistency models and cache coherence protocols (the former constrains memory-access order, the latter propagates new values)—complementing r7-zh2's language-level semantics (which consistency model memory_order maps onto), with end-of-chapter exercises testing real understanding."
   },
   {
-   "topic": "IPC与竞态检测",
+   "topic": "IPC & race detection",
    "stage": "core",
    "zh": [
     {
@@ -233,7 +233,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "LEC 22–23 sockets/HTTP、LEC 26 Processes；并发 bug 在 LEC 24–25",
+     "section": "LEC 22–23 sockets/HTTP, LEC 26 Processes; concurrency bugs in LEC 24–25",
      "extent": "covered"
     },
     {
@@ -242,7 +242,7 @@
      "extent": "partial"
     }
    ],
-   "note": "IPC 两侧都有；竞态检测工具（ThreadSanitizer/helgrind）两边都没有专门教学，只讲竞态成因与调试。"
+   "note": "IPC is covered on both sides; neither side has dedicated instruction on race-detection tools (ThreadSanitizer/helgrind), covering only race causes and debugging."
   }
  ],
  "routes": {
@@ -273,15 +273,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按课程日程做 C/系统调用→shell→socket 服务器→线程/进程并发，配合作业。"
+     "read": "Follow the course schedule to implement C/syscalls → shell → socket server → thread/process concurrency, paired with assignments."
     },
     {
      "source": "en2",
-     "read": "读第 28、32 章补锁实现、原子指令与并发 bug。"
+     "read": "Read Ch. 28 and 32 to cover lock implementations, atomic instructions, and concurrency bugs."
     },
     {
      "source": "en3",
-     "read": "读第 1–4 节建立内存模型与 C++11 acquire/release 语义。"
+     "read": "Read Sections 1–4 to establish memory models and C++11 acquire/release semantics."
     }
    ],
    "gaps": []
@@ -324,7 +324,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "系统编程与并发同步",
- "description": "系统调用、锁、原子操作、内存模型、IPC与竞态检测。",
+ "description": "System calls; locks; atomics; memory models; IPC & race detection",
  "applied_additions": [
   "review/pi-additions/C.2.2.json@14fcb5df3e"
  ]

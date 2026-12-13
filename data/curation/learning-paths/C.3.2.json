@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "三单元：网络体系结构/应用层协议与 Socket；可靠传输、停等与滑动窗口、UDP/TCP、虚电路与数据报、路由与转发、IP/CIDR/子网/路由聚集、ICMP/DHCP/NAT/IPv6、路由算法与路由协议、差错编码、MAC/ARP/以太网/VLAN/PPP/无线局域网；网络安全。",
-   "access": "课程页公开三单元内容与参考书；视频需注册中国大学MOOC并选课，按学期开放，认证证书收费。页面未明确列 DNS 与拥塞控制讲次。",
+   "covers": "Three units: network architecture / application-layer protocols and Sockets; reliable transport, stop-and-wait and sliding window, UDP/TCP, virtual circuits and datagrams, routing and forwarding, IP/CIDR/subnetting/route aggregation, ICMP/DHCP/NAT/IPv6, routing algorithms and protocols, error-control coding, MAC/ARP/Ethernet/VLAN/PPP/WLAN; and network security.",
+   "access": "Course page publicly shows three units of content and reference books; videos require registering on Chinese University MOOC and enrolling, open by term, verified certificates are paid. Page does not explicitly list DNS and congestion control lectures.",
    "publisher": "哈尔滨工业大学（李全龙等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/HIT-154005",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Computer Networks: A Systems Approach（Peterson & Davie，第 6 版，免费在线书）",
+   "title": "Computer Networks: A Systems Approach (Peterson & Davie, 6th edition, free online book)",
    "url": "https://book.systemsapproach.org/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章直连链路、第 3 章网络互联（IP/路由）、第 5 章端到端协议（TCP/UDP）、第 6 章拥塞控制、第 7 章端到端数据、第 9 章应用（DNS/HTTP 等）。",
-   "access": "免费在线全文，无需注册；英文。",
+   "covers": "Ch. 2 Direct Links, Ch. 3 Internetworking (IP/routing), Ch. 5 End-to-End Protocols (TCP/UDP), Ch. 6 Congestion Control, Ch. 7 End-to-End Data, Ch. 9 Applications (DNS/HTTP, etc.).",
+   "access": "Free online full text, no registration required; in English.",
    "publisher": "Larry Peterson & Bruce Davie",
    "evidence": {
     "url": "https://book.systemsapproach.org/",
@@ -39,13 +39,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Stanford CS144 Introduction to Computer Networking（讲义与 8 个 lab）",
+   "title": "Stanford CS144 Introduction to Computer Networking (lecture notes and 8 labs)",
    "url": "https://cs144.github.io/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲义：可靠性、TCP、分组交换、拥塞控制 why/what/how、路由入门；lab 用 C++ 实现字节流、TCP receiver/sender 与拥塞窗口。",
-   "access": "课程主页、handouts 与 lab handout 免费公开；英文。",
+   "covers": "Lecture notes: reliability, TCP, packet switching, congestion control why/what/how, introduction to routing; labs implement byte streams, TCP receiver/sender, and congestion windows in C++.",
+   "access": "Course homepage, handouts, and lab handout are publicly free; English.",
    "publisher": "Stanford University（Keith Winstein）",
    "evidence": {
     "url": "https://cs144.github.io/",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "04 传输层篇 4.2「TCP 重传、滑动窗口、流量控制、拥塞控制」：重传机制（超时重传、快速重传）、滑动窗口、流量控制与糊涂窗口综合症、拥塞控制（慢启动、拥塞避免、拥塞发生——超时与快重传两种触发、快恢复，含 cwnd 与 ssthresh 的变化规则，并引 RFC2581 逐条说明）；03 应用层篇：HTTP 常见面试题、HTTP/1.1 优化、HTTPS RSA/ECDHE 握手、HTTP/2、HTTP/3、HTTP 与 RPC、WebSocket；02 基础篇 2.2「键入网址到网页显示，期间发生了什么」的 DNS 部分：域名用句点分层、越靠右层级越高、末尾点代表根域（根 DNS 服务器 → 顶级域 DNS 服务器 → 权威 DNS 服务器）、域名解析工作流程（客户端 → 本地 DNS 服务器 → 根域名服务器 → 顶级域服务器 → 权威服务器，本地缓存命中则直接返回）；05 网络层篇：IP 基础知识、ping 原理、127.0.0.1。",
-   "access": "作者站点免费在线阅读（另有打包 PDF 下载页），简体中文，配大量手绘图与抓包例子；站点同时挂其付费训练营广告，但教程正文免费。",
+   "covers": "04 Transport Layer 4.2 \"TCP Retransmission, Sliding Window, Flow Control, Congestion Control\": retransmission mechanisms (timeout retransmission, fast retransmit), sliding window, flow control and Silly Window Syndrome, congestion control (slow start, congestion avoidance, congestion occurrence — both timeout and fast-retransmit triggers, fast recovery, including cwnd and ssthresh update rules with RFC2581 referenced clause by clause); 03 Application Layer: common HTTP interview questions, HTTP/1.1 optimizations, HTTPS RSA/ECDHE handshake, HTTP/2, HTTP/3, HTTP vs. RPC, WebSocket; 02 Basics 2.2 \"What happens from typing a URL to displaying a webpage\" DNS portion: dot-delimited domain hierarchy with higher levels to the right and trailing dot representing the root domain (root DNS server → TLD DNS server → authoritative DNS server), domain resolution workflow (client → local DNS server → root DNS server → TLD server → authoritative server, returning directly on local cache hit); 05 Network Layer: IP basics, ping mechanism, 127.0.0.1.",
+   "access": "Free online reading on the author's site (with a separate bundled PDF download page), Simplified Chinese, featuring extensive hand-drawn diagrams and packet-capture examples; site also carries ads for paid bootcamps, while tutorial text is free.",
    "publisher": "小林coding（个人作者，站点自述所有配图与正文为其本人所画所写）",
    "reupload": false,
    "official_search": "",
@@ -76,7 +76,7 @@
  ],
  "topics": [
   {
-   "topic": "链路/IP/TCP/UDP",
+   "topic": "Link/IP/TCP/UDP",
    "stage": "core",
    "zh": [
     {
@@ -97,10 +97,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文覆盖链路层到传输层，英文书加 CS144 实验。"
+   "note": "Chinese covers from the link layer to the transport layer; the English textbook adds CS144 labs."
   },
   {
-   "topic": "路由",
+   "topic": "routing",
    "stage": "core",
    "zh": [
     {
@@ -121,10 +121,10 @@
      "extent": "partial"
     }
    ],
-   "note": "中文有路由算法与协议；英文书是主，CS144 只作入门。"
+   "note": "Chinese covers routing algorithms and protocols; the English textbook is primary, with CS144 serving only as an intro."
   },
   {
-   "topic": "拥塞控制",
+   "topic": "congestion control",
    "stage": "core",
    "zh": [
     {
@@ -150,10 +150,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文页只写 TCP，未核到拥塞控制讲次，不能假定 covered。；原记录里哈工大课程页只写“UDP/TCP”，没点名拥塞控制，所以只能算 partial。这份中文教程把拥塞控制完整讲了一节：慢启动的指数增长与 ssthresh 门限、拥塞避免的线性增长、超时与快重传两种拥塞信号分别怎么反应、快恢复如何回到拥塞避免，并给出 cwnd 变化规则与 RFC2581 出处，属可核实的成段教学。"
+   "note": "The Chinese page only wrote \"TCP\" without verifying congestion-control lectures, so it could not be assumed covered; in old records, HIT's course page only wrote \"UDP/TCP\" without naming congestion control, so it counted only as partial. This Chinese tutorial devotes a full section to congestion control: exponential growth in slow start and the ssthresh threshold, linear growth in congestion avoidance, how timeout vs. fast retransmit congestion signals trigger different reactions, and how fast recovery returns to congestion avoidance, giving cwnd update rules and citing RFC2581—verifiable section-length instruction."
   },
   {
-   "topic": "名称系统与应用协议",
+   "topic": "naming systems & application protocols",
    "stage": "core",
    "zh": [
     {
@@ -170,11 +170,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.9 Applications（DNS、HTTP 等）",
+     "section": "Ch. 9 Applications (DNS, HTTP, etc.)",
      "extent": "covered"
     }
    ],
-   "note": "中文有应用层与 Socket，但 DNS/HTTP 等名称系统未在页面核实；英文书第 9 章明确覆盖。；名称系统一侧：讲清域名树（根域 → 顶级域 → 权威域）与一次解析要经过本地 DNS、根、顶级、权威服务器的顺序，以及本地缓存命中时直接返回；应用协议一侧：HTTP 各版本、HTTPS 两类握手、RPC 与 WebSocket 都有专文，配抓包与手绘图。与已有 zh1（哈工大课程的应用层协议与 Socket）合起来覆盖“名称系统与应用协议”。"
+   "note": "Chinese had the application layer and sockets, while naming systems like DNS/HTTP were not verified on the page; English textbook Ch. 9 explicitly covers them; on the naming-system side: explaining the domain-name tree (root -> TLD -> authoritative), the query order across local DNS, root, TLD, and authoritative servers, and direct return on local cache hit; on the application-protocol side: dedicated articles on HTTP versions, two TLS handshake types, RPC, and WebSocket with packet captures and hand-drawn diagrams. Combined with existing zh1 (HIT course's application-layer protocols and sockets), this covers \"naming systems and application protocols\"."
   }
  ],
  "routes": {
@@ -201,11 +201,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按第 2→3→5→6→9 章读链路、网络互联、端到端协议、拥塞控制与应用层。"
+     "read": "Read Ch. 2 → 3 → 5 → 6 → 9 covering link layer, internetworking, end-to-end protocols, congestion control, and application layer."
     },
     {
      "source": "en2",
-     "read": "配合 CS144 的 TCP/拥塞控制 handouts 与 check1–7 lab，实现字节流、TCP 与拥塞窗口。"
+     "read": "Paired with CS144's TCP/congestion control handouts and check1–7 labs, implement byte streams, TCP, and congestion windows."
     }
    ],
    "gaps": []
@@ -248,7 +248,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "网络协议、路由与传输",
- "description": "链路/IP/TCP/UDP、路由、拥塞控制、名称系统与应用协议。",
+ "description": "Link/IP/TCP/UDP; routing; congestion control; naming systems & application protocols",
  "applied_additions": [
   "review/pi-additions/C.3.2.json@aca4fa4b50"
  ]

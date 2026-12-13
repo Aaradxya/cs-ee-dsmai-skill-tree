@@ -2,11 +2,11 @@
  "id": "H.3.4",
  "resource": {
   "tier": "website",
-  "title": "Lee & Seshia, Introduction to Embedded Systems: A Cyber-Physical Systems Approach（第二版，MIT Press，PDF 免费下载）",
+  "title": "Lee & Seshia, Introduction to Embedded Systems: A Cyber-Physical Systems Approach (2nd edition, MIT Press, free PDF download)",
   "url": "https://ptolemy.berkeley.edu/books/leeseshia/",
   "lang": "en",
   "free": true,
-  "covers": "以 cyber-physical systems 视角把嵌入式系统作为「建模—设计—分析」来组织（书站原话），按三部分、可 14 周讲完；Berkeley 用它在 EECS 149/249A 讲含 real-time 与并发行为的系统，属于实时系统与安全关键系统方向的标准免费教材。页面还明确了读者基础：'Readers should have some familiarity with machine structures, computer programming, basic discrete mathematics and algorithms, and signals and systems.'",
+  "covers": "Frames embedded systems from a cyber-physical systems perspective as 'modeling—design—analysis' (quoting the book site), structured in three parts teachable in 14 weeks; used by Berkeley in EECS 149/249A for systems with real-time and concurrent behavior, serving as a standard free textbook for real-time and safety-critical systems. The site specifies reader prerequisites: 'Readers should have some familiarity with machine structures, computer programming, basic discrete mathematics and algorithms, and signals and systems.'",
   "verified": true
  },
  "zh_alt": null,

@@ -2,11 +2,11 @@
  "id": "H.4.4",
  "resource": {
   "tier": "material",
-  "title": "Edge Computing: Vision and Challenges（Shi, Cao, Zhang, Li, Xu, IEEE Internet of Things Journal 3(5), 2016；课程阅读页免费 PDF）",
+  "title": "Edge Computing: Vision and Challenges (Shi, Cao, Zhang, Li, Xu, IEEE Internet of Things Journal 3(5), 2016; free PDF on course reading page)",
   "url": "https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/shi-iot16.pdf",
   "lang": "en",
   "free": true,
-  "covers": "边缘计算领域最常被引用的入门综述：先给定义（把计算放到网络边缘，靠近数据源），再用 cloud offloading、智能家居/城市、edge-collaboration 等案例说明为什么要在边缘算——响应时间要求、终端电池/功耗约束、省带宽成本、数据安全与隐私；最后列挑战（可编程性、命名、数据抽象、服务管理、隐私与安全、优化指标）。正好对应节点里的时延、带宽、离线性（本地处理不必上云）与资源权衡；调度/资源分配只在挑战与服务管理层面点到，没有系统讲调度算法。",
+  "covers": "The most frequently cited introductory survey in edge computing: first defines it (placing computation at the network edge, close to data sources), then uses cases like cloud offloading, smart homes/cities, and edge-collaboration to explain why computation should happen at the edge—response time requirements, end-device battery/power constraints, bandwidth cost savings, and data security and privacy; finally lists challenges (programmability, naming, data abstraction, service management, privacy and security, optimization metrics). Directly maps to latency, bandwidth, offlinability (local processing without going to the cloud), and resource trade-offs in the node; scheduling/resource allocation is only touched upon at the challenge and service management levels without systematic coverage of scheduling algorithms.",
   "verified": true
  },
  "zh_alt": null,

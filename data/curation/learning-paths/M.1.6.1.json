@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "可加性、测度 1–2、测度与积分 1–3、赋距空间、Outer Measure 1–5、Carathéodory Measure、Riemann 与 Lebesgue 积分、Radon 测度之微分、Push-forward、Lebesgue Decomposition、Product measures and Fubini theorem、Change of variable、L²／Hilbert space。",
-   "access": "免费观看与下载 50 讲 MP4；繁体中文授课。影片字幕未核对（课程站无字幕清单）。",
+   "covers": "Additivity, Measure 1–2, Measure and Integration 1–3, Metric Spaces, Outer Measure 1–5, Carathéodory Measure, Riemann and Lebesgue Integration, Differentiation of Radon Measures, Push-forward, Lebesgue Decomposition, Product measures and Fubini theorem, Change of variable, and L²/Hilbert space.",
+   "access": "Free to watch and download 50 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked (no subtitle list on course site).",
    "publisher": "国立台湾大学开放式课程（授课教师：刘丰哲）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/105S109",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§38 σ-代数、可测空间与可测函数；§39 测度与测度空间、Carathéodory 扩张定理；§40 Lebesgue 测度及其性质；§41 测度空间上的积分、Beppo Levi 定理；§42 可积函数空间、Fatou 引理与 Lebesgue 控制收敛定理；§43 积分与求导交换、乘积空间；§44 乘积测度与 Fubini 定理。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§38 σ-algebras, measurable spaces, and measurable functions; §39 Measures and measure spaces, Carathéodory extension theorem; §40 Lebesgue measure and its properties; §41 Integration on measure spaces, Beppo Levi's theorem; §42 Spaces of integrable functions, Fatou's lemma, and Lebesgue's dominated convergence theorem; §43 Interchanging integration and differentiation, product spaces; §44 Product measures and Fubini's theorem.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "抽象测度与 Lebesgue 积分、主要收敛定理、R^n 上的 Lebesgue 测度、L^p 空间、Radon–Nikodym、Lebesgue 微分定理、Fubini 定理（乘积测度）、Hausdorff 测度与面积／余面积公式。",
-   "access": "OCW 免费，无需注册；讲义与习题公开。影片字幕未逐一核对（此课以讲义为主）。",
+   "covers": "Abstract measure and Lebesgue integration, major convergence theorems, Lebesgue measure on R^n, L^p spaces, Radon–Nikodym, Lebesgue differentiation theorem, Fubini's theorem (product measures), Hausdorff measure, and area/coarea formulas.",
+   "access": "Free on OCW, no registration required; lecture notes and problem sets publicly available. Video subtitles not checked individually (course relies primarily on lecture notes).",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "σ代数",
+   "topic": "Sigma-algebras",
    "stage": "core",
    "zh": [
     {
@@ -73,14 +73,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "抽象测度与可测空间（课程主题 abstract measure and integration）",
+     "section": "Abstract measure and measurable spaces (course topic: abstract measure and integration)",
      "extent": "covered"
     }
    ],
-   "note": "中文实分析把 σ 代数放在「测度与积分」讲次内，于品 §38 有独立一节；英文 18.125 以抽象测度空间开篇，σ 代数为其基础。"
+   "note": "Chinese real analysis places σ-algebras within the \"Measure and Integration\" lecture, and Yu Pin §38 has a standalone section; English 18.125 opens with abstract measure spaces, taking σ-algebras as foundational."
   },
   {
-   "topic": "测度",
+   "topic": "measures",
    "stage": "core",
    "zh": [
     {
@@ -97,14 +97,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "抽象测度、R^n 上的 Lebesgue 测度（Course Description）",
+     "section": "Abstract measure, Lebesgue measure on R^n (Course Description)",
      "extent": "covered"
     }
    ],
-   "note": "中文从可加性、外测度到 Carathéodory 构造完整讲；于品 §39–§40 给文字版；英文 18.125 以抽象测度与 Lebesgue 测度为主线。"
+   "note": "Chinese thoroughly teaches from additivity and outer measure to the Carathéodory construction, with Yu Pin §39–§40 providing a written version; English 18.125 takes abstract measure and Lebesgue measure as its main thread."
   },
   {
-   "topic": "可测函数",
+   "topic": "measurable functions",
    "stage": "core",
    "zh": [
     {
@@ -121,14 +121,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "抽象测度与 Lebesgue 积分（可测函数为积分理论起点）",
+     "section": "Abstract measure and Lebesgue integration (measurable functions as the starting point for integration theory)",
      "extent": "covered"
     }
    ],
-   "note": "可测函数的可测性、简单函数逼近与积分定义在中文「测度与积分」及于品 §38／§41 中讲授；英文 18.125 的积分理论以此为前提。"
+   "note": "Measurability of measurable functions, simple-function approximation, and the definition of the integral are taught in Chinese \"Measure and Integration\" and Yu Pin §38/§41; English 18.125's integration theory builds on these prerequisites."
   },
   {
-   "topic": "收敛定理",
+   "topic": "convergence theorems",
    "stage": "core",
    "zh": [
     {
@@ -145,14 +145,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "主要收敛定理（Course Description: convergence theorems）",
+     "section": "Main convergence theorems (Course Description: convergence theorems)",
      "extent": "covered"
     }
    ],
-   "note": "三条主要收敛定理（单调收敛、Fatou、控制收敛）在中文于品 §41–§42 有明确节次；英文 18.125 把它们列为课程主干。"
+   "note": "The three main convergence theorems (monotone convergence, Fatou's lemma, dominated convergence) have explicit sections in Chinese Yu Pin §41–§42; English 18.125 makes them the backbone of the course."
   },
   {
-   "topic": "乘积测度",
+   "topic": "product measures",
    "stage": "core",
    "zh": [
     {
@@ -169,11 +169,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Fubini 定理与乘积测度（Course Description）",
+     "section": "Fubini's theorem and product measures (Course Description)",
      "extent": "covered"
     }
    ],
-   "note": "乘积 σ 代数、乘积测度与 Fubini／Tonelli 在中文实分析有独立讲次、于品 §43–§44 有专节；英文 18.125 亦列 Fubini。"
+   "note": "Product σ-algebras, product measures, and Fubini/Tonelli have standalone lectures in Chinese real analysis and dedicated sections in Yu Pin §43–§44; English 18.125 also lists Fubini."
   }
  ],
  "routes": {
@@ -242,6 +242,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "测度论与Lebesgue积分",
- "description": "σ代数、测度、可测函数、收敛定理、乘积测度。",
+ "description": "Sigma-algebras; measures; measurable functions; convergence theorems; product measures",
  "applied_additions": []
 }

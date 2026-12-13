@@ -2,11 +2,11 @@
  "id": "A.2.3.2",
  "resource": {
   "tier": "website",
-  "title": "Deep Learning Systems: Algorithms and Implementation（CMU 10-414/714，dlsyscourse.org 公开讲义与视频）",
+  "title": "Deep Learning Systems: Algorithms and Implementation (CMU 10-414/714, dlsyscourse.org public lecture notes and videos)",
   "url": "https://dlsyscourse.org/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页 + Lectures 页给出全部公开 slides/notebook 与 2022 版 YouTube 录像（站点自述 'Primary Resource: Lecture slides and implementation notebooks'、'No required textbook'）。与节点对应：3–5 讲 前向/反向传播与自动微分、6 讲 Optimization（SGD/动量/Adam 等优化器及其实现）、8 讲 Normalization 与 Dropout、10–13 讲 硬件加速与 GPU（含 kernel 级实现）、14 讲 卷积实现、15–18 讲 序列模型与 Transformer、19 讲 Training Large Models（大模型训练、并行与内存）、23 讲 Model Deployment（部署与推理）。量化/蒸馏这类压缩技术在部署相关讲次里只是提及，系统覆盖不如专门的压缩文献，属该资源之外。",
+  "covers": "Course homepage + Lectures page provide all public slides/notebooks and 2022 YouTube recordings (the site states 'Primary Resource: Lecture slides and implementation notebooks' and 'No required textbook'). Node correspondences: Lectures 3-5 forward/backward propagation and automatic differentiation, Lecture 6 Optimization (SGD/momentum/Adam optimizers and implementations), Lecture 8 Normalization and Dropout, Lectures 10-13 hardware acceleration and GPUs (including kernel-level implementation), Lecture 14 convolution implementation, Lectures 15-18 sequence models and Transformers, Lecture 19 Training Large Models (large-model training, parallelism, and memory), Lecture 23 Model Deployment (deployment and inference). Compression techniques like quantization/distillation are only mentioned in deployment lectures rather than systematically covered like dedicated compression literature, falling outside this resource.",
   "verified": true
  },
  "zh_alt": null,

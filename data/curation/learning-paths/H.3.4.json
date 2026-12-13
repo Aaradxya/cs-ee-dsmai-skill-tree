@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "实时调度中的 RM 算法、利用率界与精确可调度性判定、调度开销与优先级反转；手算例题。",
-   "access": "期刊原站公开中文全文与算例；经典单核 RM 模型，不含 WCET 测量、多核与认证。",
+   "covers": "Rate Monotonic (RM) algorithm in real-time scheduling, utilization bound and exact schedulability test, scheduling overhead and priority inversion; hand-worked examples.",
+   "access": "Public Chinese full text and worked examples on the journal's original website; classic single-core RM model, excludes WCET measurement, multicore, and certification.",
    "publisher": "中国科学院软件研究所（王永吉、陈秋萍）",
    "evidence": {
     "url": "https://www.jos.org.cn/1000-9825/15/799.pdf",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "任务状态/优先级/时间片、临界段、阻塞延时、调度器实现；可把 RM/EDF 理论对照到真实 RTOS 调度。",
-   "access": "免费在线；中文；需 STM32 板卡实验。",
+   "covers": "Task states/priorities/time slicing, critical sections, blocking delays, and scheduler implementation; connects RM/EDF theory directly to real-world RTOS scheduling.",
+   "access": "Free online; in Chinese; requires an STM32 board for labs.",
    "publisher": "野火（EmbedFire）",
    "evidence": {
     "url": "https://doc.embedfire.com/rtos/freertos/zh/latest/index.html",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Lee & Seshia, Introduction to Embedded Systems: A Cyber-Physical Systems Approach（第 2 版，MIT Press，免费 PDF）",
+   "title": "Lee & Seshia, Introduction to Embedded Systems: A Cyber-Physical Systems Approach (2nd edition, MIT Press, free PDF)",
    "url": "https://ptolemy.berkeley.edu/books/leeseshia/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 12 章 Scheduling（RM、EDF、调度与互斥、多处理器调度）、第 16 章 Factors Determining Execution Time / Basics of Execution Time Analysis（WCET）、安全关键系统作为应用背景；全书按建模—设计—分析组织。",
-   "access": "作者站点免费 PDF（v2.3），无需注册；英文。",
+   "covers": "Ch. 12 Scheduling (RM, EDF, scheduling with mutual exclusion, multiprocessor scheduling), Ch. 16 Factors Determining Execution Time / Basics of Execution Time Analysis (WCET), with safety-critical systems as application context; the book is organized around modeling–design–analysis.",
+   "access": "Free PDF (v2.3) on the author's site, no registration required; in English.",
    "publisher": "Edward A. Lee & Sanjit A. Seshia（UC Berkeley），MIT Press",
    "evidence": {
     "url": "https://ptolemy.berkeley.edu/books/leeseshia/releases/LeeSeshia_DigitalV2_3.pdf",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "配现有RTOS课程读第4章时间参数；第5章比较静态分析、测量与调度分析，第6.6节理解实测值与静态界限为何会冲突，第7.3节分析共享数据和自旋锁的时间影响。不要把有限测试的最大值直接当作已证明的WCET。",
-   "access": "已核中文版本及公开目录；目录免费，完整教材须购买或合法借阅，本轮未读收费全文。 ISBN 9787302596530；链接为作者官方中文目录，出版社样章见证据记录。",
+   "covers": "Paired with existing RTOS courses, read Ch. 4 on timing parameters; Ch. 5 comparing static analysis, measurement, and schedulability analysis; Section 6.6 to understand why measured values can conflict with static bounds; and Section 7.3 to analyze the timing impact of shared data and spinlocks. Never treat the maximum from finite testing directly as a proven WCET.",
+   "access": "Verified Chinese edition and public table of contents; table of contents is free, complete textbook must be purchased or legally borrowed, paid full text not read in this round. ISBN 9787302596530; link is the author's official Chinese TOC, publisher sample chapter in evidence record.",
    "publisher": "作者或出版社官方来源",
    "evidence": {
     "url": "https://www.gliwa.com/media/cn_embeddedsoftwaretiming_gliwa_content.pdf",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "5.1 时间分析方法概览与通信/调度/代码层级；5.2 追踪、分析、时间测量与追踪的区别；5.3 静态代码分析：WCET/BCET 定义、静态分析工作流（反汇编→控制流/调用树→循环上界→按处理器模型累加）、用例、限制（间接调用、递归、循环上界、注释、运行模式与互斥代码、高估、中断/多核/暂时性错误）、与 AbsInt aiT 专家的访谈。",
-   "access": "清华大学出版社官网「试读」PDF，公开免费，无需注册；中文译本；只含第 5 章（试读），不是全书。",
+   "covers": "5.1 Overview of timing analysis methods and communication/scheduling/code levels; 5.2 Tracing, profiling, and differences between timing measurement and tracing; 5.3 Static code analysis: WCET/BCET definitions, static analysis workflow (disassembly → control flow / call tree → loop bounds → accumulation per processor model), use cases, limitations (indirect calls, recursion, loop bounds, annotations, operating modes and mutually exclusive code, overestimation, interrupts/multicore/transient faults), and an interview with AbsInt aiT experts.",
+   "access": "Official \"trial reading\" PDF on Tsinghua University Press website, publicly free without registration; Chinese translation; contains only Chapter 5 (sample), not the full book.",
    "publisher": "Peter Gliwa 着，中文译本；清华大学出版社（ISBN 9787302596530）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 章 WCET 分析研究背景：2.1 影响 WCET 与复杂性的因素（含时间异常）；2.2.1 静态 WCET 分析（CFG、基于语法树/ILP 的 WCET 计算、控制流分析、处理器行为分析，含 CFG 与 ILP 例子）；2.2.2 动态 WCET 分析（基于测量的方法、软件/硬件测量、测整个程序还是测局部、测量框架）；2.2.3 静态分析与动态分析的比较（静态结果安全、动态可能漏掉最坏情况）。",
-   "access": "湖南大学 esnl 站点公开的博士论文 PDF，免费；中文；学术论文，不是课程，但有 CFG/ILP 例子与静态/动态方法对照。",
+   "covers": "Ch. 2 Research Background on WCET Analysis: 2.1 factors affecting WCET and complexity (including timing anomalies); 2.2.1 static WCET analysis (CFG, AST/ILP-based WCET calculation, control-flow analysis, processor behavior analysis, with CFG and ILP examples); 2.2.2 dynamic WCET analysis (measurement-based methods, software/hardware instrumentation, whole-program vs. local measurement, measurement frameworks); 2.2.3 comparison of static vs. dynamic analysis (static results are safe; dynamic methods may miss the worst case).",
+   "access": "Public PhD dissertation PDF on Hunan University's esnl site, free; Chinese; academic thesis rather than a course, but contains CFG/ILP examples and static/dynamic method comparisons.",
    "publisher": "吕鸣松（东北大学博士学位论文，导师于戈、邓庆绪）",
    "reupload": false,
    "evidence": {
@@ -118,8 +118,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "μC/OS-II 静态优先级抢占调度；有界优先级倒置与无界优先级倒置的三个任务时间线；优先级继承协议与优先级天花板协议的比较；在 μC/OS-II 中避免优先级倒置的系统分析与设计。",
-   "access": "《计算机技术与发展》期刊公开 PDF，免费；中文；PDF 为旧刊扫描/OCR，个别字符有误但正文可读。",
+   "covers": "Static-priority preemptive scheduling in μC/OS-II; three-task timelines illustrating bounded and unbounded priority inversion; comparison of the priority inheritance protocol and the priority ceiling protocol; system analysis and design for avoiding priority inversion in μC/OS-II.",
+   "access": "Public PDF from Computer Technology and Development journal, free; in Chinese; PDF is a scan/OCR of an older issue with minor character errors, though body text is readable.",
    "publisher": "计算机技术与发展（李光成、褚伟，合肥工业大学计算机网络研究所）",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实时任务互斥访问共享资源时的实时锁协议；任务建模为非临界区与临界区交替序列；最坏阻塞时间（WCTBT）的组成与响应时间分析（RTA）；临界区累计执行时间上界、多次请求同一资源的最短执行时间；可调度性实验。",
-   "access": "《电子科技大学学报》官网公开 PDF，免费；中文；论文面向多核/多处理器 P-FP+MPCP，属进阶材料。",
+   "covers": "Real-time locking protocols when real-time tasks access shared resources with mutual exclusion; modeling tasks as alternating sequences of non-critical and critical sections; composition of worst-case blocking time (WCTBT) and response-time analysis (RTA); upper bounds on cumulative critical-section execution time and minimum execution time for repeated requests to the same resource; schedulability experiments.",
+   "access": "Public PDF on the official Journal of University of Electronic Science and Technology of China website, free; in Chinese; paper targets multi-core/multiprocessor P-FP+MPCP, classified as advanced material.",
    "publisher": "电子科技大学学报（曹永立、杨茂林、廖勇，信息与软件工程学院）",
    "reupload": false,
    "evidence": {
@@ -151,7 +151,7 @@
  ],
  "topics": [
   {
-   "topic": "时限",
+   "topic": "Deadlines",
    "stage": "core",
    "zh": [
     {
@@ -172,10 +172,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都建立任务时限模型。"
+   "note": "Both sides build task deadline models."
   },
   {
-   "topic": "调度可分析性",
+   "topic": "schedulability analysis",
    "stage": "core",
    "zh": [
     {
@@ -191,10 +191,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文论文聚焦单核 RM；英文书含 EDF/多核。"
+   "note": "The Chinese paper focuses on single-core RM; the English textbook includes EDF/multicore."
   },
   {
-   "topic": "最坏执行时间",
+   "topic": "worst-case execution time",
    "stage": "core",
    "zh": [
     {
@@ -220,10 +220,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有 WCET 测量/分析材料。；补充同语言具体教学章节，与既有主课组合学习。；清华官方试读把 WCET 的定义、静态分析工作流与限制讲到了可操作层（反汇编、控制流/调用树、循环上界、处理器模型、上界而非真值），但试读只到 5.3，没有测量；吕鸣松论文的 2.2.2 正好补动态/基于测量的 WCET（软件/硬件测量、测整个程序还是测局部），2.2.3 再讲清「静态结果安全、动态测量可能漏掉最坏情况」。两篇合起来覆盖「定义—静态分析—动态测量—结果解释」全项，且能解释为什么不能把有限测试的最大值直接当 WCET。"
+   "note": "Chinese lacked WCET measurement/analysis materials; supplemented with specific same-language instructional chapters to be studied alongside existing main courses; Tsinghua's official preview brings WCET definition, static-analysis workflow, and limitations to an actionable level (disassembly, control-flow/call trees, loop bounds, processor models, upper bound rather than exact value), though the preview stops at 5.3 without measurement; Lü Mingsong's thesis 2.2.2 fills in dynamic/measurement-based WCET (software/hardware measurement, whole-program vs. local), and 2.2.3 explains \"static results are safe, while dynamic measurement can miss the worst case\". Together they cover \"definition—static analysis—dynamic measurement—result interpretation\" and explain why the max of finite tests cannot be taken directly as WCET."
   },
   {
-   "topic": "资源共享与时间正确性分析",
+   "topic": "resource sharing & temporal correctness analysis",
    "stage": "core",
    "zh": [
     {
@@ -250,11 +250,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.12.4 Scheduling and Mutual Exclusion；时间正确性分析",
+     "section": "Ch. 12.4 Scheduling and Mutual Exclusion; timing correctness analysis",
      "extent": "covered"
     }
    ],
-   "note": "中文有优先级反转现象与临界段实现，缺阻塞时间/响应时间分析。；补充同语言具体教学章节，与既有主课组合学习。；先用 2007 年这篇把「低优先级持锁—中优先级抢占—高优先级等待」的有界/无界优先级倒置时间线走一遍，理解优先级继承与天花板两种协议各自解决什么；再用 2016 年 MPCP 论文把任务拆成临界区/非临界区交替序列，看到最坏阻塞时间如何作为一项进入响应时间/可调度性分析。已有免费 zh1（RM 可调度性判定）给周期/执行时间/时限与优先级反转背景，zh2（FreeRTOS 内核）给临界段/互斥的真实实现，四者合起来覆盖「机制—协议—阻塞时间—可调度性」的入门链；多核 MPCP 的完整推导仍需读论文，不影响本项入门覆盖。"
+   "note": "Chinese covered the priority-inversion phenomenon and critical-section implementation, lacking blocking-time/response-time analysis; supplemented with specific same-language instructional chapters to be studied alongside existing main courses; first walking through the 2007 article's timeline of bounded/unbounded priority inversion (\"low-priority holds lock—medium-priority preempts—high-priority waits\") to see what priority inheritance and priority ceiling protocols each solve, then using the 2016 MPCP paper to break tasks into alternating critical/non-critical sections and see how worst-case blocking time enters response-time/schedulability analysis. Existing free zh1 (RM schedulability test) provides period/execution-time/deadline and priority-inversion background, and zh2 (FreeRTOS kernel) provides real critical-section/mutex implementation—together the four cover the introductory chain \"mechanism—protocol—blocking time—schedulability\"; full derivation of multicore MPCP still requires reading the paper, without affecting introductory coverage of this item."
   }
  ],
  "routes": {
@@ -293,7 +293,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "读第 12 章调度（RM/EDF/互斥/多核）与第 16 章执行时间分析，做书后习题。"
+     "read": "Read Ch. 12 scheduling (RM/EDF/mutual exclusion/multicore) and Ch. 16 execution-time analysis, and solve the end-of-chapter exercises."
     }
    ],
    "gaps": []
@@ -435,7 +435,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "实时系统",
- "description": "时限、调度可分析性、最坏执行时间、资源共享与时间正确性分析；安全关键系统只作应用背景。",
+ "description": "Deadlines; schedulability analysis; worst-case execution time; resource sharing & temporal correctness analysis; safety-critical systems serve as application context only",
  "applied_additions": [
   "review/pi-additions/H.3.4.json@5dc10f9577",
   "review/main-additions/H.3.4.json@49d5fa51e8",

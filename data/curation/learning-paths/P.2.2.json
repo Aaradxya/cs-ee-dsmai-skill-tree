@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Stanford CS107: Computer Organization & Systems（课程站，lectures + assignments 公开）",
+   "title": "Stanford CS107: Computer Organization & Systems (course site, lectures + assignments public)",
    "url": "https://web.stanford.edu/class/cs107/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lectures 逐讲核对：01 Welcome、02 Unix and C、03 Integers, Bits and Bytes、04–05 Bitwise Operators、06 Chars and C Strings、07 C Strings, Buffer Overflows and Security、08 Introduction to Pointers、09 Stack and Heap、10 Heap Wrap, Generics and void *、11–12 Generics, void *, and Function Pointers、13–17 Introduction to x86-64（ALU、条件码与控制流）。覆盖内存布局（栈/堆）、指针、变量生命周期与 Unix/系统接口；链接（linking）不在其中。",
-   "access": "免费公开课程站（Calendar/Handouts/Lectures 与 GDB、Valgrind、Callgrind 指南），无需注册；无公开录像。",
+   "covers": "Lecture-by-lecture check: 01 Welcome, 02 Unix and C, 03 Integers, Bits and Bytes, 04–05 Bitwise Operators, 06 Chars and C Strings, 07 C Strings, Buffer Overflows and Security, 08 Introduction to Pointers, 09 Stack and Heap, 10 Heap Wrap, Generics and void *, 11–12 Generics, void *, and Function Pointers, 13–17 Introduction to x86-64 (ALU, condition codes, and control flow). Covers memory layout (stack/heap), pointers, variable lifetimes, and Unix/system interfaces; linking is not included.",
+   "access": "Free public course site (Calendar/Handouts/Lectures plus GDB, Valgrind, and Callgrind guides), no registration required; no public recordings.",
    "publisher": "Stanford University（CS107 教学团队）",
    "evidence": {
     "url": "https://web.stanford.edu/class/cs107/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "CMU 15-213 Introduction to Computer Systems：Schedule（Linking 等讲次）",
+   "title": "CMU 15-213 Introduction to Computer Systems: Schedule (Linking and other lectures)",
    "url": "https://www.cs.cmu.edu/~213/schedule.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Schedule 中的 “Sep 15 Linking (pdf, pptx)”“The Memory Hierarchy”“Virtual Memory: Concepts/Details”“Dynamic Memory Allocation: Basic/Advanced” 等讲次与 pdf 讲义。补 CS107 没有的链接（静态/动态链接、符号解析）与虚拟内存/分配器。",
-   "access": "免费公开 schedule 与讲义 pdf，无需注册；讲义按讲链接。",
+   "covers": "Schedule lectures and PDF notes including 'Sep 15 Linking (pdf, pptx)', 'The Memory Hierarchy', 'Virtual Memory: Concepts/Details', and 'Dynamic Memory Allocation: Basic/Advanced'. Fills the gaps in CS107 on linking (static/dynamic linking, symbol resolution) and virtual memory/allocators.",
+   "access": "Free public schedule and lecture note PDFs, no registration required; notes linked per lecture.",
    "publisher": "Carnegie Mellon University（15-213 教学团队）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~213/schedule.html",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：PA0 开发环境（GNU/Linux、工具链）、PA1 最简单的计算机（RTFSC、基础设施、表达式求值、监视点）、PA2 冯诺依曼计算机系统（不停计算的机器、程序/运行时环境与 AM、输入输出）、PA3 批处理系统（用户程序和系统调用、文件系统）、PA4 分时多任务（多道程序、虚实交错的魔法/虚存、超越容量的界限）。用 C 写模拟器与运行时，覆盖程序的内存布局、运行时环境与系统调用接口；没有系统讲 C 指针语法，也没有链接（linking）一节。",
-   "access": "免费在线阅读（GitBook），无需注册；实验需自备 Linux 环境与源码。",
+   "covers": "Verified TOC: PA0 development environment (GNU/Linux, toolchain), PA1 simplest computer (RTFSC, infrastructure, expression evaluation, watchpoints), PA2 von Neumann computer system (the nonstop-computing machine, program/runtime environment and AM, I/O), PA3 batch processing system (user programs and system calls, filesystem), PA4 time-sharing multitasking (multiprogramming, magic of virtual-physical interleaving / virtual memory, beyond capacity limits). Implements a simulator and runtime in C, covering program memory layout, runtime environments, and system call interfaces; does not systematically teach C pointer syntax, nor is there a dedicated section on linking.",
+   "access": "Free online reading (GitBook), no registration required; labs require a self-provided Linux environment and source code.",
    "publisher": "南京大学（计算机系统基础课程组，PA 项目）",
    "evidence": {
     "url": "https://nju-projectn.github.io/ics-pa-gitbook/ics2025/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述原文把内容分成三个主题：（1）表示——不同数据类型在寄存器/存储器中的表示与存储、指令的格式编码与存储、存储地址（指针）的表示；（2）转换——过程（函数调用）、循环、选择等语句与机器级代码的对应关系；（3）链接——多个可重定位目标文件如何链接生成可执行目标文件并加载到系统中。正好补现有中文来源缺的“链接”，并给出指针的机器级表示视角。",
-   "access": "中国大学MOOC 免费注册后可学习视频（认证证书另收费）；中文授课；字幕未核对。参考资料页列出袁春风《计算机系统基础（第2版）》前 4 章与《深入理解计算机系统》第 3 版。",
+   "covers": "Course overview verbatim divides the content into three themes: (1) Representation—how different data types are represented and stored in registers/memory, instruction encoding and storage, and representation of memory addresses (pointers); (2) Translation—the correspondence between procedures (function calls), loops, conditionals, etc., and machine-level code; (3) Linking—how multiple relocatable object files are linked into an executable object file and loaded into the system. Directly fills the \"linking\" gap in existing Chinese sources and provides a machine-level perspective on pointer representation.",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked. Reference page lists Chapters 1-4 of Yuan Chunfeng's Foundations of Computer Systems (2nd ed.) and Computer Systems: A Programmer's Perspective (3rd ed.).",
    "publisher": "南京大学（课程团队：袁春风），中国大学MOOC 平台",
    "reupload": false,
    "official_search": "",
@@ -81,8 +81,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "逐讲标题经 B 站同名镜像分 P 核对：第 9 章 指针（9.1.1 取地址运算：&运算符取得变量的地址、9.1.2 指针：指针变量就是记录地址的变量、9.1.3 指针的使用、9.1.4 指针与数组、9.1.5 指针与 const、9.2.1 指针运算）；第 12 章 程序结构（12.1.1 全局变量：定义在函数之外的变量，全局的生存期和作用域、12.1.2 静态本地变量：能在函数结束后继续保有原值的本地变量、12.1.3 返回指针的函数与使用全局变量的贴士）；第 14 章 可变数组与链表（14.1.1–14.1.3 可变数组及其数据访问与自动增长、14.2.1 可变数组的缺陷、14.2.2–14.2.6 链表及其函数/搜索/删除/清除）。补中文侧缺的指针系统讲解与对象生命周期。",
-   "access": "中国大学MOOC 免费注册后可学习视频（认证证书另收费）；中文授课；字幕未核对。",
+   "covers": "Lecture titles verified via Bilibili mirror episodes: Ch. 9 Pointers (9.1.1 Address-of operation: & operator obtains a variable's address, 9.1.2 Pointers: pointer variables are variables that store addresses, 9.1.3 Using pointers, 9.1.4 Pointers and arrays, 9.1.5 Pointers and const, 9.2.1 Pointer arithmetic); Ch. 12 Program Structure (12.1.1 Global variables: variables defined outside functions with global lifetime and scope, 12.1.2 Static local variables: local variables that retain their values after a function returns, 12.1.3 Functions returning pointers and tips on using global variables); Ch. 14 Resizable Arrays and Linked Lists (14.1.1–14.1.3 Resizable arrays, data access, and auto-growth, 14.2.1 Drawbacks of resizable arrays, 14.2.2–14.2.6 Linked lists and their functions/search/deletion/clearing). Fills the Chinese-side gap in systematic pointer instruction and object lifetime.",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked.",
    "publisher": "浙江大学（课程团队：翁恺），中国大学MOOC 平台",
    "reupload": false,
    "official_search": "",
@@ -101,11 +101,11 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "129 个分 P，其中进阶部分可逐讲核对：7 函数、8 数组、9 指针（9.1.1–9.2.x）、10 字符串、11 结构类型、12 程序结构（12.1.1 全局变量与生存期、12.1.2 静态本地变量、12.2 宏、12.3 多源代码文件/头文件/声明）、13 文件与位运算、14 可变数组与链表。",
-   "access": "第三方转载，授权未核。B 站免费观看；中文授课；无字幕信息（未核对）。",
+   "covers": "129 parts total, of which the advanced portion is verifiable lecture by lecture: 7 Functions, 8 Arrays, 9 Pointers (9.1.1–9.2.x), 10 Strings, 11 Struct Types, 12 Program Structure (12.1.1 global variables and lifetime, 12.1.2 static local variables, 12.2 macros, 12.3 multi-source files/headers/declarations), 13 Files and Bitwise Operations, 14 Resizable Arrays and Linked Lists.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili; taught in Chinese; no subtitle info (not verified).",
    "publisher": "课程作者为浙江大学翁恺；B 站 UP 主“哔哩大学教学中心”（非浙大官方账号、非课程团队账号），第三方转载",
    "reupload": true,
-   "official_search": "已打开中国大学MOOC 官方课程页 ZJU-9001《C语言程序设计》（浙江大学）确认官方版存在并登记为 r7-zh2，官方大纲为 JS 渲染取不到逐讲标题，故保留该转载版作分 P 证据；B 站检索“翁恺 C语言”“浙江大学 C语言入门与进阶”命中多个个人转载，未见浙大官方账号发布该课。",
+   "official_search": "Opened the official iCourse163 course page ZJU-9001 C Programming (Zhejiang University), confirming the official version exists and registering it as r7-zh2; because the official syllabus is JS-rendered and lecture-by-lecture titles cannot be extracted, this re-uploaded version is retained as part-by-part evidence. Bilibili searches for \"Weng Kai C language\" and \"Zhejiang University C language beginner and advanced\" hit multiple personal re-uploads, with no official ZJU account publishing this course.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1ALSyBREDu/",
     "location": "视频选集分 P：9.1.1 取地址运算、9.1.2 指针、9.1.5 指针与 const、12.1.1 全局变量、12.1.2 静态本地变量、14.2.2 链表",
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "内存布局",
+   "topic": "Memory layout",
    "stage": "core",
    "zh": [
     {
@@ -137,10 +137,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧从运行时环境与虚存讲内存布局，没有 C 程序段布局的专门小节。"
+   "note": "Chinese covers memory layout via runtime environments and virtual memory, without a dedicated subsection on C program segment layout."
   },
   {
-   "topic": "指针",
+   "topic": "pointers",
    "stage": "core",
    "zh": [
     {
@@ -161,10 +161,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧指针是“用到了但没教”，属真实缺口。；指针语法（取地址、解引用）、指针与数组的关系、指针运算与 const 修饰在一条完整的章里逐节讲；r7-zh1 的“表示”主题再补指针在机器级如何存储与编址，两者合起来覆盖“指针”。"
+   "note": "On the Chinese side, pointers were \"used but not taught\", representing a real gap; pointer syntax (address-of, dereferencing), the relationship between pointers and arrays, pointer arithmetic, and const qualifiers are taught section by section in a complete chapter; the \"representation\" topic in r7-zh1 adds how pointers are stored and addressed at the machine level—together they cover \"pointers\"."
   },
   {
-   "topic": "生命周期",
+   "topic": "lifetimes",
    "stage": "core",
    "zh": [
     {
@@ -181,14 +181,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "09 Stack and Heap（栈帧、堆分配与释放）、07 buffer overflow 讲越界与生命周期错误",
+     "section": "09 Stack and Heap (stack frames, heap allocation and deallocation); 07 buffer overflow covers out-of-bounds and lifetime bugs",
      "extent": "covered"
     }
    ],
-   "note": "生存期与作用域、静态存储期（函数结束后仍保有原值）都单列讲次；可变数组与链表则讲 malloc/free 出来的堆对象何时创建、增长与释放，正是 C 里“生命周期”的三类情形（自动/静态/动态）。"
+   "note": "Both lifetime and scope, as well as static storage duration (retaining values after a function returns), have dedicated lectures; variable-length arrays and linked lists teach when heap objects allocated via malloc/free are created, grown, and freed—precisely the three lifetime cases in C (automatic/static/dynamic)."
   },
   {
-   "topic": "链接与系统接口",
+   "topic": "linking & system interfaces",
    "stage": "core",
    "zh": [
     {
@@ -205,16 +205,16 @@
    "en": [
     {
      "source": "en2",
-     "section": "Sep 15 Linking（静态/动态链接与符号解析）",
+     "section": "Sep 15 Linking (static/dynamic linking and symbol resolution)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "02 Unix and C（Unix 系统接口）",
+     "section": "02 Unix and C (Unix system interface)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有系统调用接口，没有链接；英文侧链接由 15-213 讲次覆盖。；链接部分由 r7-zh1 承担（静态/动态链接、可重定位目标文件到可执行目标文件并加载）；系统接口部分仍由现有 zh1（南大 ics-pa PA3 用户程序与系统调用、文件系统）承担，两者合起来覆盖这个知识点。"
+   "note": "Chinese only had system call interfaces without linking; English linking is covered by 15-213 lectures; the linking part is handled by r7-zh1 (static/dynamic linking, relocatable object files to executable object files and loading), while the system interface part remains covered by existing zh1 (NJU ics-pa PA3 user programs, system calls, and file systems)—together they cover this knowledge point."
   }
  ],
  "routes": {
@@ -241,11 +241,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "01–02（Unix 与 C）→03–07（位、字符串、溢出）→08–12（指针、栈堆、void* 与函数指针）→13–17（x86-64）"
+     "read": "01–02 (Unix and C) → 03–07 (bits, strings, overflow) → 08–12 (pointers, stack/heap, void* and function pointers) → 13–17 (x86-64)"
     },
     {
      "source": "en2",
-     "read": "补 Linking 一讲与 Virtual Memory / Dynamic Memory Allocation 讲义"
+     "read": "Cover the Linking lecture along with the Virtual Memory / Dynamic Memory Allocation lecture notes."
     }
    ],
    "gaps": []
@@ -316,7 +316,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "C/C++与底层编程",
- "description": "内存布局、指针、生命周期、链接与系统接口。",
+ "description": "Memory layout; pointers; lifetimes; linking & system interfaces",
  "applied_additions": [
   "review/pi-additions/P.2.2.json"
  ]

@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "24 课按入门/农场/运输/制造/零售/消费项目推进：IoT 组成、微控制器 vs 单板机、传感器/执行器、连接互联网与 MQTT、云平台与云端应用逻辑、密钥/证书安全、GPS/数据存储/地图/地理围栏、边缘推理、语音交互。",
-   "access": "GitHub 免费中文译本（简体），与原英文课程同步；每课含课前/课后测验、书面指导、作业与解答；需要硬件或仿真环境。",
+   "covers": "24 lessons progressing through intro/farm/transport/manufacturing/retail/consumer projects: IoT composition, microcontrollers vs. single-board computers, sensors/actuators, internet connectivity and MQTT, cloud platforms and cloud application logic, key/certificate security, GPS/data storage/maps/geofencing, edge inference, and voice interaction.",
+   "access": "Free Chinese translation (Simplified) on GitHub, synchronized with the original English course; each lesson includes pre-/post-class quizzes, written guides, assignments, and solutions; requires hardware or a simulation environment.",
    "publisher": "Microsoft Azure Cloud Advocates（中文由学生大使团队翻译）",
    "evidence": {
     "url": "https://raw.githubusercontent.com/microsoft/IoT-For-Beginners/main/translations/zh-CN/README.md",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "物联网体系结构四层（感知识别、网络构建、管理服务、综合应用）、RFID、传感器、无线传感器网络、无线宽带网络、数据库、隐私保护与智能应用。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Four-layer IoT architecture (sensing & identification, network construction, management & services, integrated applications), RFID, sensors, wireless sensor networks, wireless broadband networks, databases, privacy protection, and smart applications.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "南京邮电大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJUPT-1003224005",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "同上 24 课英文原版：IoT 组成、设备、传感器/执行器、MQTT、云平台、应用逻辑、安全、GPS/存储/地理围栏、边缘 AI、语音；含 quiz/作业/解答。",
-   "access": "GitHub 免费开源课程；英文；需要硬件或仿真环境。",
+   "covers": "Original 24-lesson English version of the above: IoT components, devices, sensors/actuators, MQTT, cloud platforms, application logic, security, GPS/storage/geofencing, edge AI, and voice; includes quizzes, assignments, and solutions.",
+   "access": "Free open-source course on GitHub; in English; requires hardware or a simulation environment.",
    "publisher": "Microsoft Azure Cloud Advocates",
    "evidence": {
     "url": "https://github.com/microsoft/IoT-For-Beginners",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "设备管理：设备生命周期五个阶段、常见设备管理原则与模式、设备孪生（device twin）、直接方法、作业（jobs）、设备预配与分层（基本层/标准层功能差异）。",
-   "access": "Microsoft Learn 免费中文文档，无需注册；举例基于 Azure IoT 中心，概念可迁移到其他平台。",
+   "covers": "Device management: five stages of the device lifecycle, common device management principles and patterns, device twins, direct methods, jobs, device provisioning, and tiering (feature differences between Basic and Standard tiers).",
+   "access": "Free Chinese documentation on Microsoft Learn, no registration required; examples are based on Azure IoT Hub, with concepts transferable to other platforms.",
    "publisher": "Microsoft（Microsoft Learn 官方文档）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "设备侧功耗管理：动态调频（DFS）、自动 Light-sleep 与唤醒时间补偿、睡眠模式、电源管理锁（Power Management Locks）、功耗算法与调试/性能分析、应用示例。",
-   "access": "乐鑫官方文档免费中文；需 ESP32 硬件与 ESP-IDF 环境。",
+   "covers": "Device-side power management: dynamic frequency scaling (DFS), automatic light-sleep and wake-up time compensation, sleep modes, Power Management Locks, power consumption algorithms, debugging/performance analysis, and application examples.",
+   "access": "Official Espressif documentation free in Chinese; requires ESP32 hardware and ESP-IDF environment.",
    "publisher": "乐鑫信息科技（Espressif Systems）",
    "reupload": false,
    "evidence": {
@@ -132,7 +132,7 @@
  ],
  "topics": [
   {
-   "topic": "设备",
+   "topic": "Devices",
    "stage": "core",
    "zh": [
     {
@@ -148,10 +148,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧同一课程，设备选型与传感器/执行器都有项目。"
+   "note": "Same course on both sides, with projects on both device selection and sensors/actuators."
   },
   {
-   "topic": "连接",
+   "topic": "connectivity",
    "stage": "core",
    "zh": [
     {
@@ -167,10 +167,10 @@
      "extent": "covered"
     }
    ],
-   "note": "覆盖 Wi-Fi/MQTT 与云托管连接。"
+   "note": "Covers Wi-Fi/MQTT and managed cloud connectivity."
   },
   {
-   "topic": "消息",
+   "topic": "messaging",
    "stage": "core",
    "zh": [
     {
@@ -186,10 +186,10 @@
      "extent": "covered"
     }
    ],
-   "note": "以 MQTT 为主线讲消息收发与应用逻辑。"
+   "note": "Centers on MQTT to teach message pub/sub and application logic."
   },
   {
-   "topic": "平台",
+   "topic": "platforms",
    "stage": "core",
    "zh": [
     {
@@ -205,10 +205,10 @@
      "extent": "covered"
     }
    ],
-   "note": "以 Azure IoT 服务为例；平台概念可迁移。"
+   "note": "Uses Azure IoT services as the example; platform concepts are transferable."
   },
   {
-   "topic": "设备管理",
+   "topic": "device management",
    "stage": "core",
    "zh": [
     {
@@ -225,7 +225,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "课程列表未列 device management/OTA",
+     "section": "Course list does not include device management / OTA",
      "extent": "partial"
     },
     {
@@ -234,10 +234,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都没有设备注册、配置下发、OTA 与生命周期管理专课。；Microsoft 24 课中文译本与南邮导论都没有设备注册/孪生/作业/OTA 这一层（旧记录 partial）；Azure IoT 中文文档把设备生命周期与管理手段讲成体系，补上中文“设备管理”。；IoT for Beginners 24 课没有设备管理模块（旧记录 partial）；Azure IoT 英文文档成体系讲设备生命周期与孪生/方法/作业，补上英文侧“设备管理”。"
+   "note": "Neither side has dedicated lessons on device registration, configuration push, OTA, and lifecycle management.; Both the Chinese translation of Microsoft's 24 lessons and NJUPT's introduction lack the device registration/twin/jobs/OTA layer (old record partial); Azure IoT Chinese docs systematically present device lifecycle and management mechanisms, filling in Chinese \"device management.\"; IoT for Beginners' 24 lessons lack a device management module (old record partial); Azure IoT English docs systematically cover device lifecycle and twins/methods/jobs, filling in English-side \"device management.\""
   },
   {
-   "topic": "功耗与端到端集成",
+   "topic": "power & end-to-end integration",
    "stage": "core",
    "zh": [
     {
@@ -259,7 +259,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "24 课端到端项目；功耗无独立模块",
+     "section": "24-lesson end-to-end project; no standalone power-consumption module",
      "extent": "partial"
     },
     {
@@ -273,7 +273,7 @@
      "extent": "covered"
     }
    ],
-   "note": "端到端集成 covered；功耗管理没有独立课程。；课程里功耗只在电池供电提示中出现（旧记录 partial）；ESP-IDF 电源管理文档给出设备侧功耗预算与睡眠策略的具体做法。；端到端集成由已有中文译本课程的六个项目串起来（设备→连接→云→应用），与 r7-zh2 的功耗管理合起来覆盖“功耗与端到端集成”。；英文课程没有独立功耗模块；ESP-IDF 英文功率管理文档补上设备侧功耗策略。；端到端集成由英文原版课程的六个项目承担，与 r7-en2 的功耗管理合起来覆盖该知识点。"
+   "note": "End-to-end integration is covered; power management had no standalone course; in the course, power consumption appeared only in battery-powered tips (old record partial), whereas ESP-IDF power-management docs provide concrete device-side power budgeting and sleep strategies; end-to-end integration is threaded through the six projects of the existing Chinese-translation course (device -> connectivity -> cloud -> app), combining with r7-zh2's power management to cover \"power and end-to-end integration\"; the English course lacked a standalone power-management module, and ESP-IDF English power-management docs fill in device-side power strategies; end-to-end integration is handled by the six projects of the original English course, combining with r7-en2's power management to cover this knowledge point."
   }
  ],
  "routes": {
@@ -300,7 +300,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Lessons 1–24 做端到端项目，从设备/MQTT 到云平台、边缘 AI 与语音。"
+     "read": "Build the end-to-end project across Lessons 1–24, from devices/MQTT to cloud platforms, edge AI, and speech."
     },
     {
      "source": "r7-en1",
@@ -359,7 +359,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "物联网",
- "description": "设备、连接、消息、平台、设备管理、功耗与端到端集成。",
+ "description": "Devices; connectivity; messaging; platforms; device management; power & end-to-end integration",
  "applied_additions": [
   "review/pi-additions/H.4.3.json@ddc248a3fb"
  ]

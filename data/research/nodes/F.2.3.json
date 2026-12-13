@@ -6,7 +6,7 @@
   "url": "https://www.cs.cmu.edu/~odonnell/15455-s17/",
   "lang": "en",
   "free": true,
-  "covers": "按 Sipser 第 3 部分（第 7-9 章）逐讲组织，每讲给出主题与阅读节号：Turing 机与模拟、时间复杂度与通用 TM、时间层次定理、P 与 NP、Cook-Levin 与 NP 完全性归约、search-to-decision 与 padding、空间复杂度（L/NL/Savitch/PSPACE/TQBF 完全性）、Immerman-Szelepcsényi 定理、随机化复杂度（RP、coRP、ZPP）、多项式层次；课程描述还写明覆盖 circuits（线路）等模型。对应节点的 P/NP、完备性、空间/随机复杂度、线路复杂度与下界。",
+  "covers": "Organized lecture-by-lecture around Sipser Part 3 (Chs. 7–9), listing topics and reading section numbers for each lecture: Turing machines and simulation, time complexity and universal TMs, time hierarchy theorem, P and NP, Cook–Levin and NP-completeness reductions, search-to-decision and padding, space complexity (L/NL/Savitch/PSPACE/TQBF completeness), Immerman–Szelepcsényi theorem, randomized complexity (RP, coRP, ZPP), and polynomial hierarchy; the course description also states it covers models such as circuits. Corresponds to the node's P/NP, completeness, space/randomized complexity, and circuit complexity & lower bounds.",
   "verified": true
  },
  "zh_alt": null,

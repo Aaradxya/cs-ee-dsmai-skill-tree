@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-432-stochastic-processes-detection-and-estimation-spring-2004/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Calendar、Readings、Recitations、Assignments（PDF 课程讲义需按 OCW 页面的说明获取）。课程自述为 graduate-level",
-  "covers": "按 Calendar 逐讲标题覆盖：二元/多元假设检验与 ROC、贝叶斯估计、LS、MAP、非随机参数估计与 CRB（克拉美-罗界）、ML 估计、随机过程与二阶描述、功率谱密度、白化/K-L、周期图估计与检测、卡尔曼滤波（L24 'KF; Estimation of Statistics'）。逐讲标题里没有出现 Wiener 与 matched filter 这两个词（只有 L22-L23 的 'Filtering' 一节，内容未核对），因此匹配滤波/维纳滤波只能算包含在检测与滤波部分里；8 个知识点中 6 个有明确标题对应（未逐讲核对讲义正文）",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Calendar, Readings, Recitations, and Assignments (PDF course notes obtainable per OCW page instructions). Self-described as graduate-level.",
+  "covers": "Lecture-title coverage per Calendar: binary/M-ary hypothesis testing and ROC, Bayesian estimation, LS, MAP, non-random parameter estimation and CRB (Cramér–Rao bound), ML estimation, random processes and second-order descriptions, power spectral density, whitening/K-L, periodogram estimation and detection, and Kalman filtering (L24 \"KF; Estimation of Statistics\"). The terms \"Wiener\" and \"matched filter\" do not appear in the lecture titles (there is only a \"Filtering\" section in L22–L23 whose content was not verified), so matched/Wiener filtering can only be counted as included within the detection and filtering portions; 6 of the 8 topics have explicit title matches (lecture note bodies were not checked lecture-by-lecture).",
   "publisher": "MIT OpenCourseWare（Instructors: Prof. Gregory Wornell, Prof. Alan Willsky）",
   "subtitles": "未核对",
   "verified": true

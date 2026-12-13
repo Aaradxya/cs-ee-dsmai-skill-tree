@@ -2,7 +2,7 @@
  "id": "H.1.4",
  "checkedAt": "2026-11-22",
  "name": "模拟电子技术",
- "description": "二极管电路、BJT与MOSFET放大电路、差分放大器、电流源与有源负载、频率响应、负反馈、功率放大器、振荡器与稳压电源。",
+ "description": "Diode circuits; BJT & MOSFET amplifiers; differential amplifiers; current sources & active loads; frequency response; negative feedback; power amplifiers; oscillators & voltage regulators",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "清华大学官方开设的整门课，分《模拟电子技术基础(基础部分)》（课号 THU08071000349）与《模拟电子技术基础(应用部分)》（课号 THU08071000350）两门，教材即童诗白、华成英《模拟电子技术基础》，内容覆盖本节点全部八项知识点；具体讲次对应用 zh2（同课录像目录）核对。",
-   "access": "需注册登录（学堂在线）；本轮课程页正文由脚本渲染，未登录时 fetch 只返回标题、extract 也取不到内容，因此章节目录与开放/收费状态按“未能读取、待核”处理（同平台同类课通常免费学习、认证证书收费）。逐讲章节以 zh2 的转载录像目录为依据。",
+   "covers": "Official full course offered by Tsinghua University, split into Fundamentals of Analog Electronic Technology (Part I: Basics) (course code THU08071000349) and Fundamentals of Analog Electronic Technology (Part II: Applications) (course code THU08071000350), using the textbook Fundamentals of Analog Electronic Technology by Shibai Tong and Chengying Hua, covering all eight knowledge points of this node; specific lecture mappings are cross-checked against zh2 (the video catalog of the same course).",
+   "access": "Requires registration and login (XuetangX); course page body in this round is script-rendered, so unauthenticated fetch returns only the title and extract retrieves no content; therefore chapter directory and open/paid status are treated as \"unreadable, pending verification\" (similar courses on the same platform are typically free to study with paid certificates). Lecture-by-lecture chapters are based on the re-uploaded video directory in zh2.",
    "publisher": "清华大学（学堂在线 XuetangX）",
    "reupload": false,
    "evidence": {
@@ -30,11 +30,11 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "按教材《模拟电子技术基础》（童诗白、华成英）章序讲完：PN 结与二极管（课时5–10）、BJT/FET 与基本放大电路（课时18–43）、多级放大与差分放大（课时44–56）、电流源与有源负载（课时57–59）、互补输出级（课时60–62）、频率响应（课时67–76）、反馈（课时77–94）、正弦波振荡（课时113–120）、功率放大（课时136–142）、直流稳压电源（课时143–157），另有 EDA 应用（课时160–172）与实验（课时173–189）。",
-   "access": "第三方转载，授权未核。B 站免费播放，页面可读每讲标题与时长；共 189 讲，2018 年上传。字幕未核对（B 站字幕需登录才显示）。官方版在学堂在线（见 zh1），本转载版只作逐讲目录与免费观看的替代。",
+   "covers": "Covers the full chapter sequence of the textbook \"Fundamentals of Analog Electronic Technology\" (Tong Shibai, Hua Chengying): PN junctions and diodes (lessons 5–10), BJTs/FETs and basic amplifier circuits (lessons 18–43), multi-stage and differential amplifiers (lessons 44–56), current sources and active loads (lessons 57–59), complementary output stages (lessons 60–62), frequency response (lessons 67–76), feedback (lessons 77–94), sinusoidal oscillators (lessons 113–120), power amplifiers (lessons 136–142), DC regulated power supplies (lessons 143–157), plus EDA applications (lessons 160–172) and labs (lessons 173–189).",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, each lecture's title and duration are readable on the page; 189 lectures total, uploaded in 2018. Subtitles not verified (Bilibili requires login to display subtitles). Official version is on XuetangX (see zh1); this re-upload serves only as an alternative for lecture-by-lecture TOC and free viewing.",
    "publisher": "B 站用户 mute_a11（转载清华大学华成英课程录像）",
    "reupload": true,
-   "official_search": "先查官方渠道：清华大学学堂在线官方开设《模拟电子技术基础(基础部分)》THU08071000349 与《模拟电子技术基础(应用部分)》THU08071000350（xuetangx.com），页面需登录、正文由脚本渲染，取不到章节目录，已作为 zh1 官方主资源登记；中国大学MOOC 站内未检索到清华这门课的官方课程页。官方版目录读不到，故用这门官方课的 B 站转载录像（分 P 标题即讲次）作为章节依据。",
+   "official_search": "Official channels checked first: Tsinghua University officially offers Fundamentals of Analog Electronic Technology (Basics) THU08071000349 and Fundamentals of Analog Electronic Technology (Applications) THU08071000350 on XuetangX (xuetangx.com); the pages require login and are script-rendered so the chapter list cannot be fetched, and they have been registered as zh1 official primary resources. No official course page for this Tsinghua course was found on iCourse163. Because the official table of contents cannot be read, the Bilibili re-uploaded recordings of this official course (whose part titles are the lecture titles) are used as the chapter basis.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Vp411f71S",
     "location": "视频选集：课时5–10 二极管、课时18–43 基本放大与场效应管、课时50–56 差分放大、课时57–59 电流源与有源负载、课时67–76 频率响应、课时77–94 反馈、课时113–120 正弦波振荡、课时136–142 功率放大、课时143–157 直流稳压电源",
@@ -49,8 +49,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "第二章 常用半导体器件（二极管及应用电路、特殊二极管）、第三章 基本放大电路（三种基本组态、差分放大、互补对称、FET 放大、多级放大）、第五章 功率放大电路（A/B/C 类、OCL/OTL）、第六章 集成运算放大电路（集成运放中的电流源电路）、第七章 放大电路的频率响应与滤波电路、第八章 反馈放大电路及波形产生电路（四类负反馈、RC/LC 振荡）、第九章 直流稳压电源（整流、滤波、并联稳压、串联稳压、开关稳压）。",
-   "access": "免费公开 PDF（北京工业大学信息学部 2020 版本科课程教学大纲，64 学时 4 学分）；正文是课程教学大纲，按新规则只作参考（不计覆盖），用来核对章节划分与必考点，不是教学材料。",
+   "covers": "Chapter 2 Common Semiconductor Devices (diodes and application circuits, special diodes), Chapter 3 Basic Amplifier Circuits (three basic configurations, differential amplifiers, complementary symmetry, FET amplifiers, multi-stage amplifiers), Chapter 5 Power Amplifier Circuits (Class A/B/C, OCL/OTL), Chapter 6 Integrated Operational Amplifier Circuits (current source circuits in integrated op-amps), Chapter 7 Frequency Response of Amplifier Circuits and Filter Circuits, Chapter 8 Feedback Amplifier Circuits and Waveform Generation Circuits (four types of negative feedback, RC/LC oscillators), Chapter 9 DC Regulated Power Supplies (rectification, filtering, shunt regulation, series regulation, switching regulation).",
+   "access": "Free public PDF (2020 undergraduate course syllabus from BJUT Faculty of Information Technology, 64 hours, 4 credits); body is a course syllabus, treated under new rules as reference only (excluded from coverage) to check chapter divisions and required exam topics rather than as instructional material.",
    "publisher": "北京工业大学 信息学部（制定者 刘军华、孙直申、孙景琪）",
    "reupload": false,
    "evidence": {
@@ -67,8 +67,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "Ch.4 Diodes（含 4.4 齐纳管、4.5 整流电路）、Ch.5 MOSFETs、Ch.6 BJTs（5.4–5.8 / 6.4–6.8 放大电路与偏置）、Ch.7 集成放大器单元（7.2 基本增益单元、7.3 共源共栅、7.4 电流源与电流镜、7.5 改进电流镜）、Ch.8 差分与多级放大（8.5 有源负载差分放大器）、Ch.9 频率响应、Ch.10 反馈、Ch.11 输出级与功率放大、Ch.17 信号发生器与波形整形（振荡器）。",
-   "access": "付费教材（Oxford University Press 第 6 版）；此处只核到美国国会图书馆编目页（页面自述目录数据由出版社提供）的完整三级目录，正文未读。",
+   "covers": "Ch.4 Diodes (incl. 4.4 Zener diodes, 4.5 rectifier circuits), Ch.5 MOSFETs, Ch.6 BJTs (5.4–5.8 / 6.4–6.8 amplifier circuits and biasing), Ch.7 Building Blocks of Integrated-Circuit Amplifiers (7.2 basic gain cells, 7.3 cascode, 7.4 current sources and mirrors, 7.5 improved current mirrors), Ch.8 Differential and Multistage Amplifiers (8.5 active-load differential amplifiers), Ch.9 Frequency Response, Ch.10 Feedback, Ch.11 Output Stages and Power Amplifiers, Ch.17 Signal Generators and Waveform-Shaping Circuits (oscillators).",
+   "access": "Paid textbook (Oxford University Press 6th ed.); only the complete three-level TOC on the Library of Congress catalog page (page notes TOC data was supplied by the publisher) verified here, body text unread.",
    "publisher": "Adel S. Sedra, Kenneth C. Smith / Oxford University Press",
    "reupload": false,
    "evidence": {
@@ -80,13 +80,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "6.012 Microelectronic Devices and Circuits（MIT OpenCourseWare, Fall 2005）讲义",
+   "title": "6.012 Microelectronic Devices and Circuits (MIT OpenCourseWare, Fall 2005) lecture notes",
    "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2005/pages/lecture-notes/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "L15–L16 二极管 I-V 特性与等效电路模型、L19–L21 单级与多级放大电路（共源级、其他 MOSFET 组态）、L22 电流源与电流沉、L23–L25 频率响应（密勒效应、开路时间常数）。不含差分放大器、反馈、功率放大、振荡器与稳压电源。",
-   "access": "免费，无需注册（MIT OpenCourseWare）；26 讲讲义 PDF 与批注版 PDF 全部开放。",
+   "covers": "L15–L16 Diode I-V characteristics and equivalent circuit models, L19–L21 single-stage and multistage amplifier circuits (common-source, other MOSFET configurations), L22 current sources and current sinks, L23–L25 frequency response (Miller effect, open-circuit time constants). Excludes differential amplifiers, feedback, power amplifiers, oscillators, and voltage regulators.",
+   "access": "Free, no registration required (MIT OpenCourseWare); all 26 lecture note PDFs and annotated PDFs are open.",
    "publisher": "MIT OpenCourseWare / Prof. Jesús del Alamo",
    "reupload": false,
    "evidence": {
@@ -103,8 +103,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "直流稳压电源：电压调整率概念、齐纳管稳压电源、基本线性（串联型）稳压电路、集成三端稳压器（78xx/79xx、LM317）。不含开关稳压。",
-   "access": "免费 PDF（Benha University 工学院 Shoubra 校区 ECE121 课程讲义，2017 春季，28 页幻灯片）。",
+   "covers": "DC regulated power supplies: concept of voltage regulation, Zener diode regulator circuits, basic linear (series-pass) regulator circuits, and integrated three-terminal voltage regulators (78xx/79xx, LM317). Excludes switching regulators.",
+   "access": "Free PDF (Benha University Faculty of Engineering at Shoubra, ECE121 lecture notes, Spring 2017, 28 slides).",
    "publisher": "Benha University, Faculty of Engineering (Shoubra) / Dr. Haitham El-Hussieny",
    "reupload": false,
    "evidence": {
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "二极管电路",
+   "topic": "Diode circuits",
    "stage": "core",
    "zh": [
     {
@@ -128,7 +128,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.4 Diodes（4.1–4.6，含 4.3 正向特性建模、4.4 齐纳管、4.5 整流电路、4.6 限幅与钳位）",
+     "section": "Ch. 4 Diodes (4.1–4.6, including 4.3 forward-characteristic modeling, 4.4 Zener diodes, 4.5 rectifier circuits, 4.6 limiting and clamping)",
      "extent": "covered"
     },
     {
@@ -139,7 +139,7 @@
    ]
   },
   {
-   "topic": "BJT与MOSFET放大电路",
+   "topic": "BJT & MOSFET amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -151,7 +151,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.5 MOSFETs（5.4–5.8：放大设计、小信号模型、基本组态、偏置、分立 MOS 放大器）、Ch.6 BJTs（6.4–6.8 同结构）",
+     "section": "Ch. 5 MOSFETs (5.4–5.8: amplifier design, small-signal model, basic topologies, biasing, discrete MOS amplifiers), Ch. 6 BJTs (6.4–6.8 parallel structure)",
      "extent": "covered"
     },
     {
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "topic": "差分放大器",
+   "topic": "differential amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -174,13 +174,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.8 Differential and Multistage Amplifiers（8.1 MOS 差分对、8.2 小信号、8.3 BJT 差分对、8.4 非理想特性、8.5 有源负载、8.6 多级）",
+     "section": "Ch. 8 Differential and Multistage Amplifiers (8.1 MOS differential pair, 8.2 small-signal analysis, 8.3 BJT differential pair, 8.4 nonidealities, 8.5 active loads, 8.6 multistage)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "电流源与有源负载",
+   "topic": "current sources & active loads",
    "stage": "core",
    "zh": [
     {
@@ -203,7 +203,7 @@
    ]
   },
   {
-   "topic": "频率响应",
+   "topic": "frequency response",
    "stage": "core",
    "zh": [
     {
@@ -215,7 +215,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.9 Frequency Response（9.1–9.10：低频响应、高频模型、共源/共射高频响应、共栅与共源共栅、跟随器、差分与多级放大器的高频响应）",
+     "section": "Ch. 9 Frequency Response (9.1–9.10: low-frequency response, high-frequency models, CS/CE high-frequency response, CG/CB and cascode, followers, high-frequency response of differential and multistage amplifiers)",
      "extent": "covered"
     },
     {
@@ -226,7 +226,7 @@
    ]
   },
   {
-   "topic": "负反馈",
+   "topic": "negative feedback",
    "stage": "core",
    "zh": [
     {
@@ -238,13 +238,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.10 Feedback（10.1 一般反馈结构、10.2 负反馈性质、10.3 四种基本组态、10.4–10.7 四类反馈放大器、10.11 稳定性）",
+     "section": "Ch. 10 Feedback (10.1 general feedback structure, 10.2 properties of negative feedback, 10.3 four basic topologies, 10.4–10.7 four classes of feedback amplifiers, 10.11 stability)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "功率放大器",
+   "topic": "power amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -256,13 +256,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.11 Output Stages and Power Amplifiers（11.2 甲乙类输出级、11.3 输出级电路、11.4 功率 BJT、11.9 效率与功率计算）",
+     "section": "Ch. 11 Output Stages and Power Amplifiers (11.2 Class AB output stages, 11.3 output stage circuits, 11.4 power BJTs, 11.9 efficiency and power calculations)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "振荡器与稳压电源",
+   "topic": "oscillators & voltage regulators",
    "stage": "core",
    "zh": [
     {
@@ -274,16 +274,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.17 Signal Generators and Wave-Shaping Circuits（17.1–17.3 振荡器）；稳压部分见 4.4.2 齐纳管作并联稳压器与 4.5 整流/滤波",
+     "section": "Ch. 17 Signal Generators and Wave-Shaping Circuits (17.1–17.3 oscillators); voltage regulation is in 4.4.2 Zener diode as shunt regulator and 4.5 rectification/filtering",
      "extent": "covered"
     },
     {
      "source": "en3",
-     "section": "Lecture Outline 第 2–5 节：Concept of Voltage Regulation、Zener-Regulated DC Power Supply、Basic Linear Voltage Regulator、Integrated Circuit Voltage Regulators（78xx/79xx、LM317）",
+     "section": "Lecture Outline Sections 2–5: Concept of Voltage Regulation, Zener-Regulated DC Power Supply, Basic Linear Voltage Regulator, Integrated Circuit Voltage Regulators (78xx/79xx, LM317)",
      "extent": "covered"
     }
    ],
-   "note": "英文侧的稳压只到齐纳并联稳压与线性/三端集成稳压，开关稳压没有英文来源；中文侧（北工大大纲第九章、华成英课时157）含开关型稳压电路。"
+   "note": "English voltage regulation stops at Zener shunt regulation and linear / 3-terminal IC regulators, with no English source for switching regulators; Chinese (BJUT syllabus Ch. 9, Hua Chengying Lesson 157) includes switching voltage-regulator circuits."
   }
  ],
  "routes": {
@@ -302,15 +302,15 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先看免费讲义打底：L15–L16 二极管、L19–L21 单级与多级放大、L22 电流源与电流沉、L23–L25 频率响应。"
+     "read": "Watch the free lecture notes first for fundamentals: L15–L16 diodes, L19–L21 single-stage and multistage amplification, L22 current sources and sinks, L23–L25 frequency response."
     },
     {
      "source": "en3",
-     "read": "读 28 页讲义，把齐纳稳压、串联型线性稳压与 78xx/LM317 三端稳压器的计算做完。"
+     "read": "Read the 28-page lecture notes and complete the calculations for Zener voltage regulation, series linear regulators, and 78xx/LM317 three-terminal regulators."
     },
     {
      "source": "en1",
-     "read": "用 Sedra & Smith 第 6 版补齐其余部分并按章做题：Ch.4（二极管，含齐纳与整流）→ Ch.5–6（MOSFET/BJT 放大与偏置）→ Ch.7（电流源、电流镜、有源负载）→ Ch.8（差分与多级）→ Ch.9（频率响应）→ Ch.10（反馈）→ Ch.11（输出级与功率放大）→ Ch.17（振荡器）。"
+     "read": "Use Sedra & Smith 6th edition to cover the remaining material and solve problems chapter by chapter: Ch. 4 (diodes, including Zener and rectification) → Ch. 5–6 (MOSFET/BJT amplification and biasing) → Ch. 7 (current sources, current mirrors, active loads) → Ch. 8 (differential and multistage) → Ch. 9 (frequency response) → Ch. 10 (feedback) → Ch. 11 (output stages and power amplifiers) → Ch. 17 (oscillators)."
     }
    ],
    "gaps": []

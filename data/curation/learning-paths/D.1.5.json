@@ -1,7 +1,7 @@
 {
  "id": "D.1.5",
  "name": "数据治理、元数据与质量",
- "description": "血缘、目录、模式演化、质量规则、责任与数据生命周期。",
+ "description": "Data lineage; catalogs; schema evolution; data quality rules; stewardship & data lifecycle",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "free": true,
    "role": "primary",
    "covers": "Navigation groups: Data Discovery (catalog, search, glossary/tags), Data Contracts, Data Quality and Observability (tests, profiler, incidents), Data Lineage (column-level lineage), Data Governance; the home page states the goal is to 'document, discover, and govern your data assets end-to-end'.",
-   "access": "Free documentation; a hosted/self-managed deployment is needed to run the Quickstart, and some cloud features are paid. Tool documentation, so organisational stewardship/lifecycle theory is not covered.（角色复核：按实际内容，本条为分步教程/产品文档，原记 primary。）",
+   "access": "Free documentation; a hosted/self-managed deployment is needed to run the Quickstart, and some cloud features are paid. Tool documentation, so organisational stewardship/lifecycle theory is not covered. (Role review: based on actual content, this entry is a step-by-step tutorial/product doc, originally marked primary.)",
    "publisher": "OpenMetadata (Collate)",
    "evidence": {
     "url": "https://docs.open-metadata.org/latest",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文流程正文：数据目录（元数据采集、数据地图查看资产）、数据架构（关系建模/维度建模、码表与数据标准）、数据质量（完整性/有效性/及时性/一致性/准确性/唯一性六维度，可按数据标准生成质量规则并周期监控）、数据安全（访问权限、敏感数据识别、隐私保护，写明覆盖数据生命周期内统一的数据使用保护）、数据开发与运维调度。",
-   "access": "官方中文文档免费阅读；实际治理需要购买 DataArts Studio 实例、存储与计算资源，本次未开通云服务。（角色复核：按实际内容，本条为分步教程/产品文档，原记 primary。）",
+   "covers": "Chinese workflow documentation: data catalog (metadata harvesting, viewing assets via data maps), data architecture (relational/dimensional modeling, code tables and data standards), data quality (six dimensions: completeness/validity/timeliness/consistency/accuracy/uniqueness, generating quality rules from data standards with periodic monitoring), data security (access permissions, sensitive data discovery, privacy protection, explicitly covering unified data usage protection across the data lifecycle), and data development & operations scheduling.",
+   "access": "Official Chinese documentation free to read; actual governance requires purchasing a DataArts Studio instance, storage, and compute resources, and cloud services were not provisioned in this round. (Role review: based on actual content, this entry is a step-by-step tutorial/product doc, originally marked primary.)",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/intl/zh-cn/usermanual-dataartsstudio/dataartsstudio_01_0007.html",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "质量规则的创建步骤与规则模板：单列/跨列/跨行/跨表校验，与数据标准联动；用于把 zh1 的六维度落到可执行的规则配置。",
-   "access": "免费中文文档；同样需要实例才能操作。",
+   "covers": "Creation steps and rule templates for data quality rules: single-column, cross-column, cross-row, and cross-table validation, integrated with data standards; used to operationalize the six dimensions from zh1 into executable rule configurations.",
+   "access": "Free Chinese documentation; likewise requires an instance for hands-on operation.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/intl/zh-cn/usermanual-dataartsstudio/dataartsstudio_01_0715.html",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "血缘概念、源表到目标表加工图、自动及手动解析；与配置页配套。",
-   "access": "中文正文免费；不是中文视频证据。实际云实例可能收费，未开通。",
+   "covers": "Data lineage concepts, source-to-target table transformation graphs, automatic and manual parsing; paired with the configuration page.",
+   "access": "Chinese body text free; not Chinese video evidence. Actual cloud instances may incur charges and were not provisioned.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/usermanual-dataartsstudio/dataartsstudio_01_0560.html",
@@ -81,8 +81,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "SQL与集成节点的自动血缘解析范围、手动输入输出配置。",
-   "access": "免费中文操作教学；云实践可能收费。",
+   "covers": "Automatic lineage parsing scope for SQL and integration nodes, and manual input/output configuration.",
+   "access": "Free Chinese hands-on instruction; cloud labs may incur charges.",
    "publisher": "华为云",
    "evidence": {
     "url": "https://support.huaweicloud.com/usermanual-dataartsstudio/dataartsstudio_01_0561.html",
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "增删、重命名、类型修改、重写和自动演化；新旧数据与流读取影响。",
-   "access": "免费中文正文已读；页面含授权通用提示但正文可读取。不是整门课，只作原治理路线实操补充；云执行可能收费。",
+   "covers": "Adding/deleting, renaming, changing types, overwriting, and automatic evolution; impact on reading old/new data and streams.",
+   "access": "Free Chinese body text read; page includes a generic licensing notice, but body text is readable. Not a full course, serving only as a hands-on supplement to the original governance track; cloud execution may incur charges.",
    "publisher": "Microsoft Learn／Azure Databricks",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/databricks/tables/update-schema",
@@ -117,8 +117,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "严格、可空、救援字段三情景与非中断演化。",
-   "access": "免费中文教学正文；通用授权提示与可读正文并存。只作兼容性案例，无服务开通。",
+   "covers": "Three scenarios—strict, nullable, and rescue fields—along with non-disruptive schema evolution.",
+   "access": "Free Chinese instructional text; generic licensing notice coexists with readable body text. Used solely as a compatibility case study, no services provisioned.",
    "publisher": "Microsoft Learn／Azure Databricks",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/databricks/ingestion/zerobus-schema-management",
@@ -135,8 +135,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "组织层级、决策者/管理者/提供者/开发者/消费者及职责闭环。",
-   "access": "机构官网免费全文PDF；首次超时后重新打开成功。",
+   "covers": "Organizational hierarchy, decision-makers/managers/providers/developers/consumers, and closed-loop accountability.",
+   "access": "Free full-text PDF on the institution's official website; timed out on first attempt, succeeded on retry.",
    "publisher": "中国信息通信研究院／CCSA TC601",
    "evidence": {
     "url": "https://www.caict.ac.cn/kxyj/qwfb/bps/201812/P020181214608773379834.pdf",
@@ -153,8 +153,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "数据生命周期模型与计划、收集、组织、存储描述、分析、典藏共享及再用任务。",
-   "access": "免费繁体中文正文；采用网页教学，不把外链英文资源或视频算中文课程。",
+   "covers": "Data lifecycle models and planning, collection, organization, storage description, analysis, archival sharing, and reuse tasks.",
+   "access": "Free Traditional Chinese body text; web-based instruction, without counting external English resources or videos as a Chinese course.",
    "publisher": "国立台湾大学图书馆",
    "evidence": {
     "url": "https://www.lib.ntu.edu.tw/events/2022_RDMLA_class/04.html",
@@ -243,8 +243,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "全书的 11 个数据管理职能章＋主题章：第3章 数据治理（决策权与责任体系）、第4章 数据架构、第5章 数据建模和设计、第6章 数据存储和操作（含「在整个数据生命周期中，从计划到销毁」的运维活动）、第7章 数据安全、第8章 数据集成和互操作、第9章 文档和内容管理、第10章 参考数据和主数据、第11章 数据仓库和商务智能、第12章 元数据管理（定义、模型、数据流等元数据）、第13章 数据质量管理（规划并实施质量技术以测量、评估和提高适用性）、第16章 数据管理组织和角色期望（组建团队与角色职责）、第17章 数据管理和组织变革管理。",
-   "access": "付费纸书/电子书（机械工业出版社 2020 年 5 月出版，44 万字）；DAMA 中国官网免费提供本书简介与章节对照，不提供全文；本轮未购买、未阅读正文。网络上流传的中文版 PDF 属未授权副本，未采用。",
+   "covers": "The book's 11 data management knowledge-area chapters plus supporting chapters: Ch. 3 Data Governance (decision rights and accountability), Ch. 4 Data Architecture, Ch. 5 Data Modeling and Design, Ch. 6 Data Storage and Operations (including operational activities 'across the entire data lifecycle, from planning to disposal'), Ch. 7 Data Security, Ch. 8 Data Integration and Interoperability, Ch. 9 Document and Content Management, Ch. 10 Reference and Master Data, Ch. 11 Data Warehousing and Business Intelligence, Ch. 12 Metadata Management (definitions, models, data flow, etc.), Ch. 13 Data Quality Management (planning and implementing quality techniques to measure, assess, and improve fitness for use), Ch. 16 Data Management Organization and Role Expectations (building teams and role responsibilities), and Ch. 17 Data Management and Organizational Change Management.",
+   "access": "Paid print/e-book (China Machine Press, May 2020, 440k characters); DAMA China official site provides a free synopsis and chapter mapping, but no full text; unpurchased and body text unread in this round. Circulating Chinese PDFs online are unauthorized copies and were not used.",
    "publisher": "DAMA International（国际数据管理协会）着；DAMA 中国分会翻译；机械工业出版社出版",
    "reupload": false,
    "evidence": {
@@ -257,13 +257,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "DAMA-DMBOK®: Data Management Body of Knowledge, 2nd Edition (DAMA International) — 官方图书页",
+   "title": "DAMA-DMBOK®: Data Management Body of Knowledge, 2nd Edition (DAMA International) — official book page",
    "url": "https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/",
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "DAMA 官方数据管理知识体系教材（第2版）：按数据管理职能分章组织，其中 Data Governance、Metadata Management、Data Quality Management、Data Modeling and Design、Data Storage and Operations、Data Management Organization and Role Expectations 等章分别对应治理责任与决策体系、元数据与目录、质量规则与度量、数据模型与模式、生命周期操作、角色与职责。章号对照见同一版中文版官方介绍页（r7-zh1）。",
-   "access": "付费纸书/电子书，DAMA 官网提供「Order the DAMA-DMBOK®」购买入口并列出译本（Italian 等）；本轮只读官方介绍页，未购买；正文未打开。",
+   "covers": "DAMA official Data Management Body of Knowledge textbook (2nd ed.): organized by data management function, where chapters on Data Governance, Metadata Management, Data Quality Management, Data Modeling and Design, Data Storage and Operations, and Data Management Organization and Role Expectations correspond respectively to governance responsibilities & decision frameworks, metadata & catalogs, quality rules & metrics, data models & schemas, lifecycle operations, and roles & responsibilities. Chapter-number mapping is in the official intro page for the same Chinese edition (r7-zh1).",
+   "access": "Paid print/e-book; DAMA official website provides an \"Order the DAMA-DMBOK®\" purchase portal and lists translations (Italian, etc.); only the official intro page read in this round, unpurchased; body text unopened.",
    "publisher": "DAMA International®（官方出版方）",
    "reupload": false,
    "evidence": {
@@ -276,7 +276,7 @@
  ],
  "topics": [
   {
-   "topic": "血缘",
+   "topic": "Data lineage",
    "stage": "core",
    "zh": [
     {
@@ -298,14 +298,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data Lineage（列级血缘）",
+     "section": "Data Lineage (column-level lineage)",
      "extent": "covered"
     }
    ],
-   "note": "DataArts 使用流程页只写数据地图查看资产，没有血缘专节；中文血缘需要另找材料，本条按 partial 记。；原zh1数据地图只到目录；概念和加工图先说明来源及去向，再用fix-zh-lineage-config配置节点和输入输出，和原目录采集路线组合覆盖血缘。；与fix-zh-lineage概念正文及原zh1元数据采集组合，落实SQL/集成节点、源目标和展示前提；覆盖生成与追溯，而非只有入口。"
+   "note": "The DataArts workflow page only describes viewing assets in the data map without a dedicated section on lineage; Chinese lineage requires additional materials, so this item is marked partial.; Original zh1's data map stops at the catalog; concepts and processing diagrams first explain sources and targets, then fix-zh-lineage-config configures nodes and inputs/outputs, combining with the original catalog collection route to cover lineage.; Combined with the fix-zh-lineage concept text and original zh1 metadata collection, this grounds SQL/integration nodes, sources/targets, and display prerequisites, covering generation and tracing rather than just an entry point."
   },
   {
-   "topic": "目录",
+   "topic": "catalogs",
    "stage": "core",
    "zh": [
     {
@@ -322,19 +322,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data Discovery（catalog、搜索、术语表/标签）",
+     "section": "Data Discovery (catalog, search, glossary/tags)",
      "extent": "covered"
     },
     {
      "source": "r7-en1",
-     "section": "Metadata Management chapter（同版章号：第12章，见 r7-zh1 官方章节对照）",
+     "section": "Metadata Management chapter (Chapter 12 in the same edition; see r7-zh1 official chapter mapping)",
      "extent": "covered"
     }
    ],
-   "note": "目录/元数据这一章在 DAMA 体系里是独立职能章，给出元数据分类与采集治理流程，正对「目录」这条必学点；与现有 zh1 的产品操作页互补（教材给体系，产品页给操作）。；英文侧此前只有 OpenMetadata 产品文档（en1），补上 DAMA-DMBOK 的元数据管理章后有了教材级体系。"
+   "note": "The catalog/metadata chapter is an independent functional chapter in the DAMA framework, giving metadata classification and collection/governance workflows—directly matching the required \"catalog\" item and complementing existing zh1's product-ops pages (the textbook provides the framework, product pages provide operations); English previously only had OpenMetadata product docs (en1), and adding DAMA-DMBOK's metadata management chapter provides a textbook-level framework."
   },
   {
-   "topic": "模式演化",
+   "topic": "schema evolution",
    "stage": "core",
    "zh": [
     {
@@ -356,7 +356,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data Contracts（只到契约与校验，未系统讲模式演化）",
+     "section": "Data Contracts (covers contracts and validation only; no systematic coverage of schema evolution)",
      "extent": "partial"
     },
     {
@@ -370,10 +370,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两种语言都缺模式演化（兼容性、迁移、版本化）的系统教学，本条两边都只能 partial。；原zh1建模不含演化；本教程用迁移操作和变更前后数据行为补实践，再接fix-zh-schema-contract兼容性与分阶段发布；组合覆盖结构变化、数据保留和消费者协调。；与fix-zh-schema操作教程及原zh1模型标准组合，解释可空列如何兼容旧生产者、先改表后改生产者及不兼容记录处理；不把ALTER语法本身算完整演化教学。；Original en1 Data Contracts supplies governance context; this teaching tutorial supplies migration and old/new schema examples; fix-en-iceberg adds stable field identity and version coexistence to complete the item.；Combine field IDs, safe changes and coexisting metadata versions with fix-en-schema migration examples and original en1 contracts; distinguish schema evolution from checking a static contract."
+   "note": "Both languages lack systematic instruction on schema evolution (compatibility, migration, versioning), so this item can only be marked partial on both sides.; Original zh1 modeling does not include evolution; this tutorial fills in practice with migration operations and before/after data behavior, then connects to fix-zh-schema-contract for compatibility and phased rollouts—together covering structural changes, data retention, and consumer coordination.; Combined with the fix-zh-schema operational tutorial and original zh1 modeling standards, this explains how nullable columns remain compatible with old producers, altering tables before updating producers, and handling incompatible records, without counting ALTER syntax itself as complete evolution instruction.; Original en1 Data Contracts supplies governance context; this teaching tutorial supplies migration and old/new schema examples; fix-en-iceberg adds stable field identity and version coexistence to complete the item.; Combine field IDs, safe changes and coexisting metadata versions with fix-en-schema migration examples and original en1 contracts; distinguish schema evolution from checking a static contract."
   },
   {
-   "topic": "质量规则",
+   "topic": "data quality rules",
    "stage": "core",
    "zh": [
     {
@@ -400,14 +400,14 @@
     },
     {
      "source": "r7-en1",
-     "section": "Data Quality Management chapter（第13章）",
+     "section": "Data Quality Management chapter (Ch. 13)",
      "extent": "covered"
     }
    ],
-   "note": "DAMA 第13章是质量维度/度量/改进的成体系讲法，能把现有华为云「新建数据质量规则」的具体操作放回方法论里。；教材级质量维度/度量/改进方法，配 en1 的 Data Quality and Observability 实操。"
+   "note": "DAMA Ch. 13 provides a systematic treatment of quality dimensions, metrics, and improvement, situating the existing Huawei Cloud \"creating data quality rules\" operations within a methodology.; Textbook-level quality dimensions/metrics/improvement methodology, paired with en1's Data Quality and Observability hands-on practice."
   },
   {
-   "topic": "责任与数据生命周期",
+   "topic": "stewardship & data lifecycle",
    "stage": "core",
    "zh": [
     {
@@ -434,7 +434,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data Governance（所有权/术语/标签，未讲生命周期阶段与责任矩阵）",
+     "section": "Data Governance (ownership/glossary/tags; does not cover lifecycle stages or responsibility matrices)",
      "extent": "partial"
     },
     {
@@ -449,11 +449,11 @@
     },
     {
      "source": "r7-en1",
-     "section": "Data Governance chapter（第3章）＋Data Management Organization and Role Expectations chapter（第16章）＋Data Storage and Operations chapter（第6章，lifecycle from plan to destroy）",
+     "section": "Data Governance chapter (Ch. 3) + Data Management Organization and Role Expectations chapter (Ch. 16) + Data Storage and Operations chapter (Ch. 6, lifecycle from plan to destroy)",
      "extent": "covered"
     }
    ],
-   "note": "两边都只到工具里的 owner/审核角色与生命周期安全，不含 DAMA 式责任矩阵（steward/owner/custodian）与生命周期阶段治理。；本白皮书补原zh1审核人与owner之外的组织职责和冲突处理；fix-zh-lifecycle补各阶段任务与DMP权责，两者合起来覆盖责任与生命周期。；用中文大学教学说明生命周期任务，与fix-zh-governance-roles角色矩阵和原zh1生命周期安全组合，将阶段、责任、存储描述和长期保存联系起来；不同领域可选不同模型。；Original en1 owner/tag tools are complemented by organizational accountability and shared-data scenarios here, plus stage-specific lifecycle teaching in fix-en-lifecycle; together cover both halves.；Combine stage tasks and quality risks with fix-en-roles owner/steward/custodian responsibilities and original en1 governance implementation; covers lifecycle beyond a tool ownership field.；治理章定义认责与决策权，组织章讲角色职责，存储章讲从计划到销毁的生命周期操作，三章合起来正好是这条必学点的完整体系（现有材料只有产品流程与白皮书片段）。；把英国政府数据质量框架与所有权模型（fix-en-*）的零散材料升级为教材主线：治理责任体系 + 组织角色 + 生命周期操作。"
+   "note": "Both sides stop at owner/reviewer roles in tools and lifecycle security, without DAMA-style responsibility matrices (steward/owner/custodian) and lifecycle-stage governance.; This whitepaper supplements organizational responsibilities and conflict resolution beyond original zh1's reviewer and owner roles; fix-zh-lifecycle supplements tasks at each stage and DMP rights/responsibilities, together covering accountability and lifecycle.; Chinese university instruction explains lifecycle tasks and combines with fix-zh-governance-roles's role matrix and original zh1's lifecycle security, linking stages, responsibilities, storage descriptions, and long-term preservation; different domains may adopt different models.; Original en1 owner/tag tools are complemented by organizational accountability and shared-data scenarios here, plus stage-specific lifecycle teaching in fix-en-lifecycle; together cover both halves.; Combine stage tasks and quality risks with fix-en-roles owner/steward/custodian responsibilities and original en1 governance implementation; covers lifecycle beyond a tool ownership field.; The governance chapter defines accountability and decision rights, the organization chapter teaches role responsibilities, and the storage chapter teaches lifecycle operations from planning to disposal—together forming the complete framework for this required point (existing materials only had product workflows and whitepaper snippets).; Upgrades the scattered materials of the UK government data quality framework and ownership model (fix-en-*) to a textbook backbone: governance accountability framework + organizational roles + lifecycle operations."
   }
  ],
  "routes": {

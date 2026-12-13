@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "原理图绘制、器件标准化、原理图到 PCB 的更新、板框、设计规则、图层、布局布线、制造文件输出；配视频教程入口。",
-   "access": "官方文档免费；使用需注册嘉立创 EDA 账号。中文。",
+   "covers": "Schematic capture, component standardization, schematic-to-PCB update, board outline, design rules, layers, placement and routing, and manufacturing file output; includes a link to video tutorials.",
+   "access": "Official documentation is free; usage requires registering a JLC EDA (LCEDA) account. Chinese.",
    "publisher": "嘉立创 EDA（深圳嘉立创）",
    "evidence": {
     "url": "https://prodocs.lceda.cn/cn/quick-start.html",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "KiCad 工程、原理图编辑器、PCB 编辑器、封装/网络表、布线、Gerber 输出与制造文件。",
-   "access": "官方文档免费；中文。",
+   "covers": "KiCad projects, schematic editor, PCB editor, footprints/netlists, routing, Gerber output and manufacturing files.",
+   "access": "Official documentation is free; Chinese.",
    "publisher": "KiCad 项目",
    "evidence": {
     "url": "https://docs.kicad.org/9.0/zh/getting_started_in_kicad/getting_started_in_kicad.html",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "系统设计与参数建模、SPICE 仿真、原理图、器件选型与数据手册、PCB 布局布线、Altium/KiCad/LTspice、板厂 DFM、手工贴装；供电/SI/EMC 只在高级仿真与客座讲座。",
-   "access": "课程站与 lab 免费公开；英文。",
+   "covers": "System design and parameter modeling, SPICE simulation, schematics, component selection and datasheets, PCB layout and routing, Altium/KiCad/LTspice, PCB fab DFM, and manual assembly; power delivery/SI/EMC appear only in advanced simulations and guest lectures.",
+   "access": "Course site and labs are publicly free; English.",
    "publisher": "MIT（IAP 课程团队）",
    "evidence": {
     "url": "https://pcb.mit.edu/",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "信号完整性：第 7 章传输线的物理基础、第 8 章传输线与反射、第 9 章有损线与上升边退化、第 10 章传输线的串扰、第 11 章差分对与差分阻抗；供电：第 6 章含“电源分配网络和回路电感”“平面对与过孔的回路电感”，并给出电源分配网络（PDN）设计实例；电磁兼容：第 1 章 1.4 轨道塌陷噪声、1.5 电磁干扰，以及 S 参数应用。",
-   "access": "电子工业出版社正式商品页，纸质书定价 ¥69.0（第二版，李玉山等译）；全文需购买，未购买，目录公开可核。",
+   "covers": "Signal integrity: Ch. 7 physical basis of transmission lines, Ch. 8 transmission lines and reflections, Ch. 9 lossy lines and rise-time degradation, Ch. 10 crosstalk on transmission lines, Ch. 11 differential pairs and differential impedance; power delivery: Ch. 6 covers 'power distribution networks and loop inductance' and 'loop inductance of plane pairs and vias' with a PDN design example; EMC: Ch. 1 Sec. 1.4 rail collapse noise, Sec. 1.5 EMI, plus S-parameter applications.",
+   "access": "Official product page on Publishing House of Electronics Industry, print book priced at ¥69.0 (2nd ed., trans. Yushan Li et al.); full text requires purchase (not purchased), TOC publicly verifiable.",
    "publisher": "Eric Bogatin（E. 伯格丁）着，李玉山等译，电子工业出版社",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "板级供电与布局落地：数字电源/模拟电源与去耦、上电时序与复位；PCB 版图的地平面完整性、四层/两层板叠层安排、电源走线、射频与晶振区域的屏蔽，以及“电源纹波不大但射频性能差”这类 EMI/供电耦合问题的排查。",
-   "access": "乐鑫官方文档站免费，中文；针对 ESP32 系列，通用板级原则可迁移。",
+   "covers": "Board-level power delivery and layout implementation: digital/analog power rails and decoupling, power-on sequencing and reset; PCB ground-plane integrity, 4-layer/2-layer stackups, power routing, shielding of RF and crystal oscillator areas, and troubleshooting EMI/power-coupling issues such as 'low power ripple yet poor RF performance'.",
+   "access": "Official Espressif documentation site free, in Chinese; targets the ESP32 series, with general board-level principles transferable.",
    "publisher": "乐鑫信息科技（Espressif Systems）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "信号完整性的电气基础：波导与传输线模型、S 参数与阻抗变换、广义反射系数与 Smith 圆图、匹配；为 PCB 走线的反射/端接与插损分析提供理论。",
-   "access": "MIT OCW 免费讲义 PDF；英文。",
+   "covers": "Electrical foundations of signal integrity: waveguide and transmission-line models, S-parameters and impedance transformation, generalized reflection coefficient and Smith chart, and matching; provides theoretical grounding for PCB trace reflection/termination and insertion-loss analysis.",
+   "access": "Free lecture note PDFs on MIT OCW; in English.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "video",
    "free": true,
    "role": "reference",
-   "covers": "可选参考（不参与免费覆盖计数）：同一 UP 主的相关 SI 短课，含传输线模型/返回路径、反射、容性/感性反射、端接、S 参数、近端/远端串扰、损耗、PDN、平面谐振、过孔/残桩、差分 S 参数等主题，供需要按主题补看时使用。",
-   "access": "B 站个人技术号公开相关短课，公开可播；页面为中文标题/中文简介，未提供字幕，未逐集听音核对语言；这是「接下来播放」相关视频列表而非认证课程包，只作可选 reference，不作为唯一免费覆盖。",
+   "covers": "Optional reference (excluded from free coverage count): related SI short courses by the same uploader, covering transmission line models/return paths, reflections, capacitive/inductive reflections, termination, S-parameters, near-end/far-end crosstalk, losses, PDN, plane resonances, vias/stubs, differential S-parameters, etc., for supplemental viewing by topic as needed.",
+   "access": "Related short lesson published by a personal tech account on Bilibili, publicly playable; page has a Chinese title and Chinese description, no subtitles provided, spoken language not verified episode-by-episode; this is an \"Up Next\" related video list rather than an accredited course package, used only as an optional reference and not as sole free coverage.",
    "publisher": "B 站 UP 主 广元兄0（个人信号完整性/ADS 技术分享）",
    "reupload": false,
    "evidence": {
@@ -156,8 +156,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "信号完整性定义、高速互连系统 Tx/Rx/通道组成、阻抗失配/反射/振铃/过冲、插入损耗与趋肤效应/介质损耗、近端/远端串扰、抖动（RJ/DJ）、眼图分析与误码率测试（BERT），并给出 FR4 10 GHz 损耗、间距与串扰等数量级例子。",
-   "access": "EEWorld 转载的罗德与施瓦茨官方中文应用卡片 PDF，公开下载；中文；文档为测试基础指南，不是视频课程。",
+   "covers": "Definition of signal integrity, Tx/Rx/channel composition of high-speed interconnect systems, impedance mismatch/reflection/ringing/overshoot, insertion loss and skin effect/dielectric loss, NEXT/FEXT crosstalk, jitter (RJ/DJ), eye diagram analysis, and bit error rate testing (BERT), with order-of-magnitude examples such as 10 GHz FR4 loss, trace spacing, and crosstalk.",
+   "access": "Official Rohde & Schwarz Chinese application card PDF reposted on EEWorld, publicly downloadable; in Chinese; foundational testing guide, not a video course.",
    "publisher": "罗德与施瓦茨（中国）科技有限公司，EEWorld 资料页转载",
    "reupload": false,
    "evidence": {
@@ -175,8 +175,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "差分信号传输原理（一对大小相等、极性相反的信号，抑制共模噪声、降低 EMI）；PCB 差分对布线目标；每条走线阻抗设为输入差分电缆阻抗的一半、接收端按各自特性阻抗端接、两条线长度匹配（USB 3.x 例：长度差不超过 10 mil）、等长绕障、保持阻抗不变时换层；原理图/约束管理器定义差分对、xNet/xSignal、PCB 差分对编辑器与长度/阻抗约束。",
-   "access": "Altium 官方中文技术文档，公开免费，无需注册；厂商文档，不是课程。",
+   "covers": "Differential signaling transmission principle (a pair of equal-magnitude, opposite-polarity signals that reject common-mode noise and reduce EMI); PCB differential pair routing goals; setting each trace impedance to half the input differential cable impedance, terminating each trace at the receiver with its characteristic impedance, length matching between the two traces (e.g., USB 3.x: length mismatch <= 10 mil), equal-length meandering around obstacles, and maintaining constant impedance when changing layers; defining differential pairs in the schematic/constraint manager, xNet/xSignal, and PCB differential pair editor with length/impedance constraints.",
+   "access": "Official Altium Chinese technical documentation, publicly free, no registration required; vendor documentation, not a course.",
    "publisher": "Altium Designer 官方文档（中文）",
    "reupload": false,
    "evidence": {
@@ -194,8 +194,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "传输线阻抗失配产生反射、反射系数公式、高阻抗负载的过阻尼/缓慢上升、低阻抗负载的下冲/欠阻尼振荡、源端串联端接与负载端并联/上拉/Thevenin 端接、片内端接 ODT 与查数据手册的注意事项。",
-   "access": "Cadence 官方中文技术博客，公开免费，无需注册；厂商技术文章，不是课程。",
+   "covers": "Reflections caused by transmission-line impedance mismatch, reflection coefficient formula, overdamped/slow rising edges under high-impedance loads, undershoot/underdamped ringing under low-impedance loads, source series termination and load parallel/pull-up/Thevenin termination, on-die termination (ODT), and datasheet lookup caveats.",
+   "access": "Official Cadence Chinese tech blog, publicly free, no registration required; vendor technical article, not a course.",
    "publisher": "Cadence（PCB、IC封装设计与仿真分析博客）",
    "reupload": false,
    "evidence": {
@@ -208,7 +208,7 @@
  ],
  "topics": [
   {
-   "topic": "原理图",
+   "topic": "Schematics",
    "stage": "core",
    "zh": [
     {
@@ -220,14 +220,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Schematic capture 与器件选型/lab",
+     "section": "Schematic capture and component selection / labs",
      "extent": "covered"
     }
    ],
-   "note": "两侧都有从原理图到网表的流程。"
+   "note": "Both sides cover the workflow from schematics to netlists."
   },
   {
-   "topic": "布局布线",
+   "topic": "placement & routing",
    "stage": "core",
    "zh": [
     {
@@ -239,14 +239,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "PCB layout 与 Altium/KiCad lab",
+     "section": "PCB layout and Altium/KiCad labs",
      "extent": "covered"
     }
    ],
-   "note": "两侧都用真实 EDA 工具做布局布线。"
+   "note": "Both sides use real EDA tools for placement and routing."
   },
   {
-   "topic": "供电",
+   "topic": "power delivery",
    "stage": "core",
    "zh": [
     {
@@ -268,7 +268,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "供电完整性只在高级仿真/客座讲座",
+     "section": "Power integrity is covered only in advanced simulation / guest lectures",
      "extent": "partial"
     },
     {
@@ -277,10 +277,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都没有系统的 PDN/去耦/电源树教学。；嘉立创/KiCad 文档只讲布线操作，不涉及 PDN；Bogatin 中译用回路电感、平面对与过孔解释 PDN 阻抗，并给出 PDN 设计实例，补上“供电”的电气原理。；乐鑫官方文档把去耦、电源分层与地平面做法落到具体板子上，与 Bogatin 的原理互补，达到简介要求的“浅”层供电完整性。；MIT PCB 课把供电完整性放在高级仿真/客座讲座；ESP 英文官方文档给出电源与去耦、叠层与电源走线的具体做法，补上英文侧的板级供电。"
+   "note": "Neither side has systematic instruction on PDN / decoupling / power trees.; JLCEDA/KiCad docs only cover layout operations without touching PDN; the Chinese translation of Bogatin explains PDN impedance using loop inductance, plane pairs, and vias and gives PDN design examples, supplying the electrical principles of \"power delivery.\"; Espressif's official documentation grounds decoupling, power plane splitting, and ground planes on an actual board, complementing Bogatin's principles to reach the \"shallow\" depth of power integrity required by the summary.; The MIT PCB course puts power integrity in advanced simulation / guest lectures; official English ESP documentation gives concrete practices for power & decoupling, stackup, and power routing, supplementing board-level power delivery on the English side."
   },
   {
-   "topic": "信号完整性",
+   "topic": "signal integrity",
    "stage": "core",
    "zh": [
     {
@@ -302,19 +302,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "SI 只在高级仿真/客座讲座",
+     "section": "SI is covered only in advanced simulation / guest lectures",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "6.776 Lectures 3–5：传输线、S 参数与阻抗变换、反射系数与 Smith 圆图",
+     "section": "6.776 Lectures 3–5: transmission lines, S-parameters and impedance transformation, reflection coefficient and Smith chart",
      "extent": "covered"
     }
    ],
-   "note": "两侧都缺 SI 主线章节。；中文侧原来只有 EDA 操作文档，完全没有传输线/反射/串扰；这本书按 SI 六类问题逐章讲并有估算公式与设计准则，覆盖“信号完整性”。；英文侧原来只有课程里的高级仿真讲座；6.776 的这三讲讲清传输线模型、反射与 S 参数，是 SI 分析的理论核心。；免费覆盖改为以中文文档为主线：先用 R&S 中文指南建立 SI 定义、Tx/Rx/通道与四类核心因素（阻抗失配、损耗、串扰、抖动），并知道眼图/BERT 怎么评价；再用 Cadence 中文博客补反射系数、高阻抗负载的缓慢上升/低阻抗负载的下冲，以及源端串联、负载端并联/上拉/Thevenin、ODT 的取舍；差分对用 Altium 官方中文文档补差分信号抑制共模/EMI、每条线阻抗为差分电缆阻抗一半、按各自特性阻抗端接、长度匹配（USB 3.x ≤10 mil）与等长绕障。传输线/布局/PDN 由已有免费 zh1（嘉立创 EDA）与 r7-zh2（乐鑫硬件设计指南）承担。广元兄视频只作可选 reference，不参与覆盖计数；这样不靠「中文标题推断视频语言」也能覆盖 SI 入门的设计—布局—测量三层。"
+   "note": "Both sides lack a main-line chapter on SI.; Previously the Chinese side only had EDA operation docs with no transmission lines/reflections/crosstalk; this book covers the six categories of SI problems chapter by chapter with estimation formulas and design rules, covering \"signal integrity.\"; Previously the English side only had an advanced simulation lecture in the course; these three lectures of 6.776 clearly explain transmission line models, reflections, and S-parameters, forming the theoretical core of SI analysis.; Free coverage is updated to use Chinese documentation as the backbone: first use the R&S Chinese guide to establish SI definitions, Tx/Rx/channels, and four core factors (impedance mismatch, loss, crosstalk, jitter), as well as how eye diagrams/BERT evaluate them; then use the Cadence Chinese blog to add reflection coefficients, slow rise for high-Z loads / undershoot for low-Z loads, and trade-offs among source series, load parallel/pull-up/Thevenin, and ODT; for differential pairs, use Altium's official Chinese docs for common-mode/EMI rejection, each trace having half the differential impedance, terminating each to its characteristic impedance, length matching (USB 3.x ≤10 mil), and equal-length meandering around obstacles. Transmission lines/layout/PDN are handled by existing free zh1 (JLCEDA) and r7-zh2 (Espressif Hardware Design Guidelines). Guangyuanxiong's videos serve only as optional reference and do not count toward coverage; this covers the three layers of introductory SI (design–layout–measurement) without relying on \"inferring video language from Chinese titles.\""
   },
   {
-   "topic": "电磁兼容与制造约束",
+   "topic": "EMC & manufacturing constraints",
    "stage": "core",
    "zh": [
     {
@@ -336,16 +336,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "DFM 与板厂工艺；EMC 只在客座讲座",
+     "section": "DFM and PCB fab processes; EMC is covered only in a guest lecture",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "PCB Layout Design：四层/两层叠层、完整地平面、RF/晶振屏蔽、电源相关 EMI 排查",
+     "section": "PCB Layout Design: 4-layer/2-layer stackups, solid ground planes, RF/crystal shielding, power-related EMI troubleshooting",
      "extent": "covered"
     }
    ],
-   "note": "制造约束（DFM/DRC/Gerber）covered；EMC 两侧都缺。；EMC 部分只需要入门：Bogatin 讲清 EMI 的来源（差模/共模电流、轨道塌陷）与差分对的影响。；制造约束一侧由已有 zh1（设计规则、板厂工艺、Gerber 输出）承担；EMC 一侧由乐鑫文档给出屏蔽/地平面/电源走线的板级规则，两者合起来覆盖该知识点，深度按简介要求保持“浅”。；制造约束（DFM/板厂工艺/Gerber）由已有 en1（MIT PCB 课）承担；EMC 由 ESP 英文文档的叠层/地平面/屏蔽与噪声排查补上，合起来覆盖该知识点（浅层）。"
+   "note": "Manufacturing constraints (DFM/DRC/Gerber) are covered; EMC was missing on both sides; the EMC part only needs an intro: Bogatin clearly explains EMI sources (differential/common-mode currents, rail collapse) and differential-pair effects; the manufacturing-constraints side is handled by existing zh1 (design rules, fab processes, Gerber output), and the EMC side is covered by Espressif docs giving board-level rules for shielding, ground planes, and power routing—together covering this knowledge point at the \"shallow\" depth specified in the description; manufacturing constraints (DFM/fab processes/Gerber) are handled by existing en1 (MIT PCB course), and EMC is supplemented by ESP English docs on stackup/ground planes/shielding and noise debugging, together covering this item (shallow level)."
   }
  ],
  "routes": {
@@ -388,7 +388,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 syllabus 学系统设计/SPICE→原理图→布局布线→DFM→手工贴装，完成 lab 板。"
+     "read": "Follow the syllabus to learn system design/SPICE → schematics → layout and routing → DFM → hand assembly, completing the lab board."
     },
     {
      "source": "r7-en1",
@@ -529,7 +529,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "PCB设计与板级工程",
- "description": "原理图、布局布线、供电、信号完整性、电磁兼容与制造约束。",
+ "description": "Schematics; placement & routing; power delivery; signal integrity; EMC & manufacturing constraints",
  "applied_additions": [
   "review/pi-additions/H.2.3.json@cf4b72436e",
   "review/video-engineering-additions/H.2.3.json@0941dd1228"

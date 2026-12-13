@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "13 个分 P 逐条可核：（1）概述（20250303）（2）分岔（20250317）（3）圆上的流和二维流（20250303）（4）相平面（20250407）（5）极限环（20250414）（6）极限环（续）（20250421）（7）二维分岔（一）（20250519）（8）二维分岔（二）（20250603）（9）洛伦兹系统（20250609）（10）一维映射（一）（20250623）（11）一维映射（二）（20250630）（12）分形（20251023）（13）奇怪吸引子（20251114）。以 Strogatz《Nonlinear Dynamics and Chaos》中译本为教材，覆盖相空间、平衡点与分岔、极限环、Lorenz 系统、映射、分形与奇怪吸引子。",
-   "access": "B 站免费观看，13 讲（2025-03-03 至 2025-11-14，每讲 1.3–2 小时，合计约 22 小时），中文授课。上传者「大场论」为讲座组织者/发布方（页面标“未经作者授权，禁止转载”），非学校官方账号；字幕未核对。",
+   "covers": "13 parts verifiable item by item: (1) Overview (20250303), (2) Bifurcations (20250317), (3) Flows on the Circle and 2D Flows (20250303), (4) Phase Plane (20250407), (5) Limit Cycles (20250414), (6) Limit Cycles (cont.) (20250421), (7) 2D Bifurcations I (20250519), (8) 2D Bifurcations II (20250603), (9) Lorenz System (20250609), (10) 1D Maps I (20250623), (11) 1D Maps II (20250630), (12) Fractals (20251023), (13) Strange Attractors (20251114). Uses the Chinese translation of Strogatz's Nonlinear Dynamics and Chaos as textbook, covering phase space, fixed points and bifurcations, limit cycles, Lorenz system, maps, fractals, and strange attractors.",
+   "access": "Free to watch on Bilibili, 13 lectures (2025-03-03 to 2025-11-14, 1.3-2 hours each, approx. 22 hours total), taught in Chinese. Uploader \"Da Chang Lun\" is the lecture organizer/publisher (page states \"re-upload prohibited without author authorization\"), not an official university account; subtitles unchecked.",
    "publisher": "B 站账号“大场论”（讲座组织者/录像发布方，粉丝 2.4 万，简介“最初是行动”；讲者林夕洋）。依据：视频页简介是这场系列讲座的说明（“关于《非线性动力学与混沌》的系列讲座（史蒂芬 H. 斯托加茨着，孙梅、汪小帆译）”），页面版权位标注“未经作者授权，禁止转载”，未见任何“转载/搬运”措辞，故按作者方（讲座组织方）自行发布处理，不是第三方转载；但该账号不是学校/院系官方号，也不是 MOOC 平台官方课程。",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1t5RUYFEGT/",
@@ -31,8 +31,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "非线性动力学与耗散系统混沌的入门课：简单动力系统模型、稳定性、固定点、相空间、分岔、极限环、Lorenz 与奇怪吸引子、混沌；指定 Strogatz 教材，另有习题、程式作业与考试。",
-   "access": "OCW 免费，无须注册；提供 Syllabus、Readings、Assignments、Exams 与程式作业。此课没有公开授课讲义或录影，实际阅读依指定 Strogatz 教材；影片字幕不适用。",
+   "covers": "Introductory course on nonlinear dynamics and chaos in dissipative systems: simple dynamical system models, stability, fixed points, phase space, bifurcations, limit cycles, Lorenz system and strange attractors, chaos; assigns Strogatz as textbook, with problem sets, programming assignments, and exams.",
+   "access": "Free on OCW, no registration required; provides Syllabus, Readings, Assignments, Exams, and programming assignments. No public lecture notes or recordings for this course; readings follow the assigned Strogatz textbook; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Dr. Lyubov Chumakova）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-353j-nonlinear-dynamics-i-chaos-fall-2012/pages/readings/",
@@ -43,13 +43,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Dr. Shane Ross, Nonlinear Dynamics and Chaos lecture series（YouTube，对齐 Strogatz 章节）",
+   "title": "Dr. Shane Ross, Nonlinear Dynamics and Chaos lecture series (YouTube, aligned with Strogatz chapters)",
    "url": "https://www.youtube.com/watch?v=bOpxQ7hGpmM",
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "Lecture 1 Introduction（固定点、平衡、向量场、相空间、Lorenz 吸引子总览）；系列另含 Ch.2 固定点与稳定性、Ch.5–6 二维非线性系统与相平面、Ch.7 极限环、Ch.9 奇怪吸引子、Ch.10 映射与离散动力系统，涵盖分岔、极限环、分形与混沌。",
-   "access": "YouTube 免费观看；英文授课，Lecture 1 有英文字幕（yt-dlp 显示 subtitles: en，非仅自动字幕）。其余讲次字幕未逐支核对。",
+   "covers": "Lecture 1 Introduction (fixed points, equilibria, vector fields, phase space, overview of Lorenz attractor); series also includes Ch.2 fixed points and stability, Ch.5–6 2D nonlinear systems and phase plane, Ch.7 limit cycles, Ch.9 strange attractors, Ch.10 maps and discrete dynamical systems, covering bifurcations, limit cycles, fractals, and chaos.",
+   "access": "Free to watch on YouTube; taught in English; Lecture 1 has English subtitles (yt-dlp shows subtitles: en, not merely auto-generated). Subtitles for remaining lectures not checked individually.",
    "publisher": "Dr. Shane Ross（Virginia Tech，YouTube 频道 @ProfessorRoss）",
    "evidence": {
     "url": "https://www.youtube.com/watch?v=bOpxQ7hGpmM",
@@ -60,7 +60,7 @@
  ],
  "topics": [
   {
-   "topic": "相空间",
+   "topic": "Phase space",
    "stage": "core",
    "zh": [
     {
@@ -72,19 +72,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Syllabus/Readings：phase space representations；固定点与稳定性",
+     "section": "Syllabus/Readings: phase space representations; fixed points and stability",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Lecture 1（vector fields, phase space）；Ch.5–6 二维系统与相平面",
+     "section": "Lecture 1 (vector fields, phase space); Ch. 5–6 Two-dimensional systems and phase planes",
      "extent": "covered"
     }
    ],
-   "note": "中文讲座第 1、3、4 讲直接讲相空间与相平面；英文 18.353J 以 phase space 为课程基础，Ross Lecture 1 与 Ch.5–6 给实际教学。"
+   "note": "Chinese lectures 1, 3, and 4 directly cover phase space and phase planes; English 18.353J takes phase space as the course foundation, with Ross Lecture 1 and Ch. 5–6 providing actual instruction."
   },
   {
-   "topic": "平衡点",
+   "topic": "equilibrium points",
    "stage": "core",
    "zh": [
     {
@@ -96,7 +96,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "Ch.2 Fixed Points & Stability；Ch.5–6 二维系统的平衡点",
+     "section": "Ch. 2 Fixed Points & Stability; Ch. 5–6 equilibrium points of 2D systems",
      "extent": "covered"
     },
     {
@@ -105,10 +105,10 @@
      "extent": "covered"
     }
    ],
-   "note": "平衡点按固定点、线性化与稳定性分类理解；中文讲座在分岔与相平面讲次中处理，英文 Ross Ch.2 与 Ch.5–6 有专门影片，18.353J 的 readings 明列 fixed points/stability。"
+   "note": "Equilibria are understood as fixed points, linearization, and stability classification; Chinese lectures handle them in the bifurcation and phase-plane lectures, while English Ross Ch. 2 and Ch. 5–6 have dedicated videos and 18.353J readings explicitly list fixed points/stability."
   },
   {
-   "topic": "分岔",
+   "topic": "bifurcations",
    "stage": "core",
    "zh": [
     {
@@ -120,19 +120,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "系列中的 bifurcations（Lecture 1 总览、二维系统与分岔讲次）",
+     "section": "Bifurcations in the series (Lecture 1 overview, 2D systems and bifurcation lectures)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Readings：bifurcations 参考书；课程主题",
+     "section": "Readings: reference books on bifurcations; course topics",
      "extent": "covered"
     }
    ],
-   "note": "中文讲座有两讲专门讲分岔、两讲讲二维分岔；英文 Ross 系列在 Lecture 1 说明与後续讲次涵盖 bifurcations，18.353J 的 readings 亦列分岔参考书。"
+   "note": "The Chinese lecture series has two lectures specifically on bifurcations and two on 2D bifurcations; the English Ross series covers bifurcations in Lecture 1's overview and subsequent lectures, and 18.353J's readings also list bifurcation references."
   },
   {
-   "topic": "吸引子与混沌",
+   "topic": "attractors & chaos",
    "stage": "core",
    "zh": [
     {
@@ -144,7 +144,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "Ch.9 Strange Attractors；Ch.10 Maps & Discrete-Time Dynamical Systems；Lecture 1 的 Lorenz attractor 总览",
+     "section": "Ch. 9 Strange Attractors; Ch. 10 Maps & Discrete-Time Dynamical Systems; Lecture 1 overview of the Lorenz attractor",
      "extent": "covered"
     },
     {
@@ -153,7 +153,7 @@
      "extent": "covered"
     }
    ],
-   "note": "吸引子与混沌按 Lorenz 系统、奇怪吸引子、分形与一维映射理解；中文讲座第 9–13 讲、英文 Ross Ch.9–10 与 18.353J 课程主题对应。"
+   "note": "Attractors and chaos are understood via the Lorenz system, strange attractors, fractals, and 1D maps; Chinese lectures 9–13 correspond to English Ross Ch. 9–10 and 18.353J course topics."
   }
  ],
  "routes": {
@@ -238,7 +238,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "动力系统与混沌",
- "description": "相空间、平衡点、分岔、吸引子与混沌。",
+ "description": "Phase space; equilibrium points; bifurcations; attractors & chaos",
  "applied_additions": [
   "review/pi-additions/M.2.3.json"
  ]

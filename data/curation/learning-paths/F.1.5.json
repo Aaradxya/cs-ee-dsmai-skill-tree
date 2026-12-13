@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Schedule 逐课核对：Part 1「Graph properties in less than linear time」= Class 1 采样与连通性、Class 2 用采样估计 MST 权重、Class 3 Property Testing / Sorted / Yao's Principle；Part 2「Sketches and streams」= Class 4 流上采样（附 Flajolet-Martin 与 Misra-Gries 原始论文）、Class 5 图流算法、Class 6 流式聚类；之后 Part 3 缓存与外存（B 树/buffer tree、cache-oblivious）、Part 4 并行（多核、MapReduce/MPC、并行前缀和与工作量/跨度）。每次课有 slides＋手写笔记＋problem set 与解答。",
-   "access": "免费公开，无需注册；pdf 讲义与习题解答可直接下载。视频未公开，属讲义型课程。",
+   "covers": "Schedule checked lesson-by-lesson: Part 1 'Graph properties in less than linear time' = Class 1 sampling and connectivity, Class 2 estimating MST weight via sampling, Class 3 Property Testing / Sorted / Yao's Principle; Part 2 'Sketches and streams' = Class 4 sampling on streams (with original Flajolet-Martin and Misra-Gries papers), Class 5 graph streaming algorithms, Class 6 streaming clustering; followed by Part 3 cache and external memory (B-trees/buffer trees, cache-oblivious), and Part 4 parallel algorithms (multicore, MapReduce/MPC, parallel prefix sums, and work/span). Each class has slides, handwritten notes, and problem sets with solutions.",
+   "access": "Free and public, no registration required; PDF lecture notes and problem set solutions are directly downloadable. Videos are not public; lecture-note-based course.",
    "publisher": "Seth Gilbert（NUS School of Computing）",
    "evidence": {
     "url": "https://www.comp.nus.edu.sg/~gilbert/CS5234/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "官方大纲十讲：第一讲 大数据算法概述；第二讲 亚线性算法（分讲标题经同课转载核对为 2.1 亚线性算法的定义、2.2 水库抽样—空间亚线性算法、2.3 平面图直径—时间亚线性计算算法、2.4 全0数组判定—时间亚线性判定算法）；第三讲 亚线性算法例析（3.1a/3.1b 数据流中频繁元素 基础知识/算法与分析、3.2a/3.2b 生成树权重一/二、3.3 数组有序性判定）；第四讲 外存算法概述；第五讲 外存查找结构（B 树、KD 树）；第六讲 外存图数据算法（表排序、时间前向处理、缩图法）；第七至九讲 MapReduce 与超越 MapReduce 的并行大数据处理；第十讲 众包算法。",
-   "access": "国家级平台免费注册选课（开课平台为中国大学MOOC），认证证书另计；当前显示已结课，需等下一期。视频与字幕需登录，未核对。",
+   "covers": "Official 10-lecture syllabus: Lecture 1 Overview of Big Data Algorithms; Lecture 2 Sublinear Algorithms (sub-lecture titles verified via a re-upload of the same course: 2.1 Definition of Sublinear Algorithms, 2.2 Reservoir Sampling—Space-Sublinear Algorithms, 2.3 Planar Graph Diameter—Time-Sublinear Computation Algorithms, 2.4 All-Zero Array Testing—Time-Sublinear Decision Algorithms); Lecture 3 Case Studies in Sublinear Algorithms (3.1a/3.1b Frequent Elements in Data Streams Basics / Algorithm & Analysis, 3.2a/3.2b Spanning Tree Weight I/II, 3.3 Array Sortedness Testing); Lecture 4 Overview of External-Memory Algorithms; Lecture 5 External-Memory Search Structures (B-trees, KD-trees); Lecture 6 External-Memory Graph Algorithms (list ranking, time-forward processing, graph contraction); Lectures 7–9 MapReduce and Parallel Big Data Processing Beyond MapReduce; Lecture 10 Crowdsourcing Algorithms.",
+   "access": "Free registration and enrollment on the national platform (hosted on Chinese University MOOC), with verified certificates priced separately; currently shows as concluded and requires waiting for the next session. Videos and subtitles require login and were not checked.",
    "publisher": "哈尔滨工业大学（王宏志、梁志宇、刘显敏）/ 高等教育出版社平台",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/68cb23eca9f4619f8f360d9b",
@@ -47,8 +47,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "并行算法的度量与模型：加速比 S(p)=T1/Tp、PRAM（EREW/CREW/CRCW-Priority 等子模型）、Amdahl 定律与最大加速比；以“深度 D(n)”和“总工作量 W(n)”成对写出并行算法的递推式并求解（并行求和、前缀和、归并、最大元素）；划分范式、双对数范式 D(n)=O(log log n)/W(n)=O(n log log n)、加速级联范式（把 W(n) 压到 O(n)），并给出 O(1) 深度、O(n) 工作量的随机化最大值算法。",
-   "access": "免费网页正文（约 6300 字、22 行代码、12 张图），含公式与递推推导，无需注册；简体中文；作者自述整理自“吴一航学长的 ADS 讲义”。",
+   "covers": "Metrics and models for parallel algorithms: speedup S(p)=T1/Tp, PRAM (submodels such as EREW/CREW/CRCW-Priority), Amdahl's law and maximum speedup; writing and solving recurrences in pairs of \"depth D(n)\" and \"total work W(n)\" for parallel algorithms (parallel sum, prefix sum, merging, maximum element); partitioning paradigm, doubly-logarithmic paradigm D(n)=O(log log n)/W(n)=O(n log log n), and accelerating cascades paradigm (reducing W(n) to O(n)), plus an O(1)-depth, O(n)-work randomized maximum algorithm.",
+   "access": "Free web body text (approx. 6,300 characters, 22 lines of code, 12 figures) with formulas and recurrence derivations, no registration required; Simplified Chinese; author states it was compiled from \"senior student Wu Yihang's ADS lecture notes\".",
    "publisher": "xestray（个人整理的《高级数据结构与算法分析》课程讲义站点）",
    "reupload": false,
    "official_search": "",
@@ -67,8 +67,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "配主课流算法讲次，读Count-Min的更新/查询、误差界证明与Count Sketch比较；用小数据流验证空间与误差变化。",
-   "access": "免费公开中文教学正文。",
+   "covers": "Paired with the streaming algorithms lectures in the main course, read Count-Min's update/query operations, error bound proof, and comparison with Count Sketch; validate space and error changes on a small data stream.",
+   "access": "Free public Chinese instructional text.",
    "publisher": "原作者公开教程",
    "evidence": {
     "url": "https://quant67.com/post/algorithms/31-count-min-sketch/count-min-sketch.html",
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "工作量/跨度",
+   "topic": "Work/span",
    "stage": "core",
    "zh": [
     {
@@ -92,14 +92,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Part 4 并行算法：并行前缀和与 fork-join 的工作量/跨度分析",
+     "section": "Part 4 parallel algorithms: parallel prefix sum and work/span analysis of fork-join",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有来源：哈工大《大数据算法》只讲 MapReduce 并行模型，没有 fork-join 的工作量/跨度分析；B 站定向搜索也没有中文并行算法课程。；“工作量/跨度”要的是把并行算法拆成总工作量 W(n) 与关键路径长度（跨度/深度）D(n) 两个度量并据此分析。r7-zh1 明确以“深度 D(n)”与“总工作量 W(n)”成对建模，给出递推式（D(n)=D(√n)+O(1)、W(n)=√n·W(√n)+O(n)）与解，并用加速比、Amdahl 定律把两个度量与 p 个处理器的实际时间联系起来；还给出 O(1) 深度、O(n) 工作量的随机化算法作为“跨度优先”的例子。对应 fork-join 模型里 work/span 的分析套路（PRAM 里称工作量/深度）。"
+   "note": "No source on the Chinese side: HIT's Big Data Algorithms only covers the MapReduce parallel model without fork-join work/span analysis, and targeted Bilibili searches yielded no Chinese parallel-algorithms course; \"work/span\" requires decomposing a parallel algorithm into two metrics—total work W(n) and critical-path length (span/depth) D(n)—and analyzing them accordingly. r7-zh1 explicitly models in pairs of \"depth D(n)\" and \"total work W(n)\", gives recurrences (D(n)=D(√n)+O(1), W(n)=√n·W(√n)+O(n)) and solutions, and connects both metrics to actual time on p processors via speedup and Amdahl's law; it also gives an O(1)-depth, O(n)-work randomized algorithm as a \"span-first\" example. This matches the work/span analysis pattern in the fork-join model (called work/depth in PRAM)."
   },
   {
-   "topic": "通信与I/O复杂度",
+   "topic": "communication & I/O complexity",
    "stage": "core",
    "zh": [
     {
@@ -111,14 +111,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Part 3 缓存与外存（B 树、buffer trees、cache-efficient/cache-oblivious 图算法）与 Part 4 的 MPC/MapReduce 轮次",
+     "section": "Part 3 caching and external memory (B-trees, buffer trees, cache-efficient/cache-oblivious graph algorithms) and Part 4 MPC/MapReduce rounds",
      "extent": "covered"
     }
    ],
-   "note": "中文侧有外存 I/O 的三讲讲名可核；并行通信只有 MapReduce 三讲，I/O 复杂度的定量模型仍弱于英文。"
+   "note": "Chinese has three verifiable lecture titles on external-memory I/O; parallel communication only has three MapReduce lectures, and quantitative modeling of I/O complexity remains weaker than in English."
   },
   {
-   "topic": "草图和流式摘要",
+   "topic": "sketches & streaming summaries",
    "stage": "core",
    "zh": [
     {
@@ -140,14 +140,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Class 4 流上采样（Flajolet-Martin、Misra-Gries heavy hitters）、Class 5 图流、Class 6 流式聚类",
+     "section": "Class 4 streaming sampling (Flajolet-Martin, Misra-Gries heavy hitters), Class 5 graph streams, Class 6 streaming clustering",
      "extent": "covered"
     }
    ],
-   "note": "中文两讲是亚线性算法与采样，大纲没有“草图/摘要”条目，故 partial。；官方课程第三讲确实是数据流算法：数据流中频繁元素（重元素/频繁项）的定义、算法与空间分析，以及数据流中生成树权重的估计（经典流式图摘要），第二讲的水库抽样是流式均匀抽样。这些属于“流式摘要”一侧；但“草图”里以线性草图/哈希草图为主的一类（Count-Min、AMS 矩估计、Bloom 过滤器等）在这门课与目前查到的中文材料里都没有独立讲授，所以本知识点整体记 partial，草图部分列入 unresolved。；补充到同语言教学材料；按所列章节与现有主课组合学习。"
+   "note": "The two Chinese lectures cover sublinear algorithms and sampling, and the syllabus has no \"sketches/summaries\" entry, so it is marked partial.; Lecture 3 of the official course is indeed streaming algorithms: definitions, algorithms, and space analysis for frequent elements (heavy hitters) in data streams, and estimating spanning-tree weight in data streams (a classic streaming graph summary), while Lecture 2 covers reservoir sampling as uniform stream sampling. These belong to the \"streaming summaries\" side; however, linear/hash-based \"sketches\" (Count-Min, AMS moment estimation, Bloom filters, etc.) have no standalone instruction in this course or in Chinese materials found so far, so this topic as a whole is marked partial and the sketching portion is listed under unresolved.; Added to same-language instructional materials; study the listed chapters together with the existing main course."
   },
   {
-   "topic": "性质测试",
+   "topic": "property testing",
    "stage": "core",
    "zh": [
     {
@@ -159,11 +159,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Class 3 Property Testing, Sorted, and Yao's Principle（附 property testing 背景论文）",
+     "section": "Class 3 Property Testing, Sorted, and Yao's Principle (with background papers on property testing)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧无对应内容。；性质测试的入门内容就是“判定型问题在亚线性查询下的可测性”：允许 ε 距离内的近似判定，用抽样/查询给出高概率结论。该课程用两个标准例子讲这件事：全 0 数组判定（若数组全 0 则接受，若与全 0 相差 ε 比例则拒绝）与数组有序性判定（单调性测试），正是 property testing 的典型入门例（对应英文教材里的 all-zeros / sortedness tester）。旧结论说“中文大数据算法课大纲没有 property testing 条目”，本轮的转载分讲标题与官方十讲大纲（第二讲“亚线性算法”、第三讲“亚线性算法例析”）对得上，故按官方课程记 covered。"
+   "note": "No corresponding content on the Chinese side; introductory property testing is \"testability of decision problems under sublinear queries\": allowing approximate decisions within ε-distance and yielding high-probability conclusions via sampling/queries. This course teaches it with two standard examples: testing an all-zeros array (accept if all zeros, reject if differing from all-zeros by an ε fraction) and testing array sortedness (monotonicity testing), which are canonical introductory examples of property testing (matching the all-zeros / sortedness testers in the English textbook). An earlier conclusion stated \"the Chinese big-data algorithms syllabus has no property testing entry\", whereas this round's re-uploaded lecture titles match the official ten-lecture syllabus (Lecture 2 \"Sublinear Algorithms\", Lecture 3 \"Examples of Sublinear Algorithms\"), so it is marked covered under the official course."
   }
  ],
  "routes": {
@@ -194,7 +194,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Class 1–3（采样、MST 权重、性质测试与 Yao 原理）→Class 4–6（流上采样、图流、流式聚类）→Part 3（缓存/外存）→Part 4（并行与工作量/跨度），每题做完 problem set 并对照解答"
+     "read": "Class 1–3 (sampling, MST weight, property testing, and Yao's principle) → Class 4–6 (streaming sampling, graph streams, streaming clustering) → Part 3 (cache/external memory) → Part 4 (parallelism and work/span); complete every problem set and check against solutions."
     }
    ],
    "gaps": []
@@ -304,7 +304,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "并行、外存与流算法",
- "description": "工作量/跨度、通信与I/O复杂度、草图和流式摘要、性质测试。",
+ "description": "Work/span; communication & I/O complexity; sketches & streaming summaries; property testing",
  "applied_additions": [
   "review/pi-additions/F.1.5.json@ef24c2a00e",
   "review/verified-additions/F.1.5.json@70e565c9c3",

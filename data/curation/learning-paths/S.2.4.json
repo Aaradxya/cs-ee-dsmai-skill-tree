@@ -1,19 +1,19 @@
 {
  "id": "S.2.4",
  "name": "云安全与容器安全",
- "description": "多租户、身份权限、控制平面、镜像、编排、配置与云审计。",
+ "description": "Multi-tenancy; identity & permissions; control planes; container images; orchestration; configuration & cloud auditing",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Kubernetes Documentation · Security（官方文档，含多租户、RBAC/ServiceAccount、Pod Security、加固指南、审计）",
+   "title": "Kubernetes Documentation · Security (official documentation covering multi-tenancy, RBAC/ServiceAccount, Pod Security, hardening guides, auditing)",
    "url": "https://kubernetes.io/docs/concepts/security/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Cloud Native Security（4C 分层）、Multi-tenancy、Pod Security Standards/Admission、Hardening Guide（Identity and Authorization、Scheduler、Dynamic Resource Allocation）、Kubernetes API Access Control、Service Accounts、Secrets good practices、Linux kernel security constraints；另配 Auditing 任务页（audit policy/backend）与 Images 页（拉取策略、digest、私有仓库）。",
-   "access": "官方文档免费在线阅读，无需注册；带可执行的任务步骤（kubectl 示例），但不是学期课程、无评分与习题。英文。",
+   "covers": "Cloud Native Security (4C layers), Multi-tenancy, Pod Security Standards/Admission, Hardening Guide (Identity and Authorization, Scheduler, Dynamic Resource Allocation), Kubernetes API Access Control, Service Accounts, Secrets good practices, Linux kernel security constraints; paired with Auditing task page (audit policy/backend) and Images page (pull policy, digests, private registries).",
+   "access": "Official documentation free to read online, no registration required; includes executable task steps (kubectl examples), but is not a term-length course and has no grading or exercises. English.",
    "publisher": "Kubernetes SIG Security / CNCF",
    "evidence": {
     "url": "https://kubernetes.io/docs/concepts/security/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Kubernetes Documentation · Auditing（审计任务页）",
+   "title": "Kubernetes Documentation · Auditing (auditing task page)",
    "url": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Audit policy（规则、级别 None/Metadata/Request/RequestResponse）、audit backends（log/webhook）、event batching、log entry truncation；对应“配置与云审计”。",
-   "access": "官方文档免费；需要可运行的集群才能实际验证 audit policy。英文。",
+   "covers": "Audit policy (rules, levels None/Metadata/Request/RequestResponse), audit backends (log/webhook), event batching, log entry truncation; corresponds to \"configuration and cloud auditing\".",
+   "access": "Official documentation is free; requires a running cluster to actually verify audit policies. English.",
    "publisher": "Kubernetes SIG Security / CNCF",
    "evidence": {
     "url": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "与英文同源的官方中文版：云原生安全（4C）、Pod 安全性标准与准入、服务账号、Linux/Windows 节点安全性、Kubernetes API 访问控制、RBAC 良好实践、Secret 良好实践、多租户、API 服务器旁路风险、加固指南（调度器配置、身份认证机制）、安全检查清单、Pod/容器内核安全约束。",
-   "access": "官方中文文档免费在线阅读，无需注册；中文为官方本地化翻译，术语与命令保留英文；无课程评分/习题。",
+   "covers": "Official Chinese edition mirroring the English documentation: Cloud-Native Security (4Cs), Pod Security Standards and admission, service accounts, Linux/Windows node security, Kubernetes API access control, RBAC best practices, Secrets best practices, multi-tenancy, API server bypass risks, hardening guide (scheduler configuration, authentication mechanisms), security checklist, and Pod/container kernel security constraints.",
+   "access": "Official Chinese documentation free to read online, no registration required; Chinese is an official localized translation with terminology and commands kept in English; no course grading or exercises.",
    "publisher": "Kubernetes SIG Security / CNCF（中文本地化）",
    "evidence": {
     "url": "https://kubernetes.io/zh-cn/docs/concepts/security/",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "镜像名与标签、imagePullPolicy、用 digest 固定镜像、私有仓库凭据（Secret）；配合中文审计任务页（audit policy/backend）。讲拉取与完整性，不含镜像签名/漏洞扫描。",
-   "access": "官方中文文档免费；镜像扫描/签名需另配 Trivy/cosign 等工具文档。",
+   "covers": "Image names and tags, imagePullPolicy, pinning images by digest, private registry credentials (Secret); paired with the Chinese auditing task page (audit policy/backend). Covers image pulling and integrity, excluding image signing and vulnerability scanning.",
+   "access": "Official Chinese documentation is free; image scanning/signing requires separate documentation for tools like Trivy/cosign.",
    "publisher": "Kubernetes SIG Security / CNCF（中文本地化）",
    "evidence": {
     "url": "https://kubernetes.io/zh-cn/docs/concepts/containers/images/",
@@ -75,7 +75,7 @@
  ],
  "topics": [
   {
-   "topic": "多租户",
+   "topic": "Multi-tenancy",
    "stage": "core",
    "zh": [
     {
@@ -94,7 +94,7 @@
    "note": ""
   },
   {
-   "topic": "身份权限",
+   "topic": "identity & permissions",
    "stage": "core",
    "zh": [
     {
@@ -113,7 +113,7 @@
    "note": ""
   },
   {
-   "topic": "控制平面",
+   "topic": "control planes",
    "stage": "core",
    "zh": [
     {
@@ -132,7 +132,7 @@
    "note": ""
   },
   {
-   "topic": "镜像",
+   "topic": "container images",
    "stage": "core",
    "zh": [
     {
@@ -148,10 +148,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都只到“拉取与完整性（digest/凭据）”，镜像签名（cosign）与漏洞扫描不在官方文档内，需要另配工具文档；本技能按“镜像拉取与供应链基础”理解该项。"
+   "note": "Both sides stop at \"pulling and integrity (digests/credentials)\"; image signing (cosign) and vulnerability scanning are outside the official docs and require separate tool documentation. This skill interprets the item as \"image pulling and supply-chain fundamentals.\""
   },
   {
-   "topic": "编排",
+   "topic": "orchestration",
    "stage": "core",
    "zh": [
     {
@@ -170,7 +170,7 @@
    "note": ""
   },
   {
-   "topic": "配置与云审计",
+   "topic": "configuration & cloud auditing",
    "stage": "core",
    "zh": [
     {
@@ -191,7 +191,7 @@
      "extent": "covered"
     }
    ],
-   "note": "审计内容以任务页为主，属于操作文档而非课程；中文为同一页的官方翻译。"
+   "note": "Auditing content consists mainly of task pages—operational docs rather than a course—and the Chinese page is the official translation of the same page."
   }
  ],
  "routes": {
@@ -214,11 +214,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Cloud Native Security 的 4C 分层 → Multi-tenancy → RBAC/ServiceAccounts → Pod Security Standards/Admission → Hardening Guide。"
+     "read": "4C layers of Cloud Native Security → Multi-tenancy → RBAC/ServiceAccounts → Pod Security Standards/Admission → Hardening Guide."
     },
     {
      "source": "en2",
-     "read": "Auditing：从 audit policy 的级别选择开始，配 log/webhook backend，验证能回答 who/what/when/where。"
+     "read": "Auditing: start by choosing audit policy levels, configure log/webhook backends, and verify that logs answer who/what/when/where."
     }
    ],
    "gaps": []

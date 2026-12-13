@@ -2,11 +2,11 @@
  "id": "D.4.2",
  "resource": {
   "tier": "website",
-  "title": "Knowledge Graphs（Springer 2021 开放获取 HTML 全书，第 4 章 Deductive Knowledge + 第 5 章 Inductive Knowledge）",
+  "title": "Knowledge Graphs (Springer 2021 open-access HTML full book, Chapter 4 Deductive Knowledge + Chapter 5 Inductive Knowledge)",
   "url": "https://kgbook.org/",
   "lang": "en",
   "free": true,
-  "covers": "逐节核对目录：4.1 Ontologies（interpretations and models、ontology features、entailment、if-then vs if-and-only-if 语义）＝描述逻辑/本体的模型论基础；4.2.1 Rules（规则推理，含 Datalog 式规则与 OWL 的关系）、4.2.2 Description Logics（DL 语法与推理）；3.1.2 Validating schema 与 3.2.2 External identity links 对应语义约束与跨源语义互操作；第 5 章 Inductive Knowledge：5.2 Knowledge Graph Embeddings、5.3 Graph Neural Networks、5.4 Symbolic Learning（rule mining、axiom mining）正是神经符号结合；第 7–8 章的质量评估与 refinement 讲推理结果如何被校验与修复。",
+  "covers": "Section-by-section TOC verification: 4.1 Ontologies (interpretations and models, ontology features, entailment, if-then vs if-and-only-if semantics) = model-theoretic foundations of description logics/ontologies; 4.2.1 Rules (rule reasoning, including Datalog-style rules and their relation to OWL), 4.2.2 Description Logics (DL syntax and reasoning); 3.1.2 Validating schema and 3.2.2 External identity links correspond to semantic constraints and cross-source semantic interoperability; Ch. 5 Inductive Knowledge: 5.2 Knowledge Graph Embeddings, 5.3 Graph Neural Networks, 5.4 Symbolic Learning (rule mining, axiom mining) directly represent neuro-symbolic integration; Ch. 7–8 quality assessment and refinement explain how inferred results are validated and repaired.",
   "verified": true
  },
  "zh_alt": null,
@@ -57,8 +57,8 @@
      "quote": "Week 1 What is a Knowledge Graph? ／ Week 2 What are some Knowledge Graph data models? ／ Week 3 How to design the schema of a Knowledge Graph? … Week 6 What are some inference algorithms for Knowledge Graphs?"
     }
    ],
-   "reason": "Stanford CS 520 Knowledge Graphs 的官方日程：Week 1 What is a Knowledge Graph?、Week 2 What are some Knowledge Graph data models?、Week 3 How to design the schema of a Knowledge Graph?、Week 4-5 建图（从结构化/非结构化数据），Week 6 才 What are some inference algorithms for Knowledge Graphs?。数据模型与本体/schema 先讲，推理算法后讲。",
-   "limits": "openHPI 2020 版 6 周大纲是 Web of Data → 基本语义技术 → SPARQL → 本体 → 图谱应用 → 进阶应用，没有演绎/归纳推理周，不能作 same_course 依据；kgbook（Hogan et al.）第 2-3 章数据模型/本体 → 第 4 章演绎推理只是教材顺序，按规则不算。描述逻辑与规则推理以本体（TBox/ABox）为输入，入门层绕不开 D.4.1。"
+   "reason": "Stanford CS 520 Knowledge Graphs official schedule: Week 1 What is a Knowledge Graph?, Week 2 What are some Knowledge Graph data models?, Week 3 How to design the schema of a Knowledge Graph?, Weeks 4-5 graph construction (from structured/unstructured data), and Week 6 What are some inference algorithms for Knowledge Graphs?. Data models and ontologies/schemas are taught before inference algorithms.",
+   "limits": "openHPI's 2020 6-week syllabus is Web of Data → Basic Semantic Technologies → SPARQL → Ontologies → KG Applications → Advanced Applications, with no deductive/inductive reasoning week, so it cannot serve as same_course evidence; kgbook (Hogan et al.) Ch. 2–3 data models/ontologies → Ch. 4 deductive reasoning is merely textbook order and does not count under the rules. Description logics and rule-based reasoning take ontologies (TBox/ABox) as input, so D.4.1 cannot be bypassed at the introductory level."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

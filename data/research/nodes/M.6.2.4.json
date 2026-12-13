@@ -2,11 +2,11 @@
  "id": "M.6.2.4",
  "resource": {
   "tier": "website",
-  "title": "36-708 Statistical Methods for Machine Learning — Prof. Larry Wasserman, Carnegie Mellon University（公开课程主页 + 全套讲义）",
+  "title": "36-708 Statistical Methods for Machine Learning — Prof. Larry Wasserman, Carnegie Mellon University (public course homepage + full set of lecture notes)",
   "url": "https://www.stat.cmu.edu/~larry/=sml/",
   "lang": "en",
   "free": true,
-  "covers": "CMU 统计系研究生课主页，页面自述为「advanced course focusing on the intersection of Statistics and Machine Learning ... to study modern methods and the underlying theory for those methods」，讲义列表（可直接点开 PDF）：回顾、密度估计、非参数回归、线性回归、Sparsity、Nonparametric Sparsity、线性与非线性分类器、随机森林、聚类、图模型、有向图模型、因果推断、Minimax Theory、非参数贝叶斯、Conformal Prediction、差分隐私。对应节点的高维统计（稀疏性/高维估计）与统计学习理论（风险界、minimax 下界）；集中不等式散落在复习与 minimax 讲义里，不是单独一章。",
+  "covers": "CMU Statistics graduate course homepage, self-described as \"advanced course focusing on the intersection of Statistics and Machine Learning ... to study modern methods and the underlying theory for those methods\"; lecture notes list (directly clickable PDFs): Review, Density Estimation, Nonparametric Regression, Linear Regression, Sparsity, Nonparametric Sparsity, Linear & Nonlinear Classifiers, Random Forests, Clustering, Graphical Models, Directed Graphical Models, Causal Inference, Minimax Theory, Nonparametric Bayes, Conformal Prediction, Differential Privacy. Maps to the node's high-dimensional statistics (sparsity/high-dimensional estimation) and statistical learning theory (risk bounds, minimax lower bounds); concentration inequalities are scattered across the review and minimax notes rather than in a standalone chapter.",
   "verified": true
  },
  "zh_alt": null,

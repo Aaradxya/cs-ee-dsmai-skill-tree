@@ -6,7 +6,7 @@
   "url": "https://www.cs.cmu.edu/~15414/s21/",
   "lang": "en",
   "free": true,
-  "covers": "课表（已核对）含整段决策过程内容：SAT Solving、SAT Encodings、SMT Solving、SMT Theories、SMT Encodings 五讲，每讲有讲义 PDF 与录播；前置部分讲命题/一阶逻辑与证明规则，后续用 Why3 做机器可检查（machine-checked）的验证证明。对应节点的可满足性、SAT/SMT、证明搜索与可检查证明。",
+  "covers": "Schedule (verified) includes an entire block on decision procedures: five lectures covering SAT Solving, SAT Encodings, SMT Solving, SMT Theories, and SMT Encodings, each with lecture note PDFs and recordings; earlier lectures cover propositional/first-order logic and proof rules, and later parts use Why3 for machine-checked verification proofs. Matches the node's satisfiability, SAT/SMT, proof search, and checkable proofs.",
   "verified": true
  },
  "zh_alt": null,
@@ -26,7 +26,7 @@
    "school": "University of Edinburgh",
    "course": "INFR10087 Automated Reasoning (SCQF Level 10)",
    "url": "https://www.drps.ed.ac.uk/24-25/dpt/cxinfr10087.htm",
-   "prereq_text": "Entry Requirements（本校生）Pre-requisites / Co-requisites / Prohibited Combinations / Other requirements: None；Information for Visiting Students — Pre-requisites: Prior familiarity with propositional and predicate logic is recommended.",
+   "prereq_text": "Entry Requirements (home students) Pre-requisites / Co-requisites / Prohibited Combinations / Other requirements: None; Information for Visiting Students — Pre-requisites: Prior familiarity with propositional and predicate logic is recommended.",
    "prereq_kind": "recommended",
    "mapped_ids": [
     "M.5.2"
@@ -66,8 +66,8 @@
      "quote": "We will start with propositional logic and the propositional satisfiability (SAT) problem, which are a basic form of SMT. We will then move to first-order logic reasoning expressible as constraint solving in specific logical theories … Finally, we will consider the general problem of checking the satisfiability of arbitrary first-order formulas … ／ Prerequisites: CS:2210 with a minimum grade of C- and CS:2230 with a minimum grade of C-."
     }
    ],
-   "reason": "Iowa CS:4980 Introduction to Automated Reasoning 的官方 syllabus 自述教学顺序：先从命题逻辑与 SAT 开始，再进入一阶逻辑/SMT 的理论，最后是任意一阶公式的可满足性；同一页还把 CS:2210（Discrete Structures，含逻辑）与 CS:2230 写成必修先修（最低 C-）。SAT、归结、CNF 直接作用在命题/谓词逻辑公式上，属本节点入门层核心。",
-   "limits": "双证据：同课顺序 + 必修先修课。节点收录的 Edinburgh INFR10087 先修原文写的是「Prior familiarity with propositional and predicate logic is recommended」（其 prereq_kind 因此是 recommended），属推荐措辞，不单独作必须依据；也不能拿「expected background」替代这里的同课顺序证据。"
+   "reason": "The official syllabus for Iowa CS:4980 Introduction to Automated Reasoning describes its teaching sequence: starting with propositional logic and SAT, moving to first-order logic/SMT theories, and finally satisfiability of arbitrary first-order formulas; the same page lists CS:2210 (Discrete Structures, including logic) and CS:2230 as required prerequisites (minimum grade C-). SAT, resolution, and CNF operate directly on propositional/predicate logic formulas and are core at this node's introductory level.",
+   "limits": "Dual evidence: within-course ordering + mandatory prerequisite course. Edinburgh INFR10087 included at the node states \"Prior familiarity with propositional and predicate logic is recommended\" (making its prereq_kind recommended), which is advisory phrasing and cannot serve alone as required evidence; nor can \"expected background\" substitute for the within-course ordering evidence here."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

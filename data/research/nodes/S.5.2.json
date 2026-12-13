@@ -1,13 +1,13 @@
 {
  "id": "S.5.2",
  "resource": {
-  "title": "Security Engineering: A Guide to Building Dependable Distributed Systems（Ross Anderson，第 3 版；作者主页全书各章免费）",
+  "title": "Security Engineering: A Guide to Building Dependable Distributed Systems (Ross Anderson, 3rd edition; all chapters free on author's homepage)",
   "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
   "tier": "book",
   "lang": "en",
   "free": true,
-  "covers": "漏洞成因与真实系统剖析（银行与账务、核指挥控制、打印与封印、电话/移动网络等成章的攻击与失效分析）、缓解设计（Ch 27 Secure Systems Development、Ch 28 Assurance and Sustainability、Ch 21 Network Attack and Defence）、测量与监测（Ch 14 Monitoring and Metering、Ch 17 生物识别的错误率度量、Ch 19 Side Channels）、安全经济学（Ch 8）与策略边界（Ch 9–11）。它是教材不是课程：没有实验/复现流程、没有网络测量的数据与方法课，这两块见 notes 的补充。",
-  "access": "免费：作者主页按章提供 PDF（第 3 版），无需注册；另有配套 slides。"
+  "covers": "Vulnerability root causes and real-world system dissections (dedicated chapters on attacks and failures in banking/accounting, nuclear command and control, printing and seals, telephone/mobile networks, etc.), mitigation design (Ch 27 Secure Systems Development, Ch 28 Assurance and Sustainability, Ch 21 Network Attack and Defence), measurement and monitoring (Ch 14 Monitoring and Metering, Ch 17 biometric error-rate metrics, Ch 19 Side Channels), security economics (Ch 8), and policy boundaries (Ch 9–11). It is a textbook rather than a course: there are no labs/reproduction workflows and no dedicated lectures on network measurement data and methodology—both are supplemented in the notes.",
+  "access": "Free: author's homepage provides chapter-by-chapter PDFs (3rd ed.), no registration required; companion slides also available."
  },
  "zh_alt": {
   "title": "软件定义网络的测量方法研究（戴冕、程光、周余阳，《软件学报》2019, 30(6): 1853–1874）",
@@ -15,8 +15,8 @@
   "tier": "material",
   "lang": "zh",
   "free": true,
-  "access": "期刊原站公开中文全文（HTML/PDF），免费阅读；需要网络与统计基础。",
-  "covers": "中文综述，按测量架构、测量对象、流量与资源开销分析 SDN 的测量方法与评价指标，带参考文献列表；对应本技能的“网络测量”这一支。它不是系统安全教材：漏洞成因、缓解设计、可复现实验与安全经济学继续用英文主资源。"
+  "access": "Public Chinese full text (HTML/PDF) on the journal's original website, free to read; requires networking and statistics fundamentals.",
+  "covers": "Chinese survey analyzing SDN measurement methods and evaluation metrics across measurement architecture, targets, traffic, and resource overhead, with a reference list; corresponds to the 'network measurement' branch of this skill. It is not a systems security textbook: vulnerability root causes, mitigation design, reproducible experiments, and security economics continue to rely on the primary English resource."
  },
  "courses": [
   {

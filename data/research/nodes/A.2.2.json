@@ -2,11 +2,11 @@
  "id": "A.2.2",
  "resource": {
   "tier": "website",
-  "title": "Learning From Data — Caltech 公开课（Yaser Abu-Mostafa，含 18 讲视频、作业与逐主题视频索引）",
+  "title": "Learning From Data — Caltech public course (Yaser Abu-Mostafa, includes 18 lecture videos, homework, and topic-by-topic video index)",
   "url": "https://work.caltech.edu/telecourse",
   "lang": "en",
   "free": true,
-  "covers": "Caltech CS 156 的完整公开课站点（免费、可自定进度）。讲次覆盖：The Learning Problem、Is Learning Feasible?（学习可行性与 Hoeffding/概率近似论证）、Training versus Testing、Theory of Generalization（增长函数与 VC 界）、The VC Dimension、Bias-Variance Tradeoff、Validation、Regularization 与验证选择。也就是说节点里的经验风险最小化、泛化界与 VC 维、偏差-方差这几块有系统讲授；稳定性（algorithmic stability）与分布外泛化不在其范围，属该资源之外（那两块要到研究生学习理论课/专著）。",
+  "covers": "Complete open course site for Caltech CS 156 (free, self-paced). Lectures cover: The Learning Problem, Is Learning Feasible? (learnability and Hoeffding/PAC-style argument), Training versus Testing, Theory of Generalization (growth function and VC bound), The VC Dimension, Bias-Variance Tradeoff, Validation, Regularization and validation selection. That is, empirical risk minimization, generalization bounds & VC dimension, and bias-variance in the node are systematically taught; algorithmic stability and out-of-distribution generalization are outside its scope (those belong to graduate learning theory courses/monographs).",
   "verified": true
  },
  "zh_alt": null,

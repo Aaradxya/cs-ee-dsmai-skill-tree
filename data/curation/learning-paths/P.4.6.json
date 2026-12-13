@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Software Engineering at Google（免费在线版）：第 1 章 Programming over Time、第 15 章 Deprecation、第 17 章 Code Search、第 22 章 Large-Scale Changes",
+   "title": "Software Engineering at Google (free online edition): Chapter 1 Programming over Time, Chapter 15 Deprecation, Chapter 17 Code Search, Chapter 22 Large-Scale Changes",
    "url": "https://abseil.io/resources/swe-book/html/toc.html",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章讲“软件工程 = 编程随时间积分”、可持续性与长期变更成本（技术债的根源）；第 15 章 Deprecation 讲系统老化、弃用策略、兼容期与迁移；第 17 章 Code Search 讲在大代码库中定位与阅读陌生代码；第 22 章 Large-Scale Changes 讲大规模重构/迁移的流程与工具。覆盖可维护性、兼容性、迁移、代码理解与技术债；经验研究（实证方法）不在其中。",
-   "access": "免费在线 HTML（O'Reilly 授权公开版），无需注册；纸质版付费。",
+   "covers": "Ch. 1 explains 'software engineering = programming integrated over time', sustainability, and long-term cost of change (root causes of technical debt); Ch. 15 Deprecation covers system aging, deprecation strategies, compatibility windows, and migration; Ch. 17 Code Search covers locating and reading unfamiliar code in large codebases; Ch. 22 Large-Scale Changes covers workflows and tooling for large-scale refactoring/migration. Covers maintainability, compatibility, migration, code comprehension, and technical debt; empirical research (empirical methods) is not included.",
+   "access": "Free online HTML (O'Reilly authorized open edition), no registration required; print edition is paid.",
    "publisher": "Google（O'Reilly）",
    "evidence": {
     "url": "https://abseil.io/resources/swe-book/html/ch15.html",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "课程页列出的教材目录中第 10 章为“软件维护和演化”。章节标题可核，正文未打开；可维护性/兼容性/迁移/代码理解/技术债在该章内的小节覆盖未知，教材另有第 13 章群体化开发（开源协作）与第 14 章 DevOps，可在演化语境下参考。",
-   "access": "教材需购买（北京大学出版社 2024，价格未核、未购买）；章节表引自北大 MOOC 课页。",
+   "covers": "In the textbook table of contents listed on the course page, Chapter 10 is \"Software Maintenance and Evolution\". The chapter title is verifiable, while the body text has not been opened; section-level coverage of maintainability/compatibility/migration/code comprehension/technical debt within that chapter is unknown, and the textbook also has Chapter 13 Crowd-Based Development (open-source collaboration) and Chapter 14 DevOps for reference in an evolution context.",
+   "access": "Textbook requires purchase (Peking University Press, 2024; price not verified, not purchased); chapter list cited from the PKU MOOC course page.",
    "publisher": "北京大学出版社",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "完整规范正文：主版本号·次版本号·修订号的定义与递增规则（做了不兼容的 API 修改→主版本号；向下兼容的功能性新增→次版本号；向下兼容的问题修正→修订号），以及“依赖地狱”的成因与“必须定义公共 API”“发行后禁止改变该版本内容”等强制性条款；后文逐条给出 11 条规范与常见问题（如何判断一次改动是否破坏兼容）。",
-   "access": "免费阅读，无需注册；简体中文（官方译本）。",
+   "covers": "Full specification text: definitions and increment rules for MAJOR.MINOR.PATCH (incompatible API changes -> MAJOR; backward-compatible feature additions -> MINOR; backward-compatible bug fixes -> PATCH), causes of \"dependency hell\", and mandatory clauses such as \"must declare a public API\" and \"once released, contents of that version must not be modified\"; followed by 11 numbered specification rules and an FAQ (e.g., how to judge whether a change breaks compatibility).",
+   "access": "Free to read, no registration required; Simplified Chinese (official translation).",
    "publisher": "semver.org（Semantic Versioning 规范官方站，中文译本）",
    "reupload": false,
    "evidence": {
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲“增量迁移旧系统”的做法：先确定新的服务边界，再逐块把功能片段替换为新的应用与服务；用门面（代理）拦截发往旧系统的请求并在新旧之间路由；给出四个阶段的图示（门面路由→增量迁移→旧系统退役→拆除门面），并说明这种分阶段方式如何降低迁移风险、让旧系统在迁移期间继续运行。",
-   "access": "免费阅读，无需注册；简体中文（Microsoft 官方文档）。",
+   "covers": "Explains how to \"incrementally migrate a legacy system\": first identify new service boundaries, then replace functional slices piece by piece with new applications and services; use a facade (proxy) to intercept requests destined for the legacy system and route between old and new; provides a four-stage diagram (facade routing -> incremental migration -> decommissioning the legacy system -> removing the facade) and explains how this phased approach reduces migration risk while keeping the legacy system operational during migration.",
+   "access": "Free to read, no registration required; Simplified Chinese (official Microsoft documentation).",
    "publisher": "Microsoft Learn / Azure Architecture Center（官方文档）",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "按步骤讲读陌生代码：怎么挑合适的代码库（感兴趣领域、经典且被大量使用、规模合适——标准库/redis/leveldb/xv6 这类）、先看文档（Get Started/Example）、再看目录结构（base/net/demo/tests/docs 各是什么）、从示例与测试代码入手、配合视频与 PPT、用断点与打印栈跟踪调用流程、边读边加注释与画 UML/流程图、最后仿写一个简化版检验是否真懂。",
-   "access": "免费阅读，无需注册；简体中文（Thoughtworks 中国官方博客）。",
+   "covers": "Step-by-step guide to reading unfamiliar code: how to pick a suitable codebase (domain of interest, classic and widely used, manageable size—such as standard libraries, redis, leveldb, xv6), read docs first (Get Started/Example), inspect directory structure (what base/net/demo/tests/docs each contain), start from examples and test code, pair with videos and slides, use breakpoints and stack-trace printing to follow call flows, annotate and draw UML/flowcharts while reading, and finally re-implement a simplified version to verify true understanding.",
+   "access": "Free to read, no registration required; Simplified Chinese (official Thoughtworks China blog).",
    "publisher": "Thoughtworks China（公司官方洞见博客，署名作者张旭海）",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "官方目录逐节列出：15.1 软件维护（何为维护、特点与挑战、维护工程师）、15.2 软件演化（何为演化、软件演化法则）、15.3 软件逻辑老化问题（何为逻辑老化、解决逻辑老化的方法）、15.4 软件维护技术、15.5 软件维护过程、15.6 软件的可维护性、15.7 软件维护的输出。",
-   "access": "需购买，高教社玄书平台标价 79.00 元（未购买，仅核对官方目录）；简体中文。",
+   "covers": "Official table of contents listed section-by-section: 15.1 Software Maintenance (what maintenance is, characteristics and challenges, maintenance engineers), 15.2 Software Evolution (what evolution is, laws of software evolution), 15.3 Software Logic Aging (what logic aging is, methods to address logic aging), 15.4 Software Maintenance Techniques, 15.5 Software Maintenance Processes, 15.6 Software Maintainability, 15.7 Outputs of Software Maintenance.",
+   "access": "Requires purchase, Higher Education Press Xuanshu platform lists 79.00 CNY (not purchased, only verified official TOC); Simplified Chinese.",
    "publisher": "高等教育出版社（玄书为高教社官方产品信息检索系统；作者毛新军、董威，国防科技大学）",
    "reupload": false,
    "evidence": {
@@ -120,8 +120,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把 Ward Cunningham 的技术债隐喻讲透：cruft（内部质量缺陷）如何累积、为什么“多花的力气”就是利息（举了模块结构混乱导致四天变六天的例子），以及债务的分类与偿还策略。",
-   "access": "免费阅读，无需注册；英文。作者本人站点（Martin Fowler）。",
+   "covers": "Thoroughly explains Ward Cunningham's technical debt metaphor: how cruft (internal quality defects) accumulates, why \"extra effort spent\" equals interest (using the example of tangled module structure turning 4 days into 6 days), and debt categorization and repayment strategies.",
+   "access": "Free to read, no registration required; in English. Author's own site (Martin Fowler).",
    "publisher": "martinfowler.com（Martin Fowler 官方 bliki）",
    "reupload": false,
    "evidence": {
@@ -134,13 +134,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "ACM SIGSOFT Empirical Standards for Software Engineering（实证研究标准，含 19 种研究方法的清单）",
+   "title": "ACM SIGSOFT Empirical Standards for Software Engineering (empirical research standards, including checklists for 19 research methods)",
    "url": "https://www2.sigsoft.org/EmpiricalStandards/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "ACM SIGSOFT 官方的软件工程实证研究证据标准：为每种常见研究方法（如受控实验、案例研究、调查、复现研究等共 19 种）给出独立标准，每份标准区分 essential / desirable / extraordinary 属性，并配作者与审稿人用的 checklist，说明一项实证研究应当怎样设计与报告。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Official ACM SIGSOFT Empirical Standards for Software Engineering research: provides standalone standards for 19 common research methods (e.g., controlled experiments, case studies, surveys, replication studies), classifying attributes as essential / desirable / extraordinary and providing checklists for authors and reviewers on how an empirical study should be designed and reported.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "ACM SIGSOFT（Empirical Standards 项目官方站）",
    "reupload": false,
    "evidence": {
@@ -158,8 +158,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "技术债的中文系统讲解 + 一个完整的实证研究范例：① 概念与边界——技术债不该被当成缺陷/Bug，「缺陷和 Bug 是最终用户可见的不正确功能；而技术债往往源于用户不可见的设计和系统问题」，并把技术债定义细化为「与可能承载当前或预期的额外积累的软件单元相关的设计工作」；② 分类决策树——先判「与可执行文件或数据相关」（必须落在具体工件：代码、实现单元、数据模型、构建脚本、单元测试上，否则不算技术债），再把缺陷分成「不正确的功能」（不是债）与「设计问题」（若有意外副作用累积的证据或可估计会累积，则算债，例子含重复代码、非标准绑定、类型不匹配、不一致实现、未使用的类），再区分「新功能」与「设计限制」；③ 实证做法——人工检查 Chromium、CONNECT 两个开源项目与两个政府 IT 项目的四个问题跟踪系统共 1,264 个 issue，识别出 109 个技术债样本，目标是「精确识别可重复的问题分类」，并引用技术债文献（Guo 2011、Li 2014、Potdar 2014、Ernst 2015）与国际标准（ISO/IEC 25010:2011）；④ 落地建议——调查反馈显示即使 issue tracker 里写了技术债信息，开发者也可能不优先偿还或只治表面症状，需让债更可见。",
-   "access": "免费中文网页，无需注册；中文译文（译者顾宇，个人博客），原文为 CMU SEI（Software Engineering Institute）官方博客 2022 年文章，译文标注了原文链接与「3709 字/8 分钟」；属译文而非原创中文教材，未标注授权方式。",
+   "covers": "Systematic Chinese explanation of technical debt + a complete empirical study example: (1) Concept & boundaries—technical debt should not be conflated with defects/bugs (\"defects and bugs are incorrect functionality visible to end users, whereas technical debt often stems from design and system issues invisible to users\"), refining the definition of technical debt as \"design work associated with software units that may carry current or expected future extra accumulation\"; (2) Classification decision tree—first check \"related to executables or data\" (must land on concrete artifacts: code, implementation units, data models, build scripts, unit tests; otherwise not technical debt), then separate defects into \"incorrect functionality\" (not debt) vs. \"design issues\" (if there is evidence of accumulating unintended side effects or foreseeable accumulation, it counts as debt; examples include duplicated code, non-standard bindings, type mismatches, inconsistent implementations, unused classes), and distinguish \"new features\" from \"design constraints\"; (3) Empirical methodology—manually inspecting 1,264 issues across four issue trackers (two open-source projects, Chromium and CONNECT, plus two government IT projects) to identify 109 technical debt samples, aiming for \"precise identification and repeatable issue classification\", citing technical debt literature (Guo 2011, Li 2014, Potdar 2014, Ernst 2015) and international standards (ISO/IEC 25010:2011); (4) Practical takeaway—survey feedback shows that even when technical debt info is recorded in an issue tracker, developers may still deprioritize paying it down or only treat surface symptoms, so debt must be made more visible.",
+   "access": "Free Chinese webpage, no registration required; Chinese translation (by Gu Yu on a personal blog) of a 2022 official CMU SEI (Software Engineering Institute) blog post, noting the original link and \"3709 characters / 8 min\"; translation rather than an original Chinese textbook, license unspecified.",
    "publisher": "译者顾宇（guyu.me 博客）；原文 Carnegie Mellon University Software Engineering Institute（SEI Insights 博客）",
    "reupload": false,
    "evidence": {
@@ -177,8 +177,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "中文讲「经验研究」最常用的案例研究方法：定义（「案例研究是一种经验主义的探究，它研究现实生活背景中的暂时现象；在这样一种研究情境中，现象本身与其背景之间的界限不明显，研究者只能大量运用事例证据（Evidence）来展开研究」——引 Robert K. Yin, 1984）；案例研究「既不是资料收集，又不仅限于设计研究方案本身，而是一种全面的、综合的研究思路」，要综合运用历史数据、档案材料、访谈、观察等方法；讲义按「案例研究法介绍 → 案例研究的步骤 → 案例研究法的优缺点 → 案例研究的应用」组织，并给出证据来源的优缺点对照表（文件：稳定、非涉入式、确切、范围广泛／可检索性可能低、收集不完整会有偏选择、报告有偏见；档案纪录；访谈：有目标、见解深刻／问题建构不佳造成偏见、回应偏见、回忆不准确、反射现象；直接观察：真实、包含情景／消耗时间、节选、反射现象、成本高；参与观察）。",
-   "access": "免费中文 PDF（中国科协学会服务中心 lsc.org.cn 会议/培训资料），无需注册；中文；作者南开大学宫平；为讲义幻灯，非教材，无习题。",
+   "covers": "Chinese explanation of the case-study method most commonly used in empirical research: definition ('A case study is an empirical inquiry that investigates a contemporary phenomenon within its real-life context, especially when the boundaries between phenomenon and context are not clearly evident, relying on multiple sources of evidence'—citing Robert K. Yin, 1984); case studies are 'neither data collection alone nor merely research design, but a comprehensive, holistic research strategy' integrating historical data, archival records, interviews, and observation; slides are organized as 'Introduction to Case Study Method → Steps of Case Study Research → Strengths and Weaknesses → Applications', with a comparison table of evidence sources (Documentation: stable, unobtrusive, exact, broad coverage / low retrievability, biased selectivity, reporting bias; Archival records; Interviews: targeted, insightful / bias from poorly constructed questions, response bias, inaccuracies due to recall, reflexivity; Direct observation: reality, contextual / time-consuming, selectivity, reflexivity, high cost; Participant observation).",
+   "access": "Free Chinese PDF (conference/training material from CAST Center for Academic Societies, lsc.org.cn), no registration required; in Chinese; authored by Gong Ping (Nankai University); lecture slides rather than a textbook, no exercises.",
    "publisher": "南开大学 宫平（讲义，lsc.org.cn 公开 PDF）",
    "reupload": false,
    "evidence": {
@@ -196,8 +196,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "8.1 维护的必要性、8.2 对维护人员的要求；另第七章 7.1 编程语言、7.2 良好的编程习惯、7.3 实现与集成，可作为维护前的代码质量背景。",
-   "access": "中国大学MOOC 页面只有课程概述与授课大纲，本轮未确认注册入口、当前学期是否开放及免费状态，free 置 null，条件待核；大纲可用于核对讲次。",
+   "covers": "8.1 Necessity of Maintenance, 8.2 Requirements for Maintenance Personnel; also Chapter 7 (7.1 Programming Languages, 7.2 Good Programming Habits, 7.3 Implementation and Integration) as pre-maintenance code quality background.",
+   "access": "Chinese University MOOC page only shows course overview and syllabus; registration entry, current term availability, and free status were not confirmed in this round, so free is set to null with conditions pending verification; syllabus can be used to verify lecture topics.",
    "publisher": "东北大学《软件工程》课程团队（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -215,8 +215,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "ISO/IEC 25010:2023 的八个质量属性；维护性（Maintainability）定义为「软件被修改的能力」，子特性为可分析性、可修改性、可测试性、可重用性、可模块性；维护性设计建议：模块化设计、提升代码可读性、减少变更与测试成本。",
-   "access": "腾讯云开发者社区公开中文文章，无需注册；文章不是课程。",
+   "covers": "Eight quality attributes of ISO/IEC 25010:2023; Maintainability is defined as \"the capability of software to be modified\", with sub-characteristics analyzability, modifiability, testability, reusability, and modularity; design recommendations for maintainability: modular design, improving code readability, reducing change and testing costs.",
+   "access": "Public Chinese article on Tencent Cloud Developer Community, no registration required; article, not a course.",
    "publisher": "腾讯云开发者社区",
    "reupload": false,
    "evidence": {
@@ -234,8 +234,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "圈复杂度定义（McCabe 1976，按程序独立路径数量化复杂度）、控制流图与 V=E−N+2 计算、复杂度高低与可读性/可测试性/可维护性的关系、用复杂度排重构与测试优先级、管理该指标的工具。",
-   "access": "Sonar 官方中文资源库文章，公开免费，无需注册；厂商教学文章，不是课程。",
+   "covers": "Definition of cyclomatic complexity (McCabe 1976, quantifying complexity by the number of independent paths in a program), control-flow graphs and V=E−N+2 calculation, relationship between complexity and readability/testability/maintainability, using complexity to prioritize refactoring and testing, and tools for managing this metric.",
+   "access": "Official Sonar Chinese resource library article, publicly free, no registration required; vendor educational article, not a course.",
    "publisher": "Sonar（SonarSource）中文资源库",
    "reupload": false,
    "evidence": {
@@ -248,7 +248,7 @@
  ],
  "topics": [
   {
-   "topic": "可维护性",
+   "topic": "Maintainability",
    "stage": "core",
    "zh": [
     {
@@ -265,14 +265,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 1 章 Programming over Time（可持续性与长期成本）",
+     "section": "Chapter 1 Programming over Time (sustainability and long-term cost)",
      "extent": "covered"
     }
    ],
-   "note": "章节标题可核；正文小节未打开。；可维护性先用 ISO/IEC 25010 把定义与五个子特性（可分析/可修改/可测试/可重用/可模块）立起来，并给出模块化/可读性的设计抓手；再用 Sonar 圈复杂度 V=E−N+2 把「复杂度」变成可算的代码级指标。东北大学 8.1/8.2 的维护必要性与维护人员要求可作扩展，但其 free 已置 null、条件待核；免费正文由这两份公开材料承担。兼容性/迁移/代码理解/技术债仍由已有 r7-zh1（语义化版本）、r7-zh2（Strangler Fig）、r7-zh3（如何阅读代码）、closure-zh1（技术债识别）、closure-zh2（案例研究方法）补。"
+   "note": "Chapter titles are verifiable; body subsections were not opened; maintainability first establishes its definition and five subcharacteristics (analyzability/modifiability/testability/reusability/modularity) via ISO/IEC 25010 and gives design levers for modularity/readability, then uses Sonar cyclomatic complexity V=E−N+2 to turn \"complexity\" into a computable code-level metric. NEU 8.1/8.2 on maintenance necessity and maintainer requirements can serve as extensions, though free is set to null with conditions pending verification; free body text is carried by these two public materials. Compatibility/migration/code comprehension/technical debt continue to be filled by existing r7-zh1 (Semantic Versioning), r7-zh2 (Strangler Fig), r7-zh3 (How to Read Code), closure-zh1 (Technical Debt Identification), and closure-zh2 (Case Study Methodology)."
   },
   {
-   "topic": "兼容性",
+   "topic": "compatibility",
    "stage": "core",
    "zh": [
     {
@@ -289,14 +289,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 15 章 Deprecation（弃用期与兼容窗口）",
+     "section": "Chapter 15 Deprecation (deprecation period and compatibility windows)",
      "extent": "covered"
     }
    ],
-   "note": "旧记录中文只有教材第 10 章的章名。SemVer 中文规范把“什么算不兼容的改动、什么算向下兼容的新增/修正”写成了可判定的规则（并解释依赖地狱），这正是维护阶段判断兼容性的操作依据；与已有的英文第 15 章 Deprecation（弃用期与兼容窗口）互为对照。"
+   "note": "Old Chinese records only had the chapter title of textbook Ch. 10. The Chinese SemVer spec turns \"what counts as a breaking change vs. backward-compatible addition/fix\" into decidable rules (and explains dependency hell), providing the operational criterion for judging compatibility during maintenance—contrasting nicely with existing English Ch. 15 Deprecation (deprecation windows and compatibility)."
   },
   {
-   "topic": "迁移",
+   "topic": "migration",
    "stage": "core",
    "zh": [
     {
@@ -313,14 +313,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 22 章 Large-Scale Changes（大规模迁移的流程与工具）",
+     "section": "Chapter 22 Large-Scale Changes (processes and tooling for large-scale migrations)",
      "extent": "covered"
     }
    ],
-   "note": "旧记录中文只有教材第 10 章的章名，没有迁移的做法。这份微软官方中文文档讲的是“增量迁移旧系统”的标准做法：先定服务边界，再逐块替换并用门面在新旧之间路由，最后退役旧系统，正好补上“迁移”这一条。"
+   "note": "Old Chinese records only had the chapter title of textbook Ch. 10 without migration practices. This official Microsoft Chinese doc teaches the standard approach for \"incremental migration of legacy systems\": define service boundaries first, replace piece by piece while routing between old and new via a facade, and finally retire the old system—cleanly filling in \"migration\"."
   },
   {
-   "topic": "代码理解",
+   "topic": "code comprehension",
    "stage": "core",
    "zh": [
     {
@@ -332,14 +332,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 17 章 Code Search（在大代码库中定位与阅读陌生代码）",
+     "section": "Chapter 17 Code Search (locating and reading unfamiliar code in large codebases)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有代码理解/代码检索材料。；上一轮曾判定“中文没有代码理解的教学”，本轮重查后撤回：Thoughtworks 中国这篇方法文给的是可照着做的步骤，而不是泛泛而谈。配合 r7-zh4 第 15 章（维护中的代码理解与再工程语境）与已有的英文第 17 章 Code Search，中文侧补上该点。"
+   "note": "Chinese lacked code-comprehension/code-search materials; a previous round concluded \"Chinese has no instruction on code comprehension\", which is retracted after re-checking this round: Thoughtworks China's methodology article provides actionable step-by-step practices rather than vague generalities. Combined with r7-zh4 Ch. 15 (code comprehension and re-engineering context in maintenance) and existing English Ch. 17 Code Search, the Chinese side covers this point."
   },
   {
-   "topic": "技术债与经验研究",
+   "topic": "technical debt & empirical studies",
    "stage": "core",
    "zh": [
     {
@@ -366,21 +366,21 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 1 章（技术债的根源：变更成本随时间累积）；无经验研究方法章节",
+     "section": "Chapter 1 (roots of technical debt: cost of change accumulating over time); no empirical research methods chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "ACM SIGSOFT Empirical Standards：General Standard 与各研究方法（case study、experiment、survey 等）的 essential/desirable 清单",
+     "section": "ACM SIGSOFT Empirical Standards: General Standard and essential/desirable checklists for each research method (case study, experiment, survey, etc.)",
      "extent": "covered"
     },
     {
      "source": "r7-en1",
-     "section": "Technical Debt 全文（cruft、利息、偿还）",
+     "section": "Technical Debt (full text: cruft, interest, repayment)",
      "extent": "covered"
     }
    ],
-   "note": "两语言都缺“软件工程经验研究（实证方法）”：英文书是工程实践书，不讲研究方法；中文教材章节未核。；英文由两份材料组合：Fowler 的 Technical Debt 讲技术债（cruft、利息、偿还），ACM SIGSOFT 实证研究标准讲如何做和评审软件工程经验研究。原记录只把 Fowler 记为覆盖，经验研究一半没有挂来源，此处补上。；“技术债”这一半在中文里有对应教学：教材把“软件逻辑老化”单独成节讲成因与治理，可维护性单独成节；但“经验研究”（实证方法：如何设计案例研究/实验、如何评估结论）在中文侧只找到期刊综述与论文，没有教材式的方法教学，故整条只算 partial，并列入 unresolved。；技术债这一半由 Fowler 的定义与利息算例给出；经验研究这一半由 r7-en2（ACM SIGSOFT 实证研究标准，19 种方法各有标准与 checklist）给出——两者合起来覆盖整条。旧记录英文侧只有第 1 章“变更成本随时间累积”一句。；此前中文这条只靠毛新军教材 15.2–15.3（软件演化、逻辑老化）与 15.6（可维护性），有「老化」的直觉但没有「技术债」这个概念本身与判定标准。这篇译文补上了关键的两件事：一是把技术债和缺陷/Bug 划清界限，并给出可操作的四步分类决策（是否落在具体工件上→是不正确功能还是设计问题→有没有副作用累积的证据→是新功能还是设计限制），把定义收敛为「与可能承载当前或预期的额外积累的软件单元相关的设计工作」；二是用一个真实的实证研究（四个 issue tracker、1,264 个 issue、109 个样本）示范怎么把「技术债」变成可重复分类、可统计的对象。概念、判定、实证三样齐了。；补「经验研究」的方法一端：中文讲义把案例研究说清是「经验主义的探究」，指出其适用条件（现象与背景界限不明显、无法把变量抽离出来做实验），给出研究步骤与各类证据（文件/档案/访谈/观察）的优缺点——这正是评估一项软件工程实证研究（例如上面那份技术债 issue 研究）可信度时要问的问题：证据从哪来、抽样有没有偏、访谈有没有回应偏见。与 closure-zh1 的实证范例合起来，中文侧「技术债 + 经验研究」不再缺。"
+   "note": "Both languages lack \"empirical studies in software engineering (empirical methods)\": the English book is an engineering practice book that does not teach research methods, and the Chinese textbook chapters were unverified.; English combines two materials: Fowler's Technical Debt covers technical debt (cruft, interest, paying it down), and the ACM SIGSOFT Empirical Standards cover how to conduct and review empirical studies in software engineering. The original record only listed Fowler as coverage with no source attached to the empirical studies half, which is added here.; The \"technical debt\" half has corresponding instruction in Chinese: the textbook devotes a section to \"software logic aging\" covering causes and remediation, and a separate section to maintainability; however, for \"empirical studies\" (empirical methods: how to design case studies/experiments and evaluate conclusions), only journal surveys and papers were found on the Chinese side without textbook-style methodological instruction, so the whole item counts only as partial and is listed under unresolved.; The technical debt half is provided by Fowler's definition and interest calculation examples; the empirical studies half is provided by r7-en2 (ACM SIGSOFT Empirical Standards, with standards and checklists for 19 research methods)—together covering the entire item. Previously the English side only had a single sentence in Ch. 1 about \"change cost accumulating over time.\"; Previously this Chinese item relied only on Mao Xinjun's textbook 15.2–15.3 (software evolution, logic aging) and 15.6 (maintainability), giving an intuition of \"aging\" without the concept of \"technical debt\" itself or decision criteria. This translation fills in two crucial pieces: first, drawing a clear line between technical debt and defects/bugs with an actionable four-step classification decision (does it map to a concrete artifact → is it incorrect functionality or a design issue → is there evidence of accumulating side effects → is it a new feature or a design limitation), converging on the definition \"design work related to a software unit that may carry current or expected additional accumulation\"; second, using a real empirical study (4 issue trackers, 1,264 issues, 109 samples) to demonstrate how \"technical debt\" becomes an object that can be reproducibly classified and quantified. Concept, criterion, and empirical example are all in place.; Adds the methodological end of \"empirical studies\": the Chinese lecture notes clearly explain case studies as \"empirical inquiry,\" specify applicability conditions (when boundaries between phenomenon and context are unclear and variables cannot be isolated for experiments), and give research steps and pros/cons of various evidence types (documents/archives/interviews/observations)—precisely the questions to ask when evaluating the credibility of an empirical SE study (such as the technical-debt issue study above): where evidence comes from, whether sampling is biased, and whether interviews suffer from response bias. Together with closure-zh1's empirical example, the Chinese side no longer lacks \"technical debt + empirical studies.\""
   }
  ],
  "routes": {
@@ -423,15 +423,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "第 1 章 Programming over Time→第 15 章 Deprecation→第 22 章 Large-Scale Changes→第 17 章 Code Search"
+     "read": "Ch. 1 Programming over Time → Ch. 15 Deprecation → Ch. 22 Large-Scale Changes → Ch. 17 Code Search"
     },
     {
      "source": "r7-en1",
-     "read": "读 Technical Debt 全文，用“四天变六天”的算法给自己项目里两处 cruft 估一次利息（每次改动的额外工时）"
+     "read": "Read Technical Debt in full, and use the \"four days become six days\" calculation to estimate the interest (extra engineering hours per change) for two pieces of cruft in your own project."
     },
     {
      "source": "r7-en2",
-     "read": "在 19 份实证研究标准里选 case study 与 controlled experiment 两份，读 essential 属性清单，然后照它给自己的一个观察写研究设计与报告提纲"
+     "read": "Among the 19 empirical research standards, select case study and controlled experiment, read their essential attribute checklists, and then write a study design and reporting outline for one of your own observations based on them."
     }
    ],
    "gaps": []
@@ -639,7 +639,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "软件维护、演化与技术债",
- "description": "可维护性、兼容性、迁移、代码理解、技术债与经验研究。",
+ "description": "Maintainability; compatibility; migration; code comprehension; technical debt & empirical studies",
  "applied_additions": [
   "review/main-additions/P.4.6.json",
   "review/pi-additions/P.4.6.json",

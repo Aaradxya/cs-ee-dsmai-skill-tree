@@ -6,7 +6,7 @@
   "url": "https://dama.org/learning-resources/dama-data-management-body-of-knowledge-dmbok/",
   "lang": "en",
   "free": false,
-  "covers": "DAMA 官方页面自述：DMBOK 是数据管理领域『globally recognized framework』，给出建立、扩展与治理数据项目所需的 principles、practices、functions，并明确 2nd Edition『Updated content on data governance』；书把数据管理拆成一组知识领域（DAMA 与业界对该书的通行介绍是 11 个领域：数据治理、数据架构、数据建模与设计、数据存储与运维、数据安全、数据集成与互操作、文档与内容管理、参考数据与主数据、数仓与 BI、元数据、数据质量），并给出责任分工与流程，对应节点的血缘（元数据领域）、目录、模式演化、质量规则、责任（stewardship/accountability）与数据生命周期。注意：官方页面只做概述，没有公开章节目录，上述领域划分未能从官方页面逐章核实（仅作为选书理由）；该书需购买（Amazon/DAMA 书店），非免费。",
+  "covers": "DAMA official page states: DMBOK is a \"globally recognized framework\" in data management providing the principles, practices, and functions needed to establish, scale, and govern data programs, specifying 2nd Edition \"Updated content on data governance\"; the book divides data management into knowledge areas (commonly presented by DAMA and the industry as 11 areas: data governance, data architecture, data modeling & design, data storage & operations, data security, data integration & interoperability, document & content management, reference & master data, data warehousing & BI, metadata, and data quality) with role divisions and processes, mapping to the node's lineage (metadata area), catalogs, schema evolution, quality rules, stewardship/accountability, and data lifecycle. Note: the official page gives only an overview without a public chapter TOC, so the area breakdown could not be verified chapter by chapter from the official page (used only as book-selection rationale); book requires purchase (Amazon/DAMA bookstore), not free.",
   "verified": true
  },
  "zh_alt": null,

@@ -2,11 +2,11 @@
  "id": "X.3.3",
  "resource": {
   "tier": "website",
-  "title": "MIT 18.337J/6.338J Parallel Computing and Scientific Machine Learning（SciML 在线教材 + 课程主页 + 作业）",
+  "title": "MIT 18.337J/6.338J Parallel Computing and Scientific Machine Learning (SciML online textbook + course homepage + assignments)",
   "url": "https://book.sciml.ai/",
   "lang": "en",
   "free": true,
-  "covers": "整本在线教材可逐章读，配课程主页、作业与录像：序列/并行代码、动力系统与 ODE 积分器、刚性 ODE、前向与反向自动微分、伴随方法（adjoints）与 δP、反问题与可微编程、neural ODE、GPU 与 MPI、PDE 离散化、Physics-Informed Learning（PINN/神经微分方程）、概率编程与不确定性量化。对应节点里'物理约束学习、反问题、可微求解与科学验证'的主干；每讲都按'数值方法 + 性能工程 + 科学应用'三件套组织，正好是本节点要的那种交叉训练。",
+  "covers": "The entire online textbook can be read chapter by chapter, paired with the course homepage, assignments, and lecture videos: serial/parallel code, dynamical systems and ODE integrators, stiff ODEs, forward and reverse automatic differentiation, adjoint methods and δP, inverse problems and differentiable programming, neural ODEs, GPU and MPI, PDE discretization, Physics-Informed Learning (PINN / neural differential equations), and probabilistic programming and uncertainty quantification. Maps to the node's backbone of 'physics-constrained learning, inverse problems, differentiable solvers, and scientific validation'; each lecture is structured around the trio of 'numerical methods + performance engineering + scientific applications', matching the interdisciplinary training intended for this node.",
   "verified": true
  },
  "zh_alt": null,

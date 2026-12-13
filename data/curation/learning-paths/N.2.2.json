@@ -2,7 +2,7 @@
  "id": "N.2.2",
  "checkedAt": "2026-11-22",
  "name": "固体与半导体物理",
- "description": "晶体结构与倒格子、能带理论、有效质量、本征与掺杂半导体、载流子统计、漂移与扩散、产生与复合、PN结物理。",
+ "description": "Crystal structure & reciprocal lattice; energy band theory; effective mass; intrinsic & doped semiconductors; carrier statistics; drift & diffusion; generation & recombination; p-n junction physics",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程概述原文：『包括固体物理的晶体结构、晶格振动、能带论和半导体物理的平衡载流子、半导体导电性、非平衡载流子以及半导体器件物理基础』，并写明课程介绍 p-n 结等器件结构；即本技能 8 项里的晶体结构、能带、本征与掺杂半导体、载流子统计、漂移扩散、产生与复合、PN 结都在课程范围内。",
-   "access": "中国大学MOOC 免费学习（需注册登录；认证证书收费）；页面为光电信息科学与工程等专业的专业基础课，开课学校电子科技大学。静态页的“课程大纲”不渲染，逐节标题以同课录像目录（zh2）为准。",
+   "covers": "Course overview verbatim: 'includes crystal structures, lattice vibrations, and band theory from solid-state physics, equilibrium carriers, semiconductor conductivity, and non-equilibrium carriers from semiconductor physics, as well as fundamentals of semiconductor device physics', and states that the course introduces device structures such as p-n junctions; thus crystal structure, energy bands, intrinsic and doped semiconductors, carrier statistics, drift-diffusion, generation and recombination, and p-n junctions among the 8 items of this skill are all within the course scope.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate charged); listed as a core major course for Optoelectronic Information Science & Engineering and related majors, offered by UESTC. Static page does not render the \"Course Syllabus\"; section-by-section titles follow the same course's recorded playlist (zh2).",
    "publisher": "电子科技大学（中国大学MOOC/爱课程）",
    "reupload": false,
    "evidence": {
@@ -30,11 +30,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分集目录：[1.1.1] 晶体结构的基本概念、[1.1.2] 原胞与晶胞、[1.7.1] 倒格子与布里渊区、[2.1]-[2.4] 晶格振动的色散关系/声子、[3.1.1] 几种电子模型、[3.2.2] 电子的分布函数及费米能级、[3.7.1] 导体、半导体和绝缘体的能带结构、[4.2.1] 本征半导体和杂质半导体、[4.3.2]-[4.3.11] 载流子的统计分布/载流子浓度/费米能级的变化、[5.2.1] 漂移运动和迁移率、[6.1.1]-[6.1.3] 非平衡载流子的注入/寿命/准费米能级、[6.2.1]-[6.2.5] 直接复合与间接复合（含复合率与寿命）、[6.3] 非平衡载流子的扩散与漂移、[7.1] 平衡 PN 结与非平衡 PN 结的载流子分布。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者页面写明“原视频：固体与半导体物理基础_电子科技大学_中国大学MOOC（课程已关闭）”，并给出 icourse163 链接；未标注字幕。",
+   "covers": "Episode list: [1.1.1] basic concepts of crystal structure, [1.1.2] primitive cell and unit cell, [1.7.1] reciprocal lattice and Brillouin zone, [2.1]–[2.4] dispersion relations of lattice vibrations / phonons, [3.1.1] several electron models, [3.2.2] electron distribution function and Fermi level, [3.7.1] band structures of conductors, semiconductors, and insulators, [4.2.1] intrinsic and extrinsic semiconductors, [4.3.2]–[4.3.11] statistical distribution of carriers / carrier concentration / variation of Fermi level, [5.2.1] drift motion and mobility, [6.1.1]–[6.1.3] injection / lifetime / quasi-Fermi levels of non-equilibrium carriers, [6.2.1]–[6.2.5] direct and indirect recombination (including recombination rate and lifetime), [6.3] diffusion and drift of non-equilibrium carriers, [7.1] carrier distribution in equilibrium and non-equilibrium PN junctions.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader page states \"Original video: Fundamentals of Solid State and Semiconductor Physics _ UESTC _ Chinese University MOOC (course closed)\" and gives an icourse163 link; subtitles not labeled.",
    "publisher": "电子科技大学（光电信息学院）；B 站转载者（个人账号）",
    "reupload": true,
-   "official_search": "先查官方渠道：icourse163 UESTC-1466052162 课程页可打开（电子科技大学《固体与半导体物理基础》，免费需注册），但大纲不渲染；B 站转载页自述原 MOOC 学期“课程已关闭”。因此逐节标题取自本转载录像目录，官方课仍作为主资源链接。",
+   "official_search": "Official channels checked first: the icourse163 UESTC-1466052162 course page opens (UESTC Fundamentals of Solid-State and Semiconductor Physics, free with registration), but the syllabus does not render; the Bilibili re-upload page states the original MOOC term \"course has closed.\" Therefore, section-by-section titles are taken from this re-uploaded recording's directory while keeping the official course as the primary resource link.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1rsadzxEZU",
     "location": "分集目录（88 P）：[1.1.1] 晶体结构的基本概念、[1.1.2] 原胞与晶胞、[1.7.1] 倒格子与布里渊区、[3.7.1] 导体、半导体和绝缘体的能带结构、[3.7.2] 近满带和空穴、[4.2.1] 本征半导体和杂质半导体、[4.3.2] 载流子的统计分布、[4.3.3] 半导体载流子浓度、[5.2.1] 漂移运动和迁移率、[6.1.1] 非平衡载流子的注入、[6.2.1] 直接复合、[6.2.4] 间接复合—非平衡载流子的复合率",
@@ -49,11 +49,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分集目录：[2.1.1] 倒格子定义、基本性质、[2.1.4] 布里渊区、[9.1.1] 能带理论的基本近似、[9.1.2] 布洛赫定理、[11.4] 紧束缚色散关系计算与有效质量近似、[12.2] 布洛赫电子的加速度和有效质量、[13.3] 回旋共振和等能面、[16.1.1] 半导体的基本能带结构、[16.1.2] 半导体的带边有效质量与 k·p 微扰法。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者页面自述“视频转载自中国大学MOOC，防止网站崩溃备用。侵删”；未标注字幕。",
+   "covers": "Episode list: [2.1.1] definition and basic properties of the reciprocal lattice, [2.1.4] Brillouin zone, [9.1.1] basic approximations of band theory, [9.1.2] Bloch's theorem, [11.4] tight-binding dispersion calculation and effective mass approximation, [12.2] acceleration and effective mass of Bloch electrons, [13.3] cyclotron resonance and constant-energy surfaces, [16.1.1] basic band structure of semiconductors, [16.1.2] band-edge effective mass of semiconductors and k·p perturbation method.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader page states \"video re-uploaded from Chinese University MOOC as a backup in case the site crashes; delete upon infringement\"; subtitles not labeled.",
    "publisher": "北京交通大学（中国大学MOOC 课程）；B 站转载者（个人账号）",
    "reupload": true,
-   "official_search": "先查官方渠道：该课在 icourse163 上的北京交通大学《固体物理学》页面本轮未检索到（Tavily 站内检索只返回 B 站转载页），爱课程未检索；故只把这份转载录像当作有效质量一项的章节依据。",
+   "official_search": "Official channels checked first: the BJTU Solid-State Physics page on icourse163 was not found in this round (Tavily site search only returned Bilibili re-upload pages), and iCourses was not searched; therefore, this re-uploaded recording is used solely as the chapter basis for the effective mass topic.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV13V411f7FB",
     "location": "分集目录（109 P）：[2.1.1] 2.1 倒格子定义、基本性质、[2.1.3] 2.3 倒格子和正格子的关系、[2.1.4] 2.4 布里渊区、[9.1.2] 9.2 布洛赫定理、[11.1.4] 11.4 紧束缚色散关系计算 & 11.5 有效质量近似、[12.1.2] 12.2 布洛赫电子的加速度和有效质量、[16.1.2] 16.1.2 半导体的带边有效质量与 k·p 微扰法",
@@ -63,13 +63,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Principles of Semiconductor Devices（B. Van Zeghbroeck, University of Colorado Boulder，作者网页版免费教材）",
+   "title": "Principles of Semiconductor Devices (B. Van Zeghbroeck, University of Colorado Boulder, free web textbook on author's site)",
    "url": "https://truenano.com/PSD20/contents/table%20of%20contents.pdf",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "目录（本书 Table of Contents）：2.2 Crystals and crystal structures、2.3 Energy bands（2.3.1 Free electron model、2.3.2 Kronig-Penney model、2.3.3 Energy bands of semiconductors、2.3.6 The effective mass concept）、2.4 Density of states、2.5 Carrier distribution functions（2.5.1 Fermi-Dirac）、2.6 Carrier densities（2.6.3 Intrinsic semiconductors、2.6.4 Doped semiconductors）、2.7 Carrier transport（2.7.1 carrier drift、2.7.4 carrier diffusion）、2.8 Carrier recombination and generation；Preface 写明第三、四章讲金属-半导体结与 p-n 结。不含倒格子/布里渊区的系统讲述。",
-   "access": "作者（科罗拉多大学 Boulder 教授 Bart Van Zeghbroeck）个人站点 truenano.com 免费提供网页版与 PDF；本机直连该站超时（URLError 10060），正文经 Tavily extract 读取（返回 200），用户端可达性未验证。英文。",
+   "covers": "Table of Contents (of this book): 2.2 Crystals and crystal structures, 2.3 Energy bands (2.3.1 Free electron model, 2.3.2 Kronig-Penney model, 2.3.3 Energy bands of semiconductors, 2.3.6 The effective mass concept), 2.4 Density of states, 2.5 Carrier distribution functions (2.5.1 Fermi-Dirac), 2.6 Carrier densities (2.6.3 Intrinsic semiconductors, 2.6.4 Doped semiconductors), 2.7 Carrier transport (2.7.1 carrier drift, 2.7.4 carrier diffusion), 2.8 Carrier recombination and generation; the Preface specifies that Chapters 3 and 4 cover metal-semiconductor junctions and p-n junctions. Excludes systematic coverage of reciprocal lattices/Brillouin zones.",
+   "access": "Web edition and PDF freely provided on the personal site truenano.com of the author (CU Boulder Prof. Bart Van Zeghbroeck); direct connection timed out locally (URLError 10060), body text read via Tavily extract (returned 200), end-user reachability unverified. In English.",
    "publisher": "Bart Van Zeghbroeck（University of Colorado Boulder）",
    "reupload": false,
    "evidence": {
@@ -81,13 +81,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Lecture Notes for Solid State Physics（Steven H. Simon, Oxford University, 3rd Year Course 6, Hilary 2012，作者网页免费 PDF）",
+   "title": "Lecture Notes for Solid State Physics (Steven H. Simon, Oxford University, 3rd Year Course 6, Hilary 2012, free PDF on author's webpage)",
    "url": "https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2012/LectureNotes2012.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "目录：Ch.10 Tight Binding Chain（10.3 Introduction to Electrons Filling Bands）、Ch.11 Crystal Structure（11.1 Lattices and Unit Cells、11.2 Lattices in Three Dimensions）、Ch.12 Reciprocal Lattice, Brillouin Zone, Waves in Crystals（12.1 The Reciprocal Lattice in Three Dimensions、12.1.2 Reciprocal Lattice Definition、12.1.4 Reciprocal Lattice Points as Families of Lattice Planes、12.1.5 Lattice Planes and Miller Indices）、Ch.13 Wave Scattering by Crystals（13.1 Laue and Bragg Conditions）、Ch.14 Electrons in a Periodic Potential（14.1 Nearly Free Electron Model）。",
-   "access": "牛津大学物理系作者主页免费 PDF（Steven H. Simon 的讲义版，非出版社排版），无需注册；英文；后续发行的同名教材（OUP）需购买。",
+   "covers": "Table of Contents: Ch.10 Tight Binding Chain (10.3 Introduction to Electrons Filling Bands), Ch.11 Crystal Structure (11.1 Lattices and Unit Cells, 11.2 Lattices in Three Dimensions), Ch.12 Reciprocal Lattice, Brillouin Zone, Waves in Crystals (12.1 The Reciprocal Lattice in Three Dimensions, 12.1.2 Reciprocal Lattice Definition, 12.1.4 Reciprocal Lattice Points as Families of Lattice Planes, 12.1.5 Lattice Planes and Miller Indices), Ch.13 Wave Scattering by Crystals (13.1 Laue and Bragg Conditions), Ch.14 Electrons in a Periodic Potential (14.1 Nearly Free Electron Model).",
+   "access": "Free PDF on the author's homepage at Oxford Physics (Steven H. Simon's lecture-notes edition, not publisher typeset), no registration required; English; the subsequently published textbook of the same title (OUP) requires purchase.",
    "publisher": "Steven H. Simon（Oxford University, Department of Physics）",
    "reupload": false,
    "evidence": {
@@ -99,7 +99,7 @@
  ],
  "topics": [
   {
-   "topic": "晶体结构与倒格子",
+   "topic": "Crystal structure & reciprocal lattice",
    "stage": "core",
    "zh": [
     {
@@ -121,13 +121,13 @@
     },
     {
      "source": "en1",
-     "section": "2.2 Crystals and crystal structures（只讲布拉伐点阵/晶胞与常见半导体结构，无倒格子）",
+     "section": "2.2 Crystals and crystal structures (covers only Bravais lattices/unit cells and common semiconductor structures; no reciprocal lattice)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "能带理论",
+   "topic": "energy band theory",
    "stage": "core",
    "zh": [
     {
@@ -155,7 +155,7 @@
    ]
   },
   {
-   "topic": "有效质量",
+   "topic": "effective mass",
    "stage": "core",
    "zh": [
     {
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "topic": "本征与掺杂半导体",
+   "topic": "intrinsic & doped semiconductors",
    "stage": "core",
    "zh": [
     {
@@ -196,7 +196,7 @@
    ]
   },
   {
-   "topic": "载流子统计",
+   "topic": "carrier statistics",
    "stage": "core",
    "zh": [
     {
@@ -214,7 +214,7 @@
    ]
   },
   {
-   "topic": "漂移与扩散",
+   "topic": "drift & diffusion",
    "stage": "core",
    "zh": [
     {
@@ -232,7 +232,7 @@
    ]
   },
   {
-   "topic": "产生与复合",
+   "topic": "generation & recombination",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "topic": "PN结物理",
+   "topic": "p-n junction physics",
    "stage": "core",
    "zh": [
     {
@@ -262,7 +262,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 3/Chapter 4：metal-semiconductor junctions and p-n junctions（Preface 明确“Chapter three and four are dedicated to two-terminal devices”）",
+     "section": "Chapter 3/Chapter 4: metal-semiconductor junctions and p-n junctions (Preface states \"Chapter three and four are dedicated to two-terminal devices\")",
      "extent": "covered"
     }
    ]
@@ -292,11 +292,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 2.2（晶体结构）→ 2.3（能带，含 2.3.6 有效质量）→ 2.4-2.6（态密度、费米-狄拉克分布、本征/掺杂载流子浓度）→ 2.7（漂移与扩散）→ 2.8（产生与复合）→ 第 3-4 章（金属-半导体结、p-n 结）读，每节做书内例题与习题。"
+     "read": "Read in order: 2.2 (crystal structure) → 2.3 (energy bands, including 2.3.6 effective mass) → 2.4–2.6 (density of states, Fermi-Dirac distribution, intrinsic/doped carrier concentrations) → 2.7 (drift and diffusion) → 2.8 (generation and recombination) → Ch. 3–4 (metal-semiconductor junctions, p-n junctions), solving the worked examples and exercises in each section."
     },
     {
      "source": "en2",
-     "read": "先用 Ch.11（晶体结构与 Miller 指数）与 Ch.12（倒格子定义、布里渊区、倒格点对应晶面族）补 Van Zeghbroeck 缺的倒格子，再读 Ch.14 近自由电子模型把能带图与布里渊区对上。"
+     "read": "First use Ch. 11 (crystal structure and Miller indices) and Ch. 12 (reciprocal lattice definition, Brillouin zones, reciprocal lattice points corresponding to crystal plane families) to fill in the reciprocal lattice missing in Van Zeghbroeck, then read Ch. 14 nearly-free electron model to connect band diagrams with Brillouin zones."
     }
    ],
    "gaps": []

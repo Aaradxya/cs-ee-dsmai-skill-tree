@@ -2,11 +2,11 @@
  "id": "M.6.2.3",
  "resource": {
   "tier": "website",
-  "title": "Causal Inference: The Mixtape (2nd ed., retitled “The Remix”) — Scott Cunningham, Baylor University（免费在线阅读）",
+  "title": "Causal Inference: The Mixtape (2nd ed., retitled \"The Remix\") — Scott Cunningham, Baylor University (free online reading)",
   "url": "https://mixtape.scunning.com/",
   "lang": "en",
   "free": true,
-  "covers": "整本书以网页形式免费开放。站点目录：Foundational Ideas（潜在结果与随机化、该用哪种因果推断方法）；Causal Cross-Sectional Designs（DAG 与后门准则、无混杂假设下的匹配/回归/倾向得分、断点回归、工具变量）；Causal Panel Designs（面板方法、双重差分及其复杂变体）。对应节点的随机实验与潜在结果框架、混杂与因果图、识别策略与估计方法；书里大量给 Stata/R 代码示例，理论深度略浅于计量经济学教材，适合入门到中等。",
+  "covers": "The entire book is freely available online in web format. Site table of contents: Foundational Ideas (potential outcomes and randomization, choosing which causal inference method to use); Causal Cross-Sectional Designs (DAGs and the backdoor criterion, matching/regression/propensity scores under unconfoundedness, regression discontinuity, instrumental variables); Causal Panel Designs (panel methods, difference-in-differences and its complex variants). Maps to the node's randomized experiments and potential outcomes framework, confounding and causal graphs, and identification strategies and estimation methods; the book provides extensive Stata/R code examples, with slightly lighter theoretical depth than econometrics textbooks, suitable for introductory to intermediate levels.",
   "verified": true
  },
  "zh_alt": null,

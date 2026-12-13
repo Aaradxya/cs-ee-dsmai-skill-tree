@@ -6,7 +6,7 @@
   "url": "https://cs50.harvard.edu/x/",
   "lang": "en",
   "free": true,
-  "covers": "完整入门课（含视频、讲义、problem sets）：Week 0 Scratch 与计算思维；Week 1 C（变量、条件、循环、函数）；Week 2 Arrays（字符串、数组、命令行参数、退出码）；Week 3 Algorithms（线性/二分查找、排序、递归、渐近记号）；Week 4 Memory（指针、内存布局、文件 I/O）；Week 5 Data Structures（链表、哈希表、树、trie）；Week 6 Python；另配 VS Code 与命令行工具链讲解（站点导航列出 Visual Studio Code）。对应节点的变量与控制流、函数与模块化、基本数据类型、输入输出与调试。",
+  "covers": "Complete introductory course (with videos, lecture notes, problem sets): Week 0 Scratch and computational thinking; Week 1 C (variables, conditionals, loops, functions); Week 2 Arrays (strings, arrays, command-line arguments, exit codes); Week 3 Algorithms (linear/binary search, sorting, recursion, asymptotic notation); Week 4 Memory (pointers, memory layout, file I/O); Week 5 Data Structures (linked lists, hash tables, trees, tries); Week 6 Python; plus tutorials on VS Code and command-line toolchains (site nav lists Visual Studio Code). Corresponds to the node's variables & control flow, functions & modularity, primitive data types, and I/O & debugging.",
   "verified": true
  },
  "zh_alt": null,

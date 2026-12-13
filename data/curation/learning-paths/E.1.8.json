@@ -2,7 +2,7 @@
  "id": "E.1.8",
  "checkedAt": "2026-11-22",
  "name": "卫星导航与定位",
- "description": "坐标系与时间系统、卫星轨道与星历、伪距与载波相位测量、定位解算与精度因子、误差源与差分定位、接收机信号捕获与跟踪、惯性导航与组合导航。",
+ "description": "Coordinate & time systems; satellite orbits & ephemeris; pseudorange & carrier-phase measurements; positioning solutions & DOP; error sources & differential GNSS; receiver signal acquisition & tracking; inertial & integrated navigation",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐节列出（学习任务 2.1-2.46）：1.1 卫星定位技术发展、1.2 GNSS系统组成、2.1 天球坐标系与地球坐标系、2.2 GNSS坐标系统、2.3 时间系统、3.1 卫星的无摄运动、3.2 卫星的受摄运动、3.3 卫星星历、4.1 GPS卫星的导航电文、4.2 GPS卫星信号、4.3 GPS卫星位置的计算、4.4 GNSS接收机的工作原理、5.1 概述、5.2 伪距测量、5.3 载波相位测量、5.4 整周跳变的修复、5.5 GNSS绝对定位与相对定位、5.7.1-5.7.3 差分GNSS定位原理（一）（二）（三）、6.1 GNSS测量主要误差的分类、6.2.1 与信号传播有关的误差、6.2.2 对流层折射误差、6.3 与卫星有关的误差、6.4 与接收机有关的误差及其他误差、7.1 GNSS卫星导航原理、7.2 GNSS/INS组合导航、8.x 测量设计与实施、9.1 GNSS基线向量的解算、9.2 基线向量网平差、9.3 GNSS高程、10.x 应用。覆盖坐标系/时间系统、卫星轨道与星历、伪距与载波相位、绝对/相对定位与基线解算、误差分类与差分定位、组合导航（GNSS/INS）。不覆盖：精度因子（DOP）没有单列讲次，接收机只讲“4.4 GNSS接收机的工作原理”一讲、没有把信号捕获与跟踪分开讲，惯性导航本身不讲（只有组合导航一节）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学银在线，需注册登录（18 周，2025/02/17-2025/06/22 已结课，1000+ 人选课，页面标注每节“试读”）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Course syllabus listed section by section (learning tasks 2.1-2.46): 1.1 Evolution of Satellite Positioning Technology, 1.2 GNSS System Composition, 2.1 Celestial and Terrestrial Coordinate Systems, 2.2 GNSS Coordinate Systems, 2.3 Time Systems, 3.1 Unperturbed Satellite Motion, 3.2 Perturbed Satellite Motion, 3.3 Satellite Ephemerides, 4.1 GPS Navigation Message, 4.2 GPS Satellite Signals, 4.3 Calculation of GPS Satellite Positions, 4.4 Operating Principles of GNSS Receivers, 5.1 Overview, 5.2 Pseudorange Measurement, 5.3 Carrier-Phase Measurement, 5.4 Cycle-Slip Repair, 5.5 GNSS Absolute and Relative Positioning, 5.7.1-5.7.3 Differential GNSS Positioning Principles (I)(II)(III), 6.1 Classification of Main GNSS Measurement Errors, 6.2.1 Errors Related to Signal Propagation, 6.2.2 Tropospheric Refraction Errors, 6.3 Satellite-Related Errors, 6.4 Receiver-Related and Other Errors, 7.1 Principles of GNSS Satellite Navigation, 7.2 GNSS/INS Integrated Navigation, 8.x Survey Design and Execution, 9.1 GNSS Baseline Vector Solution, 9.2 Baseline Vector Network Adjustment, 9.3 GNSS Heighting, 10.x Applications. Covers coordinate/time systems, satellite orbits and ephemerides, pseudorange and carrier phase, absolute/relative positioning and baseline solution, error classification and differential positioning, and integrated navigation (GNSS/INS). Not covered: Dilution of Precision (DOP) has no standalone lecture; receivers only have one lecture \"4.4 Operating Principles of GNSS Receivers\" without separating signal acquisition and tracking; inertial navigation itself is not taught (only one section on integrated navigation).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Xueyin Online, registration and login required (18 weeks, 2025/02/17-2025/06/22, concluded, 1000+ enrolled, every section labeled \"preview\" on page). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "滁州学院（邓岳川、邓标、艾泽天、王延霞、杨灿灿、张家智）；平台：国家高等教育智慧教育平台 / 学银在线",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程大纲：第一章 概述（1.1 惯性导航基本概念、1.2 惯性导航技术发展史、1.3 惯性导航常用坐标系）；第二章 陀螺仪基本理论；第三章 惯性仪表陀螺仪（3.1 三浮、3.2 静电、3.3 动力调谐、3.4 光学、3.5 振动、3.6 原子陀螺仪）；第四章 惯性仪表加速度计；第五章 惯性仪表误差模型及标定；第六章 平台式惯导系统（6.1 陀螺稳定平台功能与组成、6.2 工作原理、6.3 性能分析、6.4 平台式惯导系统导航原理）；第七章 捷联式惯导系统（7.1 捷联式惯导系统工作原理、7.2 四元数及坐标转换、7.3 捷联式惯导系统导航参数解算）。覆盖“惯性导航”的机械编排与导航解算；不覆盖组合导航（全课没有组合导航章节，组合导航由 zh1 的 7.2 一节承担）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学堂在线。25 周（2026/07/23-2027/01/12，开课中），2 万+ 人选课，页面标注“一流课程”；课程简介写明理论授课 38 学时、教材《导弹惯性导航技术》（刘洁瑜主编，国防工业出版社 2016）。中文授课；字幕未核对。",
+   "covers": "Course syllabus: Chapter 1 Overview (1.1 Basic Concepts of Inertial Navigation, 1.2 History of Inertial Navigation Technology, 1.3 Common Coordinate Systems in Inertial Navigation); Chapter 2 Basic Theory of Gyroscopes; Chapter 3 Inertial Sensors - Gyroscopes (3.1 Floated, 3.2 Electrostatic, 3.3 Dynamically Tuned, 3.4 Optical, 3.5 Vibratory, 3.6 Atomic Gyroscopes); Chapter 4 Inertial Sensors - Accelerometers; Chapter 5 Error Models and Calibration of Inertial Sensors; Chapter 6 Gimbaled Inertial Navigation Systems (6.1 Functions and Composition of Gyro-Stabilized Platforms, 6.2 Operating Principles, 6.3 Performance Analysis, 6.4 Navigation Principles of Gimbaled INS); Chapter 7 Strapdown Inertial Navigation Systems (7.1 Operating Principles of Strapdown INS, 7.2 Quaternions and Coordinate Transformations, 7.3 Navigation Parameter Computation in Strapdown INS). Covers mechanization and navigation computation for \"inertial navigation\"; does not cover integrated navigation (the course has no chapter on integrated navigation; integrated navigation is covered by Section 7.2 of zh1).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is XuetangX. 25 weeks (2026/07/23-2027/01/12, in progress), 20k+ enrolled, page labeled \"First-Class Course\"; course description specifies 38 theory lecture hours and textbook Missile Inertial Navigation Technology (ed. Jieyu Liu, National Defense Industry Press, 2016). Taught in Chinese; subtitles not verified.",
    "publisher": "国家高等教育智慧教育平台 / 学堂在线；课程团队 刘洁瑜、徐军辉、周小刚、李新三（平台“开课高校”一栏为“-”；课程简介称原为国家级精品课程《惯性技术及制导原理》，2023 年获评军队级精品课程）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "讲义讲次表：L1 Overview of the aims of the class；L2 Coordinate and time systems；L3 Potential fields and coordinate systems；L4 Coordinate types；L5 GPS satellite orbits；L6 GPS observables（载波相位）；L7 Specifics of GPS signal；L8 Pseudorange measurements；L9 Range and phase data；L10 Estimation: introduction；L11 Statistical approach to estimation；L12 Estimation: correlations；…；L18 solid-Earth tides and loading；L19 GPS models and processing（Rank deficiencies, ambiguity resolution and differencing methods）；L20 Processing software（GAMIT/GLOBK）；L21 GPS groups/IGS；L22 Kinematic GPS；L23 Applications/high-rate GPS。覆盖坐标与时间系统、卫星轨道、观测量（伪距与载波相位）、最小二乘/统计估计与差分、数据处理与模糊度。不覆盖：精度因子 DOP 没有单列讲次、接收机捕获与跟踪没有讲义、惯性导航与组合导航不在目录里。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；23 讲讲义 PDF，配套 MATLAB/Fortran 代码与数据文件、习题与解答。英文；OCW 上没有该课的课堂录像，只有讲义。",
+   "covers": "Lecture list: L1 Overview of the aims of the class; L2 Coordinate and time systems; L3 Potential fields and coordinate systems; L4 Coordinate types; L5 GPS satellite orbits; L6 GPS observables (carrier phase); L7 Specifics of GPS signal; L8 Pseudorange measurements; L9 Range and phase data; L10 Estimation: introduction; L11 Statistical approach to estimation; L12 Estimation: correlations; ...; L18 solid-Earth tides and loading; L19 GPS models and processing (Rank deficiencies, ambiguity resolution and differencing methods); L20 Processing software (GAMIT/GLOBK); L21 GPS groups/IGS; L22 Kinematic GPS; L23 Applications/high-rate GPS. Covers coordinate and time systems, satellite orbits, observables (pseudorange and carrier phase), least squares / statistical estimation and differencing, data processing and ambiguity resolution. Does not cover: DOP (no dedicated lecture), receiver acquisition and tracking (no lecture notes), or inertial navigation and integrated navigation (not in the syllabus).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; 23 lecture note PDFs, companion MATLAB/Fortran code and data files, problem sets, and solutions. In English; OCW has no classroom recordings for this course, only lecture notes.",
    "publisher": "MIT OpenCourseWare（课程教师 Prof. Thomas Herring，MIT EAPS）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "GNSS – Global Navigation Satellite Systems: GPS, GLONASS, Galileo, and more（Hofmann-Wellenhof, Lichtenegger, Wasle, Springer 2008）— 出版社官方前置页 PDF（含完整目录）",
+   "title": "GNSS – Global Navigation Satellite Systems: GPS, GLONASS, Galileo, and more (Hofmann-Wellenhof, Lichtenegger, Wasle, Springer 2008) — publisher official front-matter PDF (with full table of contents)",
    "url": "https://link.springer.com/book/10.1007/978-3-211-73017-1",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录（逐节）：2 Reference systems（2.1 Introduction、2.2 Coordinate systems——2.2.1 Definitions、2.2.2 Transformation between celestial and terrestrial frames、2.2.3 Transformation between terrestrial frames、2.3 Time systems——2.3.1 Definitions、2.3.2 Conversions、2.3.3 Calendar）；3 Satellite orbits（3.1 Introduction、3.2 Orbit description——3.2.1 Keplerian motion、3.2.2 Perturbed motion、3.3 Orbit determination、3.4 Orbit dissemination）；4 Satellite signals（4.2 Generic signal structure、4.3 Generic signal processing——4.3.1 Receiver design、4.3.2 Radio frequency front-end、4.3.3 Digital signal processor、4.3.4 Navigation processor）；5 Observables（5.1 Data acquisition、5.2 Data combinations、5.3 Atmospheric effects、5.4 Relativistic effects、5.5 Antenna phase center、5.6 Multipath）；6 Mathematical models for positioning（6.1 Point positioning、6.2 Differential positioning、6.3 Relative positioning）；7 Data processing（7.1 Data preprocessing、7.2 Ambiguity resolution、7.3 Adjustment, filtering, and quality measures——7.3.4 Dilution of precision、7.3.5 Quality parameters、7.3.6 Accuracy measures）；8 Data transformation；12 More on GNSS（12.3 Differential systems、12.4 Augmentation systems）；13 Applications（13.3 System integration）。",
-   "access": "付费教材：Springer 只公开前置页与完整目录 PDF（免费），正文需购买或按章订阅；价格未核，正文未读。英文。",
+   "covers": "Table of Contents (by section): 2 Reference systems (2.1 Introduction, 2.2 Coordinate systems—2.2.1 Definitions, 2.2.2 Transformation between celestial and terrestrial frames, 2.2.3 Transformation between terrestrial frames, 2.3 Time systems—2.3.1 Definitions, 2.3.2 Conversions, 2.3.3 Calendar); 3 Satellite orbits (3.1 Introduction, 3.2 Orbit description—3.2.1 Keplerian motion, 3.2.2 Perturbed motion, 3.3 Orbit determination, 3.4 Orbit dissemination); 4 Satellite signals (4.2 Generic signal structure, 4.3 Generic signal processing—4.3.1 Receiver design, 4.3.2 Radio frequency front-end, 4.3.3 Digital signal processor, 4.3.4 Navigation processor); 5 Observables (5.1 Data acquisition, 5.2 Data combinations, 5.3 Atmospheric effects, 5.4 Relativistic effects, 5.5 Antenna phase center, 5.6 Multipath); 6 Mathematical models for positioning (6.1 Point positioning, 6.2 Differential positioning, 6.3 Relative positioning); 7 Data processing (7.1 Data preprocessing, 7.2 Ambiguity resolution, 7.3 Adjustment, filtering, and quality measures—7.3.4 Dilution of precision, 7.3.5 Quality parameters, 7.3.6 Accuracy measures); 8 Data transformation; 12 More on GNSS (12.3 Differential systems, 12.4 Augmentation systems); 13 Applications (13.3 System integration).",
+   "access": "Paid textbook: Springer only publicly provides front matter and full TOC PDFs (free), body text requires purchase or per-chapter subscription; price unchecked, body text unread. In English.",
    "publisher": "Bernhard Hofmann-Wellenhof, Herbert Lichtenegger, Elmar Wasle（TU Graz / TeleConsult Austria），SpringerWienNewYork 2008",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "A Software-Defined GPS and Galileo Receiver: A Single-Frequency Approach（Kai Borre, Dennis M. Akos, Nicolaj Bertelsen, Peter Rinder, Søren Holdt Jensen；Birkhäuser 2007）— 出版社官方前置页 PDF（含完整目录）",
+   "title": "A Software-Defined GPS and Galileo Receiver: A Single-Frequency Approach (Kai Borre, Dennis M. Akos, Nicolaj Bertelsen, Peter Rinder, Søren Holdt Jensen; Birkhäuser 2007) — publisher official front-matter PDF (with full table of contents)",
    "url": "https://link.springer.com/book/10.1007/978-0-8176-4540-3",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录：5.1 Receiver Channels（5.1.1 Acquisition、5.1.2 Tracking、5.1.3 Navigation Data Extraction）、5.2 Computation of Position；6 Acquisition（6.1 Motivation、6.2 Serial Search Acquisition——6.2.1 PRN Sequence Generation、6.2.2 Carrier Generation、6.2.3 Integration and Squaring …）；第 7 章为跟踪（Tracking）的专题章。覆盖“接收机信号捕获与跟踪”的算法与实现（软件接收机）。",
-   "access": "付费教材：Springer/Birkhäuser 只公开前置页与目录（免费），正文需购买；价格未核，正文未读。英文。",
+   "covers": "Table of Contents: 5.1 Receiver Channels (5.1.1 Acquisition, 5.1.2 Tracking, 5.1.3 Navigation Data Extraction), 5.2 Computation of Position; 6 Acquisition (6.1 Motivation, 6.2 Serial Search Acquisition—6.2.1 PRN Sequence Generation, 6.2.2 Carrier Generation, 6.2.3 Integration and Squaring …); Chapter 7 is a dedicated chapter on Tracking. Covers the algorithms and implementation of 'receiver signal acquisition and tracking' (software receiver).",
+   "access": "Paid textbook: Springer/Birkhäuser only publicly provides front matter and TOC (free), body text requires purchase; price unchecked, body text unread. In English.",
    "publisher": "Kai Borre, Dennis M. Akos, Nicolaj Bertelsen, Peter Rinder, Søren Holdt Jensen；Birkhäuser Boston 2007",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "en4",
    "lang": "en",
-   "title": "Fundamentals of Inertial Navigation, Satellite-based Positioning and their Integration（Aboelmagd Noureldin, Tashfeen B. Karamat, Jacques Georgy；Springer 2013）— 出版社官方前置页 PDF（含完整目录）",
+   "title": "Fundamentals of Inertial Navigation, Satellite-based Positioning and their Integration (Aboelmagd Noureldin, Tashfeen B. Karamat, Jacques Georgy; Springer 2013) — publisher official front-matter PDF (with full table of contents)",
    "url": "https://link.springer.com/book/10.1007/978-3-642-30466-8",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录：1.4 Inertial Navigation、1.5 Integrated INS/GPS Navigation、1.6 Types of INS/GPS Integration（1.6.1 Loosely Coupled、1.6.2 Tightly Coupled、1.6.3 Ultra-Tightly or Deeply Coupled）、1.7 INS/GPS Fusion Algorithm；2 Basic Navigational Mathematics, Reference Frames and the Earth's Geometry；3 Global Positioning System（3.1 GPS Observables、3.1.1 Pseudo-Ranges Measurements）；4 Inertial Navigation System（4.1 Principle of Inertial Navigation、4.2 Physical Implementation of an INS）；5 Inertial Navigation System Modeling（5.1 Dynamic Modeling、5.2 Kinematic Modeling、5.3 INS Mechanization——5.3.1 Inertial Frame、5.3.2 ECEF Frame、5.3.3 Local-Level Frame、5.4 Parameterization of the Rotation Matrix）；6 Modeling INS Errors by Linear State Equations；7 Kalman Filter（7.1 Discrete-Time KF）。",
-   "access": "付费教材：Springer 只公开前置页与目录（免费），正文需购买；价格未核，正文未读。英文。（有中译本《惯性导航、卫星定位及其组合的基本原理》，国防工业出版社 2017，国家图书馆 OPAC 有书目记录。）",
+   "covers": "Table of Contents: 1.4 Inertial Navigation, 1.5 Integrated INS/GPS Navigation, 1.6 Types of INS/GPS Integration (1.6.1 Loosely Coupled, 1.6.2 Tightly Coupled, 1.6.3 Ultra-Tightly or Deeply Coupled), 1.7 INS/GPS Fusion Algorithm; 2 Basic Navigational Mathematics, Reference Frames and the Earth's Geometry; 3 Global Positioning System (3.1 GPS Observables, 3.1.1 Pseudo-Ranges Measurements); 4 Inertial Navigation System (4.1 Principle of Inertial Navigation, 4.2 Physical Implementation of an INS); 5 Inertial Navigation System Modeling (5.1 Dynamic Modeling, 5.2 Kinematic Modeling, 5.3 INS Mechanization—5.3.1 Inertial Frame, 5.3.2 ECEF Frame, 5.3.3 Local-Level Frame, 5.4 Parameterization of the Rotation Matrix); 6 Modeling INS Errors by Linear State Equations; 7 Kalman Filter (7.1 Discrete-Time KF).",
+   "access": "Paid textbook: Springer only publicly provides front matter and TOC (free), body text requires purchase; price unchecked, body text unread. In English. (A Chinese translation exists, published by National Defense Industry Press in 2017, cataloged in the National Library of China OPAC.)",
    "publisher": "Aboelmagd Noureldin, Tashfeen B. Karamat, Jacques Georgy；Springer-Verlag Berlin Heidelberg 2013",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "坐标系与时间系统",
+   "topic": "Coordinate & time systems",
    "stage": "core",
    "zh": [
     {
@@ -143,7 +143,7 @@
    ]
   },
   {
-   "topic": "卫星轨道与星历",
+   "topic": "satellite orbits & ephemeris",
    "stage": "core",
    "zh": [
     {
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "topic": "伪距与载波相位测量",
+   "topic": "pseudorange & carrier-phase measurements",
    "stage": "core",
    "zh": [
     {
@@ -189,7 +189,7 @@
    ]
   },
   {
-   "topic": "定位解算与精度因子",
+   "topic": "positioning solutions & DOP",
    "stage": "core",
    "zh": [
     {
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "topic": "误差源与差分定位",
+   "topic": "error sources & differential GNSS",
    "stage": "core",
    "zh": [
     {
@@ -229,13 +229,13 @@
     },
     {
      "source": "en1",
-     "section": "L14 Propagation medium: propagation（GPS 授时与钟差估计）、L15 Propagation medium: neutral atmosphere（对流层延迟）、L16 Propagation: ionospheric delay（电离层延迟）、L19 GPS models and processing（差分解算）",
+     "section": "L14 Propagation medium: propagation (GPS timing and clock-bias estimation), L15 Propagation medium: neutral atmosphere (tropospheric delay), L16 Propagation: ionospheric delay, L19 GPS models and processing (differential processing)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "接收机信号捕获与跟踪",
+   "topic": "receiver signal acquisition & tracking",
    "stage": "core",
    "zh": [
     {
@@ -247,7 +247,7 @@
    "en": [
     {
      "source": "en3",
-     "section": "5.1 Receiver Channels（5.1.1 Acquisition、5.1.2 Tracking、5.1.3 Navigation Data Extraction）；6 Acquisition（6.2 Serial Search Acquisition、6.2.3 Integration and Squaring）；第 7 章 Tracking",
+     "section": "5.1 Receiver Channels (5.1.1 Acquisition, 5.1.2 Tracking, 5.1.3 Navigation Data Extraction); 6 Acquisition (6.2 Serial Search Acquisition, 6.2.3 Integration and Squaring); Ch. 7 Tracking",
      "extent": "covered"
     },
     {
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "topic": "惯性导航与组合导航",
+   "topic": "inertial & integrated navigation",
    "stage": "core",
    "zh": [
     {
@@ -300,8 +300,8 @@
     }
    ],
    "gaps": [
-    "定位解算与精度因子",
-    "接收机信号捕获与跟踪"
+    "positioning solutions & DOP",
+    "receiver signal acquisition & tracking"
    ]
   },
   "en": {
@@ -309,19 +309,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先用 MIT 12.540 讲义把 GNSS 的数学链条走通：L1 Overview → L2 Coordinate and time systems → L4 Coordinate types → L5 GPS satellite orbits → L6 GPS observables → L7 Specifics of GPS signal → L8 Pseudorange measurements → L9 Range and phase data → L10-L13 参数估计、统计估计、相关与 Kalman 滤波 → L14-L16 传播介质与对流层/电离层延迟 → L19 GPS models and processing（秩亏、模糊度、差分方法）→ L22 Kinematic GPS。讲义配 MATLAB/Fortran 代码与数据，边读边算。"
+     "read": "First use MIT 12.540 lecture notes to work through the mathematical chain of GNSS: L1 Overview → L2 Coordinate and time systems → L4 Coordinate types → L5 GPS satellite orbits → L6 GPS observables → L7 Specifics of GPS signal → L8 Pseudorange measurements → L9 Range and phase data → L10–L13 parameter estimation, statistical estimation, correlation, and Kalman filtering → L14–L16 propagation media and tropospheric/ionospheric delay → L19 GPS models and processing (rank deficiency, ambiguity, differential methods) → L22 Kinematic GPS. Notes include MATLAB/Fortran code and data; compute along while reading."
     },
     {
      "source": "en2",
-     "read": "用 Hofmann-Wellenhof 的教材补系统推导与质量指标（只核到目录，正文需购买）：2.2 坐标系统与 2.3 时间系统 → 3.2 轨道描述（Keplerian 与受摄运动）→ 4.3 通用信号处理（4.3.1 接收机设计、4.3.3 数字信号处理器、4.3.4 导航处理器）→ 5 观测量（5.1 数据采集、5.3 大气效应、5.6 多路径）→ 6 定位数学模型（6.1 单点、6.2 差分、6.3 相对）→ 7.3 平差与质量指标（7.3.4 精度因子、7.3.5 质量参数、7.3.6 精度指标）→ 12.3 差分系统与 12.4 增强系统 → 13.3 系统集成。"
+     "read": "Use Hofmann-Wellenhof's textbook to cover systematic derivations and quality metrics (only TOC verified; full text requires purchase): 2.2 coordinate systems and 2.3 time systems → 3.2 orbit description (Keplerian and perturbed motion) → 4.3 general signal processing (4.3.1 receiver design, 4.3.3 digital signal processors, 4.3.4 navigation processors) → 5 observables (5.1 data acquisition, 5.3 atmospheric effects, 5.6 multipath) → 6 mathematical models for positioning (6.1 point, 6.2 differential, 6.3 relative) → 7.3 adjustment and quality measures (7.3.4 dilution of precision, 7.3.5 quality parameters, 7.3.6 accuracy measures) → 12.3 differential systems and 12.4 augmentation systems → 13.3 system integration."
     },
     {
      "source": "en3",
-     "read": "接收机部分用 Borre 等的软件接收机教材（只核到目录，正文需购买）：5.1 Receiver Channels（5.1.1 Acquisition→5.1.2 Tracking→5.1.3 Navigation Data Extraction）→ 6 Acquisition（6.2 Serial Search Acquisition、6.2.3 Integration and Squaring）→ 第 7 章 Tracking，把捕获与跟踪的算法按采样率、相关器、环路的顺序过一遍。"
+     "read": "For the receiver part, use the software-defined receiver textbook by Borre et al. (only TOC verified; full text requires purchase): 5.1 Receiver Channels (5.1.1 Acquisition → 5.1.2 Tracking → 5.1.3 Navigation Data Extraction) → 6 Acquisition (6.2 Serial Search Acquisition, 6.2.3 Integration and Squaring) → Ch. 7 Tracking; walk through acquisition and tracking algorithms in the order of sampling rate, correlators, and loops."
     },
     {
      "source": "en4",
-     "read": "惯导与组合导航用 Noureldin 等（只核到目录，正文需购买）：4 惯导原理与实现 → 5 INS Modeling（5.3 INS Mechanization：惯性系/ECEF/当地水平系编排）→ 6 误差状态方程 → 7 Kalman 滤波 → 回到 1.5-1.7 看 INS/GPS 组合的三种耦合方式（松/紧/超紧）与融合算法。"
+     "read": "For inertial and integrated navigation, use Noureldin et al. (only TOC verified; full text requires purchase): 4 inertial navigation principles and implementation → 5 INS Modeling (5.3 INS Mechanization: inertial/ECEF/local-level frame mechanization) → 6 error state equations → 7 Kalman filtering → return to 1.5–1.7 for the three INS/GPS coupling architectures (loose/tight/ultra-tight) and fusion algorithms."
     }
    ],
    "gaps": []
@@ -388,16 +388,16 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "定位解算与精度因子",
+   "topic": "positioning solutions & DOP",
    "source": "en2",
-   "reason": "中文测绘类 GNSS 课（滁州学院、江苏海洋大学、东南大学）都把定位解算讲全（绝对/相对定位、基线解算、网平差），但没有把精度因子 DOP 列成讲次，中文站内也没有以 DOP 为条目的公开课。Hofmann-Wellenhof 第 7 章 7.3.4 Dilution of precision 与 7.3.5/7.3.6 质量参数、精度指标正好补这一块（只核到目录，正文需购买）。",
+   "reason": "Chinese surveying GNSS courses (Chuzhou University, Jiangsu Ocean University, Southeast University) all thoroughly cover positioning solutions (absolute/relative positioning, baseline processing, network adjustment), but none list Dilution of Precision (DOP) as a lecture, and no Chinese public courses with DOP as a topic entry were found on the platforms. Hofmann-Wellenhof Ch. 7, 7.3.4 Dilution of precision and 7.3.5/7.3.6 quality parameters and accuracy metrics directly fill this gap (only the table of contents was verified; full text requires purchase).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "接收机信号捕获与跟踪",
+   "topic": "receiver signal acquisition & tracking",
    "source": "en3",
-   "reason": "中文课只给“GNSS接收机的工作原理”一讲（滁州学院 4.4）或“卫星接收机原理”一个知识点（江苏海洋大学 8-1-2），没有把捕获（acquisition）与跟踪（tracking）分开讲的章节；中文站内四轮检索（含专门的“捕获/跟踪/环路/精度因子”检索）都没有命中这样的课程。Borre 等的软件接收机教材第 5.1.1/5.1.2 节与第 6 章 Acquisition 是按捕获—跟踪组织的。",
+   "reason": "Chinese courses only provide a single lecture on \"Working Principles of GNSS Receivers\" (Chuzhou University 4.4) or a single knowledge point on \"Satellite Receiver Principles\" (Jiangsu Ocean University 8-1-2), with no separate chapters for acquisition and tracking; four rounds of Chinese in-site searches (including dedicated searches for acquisition/tracking/loops/DOP) found no such course. The software receiver textbook by Borre et al., Sections 5.1.1/5.1.2 and Ch. 6 Acquisition, is organized along acquisition and tracking.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

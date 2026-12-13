@@ -6,7 +6,7 @@
   "url": "https://online.stat.psu.edu/stat415/",
   "lang": "en",
   "free": true,
-  "covers": "Penn State 统计学系做的公开课讲义网站（CC BY-NC 授权，自述为 open educational resources），目录为：0 复习 STAT 414；1 次序统计量；2–3 点估计（无偏、MSE、充分性、因子分解）；4–5 最大似然估计；6 置信区间；7–8 MLE 的渐近分布；9–10 假设检验（含 Wald 检验、p 值、功效）；11 贝叶斯方法；12 简单线性回归。对应节点的抽样分布、估计、检验、似然、置信区间与渐近理论；决策一条只到检验的势函数层面。",
+  "covers": "Open lecture-notes website built by the Penn State Department of Statistics (CC BY-NC licensed, self-described as open educational resources). Contents: 0 Review of STAT 414; 1 Order Statistics; 2–3 Point Estimation (unbiasedness, MSE, sufficiency, factorization); 4–5 Maximum Likelihood Estimation; 6 Confidence Intervals; 7–8 Asymptotic Distribution of MLE; 9–10 Hypothesis Testing (including Wald test, p-values, power); 11 Bayesian Methods; 12 Simple Linear Regression. Maps to sampling distributions, estimation, testing, likelihood, confidence intervals, and asymptotic theory; decision theory only goes as far as the power function of tests.",
   "verified": true
  },
  "zh_alt": null,

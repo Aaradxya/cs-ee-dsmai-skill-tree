@@ -2,11 +2,11 @@
  "id": "C.2.3",
  "resource": {
   "tier": "website",
-  "title": "Learning Containers From The Bottom Up（Ivan Velichko 的容器学习路径）",
+  "title": "Learning Containers From The Bottom Up (Ivan Velichko's container learning path)",
   "url": "https://iximiuz.com/en/posts/container-learning-path/",
   "lang": "en",
   "free": true,
-  "covers": "按“先底层后上层”组织的学习路线：容器即被 namespaces 隔离、被 cgroups/capabilities/seccomp 限制的进程；fork/exec 与 namespace/cgroup 配置、runc 等容器运行时与 bundle、OCI 镜像的构建与分发、containerd 等容器管理器、Kubernetes 调度单元 Pod，以及 Kata 这类用真虚拟机实现的容器，覆盖虚拟机与容器的区别、隔离与资源控制、镜像与运行时。",
+  "covers": "Learning path organized \"bottom-up\": a container is a process isolated by namespaces and constrained by cgroups/capabilities/seccomp; covers fork/exec and namespace/cgroup setup, container runtimes and bundles such as runc, building and distributing OCI images, container managers such as containerd, Kubernetes scheduling unit Pod, and VM-backed containers like Kata, covering VM vs. container differences, isolation and resource control, and images and runtimes.",
   "verified": true
  },
  "zh_alt": null,
@@ -49,8 +49,8 @@
      "quote": "LEC 1: Modularity, Abstraction, and the Impact of Systems ／ LEC 3: Virtual memory ／ LEC 4: Bounded buffers and locks ／ LEC 5: Threads ／ LEC 6: OS structure, Virtual Machines"
     }
    ],
-   "reason": "MIT 6.033（Spring 2022 官方日历）在同一门课里先讲系统抽象与 OS 机制：LEC 1 Modularity, Abstraction, and the Impact of Systems、LEC 3 Virtual memory、LEC 4 Bounded buffers and locks、LEC 5 Threads，LEC 6 才讲 OS structure, Virtual Machines。容器（namespaces/cgroups）本身就是 OS 级隔离，OS 基础属入门层必需。",
-   "limits": "6.033 的虚拟化讲次只覆盖虚拟机，不含容器运行时（namespaces/cgroups）——容器做法由 C.2.3 的资源补，所以这条边支撑的是「OS 先于虚拟化」，不是「课程教了容器」。2018 版 6.033 的 OCW 日历只按周写 Operating Systems I-IV / Networking / Distributed Systems / Security，逐讲题目只给『Lecture N Outline』链接，取不到可引用的讲题；因此用 2022 版系站（web.mit.edu/6.033/www/）的逐讲题目。原 extra_prereqs 引的正是 6.033 但没写版本与出处。"
+   "reason": "MIT 6.033 (Spring 2022 official calendar) covers system abstractions and OS mechanisms earlier in the same course: LEC 1 Modularity, Abstraction, and the Impact of Systems, LEC 3 Virtual memory, LEC 4 Bounded buffers and locks, LEC 5 Threads, before LEC 6 OS structure, Virtual Machines. Containers (namespaces/cgroups) are themselves OS-level isolation, so OS fundamentals are essential at the introductory level.",
+   "limits": "The virtualization lectures in 6.033 only cover virtual machines and do not include container runtimes (namespaces/cgroups)—container practices are supplemented by C.2.3 resources, so this edge supports \"OS before virtualization\" rather than \"the course teaches containers.\" The 2018 OCW calendar for 6.033 only lists weekly blocks (Operating Systems I-IV / Networking / Distributed Systems / Security) and links lecture titles only as \"Lecture N Outline,\" making quotable lecture topics unavailable; therefore, the lecture-by-lecture topics from the 2022 departmental site (web.mit.edu/6.033/www/) are used. The original extra_prereqs cited 6.033 without specifying the edition or source."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

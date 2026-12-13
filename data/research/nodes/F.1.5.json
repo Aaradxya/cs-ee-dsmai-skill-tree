@@ -6,7 +6,7 @@
   "url": "https://www.comp.nus.edu.sg/~gilbert/CS5234/",
   "lang": "en",
   "free": true,
-  "covers": "按周主题组织、每周有讲义 slides + 手写笔记 + 习题与解答：Part 1 次线性时间（抽样估计 MST 权重、性质测试、Yao 原理）；Part 2 草图与流（流上抽样、Flajolet-Martin 计数、Misra-Gries heavy hitters、图流算法、动态连通性草图、流式聚类）；Part 3 现代机器上的高效算法（缓存/外部存储：B 树与 buffer trees、cache-efficient 与 cache-oblivious 图算法）；Part 4 并行算法（多核并行模型、MapReduce/MPC 并行算法、并行前缀和与 fork-join 的工作量/跨度分析）。正好覆盖节点的工作量/跨度、通信与 I/O 复杂度、草图和流式摘要。",
+  "covers": "Organized by weekly topics, each with lecture slides + handwritten notes + problem sets and solutions: Part 1 Sublinear Time (sampling to estimate MST weight, property testing, Yao's principle); Part 2 Sketching and Streaming (streaming sampling, Flajolet–Martin counting, Misra–Gries heavy hitters, graph streaming algorithms, dynamic connectivity sketches, streaming clustering); Part 3 Efficient Algorithms on Modern Machines (cache/external memory: B-trees and buffer trees, cache-efficient and cache-oblivious graph algorithms); Part 4 Parallel Algorithms (multicore parallel models, MapReduce/MPC parallel algorithms, work/span analysis of parallel prefix sums and fork-join). Directly covers the node's work/span, communication and I/O complexity, and sketches & streaming summaries.",
   "verified": true
  },
  "zh_alt": null,

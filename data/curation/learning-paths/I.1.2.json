@@ -1,19 +1,19 @@
 {
  "id": "I.1.2",
  "name": "信息系统战略与管理",
- "description": "IT治理、业务对齐、投资组合、采购、服务与组织变革。",
+ "description": "IT governance; business alignment; project portfolios; procurement; IT services & organizational change",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "15.571 Generating Business Value from Information Technology（MIT OCW，Sloan，Prof. Jeanne Ross；讲义、讨论题与项目）",
+   "title": "15.571 Generating Business Value from Information Technology (MIT OCW, Sloan, Prof. Jeanne Ross; lecture notes, discussion questions, and projects)",
    "url": "https://ocw.mit.edu/courses/15-571-generating-business-value-from-information-technology-spring-2009/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "讲义依次覆盖 why study IT value、business operating model、IT governance（决策权与问责）、IT investment、project governance、business architecture and change management、enterprise architecture、managing change、IT risk management、IT outsourcing / BPO、globalization、innovation、IT savvy、agility。",
-   "access": "OCW 免费公开讲义、日历、阅读与讨论题，无需注册；英文。",
+   "covers": "Lectures sequentially cover why study IT value, business operating model, IT governance (decision rights and accountability), IT investment, project governance, business architecture and change management, enterprise architecture, managing change, IT risk management, IT outsourcing / BPO, globalization, innovation, IT savvy, and agility.",
+   "access": "Free lecture notes, calendar, readings, and discussion questions on OCW, no registration required; in English.",
    "publisher": "MIT Sloan / Prof. Jeanne Ross",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/15-571-generating-business-value-from-information-technology-spring-2009/pages/lecture-notes/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "第三部分 系统管理：系统开发管理、系统运行管理；第二部分 系统规划（含企业信息化规划思路）；第四部分 企业管理信息化。提供“建设—运行”的管理语境，但不讲 IT 治理结构、投资组合决策、外包采购与服务管理（ITIL）。",
-   "access": "中国大学MOOC 免费注册学习；认证证书付费；视频按学期开放，字幕未核对。",
+   "covers": "Part 3 System Management: system development management, system operations management; Part 2 System Planning (including enterprise informatization planning concepts); Part 4 Enterprise Management Informatization. Provides the \"build-and-operate\" management context, but does not cover IT governance structures, portfolio decision-making, outsourcing procurement, or service management (ITIL).",
+   "access": "Free to study on Chinese University MOOC upon registration; verified certificate paid; videos open by term, subtitles unchecked.",
    "publisher": "中南财经政法大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZNUEDU-1002531022",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "官方大纲 14 章：管理信息系统概述、信息系统与企业管理、信息系统与企业战略、信息系统的伦理/安全策略与法律法规、信息系统的技术基础、数据库技术、数据挖掘与大数据分析、典型的管理信息系统、电子商务与电子政务、决策支持系统与人工智能、信息系统规划、信息系统开发过程、信息系统维护与评价、信息系统驱动的商业模式创新、管理信息系统研究基础、发展趋势。其中第 3 章分 3.1 企业战略概述、3.2 信息系统在企业中的战略价值、3.3 信息系统与企业战略的匹配、3.4 信息系统对企业战略的支持（含两段学习视频与课程 PPT）；第 13 章含 13.6 学习视频2「信息系统安全管理与 IT 治理」。",
-   "access": "学银在线/智慧高教免费学习（需注册平台账号）；中文授课；视频与分讲需登录，字幕未核对。",
+   "covers": "Official 14-chapter syllabus: Overview of Management Information Systems, Information Systems and Enterprise Management, Information Systems and Enterprise Strategy, Ethics/Security Policies and Laws/Regulations of Information Systems, Technical Foundations of Information Systems, Database Technology, Data Mining and Big Data Analytics, Typical Management Information Systems, E-Commerce and E-Government, Decision Support Systems and AI, Information Systems Planning, Information Systems Development Process, Information Systems Maintenance and Evaluation, IS-Driven Business Model Innovation, Research Foundations of MIS, and Development Trends. Ch. 3 is divided into 3.1 Enterprise Strategy Overview, 3.2 Strategic Value of IS in Enterprises, 3.3 Alignment Between IS and Enterprise Strategy, 3.4 IS Support for Enterprise Strategy (with two study videos and course PPTs); Ch. 13 includes 13.6 Study Video 2 \"IS Security Management and IT Governance\".",
+   "access": "Free to study on Xueyin Online / Smart Higher Education (platform account registration required); taught in Chinese; videos and lecture list require login, subtitles not verified.",
    "publisher": "中南民族大学（张劲松等），学银在线，收录于国家高等教育智慧教育平台",
    "reupload": false,
    "official_search": "",
@@ -66,8 +66,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "选读第3章治理、第4章组织和服务、第16章采购、第20章组合管理、第22章战略与转型；配免费中文课程理解业务对齐，围绕一个组织编写治理与变革方案。",
-   "access": "出版社公开目录用于核对范围；完整中文教材需购买或通过合法馆藏借阅。本轮未购买、未读收费全文。",
+   "covers": "Selected readings: Ch. 3 Governance, Ch. 4 Organization and Services, Ch. 16 Sourcing/Procurement, Ch. 20 Portfolio Management, Ch. 22 Strategy and Transformation; paired with free Chinese courses to understand business alignment and draft a governance and transformation plan around an organization.",
+   "access": "Publisher's public table of contents is used to verify scope; the complete Chinese textbook must be purchased or borrowed through a legitimate library collection. Not purchased and paid full text not read in this round.",
    "publisher": "出版社官方页面",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/bookcatalog?id=09983002",
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "用第1–4章理解治理责任与决策机制，第6章练习把业务目标对应到IT治理与绩效指标。",
-   "access": "出版社公开目录用于核对范围；完整中文教材需购买或通过合法馆藏借阅。本轮未购买、未读收费全文。",
+   "covers": "Use Chapters 1–4 to understand governance responsibilities and decision-making mechanisms, and Chapter 6 to practice mapping business goals to IT governance and performance metrics.",
+   "access": "Publisher's public table of contents is used to verify scope; the complete Chinese textbook must be purchased or borrowed through a legitimate library collection. Not purchased and paid full text not read in this round.",
    "publisher": "出版社官方页面",
    "evidence": {
     "url": "https://www.cp.com.cn/book/7-100-04479-0_51.html",
@@ -102,8 +102,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "原理部分：信息系统与企业可持续竞争优势、与组织控制和业务流程的关系（含案例讨论）；第九章 信息系统的战略规划：信息系统生命周期、战略规划的目的和内容、规划工作的特点与方法。",
-   "access": "中国大学MOOC 官方课程，注册后学习，认证证书收费；中文授课；开课学校在抓取到的页面文字中未显示；字幕未核对。",
+   "covers": "Principles section: information systems and sustainable competitive advantage of enterprises, relationship with organizational control and business processes (with case discussions); Chapter 9 Strategic Planning of Information Systems: information system lifecycle, purpose and content of strategic planning, and characteristics and methods of planning work.",
+   "access": "Official Chinese University MOOC course, study after registration, verified certificate paid; taught in Chinese; offering institution did not appear in the scraped page text; subtitles unchecked.",
    "publisher": "中国大学MOOC（爱课程）",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "2.3.4 项目、项目集、项目组合和运营；4.2.1 IT治理概述、4.2.2 IT治理基础、4.2.5 IT治理方法和标准；4.4.1 管理方法概述、4.4.2 管理基础、4.4.3 规划和组织管理、4.4.4 设计与实施管理、4.4.5 运行与维护管理、4.4.6 优化与持续改进管理；4.3 IT审计概述/基础/风险/方法与技术/流程和内容；4.5 管理要点（数据管理、运维管理）。",
-   "access": "B 站「希赛软考」官方机构号公开 200 集合集，视频可直接播放；中文授课；页面提示字幕需登录后使用，字幕未核；课程面向软考，但按第 4 版官方教材章节讲授，不是只发考试广告。",
+   "covers": "2.3.4 Projects, Programs, Portfolios, and Operations; 4.2.1 IT Governance Overview, 4.2.2 IT Governance Foundations, 4.2.5 IT Governance Methods and Standards; 4.4.1 Management Methods Overview, 4.4.2 Management Foundations, 4.4.3 Planning and Organization Management, 4.4.4 Design and Implementation Management, 4.4.5 Operations and Maintenance Management, 4.4.6 Optimization and Continuous Improvement Management; 4.3 IT Audit Overview/Foundations/Risks/Methods & Techniques/Processes & Content; 4.5 Key Management Points (data management, O&M management).",
+   "access": "200-episode playlist published by the official \"Xisai Ruankao\" organizational account on Bilibili, directly playable; taught in Chinese; page indicates subtitles require login, subtitles unchecked; oriented toward the Ruankao exam, but taught chapter-by-chapter following the 4th edition official textbook rather than just exam ads.",
    "publisher": "希赛软考（B 站官方机构号）",
    "reupload": false,
    "evidence": {
@@ -140,8 +140,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "1.4 企业投资 IT 和信息系统的目的；10.1 IT 驱动的组织变革；10.2 IT 驱动的流程合理化；10.3 IT 驱动的业务流程再造；11.2 信息系统项目选择；11.3 信息系统外包；11.4 购买应用软件包；11.5 建立信息系统的商业价值。",
-   "access": "中国大学MOOC 页面有完整授课大纲，但本轮未确认注册入口、当前开课状态与免费旁听条件，free 置 null，条件待核；大纲可用于核对章节。",
+   "covers": "1.4 Purpose of Enterprise Investment in IT and Information Systems; 10.1 IT-Driven Organizational Change; 10.2 IT-Driven Process Rationalization; 10.3 IT-Driven Business Process Reengineering; 11.2 Information System Project Selection; 11.3 Information System Outsourcing; 11.4 Purchasing Application Software Packages; 11.5 Business Value of Building Information Systems.",
+   "access": "Chinese University MOOC page has a complete syllabus, but registration entry, current offering status, and free auditing conditions were not confirmed in this round, so free is set to null with conditions pending verification; syllabus can be used to verify chapters.",
    "publisher": "中国大学MOOC《管理信息系统》课程团队（cid=1002746022）",
    "reupload": false,
    "evidence": {
@@ -159,8 +159,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "第 11 章 IT 项目采购管理：11.1 采购计划的制定、11.2 采购计划的实施、11.3「后浪眼中的项目采购管理：采购管理与诚信」案例；另第 1–10 章覆盖项目启动、范围、时间、质量、风险、成本、人力资源、沟通等，为采购提供项目语境。",
-   "access": "中国大学MOOC 归档课程（2021/11–2022/02），页面仍有「现在去学习」入口；归档课程是否仍开放、能否免费学习本轮未确认，free 置 null，条件待核。",
+   "covers": "Ch. 11 IT Project Procurement Management: 11.1 developing the procurement plan, 11.2 executing the procurement plan, 11.3 case study 'Project Procurement Management Through the Eyes of Younger Practitioners: Procurement Management and Integrity'; additionally Chs. 1–10 cover project initiation, scope, schedule, quality, risk, cost, human resources, and communications, providing the broader project context for procurement.",
+   "access": "Archived course on Chinese University MOOC (2021/11-2022/02), page still has a \"Go to Study Now\" entry; whether the archived course remains open and free to study was not confirmed in this round, so free is set to null with conditions pending verification.",
    "publisher": "厦门大学（吴清锋、王美红、邱明、郑宇辉、曹璐）",
    "reupload": false,
    "evidence": {
@@ -178,8 +178,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "IT 投资组合管理的定义与五个组成部分（应用组合、基础设施、数字化转型、安全、创新试点）；逐步设置流程：步骤 1 盘点所有 IT 举措、步骤 2 按业务影响分类、步骤 3 应用评分模型（战略一致性/ROI/风险/交付工作量加权）、步骤 4 优先安排资金、步骤 5 监控绩效；治理、季度审查、标准化评分等最佳实践。",
-   "access": "Lark 官方博客公开全文，无需注册；中文；厂商教学指南（非课程），仅用于补组合管理的操作步骤，不作为课程来源。",
+   "covers": "Definition and five components of IT portfolio management (application portfolio, infrastructure, digital transformation, security, innovation pilots); step-by-step setup process: Step 1 inventory all IT initiatives, Step 2 categorize by business impact, Step 3 apply scoring model (weighted strategic alignment/ROI/risk/delivery effort), Step 4 prioritize funding, Step 5 monitor performance; best practices including governance, quarterly reviews, and standardized scoring.",
+   "access": "Full text publicly available on the official Lark blog, no registration required; in Chinese; vendor how-to guide (not a course), used only to supplement operational steps for portfolio management, not as a course source.",
    "publisher": "Lark（飞书）官方博客，作者 Ryan Tanner",
    "reupload": false,
    "evidence": {
@@ -197,8 +197,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "采购规划与供应商选择计划；供应商注册/资格预审/选择；招标方法与招标文件；开标、评标、澄清；授标与合同定稿；合同管理与合同行政、供应商履约评价；请购人/采购人员职责。",
-   "access": "联合国采购司官方中文 PDF，公开免费；通用采购流程手册，不是 IT 专门课程。",
+   "covers": "Procurement planning and vendor selection planning; vendor registration/prequalification/selection; solicitation methods and bidding documents; bid opening, evaluation, and clarification; contract award and finalization; contract management, contract administration, and vendor performance evaluation; responsibilities of requisitioners and procurement staff.",
+   "access": "Official Chinese PDF from the United Nations Procurement Division, publicly free; general procurement process manual, not a specialized IT course.",
    "publisher": "联合国采购司（UNPD）",
    "reupload": false,
    "evidence": {
@@ -211,7 +211,7 @@
  ],
  "topics": [
   {
-   "topic": "IT治理",
+   "topic": "IT governance",
    "stage": "core",
    "zh": [
     {
@@ -242,10 +242,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有开发/运行管理，没有 IT 治理的决策权分配与问责结构。；旧结论说中文只有开发/运行管理、没有决策权与问责结构。r7-zh1 确实有一节以“IT 治理”为题的视频，说明治理在这门中文 MIS 课里被当作独立议题；但课程大纲只到节标题，无法确认这一节是否讲决策权分配、问责与治理框架（COBIT 等），故只记 partial，并在 unresolved 里说明。；补充到同语言教学材料；按所列章节与现有主课组合学习。；这一项需要「治理对象/决策权/问责—治理方法与标准—审计—管理要点」四层。希赛第 4 版精讲把 IT 治理拆成概述、基础、方法和标准三讲，再用 IT 审计五讲说明如何检查治理，4.5 把数据管理与运维管理落到管理要点；它不是只给 COBIT 名词。已有 verified-zh1（信息系统项目管理师教程）是同一知识体系的付费教材，现在中文侧有免费视频可先把治理框架听懂，再按需查教材。"
+   "note": "Chinese only had development/operations management without IT governance decision-rights allocation and accountability structures; an earlier conclusion said Chinese only had dev/ops management without decision rights and accountability. r7-zh1 does have a video section titled \"IT Governance\", showing governance is treated as a standalone topic in this Chinese MIS course, but the syllabus only goes down to section titles so we cannot confirm whether it covers decision-rights allocation, accountability, and governance frameworks (COBIT, etc.); thus it is marked partial and noted in unresolved; supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; this item requires four layers: \"governance objects/decision rights/accountability — governance methods and standards — auditing — management essentials\". Xisai's 4th-ed. intensive lectures break IT governance into three lectures (overview, foundations, methods & standards), then use five IT audit lectures to explain how to inspect governance, and 4.5 grounds data management and O&M management in key management points—not just dropping COBIT buzzwords. Existing verified-zh1 (Information System Project Manager Tutorial) is a paid textbook in the same knowledge system; now Chinese has free videos to grasp the governance framework first and consult the textbook as needed."
   },
   {
-   "topic": "业务对齐",
+   "topic": "business alignment",
    "stage": "core",
    "zh": [
     {
@@ -276,10 +276,10 @@
      "extent": "covered"
     }
    ],
-   "note": "r7-zh1 第 3 章用三个连续小节讲“战略价值—战略匹配—战略支持”，3.3 标题就是“信息系统与企业战略的匹配”，对应业务—IT 对齐的核心问题；但只有节标题与两段学习视频的名称，没有可核的对齐框架（如 operating model、成熟度模型），因此记 partial。；补充到同语言教学材料；按所列章节与现有主课组合学习。；业务与 IT 战略的对齐由这门 MOOC 的竞争优势讨论和第九章战略规划方法讲授；IT 治理（决策权、问责结构）中文仍没有成体系的教学，保留英文补充。"
+   "note": "Chapter 3 of r7-zh1 uses three consecutive subsections to cover \"Strategic Value — Strategic Alignment — Strategic Support,\" where 3.3 is titled \"Alignment between Information Systems and Corporate Strategy,\" directly addressing the core business–IT alignment problem; however, only section titles and two video names are available without a verifiable alignment framework (such as operating model or maturity model), so it is marked partial.; Added to same-language instructional materials; study the listed chapters together with the existing main course.; Business–IT strategic alignment is taught via the competitive advantage discussion and Ch. 9 strategic planning methods in this MOOC; IT governance (decision rights, accountability structures) still lacks systematic Chinese instruction, so the English supplement is retained."
   },
   {
-   "topic": "投资组合",
+   "topic": "project portfolios",
    "stage": "core",
    "zh": [
     {
@@ -305,10 +305,10 @@
      "extent": "covered"
     }
    ],
-   "note": "补充到同语言教学材料；按所列章节与现有主课组合学习。；先看 2.3.4 分清项目/项目集/项目组合/运营，知道组合是「做正确的事」而不是「把项目做完」；再用管理信息系统 1.4 理解企业为什么投资 IT、11.2 看信息系统项目如何被选择；最后用 Lark 的五步流程（盘点—分类—评分—排序—监控）把「组合」落成可操作的清单和评分表。三者合起来覆盖组合的概念、投资目的、选择与排序；Lark 只是厂商指南，不替代课程，但足以补上操作层。"
+   "note": "Supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; first read 2.3.4 to distinguish projects / programs / portfolios / operations and understand that portfolio management is \"doing the right things\" rather than \"getting projects done\"; then use MIS 1.4 to understand why enterprises invest in IT and 11.2 to see how IS projects are selected; finally use Lark's five-step process (inventory—categorize—score—prioritize—monitor) to turn \"portfolios\" into actionable checklists and scoring tables. Together the three cover portfolio concepts, investment purpose, selection, and prioritization; Lark is only a vendor guide and does not replace a course, yet suffices for the operational layer."
   },
   {
-   "topic": "采购",
+   "topic": "procurement",
    "stage": "core",
    "zh": [
     {
@@ -330,14 +330,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "IT outsourcing（Dow Chemical 案例）、Business process outsourcing",
+     "section": "IT outsourcing (Dow Chemical case), Business process outsourcing",
      "extent": "covered"
     }
    ],
-   "note": "补充到同语言教学材料；按所列章节与现有主课组合学习。；先用联合国采购手册把通用采购流程走通：采购规划→供应商选择/资格预审→招标文件→开标→评标/澄清→授标→合同定稿→合同管理与履约评价；再用厦门大学 IT 项目管理第11章（采购计划制定/实施，free 待核）和管理信息系统 11.3/11.4（IT 外包/购买软件包，free 待核）补 IT 语境。这样「采购」不再只靠 free 值为 null 的 MOOC 记录；IT 专门部分的条件已如实标为待核。"
+   "note": "Supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; first use the UN Procurement Manual to walk through the general procurement workflow: procurement planning -> supplier selection/prequalification -> solicitation documents -> bid opening -> evaluation/clarification -> award -> contract finalization -> contract management & performance evaluation; then supplement the IT context with XMU IT Project Management Ch. 11 (procurement planning/execution, free pending verification) and MIS 11.3/11.4 (IT outsourcing / purchasing software packages, free pending verification). Thus \"procurement\" no longer relies solely on a MOOC record whose free value is null, with conditions for the IT-specific parts accurately marked pending verification."
   },
   {
-   "topic": "服务与组织变革",
+   "topic": "IT services & organizational change",
    "stage": "core",
    "zh": [
     {
@@ -363,7 +363,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文有变革管理专讲与案例；中文只在运行管理里涉及。ITIL 服务管理两边都不成体系（英文只有 agility/risk 邻近内容）。；补充到同语言教学材料；按所列章节与现有主课组合学习。；服务侧用 4.4 的六讲走完 IT 服务/管理的生命周期：规划与组织 → 设计与实施 → 运行与维护 → 优化与持续改进；组织变革侧用管理信息系统 10.1 讲 IT 如何驱动组织变革，10.2/10.3 再讲流程合理化与 BPR。两者合起来既讲「服务怎么管」，也讲「组织怎么随 IT 变」，不是只讲 ITIL 定义；已有 verified-zh1 的「组织和服务」章可作教材补充。"
+   "note": "English has a dedicated lecture and case study on change management, while Chinese only touches on it in operations management; ITIL service management is unsystematic on both sides (English only has adjacent agility/risk content); supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; on the service side, six lectures in 4.4 walk through the IT service/management lifecycle: planning & organizing -> design & implementation -> operation & maintenance -> optimization & continuous improvement; on the organizational-change side, MIS 10.1 covers how IT drives organizational change and 10.2/10.3 cover process rationalization and BPR. Together they teach both \"how services are managed\" and \"how organizations change with IT\", rather than merely defining ITIL; existing verified-zh1's \"Organizations and Services\" chapter serves as a textbook supplement."
   }
  ],
  "routes": {
@@ -418,19 +418,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Session 1–11 建立 IT 价值与 operating model，再读 IT governance 与 IT investment/project governance 两讲。"
+     "read": "Follow Sessions 1–11 to establish IT value and operating models, then read the two lectures on IT governance and IT investment/project governance."
     },
     {
      "source": "en1",
-     "read": "读 business architecture/change management、enterprise architecture、managing change 三讲并做 Aetna/Southwest 案例讨论。"
+     "read": "Read the three lectures business architecture/change management, enterprise architecture, and managing change, and work through the Aetna/Southwest case discussions."
     },
     {
      "source": "en1",
-     "read": "读 IT outsourcing/BPO 与 risk management、agility 讲次，形成“治理—投资—采购—变革”的闭环。"
+     "read": "Read the IT outsourcing/BPO, risk management, and agility lectures to form a closed loop of \"governance—investment—sourcing—change\"."
     },
     {
      "source": "en1",
-     "read": "其余四项（投资组合、采购、服务与组织变革，以及 IT 治理/业务对齐的框架部分）继续按 MIT 15.571 的 IT governance、IT investment/project governance、IT outsourcing/BPO、business architecture/change management 讲次学习。"
+     "read": "For the remaining four areas (portfolio, sourcing, service and organizational change, plus the IT governance/business alignment framework), continue following MIT 15.571 lectures on IT governance, IT investment/project governance, IT outsourcing/BPO, and business architecture/change management."
     }
    ],
    "gaps": []

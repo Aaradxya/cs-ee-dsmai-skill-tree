@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Programming Language Principles and Paradigms（University of Michigan 在线讲义，eecs390.github.io）",
+   "title": "Programming Language Principles and Paradigms (University of Michigan online lecture notes, eecs390.github.io)",
    "url": "https://eecs390.github.io/notes/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "目录逐节核对：Functional Programming（Scheme：表达式、递归、尾递归、高阶函数/函数对象、currying）、Declarative Programming / Logic Programming（Prolog：事实规则、列表、算术、Unification and Search、Search Order and Backtracking、Cut）、Theory 章 Lambda Calculus（β/α 归约与 subst 替换变换器、非终止计算、Normal-Order Evaluation、Church 数/布尔/对、递归、Equivalent Models、λ 演算的操作语义）与 Formal Type Systems。正对应函数式/逻辑式计算、替换、求值策略与计算模型。",
-   "access": "免费公开在线讲义（Sphinx 文档），无需注册；无配套视频。讲义原为 University of Michigan EECS 490 Programming Languages 编写，EECS 390 为相关课程。",
+   "covers": "Verified section by section against the TOC: Functional Programming (Scheme: expressions, recursion, tail recursion, higher-order functions/function objects, currying), Declarative Programming / Logic Programming (Prolog: facts and rules, lists, arithmetic, Unification and Search, Search Order and Backtracking, Cut), Theory chapter Lambda Calculus (β/α reduction and subst substitution transformer, non-terminating computations, Normal-Order Evaluation, Church numerals/booleans/pairs, recursion, Equivalent Models, operational semantics of λ-calculus), and Formal Type Systems. Directly maps to functional/logic computation, substitution, evaluation strategies, and models of computation.",
+   "access": "Free public online lecture notes (Sphinx docs), no registration required; no companion videos. Notes were originally written for University of Michigan EECS 490 Programming Languages, with EECS 390 as a related course.",
    "publisher": "University of Michigan（EECS 390/490 教学团队）",
    "evidence": {
     "url": "https://eecs390.github.io/notes/theory.html",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "Composing Programs 中译：1.6 高阶函数、3.2 函数式编程、4.3 声明式编程；第 3 章解释器以环境模型实现参数绑定与求值过程。全书的“替换”只到用环境模型解释参数绑定，没有形式化代换定义与 λ-演算归约策略。",
-   "access": "免费中文译文（网页版），部分代码与术语保留英文；无视频。",
+   "covers": "Composing Programs Chinese translation: 1.6 Higher-Order Functions, 3.2 Functional Programming, 4.3 Declarative Programming; Chapter 3's interpreter implements parameter binding and evaluation via an environment model. \"Substitution\" in the book stops at explaining parameter binding with the environment model, without formal substitution definitions or λ-calculus reduction strategies.",
+   "access": "Free Chinese translation (web edition), with some code and terms kept in English; no videos.",
    "publisher": "John DeNero 等（UC Berkeley CS 61A 教材），中文译者为 CS Five 项目",
    "evidence": {
     "url": "https://composingprograms.netlify.app/",
@@ -47,8 +47,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "λ-演算的三类构造（变量、抽象、应用）与简单类型 λ-演算/PCF 的语法（BNF）；约束变量与自由变量、闭项与开项、α-重命名；代换（项中代入项）与 β-归约；归约规则的设计“使得一个项的子项在整项被归约之前先被归约。这被称为传值（Call-by-value）归约”，从左向右的确定性归约，小步操作语义与弱头范式（WHNF）；用 Church 表示法编码自然数并验证 plusᶜ · twoᶜ · twoᶜ 归约到四。",
-   "access": "免费在线全书，CC BY 4.0（中文译本由社区维护），无需注册；简体中文；含 Agda 代码与练习。",
+   "covers": "Three constructs of the λ-calculus (variables, abstraction, application) and syntax (BNF) of simply typed λ-calculus/PCF; bound vs. free variables, closed vs. open terms, α-renaming; substitution (substituting a term into a term) and β-reduction; design of reduction rules so that subterms of a term are reduced before the whole term ('Call-by-value reduction'), deterministic left-to-right reduction, small-step operational semantics and weak head normal form (WHNF); encoding natural numbers with Church numerals and verifying that plusᶜ · twoᶜ · twoᶜ reduces to four.",
+   "access": "Free online full book, CC BY 4.0 (Chinese translation maintained by the community), no registration required; Simplified Chinese; includes Agda code and exercises.",
    "publisher": "Wadler & Kokke 原着，PLFA 中文翻译项目（agda-zh.github.io）",
    "reupload": false,
    "official_search": "",
@@ -67,8 +67,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "代换（substitution）的形式定义与代换引理：M[x:=N][y:=L] = M[y:=L][x:=N[y:=L]]（Barendregt 1984 称代换引理），de Bruijn 索引下的平行代换形式 subst σ (M [ N ]) ≡ (subst (exts σ) M) [ subst σ N ]；重命名 rename 与代换的交换律；Abadi–Cardelli–Curien–Levy 的平行代换 σ-代数方程。",
-   "access": "免费在线全书，CC BY 4.0；简体中文；含 Agda 形式化。",
+   "covers": "Formal definition of substitution and the substitution lemma: M[x:=N][y:=L] = M[y:=L][x:=N[y:=L]] (called the substitution lemma in Barendregt 1984), parallel substitution under de Bruijn indices subst σ (M [ N ]) ≡ (subst (exts σ) M) [ subst σ N ]; commutation of rename and substitution; and the σ-algebra equations for parallel substitution of Abadi–Cardelli–Curien–Levy.",
+   "access": "Free online full book, CC BY 4.0; Simplified Chinese; includes Agda formalizations.",
    "publisher": "Wadler & Kokke 原着，PLFA 中文翻译项目",
    "reupload": false,
    "official_search": "",
@@ -87,8 +87,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把上一章“传值调用＋弱头范式＋确定性归约”换成“传名调用（Call-by-name）＋完全正规化＋非确定性归约＋开放项”的对照；只用变量/抽象/应用三种构造把自然数与不动点编码进去，并给出求值器。",
-   "access": "免费在线全书，CC BY 4.0；简体中文。",
+   "covers": "Replaces the previous chapter's \"call-by-value + weak head normal form + deterministic reduction\" with a contrast of \"call-by-name + full normalization + non-deterministic reduction + open terms\"; encodes natural numbers and fixed points using only the three constructs of variables, abstraction, and application, and provides an evaluator.",
+   "access": "Free online full book, CC BY 4.0; Simplified Chinese.",
    "publisher": "Wadler & Kokke 原着，PLFA 中文翻译项目",
    "reupload": false,
    "official_search": "",
@@ -102,7 +102,7 @@
  ],
  "topics": [
   {
-   "topic": "函数式/逻辑式计算",
+   "topic": "Functional/logic computation",
    "stage": "core",
    "zh": [
     {
@@ -114,14 +114,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Functional Programming（Scheme）与 Logic Programming（Prolog：Unification and Search、Backtracking）",
+     "section": "Functional Programming (Scheme) and Logic Programming (Prolog: Unification and Search, Backtracking)",
      "extent": "covered"
     }
    ],
-   "note": "英文侧 Prolog 讲得更系统（合一、搜索顺序、cut）；中文侧 4.3 是声明式编程入门。"
+   "note": "English covers Prolog more systematically (unification, search order, cut); Chinese 4.3 is an introduction to declarative programming."
   },
   {
-   "topic": "替换",
+   "topic": "substitution",
    "stage": "core",
    "zh": [
     {
@@ -138,14 +138,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "theory.html：subst(body, var, arg) 变换器定义、α 改名与 β-reduction",
+     "section": "theory.html: subst(body, var, arg) transformer definition, α-renaming, and β-reduction",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有解释器实现层面的“把实参代进形参”，缺形式化替换与变量捕获讨论。；旧中文材料（Composing Programs 中译）只有环境模型，没有形式化替换。r7-zh2 正是代换一章：给出 M[x:=N] 的代换定义、代换引理（连续两次代换可交换的等式）、de Bruijn 索引下的平行代换 subst σ 及其与重命名的交换律，并用 Agda 形式化。r7-zh1 的 Lambda 章则给出“约束/自由变量、α-重命名、避免变量捕获”的前置概念。两者合起来覆盖“替换”。"
+   "note": "Chinese only had interpreter-implementation-level \"substituting arguments for formal parameters\", lacking formal substitution and variable-capture discussion; old Chinese material (Chinese translation of Composing Programs) only covered the environment model without formal substitution. r7-zh2 is specifically a chapter on substitution: defining M[x:=N], proving the substitution lemma (commutation identity for consecutive substitutions), defining parallel substitution subst σ under de Bruijn indices and its commutation with renaming, formalized in Agda. r7-zh1's Lambda chapter provides the prerequisite concepts of \"bound/free variables, α-renaming, and capture avoidance\". Together they cover \"substitution\"."
   },
   {
-   "topic": "求值策略与计算模型",
+   "topic": "evaluation strategies & models of computation",
    "stage": "core",
    "zh": [
     {
@@ -162,11 +162,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "theory.html：Normal-Order Evaluation、非终止计算、Church 数、Equivalent Models（与图灵机等模型等价）、λ 演算操作语义",
+     "section": "theory.html: Normal-Order Evaluation, non-terminating computation, Church numerals, Equivalent Models (equivalence to Turing machines, etc.), λ-calculus operational semantics",
      "extent": "covered"
     }
    ],
-   "note": "计算模型（λ 演算与图灵机等价）中文侧完全没有。；求值策略一半：r7-zh1 明确写出“子项先归约＝传值调用”“从左向右的归约是确定的（每项至多一个可归约项）”“小步操作语义与弱头范式”，r7-zh3 又把同一演算改成“传名调用＋完全正规化＋非确定性归约＋开放项”，两者正好构成“按值 vs 按名、弱头范式 vs 完全正规化、确定 vs 非确定”的策略对照。计算模型一半：r7-zh1 从 Church 1932 的三种构造讲起，用 Church 表示法编码自然数并验证算术归约，说明 λ-演算本身就是一个可计算性模型（配 zh1 的函数式/声明式计算与解释器）。"
+   "note": "Chinese completely lacked computation models (λ-calculus and Turing-machine equivalence); evaluation-strategy half: r7-zh1 explicitly states \"subterms reduce first = call-by-value\", \"left-to-right reduction is deterministic (at most one redex per term)\", and \"small-step operational semantics and weak head normal form\", while r7-zh3 changes the same calculus to \"call-by-name + full normalization + non-deterministic reduction + open terms\"—forming a direct contrast of \"call-by-value vs. call-by-name, WHNF vs. full normalization, deterministic vs. non-deterministic\". Computation-model half: r7-zh1 starts from Church 1932's three constructors, encodes natural numbers via Church numerals, and verifies arithmetic reductions, demonstrating that λ-calculus itself is a computability model (paired with zh1's functional/declarative computing and interpreters)."
   }
  ],
  "routes": {
@@ -197,7 +197,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Functional Programming（Scheme）→Lambda Calculus 全节（替换与归约、正规序、Church 数、Equivalent Models）→Logic Programming（Prolog 与合一/回溯），最后读 Formal Type Systems 作衔接"
+     "read": "Functional Programming (Scheme) → full Lambda Calculus section (substitution and reduction, normal order, Church numerals, Equivalent Models) → Logic Programming (Prolog with unification/backtracking), then read Formal Type Systems as a bridge."
     }
    ],
    "gaps": []
@@ -254,7 +254,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算范式与λ演算",
- "description": "函数式/逻辑式计算、替换、求值策略与计算模型。",
+ "description": "Functional/logic computation; substitution; evaluation strategies & models of computation",
  "applied_additions": [
   "review/pi-additions/F.3.1.json@bc31632f77"
  ]

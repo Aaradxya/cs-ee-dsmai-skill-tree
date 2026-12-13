@@ -1,19 +1,19 @@
 {
  "id": "V.1.1",
  "name": "计算机图形学",
- "description": "几何表示、变换、光栅化、光照、渲染、动画与物理仿真。",
+ "description": "Geometric representations; transformations; rasterization; lighting; rendering; animation & physics simulation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "UC Berkeley CS184/284A Computer Graphics and Imaging（课程主页，含讲义、录像、作业与项目）",
+   "title": "UC Berkeley CS184/284A Computer Graphics and Imaging (course homepage, with lecture notes, recordings, assignments, and projects)",
    "url": "https://cs184.eecs.berkeley.edu/sp24",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "L1 Introduction、L2 Drawing Triangles、L3 Sampling & Aliasing、L4 Transforms、L5 Texture Mapping、L6 Rasterization Pipeline、L7 Bezier Curves & Surfaces、L8 Geometry Processing、L9–L10 Ray Tracing、L11 Radiometry、L12 Monte Carlo Integration、L13 Global Illumination & Path Tracing、L14 Material Modeling、L15–L16 Camera & Lenses、L17 Introduction to Physical Simulation、L18 Intro to Animation、L19–L22 Color/Image、L23–L24 VR；配 HW0–HW4 与最终项目（栅格器/路径追踪器）。",
-   "access": "课程主页与讲义、录像、作业说明免费公开；无需注册。英文。",
+   "covers": "L1 Introduction, L2 Drawing Triangles, L3 Sampling & Aliasing, L4 Transforms, L5 Texture Mapping, L6 Rasterization Pipeline, L7 Bezier Curves & Surfaces, L8 Geometry Processing, L9–L10 Ray Tracing, L11 Radiometry, L12 Monte Carlo Integration, L13 Global Illumination & Path Tracing, L14 Material Modeling, L15–L16 Camera & Lenses, L17 Introduction to Physical Simulation, L18 Intro to Animation, L19–L22 Color/Image, L23–L24 VR; paired with HW0–HW4 and final project (rasterizer/path tracer).",
+   "access": "Course homepage and lecture notes, recordings, and assignment instructions are publicly free; no registration required. English.",
    "publisher": "UC Berkeley / Ren Ng 等",
    "evidence": {
     "url": "https://cs184.eecs.berkeley.edu/sp24",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程介绍明确四大组成部分：光栅化成像、几何表示、光的传播理论、动画与模拟；22 讲覆盖变换、光栅化、采样与抗锯齿、着色与光照、几何（曲线/曲面/网格）、光线追踪与路径追踪、材质与 BRDF、相机、动画与模拟（关键帧、质点弹簧、粒子、流体模拟）；8 次编程作业 + 1 次大作业，提供代码框架。",
-   "access": "课程主页、录像与作业系统公开免费；中文授课、英文课件（页面明写“中文授课，英文课件”）；作业通过课程作业系统提交，不强制。",
+   "covers": "Course introduction clearly specifies four major components: rasterization imaging, geometric representation, light transport theory, and animation and simulation; 22 lectures cover transformations, rasterization, sampling and anti-aliasing, shading and lighting, geometry (curves/surfaces/meshes), ray tracing and path tracing, materials and BRDFs, cameras, animation and simulation (keyframes, mass-spring systems, particles, fluid simulation); 8 programming assignments + 1 final project with code frameworks provided.",
+   "access": "Course homepage, recordings, and assignment system are publicly free; taught in Chinese with English slides (page explicitly states \"taught in Chinese, English courseware\"); assignments are submitted via the course assignment system and are optional.",
    "publisher": "闫令琪 / UC Santa Barbara（GAMES 平台）",
    "evidence": {
     "url": "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
@@ -41,7 +41,7 @@
  ],
  "topics": [
   {
-   "topic": "几何表示",
+   "topic": "Geometric representations",
    "stage": "core",
    "zh": [
     {
@@ -60,7 +60,7 @@
    "note": ""
   },
   {
-   "topic": "变换",
+   "topic": "transformations",
    "stage": "core",
    "zh": [
     {
@@ -79,7 +79,7 @@
    "note": ""
   },
   {
-   "topic": "光栅化",
+   "topic": "rasterization",
    "stage": "core",
    "zh": [
     {
@@ -98,7 +98,7 @@
    "note": ""
   },
   {
-   "topic": "光照",
+   "topic": "lighting",
    "stage": "core",
    "zh": [
     {
@@ -117,7 +117,7 @@
    "note": ""
   },
   {
-   "topic": "渲染",
+   "topic": "rendering",
    "stage": "core",
    "zh": [
     {
@@ -136,7 +136,7 @@
    "note": ""
   },
   {
-   "topic": "动画与物理仿真",
+   "topic": "animation & physics simulation",
    "stage": "core",
    "zh": [
     {
@@ -152,7 +152,7 @@
      "extent": "covered"
     }
    ],
-   "note": "两门课都只有 1–2 讲导论，不构成布料/流体/刚体仿真的专门课程；本技能按“入门覆盖”计。"
+   "note": "Both courses have only 1–2 introductory lectures and do not constitute a dedicated course on cloth/fluid/rigid-body simulation; this skill counts it as \"introductory coverage.\""
   }
  ],
  "routes": {
@@ -171,11 +171,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按日程 L1–L8 学采样、变换、光栅化与几何，完成 HW0–HW1（栅格器）。"
+     "read": "Follow the schedule L1–L8 to learn sampling, transforms, rasterization, and geometry, completing HW0–HW1 (rasterizer)."
     },
     {
      "source": "en1",
-     "read": "L9–L14 学光线追踪、Monte Carlo、路径追踪与材质，完成 HW2–HW3；L17–L18 学动画与物理仿真导论；用 Final Project 做一次完整渲染。"
+     "read": "Study L9–L14 for ray tracing, Monte Carlo, path tracing, and materials, completing HW2–HW3; L17–L18 for introduction to animation and physics simulation; complete a full render in the Final Project."
     }
    ],
    "gaps": []

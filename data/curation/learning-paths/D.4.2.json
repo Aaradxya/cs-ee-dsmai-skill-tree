@@ -1,7 +1,7 @@
 {
  "id": "D.4.2",
  "name": "知识推理与语义计算",
- "description": "描述逻辑、规则推理、语义互操作与神经符号结合。",
+ "description": "Description logics; rule-based reasoning; semantic interoperability & neuro-symbolic integration",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "官方课程页（智慧高教）九章大纲：概论、知识表示（符号/向量）、存储与查询、抽取与构建、推理（Ontology/规则/嵌入学习/规则学习/Ontology Embedding）、融合（本体匹配、实体对齐）、问答、图算法与图数据分析、技术发展（多模态、KG 与图神经网络融合、KG 与大语言模型）。",
-   "access": "中国大学MOOC 免费注册学习，视频按开放学期；未登录核对逐讲；认证证书另计。",
+   "covers": "Nine-chapter outline on the official course page (Smart Education Platform): Overview, Knowledge Representation (symbolic/vector), Storage and Querying, Extraction and Construction, Reasoning (Ontology/Rule/Embedding Learning/Rule Learning/Ontology Embedding), Fusion (ontology matching, entity alignment), Question Answering, Graph Algorithms and Graph Data Analytics, and Technical Advances (multimodality, integrating KGs with GNNs, KGs with LLMs).",
+   "access": "Free to study on Chinese University MOOC upon registration, videos follow open terms; per-lecture details unverified without login; verified certificate priced separately.",
    "publisher": "浙江大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/66e371aa711dc30c34d6e54c",
@@ -49,8 +49,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "第2章 知识表示：2.2 经典知识表示理论（2.2.1 语义网络、2.2.2 框架、2.2.3 一阶谓词逻辑、2.2.4 描述逻辑）；2.3 语义网技术体系（2.3.1 语义网整体架构、2.3.2 RDF 及其语义扩展 RDFS、2.3.3 本体与本体描述语言 OWL、2.3.4 规则及其交换格式、2.3.5 查询语言）；2.4 知识图谱及其知识体系；第8章 知识推理：8.1 概述（推理类型、典型应用）、8.2 归纳推理：规则获取（一阶规则学习、关联规则挖掘、概率统计规则权重）、8.3 演绎推理：规则应用（马尔科夫逻辑网、概率软逻辑）、8.4 混合式推理。",
-   "access": "付费教材，定价 48.00 元（ISBN 978-7-04-057725-9，2022 年 3 月，292 页；2025 年 8 月最新印次），高教社官方产品页可查完整目录；本轮未购买、未读正文。",
+   "covers": "Ch. 2 Knowledge Representation: 2.2 classical knowledge representation theories (2.2.1 semantic networks, 2.2.2 frames, 2.2.3 first-order predicate logic, 2.2.4 description logic); 2.3 Semantic Web technology stack (2.3.1 overall Semantic Web architecture, 2.3.2 RDF and its semantic extension RDFS, 2.3.3 ontologies and OWL, 2.3.4 rules and rule interchange formats, 2.3.5 query languages); 2.4 knowledge graphs and their knowledge systems; Ch. 8 Knowledge Reasoning: 8.1 overview (reasoning types, typical applications), 8.2 inductive reasoning: rule acquisition (first-order rule learning, association rule mining, probabilistic/statistical rule weights), 8.3 deductive reasoning: rule application (Markov logic networks, probabilistic soft logic), 8.4 hybrid reasoning.",
+   "access": "Paid textbook, list price RMB 48.00 (ISBN 978-7-04-057725-9, March 2022, 292 pages; latest printing August 2025); official Higher Education Press product page offers full TOC lookup; unpurchased and body text unread in this round.",
    "publisher": "高等教育出版社（赵军主编，中国科学院自动化研究所团队）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第五章 知识图谱推理：5.1 什么是推理、5.2 推理简介、5.3.1 基于 Ontology 的推理、5.3.2 基于规则的推理、5.4.1 基于嵌入学习的知识图谱推理、5.4.2 基于规则学习的知识图谱推理、5.4.3 Ontology Embedding——本体概念层推理；第六章 融合：6.2 概念层融合——本体匹配、6.3 实例层融合——实体对齐；第九章 技术发展：9.1 多模态知识图谱等（课程目标提及知识图谱与图神经网络的融合、知识增强的语言预训练、知识图谱与大语言模型的互补）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲；中文讲授；字幕未核对。",
+   "covers": "Chapter 5 Knowledge Graph Reasoning: 5.1 What is Reasoning, 5.2 Introduction to Reasoning, 5.3.1 Ontology-Based Reasoning, 5.3.2 Rule-Based Reasoning, 5.4.1 Embedding-Based Knowledge Graph Reasoning, 5.4.2 Rule-Learning-Based Knowledge Graph Reasoning, 5.4.3 Ontology Embedding - Ontology Concept-Level Reasoning; Chapter 6 Fusion: 6.2 Schema-Level Fusion - Ontology Matching, 6.3 Instance-Level Fusion - Entity Alignment; Chapter 9 Technology Trends: 9.1 Multimodal Knowledge Graphs, etc. (course objectives mention integration of knowledge graphs with GNNs, knowledge-enhanced language pretraining, and complementarity between knowledge graphs and LLMs).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education; taught in Chinese; subtitles not verified.",
    "publisher": "浙江大学（陈华钧团队）／国家高等教育智慧教育平台",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际PDF包含ALC语义和推理、Tableau步骤，以及OWL包含/等价/不相交、属性定义域值域等约束例子。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Actual PDF includes ALC semantics and reasoning, Tableau steps, and OWL constraint examples such as subsumption/equivalence/disjointness and property domain/range.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "戴洪良，南京航空航天大学；作者公开课程主页",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "描述逻辑",
+   "topic": "Description logics",
    "stage": "core",
    "zh": [
     {
@@ -127,10 +127,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程有本体与推理，但描述逻辑的语法/语义与可判定性没有系统推导。；中文教材把描述逻辑作为「经典知识表示理论」的独立小节，紧接一阶谓词逻辑、上承 OWL 本体语言，构成「描述逻辑→OWL→本体推理」的完整中文链路，正好补上此前中文只有百科/博客的局面。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "The Chinese course had ontologies and reasoning, without systematic derivation of description-logic syntax/semantics and decidability; the Chinese textbook makes description logic a standalone subsection under \"Classical Knowledge Representation Theory\", immediately following first-order predicate logic and leading into the OWL ontology language, forming a complete Chinese chain \"Description Logic -> OWL -> Ontology Reasoning\" that replaces the previous situation of only encyclopedia/blog posts; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "规则推理",
+   "topic": "rule-based reasoning",
    "stage": "core",
    "zh": [
     {
@@ -142,14 +142,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "4.2.1 Rules（Datalog 式规则、与 OWL 的关系）",
+     "section": "4.2.1 Rules (Datalog-style rules, relation to OWL)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "语义互操作与神经符号结合",
+   "topic": "semantic interoperability & neuro-symbolic integration",
    "stage": "core",
    "zh": [
     {
@@ -175,7 +175,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有融合与 KG+GNN/LLM 的介绍，但没有神经符号推理（规则挖掘+表示学习）的系统方法；标 partial。；语义互操作靠共享词表与标准语言（RDF/RDFS/OWL、规则交换格式、SPARQL 类查询）实现，教材把这一体系集中在一节；「神经符号」一面由 8.3 概率逻辑与 8.4 混合式推理承担（符号规则与概率/学习方法结合）。；课程页把嵌入学习、规则学习与本体嵌入并列，并把本体匹配/实体对齐单列，这是语义互操作与神经符号结合在中文课程里的对应单元；第九章的 KG+LLM/图神经网络讲的是这两条路线如何合流。"
+   "note": "Chinese had fusion and introductions to KG+GNN/LLM, lacking systematic methods for neuro-symbolic reasoning (rule mining + representation learning), hence marked partial; semantic interoperability relies on shared vocabularies and standard languages (RDF/RDFS/OWL, rule interchange formats, SPARQL-like queries), which the textbook consolidates in one section; the \"neuro-symbolic\" side is handled by 8.3 probabilistic logic and 8.4 hybrid reasoning (combining symbolic rules with probabilistic/learning methods); the course page lists embedding learning, rule learning, and ontology embedding together and devotes a separate entry to ontology matching / entity alignment—serving as the Chinese course unit corresponding to semantic interoperability and neuro-symbolic integration, while Ch. 9's KG+LLM/GNN covers how these two lines converge."
   }
  ],
  "routes": {

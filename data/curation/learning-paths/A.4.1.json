@@ -1,7 +1,7 @@
 {
  "id": "A.4.1",
  "name": "机器学习工程与MLOps",
- "description": "数据/模型版本、特征服务、训练管线、部署、监测与漂移。",
+ "description": "Data/model versioning; feature serving; training pipelines; deployment; monitoring & drift",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "MLOps 级别 0/1/2、CT（持续训练）、数据与模型验证（架构偏差、在线验证/Canary）、元数据管理、CI/CD 与监控；并有独立的「特征存储区」小节：集中存储特征定义与访问、批量与低延时实时服务 API、复用特征集、保留特征元数据，并用 Feature Store 同时服务训练与在线推断以避免训练-应用偏差。",
-   "access": "Google Cloud 架构中心官方中文文档，免费；中文（官方翻译）；无需注册。",
+   "covers": "MLOps levels 0/1/2, CT (continuous training), data and model validation (schema skew, online validation/Canary), metadata management, CI/CD, and monitoring; includes a dedicated 'Feature store' section covering centralized feature definition storage and access, batch and low-latency real-time serving APIs, reusable feature sets, feature metadata retention, and serving both training and online inference via a Feature Store to prevent training-serving skew.",
+   "access": "Official Google Cloud Architecture Center Chinese documentation, free; Chinese (official translation); no registration required.",
    "publisher": "Google Cloud Architecture Center",
    "evidence": {
     "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=zh-cn",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文 MLOps 学习路径：模块 1 适用于机器学习的 DevOps 原则简介、模块 2 机器学习项目的源代码管理（理解源代码管理是 MLOps 的重要组成）、模块 3 自动化机器学习工作流（Azure 机器学习管道、Azure Pipelines、GitHub Actions）、模块 4 机器学习的持续部署（用环境持续部署模型）。",
-   "access": "免费在线学习路径，需 Microsoft Learn 账号记录进度；中文；英文界面可切换。",
+   "covers": "Chinese MLOps learning path: Module 1 Introduction to DevOps principles for machine learning, Module 2 Source control for machine learning projects (understanding source control as a key component of MLOps), Module 3 Automate machine learning workflows (Azure Machine Learning pipelines, Azure Pipelines, GitHub Actions), Module 4 Continuous deployment for machine learning (continuous model deployment with environments).",
+   "access": "Free online learning path, Microsoft Learn account required to track progress; in Chinese; switchable to English interface.",
    "publisher": "Microsoft Learn（微软官方）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "数据/模型版本：模型注册表如何存储模型并更新模型版本、按名称和版本标识已注册模型（同名重复注册时版本号递增）、注册时打元数据标签并用于检索、记录生命周期世系数据（谁发布、为何更改、何时部署）。",
-   "access": "免费在线文档，无需注册；中文。",
+   "covers": "Data/model versioning: how a model registry stores models and updates model versions, identifies registered models by name and version (incrementing version numbers when registering under the same name), attaches metadata tags upon registration for retrieval, and records lifecycle lineage data (who published, why it changed, when it was deployed).",
+   "access": "Free online documentation, no registration required; in Chinese.",
    "publisher": "Microsoft Learn（Azure Machine Learning 文档）",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Feature serving（特征服务）：以 Feature/Training/Inference (FTI) 管线框架讲批式与实时 ML 系统；Feature Groups 与 DataFrame API、External Feature Groups（复用外部数据并支持实时）、Feature Views（point-in-time correct join，训练与推理共用同一视图以消除不一致）、生产中的特征管线（代码、部署、监控）。",
-   "access": "教程与录播免费在线观看（部分需注册 Hopsworks 账号跟做）；英文。",
+   "covers": "Feature serving: teaches batch and real-time ML systems using the Feature/Training/Inference (FTI) pipeline framework; Feature Groups and DataFrame API, External Feature Groups (reusing external data with real-time support), Feature Views (point-in-time correct joins, sharing the same view across training and inference to eliminate skew), and feature pipelines in production (code, deployment, monitoring).",
+   "access": "Tutorials and recorded sessions are free to watch online (some require registering a Hopsworks account to follow along); English.",
    "publisher": "Hopsworks（feature store 厂商）官方 Academy",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "数据/模型版本",
+   "topic": "Data/model versioning",
    "stage": "core",
    "zh": [
     {
@@ -122,10 +122,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到元数据/验证概念，没有数据与模型版本的落地方法。；Google 中文文档只讲到元数据管理与数据/模型验证，没有版本机制；r7-zh2 用官方文档把模型注册表、版本号递增与世系记录讲清，配合 r7-zh1 的“机器学习项目的源代码管理”模块（代码/配置的版本控制），中文侧可以完整讲“数据/模型版本”。"
+   "note": "Chinese only reached metadata/validation concepts without concrete methods for data and model versioning; Google's Chinese docs only covered metadata management and data/model validation without versioning mechanisms; r7-zh2 uses official docs to clearly explain model registries, version increments, and lineage tracking, and paired with r7-zh1's \"Source Code Management for ML Projects\" module (version control for code/configs), Chinese can fully teach \"data/model versioning\"."
   },
   {
-   "topic": "特征服务",
+   "topic": "feature serving",
    "stage": "core",
    "zh": [
     {
@@ -142,19 +142,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data preprocessing/feature engineering；无独立 feature store 章",
+     "section": "Data preprocessing/feature engineering; no standalone feature store chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "FTI 框架 + Feature Groups / External Feature Groups / Feature Views / Feature Pipelines",
+     "section": "FTI framework + Feature Groups / External Feature Groups / Feature Views / Feature Pipelines",
      "extent": "covered"
     }
    ],
-   "note": "两边都没有特征商店（feature store）的系统教学；原 granularity 也注明原理讲得浅。；原记录写“未覆盖”，但 Google Cloud 官方中文 MLOps 文档正文有独立的特征存储区小节，讲清 feature store 的职责与训练-应用偏差的动机，因此中文侧的特征服务可以记为 covered（深度仍偏概念，工具操作由 r7-en1 补）。；Made With ML 只讲数据预处理与特征工程，没有独立 feature store 内容；r7-en1 用一套教程讲特征组、外部特征组、point-in-time correct 的特征视图与生产管线，覆盖特征定义、离线/在线服务与训练-推断一致性。"
+   "note": "Neither side has systematic instruction on feature stores; the original granularity note also noted that principles are taught shallowly.; The original record stated \"not covered,\" but Google Cloud's official Chinese MLOps documentation body has a standalone subsection on feature stores that clearly explains their responsibilities and the training–serving skew motivation, so Chinese-side feature serving can be marked covered (still conceptual in depth; tool operations are supplemented by r7-en1).; Made With ML only teaches data preprocessing and feature engineering without standalone feature store content; r7-en1 uses a tutorial suite covering feature groups, external feature groups, point-in-time-correct feature views, and production pipelines, covering feature definition, offline/online serving, and training–inference consistency."
   },
   {
-   "topic": "训练管线",
+   "topic": "training pipelines",
    "stage": "core",
    "zh": [
     {
@@ -173,7 +173,7 @@
    "note": ""
   },
   {
-   "topic": "部署",
+   "topic": "deployment",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
    "note": ""
   },
   {
-   "topic": "监测与漂移",
+   "topic": "monitoring & drift",
    "stage": "core",
    "zh": [
     {

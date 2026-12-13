@@ -2,11 +2,11 @@
  "id": "D.1.4",
  "resource": {
   "tier": "website",
-  "title": "PostgreSQL 18 Documentation, Part III. Server Administration（官方文档，全文免费）",
+  "title": "PostgreSQL 18 Documentation, Part III. Server Administration (official documentation, free full text)",
   "url": "https://www.postgresql.org/docs/current/admin.html",
   "lang": "en",
   "free": true,
-  "covers": "逐章核对目录：Ch18 Server Setup（18.8 Encryption Options、18.9 SSL、18.10 GSSAPI、18.11 SSH Tunnels）、Ch19 Server Configuration（19.3 Connections and Authentication、19.5 WAL、19.8 Error Reporting and Logging、19.9 Run-time Statistics、19.10 Vacuuming）、Ch20 Client Authentication（pg_hba.conf 与 password/LDAP/RADIUS/cert/PAM 等方法）、Ch21 Database Roles（role attributes、membership、predefined roles、function security）＝授权、Ch24 Routine Maintenance（vacuum、reindex、log file maintenance）、Ch25 Backup and Restore（SQL dump、文件级备份、连续归档与 PITR）、Ch26 High Availability / Replication、Ch27 Monitoring（累积统计、锁、progress reporting、磁盘用量）、Ch28 WAL 与可靠性、Ch29 Logical Replication。备份恢复、授权、加密、监控与运维全覆盖；『审计』只有日志与统计这类基础件，没有专门的审计章节（pgaudit 属扩展）。",
+  "covers": "Table-of-contents verification chapter by chapter: Ch18 Server Setup (18.8 Encryption Options, 18.9 SSL, 18.10 GSSAPI, 18.11 SSH Tunnels), Ch19 Server Configuration (19.3 Connections and Authentication, 19.5 WAL, 19.8 Error Reporting and Logging, 19.9 Run-time Statistics, 19.10 Vacuuming), Ch20 Client Authentication (pg_hba.conf and password/LDAP/RADIUS/cert/PAM methods), Ch21 Database Roles (role attributes, membership, predefined roles, function security) = authorization, Ch24 Routine Maintenance (vacuum, reindex, log file maintenance), Ch25 Backup and Restore (SQL dump, file-system level backup, continuous archiving and PITR), Ch26 High Availability / Replication, Ch27 Monitoring (cumulative statistics, locks, progress reporting, disk usage), Ch28 WAL and Reliability, Ch29 Logical Replication. Covers backup/restore, authorization, encryption, monitoring, and operations in full; for \"auditing\" it only provides primitives like logging and statistics, with no dedicated audit chapter (pgaudit is an extension).",
   "verified": true
  },
  "zh_alt": null,

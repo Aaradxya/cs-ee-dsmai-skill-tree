@@ -1,7 +1,7 @@
 {
  "id": "X.2.3",
  "name": "教育科技与学习科学计算",
- "description": "学习平台、学习分析、智能辅导、测量与教学效果评估；外部前置为教育/心理/测量。",
+ "description": "Learning platforms; learning analytics; intelligent tutoring; measurement & instructional evaluation; external prerequisite is education/psychology/psychometrics",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文课程：学习分析的理论基础、技术方法、实践应用、潜能挑战与未来展望；用 R 语言演示如何分析教育研究与实践数据（编程填空、同伴互评），案例来自真实教学。覆盖学习平台数据的分析流程与效果评估，但不含智能辅导系统与测量理论（IRT）。",
-   "access": "中国大学MOOC 免费注册学习，视频按学期，认证证书另计；课程页说明英语水平不足不影响（内容来自英文文献），未登录核对视频与字幕。",
+   "covers": "Chinese course: theoretical foundations, technical methods, practical applications, potential challenges, and future outlook of learning analytics; uses R to demonstrate analyzing educational research and practice data (code fill-in-the-blank, peer grading) with real classroom cases. Covers the analysis pipeline and effectiveness evaluation for learning-platform data, excluding intelligent tutoring systems and measurement theory (IRT).",
+   "access": "Free to study on Chinese University MOOC upon registration, videos by term, verified certificate priced separately; course page notes limited English proficiency is not a barrier (content derives from English literature); videos and subtitles unverified without login.",
    "publisher": "浙江大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZJU-1206577810",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "ITS的学习者、领域、教学与传感器模块及信息流，单机/云端原型与研究流程。",
-   "access": "北师大教育高精尖中心公开中文7页PDF，已读正文；框架教学补充，不宣称独立整课或完整编程训练。",
+   "covers": "Learner, domain, pedagogical, and sensor modules of ITS and their information flow; standalone/cloud prototypes and research workflows.",
+   "access": "Public 7-page Chinese PDF from Beijing Normal University's Advanced Innovation Center for Future Education, main text read; framework-level teaching supplement, not claimed as a standalone full course or complete programming training.",
    "publisher": "胡祥恩、匡子翌、彭霁、徐雯慧；北京师范大学教育高精尖中心公开",
    "evidence": {
     "url": "https://aic-fe.bnu.edu.cn/docs/20200709140418556704.pdf",
@@ -64,8 +64,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "用分数加法实例构建辅导器：行为图、替代解法、错误路径、提示与测试。",
-   "access": "CMU CTAT官方免费英文图文教程；软件安装及HTML界面准备另按站内指引。不是API条目。",
+   "covers": "Build a tutor using a fraction-addition example: behavior graphs, alternative solution paths, buggy paths, hints, and testing.",
+   "access": "Official CMU CTAT free English text-and-image tutorial; software installation and HTML interface setup follow separate on-site instructions. Not an API reference entry.",
    "publisher": "Carnegie Mellon University CTAT team",
    "evidence": {
     "url": "https://cdn.ctat.cs.cmu.edu/CMUCTAT/CTAT/docs/tutorial-example-tracing.html",
@@ -82,8 +82,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "信度、效度、测验编制与解释标准化、项目反应理论及概化理论。",
-   "access": "出版社公开前言说明章节范围；完整正版教材须购买或借阅，未购买。不把前言当免费全文。",
+   "covers": "Reliability, validity, standardized test construction and score interpretation, item response theory (IRT), and generalizability theory.",
+   "access": "Publisher's public preface explains chapter scope; the complete licensed textbook must be purchased or borrowed (not purchased). Do not treat the preface as free full text.",
    "publisher": "清华大学出版社",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/bookpreface?id=06562301",
@@ -100,8 +100,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "IRT基本概念、题目反应曲线、1PL/2PL/3PL、校准与评分。",
-   "access": "ETS官方22页英文全文已打开；概念入门而非参数估计的完整数学课程。",
+   "covers": "Basic concepts of IRT, item characteristic curves, 1PL/2PL/3PL models, calibration and scoring.",
+   "access": "Official 22-page English full text from ETS opened; conceptual introduction rather than a complete mathematical course on parameter estimation.",
    "publisher": "Samuel A. Livingston / ETS",
    "evidence": {
     "url": "https://www.ets.org/Media/Research/pdf/RM-20-06.pdf",
@@ -118,8 +118,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "信度与效度区别、随机误差、复本与评分者信度、内部一致性、测量标准误，含练习。",
-   "access": "ETS免费46页英文PDF，已打开；按教学目标和练习学习。",
+   "covers": "Distinction between reliability and validity, random error, alternate-form and inter-rater reliability, internal consistency, and standard error of measurement, with exercises.",
+   "access": "Free 46-page English PDF from ETS, opened; study following the learning objectives and exercises.",
    "publisher": "Samuel A. Livingston / ETS",
    "evidence": {
     "url": "https://www.ets.org/Media/Research/pdf/RM-18-01.pdf",
@@ -136,8 +136,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "学习平台课程组织、资源活动、学生分组与角色，附课程编辑实例。",
-   "access": "Moodle官方中文全文；部分截图界面较旧，应按实际版本对照。实际课程编辑需教师权限与已有站点。",
+   "covers": "Course organization, resource activities, student grouping, and roles on the learning platform, with a course-editing example.",
+   "access": "Official Moodle Chinese full text; some screenshots show older interfaces and should be matched against the actual version. Actual course editing requires instructor permissions and an existing site.",
    "publisher": "MoodleDocs contributors",
    "evidence": {
     "url": "https://docs.moodle.org/all/zh/教师文档",
@@ -154,8 +154,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "学习平台建课、材料与活动、用户和课程管理的快速入门。",
-   "access": "海德堡大学官方15页英文PDF已打开；2019年界面较旧，大学平台需校内账号，学习者可在自己的Moodle站点练习。",
+   "covers": "Quickstart for creating courses, materials and activities, and managing users and courses on the learning platform.",
+   "access": "Official 15-page English PDF from Heidelberg University opened; 2019 UI is dated, university platform requires a campus account, learners can practice on their own Moodle site.",
    "publisher": "Heidelberg University E-Learning-Center",
    "evidence": {
     "url": "https://www.uni-heidelberg.de/md/elearning/kurzanleitung-elearning2-doz-en.pdf",
@@ -172,8 +172,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "信效度概述、误差类型、重测/复本/分半信度及计算、alpha系数、内容/效标关联/构念效度；补教育测量的基础。",
-   "access": "原作者J-Psy公开B站视频，已核自制标记与12个分集；未逐集播放，字幕未核。不当成完整教育效果评估课程。",
+   "covers": "Overview of reliability and validity, error types, test-retest/alternate-form/split-half reliability and calculations, Cronbach's alpha, content/criterion-related/construct validity; supplements educational measurement foundations.",
+   "access": "Public Bilibili videos by original author J-Psy; self-produced label and 12 episodes verified; not played episode by episode and subtitles not checked. Not treated as a complete educational effectiveness evaluation course.",
    "publisher": "J-Psy 原作者账号；未据标签推定其机构任职",
    "reupload": false,
    "evidence": {
@@ -191,8 +191,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "2.2课堂有效教学与测评、2.4学业成就测评、3.1–3.2过程与方法、4信效度与项目分析；大纲范围合适，但已结课。",
-   "access": "官方国家平台课程页，开课平台学银在线；当前显示已结课，回放能否免费选课未登录核实，不能当作已验证免费路线。",
+   "covers": "2.2 Effective Classroom Teaching and Assessment, 2.4 Academic Achievement Assessment, 3.1–3.2 Processes and Methods, 4 Reliability, Validity, and Item Analysis; syllabus scope is appropriate, though the offering has concluded.",
+   "access": "Official national platform course page, hosted on Xueyin Online; currently shows as concluded, and whether replays allow free enrollment was not verified via login, so it cannot be treated as a verified free path.",
    "publisher": "西南大学 朱德全等课程团队；国家高等教育智慧教育平台",
    "reupload": false,
    "evidence": {
@@ -210,8 +210,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "用小班教学与教育改革案例讲解随机实验、反事实、混杂、断点回归、工具变量、倾向得分结合倍差和稳健性检验；补教学效果评价的研究设计与解释。",
-   "access": "《华东师范大学学报（教育科学版）》官方中文全文公开；这是带方法推导与案例的教学性综述，非仅摘要。",
+   "covers": "Explains randomized experiments, counterfactuals, confounding, regression discontinuity, instrumental variables, propensity score combined with difference-in-differences, and robustness checks using small-class teaching and education reform case studies; supplements research design and interpretation for evaluating instructional effectiveness.",
+   "access": "Official Chinese full text publicly available from Journal of East China Normal University (Educational Sciences); a pedagogical review with methodological derivations and case studies, not just an abstract.",
    "publisher": "黄斌、方超、汪栋；华东师范大学学报（教育科学版）",
    "reupload": false,
    "evidence": {
@@ -224,7 +224,7 @@
  ],
  "topics": [
   {
-   "topic": "学习平台",
+   "topic": "Learning platforms",
    "stage": "core",
    "zh": [
     {
@@ -250,10 +250,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都从学习平台数据出发，不教平台本身的工程实现。；原zh1从平台日志分析出发，原covered未提供平台操作教学；新增中文建课实例补资源、活动及分组，再回原zh1分析生成的行为记录，补实原虚标范围。；原en1负责平台数据分析，新增官方入门补课程和学习活动组织，两者组合说明平台怎样产生记录以及怎样用于分析。"
+   "note": "Both sides start from learning-platform data and do not teach the engineering implementation of the platform itself.; Original zh1 starts from platform log analysis, and original covered provided no platform operation instruction; newly added Chinese course-building examples supplement resources, activities, and grouping, then return to original zh1 to analyze the resulting activity records, grounding the previously overstated scope.; Original en1 handles platform data analysis, and the newly added official intro covers course and learning-activity organization; together they explain how platforms generate records and how those records are used for analysis."
   },
   {
-   "topic": "学习分析",
+   "topic": "learning analytics",
    "stage": "core",
    "zh": [
     {
@@ -272,7 +272,7 @@
    "note": ""
   },
   {
-   "topic": "智能辅导",
+   "topic": "intelligent tutoring",
    "stage": "core",
    "zh": [
     {
@@ -289,19 +289,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "不是主线（无 ITS 章）",
+     "section": "Not a main thread (no ITS chapter)",
      "extent": "partial"
     },
     {
      "source": "fix-en-ctat",
-     "section": "分数加法例追踪辅导器全教程",
+     "section": "Complete tutorial on example-tracing tutor for fraction addition",
      "extent": "covered"
     }
    ],
-   "note": "两边都没有智能辅导系统的教学；原 granularity 已注明 ITS 证据弱。；原zh1负责学习行为分析，GIFT材料补如何将学习者状态送入教学策略、领域知识与交互反馈，读其模块图和原型形成分析到自适应辅导闭环；覆盖节点的智能辅导概念及系统机制，不声称具备完整产品开发训练。；原en1提供真实教育数据分析；CTAT逐步教学将学习动作匹配行为图、诊断常见错误、给提示并验证替代策略，把分析方法接到可运行辅导器构建。"
+   "note": "Neither side has instruction on intelligent tutoring systems; the original granularity note stated that evidence for ITS is weak.; Original zh1 handles learning behavior analysis, while GIFT materials supplement how learner states are fed into pedagogical strategies, domain knowledge, and interactive feedback; reading its module diagrams and prototypes forms a closed loop from analysis to adaptive tutoring—covering this node's intelligent tutoring concepts and system mechanisms without claiming complete product-development training.; Original en1 provides real educational data analysis; CTAT's step-by-step instruction matches learning actions to behavior graphs, diagnoses common errors, gives hints, and validates alternative strategies, connecting analytical methods to building a runnable tutor."
   },
   {
-   "topic": "测量与教学效果评估",
+   "topic": "measurement & instructional evaluation",
    "stage": "core",
    "zh": [
     {
@@ -328,7 +328,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "预测建模与效果评估教程；无 IRT/测量理论",
+     "section": "Tutorials on predictive modeling and impact evaluation; no IRT / measurement theory",
      "extent": "partial"
     },
     {
@@ -338,11 +338,11 @@
     },
     {
      "source": "fix-en-reliability",
-     "section": "教学目标、正文与练习",
+     "section": "Learning objectives, main text, and exercises",
      "extent": "covered"
     }
    ],
-   "note": "两边都有效果评估的计算方法，但测量理论（IRT/信效度）不成章。；原zh1提供教学效果案例和R分析；教材补信度、效度、标准化、IRT及概化理论，先验证测量工具再解释教学结果，组成测量与效果评估完整路线，需合法取得正文。；与fix-en-reliability的信效度与测量误差教学、原en1教育数据效果分析组合，补上IRT测验构建评分到结果解释。；先用此文理解信度及其与效度区别，再用fix-en-irt理解题目测量模型，最后回原en1用教育数据评价结果；新增材料承担测量，原教材承担效果分析，不能只用预测精度代替测量质量。；两份免费中文教学组合：微课讲测验质量，方法综述用教育案例讲效果识别、比较组、混杂与稳健性；共同覆盖本组合项的入门范围。；配J-Psy信效度微课完成测量与效果评估，不再依赖付费书作为本知识项的必读材料。"
+   "note": "Both sides have computational methods for impact evaluation, but measurement theory (IRT / reliability and validity) does not form a dedicated chapter.; Original zh1 provides teaching-effectiveness cases and R analysis; the textbook adds reliability, validity, standardization, IRT, and generalizability theory—validating measurement instruments before interpreting teaching outcomes—to form a complete track for measurement and impact evaluation (requires legitimately obtaining the text).; Combined with fix-en-reliability's instruction on reliability, validity, and measurement error and original en1's educational data impact analysis, this fills in IRT test construction, scoring, and outcome interpretation.; First use this article to understand reliability and how it differs from validity, then use fix-en-irt to understand item measurement models, and finally return to original en1 to evaluate outcomes with educational data; the new material handles measurement while the original textbook handles impact analysis, avoiding substituting predictive accuracy for measurement quality.; Combination of two free Chinese instructional materials: a micro-lecture teaches test quality, and a methodology survey uses educational cases to teach effect identification, comparison groups, confounding, and robustness—jointly covering the introductory scope of this combined item.; Paired with the J-Psy reliability/validity micro-lecture to complete measurement and impact evaluation, eliminating reliance on the paid book as required reading for this topic."
   }
  ],
  "routes": {

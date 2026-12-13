@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "概率空间、随机变量、期望、条件概率与条件期望、离散时间鞅；连续时间随机过程、一致可积、连续时间鞅、局部鞅、Doob–Meyer 分解、半鞅；布朗运动；对鞅／半鞅／局部鞅的随机积分、Itô 公式、分部积分、鞅表示定理、测度变换；SDE 例子与解法、存在唯一性、弱／强解、Feynman–Kac；Black–Scholes–Merton 公式、Greeks、对冲。",
-   "access": "第三方转载，授权未核。B 站免费观看，73 讲（约 74 小时），中文授课。上传者「阿JIN是个读书郎」非官方账号；课程说明注明来源为国立交通大学开放式课程（NCTU OCW，吴庆堂），CC BY-NC-SA 4.0 TW；转载授权依原课授权。字幕未核对。",
+   "covers": "Probability spaces, random variables, expectation, conditional probability and conditional expectation, discrete-time martingales; continuous-time stochastic processes, uniform integrability, continuous-time martingales, local martingales, Doob–Meyer decomposition, semimartingales; Brownian motion; stochastic integration with respect to martingales/semimartingales/local martingales, Itô's formula, integration by parts, martingale representation theorem, change of measure; SDE examples and solution methods, existence and uniqueness, weak/strong solutions, Feynman–Kac; Black–Scholes–Merton formula, Greeks, and hedging.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 73 lectures (approx. 74 hours), taught in Chinese. Uploader \"AJin Shi Ge Dushulang\" is an unofficial account; course description notes source is National Chiao Tung University OpenCourseWare (NCTU OCW, Ching-Tang Wu), CC BY-NC-SA 4.0 TW; re-upload licensing follows the original course license. Subtitles not verified.",
    "publisher": "国立交通大学开放式课程（吴庆堂）；B 站上传者：阿JIN是个读书郎",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1v54y1S78c/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 73 个分 P 标题；滤过／鞅、Itô 积分、SDE 存在唯一性与金融应用都有完整讲次，且课程来源是 NCTU OCW。"
    },
    "reupload": true,
-   "official_search": "查到官方原版：阳明交通大学 OCW《财务数学导论（一）》《（二）》（吴庆堂，99 学年度，教材 Shreve Stochastic Calculus for Finance II，免费公开）。B 站 BV1v54y1S78c「金融随机分析」73 讲的分 P 序号与 OCW 单元编号逐条对应（1-1 Probability space … 7-1-2 Stochastic process …），判为 OCW 录像的第三方转载，无官方 B 站版。",
+   "official_search": "Found the official original version: NYCU OCW Introduction to Financial Mathematics (I) and (II) (Wu Qingtang, Academic Year 99, textbook Shreve's Stochastic Calculus for Finance II, free and public). The part numbers of Bilibili BV1v54y1S78c \"Financial Stochastic Analysis\" (73 lectures) correspond item by item to the OCW unit numbers (1-1 Probability space ... 7-1-2 Stochastic process ...), so it is classified as a third-party re-upload of OCW recordings, with no official Bilibili version.",
    "updated_by": [
     "review/pi-additions/M.6.3.2.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Lecture 12 布朗运动；Lecture 13 扩散过程、二次变分、Itô 积分与 Itô 公式；Lecture 14 马尔可夫过程与扩散模型。",
-   "access": "教师课程站逐讲中文 PDF 公开，免费；无需注册；无影片（PDF）。",
+   "covers": "Lecture 12 Brownian motion; Lecture 13 diffusion processes, quadratic variation, Itô integral, and Itô's formula; Lecture 14 Markov processes and diffusion models.",
+   "access": "Lecture-by-lecture Chinese PDFs publicly posted on the instructor's course site, free; no registration required; no videos (PDF).",
    "publisher": "张驰豪（上海交通大学）",
    "evidence": {
     "url": "https://chihaozhang.com/teaching/SP2025/",
@@ -44,13 +44,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Stochastic Calculus — Russell Lyons, Indiana University（依 Le Gall 教材整理的讲义 PDF）",
+   "title": "Stochastic Calculus — Russell Lyons, Indiana University (lecture notes PDF compiled from Le Gall's textbook)",
    "url": "https://rdlyons.pages.iu.edu/pdf/StochCalc.pdf",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "Gaussian 变量与过程；Brown 运动；Filtrations and Martingales（滤过、停时、连续时间鞅、可选停时）；连续半鞅与二次变分；Stochastic Integration（对鞅／局部鞅／半鞅的积分、Itô 公式）；Stochastic Differential Equations（动机、Lipschitz 情形、SDE 解作为 Markov 过程）；Brownian Motion and PDE。",
-   "access": "印第安纳大学数学系公开 PDF，站点直接可下载；英文；约 3.4 MB。",
+   "covers": "Gaussian variables and processes; Brownian motion; Filtrations and Martingales (filtrations, stopping times, continuous-time martingales, optional stopping); continuous semimartingales and quadratic variation; Stochastic Integration (integrals wrt martingales/local martingales/semimartingales, Itô's formula); Stochastic Differential Equations (motivation, Lipschitz case, SDE solutions as Markov processes); Brownian Motion and PDE.",
+   "access": "Public PDF from the Department of Mathematics, Indiana University, directly downloadable from the site; English; approx. 3.4 MB.",
    "publisher": "Russell Lyons（Indiana University）",
    "evidence": {
     "url": "https://rdlyons.pages.iu.edu/pdf/StochCalc.pdf",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "单元一 Probability Theory（概率空间、随机变量、期望）；单元二 Discrete-Time Martingales（条件期望、离散鞅、鞅变换与 Doob 分解）；单元三 单期模型（组合、衍生品、无套利、鞅测度、定价、完备市场）；单元四 多期模型；单元五 美式未定权益（停时）；单元六 风险度量；附录 A–E（数列极限、函数列收敛与随机过程、分布函数、Riemann–Stieltjes 积分）。",
-   "access": "NYCU OCW 免费公开，无需注册即可点「线上观看」；中文（国语）授课，教材 Shreve《Stochastic Calculus for Finance II》；授课年度 99 学年度、硕士班。字幕未核对。",
+   "covers": "Unit 1 Probability Theory (probability spaces, random variables, expectation); Unit 2 Discrete-Time Martingales (conditional expectation, discrete martingales, martingale transforms and Doob decomposition); Unit 3 Single-Period Models (portfolios, derivatives, no-arbitrage, martingale measures, pricing, complete markets); Unit 4 Multi-Period Models; Unit 5 American Contingent Claims (stopping times); Unit 6 Risk Measures; Appendices A–E (limits of sequences, convergence of function sequences and stochastic processes, distribution functions, Riemann–Stieltjes integrals).",
+   "access": "Free and open on NYCU OCW, no registration required to click \"Watch Online\"; taught in Mandarin Chinese, textbook Shreve's Stochastic Calculus for Finance II; academic year 99 (2010-2011), graduate level. Subtitles unchecked.",
    "publisher": "国立阳明交通大学 开放课程（原交通大学应用数学系；页面署名「应用数学系 吴庆堂老师」）",
    "reupload": false,
    "evidence": {
@@ -85,8 +85,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "单元七 Continuous-time Martingales（随机过程、一致可积、连续时间鞅论、局部鞅、Doob–Meyer 分解、半鞅）；单元八 Brownian Motions（缩放随机游走、布朗运动、样本路径、指数鞅、多维布朗）；单元九 Stochastic Integrals（对鞅/半鞅/局部鞅的随机积分构造、Itô 公式、分部积分、鞅表示定理、测度变换、Girsanov、局部时）；单元十 Stochastic Differential Equations（解法与例子、存在唯一性、弱解与强解、Feynman–Kac）；单元十一 连续时间模型（等价局部鞅测度、完备性、Black–Scholes–Merton）；单元十二 对冲。",
-   "access": "NYCU OCW 免费公开，无需注册；中文（国语）授课；字幕未核对。",
+   "covers": "Unit 7 Continuous-time Martingales (stochastic processes, uniform integrability, continuous-time martingale theory, local martingales, Doob–Meyer decomposition, semimartingales); Unit 8 Brownian Motions (scaled random walks, Brownian motion, sample paths, exponential martingales, multidimensional Brownian motion); Unit 9 Stochastic Integrals (construction of stochastic integrals w.r.t. martingales/semimartingales/local martingales, Itô's formula, integration by parts, martingale representation theorem, change of measure, Girsanov's theorem, local time); Unit 10 Stochastic Differential Equations (solution methods and examples, existence and uniqueness, weak and strong solutions, Feynman–Kac); Unit 11 Continuous-Time Models (equivalent local martingale measures, completeness, Black–Scholes–Merton); Unit 12 Hedging.",
+   "access": "Free and open on NYCU OCW, no registration required; taught in Mandarin Chinese; subtitles unchecked.",
    "publisher": "国立阳明交通大学 开放课程（原交通大学应用数学系；页面署名「应用数学系 吴庆堂老师」）",
    "reupload": false,
    "evidence": {
@@ -99,7 +99,7 @@
  ],
  "topics": [
   {
-   "topic": "滤过",
+   "topic": "Filtrations",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "滤过与条件期望在中文 2-1／7-1 与张驰豪第 9 讲；英文 Lyons 第 3 章专讲 filtrations、停时与鞅。；连续时间鞅论必须先定义信息流/滤过与适应性，7.1 讲随机过程与滤过、7.3 讲连续时间鞅论；官方 OCW 视频完整可看，覆盖「滤过」。"
+   "note": "Filtrations and conditional expectation are in Chinese 2-1/7-1 and Zhang Chihao Lecture 9; English Lyons Ch. 3 is dedicated to filtrations, stopping times, and martingales; continuous-time martingale theory must first define information flow / filtrations and adaptedness, with 7.1 covering stochastic processes and filtrations and 7.3 covering continuous-time martingale theory; official OCW videos are complete and viewable, covering \"filtrations\"."
   },
   {
-   "topic": "Itô积分",
+   "topic": "Itô integration",
    "stage": "core",
    "zh": [
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 9-1 至 9-4 完整讲随机积分与 Itô 公式，张驰豪第 13 讲给简明版；英文 Lyons 第 5 章对应。；官方课用整个单元九讲随机积分的构造（简单过程逼近）与 Itô 公式，正是 Itô 积分的标准教学。"
+   "note": "Chinese 9-1 to 9-4 thoroughly cover stochastic integrals and Itô's formula, and Zhang Chihao Lecture 13 gives a concise version; English Lyons Ch. 5 corresponds.; The official course devotes an entire unit (9) to the construction of stochastic integrals (simple-process approximation) and Itô's formula, serving as standard instruction on Itô integration."
   },
   {
-   "topic": "随机微分方程",
+   "topic": "stochastic differential equations",
    "stage": "core",
    "zh": [
     {
@@ -178,7 +178,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 10-1 至 10-4 讲 SDE 解法、存在唯一性、弱／强解与 Feynman–Kac；英文 Lyons 第 8 章对应。；官方课单列 SDE 单元：解法、存在唯一性、弱解强解与 Feynman–Kac，覆盖简介里的「随机微分方程」。"
+   "note": "Chinese 10-1 to 10-4 teach SDE solution methods, existence and uniqueness, weak/strong solutions, and Feynman–Kac; English Lyons Ch. 8 corresponds.; The official course has a dedicated SDE unit: solution methods, existence and uniqueness, weak and strong solutions, and Feynman–Kac, covering \"stochastic differential equations\" in the summary."
   }
  ],
  "routes": {
@@ -297,7 +297,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "随机微积分与随机微分方程",
- "description": "滤过、Itô积分、随机微分方程；适用于部分金融与科学建模路线。",
+ "description": "Filtrations; Itô integration; stochastic differential equations; applies to selected quantitative finance and scientific modeling tracks",
  "applied_additions": [
   "review/pi-additions/M.6.3.2.json@82b0aeb447"
  ]

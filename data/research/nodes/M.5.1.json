@@ -2,11 +2,11 @@
  "id": "M.5.1",
  "resource": {
   "tier": "material",
-  "title": "Introduction to Set Theory — UCLA M114S lecture notes (作者个人课程页，Winter 2022)",
+  "title": "Introduction to Set Theory — UCLA M114S lecture notes (author's personal course page, Winter 2022)",
   "url": "https://math.berkeley.edu/~pglutz/114snotes.html",
   "lang": "en",
   "free": true,
-  "covers": "按讲的课程笔记，覆盖面与节点简介几乎一一对应：朴素集合论与 Russell 悖论、一阶逻辑与集合论公理（Extensionality/Comprehension 等）、关系、各类关系（等价/偏序）、函数、自然数到整数/有理数/实数的集合论重构、基数（可数/不可数、Cantor–Schröder–Bernstein、基数算术）、良序、序数（超限递归、序数算术）、累积层谱（rank）、选择公理及等价命题、独立性证明入门。每讲一个 PDF，附期中期末与答案。",
+  "covers": "Lecture-by-lecture course notes mapping almost one-to-one with the node summary: naive set theory and Russell's paradox, first-order logic and axioms of set theory (Extensionality/Comprehension, etc.), relations, types of relations (equivalence/partial order), functions, set-theoretic construction from natural numbers to integers/rationals/reals, cardinality (countable/uncountable, Cantor–Schröder–Bernstein, cardinal arithmetic), well-ordering, ordinals (transfinite recursion, ordinal arithmetic), cumulative hierarchy (rank), Axiom of Choice and equivalent statements, and introduction to independence proofs. One PDF per lecture, with midterms, finals, and solutions.",
   "verified": true
  },
  "zh_alt": null,

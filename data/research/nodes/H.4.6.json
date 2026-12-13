@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/10-450-process-dynamics-operations-and-control-spring-2006/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Lecture Notes、Assignments",
-  "covers": "Syllabus 的 Course Objectives 原文覆盖：过程动态建模（微分方程与传递函数框图）、单回路反馈控制的术语与方法、单回路控制器整定、串级/前馈/基于模型的结构改进反馈、传感器/阀门/变送器/控制器等硬件概述、频域响应与稳定性估计。对应简介的过程建模、PID 控制与参数整定、串级控制、前馈控制、控制阀与过程检测仪表。不覆盖：比值控制、解耦与多回路控制、时滞补偿（Smith 预估等）、DCS 与控制系统结构、阶跃响应辨识的工程流程在 syllabus 里没有单列。",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Lecture Notes, and Assignments.",
+  "covers": "Syllabus Course Objectives cover: process dynamic modeling (differential equations and transfer-function block diagrams), terminology and methods of single-loop feedback control, single-loop controller tuning, improving feedback with cascade/feedforward/model-based structures, overview of hardware such as sensors/valves/transmitters/controllers, and frequency-domain response and stability estimation. Matches process modeling, PID control and parameter tuning, cascade control, feedforward control, control valves, and process instrumentation. Not covered: ratio control, decoupling and multi-loop control, time-delay compensation (Smith predictor, etc.), DCS and control system architectures, and engineering workflows for step-response identification are not listed separately in the syllabus.",
   "publisher": "",
   "subtitles": "",
   "verified": true

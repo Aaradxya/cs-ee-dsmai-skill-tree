@@ -2,7 +2,7 @@
  "id": "N.2.1",
  "checkedAt": "2026-11-22",
  "name": "量子力学基础",
- "description": "波粒二象性、薛定谔方程、一维势阱与隧穿、谐振子、算符与测量、角动量与氢原子、自旋、全同粒子与泡利不相容。",
+ "description": "Wave-particle duality; Schrödinger equation; 1D potential wells & tunneling; harmonic oscillator; operators & measurement; angular momentum & hydrogen atom; spin; identical particles & Pauli exclusion",
  "sources": [
   {
    "key": "zh1",
@@ -12,11 +12,11 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "分集目录：3.2.8 光的波粒二象性、3.3.1 康普顿效应、3.4.1-3.4.4 氢原子光谱的规律/玻尔量子假设/氢原子的能量公式、4.3.2 海森伯不确定关系、4.4.2-4.4.4 自由粒子薛定谔方程/一般情况下的薛定谔方程/定态薛定谔方程、5.1.1 一维无限深方势阱中的粒子、5.2.1 一维方势垒-势垒贯穿、5.3.1-5.3.3 简谐振子、5.4.1 氢原子的薛定谔方程与量子数、5.4.2 氢原子电子的概率分布、5.5.2 电子自旋、6.1.1 四个量子数与泡利不相容原理。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者页面自述“感恩视频的老师们，搬运，侵删”并给出 https://www.icourse163.org/ 入口；共 93 P，未标注字幕。",
+   "covers": "Episode list: 3.2.8 wave-particle duality of light, 3.3.1 Compton effect, 3.4.1–3.4.4 regularities of hydrogen atomic spectrum / Bohr's quantum postulate / hydrogen atom energy formula, 4.3.2 Heisenberg uncertainty relation, 4.4.2–4.4.4 free-particle Schrödinger equation / general Schrödinger equation / time-independent Schrödinger equation, 5.1.1 particle in a 1D infinite square well, 5.2.1 1D square barrier–barrier tunneling, 5.3.1–5.3.3 harmonic oscillator, 5.4.1 Schrödinger equation of the hydrogen atom and quantum numbers, 5.4.2 probability distribution of electrons in the hydrogen atom, 5.5.2 electron spin, 6.1.1 four quantum numbers and Pauli exclusion principle.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader page states \"grateful to the teachers in the videos, re-upload, delete upon infringement\" and gives the https://www.icourse163.org/ portal; 93 parts total, subtitles not labeled.",
    "publisher": "北京理工大学（精品课）；B 站转载者（个人账号）",
    "reupload": true,
-   "official_search": "先查官方渠道：icourse163 上北理工的大学物理系列课（BIT-46002 力学与热学、BIT-20020 电磁学）可打开且为官方版，但本门“近代物理”未在 icourse163 上检索到可读页（页面要求登录且大纲不渲染）；爱课程资源共享课未检索。故依据本转载录像的分集目录。",
+   "official_search": "Official channels checked first: BIT's University Physics series on icourse163 (BIT-46002 Mechanics and Thermodynamics, BIT-20020 Electromagnetism) open and are official versions, but this \"Modern Physics\" course returned no readable page on icourse163 (page requires login and syllabus does not render); iCourses resource-sharing courses were not searched. Therefore, the episode directory of this re-uploaded recording is used as the basis.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1HG411H73N",
     "location": "分集目录（93 P）：3.2.8-光的波粒二象性、3.3.1-康普顿效应、4.4.2/4.4.3/4.4.4-自由粒子/一般情况/定态薛定谔方程、5.1.1-一维无限深方势阱中的粒子、5.2.1-一维方势垒-势垒贯穿、5.3.1/5.3.2/5.3.3-简谐振子、5.4.1-氢原子的薛定谔方程，量子数、5.5.2-电子自旋、6.1.1-四个量子数与泡利不相容原理",
@@ -31,11 +31,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "分集目录：1 讲 Stern–Gerlach 实验与内禀角动量、2 讲级连实验与线性矢量空间、4 讲基矢正交归一完备性与算符的矩阵形式、5 讲外积/算符本征值与本征矢/厄米算符、6 讲厄米算符性质、7 讲单个力学量的测量/力学量的取值、8 讲测量使体系塌缩到本征态/自旋矩阵、9 讲泡利矩阵、10-12 讲共同本征态/完备组/级联测量/不确定关系、21 讲一维谐振子代数解法、22 讲升降算符、35-44 讲角动量（经典转动、量子转动、自旋角动量、拉莫进动、Pauli 矩阵、本征值与升降算符）、56-57 讲两全同粒子的态与 Pauli 不相容原理及其观察效应。",
-   "access": "第三方转载，授权未核；B 站免费观看。上传者页面写“来源于网络”“高清修复”，未标授权与字幕。",
+   "covers": "Episode list: Lecture 1 Stern–Gerlach experiment and intrinsic angular momentum, Lecture 2 cascaded experiments and linear vector spaces, Lecture 4 orthonormality and completeness of basis vectors and matrix representation of operators, Lecture 5 outer product / eigenvalues and eigenvectors of operators / Hermitian operators, Lecture 6 properties of Hermitian operators, Lecture 7 measurement of a single observable / possible measurement outcomes, Lecture 8 measurement collapsing the system to an eigenstate / spin matrices, Lecture 9 Pauli matrices, Lectures 10–12 common eigenstates / complete set of commuting observables / cascaded measurements / uncertainty relations, Lecture 21 algebraic solution of 1D harmonic oscillator, Lecture 22 ladder operators, Lectures 35–44 angular momentum (classical rotation, quantum rotation, spin angular momentum, Larmor precession, Pauli matrices, eigenvalues and ladder operators), Lectures 56–57 states of two identical particles, Pauli exclusion principle, and its observable effects.",
+   "access": "Third-party re-upload; license unverified; free to watch on Bilibili. Uploader page states \"sourced from the internet\" and \"HD restoration\", without license or subtitle labels.",
    "publisher": "清华大学（庄鹏飞教授）；B 站上传者（个人账号）",
    "reupload": true,
-   "official_search": "先查官方渠道：清华大学的“现代量子力学”未在 icourse163/爱课程上检索到可读的官方开放页，学堂在线课程页脚本渲染读不到正文；故依据本转载录像的分集目录，仅用于补算符与测量、角动量、自旋、全同粒子。",
+   "official_search": "Official channels checked first: no readable official open page for Tsinghua University's \"Modern Quantum Mechanics\" was found on icourse163/iCourses, and XuetangX course pages are script-rendered so body text cannot be read; therefore, the episode directory of this re-uploaded recording is used only to supplement operators and measurement, angular momentum, spin, and identical particles.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1eD4y1t7Up",
     "location": "分集目录（67 P）：7.07 单个力学量的测量、力学量的取值；8.08 测量使体系塌缩到本征态、测量产生粒子、自旋矩阵；9.09 泡利矩阵；10.10 同时测量多个力学量、共同本征态；21.21 一维谐振子代数解法；35.35 角动量、经典转动；37.37 自旋角动量、自旋进动；43.43 角动量的本征值和本征态；56.56 两全同粒子的态、Pauli 不相容原理；57.57 全同性原理的观察效应",
@@ -50,8 +50,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Part 1 Basic Concepts：Lec 3 Particle Nature of Light and Wave Nature of Matter（Photoelectric Effect, Compton Scattering, Matter Waves）、Lec 4 de Broglie Wavelength、Lec 5 Equations for a Wavefunction, Schrödinger Equation、Lec 7 Wavepackets and Uncertainty、Lec 8 Expectation Values of Operators、Lec 9 Observables and Hermitian Operators；Part 2 Quantum Physics in One-dimensional Potentials（无限深势阱、有限方势阱、δ 势；Lec 13 Delta Function Potential, Simple Harmonic Oscillator；Lec 14-15 Algebraic Approach to the Simple Harmonic Oscillator；Lec 16 Step Potential 与散射态）；Part 3 一维散射、角动量与中心势（氢原子）。",
-   "access": "MIT OpenCourseWare 免费开放：讲义、视频讲座、习题与考试，无需注册；英文；讲次页可下载视频与 transcript（本轮未核字幕文件数）。",
+   "covers": "Part 1 Basic Concepts: Lec 3 Particle Nature of Light and Wave Nature of Matter (Photoelectric Effect, Compton Scattering, Matter Waves), Lec 4 de Broglie Wavelength, Lec 5 Equations for a Wavefunction, Schrödinger Equation, Lec 7 Wavepackets and Uncertainty, Lec 8 Expectation Values of Operators, Lec 9 Observables and Hermitian Operators; Part 2 Quantum Physics in One-dimensional Potentials (infinite potential well, finite square well, δ potential; Lec 13 Delta Function Potential, Simple Harmonic Oscillator; Lec 14–15 Algebraic Approach to the Simple Harmonic Oscillator; Lec 16 Step Potential and scattering states); Part 3 1D scattering, angular momentum, and central potentials (hydrogen atom).",
+   "access": "Free and open on MIT OpenCourseWare: lecture notes, video lectures, problem sets, and exams, no registration required; in English; session pages offer video and transcript downloads (subtitle file count unchecked in this round).",
    "publisher": "MIT OpenCourseWare（Prof. Barton Zwiebach）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Syllabus 的 Topics Covered：General Structure of Quantum Mechanics、Two-state Systems、Angular Momentum and Spin、The Radial Equation and Operator Methods、Addition of Angular Momentum、Introduction to the Quantum Mechanics of Identical Particles。",
-   "access": "MIT OpenCourseWare 免费开放：讲义、视频讲座、习题与考试，无需注册；英文；先修写明需完成 8.04。",
+   "covers": "Syllabus Topics Covered: General Structure of Quantum Mechanics, Two-state Systems, Angular Momentum and Spin, The Radial Equation and Operator Methods, Addition of Angular Momentum, Introduction to the Quantum Mechanics of Identical Particles.",
+   "access": "Free and open on MIT OpenCourseWare: lecture notes, video lectures, problem sets, and exams, no registration required; in English; prerequisites specify completion of 8.04.",
    "publisher": "MIT OpenCourseWare（Prof. Barton Zwiebach）",
    "reupload": false,
    "evidence": {
@@ -81,7 +81,7 @@
  ],
  "topics": [
   {
-   "topic": "波粒二象性",
+   "topic": "Wave-particle duality",
    "stage": "core",
    "zh": [
     {
@@ -99,7 +99,7 @@
    ]
   },
   {
-   "topic": "薛定谔方程",
+   "topic": "Schrödinger equation",
    "stage": "core",
    "zh": [
     {
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "topic": "一维势阱与隧穿",
+   "topic": "1D potential wells & tunneling",
    "stage": "core",
    "zh": [
     {
@@ -129,13 +129,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Part 2 Quantum Physics in One-dimensional Potentials（无限深势阱/有限方势阱/δ 势）；Lecture 16 Scattering States and the Step Potential（含 E<V₀ 的贯穿）",
+     "section": "Part 2 Quantum Physics in One-dimensional Potentials (infinite well / finite square well / delta potential); Lecture 16 Scattering States and the Step Potential (including tunneling for E<V₀)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "谐振子",
+   "topic": "harmonic oscillator",
    "stage": "core",
    "zh": [
     {
@@ -158,7 +158,7 @@
    ]
   },
   {
-   "topic": "算符与测量",
+   "topic": "operators & measurement",
    "stage": "core",
    "zh": [
     {
@@ -181,7 +181,7 @@
    ]
   },
   {
-   "topic": "角动量与氢原子",
+   "topic": "angular momentum & hydrogen atom",
    "stage": "core",
    "zh": [
     {
@@ -198,13 +198,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Part 3 One-dimensional Scattering, Angular Momentum & Central Potentials（角动量算符与对易关系、径向方程、氢原子）",
+     "section": "Part 3 One-dimensional Scattering, Angular Momentum & Central Potentials (angular momentum operators and commutation relations, radial equation, hydrogen atom)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "自旋",
+   "topic": "spin",
    "stage": "core",
    "zh": [
     {
@@ -227,7 +227,7 @@
    ]
   },
   {
-   "topic": "全同粒子与泡利不相容",
+   "topic": "identical particles & Pauli exclusion",
    "stage": "core",
    "zh": [
     {
@@ -270,11 +270,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Part 1（Lec 3-9：光电效应/康普顿/物质波→薛定谔方程→波包与不确定度→厄米算符与测量）→ Part 2（Lec 10-16：无限深势阱/有限方势阱/δ 势/谐振子/阶跃势）→ Part 3（角动量算符、径向方程与氢原子）读 8.04 的讲义与视频，做每讲习题。"
+     "read": "Read 8.04 notes and watch videos in order: Part 1 (Lec 3–9: photoelectric effect/Compton/matter waves → Schrödinger equation → wave packets and uncertainty → Hermitian operators and measurement) → Part 2 (Lec 10–16: infinite square well/finite square well/δ-potential/harmonic oscillator/step potential) → Part 3 (angular momentum operators, radial equation, and hydrogen atom); solve the exercises for each lecture."
     },
     {
      "source": "en2",
-     "read": "接着读 8.05 的 Two-state Systems 与 Angular Momentum and Spin（补自旋），再读 Introduction to the Quantum Mechanics of Identical Particles（全同粒子与 Pauli 不相容）；8.05 要求先修 8.04，顺序不能颠倒。"
+     "read": "Next read 8.05's Two-state Systems and Angular Momentum and Spin (adding spin), then Introduction to the Quantum Mechanics of Identical Particles (identical particles and Pauli exclusion); 8.05 requires 8.04 as a prerequisite, so the order cannot be reversed."
     }
    ],
    "gaps": []

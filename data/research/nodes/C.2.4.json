@@ -2,11 +2,11 @@
  "id": "C.2.4",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.033 Computer System Engineering（Spring 2022 课程站：日程、讲义与作业）",
+  "title": "MIT 6.033 Computer System Engineering (Spring 2022 course site: schedule, lecture notes, and assignments)",
   "url": "https://web.mit.edu/6.033/www/",
   "lang": "en",
   "free": true,
-  "covers": "日程含 LEC 7 OS Performance (Storage)、LEC 15 Reliability、LEC 16 Transactions、LEC 17 Logging、LEC 19 Distributed Transactions、LEC 20 Replication，以及 GFS、ZFS、Raft、一致性等 recitation 与 hands-on logging/MapReduce 作业，对应日志、崩溃一致性、可靠性、分布式存储接口与复制。",
+  "covers": "The schedule includes LEC 7 OS Performance (Storage), LEC 15 Reliability, LEC 16 Transactions, LEC 17 Logging, LEC 19 Distributed Transactions, and LEC 20 Replication, along with recitations on GFS, ZFS, Raft, and consistency, plus hands-on logging/MapReduce assignments covering logging, crash consistency, reliability, distributed storage interfaces, and replication.",
   "verified": true
  },
  "zh_alt": null,

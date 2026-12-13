@@ -2,7 +2,7 @@
  "id": "H.2.7",
  "checkedAt": "2026-11-22",
  "name": "集成电路制造工艺",
- "description": "晶圆与洁净室、氧化、光刻、刻蚀、扩散与离子注入、薄膜沉积、金属化与化学机械抛光、CMOS工艺集成、良率与工艺监控。",
+ "description": "Wafers & cleanrooms; oxidation; photolithography; etching; diffusion & ion implantation; thin-film deposition; metallization & CMP; CMOS process integration; yield & process monitoring",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "九章大纲：第一章 概述（1.1 半导体产业、1.4 集成电路工艺基础）；第二章 洁净技术（2.1 洁净度概述、2.2 尘埃来源与测量、2.3 净化设备与洁净工作室、2.4 清洗技术）；第三章 半导体材料（3.3 晶面与晶向、3.6 单晶硅的制备、3.7 晶圆加工）；第四章 硅平面工艺流程（4.1 双极型、4.2 MOS、4.3 CMOS、4.4 Bi-CMOS）；第五章 薄膜制备（5.1 氧化膜的制备、5.2 化学气相淀积、5.3 外延生长、5.4 物理汽相淀积）；第六章 光刻技术（6.2 光刻工艺、6.3 气相成底膜、6.4 旋转涂胶、6.5 软烘、6.6 对准、6.7 分辨率、6.8 光刻设备、6.9 曝光后烘焙/显影/坚膜、6.10 先进的光刻技术、6.11 刻蚀工艺、6.12 光刻质量检测）；第七章 掺杂技术（7.1 扩散、7.2 离子注入）；第八章 金属化与平坦（8.1 欧姆接触、8.2 金属布线、8.3 金属膜的制备、8.4 平坦化、8.5 铜金属化）；第九章 芯片封装技术。没有良率与工艺监控章节。",
-   "access": "国家高等教育智慧教育平台上的爱课程（中国大学MOOC）课程页，课程大纲渲染成文本、逐章逐节可读；学习需在开课平台注册（课程 47 周，2026/03/02–2027/01/25 开课中），平台注册与证书是否收费本轮未逐项核对（free 记 null）。",
+   "covers": "Nine-chapter syllabus: Ch. 1 Overview (1.1 semiconductor industry, 1.4 IC fabrication basics); Ch. 2 Cleanroom Technology (2.1 cleanliness overview, 2.2 particle sources and measurement, 2.3 purification equipment and cleanrooms, 2.4 cleaning techniques); Ch. 3 Semiconductor Materials (3.3 crystal planes and orientations, 3.6 monocrystalline silicon growth, 3.7 wafer processing); Ch. 4 Silicon Planar Process Flow (4.1 bipolar, 4.2 MOS, 4.3 CMOS, 4.4 Bi-CMOS); Ch. 5 Thin-Film Deposition (5.1 oxide film growth, 5.2 CVD, 5.3 epitaxy, 5.4 PVD); Ch. 6 Lithography (6.2 lithography process, 6.3 HMDS priming, 6.4 spin coating, 6.5 soft bake, 6.6 alignment, 6.7 resolution, 6.8 lithography equipment, 6.9 PEB/development/hard bake, 6.10 advanced lithography, 6.11 etching, 6.12 lithography quality inspection); Ch. 7 Doping (7.1 diffusion, 7.2 ion implantation); Ch. 8 Metallization and Planarization (8.1 ohmic contacts, 8.2 metal interconnects, 8.3 metal film deposition, 8.4 planarization, 8.5 copper metallization); Ch. 9 Chip Packaging. No chapters on yield or process monitoring.",
+   "access": "iCourse (Chinese University MOOC) course page on the National Smart Education Platform for Higher Education; the syllabus is rendered as text and readable chapter by chapter and section by section; studying requires registration on the host platform (47 weeks, running 2026/03/02–2027/01/25). Whether platform registration or certificates incur fees was not verified item by item in this round (free set to null).",
    "publisher": "北京信息职业技术学院（爱课程/中国大学MOOC；开课教师 陈强、王瑞）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程概述自述：硅单晶与硅片的制备、热氧化、扩散、离子注入、PVD、CVD、光刻、刻蚀、金属化与多层互连、工艺集成、现代 Si CMOS IC 工艺特性与工艺流程，并有工艺仿真实践。概述未提洁净室、化学机械抛光与良率/工艺监控。",
-   "access": "中国大学MOOC 免费注册学习（认证证书付费）；课程大纲/逐讲目录需登录、脚本取不到，只核到公开概述与参考教材清单，因此只能作补充（partial）。",
+   "covers": "Course overview states: silicon single-crystal and wafer preparation, thermal oxidation, diffusion, ion implantation, PVD, CVD, photolithography, etching, metallization and multi-level interconnects, process integration, characteristics and process flow of modern Si CMOS IC technology, plus process simulation labs. The overview does not mention cleanrooms, chemical mechanical planarization, or yield/process monitoring.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate paid); course syllabus/lecture list requires login and is unreachable via script, so only the public overview and reference textbook list were verified, making it supplementary (partial) only.",
    "publisher": "西安电子科技大学（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "26 讲课堂内容表（Process Flow and Crystallography、Chemical Safety and Cleaning、Photolithography Basics/Tools、Wet/Dry Etching、PVD、Diffusion、Ion Implantation、Oxidation、CVD、ALD、Fabrication of MOSFET、Process Integration、Cleanroom Fab）。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程手册不是教学材料，只用来对照工艺模块的英文写法与讲解顺序。",
+   "covers": "26-lecture topic list (Process Flow and Crystallography, Chemical Safety and Cleaning, Photolithography Basics/Tools, Wet/Dry Etching, PVD, Diffusion, Ion Implantation, Oxidation, CVD, ALD, Fabrication of MOSFET, Process Integration, Cleanroom Fab). Treated as reference only under the new rules; does not count toward coverage.",
+   "access": "Free public PDF; course handbook is not instructional material, used only to cross-check English phrasing of process modules and presentation order.",
    "publisher": "上海科技大学 信息科学与技术学院（课程代码 EE124）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "Ch.2 现代 CMOS 工艺（2.5 阱、2.7 栅氧与假栅、2.12 BEOL）、Ch.3 晶体生长与晶圆制备、Ch.4 洁净室/清洗/吸杂/良率（4.2 洁净厂房、4.3 清洗、4.6 芯片制造良率建模、4.7 参数良率与工艺控制）、Ch.5 光刻、Ch.6 半导体/绝缘体界面与氧化、Ch.7 掺杂扩散、Ch.8 离子注入、Ch.9 刻蚀与 CMP（9.11 CMP）、Ch.10 沉积技术、Ch.11 后段互连工艺。",
-   "access": "正版由 Cambridge University Press 出版（付费）；作者主页经出版社同意提供限量免费版（灰度、无章末习题，需填问卷后下载）。此处核到 Cambridge 官网 frontmatter PDF 的完整目录，正文未读。",
+   "covers": "Ch.2 Modern CMOS Process (2.5 wells, 2.7 gate oxide and dummy gate, 2.12 BEOL), Ch.3 Crystal Growth and Wafer Preparation, Ch.4 Cleanrooms/Cleaning/Gettering/Yield (4.2 cleanroom facilities, 4.3 cleaning, 4.6 IC manufacturing yield modeling, 4.7 parametric yield and process control), Ch.5 Lithography, Ch.6 Semiconductor/Insulator Interfaces and Oxidation, Ch.7 Dopant Diffusion, Ch.8 Ion Implantation, Ch.9 Etching and CMP (9.11 CMP), Ch.10 Deposition Techniques, Ch.11 Back-End Interconnect Processing.",
+   "access": "Formally published by Cambridge University Press (paid); author's homepage provides a limited free edition with publisher permission (grayscale, without end-of-chapter exercises, requires filling out a questionnaire to download). Verified the complete TOC from Cambridge's official frontmatter PDF here; main text not read.",
    "publisher": "James D. Plummer, Peter B. Griffin / Cambridge University Press",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "ELEC4520 Integrated Circuit Fabrication Technology 课程大纲（香港科技大学 ECE）—— 仅作参考",
+   "title": "ELEC4520 Integrated Circuit Fabrication Technology course syllabus (HKUST ECE) — for reference only",
    "url": "https://ece.hkust.edu.hk/sites/default/files/Course%20Syllabi_202104/ELEC4520.pdf",
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "12 个讲授主题（清洁室、氧化、光刻、刻蚀、掺杂、CVD、金属化、工艺仿真、隔离、工艺集成、器件表征）与 10 个实验。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程大纲不是教学材料，只用来核对英文术语与实验顺序。",
+   "covers": "12 lecture topics (cleanroom, oxidation, lithography, etching, doping, CVD, metallization, process simulation, isolation, process integration, device characterization) and 10 labs. Treated as reference only under the new rules; does not count toward coverage.",
+   "access": "Free public PDF; course syllabus is not instructional material, used only to verify English terminology and lab ordering.",
    "publisher": "The Hong Kong University of Science and Technology (ECE)",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "晶圆与洁净室",
+   "topic": "Wafers & cleanrooms",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "topic": "氧化",
+   "topic": "oxidation",
    "stage": "core",
    "zh": [
     {
@@ -143,7 +143,7 @@
    ]
   },
   {
-   "topic": "光刻",
+   "topic": "photolithography",
    "stage": "core",
    "zh": [
     {
@@ -160,13 +160,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.5 Lithography（5.5 曝光系统建模、5.6 光刻胶建模、5.7 分辨率增强：离轴/浸没/OPC/多重图形）",
+     "section": "Ch. 5 Lithography (5.5 exposure system modeling, 5.6 photoresist modeling, 5.7 resolution enhancement: off-axis/immersion/OPC/multiple patterning)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "刻蚀",
+   "topic": "etching",
    "stage": "core",
    "zh": [
     {
@@ -183,14 +183,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.9 Etching Technologies and CMP（9.2 湿法、9.3 等离子刻蚀基础、9.4 等离子化学、9.10 ALE）",
+     "section": "Ch. 9 Etching Technologies and CMP (9.2 wet etching, 9.3 plasma etching fundamentals, 9.4 plasma chemistry, 9.10 ALE)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧刻蚀只作为光刻章的一节（6.11），没有干法/湿法、选择比、各向异性的分节展开；英文侧是独立一章。"
+   "note": "On the Chinese side, etching is only one section (6.11) inside the lithography chapter, without separate sections elaborating on dry/wet etching, selectivity, and anisotropy; on the English side, it is a standalone chapter."
   },
   {
-   "topic": "扩散与离子注入",
+   "topic": "diffusion & ion implantation",
    "stage": "core",
    "zh": [
     {
@@ -207,13 +207,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.7 Doping in Semiconductors（7.3–7.7、7.18）、Ch.8 Ion Implantation（8.3、8.6、8.8 损伤与退火）",
+     "section": "Ch. 7 Doping in Semiconductors (7.3–7.7, 7.18), Ch. 8 Ion Implantation (8.3, 8.6, 8.8 damage and annealing)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "薄膜沉积",
+   "topic": "thin-film deposition",
    "stage": "core",
    "zh": [
     {
@@ -234,10 +234,10 @@
      "extent": "covered"
     }
    ],
-   "note": "en1 第 10 章只有章名可核，节级目录没有出现在 frontmatter 抽样里。"
+   "note": "Only the chapter title of en1 Ch. 10 is verifiable; section-level contents did not appear in the frontmatter sample."
   },
   {
-   "topic": "金属化与化学机械抛光",
+   "topic": "metallization & CMP",
    "stage": "core",
    "zh": [
     {
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "topic": "CMOS工艺集成",
+   "topic": "CMOS process integration",
    "stage": "core",
    "zh": [
     {
@@ -277,13 +277,13 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.2 Modern CMOS Technology（2.2 器件结构、2.5 阱、2.7 栅氧与假栅、2.8 LDD 与源漏、2.12 BEOL、2.13 FinFET）",
+     "section": "Ch. 2 Modern CMOS Technology (2.2 device structure, 2.5 wells, 2.7 gate oxide and dummy gate, 2.8 LDD and source/drain, 2.12 BEOL, 2.13 FinFET)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "良率与工艺监控",
+   "topic": "yield & process monitoring",
    "stage": "core",
    "zh": [],
    "en": [
@@ -293,7 +293,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课的九章里没有良率与工艺监控（第六章只有“6.12 光刻质量检测”，范围太窄），西电 MOOC 概述也未提，中文按缺口处理。"
+   "note": "None of the nine chapters of this Chinese course covers yield and process monitoring (Ch. 6 only has \"6.12 Lithography Quality Inspection\", which is too narrow), nor does Xidian's MOOC overview mention it, so Chinese is treated as a gap."
   }
  ],
  "routes": {
@@ -310,7 +310,7 @@
     }
    ],
    "gaps": [
-    "良率与工艺监控"
+    "yield & process monitoring"
    ]
   },
   "en": {
@@ -318,7 +318,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Plummer & Griffin 章序精读（限量免费版或正版）：Ch.3 晶圆制备 → Ch.4 洁净室/清洗/吸杂/良率（4.6、4.7）→ Ch.5 光刻 → Ch.6 氧化 → Ch.7 扩散 → Ch.8 离子注入 → Ch.9 刻蚀与 CMP（9.11）→ Ch.10 沉积 → Ch.11 互连 → Ch.2 现代 CMOS 工艺集成。"
+     "read": "Read Plummer & Griffin in chapter order (limited free edition or official copy): Ch. 3 wafer preparation → Ch. 4 cleanrooms/cleaning/gettering/yield (4.6, 4.7) → Ch. 5 lithography → Ch. 6 oxidation → Ch. 7 diffusion → Ch. 8 ion implantation → Ch. 9 etching and CMP (9.11) → Ch. 10 deposition → Ch. 11 interconnects → Ch. 2 modern CMOS process integration."
     }
    ],
    "gaps": []
@@ -371,9 +371,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "良率与工艺监控",
+   "topic": "yield & process monitoring",
    "source": "en1",
-   "reason": "中文这门九章工艺课没有良率章（第六章只有“光刻质量检测”一节），西电 MOOC 概述也未提；英文 Plummer & Griffin 4.6 Modeling Yield in Chip Manufacturing 与 4.7 Parametric Yield: Manufacturing Process Control 是专节，直接补这一块。",
+   "reason": "This nine-chapter Chinese fabrication process course has no yield chapter (Ch. 6 only has a section on \"lithography quality inspection\"), and Xidian University's MOOC overview does not mention it either; English Plummer & Griffin 4.6 Modeling Yield in Chip Manufacturing and 4.7 Parametric Yield: Manufacturing Process Control are dedicated sections that directly fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

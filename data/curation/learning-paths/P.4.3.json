@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Refactoring.Guru — Design Patterns 与 Refactoring（22 个经典模式 + 重构目录）",
+   "title": "Refactoring.Guru — Design Patterns and Refactoring (22 classic patterns + refactoring catalog)",
    "url": "https://refactoring.guru/design-patterns",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "站点声明“List of 22 classic design patterns, grouped by their intent”，按创建型/结构型/行为型组织，每个模式含意图、问题、解决方案、类图与多语言示例；另有 Refactoring 板块（代码坏味与逐条重构手法）。覆盖设计模式、接口与职责划分、重构，并以类图表达结构；不系统讲 GRASP 式职责分配，也不讲 UML 全图型。",
-   "access": "在线教程免费，无需注册；电子书与付费课程另计。",
+   "covers": "The site declares 'List of 22 classic design patterns, grouped by their intent', organized into creational/structural/behavioral categories, each pattern featuring intent, problem, solution, class diagram, and multi-language examples; also includes a Refactoring section (code smells and step-by-step refactoring techniques). Covers design patterns, interfaces and responsibility partitioning, and refactoring, expressing structure via class diagrams; does not systematically teach GRASP-style responsibility assignment or the full set of UML diagram types.",
+   "access": "Online tutorial is free, no registration required; e-book and paid courses priced separately.",
    "publisher": "Alexander Shvets（Refactoring.Guru）",
    "evidence": {
     "url": "https://refactoring.guru/design-patterns",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文译文：设计模式定义、按意图分组的 22 种经典模式目录，每个模式的意图/适用场景/类图/示例代码；同站另有重构（代码坏味与手法）板块。覆盖模式、接口设计与重构；职责分配（GRASP）只有隐含体现，UML 只到类图。",
-   "access": "在线教程免费，无需注册；中文电子书与课程另行收费。",
+   "covers": "Chinese translation: definition of design patterns, catalog of 22 classic patterns grouped by intent, with intent, applicability, class diagrams, and sample code for each; the same site includes a refactoring section (code smells and techniques). Covers patterns, interface design, and refactoring; responsibility assignment (GRASP) is only implicit, and UML goes only as far as class diagrams.",
+   "access": "Online tutorial is free, no registration required; Chinese e-book and courses are priced separately.",
    "publisher": "Alexander Shvets 原着，Refactoring.Guru 中文站翻译",
    "evidence": {
     "url": "https://refactoringguru.cn/design-patterns",
@@ -44,8 +44,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "课程页列出的教材目录中，第 5 章为“面向对象开发方法”（第 4 章为结构化开发方法）。章节标题可核，正文未打开，职责分配（GRASP）、UML 图型与设计原则在章内的具体覆盖面未核。",
-   "access": "教材需购买（北京大学出版社 2024，价格未核、未购买）；章节表引自北大 MOOC 课页。",
+   "covers": "In the textbook table of contents listed on the course page, Chapter 5 is \"Object-Oriented Development Methods\" (Chapter 4 is Structured Development Methods). The chapter title is verifiable, while the body text has not been opened; specific coverage of responsibility assignment (GRASP), UML diagram types, and design principles within the chapter has not been verified.",
+   "access": "Textbook requires purchase (Peking University Press, 2024; price not verified, not purchased); chapter list cited from the PKU MOOC course page.",
    "publisher": "北京大学出版社",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "高教社官方目录：单元 2 系统的功能需求建模（2.1 用例图概述与主要组件、2.2 识别参与者、2.3 识别用例、2.4 用例间关系——泛化/包含、2.5 用例文档与活动图）；单元 3 系统的静态建模（3.1 类的表示、3.2 类图——类关系表示法、关联重数与代码映射、如何建模类图，3.3 对象图，3.4 包图）；单元 4 系统的动态建模（4.1 顺序图——消息、对象创建与销毁、主要用途，4.2 协作图及其与顺序图的区别，4.3 状态图的定义、建模过程与代码映射）。全书以任务驱动组织，每个单元有引例、任务实施与拓展训练。",
-   "access": "需购买，高教社玄书平台标价 52.00 元（未购买）；另有配套数字课程在智慧职教平台，需登录、未核对。简体中文。",
+   "covers": "Official Higher Education Press TOC: Unit 2 Functional Requirements Modeling of Systems (2.1 Overview and main components of use case diagrams, 2.2 Identifying actors, 2.3 Identifying use cases, 2.4 Relationships among use cases—generalization/include, 2.5 Use case documentation and activity diagrams); Unit 3 Static Modeling of Systems (3.1 Class representation, 3.2 Class diagrams—relationship notation, association multiplicity and code mapping, how to model class diagrams, 3.3 Object diagrams, 3.4 Package diagrams); Unit 4 Dynamic Modeling of Systems (4.1 Sequence diagrams—messages, object creation and destruction, primary uses, 4.2 Collaboration diagrams and their differences from sequence diagrams, 4.3 Definition, modeling process, and code mapping of state diagrams). The book is task-driven, with each unit containing an introductory case, task execution, and extension exercises.",
+   "access": "Requires purchase, Higher Education Press Xuanshu platform lists 52.00 CNY (not purchased); a companion digital course is also on the Smart Vocational Education (ICVE) platform, requiring login and not verified. Simplified Chinese.",
    "publisher": "高等教育出版社（玄书为高教社官方产品信息检索系统）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "逐条讲 GRASP 九种“通用职责分配软件模式”：1 信息专家（谁拥有完成职责所需信息就把职责给谁）、2 创造者（A 是 B 的聚合/容器/持有初始化信息/记录实例/频繁使用时由 A 创建 B）、3 控制器、4 低耦合、5 高内聚、6 多态、7 纯虚构、8 间接性、9 变化预防（含与迪米特法则的关系）。每条给出适用判断条件与对耦合内聚的影响。",
-   "access": "免费阅读，无需注册；简体中文。博客文章（2014 年），不是课程。",
+   "covers": "Covers the nine GRASP \"General Responsibility Assignment Software Patterns\" one by one: 1. Information Expert (assign responsibility to whoever has the information needed to fulfill it), 2. Creator (A creates B if A aggregates/contains B, holds initialization data, records instances, or closely uses B), 3. Controller, 4. Low Coupling, 5. High Cohesion, 6. Polymorphism, 7. Pure Fabrication, 8. Indirection, 9. Protected Variations (including its relation to the Law of Demeter). Gives applicability criteria and impact on coupling/cohesion for each pattern.",
+   "access": "Free to read, no registration required; Simplified Chinese. Blog post (2014), not a course.",
    "publisher": "个人技术博客“驻足云端 / Halt in Air”（carecraft.github.io），属设计模式随笔系列的一篇",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "清华社官方书目页的“简明目录”逐章列出：第 7 章 什么是敏捷设计、第 8 章 单一职责原则（SRP）、第 9 章 开放-关闭原则（OCP）、第 10 章 里氏替换原则（LSP）、第 11 章 依赖倒置原则（DIP）、第 12 章 接口隔离原则（ISP）、第 20 章 包的设计原则。即 SOLID 五原则各占一章，另加包内聚/耦合的设计原则。",
-   "access": "需购买，清华大学出版社标价 159 元（未购买，仅核对官方书目页与目录）；简体中文。",
+   "covers": "The official Tsinghua University Press book page's 'Concise Table of Contents' lists chapter by chapter: Ch. 7 What Is Agile Design, Ch. 8 Single Responsibility Principle (SRP), Ch. 9 Open-Closed Principle (OCP), Ch. 10 Liskov Substitution Principle (LSP), Ch. 11 Dependency Inversion Principle (DIP), Ch. 12 Interface Segregation Principle (ISP), and Ch. 20 Principles of Package Design. That is, each of the five SOLID principles has its own chapter, plus package cohesion/coupling design principles.",
+   "access": "Requires purchase, Tsinghua University Press lists 159 CNY (not purchased, only verified official bibliographic page and TOC); Simplified Chinese.",
    "publisher": "清华大学出版社（作者为 SOLID 五原则提出者 Robert C. Martin）",
    "reupload": false,
    "evidence": {
@@ -113,13 +113,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "GRASP Design Principles — CSCI 5448 Object-Oriented Analysis and Design 课程讲义（Danya Rao, University of Colorado Boulder）",
+   "title": "GRASP Design Principles — CSCI 5448 Object-Oriented Analysis and Design lecture notes (Danya Rao, University of Colorado Boulder)",
    "url": "https://home.cs.colorado.edu/~kena/classes/5448/f12/presentation-materials/rao.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "30 页讲义：先定义 responsibility（由单个对象承担或由一组对象协作承担），再逐条讲 9 个 GRASP 模式——Creator、Information Expert、Low Coupling、Controller、High Cohesion、Indirection、Polymorphism、Protected Variations、Pure Fabrication，并强调“从问题域识别对象与职责，再定类与方法”的职责驱动设计路线。",
-   "access": "免费公开 PDF（CU Boulder 课程材料页），无需注册；英文。",
+   "covers": "30-page lecture notes: first defines responsibility (borne by a single object or collaboratively by a group of objects), then walks through the 9 GRASP patterns one by one — Creator, Information Expert, Low Coupling, Controller, High Cohesion, Indirection, Polymorphism, Protected Variations, Pure Fabrication — emphasizing a responsibility-driven design approach of \"identifying objects and responsibilities from the problem domain before defining classes and methods\".",
+   "access": "Free public PDF (CU Boulder course materials page), no registration required; in English.",
    "publisher": "University of Colorado Boulder，CSCI 5448 课程讲义（讲义作者 Danya Rao）",
    "reupload": false,
    "evidence": {
@@ -132,13 +132,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "uml-diagrams.org — UML diagram tutorials and reference（各类 UML 图的教学页与示例）",
+   "title": "uml-diagrams.org — UML diagram tutorials and reference (tutorial pages and examples for various UML diagrams)",
    "url": "https://www.uml-diagrams.org/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "按图种组织的 UML 教学/参考站：Class Diagrams、Composite Structures、Packages、Components、Deployments、Use Case Diagrams、Activities、State Machines、Sequence Diagrams、Communications、Timing Diagrams、Interaction Overviews、Profiles，每类有概念说明、记法说明与示例图，并解释 UML 与过程无关（不是开发过程）。",
-   "access": "免费阅读，无需注册；英文。（站点证书链在命令行校验下报错，用 curl -k 打开，内容正常。）",
+   "covers": "UML teaching/reference site organized by diagram type: Class Diagrams, Composite Structures, Packages, Components, Deployments, Use Case Diagrams, Activities, State Machines, Sequence Diagrams, Communications, Timing Diagrams, Interaction Overviews, and Profiles, each with concept explanations, notation guides, and example diagrams, explaining that UML is process-independent (not a development methodology).",
+   "access": "Free to read, no registration required; in English. (Site certificate chain failed CLI verification; opened with curl -k and content is normal.)",
    "publisher": "uml-diagrams.org（UML 教学/参考站）",
    "reupload": false,
    "evidence": {
@@ -151,13 +151,13 @@
   {
    "key": "r7-en3",
    "lang": "en",
-   "title": "A Solid Guide to SOLID Principles（Baeldung，含每条原则的独立教程与 Java 例子）",
+   "title": "A Solid Guide to SOLID Principles (Baeldung, with individual tutorials and Java examples for each principle)",
    "url": "https://www.baeldung.com/solid-principles",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "先说明为什么需要 SOLID，再逐条讲 Single Responsibility、Open/Closed、Liskov Substitution、Interface Segregation、Dependency Inversion，每条链到带 Java 代码的独立教程（如“Single Responsibility Principle in Java”“Liskov Substitution Principle in Java”）。",
-   "access": "免费阅读，无需注册；英文。教程站文章，不是课程。",
+   "covers": "First explains why SOLID is needed, then covers Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion one-by-one, each linking to a dedicated tutorial with Java code (e.g., 'Single Responsibility Principle in Java', 'Liskov Substitution Principle in Java').",
+   "access": "Free to read, no registration required; in English. Tutorial-site article, not a course.",
    "publisher": "Baeldung（Java 技术教程站）",
    "reupload": false,
    "evidence": {
@@ -175,8 +175,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "4.1 内聚、4.2 耦合、4.3 数据封装与信息隐藏、4.4 类的继承、4.5 类的聚合、4.6 类的关联、4.7 多态与动态绑定、4.8 OO 范型、4.9 UML；5.1 用例建模、5.2 用例图、5.3 类建模、5.4 动态建模；6.1 软件系统设计、6.2 面向对象设计。",
-   "access": "中国大学MOOC 页面只有课程概述与授课大纲，本轮未确认注册入口、当前学期是否开放及免费状态，free 置 null，条件待核；大纲可用于核对讲次。",
+   "covers": "4.1 Cohesion, 4.2 Coupling, 4.3 Data Encapsulation and Information Hiding, 4.4 Class Inheritance, 4.5 Class Aggregation, 4.6 Class Association, 4.7 Polymorphism and Dynamic Binding, 4.8 OO Paradigm, 4.9 UML; 5.1 Use Case Modeling, 5.2 Use Case Diagrams, 5.3 Class Modeling, 5.4 Dynamic Modeling; 6.1 Software System Design, 6.2 Object-Oriented Design.",
+   "access": "Chinese University MOOC page only shows course overview and syllabus; registration entry, current term availability, and free status were not confirmed in this round, so free is set to null with conditions pending verification; syllabus can be used to verify lecture topics.",
    "publisher": "东北大学《软件工程》课程团队（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -194,8 +194,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "7 种 UML 图的用途与画法要点：类图（类/接口/继承/聚合/关联）、序列图（对象/消息/时间顺序）、组件图（组件/接口/依赖）、部署图（节点/配置/物理结构）、用例图（参与者/用例/交互）、状态图（状态/转换/事件）、活动图（活动/控制流/执行路径）。",
-   "access": "百度开发者中心公开中文文章，无需注册；短文，不是课程。",
+   "covers": "Purpose and drawing essentials for 7 UML diagrams: class diagram (classes/interfaces/inheritance/aggregation/association), sequence diagram (objects/messages/chronological order), component diagram (components/interfaces/dependencies), deployment diagram (nodes/configurations/physical structure), use case diagram (actors/use cases/interactions), state diagram (states/transitions/events), and activity diagram (activities/control flow/execution paths).",
+   "access": "Public Chinese article on Baidu Developer Center, no registration required; short article, not a course.",
    "publisher": "百度开发者中心（作者 rousong）",
    "reupload": false,
    "evidence": {
@@ -213,8 +213,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "SOLID 五原则：单一职责 SRP（一个类只对一个角色负责，易测试/易维护）、开闭 OCP（对扩展开放、对修改关闭，用工厂/多态改造）、里氏替换 LSP（子类可替换父类且不改变行为）、接口隔离 ISP（大接口拆小，实现类只依赖需要的接口）、依赖倒置 DIP（高层依赖抽象而非低层实现，用接口解耦）；每条配代码示例与重构前后对比。",
-   "access": "作者博客公开中文全文，无需注册；文章不是课程。",
+   "covers": "The five SOLID principles: Single Responsibility SRP (a class should have only one responsibility/stakeholder, easing testing and maintenance), Open/Closed OCP (open for extension, closed for modification, refactored with factories/polymorphism), Liskov Substitution LSP (subclasses can replace superclasses without altering behavior), Interface Segregation ISP (split large interfaces into smaller ones so implementations depend only on what they need), Dependency Inversion DIP (high-level modules depend on abstractions rather than low-level implementations, decoupling via interfaces); each paired with code examples and before/after refactoring comparisons.",
+   "access": "Chinese full text publicly available on the author's blog, no registration required; article, not a course.",
    "publisher": "众里千寻（everfind.github.io）",
    "reupload": false,
    "evidence": {
@@ -232,8 +232,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "统一软件过程 RUP：风险驱动、基于 UML 与构件式架构的迭代递增过程；RUP 最佳实践（迭代开发、管理需求、构件架构、用 UML 可视化建模、持续验证质量、管理变更）；敏捷过程 XP/Scrum/MSF；选择和实施软件过程。",
-   "access": "上海交大课程站公开 PDF，无需注册；中文；课程讲义，不是视频。",
+   "covers": "Rational Unified Process RUP: a risk-driven, iterative and incremental process based on UML and component-based architecture; RUP best practices (iterative development, managing requirements, component-based architecture, visual modeling with UML, continuously verifying quality, managing changes); Agile processes XP/Scrum/MSF; selecting and implementing software processes.",
+   "access": "Public PDF on an SJTU course site, no registration required; in Chinese; lecture notes, not video.",
    "publisher": "上海交通大学 沈备军（软件过程与管理课程）",
    "reupload": false,
    "evidence": {
@@ -246,7 +246,7 @@
  ],
  "topics": [
   {
-   "topic": "职责分配",
+   "topic": "Responsibility assignment",
    "stage": "core",
    "zh": [
     {
@@ -263,7 +263,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "各模式的“职责/协作对象”段与类图（无 GRASP 专门章节）",
+     "section": "\"Responsibilities / Collaborations\" sections and class diagrams across patterns (no dedicated GRASP chapter)",
      "extent": "partial"
     },
     {
@@ -272,7 +272,7 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有系统讲 GRASP（信息专家、创建者、低耦合高内聚）的正文：英文靠模式的职责描述，中文靠未核的教材章节。；旧记录里中文只有“面向对象开发方法”一章的泛称，没有职责分配。这篇中文长文把 GRASP 九条职责分配规则逐条讲清，并给出“什么时候把职责给 A 而不给 B”的判断条件（如创建者的五个条件），足以支撑职责分配这个点；B 站没有对应的中文课程，中文侧以它为准，另配 r7-zh3 第 20 章的包级职责/耦合原则做延伸。；旧记录英文侧只在“各模式的职责/协作对象”段里间接涉及职责，没有 GRASP。这份大学课程讲义先定义 responsibility，再逐条给出 9 个职责分配模式的判据，正好补上“职责分配”这一条。"
+   "note": "Neither language has substantive text systematically teaching GRASP (Information Expert, Creator, Low Coupling, High Cohesion): English relies on pattern responsibility descriptions, and Chinese relies on unverified textbook chapters.; Previously the Chinese side only had a generic reference to an \"object-oriented development methods\" chapter without responsibility assignment. This long Chinese article explains all nine GRASP responsibility-assignment rules one by one and gives criteria for \"when to assign responsibility to A rather than B\" (such as the five conditions for Creator), sufficient to support responsibility assignment; there is no corresponding Chinese course on Bilibili, so the Chinese side relies on this article paired with r7-zh3 Ch. 20's package-level responsibility/coupling principles as an extension.; Previously the English side only touched on responsibilities indirectly in the \"Responsibilities/Collaborators\" section of each pattern without covering GRASP. This university lecture handout first defines responsibility and then gives criteria for all 9 responsibility-assignment patterns one by one, directly filling in \"responsibility assignment.\""
   },
   {
    "topic": "UML",
@@ -302,19 +302,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "各模式的类图（UML 类图子集）",
+     "section": "Class diagrams for each pattern (subset of UML class diagrams)",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Class Diagrams / Use Case Diagrams / Sequence Diagrams / State Machines / Activities / Components / Deployments / Packages 各教学页",
+     "section": "Tutorial pages for Class Diagrams / Use Case Diagrams / Sequence Diagrams / State Machines / Activities / Components / Deployments / Packages",
      "extent": "covered"
     }
    ],
-   "note": "两语言都只有类图，没有用例图/顺序图/状态图/活动图的系统讲解（那部分在 P.4.2 的 Cornell CS 5150 Lecture 4）。；这条要求的是会用 UML 表达分析与设计，教材按“功能需求建模→静态建模→动态建模”三个单元把用例图、活动图、类图、对象图、包图、顺序图、协作图、状态图的记法与建模步骤分开讲，每个单元都有引例和任务实施，不是只讲类图。；旧记录英文侧只有设计模式里的类图子集。uml-diagrams.org 按图种逐页讲概念、记法和示例，把 UML 从“类图”扩到用例图、顺序图、状态机、活动图、组件图、部署图、包图，覆盖该知识点。；UML 图型先用百度 7 图短文把类图、序列图、组件图、部署图、用例图、状态图、活动图的用途与画法要点列清楚；再用 SJTU 第2讲把 UML 放回 RUP 的「Model Visually (UML)」最佳实践与迭代过程。东北大学 4.9/5.1–5.4 的 UML/用例/类/动态建模讲次可作扩展，但其 free 已置 null、条件待核；免费正文由这两份公开材料承担。"
+   "note": "Both languages only have class diagrams, with no systematic instruction on use case/sequence/state/activity diagrams (that portion is in Cornell CS 5150 Lecture 4 under P.4.2).; This item requires being able to express analysis and design with UML. The textbook divides into three units—\"functional requirements modeling → static modeling → dynamic modeling\"—covering notation and modeling steps separately for use case, activity, class, object, package, sequence, collaboration, and state diagrams, with motivating examples and task implementations in each unit rather than covering only class diagrams.; Previously the English side only had the subset of class diagrams within design patterns. uml-diagrams.org covers concepts, notation, and examples page by page for each diagram type, expanding UML from \"class diagrams\" to use case, sequence, state machine, activity, component, deployment, and package diagrams to cover this topic.; For UML diagram types, first use Baidu's short 7-diagram article to clarify the purpose and drawing essentials of class, sequence, component, deployment, use case, state, and activity diagrams; then use SJTU Lecture 2 to situate UML within RUP's \"Model Visually (UML)\" best practice and iterative process. NEU 4.9/5.1–5.4 lectures on UML/use-case/class/dynamic modeling can serve as extensions, but with free set to null and terms pending verification, these two public materials carry the free body content."
   },
   {
-   "topic": "接口",
+   "topic": "interfaces",
    "stage": "core",
    "zh": [
     {
@@ -326,14 +326,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "模式目录中的接口式实现（Strategy/Adapter/Factory 等）",
+     "section": "Interface-based implementations in the pattern catalog (Strategy/Adapter/Factory, etc.)",
      "extent": "covered"
     }
    ],
-   "note": "接口作为设计手段在两语言的模式示例里反复出现，但没有独立的“接口设计”章节。"
+   "note": "Interfaces as a design tool appear repeatedly across pattern examples in both languages, though there is no standalone \"interface design\" chapter."
   },
   {
-   "topic": "设计原则",
+   "topic": "design principles",
    "stage": "core",
    "zh": [
     {
@@ -355,19 +355,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "模式动机中隐含的设计原则，无 SOLID 专章",
+     "section": "Design principles implied in pattern motivations; no dedicated SOLID chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en3",
-     "section": "The Reason for SOLID Principles 及五条原则各自教程",
+     "section": "The Reason for SOLID Principles and individual tutorials for the five principles",
      "extent": "covered"
     }
    ],
-   "note": "两语言的这个来源都不单列 SOLID/设计原则，只在模式动机里体现。；SOLID 五个原则在中文版里各占一章（第 8–12 章），前面第 7 章先讲“什么是坏设计（僵化、脆弱、牢固、粘滞）”引出这些原则，后面第 20 章把同样的原则推到包一级。旧记录里中文只有“模式动机中隐含的原则”，现在是逐章教学。；旧记录英文侧只有“模式动机中隐含的设计原则”。Baeldung 的 SOLID 指南逐条讲五个原则并配 Java 代码例子（如 SRP 的独立教程），补上成体系的设计原则教学。；设计原则分三层：GRASP 九条讲「职责给谁」，SOLID 五条讲「类/接口怎么依赖」，内聚/耦合/封装是底层判据。GRASP 与 SOLID 都有免费中文正文与代码示例；东北大学 4.1–4.3 可作扩展，但其 free 已置 null、条件待核。这样不再依赖付费的《敏捷软件开发》第 7–12 章。"
+   "note": "This source in both languages does not list SOLID/design principles separately, reflecting them only in pattern motivations.; The five SOLID principles each occupy a chapter in the Chinese edition (Ch. 8–12), preceded by Ch. 7 on \"what is bad design (rigidity, fragility, immobility, viscosity)\" to motivate the principles, and followed by Ch. 20 extending the same principles to the package level. Previously the Chinese record only had \"principles implied in pattern motivations\"; now it has chapter-by-chapter instruction.; Previously the English side only had \"design principles implied in pattern motivations.\" Baeldung's SOLID guide covers each of the five principles with Java code examples (e.g., dedicated tutorials like SRP), providing systematic instruction on design principles.; Design principles have three layers: the nine GRASP patterns address \"who gets the responsibility,\" the five SOLID principles address \"how classes/interfaces depend on each other,\" and cohesion/coupling/encapsulation are the underlying criteria. Both GRASP and SOLID have free Chinese text and code examples; NEU 4.1–4.3 can serve as an extension, but with free set to null and terms pending verification. This eliminates reliance on the paid Agile Software Development Ch. 7–12."
   },
   {
-   "topic": "模式与重构",
+   "topic": "design patterns & refactoring",
    "stage": "core",
    "zh": [
     {
@@ -379,7 +379,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "22 个模式目录与 Refactoring 板块",
+     "section": "Catalog of 22 patterns and Refactoring section",
      "extent": "covered"
     }
    ],
@@ -422,19 +422,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "设计模式总述→按分类读 22 个模式（含类图与代码）→Refactoring 板块"
+     "read": "Design patterns overview → read all 22 patterns by category (with class diagrams and code) → Refactoring section"
     },
     {
      "source": "r7-en1",
-     "read": "按讲义顺序过 9 个 GRASP 模式，对每个模式在自己项目的类图上找一个该用没用的地方并改掉"
+     "read": "Work through the 9 GRASP patterns in lecture-note order, find one place in your own project's class diagram where each pattern was needed but omitted, and refactor it."
     },
     {
      "source": "r7-en2",
-     "read": "按图种读概念与记法页，每个图种用同一案例画一张图并对照示例检查记法（尤其顺序图的消息与状态机的迁移）"
+     "read": "Read the concept and notation pages by diagram type, draw one diagram per type using the same case study, and check notation against examples (especially messages in sequence diagrams and transitions in state machines)."
     },
     {
      "source": "r7-en3",
-     "read": "读 SOLID 总述与五条原则的独立教程，把每条原则用一个 Java 反例→重构的例子写进笔记"
+     "read": "Read the SOLID overview and the standalone tutorials for the five principles, and write one Java counterexample → refactored example for each principle into your notes."
     }
    ],
    "gaps": []
@@ -587,7 +587,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "软件设计与面向对象分析设计",
- "description": "职责分配、UML、接口、设计原则、模式与重构。",
+ "description": "Responsibility assignment; UML; interfaces; design principles; design patterns & refactoring",
  "applied_additions": [
   "review/pi-additions/P.4.3.json",
   "review/video-engineering-additions/P.4.3.json@0ed004d086"

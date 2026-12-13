@@ -2,7 +2,7 @@
  "id": "E.3.4",
  "checkedAt": "2026-11-22",
  "name": "高电压技术",
- "description": "气体放电理论、液体与固体电介质击穿、绝缘子与沿面放电、高电压试验设备与测量、绝缘预防性试验、雷电过电压与防雷保护、内部过电压、绝缘配合。",
+ "description": "Gas discharge theory; liquid & solid dielectric breakdown; insulators & surface flashover; high-voltage test equipment & measurement; preventive insulation testing; lightning overvoltages & surge protection; switching overvoltages; insulation coordination",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "整门课 11 章、逐节可读：第一章 电介质的极化、电导和损耗（2.1–2.4）；第二章 气体介质的电气强度（3.1 带电粒子的产生 … 3.5 汤逊理论、3.6 巴申特性曲线、3.7 流注理论和先导主放电理论、3.8 电晕、3.9 极性效应、3.10 冲击电压作用下气隙击穿、3.12 大气条件对气隙击穿电压的影响、3.13–3.14 提高气隙击穿电压的措施、3.15 沿面放电—干闪、3.16 沿面放电—污闪、3.17 绝缘子串上的电压分布）；第三章 液体和固体介质的电气特性（4.1–4.2 液体放电理论、4.3 固体放电理论、4.4 电介质老化）；第四章 电气设备绝缘预防性试验（5.2 绝缘电阻和吸收比的测量、5.3–5.4 泄漏电流测量、5.5 介质损失角正切值测量、5.6 局部放电的测量、5.7 电压分布测量试验）；第五章 绝缘的高压试验（6.1 工频交流耐压试验、6.2 直流耐压试验、6.3 冲击耐压试验、6.4 高电压测量技术）；第六章 输电线路和绕组中的波过程（7.1–7.11）；第七章 雷电及防雷设备（8.1 雷电参数、8.2–8.3 直击雷防护设备、8.4 保护间隙和管型避雷器、8.5–8.6 阀型与磁吹避雷器、8.7 氧化锌避雷器、8.8 防雷接地）；第八章 输电线路防雷（9.1–9.5）；第九章 发电厂变电站防雷（10.1–10.5）；第十章 内部过电压（11.1–11.7，含切空载长线、合空载线路、切空载变压器、弧光接地、工频过电压、谐振过电压）；第十一章 绝缘配合（12.1–12.4）。简介八项全部有对应讲次。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览课程简介与逐章大纲，无需注册；课程在学银在线开课（2026/08/21–2027/02/21，27 周，开课中），观看视频需在开课平台注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。课程页自述除各节视频外提供 PPT、章节训练、课程电子教材与“直流电场气体间隙耐压试验”虚拟仿真。",
+   "covers": "All 11 chapters of the course, readable section by section: Chapter 1 polarization, conductivity, and loss of dielectrics (2.1–2.4); Chapter 2 electrical strength of gaseous dielectrics (3.1 generation of charged particles … 3.5 Townsend theory, 3.6 Paschen curve, 3.7 streamer theory and leader-main discharge theory, 3.8 corona, 3.9 polarity effect, 3.10 air-gap breakdown under impulse voltage, 3.12 influence of atmospheric conditions on air-gap breakdown voltage, 3.13–3.14 measures to increase air-gap breakdown voltage, 3.15 surface discharge—dry flashover, 3.16 surface discharge—pollution flashover, 3.17 voltage distribution along insulator strings); Chapter 3 electrical characteristics of liquid and solid dielectrics (4.1–4.2 liquid breakdown theory, 4.3 solid breakdown theory, 4.4 dielectric aging); Chapter 4 preventive insulation testing of electrical equipment (5.2 insulation resistance and absorption ratio measurement, 5.3–5.4 leakage current measurement, 5.5 dielectric loss tangent measurement, 5.6 partial discharge measurement, 5.7 voltage distribution measurement tests); Chapter 5 high-voltage insulation tests (6.1 power-frequency AC withstand voltage test, 6.2 DC withstand voltage test, 6.3 impulse withstand voltage test, 6.4 high-voltage measurement techniques); Chapter 6 wave processes on transmission lines and windings (7.1–7.11); Chapter 7 lightning and lightning protection equipment (8.1 lightning parameters, 8.2–8.3 direct-stroke protection devices, 8.4 protective gaps and expulsion arresters, 8.5–8.6 valve-type and magnetic-blowout arresters, 8.7 zinc oxide arresters, 8.8 lightning protection grounding); Chapter 8 transmission line lightning protection (9.1–9.5); Chapter 9 power plant and substation lightning protection (10.1–10.5); Chapter 10 internal overvoltages (11.1–11.7, including switching off unloaded long lines, energizing unloaded lines, switching off unloaded transformers, arcing ground faults, power-frequency overvoltages, resonant overvoltages); Chapter 11 insulation coordination (12.1–12.4). All eight topics in the overview have corresponding lectures.",
+   "access": "Free to browse the course description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page without registration; hosted on Xueyin Online (2026/08/21–2027/02/21, 27 weeks, in progress), watching videos requires registration on the host platform, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified. Course page states that in addition to section videos, it provides PPTs, chapter drills, a course e-textbook, and a \"DC electric field gas-gap withstand voltage test\" virtual simulation.",
    "publisher": "长春工程学院（开课高校）；主讲 刘望来、马莹、周珊、李心达、卫一、杨鸣、张红云",
    "reupload": false,
    "evidence": {
@@ -25,13 +25,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "High Voltage Engineering — Lecture Notes（PSR Engineering College, Sivakasi, Dept. of EEE, Dr. M. Carmel Sobia；课程 191EE72）",
+   "title": "High Voltage Engineering — Lecture Notes (PSR Engineering College, Sivakasi, Dept. of EEE, Dr. M. Carmel Sobia; Course 191EE72)",
    "url": "https://psr.edu.in/wp-content/uploads/2023/06/High-Voltage-Engineering.pdf",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "学院自编讲义，五个单元逐单元列出正文：Unit I Over voltages in electrical power system（外部过电压成因、雷电、操作过电压 switching surges、暂时过电压、行波折反射、EMI/EMC 防护）；Unit II Dielectric breakdown（均匀/不均匀场气体击穿、Penning effect、电晕、真空击穿、纯净与工业液体中的 conduction/breakdown 与油质维护、固体与复合介质击穿机理、绝缘材料应用）；Unit III Generation of high voltages and high currents（交流/直流/冲击/操作电压与冲击电流的产生、冲击发生器控制）；Unit IV Measurement of high voltages and high currents（直流/交流/冲击电压与电流测量、数字化测量技术）；Unit V High voltage testing & insulation coordination（按 IEC/印度标准的设备试验：绝缘子、断路器、套管、隔离开关、变压器的工频/冲击/直流试验，绝缘配合）。覆盖气体放电理论、液体与固体电介质击穿、高电压试验设备与测量、内部过电压（操作/暂时过电压部分）、雷电过电压与防雷保护、绝缘配合六项；绝缘子只作为试验对象出现（Unit V 试验绝缘子），没有沿面放电/污闪的专节；非破坏性（预防性）试验未成章，属 partial。",
-   "access": "PSR Engineering College 官网公开 PDF，免费下载，无需登录；英文，正文可读（含课程 outcomes、单元正文与考题）。",
+   "covers": "College-authored lecture notes with readable text across all five units: Unit I Over voltages in electrical power system (causes of external overvoltages, lightning, switching surges, temporary overvoltages, traveling-wave reflection/refraction, EMI/EMC protection); Unit II Dielectric breakdown (gas breakdown in uniform/non-uniform fields, Penning effect, corona, vacuum breakdown, conduction/breakdown in pure and commercial liquids and oil maintenance, breakdown mechanisms in solid and composite dielectrics, applications of insulating materials); Unit III Generation of high voltages and high currents (generation of AC/DC/impulse/switching voltages and impulse currents, impulse generator control); Unit IV Measurement of high voltages and high currents (DC/AC/impulse voltage and current measurement, digital measurement techniques); Unit V High voltage testing & insulation coordination (equipment testing per IEC/Indian standards: power-frequency/impulse/DC tests on insulators, circuit breakers, bushings, isolators, and transformers, plus insulation coordination). Covers six items: gas discharge theory, liquid and solid dielectric breakdown, HV test equipment and measurement, internal overvoltages (switching/temporary overvoltages), lightning overvoltages and lightning protection, and insulation coordination; insulators appear only as test objects (testing insulators in Unit V), with no dedicated section on surface flashover / pollution flashover; non-destructive (preventive) testing lacks a dedicated chapter and is partial.",
+   "access": "Public PDF on the official PSR Engineering College website, free to download, no login required; in English, readable body text (includes course outcomes, unit text, and exam questions).",
    "publisher": "PSR Engineering College, Sivakasi（Autonomous Institution Affiliated to Anna University），Department of EEE",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "High Voltage Engineering Fundamentals, 2nd Edition（E. Kuffel, W. S. Zaengl, J. Kuffel；Elsevier/Newnes 产品页目录）",
+   "title": "High Voltage Engineering Fundamentals, 2nd Edition (E. Kuffel, W. S. Zaengl, J. Kuffel; Elsevier/Newnes product page table of contents)",
    "url": "https://shop.elsevier.com/books/high-voltage-engineering-fundamentals/kuffel/978-0-7506-3634-6",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "出版社 Table of contents 逐章列出：Generation of high voltages；Measurement of high voltages；Electrostatic fields and field stress control；Electrical breakdown in gases；Breakdown in solid and liquid bielectrics；Non-destructive insulation test techniques；Overvoltages, testing procedures and insulation coordination；Design and testing of external insulation。补 en1 缺的两项：预防性（非破坏性）绝缘试验技术（第 6 章）、绝缘子与外绝缘的沿面放电/外绝缘设计与试验（第 8 章）；第 7 章同时给过电压（含操作过电压）与绝缘配合的完整处理。",
-   "access": "Elsevier Shop 在售纸本/电子版，需购买（价格本轮未核）；只核到章级目录，正文未读。",
+   "covers": "Publisher Table of contents listed chapter-by-chapter: Generation of high voltages; Measurement of high voltages; Electrostatic fields and field stress control; Electrical breakdown in gases; Breakdown in solid and liquid bielectrics; Non-destructive insulation test techniques; Overvoltages, testing procedures and insulation coordination; Design and testing of external insulation. Fills two gaps missing from en1: non-destructive (preventive) insulation test techniques (Chapter 6), and surface flashover / external insulation design and testing for insulators (Chapter 8); Chapter 7 also gives a complete treatment of overvoltages (including switching overvoltages) and insulation coordination.",
+   "access": "Print/e-book for sale on Elsevier Shop, purchase required (price unchecked in this round); only chapter-level table of contents verified, body text unread.",
    "publisher": "Elsevier（Newnes）",
    "reupload": false,
    "evidence": {
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "气体放电理论",
+   "topic": "Gas discharge theory",
    "stage": "core",
    "zh": [
     {
@@ -82,10 +82,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把汤逊/巴申/流注三套理论单列小节；英文讲义走“均匀场—不均匀场—Penning 效应—电晕—真空击穿”的工程主线，教材章补理论推导。"
+   "note": "Chinese gives dedicated subsections to the three theories (Townsend/Paschen/streamer); English notes follow an engineering thread of \"uniform field—non-uniform field—Penning effect—corona—vacuum breakdown\", with the textbook chapter supplementing theoretical derivations."
   },
   {
-   "topic": "液体与固体电介质击穿",
+   "topic": "liquid & solid dielectric breakdown",
    "stage": "core",
    "zh": [
     {
@@ -106,10 +106,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中英都把液体（含油质）与固体（含复合介质、treeing/tracking）分开讲；中文另讲极化/电导/损耗作为前置。"
+   "note": "Both Chinese and English separate liquids (including oils) and solids (including composites, treeing/tracking); Chinese additionally teaches polarization/conductivity/loss as prerequisites."
   },
   {
-   "topic": "绝缘子与沿面放电",
+   "topic": "insulators & surface flashover",
    "stage": "core",
    "zh": [
     {
@@ -126,14 +126,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit V：High voltage testing of insulators（只把绝缘子当试验对象，无沿面放电机理）",
+     "section": "Unit V: High voltage testing of insulators (treats insulators solely as test objects; no surface flashover mechanism)",
      "extent": "partial"
     }
    ],
-   "note": "英文免费讲义没有沿面放电机理，靠教材外绝缘章；正文未读，只核到章级。"
+   "note": "Free English notes lack surface-discharge mechanisms and rely on the textbook's external-insulation chapter; body text unread, verified only at chapter level."
   },
   {
-   "topic": "高电压试验设备与测量",
+   "topic": "high-voltage test equipment & measurement",
    "stage": "core",
    "zh": [
     {
@@ -145,7 +145,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Unit III Generation of high voltages and high currents（AC/DC/impulse/switching 电压与冲击电流的产生、冲击发生器控制）、Unit IV Measurement of high voltages and high currents（含 Digital techniques in high voltage measurement）",
+     "section": "Unit III Generation of high voltages and high currents (generation of AC/DC/impulse/switching voltages and impulse currents, impulse generator control), Unit IV Measurement of high voltages and high currents (including Digital techniques in high voltage measurement)",
      "extent": "covered"
     },
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言的划分一致：先产生（交流/直流/冲击），再测量（含数字化测量）。"
+   "note": "The division is consistent across both languages: generation first (AC/DC/impulse), then measurement (including digital measurement)."
   },
   {
-   "topic": "绝缘预防性试验",
+   "topic": "preventive insulation testing",
    "stage": "core",
    "zh": [
     {
@@ -174,14 +174,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit II/Unit V 只提到 dielectric losses、ageing 与按标准的耐压试验，没有绝缘电阻/吸收比、泄漏电流、介损等非破坏性试验的专节",
+     "section": "Unit II / Unit V only mention dielectric losses, ageing, and standard-based withstand tests; no dedicated section on non-destructive tests such as insulation resistance / absorption ratio, leakage current, or dielectric dissipation factor",
      "extent": "partial"
     }
    ],
-   "note": "这一项是英文免费讲义的明显短板，靠 Kuffel 第 6 章补齐（只核到章级目录）。"
+   "note": "This item is an obvious weakness of the free English notes, filled in by Kuffel Ch. 6 (verified only at the chapter-TOC level)."
   },
   {
-   "topic": "雷电过电压与防雷保护",
+   "topic": "lightning overvoltages & surge protection",
    "stage": "core",
    "zh": [
     {
@@ -193,7 +193,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Unit I：Causes of over voltages … Lightning … protection against overvoltages（含行波折反射）；Unit V 的绝缘子/套管试验",
+     "section": "Unit I: Causes of over voltages … Lightning … protection against overvoltages (including traveling-wave reflection and refraction); insulator/bushing testing in Unit V",
      "extent": "covered"
     },
     {
@@ -202,10 +202,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按“雷电参数→防雷设备→线路防雷→发电厂变电站防雷”三层展开；英文讲义侧重过电压成因与防护概念。"
+   "note": "Chinese unfolds in three layers: \"lightning parameters -> lightning protection devices -> line lightning protection -> power plant/substation lightning protection\"; English notes emphasize overvoltage causes and protection concepts."
   },
   {
-   "topic": "内部过电压",
+   "topic": "switching overvoltages",
    "stage": "core",
    "zh": [
     {
@@ -222,14 +222,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit I：switching surges and temporary overvoltages（只有成因与概念，没有按操作类型分节）",
+     "section": "Unit I: switching surges and temporary overvoltages (causes and concepts only; not subdivided by switching operation type)",
      "extent": "partial"
     }
    ],
-   "note": "中文按操作类型逐节（切空线/合空线/切空变/弧光接地/工频/谐振）；英文教材章级覆盖，正文未读。"
+   "note": "Chinese goes section by section by switching operation type (dropping unloaded lines / energizing unloaded lines / dropping unloaded transformers / arcing ground / power-frequency / resonance); the English textbook covers at the chapter level, body text unread."
   },
   {
-   "topic": "绝缘配合",
+   "topic": "insulation coordination",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中英都从“概念—中性点运行方式/接地方式—惯用法—具体配合”来讲。"
+   "note": "Both Chinese and English teach from \"concepts—neutral-point operation/grounding modes—conventions—specific coordination\"."
   }
  ],
  "routes": {
@@ -269,11 +269,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "用 PSR 讲义按单元学：Unit I 过电压（雷电、操作与暂时过电压、行波折反射）→ Unit II 介质击穿（气体均匀/不均匀场、Penning、电晕、真空；液体与油质；固体与复合介质）→ Unit III 高压与冲击的产生 → Unit IV 高压与电流的测量 → Unit V 按标准的设备试验与绝缘配合。每单元配讲义末尾的考点问题自测。"
+     "read": "Study by unit using the PSR lecture notes: Unit I overvoltages (lightning, switching, and temporary overvoltages; traveling-wave reflection and refraction) → Unit II dielectric breakdown (uniform/non-uniform fields in gases, Penning effect, corona, vacuum; liquids and oil quality; solid and composite dielectrics) → Unit III generation of high voltages and impulses → Unit IV measurement of high voltages and currents → Unit V standard-based equipment testing and insulation coordination. Self-test with the exam questions at the end of each unit."
     },
     {
      "source": "en2",
-     "read": "在讲义之后补两处并按需查证：第 6 章 Non-destructive insulation test techniques（对应中文的预防性试验：绝缘电阻、介损、局放等非破坏性试验的方法与判据）、第 8 章 Design and testing of external insulation（绝缘子与外绝缘的沿面放电、污秽与试验）；第 7 章 Overvoltages, testing procedures and insulation coordination 用于把内过电压与绝缘配合读细。"
+     "read": "After the lecture notes, fill in two sections and verify as needed: Ch. 6 Non-destructive insulation test techniques (corresponding to preventive testing in Chinese: methods and criteria for insulation resistance, dielectric loss, partial discharge, etc.) and Ch. 8 Design and testing of external insulation (surface flashover, pollution, and testing of insulators and external insulation); Ch. 7 Overvoltages, testing procedures and insulation coordination provides deeper coverage of internal overvoltages and insulation coordination."
     }
    ],
    "gaps": []

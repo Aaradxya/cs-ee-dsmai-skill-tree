@@ -2,11 +2,11 @@
  "id": "S.2.2",
  "resource": {
   "tier": "website",
-  "title": "CS155 Computer and Network Security（Stanford，Spring 2026；讲义 slides 与论文阅读清单全部公开）",
+  "title": "CS155 Computer and Network Security (Stanford, Spring 2026; lecture slides and paper reading list all public)",
   "url": "https://cs155.stanford.edu/",
   "lang": "en",
   "free": true,
-  "covers": "Part 1 系统安全（控制流劫持、隔离/沙箱、硬件与微架构安全）；Part 2 Web 与传输安全（Web 安全模型、XSS/SQLi/CSRF 与防御、Cookie 会话、HTTPS 的目标与陷阱/TLS 攻击）；Part 3 “Network Security and Privacy” 依次是 BGP 安全（部分部署）、DNS 缓存投毒、DNSSEC/NSEC3 评测、distributed firewalls（分段/边界防护）、Bro 实时入侵检测、DoS 与 DDoS 放大攻击与防御、IP traceback。协议攻击面、分段与防火墙、入侵检测、传输保护、网络监测都有对应讲义。",
+  "covers": "Part 1 System Security (control-flow hijacking, isolation/sandboxing, hardware and microarchitectural security); Part 2 Web and Transport Security (Web security model, XSS/SQLi/CSRF and defenses, cookies/sessions, HTTPS goals and pitfalls / TLS attacks); Part 3 'Network Security and Privacy' sequentially covers BGP security (partial deployment), DNS cache poisoning, DNSSEC/NSEC3 evaluation, distributed firewalls (segmentation/perimeter defense), Bro real-time intrusion detection, DoS and DDoS amplification attacks and defenses, and IP traceback. Protocol attack surfaces, segmentation and firewalls, intrusion detection, transport protection, and network monitoring all have corresponding lecture notes.",
   "verified": true
  },
  "zh_alt": null,

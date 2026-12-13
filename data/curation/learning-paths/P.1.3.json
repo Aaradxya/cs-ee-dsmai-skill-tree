@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "OCaml Programming: Correct + Efficient + Beautiful（Cornell CS 3110 官方开放教材）",
+   "title": "OCaml Programming: Correct + Efficient + Beautiful (Cornell CS 3110 official open textbook)",
    "url": "https://cs3110.github.io/textbook/cover.html",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：第 2 章 The Basics of OCaml（表达式、函数、调试）、第 3 章 Data and Types（3.1 Lists、3.2 Variants、3.4 Records and Tuples、3.5 Advanced Pattern Matching、3.9 Algebraic Data Types）、第 4 章 Higher-Order Programming（4.1 Higher-Order Functions 起）、第 5 章 Module Systems（5.6 Functional Data Structures）、第 6 章 Mutability。覆盖不可变（持久）数据、高阶函数、模式匹配与抽象机制；不含逻辑式/规则查询（Prolog）。",
-   "access": "免费在线教材，无需注册；配套视频在 YouTube（书中链接），练习可本地做。",
+   "covers": "TOC verified: Ch. 2 The Basics of OCaml (expressions, functions, debugging), Ch. 3 Data and Types (3.1 Lists, 3.2 Variants, 3.4 Records and Tuples, 3.5 Advanced Pattern Matching, 3.9 Algebraic Data Types), Ch. 4 Higher-Order Programming (starting at 4.1 Higher-Order Functions), Ch. 5 Module Systems (5.6 Functional Data Structures), Ch. 6 Mutability. Covers immutable (persistent) data, higher-order functions, pattern matching, and abstraction mechanisms; excludes logic/rule-based querying (Prolog).",
+   "access": "Free online textbook, no registration required; companion videos on YouTube (linked in book), exercises runnable locally.",
    "publisher": "Cornell University（CS 3110 教学团队）",
    "evidence": {
     "url": "https://cs3110.github.io/textbook/cover.html",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Learn Prolog Now!（Blackburn, Bos, Striegnitz；作者站点免费在线版）",
+   "title": "Learn Prolog Now! (Blackburn, Bos, Striegnitz; free online edition on authors' site)",
    "url": "http://www.learnprolognow.org/lpnpage.php?pageid=online",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "12 章目录核对：Chapter 1 Facts, Rules, and Queries、Chapter 2 Unification and Proof Search、Chapter 3 Recursion、Chapter 4 Lists、Chapter 5 Arithmetic、Chapter 10 Cuts and Negation、Chapter 11 Database Manipulation and Collecting Solutions 等。补英文侧“规则与查询式表达”。",
-   "access": "免费在线版（站点重定向到 let.rug.nl 的镜像页），无需注册；另有纸质版（付费）。",
+   "covers": "12-chapter TOC verified: Chapter 1 Facts, Rules, and Queries, Chapter 2 Unification and Proof Search, Chapter 3 Recursion, Chapter 4 Lists, Chapter 5 Arithmetic, Chapter 10 Cuts and Negation, Chapter 11 Database Manipulation and Collecting Solutions, etc. Supplements the English side on \"rule- and query-based expression\".",
+   "access": "Free online edition (site redirects to a mirror page on let.rug.nl), no registration required; print edition also available (paid).",
    "publisher": "Patrick Blackburn、Johan Bos、Kristina Striegnitz",
    "evidence": {
     "url": "http://www.learnprolognow.org/lpnpage.php?pageid=online",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：1.6 高阶函数、1.7 递归函数、3.2 函数式编程、3.4 组合语言的解释器、3.5 抽象语言的解释器、4.2 隐式序列、4.3 声明式编程。覆盖高阶函数、递归、流（惰性序列）与声明式/逻辑式查询表达；不含 OCaml/Haskell 式的模式匹配，也不系统讲不可变数据结构。",
-   "access": "免费中文译文（网页），部分代码与术语保留英文；无视频。",
+   "covers": "Verified TOC: 1.6 higher-order functions, 1.7 recursive functions, 3.2 functional programming, 3.4 interpreters for languages with combinations, 3.5 interpreters for languages with abstraction, 4.2 implicit sequences, 4.3 declarative programming. Covers higher-order functions, recursion, streams (lazy sequences), and declarative/logic query expressions; excludes OCaml/Haskell-style pattern matching and does not systematically cover immutable data structures.",
+   "access": "Free Chinese translation (webpage), with some code and terms kept in English; no videos.",
    "publisher": "John DeNero 等（UC Berkeley CS 61A 教材），中文译者 CS Five",
    "evidence": {
     "url": "https://composingprograms.netlify.app/",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 3 章 变量与可变性（默认不可变）、第 4 章 认识所有权（所有权/借用/生命周期，即不可变数据的管理）、第 6 章 枚举和模式匹配（match、if let）、第 19 章 模式匹配（所有模式语法与可反驳性）。补中文侧的模式匹配与不可变数据。",
-   "access": "免费在线（官方书的社区中文译本），无需注册；练习需本地 Rust 工具链。",
+   "covers": "Ch. 3 Variables and Mutability (immutable by default), Ch. 4 Understanding Ownership (ownership/borrowing/lifetimes, i.e., managing immutable data), Ch. 6 Enums and Pattern Matching (match, if let), Ch. 19 Pattern Matching (all pattern syntax and refutability). Supplements pattern matching and immutable data on the Chinese side.",
+   "access": "Free online (community Chinese translation of the official book), no registration required; exercises require a local Rust toolchain.",
    "publisher": "Steve Klabnik、Carol Nichols、Chris Krycho（No Starch Press），中文译本由 Rust 中文社区维护",
    "evidence": {
     "url": "https://kaisery.github.io/trpl-zh-cn/ch06-00-enums.html",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "不可变数据",
+   "topic": "Immutable data",
    "stage": "core",
    "zh": [
     {
@@ -90,14 +90,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "5.6 Functional Data Structures、第 6 章 Mutability 对照",
+     "section": "5.6 Functional Data Structures, Ch. 6 Mutability comparison",
      "extent": "covered"
     }
    ],
-   "note": "中文侧用 Python 的流只讲到不可变序列的用法，真正“默认不可变＋共享结构”的讲解靠 Rust 书（所有权与借用）。"
+   "note": "Chinese streams in Python only cover immutable-sequence usage; true \"immutable-by-default + shared structure\" instruction relies on the Rust book (ownership and borrowing)."
   },
   {
-   "topic": "高阶函数",
+   "topic": "higher-order functions",
    "stage": "core",
    "zh": [
     {
@@ -109,14 +109,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 4 章 Higher-Order Programming（含 map/filter/currying）",
+     "section": "Chapter 4 Higher-Order Programming (including map/filter/currying)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "模式匹配",
+   "topic": "pattern matching",
    "stage": "core",
    "zh": [
     {
@@ -132,10 +132,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧用 Rust 的 match/枚举讲；英文侧用 OCaml 变体与代数数据类型讲。"
+   "note": "Chinese teaches this via Rust match/enum; English teaches it via OCaml variants and algebraic data types."
   },
   {
-   "topic": "规则与查询式表达",
+   "topic": "rule-based & declarative queries",
    "stage": "core",
    "zh": [
     {
@@ -151,7 +151,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧 Prolog 教材更系统（合一与证明搜索）；中文侧是声明式编程入门一章。"
+   "note": "The English Prolog textbook is more systematic (unification and proof search); Chinese covers an introductory chapter on declarative programming."
   }
  ],
  "routes": {
@@ -174,11 +174,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "第 2 章基础→3.2/3.5/3.9（变体、模式匹配、ADT）→第 4 章高阶函数→5.6 函数式数据结构→第 6 章可变性对照"
+     "read": "Ch. 2 basics → 3.2/3.5/3.9 (variants, pattern matching, ADTs) → Ch. 4 higher-order functions → 5.6 functional data structures → Ch. 6 mutability comparison"
     },
     {
      "source": "en2",
-     "read": "第 1–2 章事实/规则/查询与合一，再读第 3–4 章递归与列表，体会规则式表达"
+     "read": "Ch. 1–2 facts/rules/queries and unification, then read Ch. 3–4 recursion and lists to get a feel for rule-based representation."
     }
    ],
    "gaps": []
@@ -211,6 +211,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "函数式、逻辑式与声明式编程",
- "description": "不可变数据、高阶函数、模式匹配、规则与查询式表达。",
+ "description": "Immutable data; higher-order functions; pattern matching; rule-based & declarative queries",
  "applied_additions": []
 }

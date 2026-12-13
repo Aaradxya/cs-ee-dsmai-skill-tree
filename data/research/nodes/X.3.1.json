@@ -2,11 +2,11 @@
  "id": "X.3.1",
  "resource": {
   "tier": "website",
-  "title": "Ph219/CS219 Quantum Computation（Caltech，John Preskill 课程站：全套讲义 PDF + 2020 秋录播视频）",
+  "title": "Ph219/CS219 Quantum Computation (Caltech, John Preskill course site: full set of lecture notes PDFs + Fall 2020 recorded videos)",
   "url": "https://www.preskill.caltech.edu/ph219/",
   "lang": "en",
   "free": true,
-  "covers": "课程站免费给出整套讲义和讲课录像（chapters 1-6 有视频），章节正好对上节点全部要点：Ch1 导论、Ch2 Foundations I: States and Ensembles（量子态与密度算符）、Ch3 Foundations II: Measurement and Evolution（测量与演化/幺正门）、Ch4 Quantum Entanglement、Ch5 Classical and Quantum Circuits、Ch6 Quantum Algorithms（含 Shor/Grover 谱系）、Ch7 Quantum Error Correction（86 页，2026-03 更新）、Ch9 Topological Quantum Computation、Ch10 Quantum Shannon Theory（量子信息论，2025-06 更新）。另列了 Nielsen & Chuang 等参考书与 Watrous/Vazirani/Childs/Aaronson/de Wolf 的补充讲义。",
+  "covers": "Course site freely provides the full set of lecture notes and recorded lectures (videos available for chapters 1-6), with chapters aligning directly to all key points of the node: Ch1 Introduction, Ch2 Foundations I: States and Ensembles (quantum states and density operators), Ch3 Foundations II: Measurement and Evolution (measurement and evolution/unitary gates), Ch4 Quantum Entanglement, Ch5 Classical and Quantum Circuits, Ch6 Quantum Algorithms (including the Shor/Grover family), Ch7 Quantum Error Correction (86 pages, updated 2026-03), Ch9 Topological Quantum Computation, Ch10 Quantum Shannon Theory (quantum information theory, updated 2025-06). Also lists reference books such as Nielsen & Chuang and supplementary notes by Watrous/Vazirani/Childs/Aaronson/de Wolf.",
   "verified": true
  },
  "zh_alt": null,

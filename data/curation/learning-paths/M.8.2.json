@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "按喻文健《数值分析与算法（第 3 版）》组织：误差、插值与逼近、数值积分与数值微分、常微分方程数值解等；分 P 只有日期，没有逐节标题。",
-   "access": "B 站免费观看，11 讲（约 27 小时），中文授课。上传者 Coolest_JOE 非广西大学官方账号；课程说明称是广西大学研究生课程、使用喻文健教材；字幕未核对。",
+   "covers": "Organized around Yu Wenjian's \"Numerical Analysis and Algorithms (3rd Ed.)\": errors, interpolation and approximation, numerical integration and numerical differentiation, numerical solution of ODEs, etc.; episodes are labeled only by date without section-by-section titles.",
+   "access": "Free to watch on Bilibili, 11 lectures (approx. 27 hours), taught in Chinese. Uploader Coolest_JOE is not an official Guangxi University account; course notes state it is a Guangxi University graduate course using Yu Wenjian's textbook; subtitles unchecked.",
    "publisher": "广西大学研究生课程（教材：喻文健《数值分析与算法》第 3 版）；B 站上传者：Coolest_JOE",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1MqqqBVEGn/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "CH3 Interpolation（插值）、CH6 Differentiation & Integration（数值微分与积分）、CH9 Approximation Theory（逼近理论）；含误差与稳定性分析。",
-   "access": "免费观看与下载 11 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "CH3 Interpolation, CH6 Differentiation & Integration (numerical differentiation and integration), CH9 Approximation Theory; includes error and stability analysis.",
+   "access": "Free to watch and download 11 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（黄美娇）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/110S101",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "自适应辛普森法的递归细分与误差控制；补自适应求积的中文入门。",
-   "access": "第三方转载，授权未核。B 站免费观看，单讲约 14 分钟，中文授课；上传者 includeCPP 为个人账号；字幕未核对。",
+   "covers": "Recursive subdivision and error control in adaptive Simpson's method; supplements the Chinese introduction to adaptive quadrature.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, single lecture approx. 14 minutes, taught in Chinese; uploader includeCPP is a personal account; subtitles not verified.",
    "publisher": "includeCPP（B 站个人账号）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1qhYQeJErJ/",
@@ -53,7 +53,7 @@
     "finding": "实际打开 B 站页，看到单讲标题与时长；只有自适应辛普森法的入门，不是完整数值分析课。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）：标题「【数值积分】自适应辛普森法」，上传者 includeCPP，时长 839 秒，无简介、无课程/作者信息；用 tavily 搜中文「自适应辛普森/数值积分 课程」只得到零散讲解与数值分析 MOOC（大纲里没有自适应求积专节），未找到该片的官方课程来源，故保留转载标记。",
+   "official_search": "Original video page (fetched via yt-dlp): title \"[Numerical Integration] Adaptive Simpson's Method,\" uploader includeCPP, duration 839 seconds, no description and no course/author info; Tavily searches for Chinese \"adaptive Simpson / numerical integration course\" only returned scattered explanations and numerical analysis MOOCs (whose syllabi have no dedicated section on adaptive quadrature). No official course source for this video was found, so the re-upload tag is retained.",
    "updated_by": [
     "review/pi-additions/M.8.2.json"
    ]
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Series expansions；Integrals as sums and derivatives as differences；Interpolation, splines；Least-squares approximation；Fourier transform/series、Shannon sampling；bandlimited interpolation、spectral methods；ODE 初值／边值问题；Spectral Interpolation, Differentiation, Quadrature。",
-   "access": "OCW 免费，无须注册；Lecture Notes（PDF）、Assignments、Tools。无影片；影片字幕不适用。",
+   "covers": "Series expansions; Integrals as sums and derivatives as differences; Interpolation, splines; Least-squares approximation; Fourier transform/series, Shannon sampling; bandlimited interpolation, spectral methods; ODE initial/boundary value problems; Spectral Interpolation, Differentiation, Quadrature.",
+   "access": "Free on OCW, no registration required; Lecture Notes (PDF), Assignments, Tools. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Laurent Demanet）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/pages/lecture-notes/",
@@ -83,8 +83,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "自适应求积：用 Airy 方程例子说明为什么复化求积在函数变化剧烈处浪费节点；自适应判定准则；递归 Simpson（AS(a,b,ε) 伪代码，容差 ε 二分到子区间 ε/2）；误差估计与算法流程。",
-   "access": "课程讲义 PDF 免费（Spring 2022，MATH 375），英文；单一专题讲义，不是整门数值分析课。",
+   "covers": "Adaptive quadrature: using the Airy equation example to show why composite quadrature wastes nodes where the function varies rapidly; adaptive stopping criterion; recursive Simpson's rule (AS(a,b,ε) pseudocode, halving tolerance ε to ε/2 on subintervals); error estimation and algorithmic workflow.",
+   "access": "Course lecture note PDFs are free (Spring 2022, MATH 375), English; single-topic lecture notes, not a complete numerical analysis course.",
    "publisher": "J. Robert Buchanan（Millersville University, Department of Mathematics）",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "多项式/样条逼近",
+   "topic": "Polynomial/spline approximation",
    "stage": "core",
    "zh": [
     {
@@ -118,10 +118,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文台大 CH3／CH9 明确讲插值与逼近，广西课程作完整课旁证；英文 18.330 的 Interpolation 与 least-squares 章节对应。"
+   "note": "Chinese NTU CH3/CH9 explicitly cover interpolation and approximation, with the Guangxi course as full-course corroboration; English 18.330's Interpolation and least-squares chapters correspond."
   },
   {
-   "topic": "误差估计",
+   "topic": "error estimates",
    "stage": "core",
    "zh": [
     {
@@ -142,10 +142,10 @@
      "extent": "covered"
     }
    ],
-   "note": "误差估计不是独立章节，而是贯穿插值／积分／逼近的收敛与误差分析；中英文课程都以这种方式讲。"
+   "note": "Error estimation is not a standalone chapter, but is woven into convergence and error analysis across interpolation/integration/approximation; both Chinese and English courses teach it this way."
   },
   {
-   "topic": "求积与自适应方法",
+   "topic": "quadrature & adaptive methods",
    "stage": "core",
    "zh": [
     {
@@ -172,11 +172,11 @@
     },
     {
      "source": "r7-en1",
-     "section": "Adaptive Quadrature Methods：Motivation + Recursive Simpson（AS(a,b,ε) 伪代码、误差容差二分）",
+     "section": "Adaptive Quadrature Methods: Motivation + Recursive Simpson (AS(a,b,ε) pseudocode, error-tolerance bisection)",
      "extent": "covered"
     }
    ],
-   "note": "求积中英文都有；自适应方法只有中文 14 分钟入门短片，英文 18.330 没有单独 adaptive quadrature 节，故两边自适应都 partial，主题整体标 partial。；原 en1（18.330）只有一般求积、没有自适应求积专节；这份 MATH 375 讲义用一整讲讲自适应判据与递归 Simpson 算法，补上「自适应方法」这一半，两材料合起来覆盖该知识点。"
+   "note": "Both Chinese and English cover quadrature; for adaptive methods, Chinese only had a 14-minute introductory clip and English 18.330 had no dedicated adaptive quadrature section, so adaptive methods were partial on both sides and the topic was marked partial overall; original en1 (18.330) only had general quadrature without a dedicated adaptive quadrature section; this MATH 375 lecture note devotes a full lecture to adaptive criteria and the recursive Simpson algorithm, filling in the \"adaptive methods\" half so both materials together cover this knowledge point."
   }
  ],
  "routes": {
@@ -271,7 +271,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "插值、逼近与数值积分",
- "description": "多项式/样条逼近、误差估计、求积与自适应方法。",
+ "description": "Polynomial/spline approximation; error estimates; quadrature & adaptive methods",
  "applied_additions": [
   "review/pi-additions/M.8.2.json@8c89ad441b"
  ]

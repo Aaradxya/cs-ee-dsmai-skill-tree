@@ -2,11 +2,11 @@
  "id": "S.2.4",
  "resource": {
   "tier": "website",
-  "title": "Kubernetes 官方文档 · Security（Concepts → Security，含 Cloud Native Security、访问控制、加固与检查清单）",
+  "title": "Kubernetes official documentation · Security (Concepts → Security, covering Cloud Native Security, access control, hardening, and checklists)",
   "url": "https://kubernetes.io/docs/concepts/security/",
   "lang": "en",
   "free": true,
-  "covers": "该章节下的页面正好对应节点条目：Cloud Native Security（4C 分层：Cloud/Cluster/Container/Code）、Controlling Access to the Kubernetes API 与 Role Based RBAC Good Practices、Service Accounts（身份与权限）、Good practices for Kubernetes Secrets（凭据与配置）、Pod Security Standards / Pod Security Admission（配置基线）、Multi-tenancy（多租户隔离）、Hardening Guide - Authentication Mechanisms、Kubernetes API Server Bypass Risks、Security For Linux Nodes / Linux kernel security constraints for Pods and containers（节点与控制平面加固）、Security Checklist 与 Application Security Checklist（审计与自查清单）。镜像与编排层面在同站还有 Images（docs/concepts/containers/images）、Configure a kubelet image credential provider 与 Admission Webhook Good Practices 等相关页，但不属于 Security 章节正文。",
+  "covers": "Pages under this section correspond directly to node entries: Cloud Native Security (the 4C layers: Cloud/Cluster/Container/Code), Controlling Access to the Kubernetes API and Role Based RBAC Good Practices, Service Accounts (identities and permissions), Good practices for Kubernetes Secrets (credentials and configuration), Pod Security Standards / Pod Security Admission (configuration baselines), Multi-tenancy (multi-tenant isolation), Hardening Guide - Authentication Mechanisms, Kubernetes API Server Bypass Risks, Security For Linux Nodes / Linux kernel security constraints for Pods and containers (node and control plane hardening), Security Checklist and Application Security Checklist (auditing and self-assessment checklists). At the image and orchestration level, the same site has related pages such as Images (docs/concepts/containers/images), Configure a kubelet image credential provider, and Admission Webhook Good Practices, though these are outside the Security section body.",
   "verified": true
  },
  "zh_alt": null,

@@ -10,8 +10,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "全书中文译本按虚拟化/并发/持久化三部分：进程与地址空间、CPU 调度、虚拟内存与分页/TLB/置换、线程与锁/条件变量/信号量、并发 bug、I/O 设备与磁盘、RAID、文件系统实现与日志/崩溃一致性。",
-   "access": "作者站点免费提供逐章中文 PDF（01.pdf 起）；无需注册。译文对应较早期版本，章节编号与英文新版可能略有差异。",
+   "covers": "Chinese translation organized into Virtualization, Concurrency, and Persistence: processes and address spaces, CPU scheduling, virtual memory and paging/TLB/replacement, threads and locks/condition variables/semaphores, concurrency bugs, I/O devices and disks, RAID, and file system implementation with journaling/crash consistency.",
+   "access": "Free chapter-by-chapter Chinese PDFs on the author's site (starting from 01.pdf); no registration required. Translation corresponds to an earlier edition, so chapter numbering may differ slightly from the newer English edition.",
    "publisher": "Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau（威斯康星大学麦迪逊分校）；中文译者项目",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程讲义按绪论、虚拟化、并发、持久化组织：程序和进程、进程地址空间、访问操作系统对象、链接加载、多处理器编程、互斥与同步、并发 bug、设备驱动、文件系统 API/实现、持久数据可靠性、数据库、安全与嵌入式 OS；每次课有中文讲义与视频回看入口。",
-   "access": "讲义与视频入口公开；实验需自备 Linux 环境。中文授课，字幕状态未核对。",
+   "covers": "Course lecture notes are organized by introduction, virtualization, concurrency, and persistence: programs and processes, process address spaces, accessing OS objects, linking and loading, multiprocessor programming, mutual exclusion and synchronization, concurrency bugs, device drivers, file system APIs/implementation, persistent data reliability, databases, security, and embedded OS; every lecture has Chinese notes and video replay links.",
+   "access": "Lecture notes and video portal are public; labs require providing your own Linux environment. Taught in Chinese, subtitle status not verified.",
    "publisher": "南京大学（蒋炎岩）",
    "evidence": {
     "url": "https://jyywiki.cn/OS/2025/",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Operating Systems: Three Easy Pieces（Arpaci-Dusseau，免费在线教材）",
+   "title": "Operating Systems: Three Easy Pieces (Arpaci-Dusseau, free online textbook)",
    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "虚拟化（进程、调度、地址空间、分页/TLB/置换）、并发（线程、锁、条件变量、信号量、并发 bug）、持久化（I/O 设备、磁盘、RAID、文件系统、日志、崩溃一致性、NFS/AFS）。",
-   "access": "作者站点免费 PDF，无需注册；英文。",
+   "covers": "Virtualization (processes, scheduling, address spaces, paging/TLB/replacement), concurrency (threads, locks, condition variables, semaphores, concurrency bugs), persistence (I/O devices, disks, RAID, file systems, journaling, crash consistency, NFS/AFS).",
+   "access": "Free PDF on the author's site, no registration required; in English.",
    "publisher": "Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau, University of Wisconsin–Madison",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "进程/线程",
+   "topic": "Processes/threads",
    "stage": "core",
    "zh": [
     {
@@ -77,10 +77,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文译本与英文原书章节对应。"
+   "note": "The Chinese translation corresponds chapter by chapter to the English original."
   },
   {
-   "topic": "调度",
+   "topic": "scheduling",
    "stage": "core",
    "zh": [
     {
@@ -96,10 +96,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程 jyy 2025 不单列调度章，由 OSTEP 中文译本承担。"
+   "note": "Chinese course jyy 2025 does not have a standalone scheduling chapter; it is covered by the Chinese translation of OSTEP."
   },
   {
-   "topic": "虚拟内存",
+   "topic": "virtual memory",
    "stage": "core",
    "zh": [
     {
@@ -120,10 +120,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两套中文材料都覆盖地址空间与分页。"
+   "note": "Both Chinese materials cover address spaces and paging."
   },
   {
-   "topic": "文件系统",
+   "topic": "file systems",
    "stage": "core",
    "zh": [
     {
@@ -144,7 +144,7 @@
      "extent": "covered"
     }
    ],
-   "note": "日志与崩溃一致性在存储节点另作深入，本节点只要求文件系统组织。"
+   "note": "Journaling and crash consistency are covered in greater depth in the storage node; this node only requires file-system organization."
   },
   {
    "topic": "I/O",
@@ -168,10 +168,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课把设备驱动放在持久化部分讲。"
+   "note": "The Chinese course covers device drivers under the persistence section."
   },
   {
-   "topic": "同步与隔离",
+   "topic": "synchronization & isolation",
    "stage": "core",
    "zh": [
     {
@@ -188,11 +188,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.26–34 Threads, Locks, CVs, Semaphores, Common Concurrency Problems；进程地址空间隔离",
+     "section": "Ch. 26–34 Threads, Locks, CVs, Semaphores, Common Concurrency Problems; process address-space isolation",
      "extent": "covered"
     }
    ],
-   "note": "隔离既指进程地址空间隔离，也指并发中的临界区保护，两侧都有。"
+   "note": "Isolation refers both to process address-space isolation and to critical-section protection in concurrency; both sides cover it."
   }
  ],
  "routes": {
@@ -215,7 +215,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Virtualization→Concurrency→Persistence 顺序读，配合每章 homework 和 xv6/教学 OS 实验。"
+     "read": "Read in order: Virtualization → Concurrency → Persistence, paired with each chapter's homework and xv6/teaching OS labs."
     }
    ],
    "gaps": []
@@ -236,6 +236,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "操作系统",
- "description": "进程/线程、调度、虚拟内存、文件系统、I/O、同步与隔离。",
+ "description": "Processes/threads; scheduling; virtual memory; file systems; I/O; synchronization & isolation",
  "applied_additions": []
 }

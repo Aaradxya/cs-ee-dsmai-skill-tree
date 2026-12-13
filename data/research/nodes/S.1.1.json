@@ -2,11 +2,11 @@
  "id": "S.1.1",
  "resource": {
   "tier": "website",
-  "title": "Computer Security（UC Berkeley CS 161 在线教材；David Wagner, Nicholas Weaver, Peyrin Kao 等，免费、CC BY-SA）",
+  "title": "Computer Security (UC Berkeley CS 161 online textbook; David Wagner, Nicholas Weaver, Peyrin Kao et al., free, CC BY-SA)",
   "url": "https://textbook.cs161.org/",
   "lang": "en",
   "free": true,
-  "covers": "第 1 部分“Security Principles”就是节点要的原理清单：威胁模型（1.1 Know your threat model：攻击者是谁、动机与资源）、人是系统的一环、安全经济学（风险与成本权衡）、纵深防御、最小权限、职责分离、完全中介、fail-safe defaults、TCB、TOCTTOU；第 5 章 5.6 节给出机密性/完整性/真实性的形式定义；第 14 章口令与 Web 部分的 Cookie/会话讲认证与授权边界；内存安全（2–4 章）讲攻击面如何形成、如何缓解。可作为 D1 入门主线读物。",
+  "covers": "Part 1 'Security Principles' is the exact checklist of principles required by the node: threat modeling (1.1 Know your threat model: who the attackers are, their motives and resources), humans as part of the system, security economics (risk vs. cost trade-offs), defense in depth, least privilege, separation of duty, complete mediation, fail-safe defaults, TCB, TOCTTOU; Ch. 5 section 5.6 gives formal definitions of confidentiality/integrity/authenticity; Ch. 14 passwords and the Web section's cookies/sessions cover authentication and authorization boundaries; memory safety (Chs. 2–4) explains how attack surfaces arise and how they are mitigated. Serves well as the primary D1 introductory text.",
   "verified": true
  },
  "zh_alt": null,

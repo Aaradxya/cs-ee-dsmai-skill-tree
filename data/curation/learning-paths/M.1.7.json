@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章距离空间；第 2 章赋范空间（完备赋范空间、有限维赋范空间）；第 3 章内积空间与 Hilbert 空间（正交分解、正交基、可分 Hilbert 空间）；第 4 章有界线性算子与泛函（一致有界原则、开映像／逆算子定理、闭图像定理）；第 5 章 Hahn–Banach 定理、共轭空间、共轭算子、自共轭算子；第 6 章谱集与正则点集、有界线性算子的谱、有界自共轭算子的谱、紧线性算子的谱。",
-   "access": "第三方转载，授权未核。B 站免费观看，78 讲（约 56 小时），中文授课。上传者「欧拉的费米子」自述「资源来源于网络」，不是内蒙古大学官方账号；课程名、教师、国家级精品课身份与官方录像上线情况已由内蒙古大学数学科学学院页面核实（见 official_search），转载授权仍未核。字幕未核对。",
+   "covers": "Ch. 1 metric spaces; Ch. 2 normed spaces (complete normed spaces, finite-dimensional normed spaces); Ch. 3 inner product spaces and Hilbert spaces (orthogonal decomposition, orthogonal bases, separable Hilbert spaces); Ch. 4 bounded linear operators and functionals (Uniform Boundedness Principle, Open Mapping / Inverse Operator Theorem, Closed Graph Theorem); Ch. 5 Hahn–Banach Theorem, dual spaces, adjoint operators, self-adjoint operators; Ch. 6 spectrum and resolvent set, spectrum of bounded linear operators, spectrum of bounded self-adjoint operators, and spectrum of compact linear operators.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 78 lectures (approx. 56 hours), taught in Chinese. Uploader \"Euler's Fermion\" states \"resources sourced from the internet\", not an official Inner Mongolia University account; course title, instructor, National Quality Course status, and official video release were verified via Inner Mongolia University School of Mathematical Sciences pages (see official_search), while re-upload license remains unverified. Subtitles not verified.",
    "publisher": "内蒙古大学 孙炯等（国家级精品课）；B 站上传者：欧拉的费米子",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV15T411o7kW/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 78 个分 P 的标题与时长；第 2–6 章完整覆盖赋范空间、Banach／Hilbert、线性算子、对偶与谱理论，且第 6 章明确讲谱集、自共轭算子谱与紧算子谱。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查到并打开：①爱课程网共享课页面 https://www.icourses.cn/sCourse/course_7021.html（打开后重定向到 shareCourseDetail?courseId=7021，正文 JS 渲染、0 字符，未取到资源清单）；②内蒙古大学数学科学学院“国家级精品资源共享课——《泛函分析》”页（math.imu.edu.cn/info/1081/1851.htm）确认 2014-09-23 上线、118 个基础教学资源、含 2013 年春季起录制的随堂录像，另有“国家精品课——《泛函分析》”页（/info/1079/1852.htm）确认 2008 年获评国家级精品课程、主持人为孙炯。③中国大学MOOC 检索到的同类课是《泛函分析与变分法》（现有 zh2），不是本课。结论：官方版存在（爱课程共享课），B 站 78 讲仍为第三方转载（上传者“欧拉的费米子”自述资源来源于网络），转载保留作逐讲可核的观看入口，并在 r7-zh1 登记官方版。",
+   "official_search": "Official channels found and opened: (1) iCourses resource-sharing course page https://www.icourses.cn/sCourse/course_7021.html (redirects to shareCourseDetail?courseId=7021, body is JS-rendered with 0 characters, so the resource list could not be retrieved); (2) Inner Mongolia University School of Mathematical Sciences \"National Quality Resource-Sharing Course -- Functional Analysis\" page (math.imu.edu.cn/info/1081/1851.htm) confirms it launched 2014-09-23 with 118 basic teaching resources including classroom recordings starting Spring 2013, and the \"National Quality Course -- Functional Analysis\" page (/info/1079/1852.htm) confirms it won National Quality Course status in 2008 under lead instructor Sun Jiong. (3) The similar course found on iCourse163 is Functional Analysis and Calculus of Variations (existing zh2), not this course. Conclusion: an official version exists (iCourses resource-sharing course), while the 78-lecture Bilibili set remains a third-party re-upload (uploader \"Oula de Feimizi\" states resources come from the internet); the re-upload is kept as a lecture-by-lecture verifiable viewing entry, and the official version is registered under r7-zh1.",
    "updated_by": [
     "review/pi-additions/M.1.7.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "第一讲 Lebesgue 测度与积分；第二讲 度量空间、赋范线性空间、L^p、完备性与 Banach 空间；第三讲 有界算子与泛函、共轭空间与共轭算子；第四讲 Hilbert 空间、正交投影、标准正交系与 Fourier 展开、自共轭算子；第五讲 广义函数与 Sobolev 空间；第六讲 变分法。",
-   "access": "课程介绍与完整授课大纲公开；影片学习需注册登录，按开课学期开放；证书另收费。课程自述「侧重概念介绍、理解和应用，而不求证明」，不能充当严格证明课。字幕未核对。",
+   "covers": "Lecture 1 Lebesgue Measure and Integration; Lecture 2 Metric Spaces, Normed Linear Spaces, L^p, Completeness, and Banach Spaces; Lecture 3 Bounded Operators and Functionals, Dual Spaces and Adjoint Operators; Lecture 4 Hilbert Spaces, Orthogonal Projections, Orthonormal Systems and Fourier Expansions, Self-Adjoint Operators; Lecture 5 Generalized Functions and Sobolev Spaces; Lecture 6 Calculus of Variations.",
+   "access": "Course introduction and full teaching syllabus are public; watching videos requires registration and login, open by term; certificates cost extra. The course states it \"focuses on conceptual introduction, understanding, and application rather than proofs\", so it cannot serve as a rigorous proof-based course. Subtitles not verified.",
    "publisher": "中国大学 MOOC（课程团队；页面未列学校名称）",
    "evidence": {
     "url": "https://www.icourse163.org/course/detail.htm?cid=1450180176",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "赋范空间与完备性、有界线性泛函、Hahn–Banach 定理、对偶空间、算子；Lebesgue 测度、可测函数、可积性、L^p 完备性；Hilbert 空间；紧算子与自伴算子；谱定理。附讲义、录影、习题与考试。",
-   "access": "OCW 免费，无需注册；Lecture Videos、Lecture Notes、Assignments and Exams。影片字幕未逐一核对。",
+   "covers": "Normed spaces and completeness, bounded linear functionals, Hahn–Banach theorem, dual spaces, operators; Lebesgue measure, measurable functions, integrability, L^p completeness; Hilbert spaces; compact and self-adjoint operators; spectral theorem. Includes lecture notes, videos, problem sets, and exams.",
+   "access": "Free on OCW, no registration required; Lecture Videos, Lecture Notes, Assignments and Exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Dr. Casey Rodriguez）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/",
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "官方资源库本身（2014-09-23 上线，基础教学资源 118 个，含 2013 年春季学期起录制的课堂随堂录像）。本次打开只拿到重定向后的 shareCourseDetail?courseId=7021，页内资源清单由 JS 渲染，未取到逐讲目录；逐讲章节仍以 zh1（B 站 78 分 P 镜像）为准，两者是同一门课的官方版与转载版。",
-   "access": "爱课程网免费注册后观看（共享课一般需登录，未逐一点开视频验证）；页面为 JS 渲染，正文抓不到；中文授课；字幕未核对。",
+   "covers": "The official resource repository itself (launched 2014-09-23, 118 foundational teaching resources including in-class recordings starting from Spring 2013). Opening it this time only reached the redirected shareCourseDetail?courseId=7021 page whose resource list is JS-rendered, so the lecture-by-lecture outline was not retrieved; the lecture outline still relies on zh1 (Bilibili 78-episode mirror)—the two are the official version and re-uploaded version of the same course.",
+   "access": "Free to watch on iCourse after registration (open shared courses generally require login; not verified by opening videos one by one); page is JS-rendered so body text cannot be scraped; taught in Chinese; subtitles not verified.",
    "publisher": "内蒙古大学（课程负责人：孙炯），爱课程网/国家精品资源共享课平台",
    "reupload": false,
    "official_search": "",
@@ -81,7 +81,7 @@
  ],
  "topics": [
   {
-   "topic": "赋范空间",
+   "topic": "Normed spaces",
    "stage": "core",
    "zh": [
     {
@@ -102,10 +102,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以孙炯第 2 章为主，MOOC 第二讲作概念梳理；英文 18.102 以赋范空间与完备性开篇。"
+   "note": "Chinese mainly uses Sun Jiong Ch. 2 with MOOC Lecture 2 for conceptual review; English 18.102 opens with normed spaces and completeness."
   },
   {
-   "topic": "Banach/Hilbert空间",
+   "topic": "Banach/Hilbert spaces",
    "stage": "core",
    "zh": [
     {
@@ -126,10 +126,10 @@
      "extent": "covered"
     }
    ],
-   "note": "Banach 与 Hilbert 合并映射：孙炯第 2–3 章完整讲，MOOC 第二／四讲对应；英文 18.102 明列 L^p 完备性与 Hilbert 空间。"
+   "note": "Banach and Hilbert spaces are mapped together: Sun Jiong Ch. 2–3 covers them thoroughly, corresponding to MOOC Lectures 2 and 4; English 18.102 explicitly lists L^p completeness and Hilbert spaces."
   },
   {
-   "topic": "线性算子",
+   "topic": "linear operators",
    "stage": "core",
    "zh": [
     {
@@ -150,10 +150,10 @@
      "extent": "covered"
     }
    ],
-   "note": "「线性算子」涵盖有界算子、算子范数、算子空间收敛与自伴算子；中文孙炯第 4–5 章与 MOOC 第三／四讲、英文 18.102 都有对应。"
+   "note": "\"Linear operators\" cover bounded operators, operator norms, convergence in operator spaces, and self-adjoint operators; Chinese Sun Jiong Ch. 4–5 and MOOC Lectures 3/4 correspond to English 18.102."
   },
   {
-   "topic": "对偶与谱理论",
+   "topic": "duality & spectral theory",
    "stage": "core",
    "zh": [
     {
@@ -174,7 +174,7 @@
      "extent": "covered"
     }
    ],
-   "note": "对偶与谱理论合并映射：中文孙炯第 5–6 章完整讲 Hahn–Banach、共轭空间、谱集、自共轭与紧算子谱；MOOC 只到对偶与自共轭算子，没有谱定理，故只标 partial，不拿它单独充本项。英文 18.102 明列 Hahn–Banach、duality 与 Spectral Theorem。"
+   "note": "Duality and spectral theory are mapped together: Chinese Sun Jiong Ch. 5–6 thoroughly covers Hahn–Banach, dual spaces, spectra, and spectra of self-adjoint and compact operators; the MOOC only reaches duality and self-adjoint operators without the spectral theorem, so it is marked partial and not used alone for this item. English 18.102 explicitly lists Hahn–Banach, duality, and the Spectral Theorem."
   }
  ],
  "routes": {
@@ -267,7 +267,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "泛函分析",
- "description": "赋范空间、Banach/Hilbert空间、线性算子、对偶与谱理论。",
+ "description": "Normed spaces; Banach/Hilbert spaces; linear operators; duality & spectral theory",
  "applied_additions": [
   "review/pi-additions/M.1.7.json"
  ]

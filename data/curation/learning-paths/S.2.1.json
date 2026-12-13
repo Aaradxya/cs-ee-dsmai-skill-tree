@@ -1,19 +1,19 @@
 {
  "id": "S.2.1",
  "name": "计算机系统安全",
- "description": "操作系统防护、内存安全、权限、隔离、可信执行、固件与系统加固。",
+ "description": "OS defenses; memory safety; privileges; isolation; trusted execution; firmware & system hardening",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "6.858 Computer Systems Security（MIT OpenCourseWare，Fall 2014，Nickolai Zeldovich；讲义、录像、labs、日程）",
+   "title": "6.858 Computer Systems Security (MIT OpenCourseWare, Fall 2014, Nickolai Zeldovich; lecture notes, videos, labs, calendar)",
    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
    "tier": "website",
    "free": true,
    "role": "primary",
    "covers": "Lec 1 Introduction/Threat Models；Lec 2 Control Hijacking Attacks；Lec 3 Buffer Overflow Exploits and Defenses；Lec 4 Privilege Separation；Lec 6 Capabilities；Lec 7 Sandboxing Native Code；Lec 8–9 Web Security Model/Securing Web Applications；Lec 16 Side-Channel Attacks；Lec 17 User Authentication。",
-   "access": "OCW 免费公开讲义、录像、lab 与日程，无需注册；英文授课，讲义可替代字幕。",
+   "access": "Free lecture notes, recordings, labs, and schedule on OCW, no registration required; taught in English, lecture notes can substitute for subtitles.",
    "publisher": "MIT / Prof. Nickolai Zeldovich",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/pages/calendar/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "ECE 4040/5040 Introduction to Hardware Security（University of Idaho，Fall 2026，Zain Ul Abideen；课程日程与作业公开）",
+   "title": "ECE 4040/5040 Introduction to Hardware Security (University of Idaho, Fall 2026, Zain Ul Abideen; course schedule and assignments public)",
    "url": "https://hsc-research.org/hwsec.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Session 12 “Secure boot, measured boot, and remote attestation”：固件认证、度量与事件日志、认证更新、回滚保护、attestation 协议与验证方假设；Session 28 安全测试/调试接口。补 6.858 未讲的固件与可信执行根。",
-   "access": "课程站点免费公开日程、阅读与作业；无视频。需要数字逻辑与 Verilog 基础。",
+   "covers": "Session 12 'Secure boot, measured boot, and remote attestation': firmware authentication, measurement and event logs, authenticated updates, rollback protection, attestation protocols and verifier assumptions; Session 28 security testing/debug interfaces. Fills the firmware and hardware root-of-trust gap not covered in 6.858.",
+   "access": "Course site publicly provides schedule, readings, and assignments for free; no videos. Requires digital logic and Verilog fundamentals.",
    "publisher": "University of Idaho / Prof. Zain Ul Abideen",
    "evidence": {
     "url": "https://hsc-research.org/hwsec.html",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第4章 授权与访问控制（DAC/MAC/RBAC/ABAC）；第6章 主机系统安全技术：6.1 操作系统安全（基本概念、TCSEC、安全原理、安全机制、Linux 安全）、6.3 可信计算技术（TCG 可信计算系统/TPM）；第7章 网络攻击 7.3 缓冲区溢出攻击与防范、7.6 缓冲区溢出漏洞分析与利用。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF。学生整理上传的授课课件，非学校官方发布页，版权归授课教师；课程 40 学时+40 学时实验。",
+   "covers": "Ch. 4 Authorization and Access Control (DAC/MAC/RBAC/ABAC); Ch. 6 Host System Security Technologies: 6.1 operating system security (basic concepts, TCSEC, security principles, security mechanisms, Linux security), 6.3 trusted computing technology (TCG trusted computing systems/TPM); Ch. 7 Network Attacks 7.3 buffer overflow attacks and defenses, 7.6 buffer overflow vulnerability analysis and exploitation.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository. Lecture slides compiled and uploaded by students rather than an official university release page, and copyright belongs to the course instructor; the course has 40 lecture hours + 40 lab hours.",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec06.pdf",
@@ -55,7 +55,7 @@
     "finding": "PDF 目录写明“6.1 操作系统安全技术 6.1.1 基本概念 6.1.2 可信计算机评价标准(TCSEC) 6.1.3 操作系统安全的基本原理 6.1.4 操作系统安全机制 6.1.5 Linux 的安全 …… 6.3 可信计算技术 6.3.1 概念和基本思想 6.3.2 TCG可信计算系统”；infoSec08 目录含 7.3 缓冲区溢出攻击与防范、7.6 缓冲区溢出漏洞的分析与利用。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认：有课程编号 011184、第1–16周、章节表列出“6 主机系统安全技术”“7 网络与系统攻击技术”，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016，无课件下载）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：第4/6/7 章只有学生上传 PDF，无官方课件或录像，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed: course code 011184, Weeks 1–16, chapter table lists \"6 Host System Security Techniques\" and \"7 Network and System Attack Techniques,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016, with no slide downloads); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for Ch. 4/6/7, only student-uploaded PDFs exist with no official slides or recordings; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.2.1.json"
    ]
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "alternative",
-   "covers": "内存布局、程序运行环境、栈溢出利用与工具链的中文实操条目；补内存安全的动手部分，不承担操作系统防护与可信执行的理论。",
-   "access": "免费在线阅读，社区维护；页面为简体中文，随站点更新。",
+   "covers": "Chinese hands-on entries on memory layout, program runtime environment, stack overflow exploitation, and toolchains; supplements the practical side of memory safety, without covering OS protection mechanisms or trusted execution theory.",
+   "access": "Free online reading, community-maintained; page in Simplified Chinese, updated with the site.",
    "publisher": "CTF Wiki 社区",
    "evidence": {
     "url": "https://ctf-wiki.org/pwn/linux/user-mode/environment/",
@@ -85,8 +85,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "16 章配套 PPT（团队自行标注为“大幅精简”版）：第3章 网络空间安全基本机制（第1节 访问控制、第2节 沙箱、第3节 入侵容忍、第4节 可信计算、第5–7节 类免疫/移动目标防御/拟态防御/零信任），其中第2节沙箱给“沙箱的核心思想——隔离”“沙箱的内部工作机理”“安全规则控制程序可用的资源集（内存、文件系统、网络）”；第7章 操作系统安全（攻击对象=内存管理/进程管理/I/O 管理；第二节 基础防御方案 W^X、NX/DEP、ASLR；第四节 高级系统保护方案：控制流完整性、指针完整性）。",
-   "access": "免费 GitHub 仓库，PDF 直接下载，无需注册；简体中文；完整版 PPT 需向课程团队邮箱申请（README 写明）。配套教材《网络空间安全原理与实践（第二版）》徐恪、李琦、沈蒙、朱敏，清华大学出版社（付费）。",
+   "covers": "16 chapters of companion PPTs (self-labeled by the team as a \"heavily condensed\" edition): Chapter 3 Fundamental Mechanisms of Cyberspace Security (Sec. 1 Access Control, Sec. 2 Sandboxing, Sec. 3 Intrusion Tolerance, Sec. 4 Trusted Computing, Sec. 5–7 Bio-inspired/Moving Target Defense/Mimic Defense/Zero Trust), where Sec. 2 Sandboxing presents \"Core idea of sandboxing — isolation\", \"Internal working mechanisms of sandboxing\", and \"Security rules controlling the resource set available to programs (memory, file system, network)\"; Chapter 7 Operating System Security (attack targets = memory/process/I/O management; Sec. 2 Basic Defenses W^X, NX/DEP, ASLR; Sec. 4 Advanced System Protections: control-flow integrity, pointer integrity).",
+   "access": "Free GitHub repository, direct PDF download, no registration required; Simplified Chinese; full PPTs require emailing the course team (stated in README). Companion textbook Cyberspace Security: Principles and Practice (2nd ed.) by Xu Ke, Li Qi, Shen Meng, and Zhu Min, Tsinghua University Press (paid).",
    "publisher": "清华大学“网络空间安全导论”课程团队（GitHub 组织 Cybersecurity-THU）",
    "reupload": false,
    "evidence": {
@@ -104,8 +104,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "13 个模块的中文讲授：M1 计算机系统安全的重要性与评测标准（1.1 课程简介…1.7 欧盟 ITSEC 与 CC 标准）、M2 基本安全概念和设计思想、M3 访问控制机制、M4 可追究机制、M5–M6 连续保护机制（I）（II）、M7 安全模型、M8 安全体系结构、M9 可信计算技术、M10 安全操作系统的设计与实现技术案例、M11 基于安全操作系统的应用-数据库安全、M12 系统虚拟化安全与虚拟可信平台技术（含 12.1 虚拟化技术概述与分类）、M13 收尾模块。",
-   "access": "Coursera 免费注册后可旁听（页面 “Join for Free”，旁听不含证书；证书/评分作业为付费项）；中文授课，字幕未核对；总时长按页面估算 3 周 ×10 小时。",
+   "covers": "13 modules taught in Chinese: M1 Importance and Evaluation Standards of Computer System Security (1.1 Course Intro … 1.7 EU ITSEC and CC Standards), M2 Basic Security Concepts and Design Principles, M3 Access Control Mechanisms, M4 Accountability Mechanisms, M5–M6 Continuous Protection Mechanisms (I) (II), M7 Security Models, M8 Security Architecture, M9 Trusted Computing Technologies, M10 Design and Implementation Case Studies of Secure OS, M11 Secure-OS-Based Applications – Database Security, M12 System Virtualization Security and Virtual Trusted Platform Technologies (incl. 12.1 Overview and Classification of Virtualization Technologies), M13 Concluding Module.",
+   "access": "Free to audit on Coursera after registration (page shows \"Join for Free\"; auditing excludes certificates; certificates and graded assignments are paid); taught in Chinese, subtitles unchecked; total duration estimated from page as 3 weeks x 10 hours.",
    "publisher": "北京大学 沈晴霓（Prof. Shen Qingni）／Coursera",
    "reupload": false,
    "evidence": {
@@ -123,8 +123,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "UEFI 安全启动的定义与机制：电脑启动时固件验证每个启动软件的签名（UEFI 固件驱动/选项 ROM、EFI 应用程序、操作系统），签名有效才交出控制权；OEM 如何生成安全启动密钥并写入固件、UEFI 驱动必须签名并加入安全启动数据库；安全启动证书 2026-06 到期的迁移指引。",
-   "access": "免费中文文档，无需注册；简体中文；无视频。",
+   "covers": "Definition and mechanism of UEFI Secure Boot: during boot, firmware verifies the signature of each boot component (UEFI firmware drivers/option ROMs, EFI applications, OS) and transfers control only if valid; how OEMs generate Secure Boot keys and enroll them in firmware, why UEFI drivers must be signed and added to the Secure Boot database; migration guidance for Secure Boot certificate expiration in June 2026.",
+   "access": "Free Chinese documentation, no registration required; Simplified Chinese; no videos.",
    "publisher": "Microsoft（Microsoft Learn 官方中文文档）",
    "reupload": false,
    "evidence": {
@@ -142,8 +142,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "启动链完整性：建立“从受硬件保护的信任根到引导加载程序”的验证链、逐级验证已执行代码来自可信来源；回滚保护（rollback protection）保证设备只会更新到更高的 Android 版本；把完整性状态传达给用户；Android 8.0+ 的 AVB 参考实现与分区验证。",
-   "access": "免费中文文档（AOSP 官方站点简体中文版），无需注册；无视频。",
+   "covers": "Boot-chain integrity: establishing a chain of verification from a hardware-protected root of trust to the bootloader, verifying at each stage that executed code comes from a trusted source; rollback protection ensuring devices only update to newer Android versions; communicating integrity state to the user; AVB reference implementation and partition verification in Android 8.0+.",
+   "access": "Free Chinese documentation (Simplified Chinese edition on the official AOSP site), no registration required; no videos.",
    "publisher": "Google / Android Open Source Project（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -156,7 +156,7 @@
  ],
  "topics": [
   {
-   "topic": "操作系统防护",
+   "topic": "OS defenses",
    "stage": "core",
    "zh": [
     {
@@ -172,10 +172,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按 TCSEC/安全机制/Linux 安全组织；英文以攻击-防御与特权分离组织。"
+   "note": "Chinese organizes around TCSEC / security mechanisms / Linux security; English organizes around attack–defense and privilege separation."
   },
   {
-   "topic": "内存安全",
+   "topic": "memory safety",
    "stage": "core",
    "zh": [
     {
@@ -196,10 +196,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲原理与利用，缓解机制（ASLR/DEP/CFI）只在“防范”里点到，深度不如英文 Lec 3。"
+   "note": "Chinese teaches principles and exploitation, while mitigations (ASLR/DEP/CFI) are only touched on under \"defenses\" with less depth than English Lec 3."
   },
   {
-   "topic": "权限",
+   "topic": "privileges",
    "stage": "core",
    "zh": [
     {
@@ -218,7 +218,7 @@
    "note": ""
   },
   {
-   "topic": "隔离",
+   "topic": "isolation",
    "stage": "core",
    "zh": [
     {
@@ -244,10 +244,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有机制列表里的隔离/虚拟化提法，没有沙箱、SFI、虚拟机隔离的专门章节与实验。；把“隔离”讲成有目标—机制—边界的一条线：安全目标（限制不可信程序的破坏能力）→ 核心思想（隔离运行环境、限制不安全操作）→ 内部机理（沙箱是受限且与外部隔离的操作系统环境，程序只能访问沙箱内资源，外部资源按安全规则受限访问）→ 可配置的隔离粒度（内存空间、文件系统、网络）。这正是旧结论缺的“隔离作为独立机制”的教学，而不是只在操作系统安全章里带一句。；负责把隔离从“沙箱”扩到“虚拟化隔离”这一层：虚拟化技术分类与虚拟机监控器带来的强隔离边界、虚拟可信平台（vTPM）如何为每个虚拟机提供独立可信根，以及访问控制/连续保护机制如何配合隔离使用。旧结论说中文只在操作系统安全机制里提到隔离、没有虚拟机隔离的教学，这一模块正好补上。"
+   "note": "Chinese only mentioned isolation/virtualization in mechanism lists without dedicated chapters or labs on sandboxes, SFI, or VM isolation; teaches \"isolation\" as a goal–mechanism–boundary thread: security goal (limiting the destructive power of untrusted programs) -> core idea (isolating execution environments, restricting unsafe operations) -> internal mechanism (a sandbox is a restricted OS environment isolated from the outside where programs access only in-sandbox resources while external resources are gated by security rules) -> configurable isolation granularities (memory space, filesystem, network). This directly fills the missing instruction on \"isolation as an independent mechanism\" rather than a passing mention in an OS security chapter; expands isolation from \"sandboxes\" to \"virtualization isolation\": virtualization taxonomy and strong isolation boundaries brought by VMMs, how virtual trusted platforms (vTPM) provide an independent root of trust per VM, and how access control / continuous protection mechanisms work alongside isolation. This fills the exact gap noted earlier where Chinese lacked VM-isolation instruction."
   },
   {
-   "topic": "可信执行",
+   "topic": "trusted execution",
    "stage": "core",
    "zh": [
     {
@@ -263,10 +263,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲 TCG/TPM 可信计算体系（可信根、度量），英文讲 measured boot 与 attestation 协议及验证方假设；TEE（SGX/TrustZone）两边都只到概念层。"
+   "note": "Chinese teaches the TCG/TPM trusted computing architecture (roots of trust, measurement), while English teaches measured boot, attestation protocols, and verifier assumptions; both sides only reach the conceptual level for TEEs (SGX/TrustZone)."
   },
   {
-   "topic": "固件与系统加固",
+   "topic": "firmware & system hardening",
    "stage": "core",
    "zh": [
     {
@@ -297,7 +297,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只在主机安全定义里提到固件，没有固件认证、更新与回滚保护的内容。；负责“固件认证”这一半：固件在把控制权交给下一级之前验证 UEFI 驱动、EFI 应用与操作系统镜像的签名，密钥由 OEM 生成并写入固件、可信签名存于安全启动数据库；同时给出证书到期与更新迁移的工程指引，属于典型的固件信任链与认证更新教学。；负责“度量启动 / 回滚保护”这一半：从硬件保护的信任根到 bootloader 的逐级验证链、用版本号实现回滚保护（只能升到更高版本，防止降级到有漏洞的旧镜像）、把完整性状态报告给用户，以及 AVB 的分区验证实现。与 r7-zh3 合起来覆盖固件认证、度量/验证链、认证更新与回滚保护四项。；负责“系统加固”这一半：把加固落到具体机制——不可执行内存与 W^X、地址随机化、控制流完整性与指针完整性，以及可信计算（TCG/TPM）作为系统可信基的定位。系统加固的“配置基线/补丁管理”层面中文材料仍偏产品文档，此处以机制层教学为准。"
+   "note": "Chinese only mentioned firmware in the host-security definition, lacking content on firmware authentication, updates, and rollback protection; covers the \"firmware authentication\" half: firmware verifies signatures of UEFI drivers, EFI applications, and OS images before handing off control, with OEM-generated keys written into firmware and trusted signatures stored in the Secure Boot database, plus engineering guidance on certificate expiration and update migration—classic instruction on firmware chain of trust and authenticated updates; covers the \"measured boot / rollback protection\" half: step-by-step verification chain from hardware-protected root of trust to bootloader, rollback protection via version numbers (allowing upgrades only to higher versions to prevent downgrade to vulnerable old images), reporting integrity status to users, and AVB partition verification implementation. Combined with r7-zh3, this covers all four items: firmware authentication, measured/verified chain, authenticated updates, and rollback protection; covers the \"system hardening\" half: grounding hardening in concrete mechanisms—non-executable memory and W^X, address randomization, control-flow integrity and pointer integrity, and trusted computing (TCG/TPM) as the system TCB. Product-doc-leaning \"configuration baselines/patch management\" aspects of system hardening remain product-oriented in Chinese, so mechanism-level instruction is used as the baseline here."
   }
  ],
  "routes": {
@@ -336,15 +336,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Lec 1–3：威胁模型 → 控制流劫持 → 缓冲区溢出利用与缓解（自己写一个栈溢出并开 ASLR/NX 对比）。"
+     "read": "Lec 1–3: threat model → control-flow hijacking → buffer overflow exploitation and mitigations (write a stack overflow yourself and compare with ASLR/NX enabled)."
     },
     {
      "source": "en1",
-     "read": "Lec 4、6、7：特权分离、capabilities、sandboxing native code，画出 user/kernel 边界与 TCB。"
+     "read": "Lec 4, 6, 7: privilege separation, capabilities, sandboxing native code; draw the user/kernel boundary and TCB."
     },
     {
      "source": "en2",
-     "read": "Session 12：secure boot/measured boot/remote attestation，写清固件认证链、度量日志与回滚保护各防什么。"
+     "read": "Session 12: secure boot/measured boot/remote attestation; clearly document what firmware authentication chains, measurement logs, and rollback protection each prevent."
     }
    ],
    "gaps": []

@@ -2,7 +2,7 @@
  "id": "E.1.5",
  "checkedAt": "2026-11-22",
  "name": "射频集成电路设计",
- "description": "射频收发机架构、低噪声放大器、混频器、压控振荡器与相位噪声、锁相环频率综合器、射频功率放大器、阻抗匹配与片上无源器件、非线性与线性度指标。",
+ "description": "RF transceiver architectures; low-noise amplifiers; mixers; VCOs & phase noise; PLL frequency synthesizers; RF power amplifiers; impedance matching & on-chip passives; nonlinearity & linearity metrics",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐节渲染：第一章 射频器件基础（1.1 射频器件制作方法、1.2 趋肤效应、1.3 高频电阻、1.4 高频电容、1.5 高频电感、1.6 变压器和传输线）；第二章 传输线理论（2.1 传输线理论的实质、2.2 传输线实例、2.3 传输线等效电路模型和方程、2.4 微带传输线、2.5 带连接的传输线：负载连接、2.6 带连接的传输线：信号源连接）；第三章 Smith 圆图（3.1 阻抗圆图、3.2 导纳圆图与阻抗变换、3.3 元件的串联和并联）；第四章 网络参数（4.1 网络参数、4.2 网络互联、4.3 网络换算、4.4 散射参数）；第五章 阻抗匹配（5.1 分立元件匹配网络、5.2 匹配禁区/频率响应和品质因数、5.3 T 形和 π 形匹配结构、5.4 混合参数元件匹配网络、5.5 分布参数元件匹配网络）；第六章 射频放大器（6.1 稳定性圆和稳定性判定、6.2 放大器稳定措施、6.3 放大器的功率关系、6.4 放大器的单向化设计、6.5 放大器的双共轭匹配设计、6.6 宽带放大器设计、6.7 功率放大器的非线性参数、6.8 多级放大器的特性及设计、6.9 放大器的工作状态和偏置网络）。不覆盖：噪声系数与 LNA 噪声匹配（第六章只讲稳定性、增益与匹配，没有噪声一节）、压控振荡器与相位噪声、锁相环、混频器；第六章的放大器设计是板级/分立器件与 S 参数层面，不是 CMOS 片上实现。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为爱课程（中国大学MOOC），需注册登录。48 周，2021/12/01-2022/10/31 已结课，1000+ 人选课。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Rendered section-by-section course syllabus: Chapter 1 Fundamentals of RF Devices (1.1 Fabrication Methods for RF Devices, 1.2 Skin Effect, 1.3 High-Frequency Resistors, 1.4 High-Frequency Capacitors, 1.5 High-Frequency Inductors, 1.6 Transformers and Transmission Lines); Chapter 2 Transmission Line Theory (2.1 Essence of Transmission Line Theory, 2.2 Transmission Line Examples, 2.3 Equivalent Circuit Models and Equations of Transmission Lines, 2.4 Microstrip Transmission Lines, 2.5 Terminated Transmission Lines: Load Connection, 2.6 Terminated Transmission Lines: Source Connection); Chapter 3 Smith Chart (3.1 Impedance Chart, 3.2 Admittance Chart and Impedance Transformation, 3.3 Series and Parallel Connection of Components); Chapter 4 Network Parameters (4.1 Network Parameters, 4.2 Network Interconnections, 4.3 Network Parameter Conversions, 4.4 Scattering Parameters); Chapter 5 Impedance Matching (5.1 Lumped-Element Matching Networks, 5.2 Forbidden Regions / Frequency Response and Quality Factor, 5.3 T and π Matching Topologies, 5.4 Mixed-Element Matching Networks, 5.5 Distributed-Element Matching Networks); Chapter 6 RF Amplifiers (6.1 Stability Circles and Stability Criteria, 6.2 Amplifier Stabilization Measures, 6.3 Power Relations in Amplifiers, 6.4 Unilateral Amplifier Design, 6.5 Simultaneous Conjugate Match Design, 6.6 Broadband Amplifier Design, 6.7 Nonlinear Parameters of Power Amplifiers, 6.8 Characteristics and Design of Multi-Stage Amplifiers, 6.9 Operating Classes and Biasing Networks of Amplifiers). Not covered: noise figure and LNA noise matching (Chapter 6 only covers stability, gain, and matching, with no section on noise), VCOs and phase noise, PLLs, mixers; amplifier design in Chapter 6 is at the board/discrete-component and S-parameter level rather than on-chip CMOS implementation.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is iCourse (Chinese University MOOC), registration and login required. 48 weeks, 2021/12/01-2022/10/31, concluded, 1000+ enrolled. Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "杭州电子科技大学（文进才）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取与射频集成电路相关的单元：绪论 1.3 无线通信的基本要求、无线通信系统的组成、无线电波的传播与频段划分（系统组成层面）；第四章 高频功率放大器 4.1 丙类高频功率放大器工作原理、4.2 集电极余弦电流脉冲分解、4.3 丙类功率放大器的功率和效率、4.4 丙类功率放大器的动态特性、4.5 丙类功率放大器的负载特性（覆盖“射频功率放大器”的丙类工作状态、功率与效率、负载特性）；第五章 正弦波振荡器 5.1 反馈型 LC 振荡器原理、5.2 互感耦合振荡器、5.3 LC 三点式反馈振荡器、5.4 电容三点式反馈振荡器的分析与计算、5.5 高稳定度电容三点式反馈振荡器（固定频率振荡，不涉及压控与相位噪声）；第八章 变频电路 8.1 概述、8.2 混频电路、8.3 变频电路的失真与干扰（覆盖“混频器”）；第九章 9.3 自动相位控制（锁相环）、9.4 锁相环的应用（覆盖“锁相环频率综合器”的原理与应用层）。不覆盖：噪声系数与 LNA 噪声匹配、压控振荡器与相位噪声、片上无源器件、收发机架构（只在 1.3 讲系统组成）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学银在线，需注册登录（22 周，2026/02/28-2026/07/30 已结课）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Only takes units related to RF integrated circuits: Intro 1.3 basic requirements of wireless communication, composition of wireless communication systems, radio wave propagation and frequency band allocation (system composition level); Ch. 4 High-Frequency Power Amplifiers—4.1 operating principle of Class-C high-frequency power amplifiers, 4.2 collector cosine current pulse decomposition, 4.3 power and efficiency of Class-C power amplifiers, 4.4 dynamic characteristics of Class-C power amplifiers, 4.5 load characteristics of Class-C power amplifiers (covering Class-C operation, power/efficiency, and load characteristics of \"RF Power Amplifiers\"); Ch. 5 Sinusoidal Oscillators—5.1 principle of feedback LC oscillators, 5.2 mutually coupled oscillators, 5.3 LC three-point feedback oscillators, 5.4 analysis and calculation of capacitive three-point feedback oscillators, 5.5 high-stability capacitive three-point feedback oscillators (fixed-frequency oscillation, not covering VCOs or phase noise); Ch. 8 Frequency Conversion Circuits—8.1 overview, 8.2 mixer circuits, 8.3 distortion and interference in frequency conversion circuits (covering \"Mixers\"); Ch. 9—9.3 automatic phase control (phase-locked loops), 9.4 applications of phase-locked loops (covering principles and application level of \"PLL Frequency Synthesizers\"). Does not cover: noise figure and LNA noise matching, voltage-controlled oscillators and phase noise, on-chip passive devices, or transceiver architectures (only system composition is covered in 1.3).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Xueyin Online, registration and login required (22 weeks, 2026/02/28-2026/07/30, concluded). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "北华大学（张玉欣、宋勇、吴洁）；平台：国家高等教育智慧教育平台 / 学银在线",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取两组单元：项目一 1.2.1 发射机组成、1.2.2 接收机组成（覆盖“射频收发机架构”的组成框图层：把振荡器、功放、混频、调制解调按发射机/接收机串起来，但不推导超外差、零中频、镜像抑制等架构）；项目五 5.1.1 锁相环路基本工作原理、5.1.2 锁相环路基本特性、5.1.3 锁相环路技术的应用、5.2.1 频率合成器技术指标、5.2.2 锁相环频率合成器常用技术方案、5.2.3 直接数字频率合成器（把“锁相环频率综合器”补到方案级）。其余项目与 zh1/zh2 重复。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（9 周，2024/03/03-2024/05/05 已结课，1 万+ 人选课）。职业教育电子信息类课程（面向高职电子信息专业群，第三学期专业基础核心课），层次低于本科。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Only takes two groups of units: Project 1—1.2.1 Transmitter Composition, 1.2.2 Receiver Composition (covering block-diagram level of \"RF Transceiver Architectures\": chaining oscillator, PA, mixer, modulator/demodulator into transmitter/receiver, without deriving superheterodyne, zero-IF, or image-rejection architectures); Project 5—5.1.1 Basic Working Principle of Phase-Locked Loops, 5.1.2 Basic Characteristics of Phase-Locked Loops, 5.1.3 Applications of PLL Technology, 5.2.1 Technical Specifications of Frequency Synthesizers, 5.2.2 Common Technical Schemes of PLL Frequency Synthesizers, 5.2.3 Direct Digital Frequency Synthesizers (bringing \"PLL Frequency Synthesizers\" up to the scheme level). Other projects duplicate zh1/zh2.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (9 weeks, 2024/03/03-2024/05/05, concluded, 10k+ enrolled). Vocational-education electronic information course (for higher-vocational electronic information program clusters, third-semester core foundational course), below undergraduate level. Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "四川信息职业技术学院（刘雪亭、程远东、杨波等）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "讲义讲次表：L2 Transmission Line Theory；L3 S-parameters and Impedance Transformers；L4 Generalized Reflection Coefficient, Smith Chart, Passives；L5 High Speed Broadband Amplifiers；L6 Enhancement of Broadband Amplifiers, Narrowband Amplifiers；L7 Noise Modeling in Amplifiers；L8 Noise Figure, Impact of Amplifier Nonlinearities；L9 Low Noise Amplifiers；L10 Mixers；L11 Voltage Controlled Oscillators；L12 Noise in Voltage Controlled Oscillators；L14 High Speed Frequency Dividers；L15 Integer-N Frequency Synthesizers；L16 Noise in Integer-N Frequency Synthesizers；L17 Advanced Frequency Synthesizers；L18 Design and Simulation of Synthesizers；L19 Basics of Wireless Communication；L20 Performance Measures of Wireless Communication；L24 Guest Lecture by Analog Devices: RF Power Amplifiers。覆盖除“射频收发机架构”以外的 7 项（收发机架构只在 L1 Overview of Course、L19-L20 系统指标里带过，需 en2 第 4 章补）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；19 讲 Lecture Notes PDF（第 23、25 讲无讲义）、习题、考试与两个设计项目。英文；OCW 上没有该课的讲课录像，只有讲义。",
+   "covers": "Lecture list: L2 Transmission Line Theory; L3 S-parameters and Impedance Transformers; L4 Generalized Reflection Coefficient, Smith Chart, Passives; L5 High Speed Broadband Amplifiers; L6 Enhancement of Broadband Amplifiers, Narrowband Amplifiers; L7 Noise Modeling in Amplifiers; L8 Noise Figure, Impact of Amplifier Nonlinearities; L9 Low Noise Amplifiers; L10 Mixers; L11 Voltage Controlled Oscillators; L12 Noise in Voltage Controlled Oscillators; L14 High Speed Frequency Dividers; L15 Integer-N Frequency Synthesizers; L16 Noise in Integer-N Frequency Synthesizers; L17 Advanced Frequency Synthesizers; L18 Design and Simulation of Synthesizers; L19 Basics of Wireless Communication; L20 Performance Measures of Wireless Communication; L24 Guest Lecture by Analog Devices: RF Power Amplifiers. Covers 7 of the 8 items excluding \"RF transceiver architectures\" (transceiver architecture is only touched on in L1 Overview of Course and L19-L20 system metrics, needing en2 Ch 4 as supplement).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; 19 Lecture Notes PDFs (Lectures 23 and 25 lack notes), problem sets, exams, and two design projects. In English; OCW has no lecture recordings for this course, only lecture notes.",
    "publisher": "MIT OpenCourseWare（课程教师 Michael Perrott，MIT EECS；L22/L24/L26 为客座讲，其中 L24 为 Analog Devices）",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "RF Microelectronics (2nd ed., Behzad Razavi, Pearson 2012) — 出版社官方样章 PDF（含完整目录）",
+   "title": "RF Microelectronics (2nd ed., Behzad Razavi, Pearson 2012) — publisher official sample chapter PDF (with full table of contents)",
    "url": "https://ptgmedia.pearsoncmg.com/images/9780137134731/samplepages/0137134738.pdf",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录（逐节）：Ch.2 Basic Concepts in RF Design（2.2 Effects of Nonlinearity——2.2.1 Harmonic Distortion、2.2.2 Gain Compression、2.2.4 Intermodulation、2.2.5 Cascaded Nonlinear Stages；2.3 Noise；2.5 Passive Impedance Transformation；2.6 Scattering Parameters）；Ch.4 Transceiver Architectures（4.1 General Considerations、4.2 Receiver Architectures——4.2.1 Basic Heterodyne、4.2.3 Direct-Conversion、4.2.4 Image-Reject、4.3 Transmitter Architectures）；Ch.5 Low-Noise Amplifiers（5.1 General Considerations、5.2 Problem of Input Matching、5.3 LNA Topologies、5.6 High-IP2 LNAs、5.7 Nonlinearity Calculations）；Ch.6 Mixers（6.1-6.5）；Ch.7 Passive Devices（7.1-7.6，含 7.2 Inductors、7.3 Transformers、7.5 Varactors、7.6 Constant Capacitors）；Ch.8 Oscillators（8.1 Performance Parameters、8.2 Basic Principles、8.5 Voltage-Controlled Oscillators、8.7 Phase Noise、8.8 Design Procedure）；Ch.9 Phase-Locked Loops（9.1-9.7，含 9.3 Type-II PLLs、9.5 Phase Noise in PLLs）；Ch.10 Integer-N Frequency Synthesizers（10.1-10.6）；Ch.12 Power Amplifiers（12.1 General Considerations、12.2 Classification of Power Amplifiers、12.3 High-Efficiency Power Amplifiers、12.5 Large-Signal Impedance Matching、12.6 Basic Linearization Techniques）。",
-   "access": "付费教材：Pearson 只公开样章与完整目录 PDF（免费），正文需购买；价格未核，正文未读。英文。",
+   "covers": "Table of Contents (by section): Ch.2 Basic Concepts in RF Design (2.2 Effects of Nonlinearity—2.2.1 Harmonic Distortion, 2.2.2 Gain Compression, 2.2.4 Intermodulation, 2.2.5 Cascaded Nonlinear Stages; 2.3 Noise; 2.5 Passive Impedance Transformation; 2.6 Scattering Parameters); Ch.4 Transceiver Architectures (4.1 General Considerations, 4.2 Receiver Architectures—4.2.1 Basic Heterodyne, 4.2.3 Direct-Conversion, 4.2.4 Image-Reject, 4.3 Transmitter Architectures); Ch.5 Low-Noise Amplifiers (5.1 General Considerations, 5.2 Problem of Input Matching, 5.3 LNA Topologies, 5.6 High-IP2 LNAs, 5.7 Nonlinearity Calculations); Ch.6 Mixers (6.1-6.5); Ch.7 Passive Devices (7.1-7.6, including 7.2 Inductors, 7.3 Transformers, 7.5 Varactors, 7.6 Constant Capacitors); Ch.8 Oscillators (8.1 Performance Parameters, 8.2 Basic Principles, 8.5 Voltage-Controlled Oscillators, 8.7 Phase Noise, 8.8 Design Procedure); Ch.9 Phase-Locked Loops (9.1-9.7, including 9.3 Type-II PLLs, 9.5 Phase Noise in PLLs); Ch.10 Integer-N Frequency Synthesizers (10.1-10.6); Ch.12 Power Amplifiers (12.1 General Considerations, 12.2 Classification of Power Amplifiers, 12.3 High-Efficiency Power Amplifiers, 12.5 Large-Signal Impedance Matching, 12.6 Basic Linearization Techniques).",
+   "access": "Paid textbook: Pearson only publicly provides sample chapters and full TOC PDFs (free), body text requires purchase; price unchecked, body text unread. In English.",
    "publisher": "Behzad Razavi（University of California, Los Angeles），Pearson",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "射频收发机架构",
+   "topic": "RF transceiver architectures",
    "stage": "core",
    "zh": [
     {
@@ -119,13 +119,13 @@
     },
     {
      "source": "en1",
-     "section": "L1 Overview of Course；L19 Basics of Wireless Communication、L20 Performance Measures of Wireless Communication（系统层面，非架构）",
+     "section": "L1 Overview of Course; L19 Basics of Wireless Communication, L20 Performance Measures of Wireless Communication (system-level, not architecture)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "低噪声放大器",
+   "topic": "low-noise amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
    ]
   },
   {
-   "topic": "混频器",
+   "topic": "mixers",
    "stage": "core",
    "zh": [
     {
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "topic": "压控振荡器与相位噪声",
+   "topic": "VCOs & phase noise",
    "stage": "core",
    "zh": [
     {
@@ -194,7 +194,7 @@
    ]
   },
   {
-   "topic": "锁相环频率综合器",
+   "topic": "PLL frequency synthesizers",
    "stage": "core",
    "zh": [
     {
@@ -216,13 +216,13 @@
     },
     {
      "source": "en2",
-     "section": "Ch.9 Phase-Locked Loops（9.1-9.7，含 9.3 Type-II PLLs、9.5 Phase Noise in PLLs）、Ch.10 Integer-N Frequency Synthesizers（10.1-10.6）",
+     "section": "Ch. 9 Phase-Locked Loops (9.1–9.7, including 9.3 Type-II PLLs, 9.5 Phase Noise in PLLs), Ch. 10 Integer-N Frequency Synthesizers (10.1–10.6)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "射频功率放大器",
+   "topic": "RF power amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "topic": "阻抗匹配与片上无源器件",
+   "topic": "impedance matching & on-chip passives",
    "stage": "core",
    "zh": [
     {
@@ -267,13 +267,13 @@
     },
     {
      "source": "en2",
-     "section": "Ch.2 的 2.5 Passive Impedance Transformation、2.6 Scattering Parameters；Ch.7 Passive Devices（7.2 Inductors、7.3 Transformers、7.5 Varactors、7.6 Constant Capacitors）",
+     "section": "Ch. 2 Sec. 2.5 Passive Impedance Transformation, 2.6 Scattering Parameters; Ch. 7 Passive Devices (7.2 Inductors, 7.3 Transformers, 7.5 Varactors, 7.6 Constant Capacitors)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "非线性与线性度指标",
+   "topic": "nonlinearity & linearity metrics",
    "stage": "core",
    "zh": [
     {
@@ -295,7 +295,7 @@
     },
     {
      "source": "en2",
-     "section": "Ch.2 的 2.2 Effects of Nonlinearity（2.2.2 Gain Compression、2.2.3 Cross Modulation、2.2.4 Intermodulation、2.2.5 Cascaded Nonlinear Stages）；Ch.5 的 5.7 Nonlinearity Calculations",
+     "section": "Ch. 2 Sec. 2.2 Effects of Nonlinearity (2.2.2 Gain Compression, 2.2.3 Cross Modulation, 2.2.4 Intermodulation, 2.2.5 Cascaded Nonlinear Stages); Ch. 5 Sec. 5.7 Nonlinearity Calculations",
      "extent": "covered"
     }
    ]
@@ -319,8 +319,8 @@
     }
    ],
    "gaps": [
-    "低噪声放大器",
-    "压控振荡器与相位噪声"
+    "low-noise amplifiers",
+    "VCOs & phase noise"
    ]
   },
   "en": {
@@ -328,11 +328,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 MIT 6.976 讲义顺序：L2 传输线理论 → L3 S 参数与阻抗变换器 → L4 反射系数、Smith 圆图、无源元件 → L5 高速宽带放大器 → L6 宽带放大器增强与窄带放大器 → L7 放大器噪声建模 → L8 噪声系数与放大器非线性的影响 → L9 低噪声放大器 → L10 混频器 → L11 压控振荡器 → L12 压控振荡器中的噪声 → L14 高速分频器 → L15 整数 N 频率综合器 → L16 其中的噪声 → L17 高级频率综合器 → L18 综合器设计与仿真 → L19/L20 无线通信基础与性能指标 → L24 Analog Devices 客座讲 RF 功率放大器。讲义是全套 PDF，先读讲义再回头做 OCW 上的习题与设计项目。"
+     "read": "Follow MIT 6.976 lecture notes order: L2 transmission line theory → L3 S-parameters and impedance transformers → L4 reflection coefficient, Smith chart, passive components → L5 high-speed broadband amplifiers → L6 broadband amplifier enhancements and narrowband amplifiers → L7 amplifier noise modeling → L8 noise figure and effects of amplifier nonlinearity → L9 low-noise amplifiers → L10 mixers → L11 voltage-controlled oscillators → L12 noise in VCOs → L14 high-speed frequency dividers → L15 integer-N frequency synthesizers → L16 noise in synthesizers → L17 advanced frequency synthesizers → L18 synthesizer design and simulation → L19/L20 wireless communication fundamentals and performance measures → L24 Analog Devices guest lecture on RF power amplifiers. The notes are complete PDFs; read the notes first, then return to the problem sets and design projects on OCW."
     },
     {
      "source": "en2",
-     "read": "用 Razavi 教材补系统架构与片上实现（只核到目录，正文需购买）：Ch.2.2 非线性的影响（2.2.2 增益压缩、2.2.4 互调）→ Ch.2.5 无源阻抗变换、2.6 散射参数 → Ch.4 收发机架构（4.2 接收机架构：基本超外差、直接变换、镜像抑制；4.3 发射机架构）→ Ch.5 LNA（5.2 输入匹配问题、5.3 LNA 拓扑）→ Ch.6 混频器 → Ch.7 无源器件（7.2 电感、7.3 变压器、7.5 变容管、7.6 固定电容）→ Ch.8 振荡器（8.5 压控振荡器、8.7 相位噪声）→ Ch.9 锁相环 → Ch.10 整数 N 频率综合器 → Ch.12 功率放大器（12.2 分类、12.3 高效功放、12.5 大信号匹配）。先读 6.976 讲义建立计算能力，再按本章顺序做片上设计。"
+     "read": "Use Razavi's textbook to cover system architectures and on-chip implementation (only TOC verified; full text requires purchase): Ch. 2.2 effects of nonlinearity (2.2.2 gain compression, 2.2.4 intermodulation) → Ch. 2.5 passive impedance transformation, 2.6 scattering parameters → Ch. 4 transceiver architectures (4.2 receiver architectures: basic heterodyne, direct conversion, image-reject; 4.3 transmitter architectures) → Ch. 5 LNA (5.2 input matching issues, 5.3 LNA topologies) → Ch. 6 mixers → Ch. 7 passive devices (7.2 inductors, 7.3 transformers, 7.5 varactors, 7.6 constant capacitors) → Ch. 8 oscillators (8.5 VCOs, 8.7 phase noise) → Ch. 9 PLLs → Ch. 10 integer-N frequency synthesizers → Ch. 12 power amplifiers (12.2 classes, 12.3 high-efficiency PAs, 12.5 large-signal matching). Read 6.976 notes first to build analytical calculation skills, then follow this chapter order for on-chip design."
     }
    ],
    "gaps": []
@@ -420,16 +420,16 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "低噪声放大器",
+   "topic": "low-noise amplifiers",
    "source": "en1",
-   "reason": "中文免费课里最接近的是杭电《射频放大器设计——理论与实践》，第六章只讲稳定性、增益关系、单向化与双共轭匹配，没有噪声系数与 LNA 噪声匹配；北华《高频电子线路》第 3.1 讲的是单调谐小信号放大器、3.2 只把“放大电路的噪声”作为一节带过，够不上 LNA 设计。RFIC 级的 LNA（噪声匹配、噪声系数与输入匹配的折中）中文公开课没有，用 MIT 6.976 的 L7-L9 补读。",
+   "reason": "The closest free Chinese course is Hangzhou Dianzi University's RF Amplifier Design — Theory and Practice, whose Chapter 6 covers only stability, gain relationships, unilateralization, and simultaneous conjugate matching, without noise figure or LNA noise matching; Beihua University's High-Frequency Electronic Circuits covers single-tuned small-signal amplifiers in 3.1 and only briefly touches on \"noise in amplifier circuits\" as one section in 3.2, which falls short of LNA design. Open Chinese courses lack RFIC-level LNA design (noise matching, trade-offs between noise figure and input matching), so MIT 6.976 Lectures L7–L9 are used to supplement.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "压控振荡器与相位噪声",
+   "topic": "VCOs & phase noise",
    "source": "en1",
-   "reason": "北华《高频电子线路》第五章是固定频率的反馈型 LC 与三点式振荡器（5.1-5.5），四川高职课的项目三同样只有三点式、考毕兹、哈特莱与石英晶体，两门课都没有压控振荡器、变容管调谐与相位噪声的内容；中文公开课里没有把 VCO 与相位噪声单列成章的课程，用 MIT 6.976 的 L11-L12 补读。",
+   "reason": "Chapter 5 of Beihua's High-Frequency Electronic Circuits covers fixed-frequency feedback LC and three-point oscillators (5.1–5.5), and Project 3 of the Sichuan vocational college course similarly covers only three-point, Colpitts, Hartley, and quartz crystal oscillators; neither course covers voltage-controlled oscillators, varactor tuning, or phase noise. No public Chinese courses dedicate a chapter to VCOs and phase noise, so MIT 6.976 L11–L12 are used as supplementary reading.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

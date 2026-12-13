@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程页逐讲列出主题与 Sipser 阅读节号（28 讲）：Lec 4 时间复杂度与通用 TM、5 时间层次定理、6 P、7 SAT、8–9 NP 与非确定性、10 归约、11 Cook–Levin、12 NP 完全归约、13 search-to-decision 与 padding、14 Ladner/Mahaney、15 coNP、16 空间复杂度、17 Savitch 与 NL、18 NL 完全性、19 PSPACE 完全性（TQBF）、20 Immerman–Szelepcsényi、21 RP/coRP/ZPP、22 BPP；课程说明还写覆盖 circuits 等计算模型、多项式层次与 ETH/细粒度复杂度。线路的“模型”有，但讲次表里没有线路下界（AC0/奇偶性下界）的专门一讲。",
-   "access": "免费公开课程页，无需注册；每讲给主题＋教材节号，有 11 套作业（页面列出 Homework 01–11），无公开录像。",
+   "covers": "Course page lists lecture topics and Sipser reading sections lecture by lecture (28 lectures): Lec 4 Time complexity and universal TMs, 5 Time hierarchy theorem, 6 P, 7 SAT, 8-9 NP and nondeterminism, 10 Reductions, 11 Cook–Levin, 12 NP-completeness reductions, 13 search-to-decision and padding, 14 Ladner/Mahaney, 15 coNP, 16 Space complexity, 17 Savitch and NL, 18 NL-completeness, 19 PSPACE-completeness (TQBF), 20 Immerman–Szelepcsényi, 21 RP/coRP/ZPP, 22 BPP; the course description also notes coverage of computational models like circuits, the polynomial hierarchy, and ETH/fine-grained complexity. Circuit \"models\" are included, but the lecture list has no dedicated lecture on circuit lower bounds (AC0/parity lower bounds).",
+   "access": "Free public course page, no registration required; each lecture gives topic + textbook section numbers, with 11 assignments (Homework 01-11 listed on page); no public recordings.",
    "publisher": "Ryan O'Donnell（Carnegie Mellon University）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~odonnell/15455-s17/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Computational Complexity: A Modern Approach（Arora & Barak，作者站点公开的免费 draft PDF）",
+   "title": "Computational Complexity: A Modern Approach (Arora & Barak, free draft PDF publicly available on authors' site)",
    "url": "https://theory.cs.princeton.edu/complexity/book.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 6 章 Circuits（6.1 布尔线路、6.2 Karp–Lipton、6.3 Circuit lowerbounds、6.4 非一致层次定理、6.6 指数规模线路）与第 13 章 Circuit lowerbounds（13.1 AC0 与 Håstad Switching Lemma、13.4 线路复杂度的前沿与对角化下界）。补 15-455 没有的线路复杂度与下界。",
-   "access": "作者站点公开的 2007 年 draft PDF（免费阅读）；书页声明 draft 不得未经许可再分发，只作在线阅读链接，不下载传播。正式版由 Cambridge University Press 出版（付费，未核价）。",
+   "covers": "Ch. 6 Circuits (6.1 Boolean circuits, 6.2 Karp–Lipton, 6.3 Circuit lowerbounds, 6.4 non-uniform hierarchy theorem, 6.6 exponential-size circuits) and Ch. 13 Circuit lowerbounds (13.1 AC0 and Håstad Switching Lemma, 13.4 frontiers of circuit complexity and diagonalization lower bounds). Fills the circuit complexity and lower-bounds gap absent from 15-455.",
+   "access": "2007 draft PDF publicly available on the author's site (free to read); book page states the draft may not be redistributed without permission, so link for online reading only without downloading/distributing. Final edition published by Cambridge University Press (paid, price unchecked).",
    "publisher": "Sanjeev Arora / Boaz Barak（Princeton）",
    "evidence": {
     "url": "https://theory.cs.princeton.edu/complexity/book.pdf",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "授课目标原文：有穷自动机与正则语言、上下文无关文法与下推自动机、丘奇-图灵论题、可判定性、可规约性、时间复杂性（含 P/NP）；页面未列分讲大纲，NP 完全性、空间/随机复杂度、电路复杂度均未在目标中单列。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Verbatim teaching objectives: finite automata and regular languages, context-free grammars and pushdown automata, Church–Turing thesis, decidability, reducibility, and time complexity (including P/NP); the page does not list a lecture-by-lecture outline, and NP-completeness, space/randomized complexity, and circuit complexity are not listed separately in the objectives.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "北京航空航天大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/BUAA-1473089162",
@@ -64,8 +64,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "课程站按章列出的讲义与教材章节一一对应：时间复杂性、空间复杂性、NP 完全性、多项式谱系、电路复杂性、随机计算（另有交互证明系统、近似计算与不可近似性）；课程站另给教材勘误（第 3.6 节 Håstad 对换引理的更正），说明教材含 Håstad switching lemma 这一电路下界工具。",
-   "access": "需购买（清华大学出版社 2023，课程站未标价，仅提供 1–15 页 PDF 与勘误）；中文教材；未购买。",
+   "covers": "Lecture notes listed chapter by chapter on the course site correspond one-to-one with textbook chapters: time complexity, space complexity, NP-completeness, polynomial hierarchy, circuit complexity, randomized computation (plus interactive proof systems, approximation and inapproximability); the site also provides textbook errata (a correction to Håstad's switching lemma in Section 3.6), confirming that the textbook includes Håstad's switching lemma as a circuit lower-bound tool.",
+   "access": "Requires purchase (Tsinghua University Press, 2023; course site does not list price, providing only pages 1–15 PDF and errata); Chinese textbook; not purchased.",
    "publisher": "傅育熙（上海交通大学教授），清华大学出版社",
    "reupload": false,
    "official_search": "",
@@ -84,8 +84,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "与教材同章的讲义（正文为英文，页脚标中文书名与章名）：空间复杂性章含 Space Bounded Computation、Logspace Reduction、PSPACE Completeness、Savitch Theorem、NL Completeness、Immerman–Szelepcsényi 定理；NP 完全性章从 Cook 1971/Levin 1973 起讲 NP 完全性；电路复杂性章含 Boolean Circuit Model、Uniform Circuit、P/poly、Karp–Lipton 定理、NC 与 AC、P-Completeness、Håstad Switching Lemma；随机计算章含 Tail Distribution、概率图灵机、PP/BPP/ZPP、Random Walk 与 RL。",
-   "access": "免费 PDF，无需注册；正文为英文（仅页脚与书名中文），因此只作结构/深度参照，不计为中文教学正文。",
+   "covers": "Lecture notes matching the textbook chapters (body text in English, footer showing Chinese book and chapter titles): Space Complexity covers Space Bounded Computation, Logspace Reduction, PSPACE Completeness, Savitch's Theorem, NL Completeness, and the Immerman–Szelepcsényi Theorem; NP-Completeness covers NP-completeness starting from Cook 1971 / Levin 1973; Circuit Complexity covers Boolean Circuit Model, Uniform Circuit, P/poly, Karp–Lipton Theorem, NC and AC, P-Completeness, and Håstad's Switching Lemma; Randomized Computation covers Tail Distribution, Probabilistic Turing Machines, PP/BPP/ZPP, Random Walks, and RL.",
+   "access": "Free PDF, no registration required; body text is in English (only footer and book title are in Chinese), so used solely as a structural/depth reference and not counted as Chinese instructional text.",
    "publisher": "傅育熙（上海交通大学），课程站点 basics.sjtu.edu.cn",
    "reupload": false,
    "official_search": "",
@@ -104,11 +104,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "逐讲标题可核：7-2 时间复杂性、7-3 P 类、7-4 NP 类、7-5 coNP/EXP/P vs NP、7-6 空间复杂性、7-7 Savitch/PSPACE、7-8 亚线性空间/L/NL、7-9 NL=coNL、7-10 空间层次定理、7-11 时间层次定理、7-12 交错式复杂性类、7-13 多项式时间层次；8-1 多项式时间归约、8-2 库克定理、8-3 NP 完全与 NP 难、8-4 几个 NP 完全问题、8-5 PSPACE 完全问题、8-6 对数空间归约/NL 完全、8-7 图灵归约/相对化、8-8 电路/P 完全问题、8-9 并行计算 NC 类。",
-   "access": "第三方转载，授权未核。B 站免费观看；上传者为已注销账号，属第三方搬运；原课程为北京大学刘田《理论计算机科学基础》，华文慕课有免费课程页（见下条）；中文课程录像，讲解语言未逐段核听，字幕未核；授权未核。",
+   "covers": "Verifiable lecture-by-lecture titles: 7-2 Time Complexity, 7-3 Class P, 7-4 Class NP, 7-5 coNP/EXP/P vs NP, 7-6 Space Complexity, 7-7 Savitch/PSPACE, 7-8 Sublinear Space/L/NL, 7-9 NL=coNL, 7-10 Space Hierarchy Theorem, 7-11 Time Hierarchy Theorem, 7-12 Alternating Complexity Classes, 7-13 Polynomial Time Hierarchy; 8-1 Polynomial-Time Reductions, 8-2 Cook's Theorem, 8-3 NP-Completeness and NP-Hardness, 8-4 Several NP-Complete Problems, 8-5 PSPACE-Complete Problems, 8-6 Log-Space Reductions/NL-Completeness, 8-7 Turing Reductions/Relativization, 8-8 Circuits/P-Complete Problems, 8-9 Parallel Computation Class NC.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili; uploader is a deactivated account performing third-party re-uploads; original course is Tian Liu's Foundations of Theoretical Computer Science at Peking University, which has a free course page on Huawen MOOC (see next entry); Chinese course recording, spoken language not verified segment by segment by listening, subtitles not verified; license unverified.",
    "publisher": "原课：北京大学 刘田；B 站上传：账号已注销（第三方）",
    "reupload": true,
-   "official_search": "已查华文慕课官方课程页 https://www.chinesemooc.org/web/course_detail.php?courseid=4420（免费、课程概述与八章目录），官方页未给逐讲视频标题；B 站 70 讲版按第三方搬运登记，逐讲标题用于核对章节。",
+   "official_search": "Checked the official ChineseMOOC course page https://www.chinesemooc.org/web/course_detail.php?courseid=4420 (free, with course overview and 8-chapter directory), where lecture-by-lecture video titles are not provided; the 70-lecture Bilibili version is registered as a third-party re-upload, with its lecture titles used to verify chapters.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1m4411p7nS/",
     "location": "视频选集：7-6 空间复杂性、7-7 萨维奇定理/PSPACE、7-8 L 类/NL 类、7-9 NL=coNL、7-10 空间层次定理；8-1 多项式时间归约、8-2 库克定理、8-3 NP 完全与 NP 难、8-4 几个 NP 完全问题、8-5 PSPACE 完全问题、8-6 对数空间归约/NL 完全问题、8-8 电路/P 完全问题、8-9 并行计算 NC 类",
@@ -124,8 +124,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "官方课程概述与八章目录：有穷自动机、正则语言、上下文无关文法、下推自动机、图灵机、（不）可计算性、计算复杂性、NP 完全理论；教学录像每段 8–20 分钟，配书面作业与期末考试。",
-   "access": "华文慕课免费注册学习；中文；官方课程页只列八章，不列逐讲标题。",
+   "covers": "Official course overview and 8-chapter outline: finite automata, regular languages, context-free grammars, pushdown automata, Turing machines, (un)computability, computational complexity, and NP-completeness theory; lecture videos are 8–20 minutes per segment, paired with written assignments and final exams.",
+   "access": "Free registration and study on Huawen MOOC (Chinese MOOC); Chinese; official course page lists only eight chapters without lecture-by-lecture titles.",
    "publisher": "北京大学 / 华文慕课（刘田）",
    "reupload": false,
    "official_search": "",
@@ -144,8 +144,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 0.1 节 Håstad Switching Lemma：随机限制、min(f)、Razborov 引理、Håstad 对换引理的陈述与证明，以及从对换引理推出常数高度奇偶函数电路族的指数下界（定理 0.1：高度 d+1 的电路族需 2^{Ω(n^{1/d})} 个门）；含电路、AC0/NC1、限制等定义与证明步骤。",
-   "access": "上海交通大学课程站公开的勘误 PDF，免费、无需注册；中文正文（数学符号与英文术语混排）；无视频/字幕问题。",
+   "covers": "Section 0.1 Håstad Switching Lemma: random restrictions, min(f), Razborov's lemma, statement and proof of Håstad's switching lemma, and deriving from the switching lemma an exponential lower bound for constant-depth circuit families computing parity (Theorem 0.1: circuit families of depth d+1 require 2^{Ω(n^{1/d})} gates); includes definitions and proof steps for circuits, AC0/NC1, restrictions, etc.",
+   "access": "Public errata PDF on an SJTU course site, free, no registration required; Chinese text (interspersed with mathematical symbols and English terminology); no video/subtitle issues.",
    "publisher": "傅育熙（上海交通大学）；课程站 book-errata",
    "reupload": false,
    "official_search": "",
@@ -175,10 +175,10 @@
      "extent": "covered"
     }
    ],
-   "note": "只核到课程目标层面的“时间复杂性”；无分讲大纲。"
+   "note": "Only \"time complexity\" at the course-objective level was verified; no lecture-by-lecture syllabus."
   },
   {
-   "topic": "完备性",
+   "topic": "completeness",
    "stage": "core",
    "zh": [
     {
@@ -204,10 +204,10 @@
      "extent": "covered"
     }
    ],
-   "note": "完备性要的是“NP 完全性的定义与证明套路（Cook–Levin、归约链）”。r7-zh1 是中文教材的第「NP 完全性」章，同课讲义从 Cook 1971 与 Levin 1973 两条独立路线讲 NP 完全性，并有专章讲多项式谱系；zh1（北航《计算理论》）只把 NP 完全性含在“时间复杂性”目标里、未单列，现在由教材章补到完备性本身。；现有中文 zh1（北航《计算理论》MOOC）只在授课目标里写「时间复杂性（含 P/NP）」，没有分讲大纲，NP 完全性只能算 partial；付费的傅育熙教材（r7-zh1）虽覆盖，但未购买。北大刘田课程的第 8-1 至 8-6 讲逐讲覆盖多项式时间归约、Cook–Levin 定理、NP 完全/NP 难、NP 完全问题实例、PSPACE 完全与 NL 完全，标题与讲次明确；与 zh1 的 P/NP 入门组合后，完备性不再依赖付费书。"
+   "note": "Completeness requires \"definition of NP-completeness and proof templates (Cook–Levin, reduction chains)\". r7-zh1 is the \"NP-Completeness\" chapter of the Chinese textbook, and companion lecture notes teach NP-completeness from both Cook 1971 and Levin 1973 routes plus a dedicated chapter on the polynomial hierarchy; zh1 (Beihang Theory of Computation) only folded NP-completeness into its \"time complexity\" objective without listing it separately, which the textbook chapter now fills in; existing Chinese zh1 (Beihang Theory of Computation MOOC) only wrote \"Time Complexity (including P/NP)\" in its course objectives without a lecture-by-lecture syllabus, leaving NP-completeness partial, while paid Fu Yuxi's textbook (r7-zh1) was unpurchased. PKU Liu Tian's Lectures 8-1 through 8-6 cover polynomial-time reductions, Cook–Levin theorem, NP-complete/NP-hard, NP-complete examples, PSPACE-complete, and NL-complete lecture by lecture with explicit titles and numbers; combined with zh1's P/NP intro, completeness no longer depends on the paid book."
   },
   {
-   "topic": "空间/随机复杂度",
+   "topic": "space/randomized complexity",
    "stage": "core",
    "zh": [
     {
@@ -223,10 +223,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程目标没有空间复杂度与随机复杂度，中文侧无来源。；旧记录这一项中文为空。r7-zh1 有两整章：空间复杂性（空间有界计算、对数空间归约、PSPACE 完全性、Savitch 定理、NL 完全性、Immerman–Szelepcsényi）与随机计算（尾分布、概率图灵机、PP/BPP/ZPP、随机游走与 RL）。同课讲义页脚标明这两章就是教材对应章，内容范围由此可核。"
+   "note": "The Chinese course objectives omitted space complexity and randomized complexity, leaving no Chinese source; previously this Chinese entry was empty. r7-zh1 has two full chapters: Space Complexity (space-bounded computation, log-space reductions, PSPACE-completeness, Savitch's theorem, NL-completeness, Immerman–Szelepcsényi) and Randomized Computation (tail bounds, probabilistic Turing machines, PP/BPP/ZPP, random walks and RL). The footer of the companion lecture notes confirms these two chapters match the textbook chapters, making the scope verifiable."
   },
   {
-   "topic": "线路复杂度与下界",
+   "topic": "circuit complexity & lower bounds",
    "stage": "core",
    "zh": [
     {
@@ -243,16 +243,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Course description 只把 circuits 列为计算模型，无下界讲次",
+     "section": "Course description lists circuits only as a computation model, with no lower-bound lectures",
      "extent": "partial"
     },
     {
      "source": "en2",
-     "section": "第 6 章 Circuits（6.3 Circuit lowerbounds）、第 13 章 Circuit lowerbounds（13.1 AC0 与 Håstad Switching Lemma）",
+     "section": "Chapter 6 Circuits (6.3 Circuit lowerbounds), Chapter 13 Circuit lowerbounds (13.1 AC0 and Håstad Switching Lemma)",
      "extent": "covered"
     }
    ],
-   "note": "英文由 Arora–Barak 第 6/13 章补齐；中文无来源。；简介要的是线路模型与下界。r7-zh1 的电路复杂性章覆盖非一致模型（布尔电路、一致电路、P/poly）、Karp–Lipton 定理、NC/AC 与 P-完全性，并以 Håstad switching lemma（教材第 3.6 节，课程站有勘误）作为 AC0 下界的工具——正好补上旧记录说英文课也只写到 circuits 模型、没核到“parity 的 AC0 下界”这一层。；现有中文只有付费的傅育熙教材（r7-zh1）系统讲电路复杂性；SJTU 课程站上的免费讲义正文是英文，不能充中文覆盖。北大刘田 8-8 讲电路模型与 P 完全问题、8-9 讲 NC 类，建立电路/并行计算模型；傅育熙课程站的免费中文勘误第 0.1 节给出 Håstad 对换引理、Razborov 引理与奇偶函数 AC0 指数下界的完整证明。两者组合覆盖「线路模型 + 下界证明」，付费书只留作备选。"
+   "note": "English is filled in by Arora–Barak Ch. 6/13; Chinese had no source; the description asks for circuit models and lower bounds. r7-zh1's circuit-complexity chapter covers non-uniform models (Boolean circuits, uniform circuits, P/poly), the Karp–Lipton theorem, NC/AC and P-completeness, and Håstad's switching lemma (textbook Section 3.6, with errata on the course site) as the tool for AC0 lower bounds—filling in the \"AC0 lower bound for parity\" layer noted as missing when the English course only wrote \"circuits model\"; existing Chinese only had paid Fu Yuxi's textbook (r7-zh1) systematically teaching circuit complexity, while free notes on SJTU's course site are in English and cannot count as Chinese coverage. PKU Liu Tian 8-8 teaches circuit models and P-complete problems and 8-9 teaches NC, establishing circuit/parallel computation models; Fu Yuxi's course site's free Chinese errata Section 0.1 gives the complete proof of Håstad's switching lemma, Razborov's lemma, and the exponential AC0 lower bound for parity. Together they cover \"circuit models + lower-bound proofs\", leaving the paid book as an optional backup."
   }
  ],
  "routes": {
@@ -291,11 +291,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Lec 4–15（时间复杂性、P/NP、归约与 NP 完全、Ladner/Mahaney）→16–20（空间与层次）→21–22（随机复杂度），按每讲的 Sipser 节号读教材并做 11 套作业"
+     "read": "Lec 4–15 (time complexity, P/NP, reductions and NP-completeness, Ladner/Mahaney) → 16–20 (space and hierarchies) → 21–22 (randomized complexity); read Sipser sections by lecture number and complete all 11 homework sets."
     },
     {
      "source": "en2",
-     "read": "第 6 章 Circuits 与第 13 章 Circuit lowerbounds（AC0、switching lemma），补线路与下界"
+     "read": "Ch. 6 Circuits and Ch. 13 Circuit lowerbounds (AC0, switching lemma) to cover circuits and lower bounds"
     }
    ],
    "gaps": []
@@ -391,7 +391,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算复杂性理论",
- "description": "P/NP、完备性、空间/随机复杂度、线路复杂度与下界。",
+ "description": "P/NP; completeness; space/randomized complexity; circuit complexity & lower bounds",
  "applied_additions": [
   "review/pi-additions/F.2.3.json@03d9268b8d",
   "review/video-math-additions/F.2.3.json@65da8a7167"

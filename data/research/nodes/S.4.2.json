@@ -2,11 +2,11 @@
  "id": "S.4.2",
  "resource": {
   "tier": "material",
-  "title": "A Course on Digital Forensics（Texas Tech University 计算机系，Dr. Akbar Siami Namin 授课；讲义、实验与工具教程全部公开在 GitHub）",
+  "title": "A Course on Digital Forensics (Texas Tech University Dept. of Computer Science, taught by Dr. Akbar Siami Namin; lecture notes, labs, and tool tutorials all publicly available on GitHub)",
   "url": "https://github.com/asiamina/A-Course-on-Digital-Forensics",
   "lang": "en",
   "free": true,
-  "covers": "取证与应急响应的主干：设定隔离小实验室、live collection and acquisition（现场采集）、磁盘与介质取证（磁盘结构、NTFS/HFS 等文件系统、SleuthKit/Autopsy/foremost/scalpel）、内存取证（Volatility、WinDBG、Rekall）、网络取证（Wireshark、NetworkMiner、抓包取证、Snort 日志用 SQL 查）、Windows/Linux/macOS 取证、移动设备取证（恶意 APK 样本集）、事件响应基础、恶意软件分析与 Cuckoo 沙箱、以及用真实数据练手。",
+  "covers": "Core of forensics and incident response: setting up an isolated mini-lab, live collection and acquisition, disk and media forensics (disk structures, NTFS/HFS and other filesystems, SleuthKit/Autopsy/foremost/scalpel), memory forensics (Volatility, WinDBG, Rekall), network forensics (Wireshark, NetworkMiner, packet capture forensics, querying Snort logs with SQL), Windows/Linux/macOS forensics, mobile device forensics (malicious APK sample set), incident response basics, malware analysis and Cuckoo sandbox, and hands-on practice with real data.",
   "verified": true
  },
  "zh_alt": null,

@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供完整讲义（含 Open Textbook：Kirtley《Electric Power Principles》课程开放教材）、11 次作业、2 次测验；纸本 Wiley 版教材需购买",
-  "covers": "课程日历逐讲列出：网络理论/功率、变流器、输电线（telegrapher's equations）、多相系统、变压器与标幺制（'Transformers and per-unit systems'）、对称分量与故障（'Unbalanced circuits: symmetrical components'、'faults, protection'）、HVDC、潮流（'Protection, load flow'）、电机与逆变器。对应简介的标幺值与元件模型、线路参数、潮流计算、对称与不对称故障、频率/电压调整的基本概念；不覆盖：稳定性分析的正式方法、经济调度、新能源并网（这三块需另找资源）",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides full lecture notes (including Open Textbook: Kirtley, Electric Power Principles course open textbook), 11 assignments, and 2 quizzes; print Wiley edition requires purchase.",
+  "covers": "Course calendar lists lecture by lecture: network theory/power, converters, transmission lines (telegrapher's equations), polyphase systems, transformers and per-unit systems ('Transformers and per-unit systems'), symmetrical components and faults ('Unbalanced circuits: symmetrical components', 'faults, protection'), HVDC, power flow ('Protection, load flow'), electric machines and inverters. Matches the overview's per-unit system and component models, line parameters, power flow calculation, symmetrical and asymmetrical faults, and basic concepts of frequency/voltage regulation; does not cover: formal methods of stability analysis, economic dispatch, or renewable grid integration (these three require separate resources).",
   "publisher": "",
   "subtitles": "",
   "verified": true

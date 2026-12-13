@@ -1,7 +1,7 @@
 {
  "id": "X.2.4",
  "name": "医疗健康信息学",
- "description": "临床数据、医疗信息系统、决策支持和评价；外部前置为医学与临床流程。",
+ "description": "Clinical data; health information systems; decision support & evaluation; external prerequisite is medicine & clinical workflows",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "中文工程文档：FHIR 资源模型、REST API、搜索、版本与互操作；补医疗数据交换标准的实践，不替代医疗信息系统课程。",
-   "access": "文档免费；实际部署 Azure 服务可能收费。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）（角色复核：按实际内容，本条为API/标准参考，原记 primary。）",
+   "covers": "Chinese engineering documentation: FHIR resource model, REST API, search, versioning, and interoperability; provides practical healthcare data exchange standards, without replacing a full health information systems course.",
+   "access": "Documentation is free; actually deploying Azure services may incur fees. (Originally a supplement; promoted to primary track for this language due to lack of more complete course-level material; see topics/routes for coverage and gaps.) (Role review: based on actual content, this entry is an API/standard reference, originally marked primary.)",
    "publisher": "Microsoft",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/healthcare-apis/fhir/overview",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第4–12章覆盖HIS、集成、电子病历、PACS、医学决策支持、临床数据中心与挖掘、评价。",
-   "access": "目录公开，正文需购买或机构授权，未购买。官方购买说明 https://www.imed.org.cn/news_029.html 为2016年资料，不作当前价格依据。",
+   "covers": "Chs. 4–12 cover HIS, integration, electronic medical records, PACS, clinical decision support, clinical data repositories and mining, and evaluation.",
+   "access": "Table of contents is public, main text requires purchase or institutional license (not purchased). Official purchase instructions at https://www.imed.org.cn/news_029.html are from 2016 and should not be used as current pricing.",
    "publisher": "国家医学电子书包／北京医视时代",
    "evidence": {
     "url": "https://www.imed.org.cn/jcdl_51.html",
@@ -64,8 +64,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "病史、体检、检查选择、结果解释，临床流程背景。",
-   "access": "中文完整正文免费，不替代完整医学教育。",
+   "covers": "Medical history, physical examination, diagnostic test selection, and result interpretation as clinical workflow background.",
+   "access": "Complete Chinese text free; does not replace a complete medical education.",
    "publisher": "MSD Manuals／Brian F. Mandell",
    "evidence": {
     "url": "https://www.msdmanuals.cn/home/special-subjects/clinical-research-and-medical-decision-making/medical-testing-decisions",
@@ -82,8 +82,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "规则推理、MYCIN、诊断算法。",
-   "access": "44页免费官方讲义。",
+   "covers": "Rule-based reasoning, MYCIN, diagnostic algorithms.",
+   "access": "44-page free official lecture notes.",
    "publisher": "MIT OCW",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/hst-951j-medical-decision-support-spring-2003/371121f1a51f3c1903cee9fd86022412_lecture1.pdf",
@@ -100,8 +100,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "临床预测模型和噪声鲁棒性评价教学案例。",
-   "access": "15页免费课程项目，非独立课程。",
+   "covers": "Teaching case study on clinical prediction models and noise-robustness evaluation.",
+   "access": "15-page free course project; not a standalone course.",
    "publisher": "MIT OCW／Michael D. Blechner",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/hst-951j-medical-decision-support-fall-2005/53b7f9939d181290867cf652cfd60a5e_full_text.pdf",
@@ -118,8 +118,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "诊断治疗目标、患者共同决策背景。",
-   "access": "英文完整正文免费，链接检查与治疗决策。",
+   "covers": "Diagnostic and therapeutic goals, shared decision-making context with patients.",
+   "access": "English complete main text is free, links inspection and treatment decisions.",
    "publisher": "Merck Manuals",
    "evidence": {
     "url": "https://www.merckmanuals.com/home/special-subjects/clinical-research-and-medical-decision-making/overview-of-medical-decision-making",
@@ -136,8 +136,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程章节：技术在智慧医院中的作用；医院信息系统（3.1「他」是谁 / 3.2 技术特点 / 3.3 聪明如「他」）；智慧医院门诊信息化管理（门诊业务流程与新思路）；智慧医院住院管理信息化（住院管理业务流程）；电子病历；医技系统助力医院信息化管理；医学影像信息化管理；病案信息管理；远程医疗；大数据技术在智慧医院管理中的应用；新技术助力智慧医院；互联网医疗；人工智能大模型赋能医疗。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整章节大纲（附课程测验）；中文讲授；面向本科各专业选修；视频开放时间与字幕未核对。",
+   "covers": "Course chapters: Role of technology in smart hospitals; Hospital Information Systems (3.1 Who \"He\" Is / 3.2 Technical Features / 3.3 Smart as \"Him\"); Smart Hospital Outpatient Informatization Management (outpatient workflows and new ideas); Smart Hospital Inpatient Informatization Management (inpatient management workflows); Electronic Medical Records; Medical Technology Systems Empowering Hospital Informatization; Medical Imaging Informatization Management; Medical Record Information Management; Telemedicine; Big Data Applications in Smart Hospital Management; New Technologies Empowering Smart Hospitals; Internet Healthcare; AI Large Models Empowering Healthcare.",
+   "access": "Free to view the course page and full chapter syllabus (with course quizzes) on the National Smart Education Platform for Higher Education; taught in Chinese; offered as an elective for undergraduates across majors; video availability window and subtitles not verified.",
    "publisher": "国家高等教育智慧教育平台（开课教师 吴雅琴、王晓东、王超、左风云、赵慧茹）",
    "reupload": false,
    "evidence": {
@@ -150,7 +150,7 @@
  ],
  "topics": [
   {
-   "topic": "临床数据",
+   "topic": "Clinical data",
    "stage": "core",
    "zh": [
     {
@@ -176,10 +176,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有 FHIR 标准与 API，没有临床数据建模/清洗/分析。；原zh1教FHIR交换，本书补电子病历、数据中心及挖掘，组合覆盖临床记录到分析。；电子病历、病案、影像与医技数据各成一章，覆盖临床数据的产生、存储与管理，而不是只看 FHIR 这类接口文档。"
+   "note": "Chinese only had FHIR standards and APIs without clinical data modeling/cleaning/analysis; original zh1 teaches FHIR exchange, and this book adds electronic medical records, data centers, and mining—together covering clinical records through analysis; EMRs, medical case records, imaging, and medical-tech data each get a chapter, covering generation, storage, and management of clinical data rather than just interface docs like FHIR."
   },
   {
-   "topic": "医疗信息系统",
+   "topic": "health information systems",
    "stage": "core",
    "zh": [
     {
@@ -205,10 +205,10 @@
      "extent": "covered"
     }
    ],
-   "note": "原zh1补互操作，本书补HIS规划、临床、影像及管理系统，覆盖整体架构。；HIS 总论 + 门诊 + 住院三条业务线各有小节讲流程与信息化改造，构成中文的医疗信息系统主线；远程医疗与互联网医疗两章补服务形态。"
+   "note": "Original zh1 supplements interoperability, while this book supplements HIS planning, clinical, imaging, and management systems, covering overall architecture; HIS overview + outpatient + inpatient service lines each have subsections on workflows and IT transformation, forming the Chinese medical-information-systems main track, while telemedicine and internet-healthcare chapters add service modalities."
   },
   {
-   "topic": "决策支持和评价",
+   "topic": "decision support & evaluation",
    "stage": "core",
    "zh": [
     {
@@ -230,12 +230,12 @@
    "en": [
     {
      "source": "en1",
-     "section": "质量评价章节；CDSS 算法只到系统层讨论",
+     "section": "Quality evaluation chapter; CDSS algorithms are discussed only at the systems level",
      "extent": "partial"
     },
     {
      "source": "fix-en-expert",
-     "section": "规则推理、MYCIN",
+     "section": "Rule-based reasoning, MYCIN",
      "extent": "covered"
     },
     {
@@ -244,7 +244,7 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有 CDSS 算法与评价的课程级材料；原 granularity 已注明此项覆盖较浅。；第9章医学决策支持与第12章系统评价共同补齐原中文缺口，原zh1用于工程衔接。；与fix-en-eval模型比较及原en1系统质量评价组合，覆盖算法、模型性能与系统评价。；结合fix-en-expert推理算法和原en1质量评价，完成模型鲁棒性评价案例。；课程后段讲大数据分析与 AI 大模型如何支撑医院的决策与管理（属决策支持的应用侧），配合现有 fix-zh-medbook 的决策支持内容可覆盖该点；但「评价」（临床效果评估、系统评价方法）在这门课里没有独立章节，仍主要靠英文材料。"
+   "note": "Neither side has course-level materials on CDSS algorithms and evaluation; the original granularity note already stated that coverage of this item is shallow.; Ch. 9 on medical decision support and Ch. 12 on systematic evaluation jointly fill the original Chinese gap, with original zh1 used for engineering integration.; Combined with fix-en-eval's model comparison and original en1's system quality evaluation, this covers algorithms, model performance, and system evaluation.; Combined with fix-en-expert's inference algorithms and original en1's quality evaluation, this completes a model robustness evaluation case study.; The latter part of the course explains how big data analytics and large AI models support hospital decision-making and management (the application side of decision support), which pairs with existing fix-zh-medbook decision support content to cover that aspect; however, \"evaluation\" (clinical effectiveness evaluation, systematic evaluation methods) has no standalone chapter in this course and still relies primarily on English materials."
   }
  ],
  "routes": {

@@ -2,11 +2,11 @@
  "id": "H.3.2",
  "resource": {
   "tier": "website",
-  "title": "Bootlin 免费培训资料（embedded Linux / kernel & driver development）",
+  "title": "Bootlin free training materials (embedded Linux / kernel & driver development)",
   "url": "https://bootlin.com/docs/",
   "lang": "en",
   "free": true,
-  "covers": "页面原文：'Free training materials and conference presentations from Bootlin, covering kernel, real-time, Android, embedded Linux system and device driver development.' 完整课程资料包括 Embedded Linux system development（交叉工具链、U-Boot 与启动链、内核配置编译、设备树、rootfs、buildroot/Yocto）与 Linux kernel 驱动开发（字符设备、平台设备、I2C/SPI、中断与并发、调试追踪）。RTOS 内核内部的调度实现不在其中，需要另配 FreeRTOS/Lee-Seshia 一类材料。",
+  "covers": "Original text on the page: 'Free training materials and conference presentations from Bootlin, covering kernel, real-time, Android, embedded Linux system and device driver development.' Complete course materials include Embedded Linux system development (cross-toolchains, U-Boot and boot chain, kernel configuration and compilation, device tree, rootfs, buildroot/Yocto) and Linux kernel driver development (character devices, platform devices, I2C/SPI, interrupts and concurrency, debugging and tracing). Internal scheduling implementation of RTOS kernels is not included and requires pairing with materials like FreeRTOS or Lee-Seshia.",
   "verified": true
  },
  "zh_alt": null,

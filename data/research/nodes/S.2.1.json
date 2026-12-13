@@ -2,11 +2,11 @@
  "id": "S.2.1",
  "resource": {
   "tier": "website",
-  "title": "6.858 Computer Systems Security（MIT OpenCourseWare，Fall 2014，Nickolai Zeldovich；含全套 lecture notes、视频、labs）",
+  "title": "6.858 Computer Systems Security (MIT OpenCourseWare, Fall 2014, Nickolai Zeldovich; includes complete lecture notes, videos, labs)",
   "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
   "lang": "en",
   "free": true,
-  "covers": "课程描述写明 topics 含 operating system (OS) security、capabilities、information flow control、language security、network protocols、hardware security、web application security；calendar 逐讲为：威胁模型、控制流劫持攻击、缓冲区溢出利用与防御、特权分离（privilege separation）、capabilities、原生代码沙箱、Web 安全模型、符号执行、网络协议与 SSL/HTTPS、侧信道攻击、用户认证、隐私浏览、匿名通信、移动设备安全。正好覆盖系统安全的操作系统防护、内存安全、权限、隔离与系统加固。",
+  "covers": "Course description specifies topics including operating system (OS) security, capabilities, information flow control, language security, network protocols, hardware security, and web application security; calendar lectures cover: threat models, control-flow hijacking attacks, buffer overflow exploitation and defenses, privilege separation, capabilities, native code sandboxing, web security models, symbolic execution, network protocols and SSL/HTTPS, side-channel attacks, user authentication, private browsing, anonymous communication, and mobile device security. Directly covers OS protection, memory safety, privileges, isolation, and system hardening under system security.",
   "verified": true
  },
  "zh_alt": null,

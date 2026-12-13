@@ -2,11 +2,11 @@
  "id": "H.4.3",
  "resource": {
   "tier": "website",
-  "title": "IoT for Beginners（Microsoft 官方 12 周 24 课免费教程，带 quiz / 作业 / 解决方案）",
+  "title": "IoT for Beginners (Microsoft official 12-week, 24-lesson free curriculum with quizzes / assignments / solutions)",
   "url": "https://microsoft.github.io/IoT-For-Beginners/",
   "lang": "en",
   "free": true,
-  "covers": "24 课按「农场→运输→制造→零售→消费」端到端项目推进：第 1-4 课讲 IoT 组成、微控制器 vs 单板机、传感器与执行器、把设备连上互联网并用 MQTT 收发消息；第 8-10 课讲云平台与云端应用逻辑、密钥/证书安全；第 11-14 课讲 GPS 定位、数据存储、地图可视化、地理围栏；第 15-18 课讲在设备端（边缘）跑推理；最后是语音交互项目。覆盖节点里的设备、连接、消息、平台、端到端集成与边缘侧处理；功耗管理只零散出现在设备选型/电池供电的提示里，没有独立课程。",
+  "covers": "24 lessons progressing through end-to-end projects \"Farm → Transport → Manufacturing → Retail → Consumer\": Lessons 1-4 cover IoT composition, microcontrollers vs. single-board computers, sensors and actuators, connecting devices to the internet, and sending/receiving messages via MQTT; Lessons 8-10 cover cloud platforms, cloud application logic, and key/certificate security; Lessons 11-14 cover GPS localization, data storage, map visualization, and geofencing; Lessons 15-18 cover running inference on-device (at the edge); concluding with a voice-interaction project. Covers devices, connectivity, messaging, platforms, end-to-end integration, and edge processing in the node; power management appears only scattered across hardware selection/battery-powered tips rather than a standalone lesson.",
   "verified": true
  },
  "zh_alt": null,

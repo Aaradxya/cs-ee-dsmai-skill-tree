@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "alternative",
-   "covers": "整门系统结构课：Amdahl 定律与量化分析、典型指令系统设计、指令流水线结构与性能优化、指令级并行、存储层次与 Cache 设计/优化、I/O 性能与可靠性、多处理机与集群、多核/众核及 GPU 实例。",
-   "access": "课程页公开概述、授课目标与参考书；视频需注册中国大学MOOC并选课，按学期开放，认证证书收费。",
+   "covers": "Complete computer architecture course: Amdahl's law and quantitative analysis, typical instruction set design, instruction pipeline structure and performance optimization, instruction-level parallelism, memory hierarchy and cache design/optimization, I/O performance and reliability, multiprocessors and clusters, and multi-core/many-core and GPU case studies.",
+   "access": "Course page publicly shows overview, teaching objectives, and reference books; videos require registering on Chinese University MOOC and enrolling, open by term, verified certificates are paid.",
    "publisher": "华中科技大学计算机学院",
    "evidence": {
     "url": "https://www.icourse163.org/course/HUST-1207109824",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "L14–L16 MIPS 汇编与微架构、L17 单周期、L18–L19 流水线、L20 乱序执行、L21–L22 SIMD/GPU、L24 存储层次与 cache、L25a 多核 cache 一致性、L25b 预取、L26 虚拟内存；讲义 PDF/PPT 与录像链接公开。",
-   "access": "课程站免费公开日程与讲义 PDF/PPT，YouTube 录像链接公开；英文授课，字幕未核对。",
+   "covers": "L14–L16 MIPS assembly and microarchitecture, L17 single-cycle, L18–L19 pipelining, L20 out-of-order execution, L21–L22 SIMD/GPU, L24 memory hierarchy and caches, L25a multicore cache coherence, L25b prefetching, L26 virtual memory; lecture note PDFs/PPTs and recording links are public.",
+   "access": "Course site publicly provides schedule and lecture note PDFs/PPTs for free, YouTube recording links are public; taught in English, subtitles not verified.",
    "publisher": "ETH Zürich（Onur Mutlu 等）",
    "evidence": {
     "url": "https://safari.ethz.ch/digitaltechnik/spring2024/doku.php?id=schedule",
@@ -44,8 +44,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第2章指令集、第9章流水线/转移预测、第11章Cache一致性、第12章性能评价；完整中文文字路线并有例题习题。",
-   "access": "作者与出版社支持的开源在线全文，HTML/PDF免费；并非仅公开目录，纸质版自选。",
+   "covers": "Ch. 2 instruction sets, Ch. 9 pipelining/branch prediction, Ch. 11 cache coherence, Ch. 12 performance evaluation; complete Chinese text track with worked examples and exercises.",
+   "access": "Open-source online full text supported by author and publisher, HTML/PDF free; not merely a public TOC, print edition optional.",
    "publisher": "原作者/机构公开教学材料，见来源",
    "evidence": {
     "url": "https://foxsen.github.io/archbase/",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第13讲38页PDF，转移代价、预测方案、误预测恢复；配ETH的性能模型讲次。",
-   "access": "MIT官方免费讲义PDF；经典原理适用，不作为最新处理器产品规格。",
+   "covers": "Lecture 13 (38-page PDF) covering branch misprediction penalties, prediction schemes, and misprediction recovery; paired with ETH's performance modeling lectures.",
+   "access": "Free official MIT lecture note PDFs; classical principles apply, not intended as latest processor product specifications.",
    "publisher": "原作者/机构公开教学材料，见来源",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/resources/l13_brnchpred/",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "指令集",
+   "topic": "Instruction sets",
    "stage": "core",
    "zh": [
     {
@@ -94,10 +94,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以已核到实际正文的开源教材为完整路线，MOOC可作为视频替代。"
+   "note": "Chinese uses the open-source textbook whose actual body text has been verified as the complete track; the MOOC can serve as a video alternative."
   },
   {
-   "topic": "流水线",
+   "topic": "pipelining",
    "stage": "core",
    "zh": [
     {
@@ -118,10 +118,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以已核到实际正文的开源教材为完整路线，MOOC可作为视频替代。"
+   "note": "Chinese uses the open-source textbook whose actual body text has been verified as the complete track; the MOOC can serve as a video alternative."
   },
   {
-   "topic": "缓存",
+   "topic": "caches",
    "stage": "core",
    "zh": [
     {
@@ -142,10 +142,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以已核到实际正文的开源教材为完整路线，MOOC可作为视频替代。"
+   "note": "Chinese uses the open-source textbook whose actual body text has been verified as the complete track; the MOOC can serve as a video alternative."
   },
   {
-   "topic": "多核一致性",
+   "topic": "multicore coherence",
    "stage": "core",
    "zh": [
     {
@@ -162,14 +162,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L25a Caches in Multi-Core Systems（一致性）",
+     "section": "L25a Caches in Multi-Core Systems (coherence)",
      "extent": "covered"
     }
    ],
-   "note": "中文以已核到实际正文的开源教材为完整路线，MOOC可作为视频替代。"
+   "note": "Chinese uses the open-source textbook whose actual body text has been verified as the complete track; the MOOC can serve as a video alternative."
   },
   {
-   "topic": "分支预测和性能模型",
+   "topic": "branch prediction & performance modeling",
    "stage": "core",
    "zh": [
     {
@@ -186,16 +186,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "L7 Performance Measures（性能模型）；L18 控制冒险；未核到分支预测专讲",
+     "section": "L7 Performance Measures (performance models); L18 control hazards; no dedicated branch prediction lecture verified",
      "extent": "partial"
     },
     {
      "source": "en2",
-     "section": "MIT L13预测与恢复；ETH L7性能模型组合学习",
+     "section": "MIT L13 prediction and recovery; ETH L7 performance model compositional learning",
      "extent": "covered"
     }
    ],
-   "note": "两种语言都补到具体教学章节；分支预测与性能模型按各自教材/讲义组合学习。"
+   "note": "Both languages have been supplemented with concrete instructional chapters; branch prediction and performance models are studied by combining each side's textbooks/lecture notes."
   }
  ],
  "routes": {
@@ -214,7 +214,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 L7 性能→L14–L17 指令集/单周期→L18–L20 流水线与乱序→L24–L26 存储层次、cache、一致性、虚拟内存学习，配合讲义中的定量例题。"
+     "read": "Study L7 performance → L14–L17 ISA/single-cycle → L18–L20 pipelining and out-of-order execution → L24–L26 memory hierarchy, caches, coherence, and virtual memory, paired with the quantitative examples in the lecture notes."
     },
     {
      "source": "en2",
@@ -246,6 +246,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算机体系结构",
- "description": "指令集、流水线、缓存、多核一致性、分支预测和性能模型。",
+ "description": "Instruction sets; pipelining; caches; multicore coherence; branch prediction & performance modeling",
  "applied_additions": []
 }

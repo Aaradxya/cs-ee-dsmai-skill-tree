@@ -6,8 +6,8 @@
   "url": "https://www.ll.mit.edu/outreach/web-based-course-radar-introduction-radar-systems",
   "lang": "en",
   "free": true,
-  "access": "免费在线观看＋下载讲稿（页面原文：'This set of 10 lectures, about 11+ hours in duration'；每讲给出分段视频时长与 'View/Download Lecture N Viewgraphs (pdf)' 链接，无需注册）",
-  "covers": "讲义目录逐讲对应：雷达方程（Lecture 2）、传播效应（3）、目标雷达截面积（4）、噪声中检测与脉冲压缩（5，含匹配滤波/脉冲压缩）、雷达天线（6）、杂波与箔条（7）、MTI 与脉冲多普勒（8）、跟踪与参数估计（9）、发射机与接收机（10）。不覆盖：相控阵与合成孔径雷达专题（10 讲目录里没有这两讲），相位噪声/射频前端指标也不讲",
+  "access": "Free online viewing + downloadable slides (page states: 'This set of 10 lectures, about 11+ hours in duration'; per-segment video durations and 'View/Download Lecture N Viewgraphs (pdf)' links provided for each lecture, no registration required).",
+  "covers": "Lecture notes correspond directly lecture by lecture: Radar Equation (Lecture 2), Propagation Effects (3), Target Radar Cross Section (4), Detection of Signals in Noise and Pulse Compression (5, including matched filtering/pulse compression), Radar Antennas (6), Clutter and Chaff (7), MTI and Pulse Doppler (8), Tracking and Parameter Estimation (9), Transmitters and Receivers (10). Not covered: phased-array and synthetic aperture radar (SAR) topics (neither appears in the 10-lecture index), and phase noise / RF front-end specs are not covered.",
   "publisher": "MIT Lincoln Laboratory（MIT 林肯实验室官方 outreach 站点；页面自述该系列摘自实验室三日课程，'presented by Robert M. O'Donnell, a former researcher at MIT Lincoln Laboratory'）",
   "subtitles": "未核对",
   "verified": true

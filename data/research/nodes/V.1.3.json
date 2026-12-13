@@ -2,11 +2,11 @@
  "id": "V.1.3",
  "resource": {
   "tier": "website",
-  "title": "Physically Based Rendering: From Theory to Implementation（第 4 版全文免费在线，Pharr / Jakob / Humphreys）",
+  "title": "Physically Based Rendering: From Theory to Implementation (4th edition free full text online, Pharr / Jakob / Humphreys)",
   "url": "https://pbr-book.org/",
   "lang": "en",
   "free": true,
-  "covers": "在线全文（4ed 目录已核对）：第 2 章 Monte Carlo Integration（含 importance sampling、采样与分布的变换）、第 3 章几何与变换、第 4 章辐射度量学/光谱/颜色、第 8 章采样与重建、第 9 章反射模型（BRDF/BSDF）、第 11 章体积散射、第 12 章光源、第 13-14 章 Light Transport I/II（表面与体积光传输、path tracing、bidirectional 方法，含 Further Reading 的 photon mapping 等）、第 15 章 GPU wavefront 渲染。对应节点里的光传输、蒙特卡洛渲染与渲染器实现；物理仿真与可微/逆向渲染不在书里。",
+  "covers": "Full text online (4ed TOC verified): Ch. 2 Monte Carlo Integration (including importance sampling, sampling, and transforming distributions), Ch. 3 Geometry and Transformations, Ch. 4 Radiometry, Spectra, and Color, Ch. 8 Sampling and Reconstruction, Ch. 9 Reflection Models (BRDF/BSDF), Ch. 11 Volume Scattering, Ch. 12 Light Sources, Chs. 13–14 Light Transport I/II (surface and volume light transport, path tracing, bidirectional methods, with photon mapping etc. in Further Reading), Ch. 15 GPU wavefront rendering. Corresponds to light transport, Monte Carlo rendering, and renderer implementation in the node; physics simulation and differentiable/inverse rendering are not in the book.",
   "verified": true
  },
  "zh_alt": null,
@@ -73,8 +73,8 @@
      "quote": "Prerequisites — This course requires familiarity with: programming (at the level of 15-112, 15-122, 15-110, or 02-201), … multivariable calculus (at the level of 21-256, 21-268, 21-259, 21-269, or 21-254)."
     }
    ],
-   "reason": "CMU 15-468 Physics-based rendering 官方 Prerequisites 明确要求多元微积分，并给出课程粒度（21-256/21-268/21-259/21-269/21-254）。渲染方程是多维积分，BRDF、Jacobian、二阶导数在入门层就要用。",
-   "limits": "同一句里的多元微积分也覆盖 M.1.4.4（多重积分），那条边不在本次审计范围；这里只判 M.1.4.1（偏导/雅可比/二阶导）。节点已把该句映射到 P.1.1/M.3.1/M.4.1，漏了 M.1.4.1。"
+   "reason": "CMU 15-468 Physics-Based Rendering explicitly requires multivariable calculus under official Prerequisites and specifies course granularity (21-256/21-268/21-259/21-269/21-254). The rendering equation is a multidimensional integral, and BRDFs, Jacobians, and second derivatives are used from the introductory level.",
+   "limits": "Multivariable calculus in the same sentence also covers M.1.4.4 (multiple integrals), an edge outside this audit's scope; only M.1.4.1 (partial derivatives/Jacobians/second derivatives) is evaluated here. The node already mapped that sentence to P.1.1/M.3.1/M.4.1, missing M.1.4.1."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

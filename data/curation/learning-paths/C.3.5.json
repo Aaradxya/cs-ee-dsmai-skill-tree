@@ -2,7 +2,7 @@
  "id": "C.3.5",
  "checkedAt": "2026-11-03",
  "name": "数据中心与高性能网络",
- "description": "数据中心网络拓扑、RDMA（InfiniBand/RoCE/iWARP）、无损网络与拥塞控制、内核旁路与零拷贝（DPDK）、SmartNIC 卸载、GPU 互连与集合通信。",
+ "description": "Data-center network topologies; RDMA (InfiniBand/RoCE/iWARP); lossless Ethernet & congestion control; kernel bypass & zero-copy (DPDK); SmartNIC offload; GPU interconnects & collective communication",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "1.1 RDMA 产生背景（内核旁路、零拷贝）；1.2 RDMA 技术分类（IB/iWARP/RoCE）；1.3 为什么 RoCEv2 需要无损网络；1.4.2 链路层流量控制（PFC 原理、逐跳反压、PFC 死锁检测与预防）；1.4.3 网络层拥塞控制（ECN/WRED 门限、CP/NP/RP 角色、CNP 降速与恢复，未点名 DCQCN）；2.2–2.3 智算中心参数网（Spine-Leaf、Core-Spine-Leaf 组网与规模）；2.4–2.6 组网配置举例；4.2 网卡 PFC/ECN 配置；7 ECMP/HASH 负载分担。",
-   "access": "新华三官网免费在线文档，简体中文；含配置命令与参数调整步骤，复现需要 H3C 设备环境。",
+   "covers": "1.1 Background of RDMA (kernel bypass, zero-copy); 1.2 RDMA Technology Classification (IB/iWARP/RoCE); 1.3 Why RoCEv2 Needs Lossless Networks; 1.4.2 Link-Layer Flow Control (PFC principles, hop-by-hop backpressure, PFC deadlock detection and prevention); 1.4.3 Network-Layer Congestion Control (ECN/WRED thresholds, CP/NP/RP roles, CNP rate reduction and recovery, without naming DCQCN); 2.2–2.3 AI Computing Center Parameter Networks (Spine-Leaf, Core-Spine-Leaf topologies and scale); 2.4–2.6 Networking Configuration Examples; 4.2 NIC PFC/ECN Configuration; 7 ECMP/HASH Load Balancing.",
+   "access": "H3C official website free online documentation, Simplified Chinese; includes configuration commands and parameter tuning steps; reproduction requires an H3C device environment.",
    "publisher": "新华三技术有限公司（H3C）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "第2章 新型数据中心网络架构：Fat-tree、VL2、VxLAN、Leaf-Spine、DCell/FiConn、Aquila，以及智算中心 HPN、TPUv4、基于 NVLink/NVSwitch 的 RDMA 全互联网络；第3章 传输控制：传统 TCP、云数据中心传输控制、智算中心网络传输控制；第4章 负载均衡；第5章 智算中心 RDMA 网络性能隔离；第6章 可编程数据面与硬件加速。",
-   "access": "人民邮电出版社有限公司官方微店，定价 199.80 元、页面售价 149.90 元；仅读官方商品页目录，正文未购未读；简体中文。",
+   "covers": "Ch. 2 Emerging Data Center Network Architectures: Fat-tree, VL2, VxLAN, Leaf-Spine, DCell/FiConn, Aquila, as well as AI compute center HPN, TPUv4, and NVLink/NVSwitch-based RDMA all-to-all interconnect networks; Ch. 3 Transport Control: traditional TCP, cloud data center transport control, AI compute center transport control; Ch. 4 load balancing; Ch. 5 RDMA network performance isolation in AI compute centers; Ch. 6 programmable data planes and hardware acceleration.",
+   "access": "Official Posts & Telecom Press Weidian store, list price RMB 199.80, page price RMB 149.90; only the official product-page TOC read, body text unpurchased and unread; Simplified Chinese.",
    "publisher": "人民邮电出版社有限公司（官方微店，微信认证）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "作者公开的中文实操课程：Lesson 1 EAL 初始化、Lesson 3 网卡配置与轮询收包、Lesson 5 内存池、Lesson 13 mbuf；配有源代码与构建说明。",
-   "access": "作者 GitHub 仓库免费公开中文教程和示例；本轮核对文档和代码，未在真实网卡上运行。",
+   "covers": "Author's public Chinese hands-on course: Lesson 1 EAL initialization, Lesson 3 NIC configuration and polling RX, Lesson 5 memory pools, Lesson 13 mbuf; accompanied by source code and build instructions.",
+   "access": "Author's GitHub repository publicly provides a free Chinese tutorial and examples; docs and code verified in this round, not run on a physical NIC.",
    "publisher": "GitHub 用户 haolipeng（个人开源中文教程，仓库 dpdk-hands-on）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "分布式并行（数据并行、模型并行）、AI 框架分布式、通信硬件、集合通信（AllReduce 等多对多规约）、NVLink 与 NVSwitch 发展；同目录 05DeepNvlink 讲 NVLink 原理，06DeepNvswitch 讲 NVSwitch。",
-   "access": "作者公开的免费中文课程网页，页内有“本节视频”入口；未核对视频音轨/字幕语言，正文为中文。",
+   "covers": "Distributed parallelism (data parallelism, model parallelism), distributed AI frameworks, communication hardware, collective communication (AllReduce and other many-to-many reductions), evolution of NVLink and NVSwitch; in the same directory, 05DeepNvlink covers NVLink principles and 06DeepNvswitch covers NVSwitch.",
+   "access": "Free Chinese course webpage published by the author, with an on-page \"Video for this section\" entry; audio/subtitle language unchecked, body text in Chinese.",
    "publisher": "Infrasys-AI（AI System 课程作者团队）",
    "reupload": false,
    "evidence": {
@@ -85,7 +85,7 @@
    "free": true,
    "role": "primary",
    "covers": "Oct 7 DC topology and network virtualization（VL2；shallow: fat-tree）；Oct 12 Flat network topologies（RNG、Jellyfish、Xpander）；Oct 14 Optical switching；Oct 19 Collective communication（TACCL；shallow: Demystifying NCCL）；Oct 21 ML networks（RDMA over Ethernet for Distributed AI Training at Meta Scale）；Oct 26 End host stack（Falcon；shallow: Snap）。",
-   "access": "课程站公开课表、slides 与论文链接；部分讲次标有 Video（未逐一核对是否公开可播）；免费，英文。",
+   "access": "Course site publicly provides schedule, slides, and paper links; some lectures are labeled Video (not verified one by one whether publicly playable); free, English.",
    "publisher": "University of Washington, Ratul Mahajan",
    "reupload": false,
    "evidence": {
@@ -103,7 +103,7 @@
    "free": true,
    "role": "primary",
    "covers": "3.1 InfiniBand、3.3 RoCE、3.4 Comparison of RDMA Technologies；4.1 Available Communication Operations（Send/Recv/Read/Write/Atomic）、4.2 Transport Modes（RC/UC/UD）、4.3 Key Concepts（SR/RR/CQ/Memory Registration/Memory Window/PD）；5.4 Queue Pair Bringup（RESET→INIT→RTR→RTS）；6 RDMA_CM；9 Programming Examples（Send/Receive/Read/Write）。",
-   "access": "NVIDIA DOCA 官方在线文档，免费，英文；/doca/sdk/… 会重定向到 archive/3-5-0，正文以 3.5.0 为准。",
+   "access": "Official NVIDIA DOCA online documentation, free, in English; /doca/sdk/... redirects to archive/3-5-0, so content follows v3.5.0.",
    "publisher": "NVIDIA",
    "reupload": false,
    "evidence": {
@@ -121,7 +121,7 @@
    "free": true,
    "role": "primary",
    "covers": "2 Overview、3 Source Organization；Memory Management：2 Memory Pool Library、3 Packet (Mbuf) Library；CPU Management：1 Environment Abstraction Layer (EAL)；Device Libraries：3 Ethernet Device Library → 3.1 Poll Mode Driver；Performance Optimization Guidelines。",
-   "access": "DPDK 官方文档，免费，英文；官方没有中文版。",
+   "access": "Official DPDK documentation, free, in English; no official Chinese version.",
    "publisher": "DPDK Project",
    "reupload": false,
    "evidence": {
@@ -138,8 +138,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "DCQCN 的动机（RoCEv2 依赖 PFC、PFC 的队头阻塞与不公平）、拥塞点 CP 的 ECN 标记、通知点 NP 的 CNP 生成、反应点 RP 的降速与恢复、参数设置与评估。",
-   "access": "Microsoft Research 官方论文页，提供作者版 PDF，免费，英文；SIGCOMM 2015。",
+   "covers": "Motivation for DCQCN (RoCEv2 reliance on PFC, PFC head-of-line blocking and unfairness), ECN marking at congestion point (CP), CNP generation at notification point (NP), rate reduction and recovery at reaction point (RP), parameter settings, and evaluation.",
+   "access": "Official Microsoft Research paper page providing the author's PDF, free, in English; SIGCOMM 2015.",
    "publisher": "Yibo Zhu, Haggai Eran, Jitu Padhye, et al. (ACM SIGCOMM 2015)",
    "reupload": false,
    "evidence": {
@@ -157,7 +157,7 @@
    "free": true,
    "role": "supplement",
    "covers": "1.2 Protocol Overview、1.3 RDMAP Layering；2.3 Direct Data Placement (DDP)、2.4 RDMA；4 Header Format；5 Data Transfer（RDMA Write/Read、Send、Terminate、Ordering and Completions）；6 RDMAP Stream Management。",
-   "access": "IETF RFC 免费公开，英文；规范文本，不是入门教程。",
+   "access": "IETF RFC publicly free, in English; specification text, not an introductory tutorial.",
    "publisher": "IETF",
    "reupload": false,
    "evidence": {
@@ -174,8 +174,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Collective Operations：AllReduce、Broadcast、Reduce、AllGather、ReduceScatter、AlltoAll；Buffer Registration、GPU Direct RDMA、NVLink Sharp Buffer Registration、IB Sharp Buffer Registration；Communicator 创建与 group 调用。",
-   "access": "NVIDIA NCCL 官方文档，免费，英文。",
+   "covers": "Collective Operations: AllReduce, Broadcast, Reduce, AllGather, ReduceScatter, AlltoAll; Buffer Registration, GPU Direct RDMA, NVLink Sharp Buffer Registration, IB Sharp Buffer Registration; Communicator creation and group calls.",
+   "access": "Official NVIDIA NCCL documentation, free, in English.",
    "publisher": "NVIDIA",
    "reupload": false,
    "evidence": {
@@ -192,8 +192,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "NVLink 的 GPU 间 scale-up 互连、NVLink Switch 的机架级 all-to-all 与 SHARP 网络内归约概念。",
-   "access": "NVIDIA 官方产品/技术介绍页，免费，英文；只作概念与规格参考，不是课程。",
+   "covers": "NVLink inter-GPU scale-up interconnect, rack-scale all-to-all via NVLink Switch, and SHARP in-network reduction concepts.",
+   "access": "Official NVIDIA product/technology overview page, free, in English; for conceptual and specification reference only, not a course.",
    "publisher": "NVIDIA",
    "reupload": false,
    "evidence": {
@@ -211,8 +211,8 @@
    "title": "DPDK Mbuf 实战学习手册（作者公开中文教程）",
    "url": "https://github.com/haolipeng/dpdk-hands-on/blob/master/DPDK-Mbuf-Practical-Guide.md",
    "publisher": "haolipeng/dpdk-hands-on 项目作者",
-   "covers": "mbuf 布局、分配与释放、报文头尾操作、间接 mbuf 与克隆、引用计数和零拷贝；每阶段给代码与验收标准。",
-   "access": "作者仓库免费公开中文教学正文；主代理读到示例，未编译运行。",
+   "covers": "mbuf layout, allocation and freeing, packet header/tail manipulation, indirect mbufs and cloning, reference counting, and zero-copy; each stage provides code and acceptance criteria.",
+   "access": "Author's repository publicly provides free Chinese instructional text; lead agent read examples without compiling or running them.",
    "evidence": {
     "url": "https://github.com/haolipeng/dpdk-hands-on/blob/master/DPDK-Mbuf-Practical-Guide.md",
     "location": "阶段1 Mbuf基础概念与第一个程序；阶段3 Mbuf克隆与零拷贝",
@@ -225,11 +225,11 @@
    "role": "supplement",
    "tier": "material",
    "free": true,
-   "title": "Azure Accelerated Networking: SmartNICs in the Public Cloud（NSDI 2018 作者论文）",
+   "title": "Azure Accelerated Networking: SmartNICs in the Public Cloud (NSDI 2018 authors' paper)",
    "url": "https://www.usenix.org/system/files/conference/nsdi18/nsdi18-firestone.pdf",
    "publisher": "Firestone et al.; USENIX NSDI 2018",
-   "covers": "第2章主机网络与 SR-IOV/流表卸载背景，第3章设计目标，第4–5章 ASIC/SoC/FPGA 取舍与 AccelNet 软硬件设计，分析 SmartNIC 卸载边界。",
-   "access": "USENIX 官方免费论文全文；英文，无需注册，不是完整课程录像。",
+   "covers": "Ch. 2 host networking and SR-IOV/flow-table offload background, Ch. 3 design goals, Chs. 4–5 ASIC/SoC/FPGA trade-offs and AccelNet hardware/software co-design, analyzing SmartNIC offload boundaries.",
+   "access": "Free official USENIX full paper text; in English, no registration required; not a full course recording.",
    "evidence": {
     "url": "https://www.usenix.org/system/files/conference/nsdi18/nsdi18-firestone.pdf",
     "location": "2.1–2.4、3、4.1–4.3、5.1–5.2",
@@ -239,7 +239,7 @@
  ],
  "topics": [
   {
-   "topic": "数据中心网络拓扑",
+   "topic": "Data-center network topologies",
    "stage": "core",
    "zh": [
     {
@@ -260,10 +260,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文先用 H3C 的 Spine-Leaf/Core-Spine-Leaf 工程组网建立整体，再用付费教材第2章补 fat-tree/VL2 等学术模型；英文按 UW 讲次读论文。"
+   "note": "Chinese first builds the big picture with H3C's Spine-Leaf / Core-Spine-Leaf engineering networking, then supplements academic models like fat-tree/VL2 using Ch. 2 of the paid textbook; English follows UW lectures to read papers."
   },
   {
-   "topic": "RDMA（InfiniBand/RoCE/iWARP）",
+   "topic": "RDMA (InfiniBand/RoCE/iWARP)",
    "stage": "core",
    "zh": [
     {
@@ -275,7 +275,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "3.1 InfiniBand、3.3 RoCE、3.4 Comparison of RDMA Technologies；4.1–4.3 操作/传输模式/QP-CQ-MR；5.4 QP Bringup；9.1–9.2 示例",
+     "section": "3.1 InfiniBand, 3.3 RoCE, 3.4 Comparison of RDMA Technologies; 4.1–4.3 operations/transport modes/QP-CQ-MR; 5.4 QP Bringup; 9.1–9.2 examples",
      "extent": "covered"
     },
     {
@@ -284,10 +284,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 H3C 只讲三类承载与 RoCEv2 无损需求，没有 verbs/QP/CQ/MR 编程，故中文为 partial；英文 DOCA 指南补编程模型，RFC 5040 补 iWARP 协议。"
+   "note": "Chinese H3C only covers the three bearer types and RoCEv2 lossless requirements without verbs/QP/CQ/MR programming, so Chinese is partial; the English DOCA guide fills in the programming model, and RFC 5040 fills in the iWARP protocol."
   },
   {
-   "topic": "无损网络与拥塞控制",
+   "topic": "lossless Ethernet & congestion control",
    "stage": "core",
    "zh": [
     {
@@ -304,7 +304,7 @@
    "en": [
     {
      "source": "en4",
-     "section": "DCQCN 全文：动机与 PFC 副作用、CP/NP/RP 三角色、ECN/CNP、参数设置与评估",
+     "section": "Full DCQCN paper: motivation and PFC side effects, CP/NP/RP three roles, ECN/CNP, parameter tuning and evaluation",
      "extent": "covered"
     },
     {
@@ -313,10 +313,10 @@
      "extent": "covered"
     }
    ],
-   "note": "H3C 把 PFC 死锁、ECN/WRED 与 CNP 降速讲成可配置的工程流程，但未点名 DCQCN；DCQCN 的算法、参数与评估由英文论文承担，中文路线不把 H3C 当成 DCQCN 论文教学。"
+   "note": "H3C covers PFC deadlock, ECN/WRED, and CNP rate reduction as a configurable engineering workflow without naming DCQCN; DCQCN's algorithm, parameters, and evaluation are handled by the English paper, and the Chinese track does not treat H3C as instruction on the DCQCN paper."
   },
   {
-   "topic": "内核旁路与零拷贝（DPDK）",
+   "topic": "kernel bypass & zero-copy (DPDK)",
    "stage": "core",
    "zh": [
     {
@@ -342,10 +342,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文用 H3C 1.1 建立“绕开内核、少一次拷贝”的概念，再用 DPDK Hands-on 逐课写用户态收包程序；该教程是个人开源项目，权威性低于官方文档，故列为 supplement。"
+   "note": "Chinese uses H3C 1.1 to build the concept of \"kernel bypass, one fewer copy\", then uses DPDK Hands-on lesson by lesson to write user-space packet-receiving programs; this tutorial is an individual open-source project with lower authority than official docs, so it is listed as a supplement."
   },
   {
-   "topic": "SmartNIC 卸载",
+   "topic": "SmartNIC offload",
    "stage": "core",
    "zh": [],
    "en": [
@@ -356,14 +356,14 @@
     },
     {
      "source": "en8",
-     "section": "2.1–2.4 主机网络和流表卸载；3 设计目标；4.1–4.3 硬件取舍；5.1–5.2 AccelNet设计",
+     "section": "2.1–2.4 host networking and flow table offloading; 3 design goals; 4.1–4.3 hardware trade-offs; 5.1–5.2 AccelNet design",
      "extent": "covered"
     }
    ],
-   "note": "中文只找到 NVIDIA 中文博客的定义/选型介绍（reference）与厂商产品页，没有可核对的系统教学；本项中文留缺口，英文由 UW 10/26 的 Falcon/Snap 讲硬件传输与端主机栈卸载。"
+   "note": "Chinese only turned up NVIDIA Chinese blog posts with definitions/selection overviews (reference) and vendor product pages, with no verifiable systematic instruction; this item is left as a gap in Chinese, while English covers hardware transport and host-stack offload via UW 10/26 Falcon/Snap."
   },
   {
-   "topic": "GPU 互连与集合通信",
+   "topic": "GPU interconnects & collective communication",
    "stage": "core",
    "zh": [
     {
@@ -380,7 +380,7 @@
    "en": [
     {
      "source": "en6",
-     "section": "Collective Operations（AllReduce/AllGather/ReduceScatter 等）；Buffer Registration、GPU Direct RDMA、NVLink Sharp Buffer Registration",
+     "section": "Collective Operations (AllReduce/AllGather/ReduceScatter, etc.); Buffer Registration, GPU Direct RDMA, NVLink Sharp Buffer Registration",
      "extent": "covered"
     },
     {
@@ -390,11 +390,11 @@
     },
     {
      "source": "en7",
-     "section": "NVLink 与 NVLink Switch 概述",
+     "section": "Overview of NVLink and NVLink Switch",
      "extent": "partial"
     }
    ],
-   "note": "中文用 Infrasys 作者课程把通信硬件、AllReduce、NVLink/NVSwitch 串起来，付费教材 2.4.3 补 RDMA 全互联；英文用 NCCL 指南的集合通信语义与 NVLink SHARP 注册，加上 UW 10/19 的 TACCL/NCCL 论文。"
+   "note": "Chinese uses the Infrasys author course to connect communication hardware, AllReduce, and NVLink/NVSwitch, with paid textbook 2.4.3 supplementing RDMA all-to-all; English uses collective communication semantics and NVLink SHARP registration in the NCCL guide plus the TACCL/NCCL paper from UW 10/19."
   }
  ],
  "routes": {
@@ -419,8 +419,8 @@
     }
    ],
    "gaps": [
-    "RDMA（InfiniBand/RoCE/iWARP）",
-    "SmartNIC 卸载"
+    "RDMA (InfiniBand/RoCE/iWARP)",
+    "SmartNIC offload"
    ]
   },
   "en": {
@@ -525,16 +525,16 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "RDMA（InfiniBand/RoCE/iWARP）",
+   "topic": "RDMA (InfiniBand/RoCE/iWARP)",
    "source": "en2",
-   "reason": "中文 H3C 一本通 1.1–1.3 只讲 RDMA 背景、IB/iWARP/RoCE 分类与 RoCEv2 无损需求，没有 verbs/QP/CQ/MR 编程；中文视频只找到零散讲次、付费课和英伟达英文课程合集，未核到可完整教学的免费中文课程；付费书有 RDMA 章节但出版社官方页未取得、正文未读。故本项中文留缺口，用 DOCA 官方编程指南补读。",
+   "reason": "The Chinese H3C handbook (Sections 1.1–1.3) only covers RDMA background, IB/iWARP/RoCE classification, and RoCEv2 lossless requirements, without verbs/QP/CQ/MR programming; Chinese video searches only found scattered lectures, paid courses, and an NVIDIA English course collection, with no complete free Chinese instructional course verified; paid books have RDMA chapters, but official publisher pages were not obtained and the main text was not read. Therefore, this item leaves a Chinese gap and supplements with the official DOCA programming guide.",
    "confirmed_by": "2026-11-03 pi 草稿与主代理联网复核；见 reports/high-performance-networking-2026-11-03.md"
   },
   {
    "lang_missing": "zh",
-   "topic": "SmartNIC 卸载",
+   "topic": "SmartNIC offload",
    "source": "en8",
-   "reason": "中文只有 NVIDIA 中文博客的定义/选型介绍（reference）和华为产品发布内容，没有可核对的系统教学；B 站检索到的是产品发布、英文 DPU 科普转载和驱动卸载无关内容；付费教材只有“硬件加速技术”小节，未确认覆盖卸载边界。故本项中文留缺口，用 Azure Accelerated Networking 作者论文第2–5章 补读。",
+   "reason": "Chinese sources consist only of definition/selection introductions in NVIDIA's Chinese blog (reference) and Huawei product-launch materials, with no verifiable systematic instruction; Bilibili searches returned product launches, re-uploaded English DPU explainers, and content unrelated to driver offloading; paid textbooks only have a \"hardware acceleration technology\" subsection without confirmed coverage of offloading boundaries. Thus, this item leaves a Chinese gap and supplements with Chapters 2–5 of the Azure Accelerated Networking authors' paper.",
    "confirmed_by": "2026-11-03 pi 草稿与主代理联网复核；见 reports/high-performance-networking-2026-11-03.md"
   }
  ]

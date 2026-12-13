@@ -6,7 +6,7 @@
   "url": "https://safari.ethz.ch/digitaltechnik/spring2024/doku.php?id=schedule",
   "lang": "en",
   "free": true,
-  "covers": "课程日程页列出全部讲义 PDF/PPT 与 YouTube 录像：MIPS 汇编与指令集、单周期微架构（L16-17）、流水线（L18-19）、乱序执行（L20）、SIMD/GPU 架构（L21-22）、存储层次与 cache（L24）、多核 cache 与一致性（L25a）、预取（L25b）、虚拟内存（L26），并配有习题、实验与考试题。",
+  "covers": "Course schedule page lists all lecture note PDFs/PPTs and YouTube recordings: MIPS assembly and ISA, single-cycle microarchitecture (L16-17), pipelining (L18-19), out-of-order execution (L20), SIMD/GPU architecture (L21-22), memory hierarchy and caches (L24), multicore caches and coherence (L25a), prefetching (L25b), virtual memory (L26), complete with problem sets, labs, and exams.",
   "verified": true
  },
  "zh_alt": null,

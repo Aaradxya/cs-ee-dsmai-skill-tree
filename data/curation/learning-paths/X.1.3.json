@@ -1,7 +1,7 @@
 {
  "id": "X.1.3",
  "name": "自动驾驶与自主系统",
- "description": "感知、定位、预测、规划、控制、实时与安全评估；同时需要领域工程基础。",
+ "description": "Perception; localization; prediction; planning; control; real-time & safety evaluation; also requires domain engineering foundations",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "官方中文课程：部署 Apollo、感知、定位、预测、规划、控制与仿真实践；覆盖简介的感知/定位/预测/规划/控制，实时安全评估与实车工程不在课程内。",
-   "access": "课程页标注免费，学习可能需要 Apollo 账号；配套硬件、云服务和实车环境不包含在免费课程内。",
+   "covers": "Official Chinese course: deploying Apollo, perception, localization, prediction, planning, control, and simulation practice; covers perception/localization/prediction/planning/control in the summary, while real-time safety evaluation and vehicle hardware engineering are not in the course.",
+   "access": "Course page is labeled free, studying may require an Apollo account; accompanying hardware, cloud services, and real-vehicle environments are not included in the free course.",
    "publisher": "Baidu Apollo",
    "evidence": {
     "url": "https://apollo.baidu.com/community/online-course/218",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "把自动驾驶软件栈当成实时系统来教：为什么要把传感器输入在 100–200 ms 内变成控制指令；端到端延迟与安全的关系（100 km/h 下 200 ms ≈ 5.6 m 盲行、50 ms ≈ 1.4 m）；延迟分解模型（传感器物理触发 → 采集 → 预处理 → 感知 → 定位 → 预测 → 规划 → 控制计算 → 指令传输 → 执行器机械响应 50–200 ms）；各模块时间预算分配表（采集 5 ms、预处理 5 ms、感知 50 ms、定位 10 ms、预测 30 ms、规划 80 ms、控制 10 ms、指令传输 5 ms，软件端到端 80–200 ms 且须 < 200 ms，并逐行给出关键瓶颈）；AUTOSAR AP/CP 分工与实时底盘控制；ROS 2 / Cyber RT / AUTOSAR Adaptive 的中间件延迟与「任务调度抖动」对比（1–5 ms / < 0.5 ms / < 1 ms）与确定性；用流水线并行压缩端到端延迟。",
-   "access": "免费中文网页，无需注册；CC BY-SA 4.0；中文写作，含表与 ASCII 数据流图，无视频。由云飞机器人实验室发起、GitHub 开源（yfrobotics/self-driving-handbook-cn），贡献者名单只列 2 人，属社区维护的技术维基而非高校课程；本页数值（典型延迟、抖动区间）是工程经验值，页面未逐条给出来源，需与具体平台实测/标准原文交叉核对。",
+   "covers": "Teaches the autonomous driving software stack as a real-time system: why sensor inputs must be turned into control commands within 100–200 ms; relationship between end-to-end latency and safety (at 100 km/h, 200 ms ≈ 5.6 m of blind travel, 50 ms ≈ 1.4 m); latency breakdown model (physical sensor trigger → acquisition → preprocessing → perception → localization → prediction → planning → control computation → command transmission → actuator mechanical response 50–200 ms); per-module time budget table (acquisition 5 ms, preprocessing 5 ms, perception 50 ms, localization 10 ms, prediction 30 ms, planning 80 ms, control 10 ms, command transmission 5 ms; software end-to-end 80–200 ms and must be < 200 ms, with key bottlenecks listed row-by-row); division of labor between AUTOSAR AP/CP and real-time chassis control; middleware latency and \"task scheduling jitter\" comparison across ROS 2 / Cyber RT / AUTOSAR Adaptive (1–5 ms / < 0.5 ms / < 1 ms) and determinism; using pipeline parallelism to compress end-to-end latency.",
+   "access": "Free Chinese webpage, no registration required; CC BY-SA 4.0; written in Chinese, includes tables and ASCII dataflow diagrams, no videos. Initiated by Yunfei Robotics Lab and open-sourced on GitHub (yfrobotics/self-driving-handbook-cn) with only 2 listed contributors—a community-maintained tech wiki rather than a university course; numerical values on the page (typical latency, jitter ranges) are engineering rules of thumb without per-item citations, requiring cross-checking against actual platform measurements or standards.",
    "publisher": "云飞机器人实验室（yfrobotics）发起的开源中文技术指南《自动驾驶技术指南》，GitHub: yfrobotics/self-driving-handbook-cn",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "中文系统讲安全评估：安全标准体系；ISO 26262 与 ASIL（QM/A/B/C/D 五档、S/E/C 三因素定级、典型 ADAS 感知链路 ASIL-D 而摄像头 ASIL-B 的对比）；V 字形开发模型与各阶段安全分析；FMEA（RPN=严重度×频率×可检测性）与 FTA；ASIL 分解及共因故障隔离前提；**FTTI 时序预算**（FTTI = T_detect + T_decide + T_react，ASIL-D 制动常见 FTTI=100 ms、拆成 30/30/40 ms，并说明要落到中断延迟、总线带宽、执行器响应）；ISO 21448 SOTIF 四象限（K1/U1/K2/U2 与「把 U2 暴露成 K2 再消除」的验证目标）；ISO 26262 × SOTIF 联合流程五节点；Hazard Library 的字段与版本化要求；冗余设计（传感器/计算/通信/电源）；Fail-Safe / Fail-Degraded / Fail-Operational 的级别对应；RSS；Safety Case 与 GSN 论证；ISO/PAS 8800；场景覆盖度 vs 里程覆盖度、ODD 分层覆盖、交互覆盖、残余风险；并给出一份「制动失效的 Safety Case 骨架」（SG1 非预期制动率 <1e-8/h、ASIL-D、FSR、场景库覆盖 >98%/95% 的分支）。",
-   "access": "免费中文网页，无需注册；CC BY-SA 4.0；中文写作，含 GSN/故障树/四象限等 ASCII 图与数值。参考资料列出 ISO 26262:2018、ISO 21448:2019、RSS 原始论文 arXiv:1708.06374、RAND 2020 报告。同 final-zh1，属社区维基而非高校课程；标准条款的转述需与标准原文核对（页面未给条款号）。",
+   "covers": "Systematic Chinese treatment of safety assessment: safety standards landscape; ISO 26262 and ASIL (five levels QM/A/B/C/D, S/E/C three-factor rating, comparison of a typical ADAS perception pipeline at ASIL-D vs. camera at ASIL-B); V-model development and phase-by-phase safety analysis; FMEA (RPN = Severity × Occurrence × Detection) and FTA; ASIL decomposition and common-cause failure isolation prerequisites; **FTTI timing budget** (FTTI = T_detect + T_decide + T_react, common 100 ms FTTI for ASIL-D braking split into 30/30/40 ms, mapped down to interrupt latency, bus bandwidth, and actuator response); ISO 21448 SOTIF four quadrants (K1/U1/K2/U2 and the verification goal of 'exposing U2 into K2 and eliminating it'); five-node combined ISO 26262 × SOTIF workflow; Hazard Library fields and versioning requirements; redundancy design (sensors/compute/communications/power); mapping of Fail-Safe / Fail-Degraded / Fail-Operational levels; RSS; Safety Case and GSN argumentation; ISO/PAS 8800; scenario coverage vs. mileage coverage, layered ODD coverage, interaction coverage, residual risk; plus a 'Braking Failure Safety Case Skeleton' (SG1 unintended braking rate < 1e-8/h, ASIL-D, FSR, scenario library coverage > 98%/95% branches).",
+   "access": "Free Chinese webpage, no registration required; CC BY-SA 4.0; written in Chinese, includes ASCII diagrams (GSN, fault trees, four-quadrant charts) and numerical values. References list ISO 26262:2018, ISO 21448:2019, original RSS paper arXiv:1708.06374, and RAND 2020 report. Same as final-zh1, a community wiki rather than a university course; paraphrased standard clauses must be checked against the original standards (clause numbers omitted on page).",
    "publisher": "云飞机器人实验室（yfrobotics）发起的开源中文技术指南《自动驾驶技术指南》，GitHub: yfrobotics/self-driving-handbook-cn",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "自动驾驶框架的实时调度入门：操作系统为什么要调度（效率与公平的取舍）、用 3 个任务 10 s/6 s/4 s 的编排例子与超市排队类比推出最短时间优先（SJF）、再说明「任务执行完之前不知道要跑多久」导致 SJF 失效而引出时间片轮转与抢占；Cyber RT 的改进：给 Linux 打实时补丁以支持抢占、把摄像头/激光雷达/串口等外设中断绑定到单独核；用 Cgroup 做资源限制/优先级/监控/冻结；线程优先级与 pthread_setaffinity_np 的 CPU 亲和写法；并提醒「实时操作系统不是万能的，处理不过来时要检查资源是否足够」。",
-   "access": "免费中文 Markdown（Apache 2.0 仓库内文档），无需注册；中文写作、含代码片段与插图；本页是代码仓库里的文档源文件（raw），阅读时无渲染，链接与图片为仓库相对路径。不是一门课，但是官方框架文档里的分步原理讲解，且带调度策略的推演过程。",
+   "covers": "Introduction to real-time scheduling in autonomous driving frameworks: why an OS needs scheduling (trade-off between efficiency and fairness), deriving Shortest Job First (SJF) from a 3-task orchestration example (10 s / 6 s / 4 s) and a supermarket queue analogy, then explaining that \"not knowing how long a task will run before completion\" breaks SJF and motivates time-slicing round-robin and preemption; Cyber RT improvements: applying real-time patches to Linux for preemption, pinning peripheral interrupts (camera/LiDAR/serial) to dedicated cores; using cgroups for resource limits/priorities/monitoring/freezing; thread priorities and CPU affinity with pthread_setaffinity_np; and reminding readers that \"an RTOS is not a silver bullet—check whether resources are sufficient when tasks cannot keep up\".",
+   "access": "Free Chinese Markdown (in-repo doc under Apache 2.0), no registration required; written in Chinese with code snippets and figures; this page is the raw doc source inside the code repository, unrendered when viewed directly, with repo-relative links and images. Not a course, but a step-by-step conceptual explanation in official framework docs including derivations of scheduling policies.",
    "publisher": "百度 Apollo 开源项目（ApolloAuto/apollo 仓库 docs/框架设计/软件核心/CyberRT），Apache-2.0",
    "reupload": false,
    "evidence": {
@@ -103,8 +103,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "怎么在真实自动驾驶系统上做性能测量与瓶颈定位：为什么路测里性能问题难找（「如何发现、分析、定位和解决性能问题相对有一定门槛」）；工具采集哪些指标（CPU/GPU 使用率、内存与显存占用、块设备读写速率/等待时间/IOPS/等待队列长度、网卡读写速率与带宽，分系统级与进程级）；实时跟踪指标以定位拖慢系统的瓶颈进程；可视化界面的读法（进程级宏观视图 → 定位哪个进程在拖慢整体）；函数级深入分析（对每个进程生成火焰图、有向图，CPU/内存/GPU 指标依赖 NVIDIA Nsight）；部署与使用前提（需装最新版 Apollo，clone 源码）。",
-   "access": "免费中文 Markdown（Apache 2.0 仓库内文档），无需注册；中文写作；实际使用需要部署 Apollo（源码 + Docker 环境）才能看到界面与图表，文中图片以仓库相对路径给出。属工具文档，但不是只有参数表——给出了「测什么指标、按系统级/进程级/函数级三层读数据、火焰图定位到代码」的分步方法。",
+   "covers": "How to perform performance profiling and bottleneck localization on a real autonomous driving system: why performance issues are hard to pinpoint in road tests (\"discovering, analyzing, locating, and resolving performance issues carries a certain barrier to entry\"); what metrics the tool collects (CPU/GPU utilization, host memory and VRAM usage, block device read/write throughput/latency/IOPS/queue depth, NIC read/write throughput and bandwidth, broken down into system-level and process-level); real-time metric tracking to pinpoint bottleneck processes slowing down the system; how to read the visualization UI (process-level macro view → identifying which process is dragging down the whole); function-level deep dive (generating flame graphs and directed graphs per process, with CPU/memory/GPU metrics relying on NVIDIA Nsight); deployment and usage prerequisites (installing the latest Apollo and cloning the source code).",
+   "access": "Free Chinese Markdown (in-repo doc under Apache 2.0), no registration required; written in Chinese; practical use requires deploying Apollo (source + Docker environment) to view the UI and charts, with images given as repo-relative paths. Tool documentation, yet goes beyond parameter tables by giving a step-by-step method for what metrics to measure, how to read data at system/process/function levels, and how to pinpoint code via flame graphs.",
    "publisher": "百度 Apollo 开源项目（ApolloAuto/apollo 仓库 docs/框架设计/软件核心/CyberRT），Apache-2.0",
    "reupload": false,
    "evidence": {
@@ -122,8 +122,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "用 ROS 2 的 tracing 做时延测量的完整流程：确认跟踪已启用、建工作区克隆 performance_test 与 tracetools_analysis、用 rosdep 装依赖、跑一次 performance_test 实验并生成 trace 目录、用 babeltrace 读原始 CTF 事件（时间戳/事件类型/所属进程/字段值）、用 tracetools_analysis 的 Python API 在 Jupyter + bokeh 里画「订阅回调持续时间」的分布、如何读图（大多数回调 <0.01 ms、少数离群 >0.02–0.03 ms）、以及下一步查 API 文档与其他示例笔记本。自动驾驶里「每个回调要多久、抖动多大」就是靠这类 trace 量化出来的。",
-   "access": "免费中文网页，无需注册；中文（译自 ROS 2 documentation Jazzy 的 Advanced 教程），含命令与代码块。站点 ros.ncnynl.com 是 ROS 2 官方文档的中文镜像/译本站，非 docs.ros.org 本体（本轮尝试打开英文原页 https://docs.ros.org/en/jazzy/Tutorials/Advanced/ROS2-Tracing-Trace-and-Analyze.html 被反爬拦住，只返回 bot 校验页，故英文原页未核对正文）。跑通需要 Linux + ROS 2 Jazzy 环境。",
+   "covers": "End-to-end workflow for latency measurement with ROS 2 tracing: verify tracing is enabled, create a workspace and clone performance_test and tracetools_analysis, install dependencies with rosdep, run a performance_test experiment to generate a trace directory, inspect raw CTF events with babeltrace (timestamps/event types/owning processes/field values), plot the distribution of 'subscription callback duration' in Jupyter + bokeh using the tracetools_analysis Python API, interpret the plot (most callbacks <0.01 ms, a few outliers >0.02–0.03 ms), and next steps for checking API docs and other example notebooks. Quantifying 'how long each callback takes and how large jitter is' in autonomous driving relies on this kind of trace.",
+   "access": "Free Chinese webpage, no registration required; Chinese (translated from the ROS 2 documentation Jazzy Advanced tutorial), includes commands and code blocks. Site ros.ncnynl.com is a Chinese mirror/translation site for official ROS 2 docs, not docs.ros.org itself (opening the English original https://docs.ros.org/en/jazzy/Tutorials/Advanced/ROS2-Tracing-Trace-and-Analyze.html in this round was blocked by anti-bot verification, so the English body text was unverified). Running it requires a Linux + ROS 2 Jazzy environment.",
    "publisher": "ROS 2 官方文档中文镜像站 ros.ncnynl.com（内容译自 ROS 2 documentation，Jazzy 版 Advanced/Tracing 教程）",
    "reupload": false,
    "evidence": {
@@ -136,13 +136,13 @@
   {
    "key": "final-en1",
    "lang": "en",
-   "title": "Autoware Documentation — Evaluating real-time performance（Tuning parameters and performance / Evaluation；含性能测量方法、隔离核与内核配置、pmu_analyzer、感知与规划组件的性能案例分析）",
+   "title": "Autoware Documentation — Evaluating real-time performance (Tuning parameters and performance / Evaluation; covers performance measurement methodology, isolated cores and kernel configuration, pmu_analyzer, performance case studies for perception and planning components)",
    "url": "https://docs.autoware.org/main/tutorials/integrating-autoware/tuning-parameters-and-performance/evaluation/evaluating-real-time-performance/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "自动驾驶系统的实时性能怎么量、怎么改：为什么 Autoware 必须当实时系统、为什么要让每个 callback 的 response time 尽量小；「没有精确测量就不可能改进」——要先排除操作系统与 CPU 频率扰动对测量的影响；单节点执行法（用 ros2_single_node_replayer 录下整系统运行时目标节点的全部输入 topic，再在单节点里以同样逻辑回放，绕开调度干扰）；隔离核的准备（固定 CPU 频率、关 turbo boost、最少化定时器中断、offload RCU 回调、超线程配对核一起隔离；CONFIG_NO_HZ_FULL / CONFIG_RCU_NOCB_CPU 与 isolcpus/rcu_nocbs/nohz_full/intel_pstate=disable 启动参数；scaling_governor=userspace 后写 scaling_setspeed；echo 0 > cpufreq/boost）；用 taskset 绑核、减少 LLC 干扰；测量与可视化（在源码里埋时间戳与性能计数器，用 pmu_analyzer 量任意区段的 turnaround time 与各种 perf counter）；两组案例研究（感知的 ring_outlier_filter、规划组件）示范从指令数、LLC-load-misses/LLC-store-misses、cache-misses、minor-faults 等计数器找瓶颈。",
-   "access": "免费英文网页，无需注册；Autoware 官方文档（Autoware Foundation / TIER IV 维护）；中文版未在本站看到，也未核对有无中译。测量流程假定 Linux + Intel CPU，作者明说其他环境要做类似考虑。",
+   "covers": "How to measure and improve real-time performance in autonomous driving systems: why Autoware must be treated as a real-time system and why each callback's response time must be minimized; \"you cannot improve without accurate measurement\" - first eliminating interference from OS scheduling and CPU frequency scaling; single-node execution (using ros2_single_node_replayer to record all input topics to a target node during full-system runs and replay them identically in isolation, bypassing scheduling interference); preparing isolated cores (fixing CPU frequency, disabling turbo boost, minimizing timer interrupts, offloading RCU callbacks, isolating hyper-threading sibling cores together; kernel boot parameters CONFIG_NO_HZ_FULL / CONFIG_RCU_NOCB_CPU and isolcpus/rcu_nocbs/nohz_full/intel_pstate=disable; setting scaling_governor=userspace then writing scaling_setspeed; echo 0 > cpufreq/boost); pinning cores with taskset to reduce LLC interference; measurement and visualization (instrumenting source code with timestamps and performance counters, using pmu_analyzer to measure turnaround time and perf counters for arbitrary code segments); two case studies (perception's ring_outlier_filter and planning components) demonstrating bottleneck localization from counters like instructions, LLC-load-misses/LLC-store-misses, cache-misses, and minor-faults.",
+   "access": "Free English webpage, no registration required; official Autoware docs (maintained by Autoware Foundation / TIER IV); no Chinese version seen on site and existence of translations unchecked. Measurement procedure assumes Linux + Intel CPU; authors explicitly note similar considerations apply to other environments.",
    "publisher": "Autoware Foundation（Autoware Documentation，main 分支）",
    "reupload": false,
    "evidence": {
@@ -155,13 +155,13 @@
   {
    "key": "final-en2",
    "lang": "en",
-   "title": "Autoware Documentation — Defining temporal performance metrics on components（execution frequency 与 response time 两类指标、checkpoint 设计与示例指标表 AWOV-001…、CARET/ros2_tracing 工具）",
+   "title": "Autoware Documentation — Defining temporal performance metrics on components (execution frequency and response time metrics, checkpoint design and sample metrics table AWOV-001…, CARET/ros2_tracing tools)",
    "url": "https://docs.autoware.org/main/tutorials/others/defining-temporal-performance-metrics/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "实时预算怎么定成可测的东西：为什么「sufficient temporal performance」要按产品类型与 ODD 分别定义（所以本页只定指标不定要求）；指标只有两类——execution frequency（用 IPC 消息频率观测）与 response time（一条 path 上起止时间戳之差）；如何在 Autoware 里挑该测的消息与 path（传感器观测被消费的边界、功能边界如感知/规划的边界、定时频率切换处、两路消息同步合并处、必须按期望频率发出的车辆指令）；建议从架构层到详细设计层增量定义、别混不同粒度；给整车主链路（LiDAR→sensing→perception→localization→planning→control→vehicle interface→ECU）与感知、障碍物分割到规划之间两条链路的 checkpoint 模型（CPA/CPP/CPS 编号）；示例指标表逐条给出 AWOV-001…010 的指标定义、所属模块、要求值与理由（如 Prediction→Planning 更新率 10 Hz、Detection 结果 10 Hz、NDT 位姿 10 Hz、EKF 反馈位姿 50 Hz、Localization→Planning 50 Hz、Planning→Control 的 response time），并点名 CARET 与 ros2_tracing 是 Linux/ROS 2 上的推荐评测工具（TIER IV 发布过一份 Autoware 2022.12 的 CARET 样例报告）。",
-   "access": "免费英文网页，无需注册；Autoware 官方文档；英文；页面明确说自己不教工具用法（只讲指标设计），工具用法要另看 CARET / ros2_tracing 的 user guide。",
+   "covers": "How to turn real-time budgets into measurable quantities: why \"sufficient temporal performance\" must be defined per product type and ODD (so this page defines metrics rather than requirements); there are only two metric types—execution frequency (observed via IPC message frequency) and response time (difference between start and end timestamps along a path); how to pick messages and paths to measure in Autoware (boundaries where sensor observations are consumed, functional boundaries such as perception/planning, points where timing frequency changes, points where two message streams synchronize and merge, vehicle commands that must be sent at expected frequencies); recommends incremental definition from architecture level down to detailed design without mixing granularities; gives checkpoint models (CPA/CPP/CPS numbering) for the main vehicle pipeline (LiDAR→sensing→perception→localization→planning→control→vehicle interface→ECU) and two sub-chains between perception, obstacle segmentation, and planning; sample metric table lists AWOV-001…010 definitions, owning modules, target values, and rationale (e.g., Prediction→Planning update rate 10 Hz, Detection output 10 Hz, NDT pose 10 Hz, EKF feedback pose 50 Hz, Localization→Planning 50 Hz, Planning→Control response time), and names CARET and ros2_tracing as recommended profiling tools on Linux/ROS 2 (TIER IV published a sample CARET report for Autoware 2022.12).",
+   "access": "Free English webpage, no registration required; official Autoware docs; in English; page explicitly states it does not teach tool usage (covering metric design only) and refers readers to the CARET / ros2_tracing user guide for tool usage.",
    "publisher": "Autoware Foundation（Autoware Documentation，main 分支）",
    "reupload": false,
    "evidence": {
@@ -174,13 +174,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Phil Koopman (Carnegie Mellon University) — Short course on Autonomous Vehicle Safety + lecture/talk archive（UL 4600 safety case、Safety Performance Indicators、SOTIF、Scenario-Based Assurance 等）",
+   "title": "Phil Koopman (Carnegie Mellon University) — Short course on Autonomous Vehicle Safety + lecture/talk archive (UL 4600 safety case, Safety Performance Indicators, SOTIF, Scenario-Based Assurance, etc.)",
    "url": "https://users.ece.cmu.edu/~koopman/lectures/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "页面分类含「Short course on Autonomous Vehicle Safety」「Selected keynote talks and webinars」，其中与安全评估直接相关的有：Approaches to Validating Autonomous Vehicle Safety（L125_SPI_Monitoring 讲义：未知危害、SOTIF 触发事件、危害分析与闭环验证）、「Safety Case Considerations for Scenario-Based Assurance」(2023)、「UL 4600 3rd edition webinar」、「Safety Performance Indicators」(2022)、「A Safety Case + SPI Metric Approach for Autonomous Vehicle Safety」(2020)、「Why SOTIF?」等；另有 18-642 Embedded Software Engineering（含 Concurrency、Scheduling、End-To-End System Scheduling）讲义页。",
-   "access": "CMU 教职个人主页，免费公开 PDF 讲义与视频链接；英文；页面末尾有版权声明（可引用/教学使用需遵守）；无注册。",
+   "covers": "Page categories include \"Short course on Autonomous Vehicle Safety\" and \"Selected keynote talks and webinars\", among which those directly relevant to safety assurance include: Approaches to Validating Autonomous Vehicle Safety (L125_SPI_Monitoring slides: unknown hazards, SOTIF triggering events, hazard analysis, and closed-loop validation), \"Safety Case Considerations for Scenario-Based Assurance\" (2023), \"UL 4600 3rd edition webinar\", \"Safety Performance Indicators\" (2022), \"A Safety Case + SPI Metric Approach for Autonomous Vehicle Safety\" (2020), and \"Why SOTIF?\"; also includes lecture notes for 18-642 Embedded Software Engineering (covering Concurrency, Scheduling, End-To-End System Scheduling).",
+   "access": "CMU faculty personal homepage, publicly free PDF lecture notes and video links; in English; copyright notice at page bottom (citation/educational use must comply); no registration required.",
    "publisher": "Philip Koopman（Carnegie Mellon University 电子与计算机工程系；UL 4600 标准主要起草人）",
    "reupload": false,
    "evidence": {
@@ -198,8 +198,8 @@
    "tier": "website",
    "free": false,
    "role": "supplement",
-   "covers": "课程背景与收益：SOTIF（ISO/PAS 21448）如何补充功能安全（ISO 26262），把「功能性能和稳健性不足引起的风险」降到最小；课程对象为管理人员、安全管理人员、系统/传感器/部件开发、质量与测试工程师；收益包括了解 ISO 21448/SOTIF 的基本概念与要求、与 ISO 26262 的关系等（具体日程需向培训机构索取）。",
-   "access": "付费企业培训（2 天，页面未标价格，需咨询 TÜV 南德）；中文授课（页面为简体中文版培训页，实际讲解语言与教材语言未核对）；不发免费录像。",
+   "covers": "Course background and benefits: how SOTIF (ISO/PAS 21448) complements functional safety (ISO 26262) to minimize \"risks caused by insufficient functional performance and robustness\"; target audience includes managers, safety managers, system/sensor/component developers, and quality/test engineers; benefits include understanding basic concepts and requirements of ISO 21448/SOTIF and its relationship with ISO 26262 (detailed schedule must be requested from the training provider).",
+   "access": "Paid corporate training (2 days, price not listed on page, inquire with TÜV SÜD); Chinese instruction (page is the Simplified Chinese training page; actual spoken and material language unchecked); no free recordings provided.",
    "publisher": "TÜV SÜD 南德（第三方认证机构官方培训）",
    "reupload": false,
    "evidence": {
@@ -212,7 +212,7 @@
  ],
  "topics": [
   {
-   "topic": "感知",
+   "topic": "Perception",
    "stage": "core",
    "zh": [
     {
@@ -231,7 +231,7 @@
    "note": ""
   },
   {
-   "topic": "定位",
+   "topic": "localization",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
    "note": ""
   },
   {
-   "topic": "预测",
+   "topic": "prediction",
    "stage": "core",
    "zh": [
     {
@@ -262,14 +262,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Behavior estimation（预测行为）",
+     "section": "Behavior estimation (predicting behavior)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "规划",
+   "topic": "planning",
    "stage": "core",
    "zh": [
     {
@@ -288,7 +288,7 @@
    "note": ""
   },
   {
-   "topic": "控制",
+   "topic": "control",
    "stage": "core",
    "zh": [
     {
@@ -307,7 +307,7 @@
    "note": ""
   },
   {
-   "topic": "实时与安全评估",
+   "topic": "real-time & safety evaluation",
    "stage": "core",
    "zh": [
     {
@@ -349,26 +349,26 @@
    "en": [
     {
      "source": "en1",
-     "section": "课程无实时系统/安全评估专讲",
+     "section": "The course has no dedicated lecture on real-time systems / safety evaluation",
      "extent": "partial"
     },
     {
      "source": "final-en1",
-     "section": "Performance measurement → Single node execution（ros2_single_node_replayer）→ Prepare separated cores（nohz_full/rcu_nocbs/isolcpus/intel_pstate=disable、关 turbo）→ taskset 绑核 → Measurement and visualization（pmu_analyzer、turnaround time + perf counters）→ Case studies（ring_outlier_filter、Planning）",
+     "section": "Performance measurement → Single node execution (ros2_single_node_replayer) → Prepare separated cores (nohz_full/rcu_nocbs/isolcpus/intel_pstate=disable, disable turbo) → taskset core pinning → Measurement and visualization (pmu_analyzer, turnaround time + perf counters) → Case studies (ring_outlier_filter, Planning)",
      "extent": "covered"
     },
     {
      "source": "final-en2",
-     "section": "Policies to define temporal performance metrics（execution frequency vs response time、如何选消息与 path）＋ List of sample metrics（CPA/CPP/CPS checkpoint 模型与 AWOV-001…010 要求值）＋ Tools（CARET、ros2_tracing）",
+     "section": "Policies to define temporal performance metrics (execution frequency vs response time, selecting messages and paths) + List of sample metrics (CPA/CPP/CPS checkpoint model and AWOV-001…010 required values) + Tools (CARET, ros2_tracing)",
      "extent": "covered"
     },
     {
      "source": "r7-en1",
-     "section": "Approaches to Validating Autonomous Vehicle Safety（SOTIF、危害分析、触发事件与验证闭环）；Safety Case Considerations for Scenario-Based Assurance；UL 4600 webinar；Safety Performance Indicators",
+     "section": "Approaches to Validating Autonomous Vehicle Safety (SOTIF, hazard analysis, triggering events, and closed-loop validation); Safety Case Considerations for Scenario-Based Assurance; UL 4600 webinar; Safety Performance Indicators",
      "extent": "partial"
     }
    ],
-   "note": "两边都没有实时性/功能安全的独立教学单元；原 granularity 已注明此项只在技能标签里出现。；中文侧的「实时预算」这一半此前完全没有：这本指南把 100–200 ms 的端到端指标拆成十来个环节的延迟，并给出每环节的时间预算与瓶颈（感知 50 ms、规划 80 ms、控制 10 ms，软件端到端 80–200 ms），还说明 200 ms 在 100 km/h 下等于 5.6 m 盲行——把「时延预算」和「安全」在数量上挂上了钩。这是设计期预算这一面。；中文侧的「安全评估」这一半此前只有付费 TÜV 培训的课程大纲：这一页把安全评估讲成可操作流程——ASIL 定级、V 模型、FMEA/FTA、ASIL 分解、FTTI 时序预算、SOTIF 四象限与 U2→K2 验证目标、Hazard Library、冗余与 Fail-Operational、Safety Case/GSN 与制动失效样例、场景覆盖度与残余风险。关键是把 FTTI 写成「检测 30 + 决策 30 + 执行 40 ms」的时序预算，正好是「实时」与「安全评估」的接口，两半由此合成一个知识点。；补「实时调度」这一面：从 SJF 为什么失效推到时间片轮转与抢占，再落到自动驾驶框架里的实际做法（RT 补丁、外设中断绑核、Cgroup 限资源与调优先级、pthread_setaffinity_np 绑核），并给出「实时系统不是万能的，要先检查资源够不够」的判断准则。这是中文里少见的、带推演过程的实时调度讲解。；补「测量」这一面：先采哪些指标、按系统级→进程级→函数级三层读，用火焰图定位到需要优化的代码，这是把「时延超标」从现象追到具体模块的实际方法。；补最底层的量化手段：用 ROS 2 tracing 把「每个回调跑了多久、抖动多大」直接量出来（示例里大多数回调 <0.01 ms、离群 0.02–0.03 ms），这样 FTTI/端到端预算才有实测输入，而不是只停在纸面分配。；英文侧此前只有通用嵌入式调度讲义，没有 AV 的实测方法：这一页把「实时」讲成可执行的测量流程——先排除 OS 与频率扰动，再把单节点隔离到专用核上回放录制数据，用 pmu_analyzer 量任意代码段 turnaround time 与计数器，最后用指令数、LLC miss、cache-misses、minor-faults 等定位瓶颈并给两组改造案例。；补「实时预算」这一面：把预算定义成两类可测指标（频率、响应时间），给出选点规则与整车主链路/感知链路的 checkpoint 编号，再逐条列出带要求值的示例指标（Prediction→Planning 10 Hz、Localization→Planning 50 Hz、Planning→Control 的 response time），使「预算」可以写成检查表；与 final-en1 的测量方法、r7-en1 的安全评估合起来，英文侧这一条不再缺。；「安全评估」这一半已有课程/讲座级材料：安全案例（safety case）、安全性能指标（SPI）、基于场景的保证与 SOTIF 验证流程，正好补上此前只有 Coursera 技能标签的空白；但「实时」（感知-规划-控制的时延预算、实时调度与最坏执行时间）在 Koopman 的 AV 材料里没有专门一讲（只有 18-642 的通用 scheduling 讲义），故仍算部分覆盖。；中文侧终于有官方机构（TÜV 南德）的 SOTIF 培训覆盖「安全评估」的标准与流程，可用来理解预期功能安全怎么评；但它是付费企业培训、无公开讲义，且完全不涉及实时性（时延预算/调度），故只算部分覆盖。"
+   "note": "Neither side has a standalone instructional unit on real-time guarantees / functional safety; the original granularity note stated that this item only appeared in skill tags.; Previously the Chinese side completely lacked the \"real-time budget\" half: this guide breaks the 100–200 ms end-to-end target into latencies across roughly ten stages with per-stage time budgets and bottlenecks (50 ms perception, 80 ms planning, 10 ms control, 80–200 ms end-to-end software), and notes that 200 ms at 100 km/h equals 5.6 m of blind travel—quantitatively tying \"latency budget\" to \"safety.\" This covers the design-time budget facet.; Previously the Chinese side only had the course syllabus of a paid TÜV training for the \"safety assessment\" half: this page presents safety assessment as an actionable workflow—ASIL rating, V-model, FMEA/FTA, ASIL decomposition, FTTI timing budget, SOTIF four quadrants and U2→K2 verification targets, Hazard Library, redundancy and Fail-Operational, Safety Case/GSN with a braking-failure example, scenario coverage, and residual risk. Crucially, writing FTTI as a timing budget of \"30 ms detection + 30 ms decision + 40 ms actuation\" sits right at the interface of \"real-time\" and \"safety assessment,\" uniting the two halves into a single topic.; Adds the \"real-time scheduling\" facet: deriving from why SJF fails to time-slice round-robin and preemption, then grounding in practical techniques inside autonomous driving frameworks (RT patch, pinning peripheral interrupts to cores, limiting resources and adjusting priorities with Cgroups, CPU pinning with pthread_setaffinity_np), and giving the decision rule \"a real-time system is not a panacea—check whether resources are sufficient first.\" This is a rare Chinese explanation of real-time scheduling with derivation.; Adds the \"measurement\" facet: which metrics to collect first, reading across three layers (system → process → function), and using flame graphs to locate the code needing optimization—a practical method for tracing \"latency budget overruns\" from symptoms to specific modules.; Adds the lowest-level quantification tool: using ROS 2 tracing to directly measure \"how long each callback runs and how large the jitter is\" (examples show most callbacks <0.01 ms with outliers at 0.02–0.03 ms), giving FTTI/end-to-end budgets real measured inputs rather than remaining purely on-paper allocations.; Previously the English side only had general embedded scheduling notes without an AV measurement methodology: this page turns \"real-time\" into an executable measurement workflow—first eliminating OS and frequency disturbances, isolating a single node on dedicated cores to replay recorded data, measuring turnaround time and counters of arbitrary code segments with pmu_analyzer, and locating bottlenecks using instruction counts, LLC misses, cache-misses, and minor-faults with two refactoring case studies.; Adds the \"real-time budget\" facet: defining budgets as two measurable metrics (frequency, response time), giving checkpoint-selection rules and checkpoint IDs along the vehicle main chain / perception chain, and listing example metrics with required values (Prediction→Planning 10 Hz, Localization→Planning 50 Hz, Planning→Control response time) so that \"budgets\" can be written as a checklist; combined with final-en1's measurement methodology and r7-en1's safety assessment, this item is no longer missing on the English side.; Course/lecture-level material now exists for the \"safety assessment\" half: safety cases, safety performance indicators (SPIs), scenario-based assurance, and SOTIF verification workflows, directly filling the gap that previously only had a Coursera skill tag; however, \"real-time\" (perception–planning–control latency budgets, real-time scheduling, and worst-case execution time) has no dedicated lecture in Koopman's AV materials (only general scheduling notes in 18-642), so it still counts as partial coverage.; The Chinese side finally has SOTIF training from an official body (TÜV SÜD) covering the standards and workflows of \"safety assessment,\" useful for understanding how SOTIF is evaluated; however, it is a paid corporate training without public lecture notes and does not cover real-time aspects (latency budgets/scheduling) at all, so it counts only as partial coverage."
   }
  ],
  "routes": {
@@ -419,7 +419,7 @@
     },
     {
      "source": "r7-en1",
-     "read": "先读 Approaches to Validating Autonomous Vehicle Safety 讲义（搞清安全案例、SPI、SOTIF 触发事件与验证闭环），再看 Safety Case Considerations for Scenario-Based Assurance 与 UL 4600 webinar，最后用 SPI 思路给一个 L2 功能写 3 个可测的安全指标。"
+     "read": "First read the Approaches to Validating Autonomous Vehicle Safety slides (to understand safety cases, SPIs, SOTIF triggering events, and validation loops), then watch Safety Case Considerations for Scenario-Based Assurance and the UL 4600 webinar, and finally write 3 measurable safety indicators for an L2 feature using the SPI approach."
     }
    ],
    "gaps": []

@@ -1,13 +1,13 @@
 {
  "id": "S.2.3",
  "resource": {
-  "title": "OWASP Mobile Application Security（MASVS / MASTG / MASWE，免费在线）",
+  "title": "OWASP Mobile Application Security (MASVS / MASTG / MASWE, free online)",
   "url": "https://mas.owasp.org/",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "按 MASVS 的 8 个域组织（STORAGE、CRYPTO、AUTH、NETWORK、PLATFORM、CODE、RESILIENCE、PRIVACY），配 MASTG 的 Android/iOS 两条平台测试线与 MASWE 弱点分类：移动平台与运行时（沙箱、权限模型、Root/Jailbreak 检测）、设备身份与凭据（Keystore/Keychain、生物识别、硬件支持的密钥与 attestation）、移动应用安全（存储、加密、网络通信与 TLS/证书固定、平台交互、代码质量、防篡改）、隐私与测试方法。按收窄后的范围使用：只覆盖移动平台/设备身份/移动应用；802.11、蓝牙、蜂窝等无线协议明确不在本资源内（已移到 S.2.2）。",
-  "access": "免费在线（CC BY-SA）；MASVS/MASTG 全文与 GitHub 仓库可读；部分测试需自备 Android/iOS 设备、模拟器与 Frida/objection 一类工具。"
+  "covers": "Organized around MASVS's 8 domains (STORAGE, CRYPTO, AUTH, NETWORK, PLATFORM, CODE, RESILIENCE, PRIVACY), paired with MASTG's Android/iOS platform testing tracks and MASWE weakness taxonomy: mobile platforms and runtime (sandboxing, permission models, Root/Jailbreak detection), device identity and credentials (Keystore/Keychain, biometrics, hardware-backed keys and attestation), mobile app security (storage, cryptography, network communication and TLS/certificate pinning, platform interaction, code quality, tamper resistance), and privacy & testing methodology. Used within the narrowed scope: covers only mobile platforms/device identity/mobile apps; wireless protocols such as 802.11, Bluetooth, and cellular are explicitly outside this resource (moved to S.2.2).",
+  "access": "Free online (CC BY-SA); full MASVS/MASTG text and GitHub repo readable; some tests require a self-provided Android/iOS device, emulator, and tools such as Frida/objection."
  },
  "zh_alt": {
   "title": "CTF Wiki · Android 开发基础（中文）",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "免费在线阅读（CTF Wiki，社区维护）；中文页面，随站点更新。",
-  "covers": "中文的 Android 应用基础：APK 构建/打包/签名流程（aapt、AIDL、javac、dx、apkbuilder、debug/release keystore），以及 APK 文件结构（AndroidManifest 的组件与权限声明、classes.dex、resources.arsc、lib/、res/、META-INF 签名）——对应“移动应用”里的应用结构、签名与篡改基础。只覆盖应用静态结构这一层：不含 iOS、Keystore/生物识别/attestation 等设备身份内容，也不含 MASVS 域化测试清单与自动化测试流程，这些用英文主资源补。"
+  "access": "Free online reading (CTF Wiki, community-maintained); Chinese pages, updated with the site.",
+  "covers": "Chinese Android application fundamentals: APK build/packaging/signing pipeline (aapt, AIDL, javac, dx, apkbuilder, debug/release keystore) and APK file structure (AndroidManifest component and permission declarations, classes.dex, resources.arsc, lib/, res/, META-INF signatures)—corresponding to app structure, signing, and tampering basics under 'Mobile Applications'. Covers only the static app-structure layer: omits iOS, device identity such as Keystore/biometrics/attestation, MASVS domain test checklists, and automated testing workflows, which should be supplemented from the primary English resource."
  },
  "courses": [
   {

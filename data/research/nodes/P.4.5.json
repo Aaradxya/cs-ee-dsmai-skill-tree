@@ -2,11 +2,11 @@
  "id": "P.4.5",
  "resource": {
   "tier": "website",
-  "title": "Software Engineering at Google（免费在线版，Part III: Testing 第 11–14 章）",
+  "title": "Software Engineering at Google (free online edition, Part III: Testing Chapters 11–14)",
   "url": "https://abseil.io/resources/swe-book/html/ch11.html",
   "lang": "en",
   "free": true,
-  "covers": "第 11 章 Testing Overview（为何测试、测试与可变更性的关系）、第 12 章 Unit Testing（单元测试的价值、覆盖率的意义、防止脆弱测试）、第 13 章 Test Doubles（替身对设计与测试的影响）、第 14 章 Larger Testing（集成测试与端到端/系统测试、单元测试覆盖不到的缺口）；覆盖单元/集成/系统测试、覆盖率与质量评估。",
+  "covers": "Ch. 11 Testing Overview (why test, relationship between testing and changeability), Ch. 12 Unit Testing (value of unit tests, meaning of coverage, preventing brittle tests), Ch. 13 Test Doubles (impact of test doubles on design and testing), Ch. 14 Larger Testing (integration tests and end-to-end/system tests, gaps not covered by unit tests); covers unit/integration/system testing, coverage, and quality assessment.",
   "verified": true
  },
  "zh_alt": null,

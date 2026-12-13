@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "按喻文健《数值分析与算法（第 3 版）》组织的研究生数值分析课：误差与浮点数、线性方程组的直接／迭代解法、特徵值计算、插值与逼近、数值积分、常微分方程数值解等；分 P 只有日期，没有逐节标题。",
-   "access": "B 站免费观看，11 讲（约 27 小时），中文授课。上传者 Coolest_JOE 非广西大学官方账号；课程说明称是广西大学研究生课程、使用喻文健教材；字幕未核对。",
+   "covers": "Graduate numerical analysis course organized around Yu Wenjian's \"Numerical Analysis and Algorithms (3rd Ed.)\": errors and floating-point numbers, direct/iterative solvers for linear systems, eigenvalue computation, interpolation and approximation, numerical integration, numerical solution of ODEs, etc.; episodes are labeled only by date without section-by-section titles.",
+   "access": "Free to watch on Bilibili, 11 lectures (approx. 27 hours), taught in Chinese. Uploader Coolest_JOE is not an official Guangxi University account; course notes state it is a Guangxi University graduate course using Yu Wenjian's textbook; subtitles unchecked.",
    "publisher": "广西大学研究生课程（教材：喻文健《数值分析与算法》第 3 版，清华大学出版社）；B 站上传者：Coolest_JOE",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1MqqqBVEGn/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "CH1 Rounding Error（浮点数与舍入误差）、CH2 Root Searching、CH3 Interpolation、CH4 Matrix Equation（线性方程组）、CH6 Differentiation & Integration、CH7 ODE、CH8 PDE、CH9 Approximation Theory。",
-   "access": "免费观看与下载 11 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "CH1 Rounding Error (floating-point numbers and roundoff error), CH2 Root Searching, CH3 Interpolation, CH4 Matrix Equation (linear systems), CH6 Differentiation & Integration, CH7 ODE, CH8 PDE, CH9 Approximation Theory.",
+   "access": "Free to watch and download 11 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（黄美娇）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/110S101",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "直接与迭代线性求解、特徵值分解与 QR/SVD 分解、数值算法的稳定性与精度、IEEE 浮点标准、稀疏与结构化矩阵、线性代数软件；Lecture Notes 按周、Problem Sets 与解答、考试。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Problem Sets 与解答、考试。无影片；影片字幕不适用。",
+   "covers": "Direct and iterative linear solvers, eigenvalue decomposition and QR/SVD decompositions, stability and accuracy of numerical algorithms, IEEE floating-point standard, sparse and structured matrices, and linear algebra software; weekly Lecture Notes, Problem Sets with solutions, and exams.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Problem Sets with solutions, exams. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Steven G. Johnson）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第一章 绪论（1.1 研究对象、1.2 误差来源与分类、1.3 有效数字、1.4–1.6 数值计算中的若干原则）；第二章 解线性方程组的直接方法（2.8 追赶法、2.9 向量范数、2.10 范数等价性、2.11 矩阵范数、2.12 相容矩阵范数与谱半径、2.13 线性方程组的固有形态、2.14 病态方程组的处理）；第三章 迭代法（3.3–3.6 收敛性与误差分析、SOR）；第四章 非线性方程求根；第六章 数值积分；第七章 常微分方程数值解（7.10–7.11 单步法稳定性）。",
-   "access": "中国大学 MOOC 免费注册学习（认证证书另收费）；中文授课；教材张铁、邵新慧《数值分析》（科学出版社 2022）。字幕未核对。",
+   "covers": "Chapter 1 Introduction (1.1 Research Objects, 1.2 Sources and Classification of Errors, 1.3 Significant Digits, 1.4-1.6 Principles in Numerical Computation); Chapter 2 Direct Methods for Solving Linear Systems (2.8 Thomas Algorithm, 2.9 Vector Norms, 2.10 Equivalence of Norms, 2.11 Matrix Norms, 2.12 Compatible Matrix Norms and Spectral Radius, 2.13 Conditioning of Linear Systems, 2.14 Handling Ill-Conditioned Systems); Chapter 3 Iterative Methods (3.3-3.6 Convergence and Error Analysis, SOR); Chapter 4 Root-Finding for Nonlinear Equations; Chapter 6 Numerical Integration; Chapter 7 Numerical Solutions of ODEs (7.10-7.11 Stability of One-Step Methods).",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate costs extra); taught in Chinese; textbook is Zhang Tie & Shao Xinhui's Numerical Analysis (Science Press, 2022). Subtitles unchecked.",
    "publisher": "东北大学（课程路径为 NEU-1002089009，另见同课 /course/NEU-1002089009 页面标题「数值分析_东北大学」）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "配现有中文数值分析课程读第14–17讲，区分前向误差、后向误差和条件数，用Householder/回代的分析解释后向稳定性。",
-   "access": "公开书目信息与目录可核对范围；全文需购买或经合法图书馆借阅，本轮未购买、未读收费全文。",
+   "covers": "Paired with existing Chinese numerical analysis courses, study Lectures 14–17 to distinguish forward error, backward error, and condition numbers, and explain backward stability using Householder and back-substitution analyses.",
+   "access": "Public bibliographic metadata and table of contents allow scope verification; full text requires purchase or legal library borrowing. Not purchased and paid full text not read in this round.",
    "publisher": "人民邮电出版社中文译本；北京化工大学图书馆正式馆藏与目录",
    "evidence": {
     "url": "https://lib2.buct.edu.cn/bookInfo_0100041518.html",
@@ -98,8 +98,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "幻灯片 2 给出 Forward Error & Backward Error 的定义与「最终计算准确 = 不敏感问题 + 稳定算法」；幻灯片 9–16 讲向量/矩阵范数、矩阵条件数与线性方程组敏感性；幻灯片 38 起讲 LU 分解的算法稳定性：计算解满足 (A+E)x=b 时矩阵上的向后误差反映算法稳定性，Wilkinson 的向后误差界含增长因子 ρ，不选主元 LU 的 ρ 可任意大（不稳定），部分选主元 ρ≤2^{n-1} 且实际很小（稳定）；随后给 Cholesky 与 QR/Householder 分解。",
-   "access": "清华大学教师课程页公开的讲义 PDF，免费、无需注册；中文正文（英文术语与公式），无视频/字幕问题。",
+   "covers": "Slide 2 gives the definitions of Forward Error & Backward Error and \"accurate final computation = well-conditioned problem + stable algorithm\"; slides 9–16 cover vector/matrix norms, matrix condition numbers, and sensitivity of linear systems; slides 38 onward cover algorithmic stability of LU factorization: a computed solution satisfying (A+E)x=b means backward error on the matrix reflects algorithmic stability, Wilkinson's backward error bound involves the growth factor ρ, unpivoted LU can have arbitrarily large ρ (unstable), partial pivoting has ρ≤2^{n-1} and is small in practice (stable); followed by Cholesky and QR/Householder factorizations.",
+   "access": "Public lecture notes PDF on a Tsinghua University instructor's course page, free and no registration required; Chinese text (English terminology and formulas), no video/subtitle issues.",
    "publisher": "喻文健（清华大学计算机科学与技术系）",
    "reupload": false,
    "official_search": "",
@@ -118,8 +118,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "53 页中文讲义：矩阵结构与 flop 计数、LU/Cholesky/QR 分解、Householder 三角化与 Givens 旋转、特征值/奇异值分解；第 27–30 页构造 QR 分解并指出「QR 分解数值稳定性好」，第 49 页指出正规方程法可能数值不稳定、SVD 方法数值稳定。",
-   "access": "北京大学教师主页公开的电子教案 PDF，免费；中文正文。",
+   "covers": "53-page Chinese lecture notes: matrix structure and flop counting, LU/Cholesky/QR factorizations, Householder triangularization and Givens rotations, eigenvalue/singular value decompositions; pages 27–30 construct QR factorization and note \"QR factorization has good numerical stability\", and page 49 notes the normal equations method may be numerically unstable whereas the SVD method is numerically stable.",
+   "access": "Electronic lecture notes PDF publicly posted on a Peking University instructor's homepage, free; Chinese main text.",
    "publisher": "文再文（北京大学北京国际数学研究中心）",
    "reupload": false,
    "official_search": "",
@@ -133,7 +133,7 @@
  ],
  "topics": [
   {
-   "topic": "浮点数",
+   "topic": "Floating-point arithmetic",
    "stage": "core",
    "zh": [
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文台大数值分析 CH1 明确讲舍入误差；广西课程也有误差内容但没有小节标题，只标 partial 旁证。英文 18.335J 明列 IEEE 浮点。"
+   "note": "Chinese NTU Numerical Analysis CH1 explicitly covers rounding error; the Guangxi course also covers errors but lacks subsection titles so it is marked only as partial corroboration. English 18.335J explicitly lists IEEE floating point."
   },
   {
-   "topic": "条件数",
+   "topic": "condition numbers",
    "stage": "core",
    "zh": [
     {
@@ -174,14 +174,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "stability and accuracy；condition numbers（讲义）",
+     "section": "stability and accuracy; condition numbers (lecture notes)",
      "extent": "covered"
     }
    ],
-   "note": "中文没有可核的条件数专门章节／讲次；广西课程可能涵盖但分 P 无标题，故 partial。英文 18.335J 明列 stability/accuracy。；条件数需要先有向量/矩阵范数（2.9–2.12），课程随后用 2.13–2.14 讲方程组本身的敏感性与病态方程组的处理，即条件数的定义与用途；这套讲次构成「条件数」的完整中文教学。"
+   "note": "Chinese had no verifiable dedicated chapter/lecture on condition numbers; the Guangxi course may cover it, but episode splits lack titles, so partial. English 18.335J explicitly lists stability/accuracy; condition numbers require vector/matrix norms first (2.9–2.12), after which the course uses 2.13–2.14 to teach sensitivity of linear systems themselves and handling of ill-conditioned systems—i.e., the definition and use of condition numbers—constituting complete Chinese instruction on \"condition numbers\"."
   },
   {
-   "topic": "后向稳定性",
+   "topic": "backward stability",
    "stage": "core",
    "zh": [
     {
@@ -207,10 +207,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有明确的後向稳定性章节；广西课程可能涉及但无法逐讲核对。英文 18.335J 的 stability/accuracy 讲义覆盖。；同语言补充与现有教程组合覆盖本知识点；范围以所列章节为准。；现有中文 zh1/zh2 只讲到浮点数、舍入误差与条件数（zh1 分 P 未细分，zh2 CH1 是 Rounding Error），真正讲「后向稳定性」的只有付费的 Trefethen 中译本（verified-zh1）。清华讲义幻灯片 2 把前向误差、后向误差与算法稳定性分开定义，幻灯片 38 用 (A+E)x=b 的扰动方程与增长因子给出 LU 的后向误差界，并判定不选主元不稳定、部分选主元稳定；文再文讲义再给 Householder QR 的构造与「QR 数值稳定性好」的结论。两者合起来覆盖定义、误差界、稳定性判定和正交变换实例，并与现有浮点数/条件数材料衔接，因此不再依赖付费书。"
+   "note": "Chinese lacked an explicit chapter on backward stability; the Guangxi course may touch on it but cannot be verified lecture by lecture. English 18.335J's stability/accuracy notes cover it; same-language supplement combined with existing tutorials covers this knowledge point within the scope of the listed chapters; existing Chinese zh1/zh2 only reached floating point, rounding error, and condition numbers (zh1 episode splits lack detail, zh2 CH1 is Rounding Error), while only the paid translation of Trefethen (verified-zh1) truly taught \"backward stability\". Tsinghua notes Slide 2 separate forward error, backward error, and algorithm stability; Slide 38 uses the perturbed equation (A+E)x=b and growth factor to give the backward error bound for LU and determine that unpivoted LU is unstable while partial pivoting is stable; Wen Zaiwen's notes add the Householder QR construction and the conclusion that \"QR has good numerical stability\". Together they cover definitions, error bounds, stability criteria, and orthogonal transformation examples, connecting to existing floating-point/condition-number materials and removing reliance on the paid book."
   },
   {
-   "topic": "直接/迭代线性求解与特征值计算",
+   "topic": "direct/iterative linear solvers & eigenvalue algorithms",
    "stage": "core",
    "zh": [
     {
@@ -231,7 +231,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文广西课程以数值分析教材为主，涵盖线性方程组与特徵值；台大 CH4 只讲矩阵方程，故 partial。英文 18.335J 明列 direct/iterative 与 eigenvalue decompositions。"
+   "note": "The Chinese Guangxi course follows a numerical-analysis textbook covering linear systems and eigenvalues; NTU CH4 only covers matrix equations, so partial. English 18.335J explicitly lists direct/iterative solvers and eigenvalue decompositions."
   }
  ],
  "routes": {
@@ -406,7 +406,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "误差、稳定性与数值线性代数",
- "description": "浮点数、条件数、后向稳定性、直接/迭代线性求解与特征值计算。",
+ "description": "Floating-point arithmetic; condition numbers; backward stability; direct/iterative linear solvers & eigenvalue algorithms",
  "applied_additions": [
   "review/pi-additions/M.8.1.json@2ce211434f",
   "review/verified-additions/M.8.1.json@2a1a527de2",

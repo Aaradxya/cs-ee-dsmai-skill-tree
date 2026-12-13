@@ -2,11 +2,11 @@
  "id": "A.4.2",
  "resource": {
   "tier": "website",
-  "title": "CIS 4270/5270 Trustworthy Machine Learning（UPenn，Spring 2026，slides 公开）",
+  "title": "CIS 4270/5270 Trustworthy Machine Learning (UPenn, Spring 2026, slides publicly available)",
   "url": "https://cis5270.engineering.upenn.edu/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页 + 详细课表（每讲带公开 slides，https://cis5270.engineering.upenn.edu/schedule.html ）：Adversarial Robustness、Jailbreaking LLMs、Robust Training、Formal Methods for Robustness Verification、Label Shift、Covariate Shift、Conformal Prediction、Calibrated Prediction、Uncertainty Quantification for LLMs、Explainability（SHAP、counterfactual / concept-based、data attribution）、RLHF 与 DPO、Neurosymbolic Learning。覆盖节点的鲁棒性与分布偏移、校准/不确定性量化、解释（可解释性）这几块的分析与测量方法。",
+  "covers": "Course homepage + detailed schedule (with public slides per lecture, https://cis5270.engineering.upenn.edu/schedule.html ): Adversarial Robustness, Jailbreaking LLMs, Robust Training, Formal Methods for Robustness Verification, Label Shift, Covariate Shift, Conformal Prediction, Calibrated Prediction, Uncertainty Quantification for LLMs, Explainability (SHAP, counterfactual / concept-based, data attribution), RLHF and DPO, Neurosymbolic Learning. Covers analytical and measurement methods for the node's topics on robustness and distribution shift, calibration/uncertainty quantification, and explainability.",
   "verified": true
  },
  "zh_alt": null,

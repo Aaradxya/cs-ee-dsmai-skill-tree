@@ -1,19 +1,19 @@
 {
  "id": "S.5.1",
  "name": "协议验证与信息流安全",
- "description": "协议模型、认证性质、非干扰、形式验证和可信基。",
+ "description": "Protocol models; authentication properties; non-interference; formal verification & trusted bases",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "15-316 Software Foundations of Security & Privacy（CMU，Matt Fredrikson，Spring 2026；课程主页 + 日程 + 作业）",
+   "title": "15-316 Software Foundations of Security & Privacy (CMU, Matt Fredrikson, Spring 2026; course homepage + schedule + assignments)",
    "url": "https://15316-cmu.github.io/2026/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Policy models（safety & liveness、information flow、capabilities）、Reference monitors、Security type systems（用类型系统保证非干扰）、隔离与可信基（SFI、CFI、hardware protection）、Trusted computing（authorization logic、PKI、硬件/软件支持）、侧信道；逻辑与语言基础：formal proof、soundness/completeness、program semantics、specification and verification of program behavior、software model checking。",
-   "access": "课程主页、schedule、assignments、syllabus 免费公开；英文，视频未公开（讲义可替代）。",
+   "covers": "Policy models (safety & liveness, information flow, capabilities), Reference monitors, Security type systems (using type systems to enforce noninterference), isolation and trusted computing base (SFI, CFI, hardware protection), Trusted computing (authorization logic, PKI, hardware/software support), side channels; logical and language foundations: formal proof, soundness/completeness, program semantics, specification and verification of program behavior, software model checking.",
+   "access": "Course homepage, schedule, assignments, and syllabus are publicly free; English, videos are not public (lecture notes can substitute).",
    "publisher": "Carnegie Mellon University / Matt Fredrikson",
    "evidence": {
     "url": "https://15316-cmu.github.io/2026/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "ProVerif 2.05 User Manual and Tutorial（Inria，Blanchet 等）",
+   "title": "ProVerif 2.05 User Manual and Tutorial (Inria, Blanchet et al.)",
    "url": "https://bblanche.gitlabpages.inria.fr/proverif/manual.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "协议建模语言（进程、事件、方程）、 secrecy/authentication 等安全性质的形式化、攻击者模型与自动验证流程；补 15-316 未覆盖的协议层形式验证与认证性质。",
-   "access": "PDF 免费下载；需要安装 ProVerif 才能跑例子。英文。",
+   "covers": "Protocol modeling language (processes, events, equations), formalization of security properties such as secrecy/authentication, attacker models, and automated verification workflow; fills the protocol-level formal verification and authentication properties not covered by 15-316.",
+   "access": "Free PDF download; requires installing ProVerif to run examples. In English.",
    "publisher": "Inria / Bruno Blanchet 等",
    "evidence": {
     "url": "https://bblanche.gitlabpages.inria.fr/proverif/manual.pdf",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "安全协议基本概念与分类、模态逻辑/定理证明/Spi 演算等分析方法、协议设计原则；是综述，不含可跟做的建模练习与工具教程，且停留在 2003 年的方法。",
-   "access": "期刊原站公开中文全文 PDF；2003 年文献。",
+   "covers": "Basic concepts and classification of security protocols, analysis methods such as modal logic / theorem proving / Spi-calculus, and protocol design principles; this is a survey without hands-on modeling exercises or tool tutorials, and stops at 2003-era methods.",
+   "access": "Public Chinese full-text PDF on the journal's original website; 2003 publication.",
    "publisher": "《软件学报》/ 卿斯汉",
    "evidence": {
     "url": "https://www.jos.org.cn/1000-9825/14/1740.pdf",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第10章 10.2 IPSec 体系结构与工作模式、10.3 SSL/TLS 记录/握手协议、10.4 SET；第6章 6.3 可信计算技术（TCG 可信计算系统/TPM）。补协议结构与可信基的中文描述，但不含形式化建模与非干扰。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "Ch. 10 10.2 IPSec architecture and operating modes, 10.3 SSL/TLS record/handshake protocols, 10.4 SET; Ch. 6 6.3 Trusted Computing Technology (TCG trusted computing systems/TPM). Supplements Chinese descriptions of protocol structures and trusted computing bases, though without formal modeling or noninterference.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec11.pdf",
@@ -72,7 +72,7 @@
     "finding": "infoSec11 目录列出 10.2 IPSec 体系结构/工作模式/AH 协议、10.3 SSL 体系结构/记录协议/修改密码规范/报警/握手与 TLS、10.4 SET；infoSec06 含 6.3 可信计算技术。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认章节表列出“10 Internet安全”，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：协议安全与可信计算相关课件只有学生上传 PDF，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed chapter table lists \"10 Internet Security,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for protocol security and trusted computing slides, only student-uploaded PDFs exist; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.5.1.json",
     "review/main-additions/S.5.1.json"
@@ -86,8 +86,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "一、为什么需要形式化协议分析（以 Needham-Schroeder 公钥认证协议为例给出消息流）；二、Dolev-Yao 符号模型（把“给定协议规范与安全性目标（保密性、认证性），是否存在 Dolev-Yao 攻击者能违反目标的攻击策略”作为可判定问题）；三、BAN 逻辑（Burrows/Abadi/Needham 1989 的信念逻辑，“通过推理协议参与者在执行协议过程中形成的信念来分析协议的认证性质”，并列出 P |≡ X、P ◁ X 等谓词）；四、ProVerif（Horn 子句，全自动）、Tamarin（多集重写，精确验证，文中给出含 event beginA/endA 的 spthy 模型）、Spin（模型检测/有限状态）三工具建模范式与能力边界对比；五、用形式化工具发现 TLS 1.2 三重握手漏洞（攻击原理 → ProVerif 建模 → 修复与验证）；六、TLS 1.3 与 Signal 的验证实践。",
-   "access": "免费网页，无需注册；简体中文；单篇长文（约 1.8 万字符），属“密码学百科”65 篇连载中的一篇，非大学课程。",
+   "covers": "1. Why formal protocol analysis is needed (illustrating message flows with the Needham–Schroeder public-key authentication protocol); 2. Dolev–Yao symbolic model (formulating as a decidability problem whether, given a protocol specification and security goals [secrecy, authentication], a Dolev–Yao attacker has an attack strategy violating the goals); 3. BAN logic (Burrows/Abadi/Needham 1989 belief logic, 'analyzing protocol authentication properties by reasoning about beliefs formed by participants during execution', listing predicates such as P |≡ X and P ◁ X); 4. Comparison of modeling paradigms and capability boundaries across ProVerif (Horn clauses, fully automatic), Tamarin (multiset rewriting, exact verification, with a spthy model containing event beginA/endA), and Spin (model checking / finite state); 5. Using formal tools to discover the TLS 1.2 triple-handshake vulnerability (attack principle → ProVerif modeling → fix and verification); 6. Verification practice on TLS 1.3 and Signal.",
+   "access": "Free webpage, no registration required; Simplified Chinese; single long article (~18k characters), one installment in a 65-part \"Encyclopedia of Cryptography\" series, not a university course.",
    "publisher": "quant67.com（个人技术博客《土法炼钢 · 系统与基础设施》的《密码学百科》系列）",
    "reupload": false,
    "evidence": {
@@ -105,8 +105,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "可信软件与良性软件、安全周界、参照监视器与引用验证机制、安全内核的设计原则（精简以便验证正确性），即可信计算基的核心概念。",
-   "access": "出版社官网免费公开的教材样章 PDF；全书需购买。",
+   "covers": "Trusted software and benign software, security perimeter, reference monitor and reference validation mechanism, and design principles of security kernels (kept minimal to facilitate verification of correctness)—i.e., the core concepts of the Trusted Computing Base (TCB).",
+   "access": "Free sample chapter PDF of the textbook publicly available on the publisher's official website; full book requires purchase.",
    "publisher": "清华大学出版社",
    "reupload": false,
    "evidence": {
@@ -124,8 +124,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "中文学术文献里对「非干扰」的形式化处理：摘要明确「以 Rushby 的无干扰工作为基础，对完整性条件下的无干扰模型进行了研究」；指出 Rushby 定义的「视图划分系统」与「基于引用监视器假设的系统」在完整性条件下与机密性条件下一样都满足无干扰；给出 Biba 模型的无干扰解释；提出「动作等价关系」并用它研究完整性条件下的信息流释放问题；提出「等价自动机」与「纯化等价自动机」两个图形化工具，用于帮助进行完整性无干扰推演。",
-   "access": "《通信学报》官网免费可读题录与中英文摘要，正文需按期刊渠道获取（本轮只读到摘要与题录，未读全文、未购买）；中文；属研究论文，不是入门教学，也没有给出从「非干扰定义 → 展开条件 → 归纳证明」的完整教学链条。",
+   "covers": "Formal treatment of 'noninterference' in Chinese academic literature: the abstract states that 'building on Rushby's work on noninterference, this paper investigates the noninterference model under integrity conditions'; shows that Rushby's 'view-partitioned systems' and 'reference-monitor-assumption systems' satisfy noninterference under integrity conditions just as under confidentiality conditions; gives a noninterference interpretation of the Biba model; proposes an 'action equivalence relation' to study information flow release under integrity conditions; and introduces two graphical tools—'equivalence automata' and 'purified equivalence automata'—to assist integrity noninterference derivation.",
+   "access": "Bibliographic metadata and Chinese/English abstracts free to read on the official Journal on Communications website, full text must be obtained via journal channels (only abstracts and metadata read in this round; full text unread and unpurchased); in Chinese; research paper rather than introductory instruction, and lacks a complete pedagogical chain from \"noninterference definition → unwinding conditions → inductive proof\".",
    "publisher": "《通信学报》（中国通信学会主办），2011 年第 32 卷第 10 期",
    "reupload": false,
    "evidence": {
@@ -138,7 +138,7 @@
  ],
  "topics": [
   {
-   "topic": "协议模型",
+   "topic": "Protocol models",
    "stage": "core",
    "zh": [
     {
@@ -160,14 +160,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "ProVerif 手册：协议建模语言与示例（进程/事件/方程）",
+     "section": "ProVerif manual: protocol modeling language and examples (processes/events/equations)",
      "extent": "covered"
     }
    ],
-   "note": "中文能读出 TLS/IPSec 的消息结构，但没有“把协议写成形式模型（进程代数/多集重写）”的训练。；旧结论说中文只有协议消息结构描述、没有形式建模。该文先把协议写成消息流（以 Needham-Schroeder 为例），再用 Dolev-Yao 符号模型规定攻击者能做什么（可截获、可构造、不可破加密），并把“协议是否安全”化成“是否存在违反保密性/认证性目标的攻击策略”——这正是协议模型这一知识点要的建模语言与判定框架。"
+   "note": "Chinese could parse TLS/IPSec message formats, lacking training in \"writing protocols as formal models (process algebra / multiset rewriting)\"; an earlier conclusion said Chinese only had protocol message-structure descriptions without formal modeling. This article first writes a protocol as message flows (taking Needham-Schroeder as an example), then uses the Dolev-Yao symbolic model to specify what an attacker can do (intercept, construct, cannot break encryption), and reduces \"whether a protocol is secure\" to \"whether an attack trace violating secrecy/authentication goals exists\"—the exact modeling language and decision framework required for protocol modeling."
   },
   {
-   "topic": "认证性质",
+   "topic": "authentication properties",
    "stage": "core",
    "zh": [
     {
@@ -184,14 +184,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "ProVerif 的 authentication（correspondence assertions）与 secrecy 性质",
+     "section": "Authentication (correspondence assertions) and secrecy properties in ProVerif",
      "extent": "covered"
     }
    ],
-   "note": "中文只给认证性的概念与历史方法，没有 correspondence/agreement 的可验证表述。；旧结论说中文只给认证性的概念与历史方法、没有可验证的表述。该文给出两条互补路径：BAN 逻辑用信念谓词（P believes X、P saw X 等）推理“协议结束后各方相信什么”，从而判断认证性；工程上则把认证性写成事件对应（beginA/endA 成对出现），交给 Tamarin/ProVerif 去验证。这就把“认证性质”从口头描述变成了可验证的目标。"
+   "note": "Chinese only gave concepts and historical methods of authentication without verifiable formulations of correspondence/agreement; an earlier conclusion said Chinese only gave concepts and historical methods for authentication without verifiable formulations. This article gives two complementary paths: BAN logic uses belief predicates (P believes X, P saw X, etc.) to reason about \"what each party believes after the protocol ends\" and thus judge authentication; on the engineering side, authentication is written as event correspondence (beginA/endA occurring in pairs) and handed to Tamarin/ProVerif for verification. This turns \"authentication properties\" from verbal descriptions into verifiable targets."
   },
   {
-   "topic": "非干扰",
+   "topic": "non-interference",
    "stage": "core",
    "zh": [
     {
@@ -208,14 +208,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Policy models（information flow）与 Security type systems（noninterference）",
+     "section": "Policy models (information flow) and Security type systems (noninterference)",
      "extent": "covered"
     }
    ],
-   "note": "中文没有非干扰（noninterference）的定义、类型系统与证明，属实质缺口。；这份中文期刊文献证明中文里「非干扰」不是一个只有译名的概念：它明确以 Rushby 的无干扰为基础，用「视图划分系统」刻画观察者能看到什么、用「动作等价关系」刻画两次执行在观察者看来是否相同，并用等价自动机做无干扰推演——这正是非干扰定义与归纳证明所需的三个零件。但它是研究论文且只读到摘要，既没有教学式的定义展开，也没有可跟着做的证明练习，故只记 partial，不据此关闭缺口。"
+   "note": "Chinese lacked definitions, type systems, and proofs of noninterference, representing a substantive gap; this Chinese journal paper proves \"noninterference\" is not just a translated term in Chinese: building explicitly on Rushby's noninterference, it uses \"view-partitioned systems\" to characterize what an observer can see, \"action equivalence relations\" to characterize whether two executions look identical to an observer, and equivalence automata to carry out noninterference deduction—the exact three ingredients needed for defining and inductively proving noninterference. However, it is a research paper with only the abstract read, offering neither pedagogical definitions nor follow-along proof exercises, so it is marked partial only and does not close the gap."
   },
   {
-   "topic": "形式验证和可信基",
+   "topic": "formal verification & trusted bases",
    "stage": "core",
    "zh": [
     {
@@ -247,11 +247,11 @@
     },
     {
      "source": "en2",
-     "section": "自动验证流程（ProVerif 证明/反例）",
+     "section": "Automated verification workflow (ProVerif proofs / counterexamples)",
      "extent": "covered"
     }
    ],
-   "note": "中文有方法与可信计算的名词，但没有模型检测/引用监控器/授权逻辑的可操作训练。；形式验证一半由《密码学百科》协议形式化验证一篇讲（符号模型、自动化工具），可信基一半由清华社样章讲参照监视器与安全内核；中科大课件第 6 章可信计算作补充。；可信基部分。"
+   "note": "Chinese had terminology for formal methods and trusted computing, lacking hands-on training in model checking / reference monitors / authorization logic; formal verification is covered by an Encyclopedia of Cryptography article on formal protocol verification (symbolic models, automated tools), and TCB is covered by a Tsinghua Press sample chapter on reference monitors and security kernels; USTC slides Ch. 6 on trusted computing serve as a supplement; TCB part."
   }
  ],
  "routes": {
@@ -284,7 +284,7 @@
     }
    ],
    "gaps": [
-    "非干扰"
+    "non-interference"
    ]
   },
   "en": {
@@ -292,15 +292,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 schedule 读 policy models → reference monitors → security type systems，完成用类型系统证明非干扰的作业。"
+     "read": "Follow the schedule to read policy models → reference monitors → security type systems, completing the assignment on proving non-interference with a type system."
     },
     {
      "source": "en1",
-     "read": "读 trusted computing 与 model checking 部分，能写出授权逻辑的证明并说明 TCB 边界。"
+     "read": "Read the trusted computing and model checking sections; be able to write proofs in authorization logic and explain the TCB boundary."
     },
     {
      "source": "en2",
-     "read": "用 ProVerif 手册把 TLS 握手片段写成进程，查询 secrecy 与 authentication，读反例轨迹。"
+     "read": "Use the ProVerif manual to model a TLS handshake fragment as processes, query secrecy and authentication, and read counterexample traces."
     }
    ],
    "gaps": []
@@ -447,9 +447,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "非干扰",
+   "topic": "non-interference",
    "source": "en1",
-   "reason": "已检索中文文字、视频与付费教材。研究论文及CISSP中文教材有非干扰模型的介绍，但本轮未核到与本技能形式化建模、信息流约束及证明练习相配的中文教学。继续用CMU 15-316的非干扰单元补读；不据此断言中文材料不存在。",
+   "reason": "Chinese text, video, and paid textbooks have been searched. Research papers and Chinese CISSP textbooks introduce the noninterference model, but no Chinese instruction matching the formal modeling, information-flow constraints, and proof exercises of this skill was verified in this round. Continue supplementing with CMU 15-316's noninterference unit; do not infer from this that Chinese materials do not exist.",
    "searched_channels": [
     "text",
     "video",

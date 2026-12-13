@@ -2,11 +2,11 @@
  "id": "M.7.3",
  "resource": {
   "tier": "website",
-  "title": "6.252J Nonlinear Programming (Dimitri P. Bertsekas, MIT OpenCourseWare) — 完整讲义免费下载",
+  "title": "6.252J Nonlinear Programming (Dimitri P. Bertsekas, MIT OpenCourseWare) — complete lecture notes free to download",
   "url": "https://ocw.mit.edu/courses/6-252j-nonlinear-programming-spring-2003/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程页含 Syllabus、Calendar、Lecture Notes、Assignments（讲义可整包下载）。官方描述覆盖：无约束方法（梯度、共轭方向、Newton、拟 Newton）、约束方法（可行方向、投影、内点、Lagrange 乘子）、凸分析、Lagrangian 松弛、不可微优化、最优性条件（局部/全局）、Lagrange 乘子理论与对偶、以及在整数规划中的应用。对非凸问题即『不假设凸性的一般非线性规划』：非凸约束用 KKT/乘子处理，局部解用二阶条件判别。缺口：鞍点/逃离鞍点的近代分析、连续全局优化（空间分支定界）与复杂度下界不在课程描述里，D3/D4 层需要另找资料。层次为研究生课（OCW 标 Level: Graduate），入门层 D2 偏难，但讲义自洽、无前置要求说明。",
+  "covers": "OCW course page includes Syllabus, Calendar, Lecture Notes, and Assignments (notes downloadable as a complete bundle). Official description covers: unconstrained methods (gradient, conjugate direction, Newton, quasi-Newton), constrained methods (feasible direction, projection, interior-point, Lagrange multipliers), convex analysis, Lagrangian relaxation, non-differentiable optimization, optimality conditions (local/global), Lagrange multiplier theory and duality, and applications to integer programming. Nonconvex problems are treated as general nonlinear programming without convexity assumptions: nonconvex constraints are handled via KKT/multipliers, and local solutions are checked with second-order conditions. Gaps: modern saddle-point/saddle-escaping analysis, continuous global optimization (spatial branch-and-bound), and complexity lower bounds are absent from the course description, requiring other sources for D3/D4 tiers. Listed as Graduate on OCW—demanding for an introductory D2 tier, though the notes are self-contained with no formal prerequisites stated.",
   "verified": true
  },
  "zh_alt": null,

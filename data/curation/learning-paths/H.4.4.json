@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "KubeEdge 架构（cloud/core/edge）、把容器化业务与设备管理扩展到边缘节点、边缘自治、MQTT 设备通信、云边元数据同步；解释在边缘处理数据可降低带宽、提高响应、保护隐私。",
-   "access": "官方中文文档免费；动手需要 Kubernetes/Linux 环境，旧版命令需对照当前发行版。",
+   "covers": "KubeEdge architecture (cloud/core/edge), extending containerized workloads and device management to edge nodes, edge autonomy, MQTT device communication, cloud-edge metadata sync; explains how processing data at the edge reduces bandwidth, improves responsiveness, and protects privacy.",
+   "access": "Official Chinese documentation is free; hands-on practice requires a Kubernetes/Linux environment, and legacy commands should be cross-checked against current releases.",
    "publisher": "KubeEdge 社区（CNCF）",
    "evidence": {
     "url": "https://kubeedge.io/zh/docs/",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "边缘计算定义（把计算放到网络边缘、靠近数据源）、cloud offloading、智能家居/城市、边缘协作案例；响应时间、电池/功耗、带宽成本、数据安全与隐私；挑战（可编程性、命名、数据抽象、服务管理、优化指标）。",
-   "access": "课程阅读页免费 PDF；英文综述，不是完整课程。",
+   "covers": "Definition of edge computing (placing computation at the network edge, close to data sources), cloud offloading, smart homes/cities, and edge-collaboration case studies; response time, battery/power consumption, bandwidth cost, and data security and privacy; challenges (programmability, naming, data abstraction, service management, optimization metrics).",
+   "access": "Course reading page free PDF; English survey, not a complete course.",
    "publisher": "Weisong Shi, Jie Cao, Quan Zhang, Youhuizi Li, Lanyu Xu",
    "evidence": {
     "url": "https://cse.buffalo.edu/faculty/tkosar/cse710_spring20/shi-iot16.pdf",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "OpenVINO/头歌平台在边缘设备上部署目标检测/语义分割模型的案例（智能交通灯、儿童睡姿、智能冰箱）。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；需深度学习基础。",
+   "covers": "Case studies on deploying object detection and semantic segmentation models on edge devices using OpenVINO / EduCoder (smart traffic lights, infant sleep posture monitoring, smart refrigerator).",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; requires deep learning fundamentals.",
    "publisher": "复旦大学（赵卫东）",
    "evidence": {
     "url": "https://www.icourse163.org/course/FUDAN-1456632162",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "计算迁移作为边缘计算的关键问题：边缘节点能力/资源/带宽/能源受限、从分布式计算到边缘计算的演进与各阶段迁移特点、经典模型评述、基于能耗优化管理的移动边缘计算模型对比，以及面向多用户终端的计算迁移策略。",
-   "access": "电信科学官网免费摘要与参考文献，PDF 可下载；中文。",
+   "covers": "Computation offloading as a key problem in edge computing: resource/capability/bandwidth/energy constraints of edge nodes, evolution from distributed computing to edge computing and offloading characteristics at each stage, review of classic models, comparison of mobile edge computing models based on energy-optimization management, and computation offloading strategies for multi-user terminals.",
+   "access": "Free abstract and references on the Telecommunications Science official website, PDF downloadable; Chinese.",
    "publisher": "电信科学（中国通信学会）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把时延与能耗作为目标函数的边缘资源分配与迁移决策：构建基于预缓存的迁移计算模型，联合优化资源分配、服务缓存与迁移决策，把混合整数非线性规划分解求解，最终使“系统能耗和时延加权和最小”。",
-   "access": "电子与信息学报官网 HTML 全文免费；中文。",
+   "covers": "Uses latency and energy consumption as objective functions for edge resource allocation and offloading decisions: constructs a precaching-based offloading computation model to jointly optimize resource allocation, service caching, and offloading decisions, decomposes and solves the mixed-integer nonlinear program, and ultimately \"minimizes the weighted sum of system energy consumption and latency\".",
+   "access": "HTML full text free on the Journal of Electronics & Information Technology official website; Chinese.",
    "publisher": "电子与信息学报（中国科学院空天信息创新研究院）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "边缘资源调度系统综述：边缘计算架构与协作方式、统一模型；按 computation offloading、resource allocation、resource provisioning 三类研究问题梳理；集中式/分布式两种运行模式；以降低传输/执行时延、节省能耗与资源为目标的各种调度方案对比。",
-   "access": "作者主页公开的论文 PDF（IEEE COMST 23(4): 2131 起），免费；英文。",
+   "covers": "Systematic survey of edge resource scheduling: edge computing architecture and collaboration modes, unified models; organized around three research problems—computation offloading, resource allocation, and resource provisioning; centralized vs. distributed operating modes; comparison of various scheduling schemes aimed at reducing transmission/execution latency and saving energy and resources.",
+   "access": "Public paper PDF on the author's homepage (IEEE COMST 23(4): 2131 ff.), free; in English.",
    "publisher": "IEEE Communications Surveys & Tutorials（作者 Quyuan Luo 等）",
    "reupload": false,
    "evidence": {
@@ -113,13 +113,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Operate Azure IoT Edge devices offline（Microsoft Learn，英文）",
+   "title": "Operate Azure IoT Edge devices offline (Microsoft Learn, English)",
    "url": "https://learn.microsoft.com/en-us/azure/iot-edge/offline-capabilities",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "离线性：设备与下游设备在断网/间歇连接下长时间运行；离线模式下 IoT Edge hub 承担消息缓存（重连后补发）、代替 IoT Hub 认证模块与下游设备、维持本地处理三个角色。",
-   "access": "Microsoft Learn 免费英文文档。",
+   "covers": "Offline capability: devices and downstream devices operating for extended periods under disconnected or intermittent connectivity; in offline mode, the IoT Edge hub plays three roles: caching messages (re-sending upon reconnection), authenticating modules and downstream devices on behalf of IoT Hub, and maintaining local processing.",
+   "access": "Free English documentation on Microsoft Learn.",
    "publisher": "Microsoft",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "配边缘部署主课读本地计算与通信时间模型、低时延卸载、资源分配和实验比较；定位为时延专题补充，需有概率/优化基础。",
-   "access": "出版社完整中文目录公开，全文需购买或合法借阅；未购买、未读收费全文。",
+   "covers": "Paired with the main edge deployment course, study local computation and communication time models, low-latency offloading, resource allocation, and experimental comparisons; positioned as a latency-focused supplement requiring probability and optimization prerequisites.",
+   "access": "Publisher's complete Chinese table of contents is public, while full text requires purchase or legal borrowing; not purchased and paid full text not read.",
    "publisher": "科学出版社",
    "evidence": {
     "url": "https://www.ecsponline.com/goods.php?id=227024",
@@ -155,8 +155,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "多终端多边缘卸载场景建模；1.2 时延模型：无线传输速率（香农公式）、任务传输时间、本地执行时间、边缘服务器执行时间；1.4 计算模型：系统总执行时间 T=Σ(T_l,j + T_j,i,k + T_k,j + T_wait,j)、总能耗 E、时延/能耗加权目标 F=αT+(1−α)E；改进蛙跳算法与仿真实验（与 LOCAL/RANDOM/GA/PSO 对比）。",
-   "access": "《信息与控制》官网公开 PDF，免费；中文；学术论文，不是课程，但有完整公式、目标函数与仿真对比。",
+   "covers": "Multi-device, multi-edge offloading scenario modeling; 1.2 Latency model: wireless transmission rate (Shannon formula), task transmission time, local execution time, edge server execution time; 1.4 Computation model: total system execution time T=Σ(T_l,j + T_j,i,k + T_k,j + T_wait,j), total energy consumption E, weighted latency/energy objective F=αT+(1−α)E; improved shuffled frog-leaping algorithm and simulation experiments (compared against LOCAL/RANDOM/GA/PSO).",
+   "access": "Public PDF on the official Information and Control journal website, free; in Chinese; academic paper rather than a course, but contains complete formulas, objective functions, and simulation comparisons.",
    "publisher": "信息与控制（刘耿旗、张旭秀、马洪源、闫涵；大连交通大学/大连理工大学）",
    "reupload": false,
    "evidence": {
@@ -169,7 +169,7 @@
  ],
  "topics": [
   {
-   "topic": "把计算部署到数据源附近",
+   "topic": "Deploying compute near data sources",
    "stage": "core",
    "zh": [
     {
@@ -181,14 +181,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "边缘计算定义与 cloud offloading/边缘协作案例",
+     "section": "Edge computing definition and cloud offloading / edge collaboration case studies",
      "extent": "covered"
     }
    ],
-   "note": "两侧都从“在边缘处理数据”讲起。"
+   "note": "Both sides start from \"processing data at the edge.\""
   },
   {
-   "topic": "研究时延",
+   "topic": "studying latency",
    "stage": "core",
    "zh": [
     {
@@ -210,19 +210,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "response time requirement（动机与案例）",
+     "section": "response time requirement (motivation and case studies)",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "cloud-to-edge offloading 以降传输时延、按三类调度问题比较方案对时延/能耗的影响",
+     "section": "cloud-to-edge offloading to reduce transmission latency; comparing latency/energy impact across three scheduling problem classes",
      "extent": "covered"
     }
    ],
-   "note": "两侧都只定性讲响应时间，没有时延建模/排队分析。；英文侧把时延从“动机”推进到“调度方案比较中的目标量”，与 en1 的响应时间讨论合起来覆盖“研究时延”。；中文付费专题已有明确模型与实验，撤销此前只根据旧主课无专节而作的英文回退。；「研究时延」需要的是一条能算的链路：任务数据量 d、无线速率 r（香农公式，含带宽 W、功率 P、信道增益 H、噪声 N0）、传输时间 d/f、本地执行时间、边缘执行时间、排队/等待时间，最后合成总时延 T。这篇中文论文把这几项写成式 (1)–(9)，并给出时延-能耗加权目标与仿真对比，正好补上已有 zh1（KubeEdge 官方文档，只定性说降低时延）和 en1（Shi 等综述，讲响应时间但非中文）缺的模型层；已有 r7-zh2（边缘缓存迁移决策）再把资源分配/迁移决策接上。三者合起来可以完成「场景—时延模型—优化目标—实验比较」的时延研究入门。"
+   "note": "Both sides only discuss response time qualitatively without latency modeling or queueing analysis.; On the English side, this advances latency from a \"motivation\" to an \"objective quantity in comparing scheduling schemes,\" combining with en1's response-time discussion to cover \"studying latency.\"; The paid Chinese topic now provides explicit models and experiments, superseding the prior English fallback made solely because the old main course lacked a dedicated section.; \"Studying latency\" requires a computable chain: task data size d, wireless rate r (Shannon formula with bandwidth W, power P, channel gain H, noise N0), transmission time d/f, local execution time, edge execution time, queueing/waiting time, and finally total latency T. This Chinese paper writes these terms as Eqs. (1)–(9) and gives a latency–energy weighted objective and simulation comparisons, filling the modeling layer missing from existing zh1 (KubeEdge official docs, which only state qualitatively that latency is reduced) and en1 (Shi et al. survey, which discusses response time but is not in Chinese); existing r7-zh2 (edge cache migration decisions) connects resource allocation/migration decisions. Together, the three complete an introductory \"scenario—latency model—optimization objective—experimental comparison\" study of latency."
   },
   {
-   "topic": "带宽",
+   "topic": "bandwidth",
    "stage": "core",
    "zh": [
     {
@@ -238,10 +238,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲省带宽的动机，未给定量模型。"
+   "note": "Both sides explain the motivation of saving bandwidth without giving quantitative models."
   },
   {
-   "topic": "离线性",
+   "topic": "offline operation",
    "stage": "core",
    "zh": [
     {
@@ -253,19 +253,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "边缘本地处理/隐私与离线可用性案例",
+     "section": "Local edge processing / privacy and offline availability case studies",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "extended offline capabilities：消息暂存补发、本地认证下游设备、间歇连接下继续运行",
+     "section": "extended offline capabilities: message queuing and replay, local authentication of downstream devices, continued operation under intermittent connectivity",
      "extent": "covered"
     }
    ],
-   "note": "中文有边缘自治机制；英文综述只在本地处理动机中涉及。；Shi 等论文只把离线可用性当案例（旧记录 partial）；Azure IoT Edge 离线文档讲清断连后的三条机制，补上英文“离线性”。"
+   "note": "Chinese covers edge autonomy mechanisms; the English survey only touched on offline capability under motivations for local processing; Shi et al. only used offline availability as a case (old record partial), whereas Azure IoT Edge offline docs explain the three post-disconnect mechanisms, filling in English \"offline capability\"."
   },
   {
-   "topic": "调度与资源权衡",
+   "topic": "scheduling & resource trade-offs",
    "stage": "core",
    "zh": [
     {
@@ -287,16 +287,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "挑战中的 service management/优化指标；无调度算法",
+     "section": "Service management / optimization metrics in challenges; no scheduling algorithms",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "统一模型 + computation offloading / resource allocation / resource provisioning 三类问题，集中式与分布式运行模式",
+     "section": "Unified model + three problem classes (computation offloading / resource allocation / resource provisioning), centralized and distributed operating modes",
      "extent": "covered"
     }
    ],
-   "note": "两侧都没有计算卸载决策、任务调度或多租户资源分配算法。；KubeEdge 中文文档只讲部署与自治（旧记录 partial），没有调度/资源权衡；这篇中文综述把“资源受限→迁移决策→能耗优化模型”讲成一条线，补上中文侧的资源权衡。；在综述的概念之上给出一个具体的中文优化实例：目标函数怎么写、约束是什么、怎么分解求解，说明“调度”在边缘场景里权衡的是什么。；英文原来只有 Shi 等的综述（只把 service management/优化指标列为挑战）；这篇调度综述给出分类体系与方案对比，补上英文“调度与资源权衡”。"
+   "note": "Neither side has computation offloading decisions, task scheduling, or multi-tenant resource allocation algorithms.; KubeEdge's Chinese docs only cover deployment and autonomy (old record partial) without scheduling/resource trade-offs; this Chinese survey traces a line from \"resource constraints → offloading decisions → energy optimization models,\" filling in Chinese-side resource trade-offs.; Building on the survey's concepts, this gives a concrete Chinese optimization example: how to write the objective function, what the constraints are, and how to decompose and solve it, illustrating what \"scheduling\" trades off at the edge.; Previously English only had Shi et al.'s survey (which merely listed service management / optimization metrics as challenges); this scheduling survey provides a taxonomy and scheme comparisons, filling in English \"scheduling and resource trade-offs.\""
   }
  ],
  "routes": {
@@ -331,7 +331,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "读定义/案例/挑战，建立边缘计算动机与权衡；再配合 KubeEdge 文档做部署实验。"
+     "read": "Read the definition/cases/challenges to establish the motivation and trade-offs of edge computing, then pair with KubeEdge docs for deployment labs."
     },
     {
      "source": "r7-en1",
@@ -455,7 +455,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "边缘计算",
- "description": "把计算部署到数据源附近，研究时延、带宽、离线性、调度与资源权衡。",
+ "description": "Deploying compute near data sources; studying latency; bandwidth; offline operation; scheduling & resource trade-offs",
  "applied_additions": [
   "review/pi-additions/H.4.4.json@e56e75dd71",
   "review/main-additions/H.4.4.json@c42f7c8379",

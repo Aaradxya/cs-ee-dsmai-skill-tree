@@ -2,11 +2,11 @@
  "id": "X.1.3",
  "resource": {
   "tier": "website",
-  "title": "Self-Driving Cars Specialization（University of Toronto，Coursera 四门课系列）",
+  "title": "Self-Driving Cars Specialization (University of Toronto, Coursera four-course series)",
   "url": "https://www.coursera.org/specializations/self-driving-cars",
   "lang": "en",
   "free": true,
-  "covers": "系统覆盖节点主干：Course 1《Introduction to Self-Driving Cars》讲术语、硬件选型、软件栈架构、车辆运动学/动力学建模与控制、以及 safety frameworks（安全评估）；Course 2《State Estimation and Localization》讲卡尔曼滤波、GNSS/INS、激光雷达定位与建图；Course 3《Visual Perception》讲 CNN 目标检测、语义分割、深度图；Course 4《Motion Planning》讲 mission/behaviour/local 三级规划、Dijkstra 与 A* 找最短路、有限状态机选行为、生成平滑路径与速度曲线，并在 CARLA 仿真器里做真实场景工程。Python + CARLA 动手项目贯穿全系列。",
+  "covers": "Systematically covers the node backbone: Course 1 Introduction to Self-Driving Cars covers terminology, hardware selection, software stack architecture, vehicle kinematics/dynamics modeling and control, and safety frameworks; Course 2 State Estimation and Localization covers Kalman filtering, GNSS/INS, and LiDAR localization and mapping; Course 3 Visual Perception covers CNN object detection, semantic segmentation, and depth maps; Course 4 Motion Planning covers three-level planning (mission/behaviour/local), shortest paths with Dijkstra and A*, behavior selection via finite state machines, smooth path and velocity profile generation, and real-world scenario engineering in the CARLA simulator. Python + CARLA hands-on projects run throughout the specialization.",
   "verified": true
  },
  "zh_alt": null,

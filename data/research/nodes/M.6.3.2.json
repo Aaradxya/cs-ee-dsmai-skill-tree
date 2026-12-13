@@ -2,11 +2,11 @@
  "id": "M.6.3.2",
  "resource": {
   "tier": "material",
-  "title": "Stochastic Calculus（依据 J.-F. Le Gall 教材整理的讲义）— Russell Lyons, Indiana University",
+  "title": "Stochastic Calculus (lecture notes compiled from J.-F. Le Gall's textbook) — Russell Lyons, Indiana University",
   "url": "https://rdlyons.pages.iu.edu/pdf/StochCalc.pdf",
   "lang": "en",
   "free": true,
-  "covers": "印第安纳大学数学系 Russell Lyons 的公开讲义 PDF（约 3.4 MB，站点直接可下）。开篇目录显示结构为：Gaussian 变量与 Gaussian 过程、Gaussian 向量与 Gaussian 空间、鞅与滤过、Brown 运动、随机积分（Itô 积分）、随机微分方程等，按 Le Gall《Brownian Motion, Martingales, and Stochastic Calculus》的思路组织。对应节点的滤过、Itô 积分与 SDE 三条主线，属于 D4 级严格处理（含测度论前提）。",
+  "covers": "Public lecture notes PDF by Russell Lyons (Department of Mathematics, Indiana University, ~3.4 MB, directly downloadable from the site). The opening table of contents shows a structure covering: Gaussian variables and Gaussian processes, Gaussian vectors and Gaussian spaces, martingales and filtrations, Brownian motion, stochastic integration (Itô integral), stochastic differential equations, etc., organized along the lines of Le Gall's \"Brownian Motion, Martingales, and Stochastic Calculus\". Corresponds to the node's three main threads—filtrations, Itô integration, and SDEs—at a rigorous D4 level (with measure-theoretic prerequisites).",
   "verified": true
  },
  "zh_alt": null,

@@ -6,8 +6,8 @@
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "傅里叶级数（系数、收敛与不连续点、均方/能量收敛）、正交展开（内积、复指数正交完备、系数即投影、Rayleigh 恒等式 = Parseval 定理）、傅里叶变换及位移/缩放/卷积/导数性质、δ 与广义函数、卷积与相关、抽样与插值、离散傅里叶变换与 FFT、LTI 系统与滤波、n 维傅里叶变换。对应收窄后的级数/变换/DFT/正交展开/Parseval；不含小波，也不含一般调和分析（奇异积分、Littlewood–Paley）。",
-  "access": "课程页公开 30 讲的在线观看/下载、每讲 HTML 与 PDF transcript、习题；配套讲义书《Lecture Notes for EE 261》book-fall-07.pdf 可直接下载；未见登录或付费要求（未做登录测试）；视频字幕未核对，正文可用每讲 transcript。"
+  "covers": "Fourier series (coefficients, convergence and discontinuities, mean-square/energy convergence), orthogonal expansions (inner products, completeness/orthogonality of complex exponentials, coefficients as projections, Rayleigh's identity = Parseval's theorem), Fourier transform and shift/scaling/convolution/derivative properties, δ and generalized functions, convolution and correlation, sampling and interpolation, DFT and FFT, LTI systems and filtering, and n-dimensional Fourier transforms. Matches the narrowed topics of series/transforms/DFT/orthogonal expansions/Parseval; excludes wavelets and general harmonic analysis (singular integrals, Littlewood–Paley).",
+  "access": "Course page publicly provides online viewing/downloading for 30 lectures, per-lecture HTML and PDF transcripts, and problem sets; companion lecture-notes book Lecture Notes for EE 261 (book-fall-07.pdf) is directly downloadable; no login or payment requirement observed (login not tested); video subtitles not verified, per-lecture transcripts available for text."
  },
  "zh_alt": {
   "title": "东南大学《信号与系统》（中国大学MOOC）",
@@ -15,8 +15,8 @@
   "tier": "course",
   "lang": "zh",
   "free": null,
-  "access": "中国大学MOOC 课程页公开课程概述、授课大纲与参考书；视频学习需注册登录，认证证书收费（页面写明付费申请）；逐讲字幕未核对。",
-  "covers": "按课程授课大纲：信号的正交分解、两种傅里叶级数展开（三角/复指数）、周期性方波与 Gibbs 现象、信号功率与帕斯瓦尔定理、周期信号频谱、傅里叶变换与常见信号变换、抽样定理；之后进入拉普拉斯变换、Z 变换、系统函数与频响。DFT/FFT 不在本课，需数字信号处理课补充；严格收敛理论与 L2 证明需英文补充。"
+  "access": "Chinese University MOOC course page publicly shows course overview, syllabus, and reference books; video learning requires registration and login, verified certificate is paid (page states paid application); per-lecture subtitles unchecked.",
+  "covers": "Per the course syllabus: orthogonal decomposition of signals, two Fourier series expansions (trigonometric / complex exponential), periodic square waves and Gibbs phenomenon, signal power and Parseval's theorem, spectra of periodic signals, Fourier transform and transforms of common signals, sampling theorem; followed by Laplace transform, Z-transform, system functions, and frequency response. DFT/FFT are not in this course and must be supplemented by a DSP course; rigorous convergence theory and L2 proofs require English supplements."
  },
  "courses": [
   {
@@ -76,8 +76,8 @@
      "quote": "[3] 18.02 Calculus — Prereq: Calculus I (GIR)；18.01 — Definite integral; fundamental theorem of calculus. … Techniques of integration. … Improper integrals."
     }
    ],
-   "reason": "[1] MIT 18.103 Fourier Analysis 官方 syllabus 先修 18.100 Analysis I（另需 18.06/18.700/18.701）；[2] 18.100A/B Real Analysis 的 Prereq: Calculus II (GIR)，即 18.02；[3] 18.02 的 Prereq: Calculus I (GIR)，即 18.01，其描述含定积分、微积分基本定理、积分技巧、反常积分。18.103 自述「the systematic study of Fourier series requires the Lebesgue integral」，傅里叶级数本身就建在积分理论上。",
-   "limits": "三跳链；[1] 出自 18.103 的 OCW syllabus，[2][3] 出自 MIT 课程目录（同一页）。没有用「18.103 课内先教积分」这种说法——该课是把积分理论当先修。UCSD MATH 144（同节点另一门课）只要实分析 MATH 140B/142B，同样不直接到一元积分，故不作依据。"
+   "reason": "[1] MIT 18.103 Fourier Analysis official syllabus requires 18.100 Analysis I (plus 18.06/18.700/18.701); [2] 18.100A/B Real Analysis has Prereq: Calculus II (GIR), i.e., 18.02; [3] 18.02 has Prereq: Calculus I (GIR), i.e., 18.01, whose description includes definite integrals, Fundamental Theorem of Calculus, integration techniques, and improper integrals. 18.103 itself states \"the systematic study of Fourier series requires the Lebesgue integral,\" so Fourier series inherently rests on integration theory.",
+   "limits": "Three-hop chain; [1] comes from the OCW syllabus for 18.103, and [2][3] come from the MIT course catalog (same page). This avoids claiming \"18.103 teaches integration first inside the course\"—the course treats integration theory as a prerequisite. UCSD MATH 144 (another course at the same node) only requires real analysis MATH 140B/142B and likewise does not trace directly to single-variable integration, so it is not used as evidence."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。",

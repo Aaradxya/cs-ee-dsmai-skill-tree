@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Schedule 逐讲核对：Semantics via Interpreters、Transition Systems、IMP and Operational Semantics（操作语义）、Axiomatic Semantics; Hoare Logic（公理语义）、Hoare Logic in Practice: Dafny、Lambda Calculus、Simply-Typed Lambda Calculus; Type Safety、Types in Practice: Linear Types and Rust、Polymorphism and System F、Types Potpourri: Products and Sums。每讲配 Lecture.v（Coq）或 lecture.rs；没有指称语义、子类型与依赖类型讲次。",
-   "access": "免费公开课程站（schedule、readings、homework、project 页均开放）；无公开录像。",
+   "covers": "Schedule checked lecture-by-lecture: Semantics via Interpreters, Transition Systems, IMP and Operational Semantics, Axiomatic Semantics; Hoare Logic, Hoare Logic in Practice: Dafny, Lambda Calculus, Simply-Typed Lambda Calculus; Type Safety, Types in Practice: Linear Types and Rust, Polymorphism and System F, Types Potpourri: Products and Sums. Each lecture includes Lecture.v (Coq) or lecture.rs; there are no lectures on denotational semantics, subtyping, or dependent types.",
+   "access": "Free public course site (schedule, readings, homework, and project pages all open); no public recordings.",
    "publisher": "James Bornholt（UT Austin）",
    "evidence": {
     "url": "https://www.cs.utexas.edu/~bornholt/courses/cs345h-24sp/schedule/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Programming Language Foundations in Agda（PLFA，Wadler & Kokke，免费在线）",
+   "title": "Programming Language Foundations in Agda (PLFA, Wadler & Kokke, free online)",
    "url": "https://plfa.github.io/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "目录核对：第二分册 Properties（可进性与保型性，即类型安全证明）、DeBruijn（内在类型的 de Bruijn 表示）、More、Inference（双向类型推理）；第三分册 Denotational Semantics（Denotational、Compositional、Soundness、Adequacy、ContextualEquivalence）——补 345H 没有的指称语义。全书用依赖类型的 Agda 写，是依赖类型的第一手实践。",
-   "access": "免费在线（HTML/epub），CC BY 4.0；需安装 Agda 做练习。",
+   "covers": "TOC verified: Volume 2 Properties (progress and preservation, i.e., type safety proofs), DeBruijn (intrinsically typed de Bruijn representations), More, Inference (bidirectional type inference); Volume 3 Denotational Semantics (Denotational, Compositional, Soundness, Adequacy, ContextualEquivalence)—filling the denotational semantics gap absent from 345H. Written throughout in dependently typed Agda, providing firsthand practice with dependent types.",
+   "access": "Free online (HTML/epub), CC BY 4.0; requires installing Agda for exercises.",
    "publisher": "Philip Wadler、Wen Kokke（爱丁堡大学）",
    "evidence": {
     "url": "https://plfa.github.io/",
@@ -39,13 +39,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Programming Language Principles and Paradigms（University of Michigan 讲义）：Formal Type Systems 一节",
+   "title": "Programming Language Principles and Paradigms (University of Michigan lecture notes): Formal Type Systems section",
    "url": "https://eecs390.github.io/notes/theory.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Formal Type Systems 小节：Variables、Functions、Subtyping（含 Subtyping and Arithmetic Operators、The Top Type、Subtyping and Functions、Full Typing Rules），给出子类型关系 S <: T 的形式规则与函数参数的逆变规则。补 345H 没有的子类型。",
-   "access": "免费公开讲义，无需注册。",
+   "covers": "Formal Type Systems subsections: Variables, Functions, Subtyping (including Subtyping and Arithmetic Operators, The Top Type, Subtyping and Functions, Full Typing Rules), giving formal rules for subtyping S <: T and contravariance of function parameters. Supplements subtyping missing from 345H.",
+   "access": "Free public lecture notes, no registration required.",
    "publisher": "University of Michigan（EECS 390/490 讲义）",
    "evidence": {
     "url": "https://eecs390.github.io/notes/theory.html",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "《软件基础》中文版第二卷《编程语言基础》：程序的等价关系、霍尔逻辑（第一部分与第二部分）、小步语义、简单类型系统与类型安全（可进性与保型性）。注意：第二卷目录里虽有「Subtyping (Sub)」一章，但该章正文仍是英文原文（未译），不能算中文的子类型教学。",
-   "access": "免费在线阅读；需安装 Rocq/Coq 做练习。",
+   "covers": "Chinese edition of Software Foundations, Volume 2 'Programming Language Foundations': program equivalence, Hoare logic (Parts 1 and 2), small-step semantics, simply typed systems and type safety (progress and preservation). Note: although 'Subtyping (Sub)' appears in Volume 2's table of contents, its body text remains in English (untranslated) and cannot count as Chinese-language instruction on subtyping.",
+   "access": "Free online reading; requires installing Rocq/Coq for exercises.",
    "publisher": "Benjamin C. Pierce 等（UPenn），中文译者项目",
    "evidence": {
     "url": "https://rocq-zh.github.io/SF-zh/plf-current/Sub.html",
@@ -81,8 +81,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "PLFA 中文版：《Quantifiers 全称量词与存在量词》以依值函数类型（Dependent Function Type／依赖积 Π）形式化 ∀、以依赖对形式化 ∃，并解释 Π[x∈A](B x) 的记法；《Equality》《Isomorphism》《DeBruijn》《Inference》等章全程用依值类型书写与证明。全书没有子类型规则。",
-   "access": "免费在线阅读，全书已翻译完毕；需安装 Agda 做练习。",
+   "covers": "Chinese edition of PLFA: 'Quantifiers' formalizes ∀ using dependent function types (Dependent Function Type / dependent product Π) and ∃ using dependent pairs, and explains the notation Π[x∈A](B x); chapters such as 'Equality', 'Isomorphism', 'DeBruijn', and 'Inference' write and prove everything using dependent types. The book contains no subtyping rules.",
+   "access": "Free online reading, full book translation completed; requires installing Agda for exercises.",
    "publisher": "Philip Wadler、Wen Kokke 原着，中文译者项目（agda-zh）",
    "evidence": {
     "url": "https://agda-zh.github.io/PLFA-zh/",
@@ -101,8 +101,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "子类/子类型关系 S <: T 的定义与动机（记录 Person/Student 的例子在 STLC 中类型不正确）；名义类型系统 vs 结构类型系统（前者由用户定义、后者由系统推出，函数式语言常用结构类型）；Liskov 替换原则（能替换 T 的地方都能替换成 S 则 S 是 T 的子类）；子类型关系的自反与传递；记录类型的宽度/深度子类型；函数子类型的判定（Student→Student 是否 Person→Person 的子类型）与引用类型 Ref Student 的变型问题。",
-   "access": "免费 PDF（课程站公开讲义），无需注册；简体中文（术语用中英对照）。",
+   "covers": "Definition and motivation of the subtype relation S <: T (the Person/Student record example fails to type-check in STLC); nominal vs. structural type systems (user-defined vs. inferred by the system, with functional languages often using structural typing); Liskov substitution principle (if S can substitute for T everywhere T is expected, S is a subtype of T); reflexivity and transitivity of subtyping; width/depth subtyping for record types; deciding function subtyping (whether Student→Student is a subtype of Person→Person) and variance issues for reference types Ref Student.",
+   "access": "Free PDF (public lecture notes on a course site), no registration required; Simplified Chinese (bilingual Chinese/English terminology).",
    "publisher": "熊英飞（北京大学计算机学院副教授），北京大学《软件科学基础》2024 春",
    "reupload": false,
    "official_search": "",
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "操作/指称/公理语义",
+   "topic": "Operational/denotational/axiomatic semantics",
    "stage": "core",
    "zh": [
     {
@@ -138,14 +138,14 @@
     },
     {
      "source": "en2",
-     "section": "Part 3 Denotational Semantics 五章",
+     "section": "Part 3 Denotational Semantics (five chapters)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都把三种语义拆在不同材料里：操作/公理在课程，指称在 PLFA。"
+   "note": "Both sides split the three semantics across different materials: operational/axiomatic in the course, and denotational in PLFA."
   },
   {
-   "topic": "类型安全",
+   "topic": "type safety",
    "stage": "core",
    "zh": [
     {
@@ -174,7 +174,7 @@
    "note": ""
   },
   {
-   "topic": "子类型与依赖类型",
+   "topic": "subtyping & dependent types",
    "stage": "core",
    "zh": [
     {
@@ -196,16 +196,16 @@
    "en": [
     {
      "source": "en3",
-     "section": "Formal Type Systems → Subtyping（S <: T、Top、函数子类型逆变、完整 typing rules）",
+     "section": "Formal Type Systems → Subtyping (S <: T, Top, contravariance of function subtyping, complete typing rules)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "依赖类型以 Agda 内在类型表示实践（DeBruijn/Inference），无依赖类型元理论",
+     "section": "Dependent types are practiced via Agda intrinsic typing (DeBruijn/Inference); no dependent type metatheory",
      "extent": "partial"
     }
    ],
-   "note": "英文侧子类型有形式规则、依赖类型有实践；中文侧只有依赖类型实践，没有子类型。合成判：英文 covered（并注明缺元理论），中文 partial。；“子类型”这一半由 r7-zh1 覆盖：先以 Person/Student 记录的例子说明为什么 STLC 需要子类型，再给 S <: T 的替换语义（Liskov 原则）、名义与结构两套类型系统的差别、自反与传递规则，并把规则推到记录（宽度/深度子类型）、函数（参数逆变/结果协变）与引用类型。旧记录里中文完全空缺，而《软件基础》中文版虽然有 Subtyping 章但正文仍是英文（见 source_updates），所以必须另找中文讲义，这一讲正好补上。；“依赖类型”这一半由 PLFA 中文版（zh2）覆盖：《Quantifiers》章明写“我们用依值函数类型（Dependent Function Type）来形式化全称量化……依值函数类型也被叫做依赖积（Dependent Product）……∀ (x : A) → B x 的记法有时也被 Π[ x ∈ A ] (B x) 取代”，并用依赖对形式化存在量词；后续相等、de Bruijn、双向类型推理各章都在依值类型里写证明。与 r7-zh1 的子类型规则合起来，覆盖“子类型与依赖类型”。"
+   "note": "English had formal rules for subtyping and practice for dependent types, while Chinese only had practice for dependent types without subtyping; synthesis judgment: English covered (noting lack of metatheory), Chinese partial; the \"subtyping\" half is covered by r7-zh1: first using Person/Student records to motivate why STLC needs subtyping, then giving the substitution semantics of S <: T (Liskov principle), comparing nominal vs. structural type systems, reflexivity and transitivity rules, and extending rules to records (width/depth subtyping), functions (contravariant argument / covariant return), and reference types. Chinese was completely blank in old records, and although the Chinese edition of Software Foundations has a Subtyping chapter, its body text remains in English (see source_updates), requiring another Chinese source—which this lecture cleanly fills; the \"dependent types\" half is covered by the Chinese edition of PLFA (zh2): the Quantifiers chapter explicitly writes \"we formalize universal quantification using Dependent Function Types... also called Dependent Products... ∀ (x : A) -> B x is sometimes written Π[ x ∈ A ] (B x)\" and formalizes existential quantification using dependent pairs, with subsequent chapters on equality, de Bruijn, and bidirectional type inference writing proofs in dependent types. Combined with r7-zh1's subtyping rules, this covers \"subtyping and dependent types\"."
   }
  ],
  "routes": {
@@ -236,15 +236,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Semantics via Interpreters→Transition Systems→IMP/操作语义→Hoare 逻辑与 Dafny→STLC 与 Type Safety→System F/线性类型/积和类型"
+     "read": "Semantics via Interpreters → Transition Systems → IMP/operational semantics → Hoare logic and Dafny → STLC and Type Safety → System F/linear types/product and sum types"
     },
     {
      "source": "en3",
-     "read": "Formal Type Systems 的 Subtyping 小节补子类型规则"
+     "read": "The Subtyping subsection of Formal Type Systems to fill in subtyping rules"
     },
     {
      "source": "en2",
-     "read": "Properties（progress/preservation）与 Part 3 指称语义，用 Agda 做练习体会依赖类型"
+     "read": "Properties (progress/preservation) and Part 3 denotational semantics; do exercises in Agda to gain hands-on experience with dependent types."
     }
    ],
    "gaps": []
@@ -309,7 +309,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "类型系统与程序语义",
- "description": "操作/指称/公理语义、类型安全、子类型与依赖类型。",
+ "description": "Operational/denotational/axiomatic semantics; type safety; subtyping & dependent types",
  "applied_additions": [
   "review/pi-additions/F.3.2.json@2b029a2490"
  ]

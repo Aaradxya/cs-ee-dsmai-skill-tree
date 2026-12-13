@@ -1,19 +1,19 @@
 {
  "id": "V.1.2",
  "name": "多媒体技术",
- "description": "图像/音频/视频表示、编码压缩、容器、同步、传输与媒体管线。",
+ "description": "Image/audio/video representations; coding & compression; containers; synchronization; streaming & media pipelines",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Multimedia Technologies & Applications — Lecture Notes（Hosei University, Jianhua Ma，14 讲 PDF）",
+   "title": "Multimedia Technologies & Applications — Lecture Notes (Hosei University, Jianhua Ma, 14 lecture PDFs)",
    "url": "https://jianhua.cis.k.hosei.ac.jp/course/mm/Lecture_Note.html",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "L01 多媒体概念；L02 音频基础；L03 音频编码与标准；L04 图像/视频基础；L05 JPEG 与 H.26x；L06 MPEG 标准；L07 高级编码回顾；L08 媒体对象制作；L09 媒体集成与呈现（同步）；L10 媒体保护；L11 检索；L12 互联网媒体分发（流式传输）；L13 IP 电话/视频会议；L14 无线移动多媒体。",
-   "access": "课程页与 14 个 PDF 免费公开，无需注册；英文。",
+   "covers": "L01 Multimedia concepts; L02 Audio fundamentals; L03 Audio coding and standards; L04 Image/video fundamentals; L05 JPEG and H.26x; L06 MPEG standards; L07 Advanced coding review; L08 Media object authoring; L09 Media integration and presentation (synchronization); L10 Media protection; L11 Retrieval; L12 Internet media delivery (streaming); L13 IP telephony/video conferencing; L14 Wireless mobile multimedia.",
+   "access": "Course page and 14 PDFs are publicly free without registration; English.",
    "publisher": "Hosei University / Jianhua Ma",
    "evidence": {
     "url": "https://jianhua.cis.k.hosei.ac.jp/course/mm/Lecture_Note.html",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "容器的定义（把视频/音频/字幕轨道与元数据打包）、容器 vs 编解码器的区别、常见容器（MP4、WebM、Ogg、QuickTime、MPEG-TS 等）与浏览器支持；补讲义未单列的“容器”概念。",
-   "access": "MDN 免费（CC BY-SA）；英文；是概念说明而非课程。",
+   "covers": "Definition of a container (packaging video/audio/subtitle tracks and metadata), container vs. codec distinction, common containers (MP4, WebM, Ogg, QuickTime, MPEG-TS, etc.) and browser support; supplements the \"container\" concept not listed separately in the lecture notes.",
+   "access": "MDN free (CC BY-SA); in English; conceptual explanation rather than a course.",
    "publisher": "Mozilla / MDN 社区",
    "evidence": {
     "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
@@ -46,15 +46,15 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "分 P 目录：2.1–2.5 图像基础/数字图像处理/视频基础/数字视频关键技术/应用；4.1–4.4 数字语音基本概念与语音技术；7.1–7.4 数据压缩原理、音频/图像/视频压缩编码；9.1–9.5 存储、数据中心、云计算存储、多媒体网络传输（两讲）；10.1–10.5 加密、数字水印、取证、生物认证。",
-   "access": "中国传媒大学官方账号免费中文课程（已完结，46 P）；B站可能需要登录或访问校验；字幕未逐段核对。",
+   "covers": "Episode outline: 2.1–2.5 Image Basics / Digital Image Processing / Video Basics / Key Digital Video Technologies / Applications; 4.1–4.4 Basic Concepts of Digital Speech and Speech Technology; 7.1–7.4 Data Compression Principles, Audio/Image/Video Compression Coding; 9.1–9.5 Storage, Data Centers, Cloud Storage, Multimedia Network Transmission (2 lectures); 10.1–10.5 Encryption, Digital Watermarking, Forensics, Biometric Authentication.",
+   "access": "Free Chinese course on the official Communication University of China account (completed, 46 parts); Bilibili may require login or access verification; subtitles not checked segment-by-segment.",
    "publisher": "中国传媒大学（官方 B 站账号）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1AE411B7KV/",
     "location": "视频选集（1/46）列表：2.1–2.5、4.1–4.4、7.1–7.4、9.1–9.5、10.1–10.5",
     "finding": "页面视频选集列出“2.1图像基础知识、2.3视频基础知识、4.1数字语音的基本概念、7.2音频数据的压缩编码、7.4数字视频的压缩编码、9.4/9.5多媒体网络传输技术”等分 P 标题。"
    },
-   "official_search": "（本轮补查，非转载确认）zh1 是中国传媒大学官方 B 站账号发布的课程（原记录 reupload=false），本轮在中国大学MOOC 找到同一门课的官方页面 https://www.icourse163.org/course/CUC-1206705818 （课程名《数字媒体技术概论》，考核含单元测验/作业/期末，参考资料第 1 项即主讲人严明《数字媒体技术概论（融媒体版）》清华大学出版社 2023），可互相印证课程身份；配套教材目录见新增 r7-zh1。",
+   "official_search": "(Supplemented in this round; non-re-upload confirmation) zh1 is a course published by Communication University of China's official Bilibili account (originally recorded reupload=false). In this round, the official page for the same course was found on iCourse163 at https://www.icourse163.org/course/CUC-1206705818 (course title: Introduction to Digital Media Technology; assessment includes unit quizzes, assignments, and final exam; reference #1 is instructor Yan Ming's Introduction to Digital Media Technology (Converged Media Edition), Tsinghua University Press, 2023), mutually corroborating the course identity; see newly added r7-zh1 for the companion textbook's table of contents.",
    "updated_by": [
     "review/pi-additions/V.1.2.json"
    ]
@@ -67,8 +67,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文解释容器与编解码器的区别、常见容器（MP4/WebM/Ogg 等）与浏览器支持；补中文课程未讲的“容器”概念。",
-   "access": "MDN 中文页面免费（CC BY-SA）；是文档说明，不是课程。",
+   "covers": "Chinese explanation of the difference between containers and codecs, common containers (MP4/WebM/Ogg, etc.), and browser support; fills the 'container' concept omitted in the Chinese course.",
+   "access": "MDN Chinese page free (CC BY-SA); reference documentation, not a course.",
    "publisher": "Mozilla / MDN 中文社区",
    "evidence": {
     "url": "https://developer.mozilla.org/zh-CN/docs/Web/Media/Guides/Formats/Containers",
@@ -84,11 +84,11 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "指导 5「如何同步视频」：先说清 DTS/PTS 与 B 帧重排（为什么解码序与显示序不同），再「写代码：使用 PTS 来同步」给出 diff = vp->pts - ref_clock、sync_threshold = max(delay, AV_SYNC_THRESHOLD)、AV_NOSYNC_THRESHOLD 判断与 frame_timer 逐帧调度；「同步：声音时钟」一节用 get_audio_clock() 和 hw_buf_size/bytes_per_sec 扣掉还没播完的硬件缓冲，把音频时钟算准。指导 6「同步音频」给出反过来的做法（视频时钟）并说明如何推广到外部时钟。",
-   "access": "第三方转载，授权未核。免费 PDF（转载在 0voice/ffmpeg_develop_doc 仓库「文档库」目录下）；中文译本，逐段解释配完整代码；原教程是 Stephen Dranger 的 dranger.com/ffmpeg（英文）；译本授权与译者署名均未核对。",
+   "covers": "Tutorial 5 \"How to Sync Video\": first clarifies DTS/PTS and B-frame reordering (why decoding order differs from display order), then in \"Writing code: syncing with PTS\" shows diff = vp->pts - ref_clock, sync_threshold = max(delay, AV_SYNC_THRESHOLD), AV_NOSYNC_THRESHOLD checks, and frame_timer per-frame scheduling; the \"Syncing: Audio Clock\" section uses get_audio_clock() and hw_buf_size/bytes_per_sec to subtract unplayed hardware buffer so the audio clock is accurate. Tutorial 6 \"Syncing Audio\" gives the inverse approach (video clock) and explains how to generalize to an external clock.",
+   "access": "Third-party re-upload; license unverified. Free PDF (re-uploaded in the documentation directory of the 0voice/ffmpeg_develop_doc repo); Chinese translation with paragraph-by-paragraph explanations and complete code; original tutorial is Stephen Dranger's dranger.com/ffmpeg (English); neither translation license nor translator credit verified.",
    "publisher": "原作者 Stephen Dranger（dranger.com/ffmpeg）；中文译本未署名，GitHub 仓库 0voice/ffmpeg_develop_doc 为第三方转载",
    "reupload": true,
-   "official_search": "2026-11-01 查：①原站 http://dranger.com/ffmpeg/ 已无法解析（fetch 报 DNS getaddrinfo failed），archive.org 上仍有旧快照；②作者与译者都没有发布官方中文版，检索未见任何官方中文页面；③该仓库里只有这一份中文译本 PDF，无译本说明页，故按转载登记。",
+   "official_search": "Checked 2026-11-01: (1) The original site http://dranger.com/ffmpeg/ no longer resolves (fetch failed with DNS getaddrinfo failed), though old snapshots remain on archive.org; (2) neither the author nor the translators released an official Chinese version, and searches found no official Chinese pages; (3) this repository contains only this Chinese translation PDF with no translation info page, so it is registered as a re-upload.",
    "evidence": {
     "url": "https://raw.githubusercontent.com/0voice/ffmpeg_develop_doc/main/文档库/ffmpeg的tutorial中文版.pdf",
     "location": "PDF 第 29–37 页：指导 5「如何同步视频」→「写代码：使用 PTS 来同步」→「同步：声音时钟」；第 37 页起为指导 6「同步音频」",
@@ -104,8 +104,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "（1）time_base 是什么、PTS/DTS/duration 的区别、AVStream/AVCodecContext/AVPacket/AVFrame 各处时间基、tbn/tbc/tbr 与内部时间基 AV_TIME_BASE、时间基换算的来由；（2）三种同步方式（同步到外部时钟、音频同步到视频、视频同步到音频）与「为什么主流是把视频同步到音频」的感知理由，Audio_Clock 的两步计算（用包 pts 设时钟、再用样本数与采样率补足包内已播时长）及对应代码。",
-   "access": "博客园免费阅读，中文；个人技术博客，无视频与作业；（2）篇的站内链接指向（1）篇 https://www.cnblogs.com/zjacky/p/16496139.html。",
+   "covers": "(1) What time_base is, differences among PTS/DTS/duration, time bases in AVStream/AVCodecContext/AVPacket/AVFrame, tbn/tbc/tbr and internal time base AV_TIME_BASE, and the rationale for time-base conversion; (2) three synchronization modes (sync to external clock, audio to video, video to audio) and the perceptual reason why \"syncing video to audio\" is mainstream, plus the two-step calculation of Audio_Clock (setting the clock with packet pts, then adding elapsed playback time within the packet using sample count and sample rate) and corresponding code.",
+   "access": "Free to read on CNBlogs, Chinese; personal technical blog without videos or assignments; the internal link in part (2) points to part (1) at https://www.cnblogs.com/zjacky/p/16496139.html.",
    "publisher": "博客园 / 小超不挑食（个人技术博客）",
    "reupload": false,
    "evidence": {
@@ -123,8 +123,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "全书 12 章：第1章 融媒体技术基础（融媒体概念、媒体分类、研究领域）；第2章 数字图像及视频技术（图像/视频基础、增强去噪、几何变换、傅里叶与小波、视频处理）；第3章 计算机视觉技术；第4章 数字音频技术（含心理声学模型、语音信号处理）；第5章 计算机图形与动画技术；第6章 虚拟现实技术；第7章 数字游戏产业与开发；其余章讲数字媒体存储、传播、管理、安全、交互与融媒体应用。",
-   "access": "付费教材，定价 59 元（ISBN 9787302627708，2023.03，第 1-10 印次；清华社提供教师课件与 32 学时教学大纲）；本轮只读出版社官方目录与前言，未购买正文。",
+   "covers": "12 chapters total: Ch. 1 Convergent Media Technology Fundamentals (concepts, media taxonomy, research domains); Ch. 2 Digital Image and Video Technology (image/video basics, enhancement/denoising, geometric transforms, Fourier and wavelets, video processing); Ch. 3 Computer Vision; Ch. 4 Digital Audio Technology (including psychoacoustic models, speech signal processing); Ch. 5 Computer Graphics and Animation; Ch. 6 Virtual Reality; Ch. 7 Digital Game Industry and Development; remaining chapters cover digital media storage, transmission, management, security, interaction, and convergent media applications.",
+   "access": "Paid textbook, list price RMB 59 (ISBN 9787302627708, 2023.03, printings 1-10; Tsinghua University Press provides instructor slides and a 32-hour syllabus); only official publisher TOC and preface read in this round, body text unpurchased.",
    "publisher": "清华大学出版社（严明，中国传媒大学）",
    "reupload": false,
    "evidence": {
@@ -137,7 +137,7 @@
  ],
  "topics": [
   {
-   "topic": "图像/音频/视频表示",
+   "topic": "Image/audio/video representations",
    "stage": "core",
    "zh": [
     {
@@ -156,7 +156,7 @@
    "note": ""
   },
   {
-   "topic": "编码压缩",
+   "topic": "coding & compression",
    "stage": "core",
    "zh": [
     {
@@ -175,7 +175,7 @@
    "note": ""
   },
   {
-   "topic": "容器",
+   "topic": "containers",
    "stage": "core",
    "zh": [
     {
@@ -187,14 +187,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "What is a container? + 容器格式列表",
+     "section": "What is a container? + list of container formats",
      "extent": "covered"
     }
    ],
-   "note": "两边都靠 MDN 的概念页覆盖“容器是什么/有哪些”，没有 MP4 box 结构、TS 分组与 mux/demux 实操；深度有限但在本技能范围内可接受。"
+   "note": "Both sides rely on MDN's conceptual pages to cover \"what containers are / which ones exist,\" without MP4 box structures, TS packets, or hands-on mux/demux; depth is limited but acceptable within this skill's scope."
   },
   {
-   "topic": "同步",
+   "topic": "synchronization",
    "stage": "core",
    "zh": [
     {
@@ -216,14 +216,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L09 媒体集成与呈现（同步）",
+     "section": "L09 media integration and presentation (synchronization)",
      "extent": "covered"
     }
    ],
-   "note": "中文课程没有音视频同步（时间戳、唇同步、缓冲策略）的专门内容；英文 L09 以同步为主线（全文 19 处 synchron）。；音画同步的机制在这份中文译本里有完整的分步教学：先用 B 帧存储顺序解释 DTS 与 PTS 为什么不同，再写出「这一帧该在什么时候显示」的 diff/threshold 代码，接着说明落后就加倍延迟、领先就尽快刷新（等价于丢帧/等待的缓冲策略），最后用 get_audio_clock() 把音频硬件缓冲扣掉，得到真正可用的主时钟；指导 6 还给出反向同步与外部时钟的推广。时间戳、主时钟、缓冲/丢帧这三块都在，且每步都有可编译的代码和解释，不是只定义概念。；两篇短文补上前一份材料里没有单独讲透的基础层：时间基与 PTS/DTS 的数值含义、tbn/tbc/tbr 与 AV_TIME_BASE 的差别，以及三种同步策略的取舍（为何以音频为主时钟）和 Audio_Clock 的两步算法。作为「同步」这一知识点的入门读物，它让读者在动手写播放器之前先弄清单位与时钟来源，与 final-zh1 的代码教学互补。"
+   "note": "The Chinese course lacked dedicated content on A/V sync (timestamps, lip sync, buffering strategies); English L09 centers on synchronization (19 occurrences of \"synchron\" in the text); the A/V sync mechanism has complete step-by-step instruction in this Chinese translation: first using B-frame storage order to explain why DTS differs from PTS, then writing the diff/threshold code for \"when this frame should be displayed\", then explaining doubling the delay when behind and refreshing immediately when ahead (equivalent to frame-drop/wait buffering strategies), and finally subtracting the audio hardware buffer in get_audio_clock() to obtain a truly usable master clock; Tutorial 6 adds reverse sync and external clock extensions. Timestamps, master clock, and buffering/frame-dropping are all present with compilable code and explanations at each step rather than mere definitions; two short articles fill in the foundational layer not isolated in the previous material: numerical meaning of time bases and PTS/DTS, differences among tbn/tbc/tbr and AV_TIME_BASE, tradeoffs among three sync strategies (why audio is used as the master clock), and the two-step Audio_Clock algorithm—serving as introductory reading for \"synchronization\" so readers understand units and clock sources before coding a player, complementing final-zh1's code-level instruction."
   },
   {
-   "topic": "传输与媒体管线",
+   "topic": "streaming & media pipelines",
    "stage": "core",
    "zh": [
     {
@@ -235,7 +235,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "L12 Internet Media Distribution（流式传输）；L13 IP Telephony and Video Conferencing；L14 Wireless Mobile Multimedia",
+     "section": "L12 Internet Media Distribution (streaming); L13 IP Telephony and Video Conferencing; L14 Wireless Mobile Multimedia",
      "extent": "covered"
     }
    ],
@@ -270,15 +270,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 L02–L07 学音频/图像/视频表示与编码，理解 DCT/量化、运动补偿与 H.26x/MPEG。"
+     "read": "Study L02–L07 for audio/image/video representation and coding, understanding DCT/quantization, motion compensation, and H.26x/MPEG."
     },
     {
      "source": "en1",
-     "read": "L09 学媒体集成与同步，L12–L14 学流式分发、IP 电话与无线多媒体，串成媒体管线。"
+     "read": "Study L09 for media integration and synchronization, and L12–L14 for streaming distribution, IP telephony, and wireless multimedia, connecting them into a media pipeline."
     },
     {
      "source": "en2",
-     "read": "用 MDN 容器页补齐容器概念与常见格式。"
+     "read": "Use the MDN containers page to fill in container concepts and common formats."
     }
    ],
    "gaps": []

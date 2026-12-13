@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "绪论、信道与噪声、模拟调制、数字基带传输、数字带通传输（数字调制）、数字信号最佳接收、信源编码（A/D 转换、PCM）、同步原理；另提供全书各章电子课件，差错控制编码在课件中自学。",
-   "access": "课程页公开概述、视频章节与教材对照表；视频需注册中国大学MOOC并选课，认证证书收费。差错控制编码与部分新型调制不在视频内，需看电子课件。",
+   "covers": "Introduction, channels and noise, analog modulation, digital baseband transmission, digital bandpass transmission (digital modulation), optimal reception of digital signals, source coding (A/D conversion, PCM), synchronization principles; also provides electronic slides for every chapter of the textbook, with error-control coding left for self-study in the slides.",
+   "access": "Course page publicly shows overview, video chapters, and textbook mapping table; videos require registering on Chinese University MOOC and enrolling, verified certificates are paid. Error-control coding and some newer modulation schemes are not in the videos and require reading the electronic slides.",
    "publisher": "西安电子科技大学（曹丽娜等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/XDU-1449262162",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "信息度量、信源熵、信道容量、率失真；信源编码（Huffman、字典、算术编码）；信道编码（线性分组码、循环码、卷积码的编解码）。",
-   "access": "课程页公开概述与教材；视频需注册选课，认证证书收费。",
+   "covers": "Information measures, source entropy, channel capacity, rate-distortion; source coding (Huffman, dictionary, arithmetic coding); encoding and decoding for channel coding (linear block codes, cyclic codes, convolutional codes).",
+   "access": "Course page publicly shows overview and textbook; videos require registration and enrollment, verified certificates are paid.",
    "publisher": "中国地质大学（武汉）",
    "evidence": {
     "url": "https://www.icourse163.org/course/CUG-1205977806",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "按 bits / signals / packets 三层：信源编码与压缩、信道编码与差错控制、采样与频域、调制与噪声、链路共享与可靠传输；含讲义、视频、开放教材与习题。",
-   "access": "MIT OCW 免费公开，无需注册；英文授课，字幕未核对。",
+   "covers": "Structured across three layers—bits / signals / packets: source coding and compression, channel coding and error control, sampling and frequency domain, modulation and noise, link sharing and reliable transport; includes lecture notes, videos, open textbook, and problem sets.",
+   "access": "Free and open on MIT OCW, no registration required; taught in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "复用（信道划分）的中文课堂讲解：时分复用 TDM（等长 TDM 帧再分 m 个时隙）、统计时分复用 STDM（按需动态分配时隙）、频分复用 FDM（总频带划分为多个子频带）、波分复用 WDM（即光的频分复用）、码分复用 CDM（码片序列：发 m 个与码片序列相同/相反的信号值表示比特 1/0，收端用叠加信号与发送方码片序列作规格化内积，得 1 判为比特 1、得 -1 判为比特 0）。",
-   "access": "B 站免费播放，中文讲解，两段分 P（3.5.1 / 3.5.2）；视频简介给出本讲要点（复用原理与码分复用的解复用算法）。上传者为个人账号“向小园_”（自制），其所属学校/教师身份未核实，是否有字幕未核对。",
+   "covers": "Chinese classroom lecture on multiplexing (channel partitioning): time-division multiplexing (TDM, fixed-length TDM frames divided into m slots), statistical time-division multiplexing (STDM, dynamically allocating slots on demand), frequency-division multiplexing (FDM, dividing total bandwidth into sub-bands), wavelength-division multiplexing (WDM, i.e., optical FDM), and code-division multiplexing (CDM: chip sequences—transmitting m values matching or opposite to the chip sequence to represent bit 1 or 0, and at the receiver taking the normalized inner product of the superimposed signal with the sender's chip sequence, decoding 1 as bit 1 and -1 as bit 0).",
+   "access": "Free playback on Bilibili, explained in Chinese, two parts (3.5.1 / 3.5.2); video description outlines key lecture points (multiplexing principles and CDM demultiplexing algorithms). Uploaded by personal account \"Xiang Xiaoyuan_\" (original); institutional/instructor affiliation and subtitle availability unchecked.",
    "publisher": "B 站 UP 主「向小园_」自制计算机网络课程视频（第 3 章 3.5 信道划分）",
    "reupload": false,
    "official_search": "",
@@ -81,8 +81,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "课程把通信理论分成三大块，其中“复用解复用理论（含频分复用、时分复用、码分复用等）”是与调制解调、编码译码并列的一块；授课内容含 OFDM 技术（正交频分复用，多载波复用）、信道模型、数字调制解调与 AWGN/衰落信道性能。",
-   "access": "中国大学MOOC 免费注册学习（认证证书另计）；中文；课程标为双语教学、采用外文经典教材；逐讲大纲与是否单列复用讲次未核对（页面只给概述与授课目标）。",
+   "covers": "The course divides communication theory into three pillars, where \"multiplexing and demultiplexing theory (including FDM, TDM, CDM, etc.)\" stands alongside modulation/demodulation and encoding/decoding; taught topics include OFDM technology (orthogonal frequency-division multiplexing, multi-carrier multiplexing), channel models, digital modulation/demodulation, and performance over AWGN/fading channels.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate priced separately); in Chinese; course is labeled bilingual and uses classic foreign textbooks; lecture-by-lecture syllabus and whether multiplexing has dedicated lectures were unchecked (page only provides overview and teaching objectives).",
    "publisher": "湖南大学 / 中国大学MOOC",
    "reupload": false,
    "official_search": "",
@@ -96,7 +96,7 @@
  ],
  "topics": [
   {
-   "topic": "采样",
+   "topic": "Sampling",
    "stage": "core",
    "zh": [
     {
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文从模拟信号数字化讲采样；英文从信号采样与频谱讲。"
+   "note": "Chinese teaches sampling from the digitization of analog signals; English teaches it from signal sampling and spectra."
   },
   {
-   "topic": "调制",
+   "topic": "modulation",
    "stage": "core",
    "zh": [
     {
@@ -131,10 +131,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文分模拟/数字调制两章，英文在 signals 层统一讲。"
+   "note": "Chinese splits analog and digital modulation into two chapters; English covers them uniformly at the signals layer."
   },
   {
-   "topic": "编码",
+   "topic": "coding",
    "stage": "core",
    "zh": [
     {
@@ -155,10 +155,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文差错控制编码不在视频而在课件，需主动下载课件；信息论课补编码理论。"
+   "note": "In Chinese, error-control coding is in the slides rather than the videos, so slides must be downloaded actively; the information-theory course supplements coding theory."
   },
   {
-   "topic": "复用",
+   "topic": "multiplexing",
    "stage": "core",
    "zh": [
     {
@@ -175,14 +175,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Packets：sharing a link（多址/复用）",
+     "section": "Packets: sharing a link (multiple access / multiplexing)",
      "extent": "covered"
     }
    ],
-   "note": "中文通信原理页没有明确复用讲次，不能仅凭教材目录推测；需补中文链路复用材料。；原记录只能凭教材目录推测，没有核实的中文复用讲次。这两段视频把四种复用方式逐个讲清：TDM 的帧与时隙划分、STDM 的按需分配、FDM 的频带划分、WDM 视为光的频分复用，以及 CDM 用码片序列正交性在接收端用内积分离各路信号（还给了 1/-1 判定的算法）。加上 r7-zh2 官方课程把“复用解复用理论”列为独立理论块并讲 OFDM，中文侧对“复用”已有可核实的教学。"
+   "note": "The Chinese Principles of Communications page lacked explicit multiplexing lectures and could not be inferred solely from a textbook TOC, requiring Chinese link-multiplexing materials; old records could only infer from the textbook TOC without verified Chinese multiplexing lectures. These two videos explain four multiplexing schemes one by one: TDM frame and slot division, STDM on-demand allocation, FDM frequency-band division, WDM as optical FDM, and CDM using orthogonal chip sequences and inner products at the receiver to separate signals (even giving the 1/-1 decision algorithm). Together with r7-zh2's official course listing \"multiplexing/demultiplexing theory\" as an independent theory block and teaching OFDM, Chinese now has verifiable instruction on \"multiplexing\"."
   },
   {
-   "topic": "链路与误码",
+   "topic": "links & bit errors",
    "stage": "core",
    "zh": [
     {
@@ -198,7 +198,7 @@
      "extent": "covered"
     }
    ],
-   "note": "误码率/最佳接收与差错控制两侧都有。"
+   "note": "Both sides cover bit error rate / optimal reception and error control."
   }
  ],
  "routes": {
@@ -229,7 +229,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 bits→signals→packets 三层读讲义、看视频并做习题，重点完成采样/调制与链路共享实验。"
+     "read": "Read notes, watch videos, and solve exercises across the three layers—bits → signals → packets—focusing on sampling/modulation and link-sharing labs."
     }
    ],
    "gaps": []
@@ -297,7 +297,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数据通信与信号基础",
- "description": "采样、调制、编码、复用、链路与误码；与电子和信息论相交。",
+ "description": "Sampling; modulation; coding; multiplexing; links & bit errors; intersects with electronics and information theory",
  "applied_additions": [
   "review/pi-additions/C.3.1.json@71cb4a0dcb"
  ]

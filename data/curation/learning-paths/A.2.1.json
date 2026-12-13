@@ -1,7 +1,7 @@
 {
  "id": "A.2.1",
  "name": "监督、无监督与半监督学习",
- "description": "回归/分类、聚类、降维、表示、特征工程与学习设置。",
+ "description": "Regression/classification; clustering; dimensionality reduction; representations; feature engineering & learning setups",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "中文视频：机器学习基本概念、回归（Pokemon CP）、分类（Pokemon classification）、logistic regression、梯度下降、反向传播、CNN、self-attention，以及后续的无监督学习/自编码器等单元；作业含 Kaggle 竞赛。覆盖回归/分类、聚类与降维、表示学习的主要入口。",
-   "access": "课程网页与 YouTube 视频免费；slides 为英文，授课语言中文；未核对字幕。",
+   "covers": "Chinese videos: fundamental ML concepts, regression (Pokemon CP), classification (Pokemon classification), logistic regression, gradient descent, backpropagation, CNN, self-attention, followed by units on unsupervised learning/autoencoders, etc.; assignments include Kaggle competitions. Serves as a main entry point covering regression/classification, clustering and dimensionality reduction, and representation learning.",
+   "access": "Course webpage and YouTube videos are free; slides in English, language of instruction Chinese; subtitles not verified.",
    "publisher": "National Taiwan University, Hung-yi Lee",
    "evidence": {
     "url": "https://speech.ee.ntu.edu.tw/~hylee/ml/2023-spring.php",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "聚类（原型/密度/层次）、降维与度量学习（PCA）、特征选择与稀疏学习的推导；需配合周志华《机器学习》原书使用。",
-   "access": "开源免费；README 明确必须以西瓜书为主线，不能单独作为教材。",
+   "covers": "Derivations of clustering (prototype/density/hierarchical), dimensionality reduction and metric learning (PCA), feature selection and sparse learning; to be used alongside Zhihua Zhou's Machine Learning textbook.",
+   "access": "Open-source and free; README explicitly states the \"Watermelon Book\" must be the primary track and it cannot serve as a standalone textbook.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://raw.githubusercontent.com/datawhalechina/pumpkin-book/master/README.md",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "特征工程的中文系统单元：数值特征的标准化、分箱、良好数值特征的品质、多项式转换；分类数据的独热编码、特征哈希、均值编码、特征组合（feature cross）；每个单元配 10–20 分钟讲解、编程练习与测验，另有“数据集、泛化和过拟合”模块讲训练/验证/测试划分。",
-   "access": "免费，无需注册即可阅读全部单元正文与练习说明；页面为 Google 官方简体中文版（机器翻译），动画/视频是否中文配音未核对。",
+   "covers": "Systematic Chinese-language units on feature engineering: scaling/normalization, binning, qualities of good numerical features, and polynomial transforms for numerical features; one-hot encoding, feature hashing, mean encoding, and feature crosses for categorical data; each unit includes a 10–20 minute explanation, coding exercise, and quiz, plus a 'Datasets, Generalization, and Overfitting' module on train/validation/test splits.",
+   "access": "Free to read all unit texts and exercise instructions without registration; page is Google's official Simplified Chinese edition (machine-translated), and whether animations/videos have Chinese audio was unchecked.",
    "publisher": "Google for Developers（官方中文版）",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "学习设置的分类：4.9.4.1 批量学习、4.9.4.2 在线学习、4.9.4.3 老虎机、4.9.4.4 控制、4.9.4.5 强化学习、4.9.4.6 考虑到环境；前面 4.9.1–4.9.3 讲协变量偏移、标签偏移、概念偏移及纠正。",
-   "access": "免费在线阅读（CC BY-SA），无注册；中文教材。",
+   "covers": "Taxonomy of learning settings: 4.9.4.1 Batch learning, 4.9.4.2 Online learning, 4.9.4.3 Bandits, 4.9.4.4 Control, 4.9.4.5 Reinforcement learning, 4.9.4.6 Accounting for the environment; preceded in 4.9.1–4.9.3 by covariate shift, label shift, concept shift, and their corrections.",
+   "access": "Free online reading (CC BY-SA), no registration required; Chinese textbook.",
    "publisher": "阿斯顿·张、李沐等 / 人民邮电出版社（在线版 d2l.ai）",
    "reupload": false,
    "evidence": {
@@ -120,7 +120,7 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "表示：什么算好的表示、监督式前馈网络作为表示学习、贪心逐层预训练、自编码器（欠完备/正则化/稀疏/去噪）、流形解释、分布式表示与深度表示的理论优势。",
+   "covers": "Representation: what makes a good representation, supervised feedforward networks as representation learning, greedy layer-wise pretraining, autoencoders (undercomplete/regularized/sparse/denoising), manifold interpretation, theoretical advantages of distributed and deep representations.",
    "access": "Free HTML chapter, no registration (MIT Press book posted by the authors).",
    "publisher": "Ian Goodfellow, Yoshua Bengio, Aaron Courville / MIT Press (deeplearningbook.org)",
    "reupload": false,
@@ -134,7 +134,7 @@
  ],
  "topics": [
   {
-   "topic": "回归/分类",
+   "topic": "Regression/classification",
    "stage": "core",
    "zh": [
     {
@@ -153,7 +153,7 @@
    "note": ""
   },
   {
-   "topic": "聚类",
+   "topic": "clustering",
    "stage": "core",
    "zh": [
     {
@@ -177,7 +177,7 @@
    "note": ""
   },
   {
-   "topic": "降维",
+   "topic": "dimensionality reduction",
    "stage": "core",
    "zh": [
     {
@@ -201,7 +201,7 @@
    "note": ""
   },
   {
-   "topic": "表示",
+   "topic": "representations",
    "stage": "core",
    "zh": [
     {
@@ -222,10 +222,10 @@
      "extent": "covered"
     }
    ],
-   "note": "ISL 只到神经网络入门与 PCA，表示学习不是它的重点；中文由李宏毅的 self-attention/自编码器补。；ISL 只在 PCA 处零散提到表示，r7-en2 用一整章讲表示学习：为什么某种表示让后续任务更容易、自编码器如何无监督地学表示、流形假设与分布式表示，补上“表示”这一知识点的英文教学。"
+   "note": "ISL stops at an introduction to neural networks and PCA, so representation learning is not its focus; on the Chinese side, it is supplemented by Li Hongyi's self-attention/autoencoder lectures.; ISL only mentions representations in passing under PCA; r7-en2 devotes an entire chapter to representation learning—why certain representations make downstream tasks easier, how autoencoders learn representations unsupervisedly, the manifold hypothesis, and distributed representations—filling in English instruction for the \"representation\" topic."
   },
   {
-   "topic": "特征工程与学习设置",
+   "topic": "feature engineering & learning setups",
    "stage": "core",
    "zh": [
     {
@@ -242,7 +242,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "零散提及特征工程与半监督",
+     "section": "Sporadic mentions of feature engineering and semi-supervised learning",
      "extent": "partial"
     },
     {
@@ -251,7 +251,7 @@
      "extent": "covered"
     }
    ],
-   "note": "两种语言都缺系统章节；原 granularity 也注明这两项应降为延伸。；r7-zh1 补特征工程：数值特征怎么变换、分类特征怎么编码、特征交叉怎样让线性模型表达交互，每节带练习；学习设置部分由 r7-zh2 的 4.9.4 学习问题分类法与 4.9.1–4.9.3 分布偏移负责（批量/在线/老虎机/控制/强化学习各自的设定），两者合起来覆盖这个合并知识点。；r7-en1 负责特征工程的英文系统单元（含练习）；学习设置由现有 en1 ISL 第 2 章（2.1 统计学习、2.2 模型精度评估）与新加的 r7-en1“数据集、泛化和过拟合”模块共同覆盖训练/验证/测试划分与泛化误差估计。"
+   "note": "Both languages lack a systematic chapter; the original granularity note also stated that these two items should be downgraded to extensions.; r7-zh1 covers feature engineering: how numerical features are transformed, how categorical features are encoded, and how feature crosses allow linear models to express interactions, with exercises in each section; the learning-setup portion is handled by r7-zh2's 4.9.4 taxonomy of learning problems and 4.9.1–4.9.3 distribution shift (setups for batch/online/bandits/control/RL), together covering this combined topic.; r7-en1 provides a systematic English unit on feature engineering (with exercises); learning setup is jointly covered by existing en1 ISL Ch. 2 (2.1 Statistical Learning, 2.2 Assessing Model Accuracy) and the newly added r7-en1 \"Datasets, Generalization, and Overfitting\" module on train/validation/test splits and generalization error estimation."
   }
  ],
  "routes": {

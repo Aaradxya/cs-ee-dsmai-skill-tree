@@ -1,19 +1,19 @@
 {
  "id": "S.3.3",
  "name": "数据安全、隐私工程与访问控制",
- "description": "数据分类、授权、加密、脱敏、差分隐私、审计与隐私设计。",
+ "description": "Data classification; authorization; encryption; anonymization; differential privacy; auditing & privacy by design",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "CS 59000-DSP / CS 55600 Data Security and Privacy（Purdue，Ninghui Li；每周 slides 与作业公开）",
+   "title": "CS 59000-DSP / CS 55600 Data Security and Privacy (Purdue, Ninghui Li; weekly slides and assignments public)",
    "url": "https://www.cs.purdue.edu/homes/ninghui/courses/Spring22/lectures.html",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Week 1 UNIX 访问控制；Week 2 confused deputy 与 DAC 弱点；Week 3 Bell-LaPadula、Biba/Clark-Wilson（含审计/账本完整性）；Week 4 non-interference/non-deducability、RBAC；Week 5 k-anonymity/l-diversity/t-closeness、重建攻击；其后 ε-差分隐私与机制、直方图/边际查询发布、SVT、本地差分隐私、同态加密等。",
-   "access": "课程页面免费公开每周 slides PDF 与作业（部分周需 Brightspace 教材章）；英文。",
+   "covers": "Week 1 UNIX access control; Week 2 confused deputy and DAC weaknesses; Week 3 Bell-LaPadula, Biba/Clark-Wilson (including auditing/ledger integrity); Week 4 non-interference/non-deducibility, RBAC; Week 5 k-anonymity/l-diversity/t-closeness, reconstruction attacks; followed by ε-differential privacy and mechanisms, histogram/marginal query release, SVT, local differential privacy, homomorphic encryption, etc.",
+   "access": "Course page publicly provides weekly slide PDFs and assignments for free (some weeks require Brightspace textbook chapters); English.",
    "publisher": "Purdue University / Ninghui Li",
    "evidence": {
     "url": "https://www.cs.purdue.edu/homes/ninghui/courses/Spring22/lectures.html",
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第2章 密码技术（对称/公钥，用于数据加密）；第4章 授权与访问控制（DAC/MAC/RBAC/ABAC、访问控制策略）；第9章 安全审计与责任认定；第13章 内容安全中的分级/过滤。数据脱敏与差分隐私只在个别页出现提法。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "Ch. 2 cryptographic techniques (symmetric/public-key, for data encryption); Ch. 4 authorization and access control (DAC/MAC/RBAC/ABAC, access control policies); Ch. 9 security auditing and accountability; Ch. 13 classification/filtering in content security. Data masking and differential privacy appear only as brief mentions on isolated pages.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec05.pdf",
@@ -38,7 +38,7 @@
     "finding": "infoSec05 目录逐节列出授权与访问控制策略、DAC/MAC/RBAC/ABAC 与 PMI；infoSec09 含“安全审计与责任认定”（审计 28 处）；全 13 讲中“差分隐私”仅 2 处提及、“脱敏/匿名”少量提及。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认：章节表列出“2 密码技术”“4 授权与访问控制技术”“9 安全审计与责任认定技术”，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：相关四章只有学生上传 PDF，无官方课件或录像，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed: chapter table lists \"2 Cryptographic Techniques,\" \"4 Authorization and Access Control Techniques,\" and \"9 Security Auditing and Accountability Techniques,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for these four chapters, only student-uploaded PDFs exist with no official slides or recordings; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.3.3.json"
    ]
@@ -51,8 +51,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第5章 隐私保护：第二节 匿名化隐私保护模型（准标识符、等价类、k-anonymity 的定义与“任意一条记录与其他至少 k−1 条不可区分”的要求、用马萨诸塞州选民登记表＋医疗记录讲链接攻击、k-匿名只保证“被准确标识的概率≤1/k”却挡不住同质攻击等局限）；第三节 差分隐私（DP 基础、数值型 DP）；第四节 同态加密；第五节 安全多方计算。",
-   "access": "免费 GitHub 仓库，PDF 直接下载，无需注册；简体中文；团队自述为“大幅精简”版 PPT。",
+   "covers": "Ch. 5 Privacy Protection: Section 2 anonymization-based privacy models (quasi-identifiers, equivalence classes, definition of k-anonymity and the requirement that 'any record is indistinguishable from at least k−1 others', illustrating linkage attacks with Massachusetts voter registration + medical records, and limitations such as k-anonymity only guaranteeing 'probability of exact identification ≤ 1/k' while failing against homogeneity attacks); Section 3 differential privacy (DP fundamentals, numerical DP); Section 4 homomorphic encryption; Section 5 secure multi-party computation.",
+   "access": "Free GitHub repository, direct PDF download, no registration required; Simplified Chinese; described by the team as \"heavily abridged\" PPTs.",
    "publisher": "清华大学“网络空间安全导论”课程团队（GitHub 组织 Cybersecurity-THU）",
    "reupload": false,
    "evidence": {
@@ -70,8 +70,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "企业级数据安全治理的全流程：数据清单（2.1.1 数据安全分类分级、2.1.2 数据处理情况记录与数据资产）、标签生命周期管理、敏感数据识别与分类分级的技术手段（数据库/结构化/非结构化/API 资产识别、数据分级分类）、数据加密与脱敏水印、数据共享与出口管控、稽查（1.4.2）与审计（1.4.3）、以及“实践二：数据安全分类分级”“实践三：华为云数据安全实践”等落地案例。",
-   "access": "免费 PDF，无需注册；简体中文；企业与云场景导向，偏实践与管理流程而非算法推导。",
+   "covers": "End-to-end enterprise data security governance workflow: data inventory (2.1.1 data security classification and grading, 2.1.2 data processing records and data assets), tag lifecycle management, technical methods for sensitive data discovery and classification/grading (database, structured, unstructured, and API asset discovery; data classification and grading), data encryption, masking, and watermarking, data sharing and egress control, inspection (1.4.2) and auditing (1.4.3), plus implementation cases such as 'Practice 2: Data Security Classification and Grading' and 'Practice 3: Huawei Cloud Data Security Practice'.",
+   "access": "Free PDF, no registration required; Simplified Chinese; enterprise and cloud-scenario oriented, emphasizing practice and management workflows rather than algorithmic derivations.",
    "publisher": "华为（huawei.com 官方文件服务器发布的《华为数据安全治理实践》）",
    "reupload": false,
    "evidence": {
@@ -89,8 +89,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "隐私设计（Privacy by Design）的来龙去脉与工程落地：PbD 由 Ann Cavoukian 于 1990 年代提出、核心是“把隐私保护融入系统与服务的设计与开发阶段，而不是事后补救”，强调在技术、组织和流程里从设计起点就考虑隐私；并讨论数据最小化与目的绑定（目的限定）要求、第三方集成中的隐私、技术落地难点与未来趋势。",
-   "access": "免费网页，无需注册；简体中文；文章为行业分析，非教材章节。",
+   "covers": "Origins and engineering implementation of Privacy by Design (PbD): introduced by Ann Cavoukian in the 1990s, centered on \"embedding privacy protection into the design and development stages of systems and services rather than retrofitting it afterward\", emphasizing privacy from the start across technology, organization, and processes; also discusses data minimization and purpose limitation requirements, privacy in third-party integrations, technical implementation challenges, and future trends.",
+   "access": "Free webpage, no registration required; Simplified Chinese; industry analysis article, not a textbook chapter.",
    "publisher": "安全内参（secrss.com）· 个人隐私 / 数据合规与治理栏目",
    "reupload": false,
    "evidence": {
@@ -103,7 +103,7 @@
  ],
  "topics": [
   {
-   "topic": "数据分类",
+   "topic": "Data classification",
    "stage": "core",
    "zh": [
     {
@@ -120,14 +120,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 3 Bell-LaPadula 的密级/标签体系；Week 5 数据发布中的准标识符",
+     "section": "Week 3 Bell-LaPadula classification/label system; Week 5 quasi-identifiers in data publishing",
      "extent": "covered"
     }
    ],
-   "note": "中文只有等级保护/内容分级背景，没有“按敏感度分类→定标签→定控制措施”的数据分类方法。；旧结论说中文只有等级保护/内容分级背景，没有数据分类分级方法与标签体系。这份官方实践文档把“分类分级”落成工程流程：先做数据清单与资产记录（含数据库/字段级、非结构化、API 资产识别），再按分类分级规则打标，之后用标签生命周期管理标签的产生、变更与回收，并把结果接到加密脱敏水印、共享出口管控与审计上。国家标准 GB/T 43697-2024《数据安全技术 数据分类分级规则》规定了统一规则（本轮只核到标准信息页，正文需专用浏览器预览，未登记为标准来源），此文档可作为规则落地的中文教学。"
+   "note": "Chinese only had MLPS/content-tiering background without a data-classification methodology of \"classify by sensitivity -> assign labels -> set controls\"; an earlier conclusion said Chinese only had MLPS/content-tiering background without data classification/grading methodology and labeling systems. This official practice doc turns \"classification and grading\" into an engineering workflow: first building a data inventory and asset register (including DB/field-level, unstructured, and API asset discovery), then tagging per classification/grading rules, managing label generation, changes, and retirement via label lifecycles, and wiring results into encryption/masking/watermarking, sharing-egress controls, and auditing. National standard GB/T 43697-2024 Data Security Technology—Rules for Data Classification and Grading defines unified rules (only its metadata page was verified this round since viewing the body requires a dedicated browser preview, so it is not registered as a standard source), and this doc serves as Chinese instruction for operationalizing the rules."
   },
   {
-   "topic": "授权",
+   "topic": "authorization",
    "stage": "core",
    "zh": [
     {
@@ -139,14 +139,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 1 UNIX 访问控制；Week 2 confused deputy/DAC 弱点；Week 3 BLP/Biba/Clark-Wilson；Week 4 non-interference、RBAC",
+     "section": "Week 1 UNIX access control; Week 2 confused deputy / DAC weaknesses; Week 3 BLP/Biba/Clark-Wilson; Week 4 non-interference, RBAC",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "加密",
+   "topic": "encryption",
    "stage": "core",
    "zh": [
     {
@@ -158,14 +158,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "课程后段的对称/非对称加密与同态加密讲义",
+     "section": "Lecture notes in the latter half of the course on symmetric/asymmetric encryption and homomorphic encryption",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "脱敏",
+   "topic": "anonymization",
    "stage": "core",
    "zh": [
     {
@@ -182,14 +182,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 5 k-anonymity / l-diversity / t-closeness、重建攻击",
+     "section": "Week 5 k-anonymity / l-diversity / t-closeness, reconstruction attacks",
      "extent": "covered"
     }
    ],
-   "note": "中文没有匿名化模型（k-匿名族）与重建攻击的系统讲解，只有零星“匿名”提法。；旧结论说中文只有零星“匿名”提法，没有 k-匿名族与重建攻击的教学。这一节把脱敏讲成可计算的性质：先区分标识符/准标识符/敏感属性，用等价类定义 k-匿名，用真实链接攻击（选民登记表 + 医疗记录）说明为什么“删掉姓名”不够，并明确指出 k-匿名只把“被准确标识概率”压到 1/k，仍挡不住同质/背景知识攻击——这正是旧结论缺的“脱敏方法 + 攻击面”两面。"
+   "note": "Chinese lacked systematic explanations of anonymization models (k-anonymity family) and reconstruction attacks, having only scattered mentions of \"anonymity\"; an earlier conclusion said Chinese only had scattered mentions of \"anonymity\" without instruction on the k-anonymity family or reconstruction attacks. This section turns de-identification into a computable property: first distinguishing identifiers / quasi-identifiers / sensitive attributes, defining k-anonymity via equivalence classes, using a real linkage attack (voter registration + medical records) to show why \"deleting names\" is insufficient, and explicitly pointing out that k-anonymity only bounds \"exact identification probability\" to 1/k while still failing against homogeneity/background-knowledge attacks—providing both sides (\"de-identification methods + attack surface\") missing in the earlier conclusion."
   },
   {
-   "topic": "差分隐私",
+   "topic": "differential privacy",
    "stage": "core",
    "zh": [
     {
@@ -206,14 +206,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "ε-差分隐私定义与机制、近似 DP/高斯机制、直方图与边际查询、SVT、本地差分隐私",
+     "section": "ε-differential privacy definition and mechanisms, approximate DP / Gaussian mechanism, histograms and marginal queries, SVT, local differential privacy",
      "extent": "covered"
     }
    ],
-   "note": "中文没有 ε-DP 的定义、敏感度/隐私预算、机制与组合定理的教学，属实质缺口。；旧结论说中文课件仅两处提及差分隐私、无定义与机制。此章把 DP 作为独立一节：从“相邻数据集只差一条记录、输出分布几乎相同”的直观定义讲到数值型查询的加噪机制，为后续敏感度、组合定理留出接口；配合 k-匿名那节还能解释 DP 为什么比“删标识符”更强。"
+   "note": "Chinese lacked instruction on ε-DP definitions, sensitivity/privacy budgets, mechanisms, and composition theorems, representing a substantive gap; an earlier conclusion stated Chinese slides only mentioned differential privacy twice without definitions or mechanisms. This chapter gives DP a standalone section: progressing from the intuitive definition (\"adjacent datasets differ by one record and output distributions are nearly identical\") to noise-addition mechanisms for numeric queries, leaving hooks for sensitivity and composition theorems; paired with the k-anonymity section, it also explains why DP is stronger than \"removing identifiers\"."
   },
   {
-   "topic": "审计与隐私设计",
+   "topic": "auditing & privacy by design",
    "stage": "core",
    "zh": [
     {
@@ -235,11 +235,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 3 Clark-Wilson 的审计/账本完整性；课程中的隐私政策与数据发布约束",
+     "section": "Week 3 Clark-Wilson audit/ledger integrity; privacy policy and data-publishing constraints in the course",
      "extent": "covered"
     }
    ],
-   "note": "中文有安全审计与责任认定，但没有 privacy by design（数据最小化、目的限定、生命周期）的工程方法。；负责“审计”这一半：把审计与稽查写成组织级流程，并与数据清单、标签、加密脱敏、共享出口管控串成闭环，说明审计对象（谁在什么环节对哪类数据做了什么）与审计结果如何回流到治理动作。既有 zh1（中科大第9章 安全审计与责任认定）提供概念与责任认定，这份文档补上企业落地的审计/稽查机制。；负责“隐私设计”这一半：讲清 PbD 是把隐私前移到设计阶段而非事后补救，给出数据最小化与目的绑定两条可执行要求，并讨论第三方集成与工程落地难点。旧结论说中文有安全审计但无 privacy by design 的工程方法；此文与 r7-zh2 的生命周期管控合起来，构成“设计期原则 + 运行期审计”的闭环。"
+   "note": "Chinese had security auditing and accountability, but lacked engineering methods for privacy by design (data minimization, purpose limitation, lifecycle); covers the \"auditing\" half: turning auditing and inspection into an organizational workflow chained into data inventories, tags, encryption/masking, and sharing-egress controls, explaining audit targets (who did what to which data at which stage) and how audit results feed back into governance actions. Existing zh1 (USTC Ch. 9 Security Auditing and Accountability) provides concepts and accountability, and this doc adds enterprise audit/inspection mechanisms; covers the \"privacy by design\" half: clarifying that PbD shifts privacy left to the design stage rather than after-the-fact patching, giving two enforceable requirements—data minimization and purpose binding—and discussing third-party integration and engineering rollout challenges. Earlier conclusions said Chinese had security auditing but no engineering methods for privacy by design; this article plus r7-zh2's lifecycle controls form a \"design-time principles + runtime auditing\" closed loop."
   }
  ],
  "routes": {
@@ -270,11 +270,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Week 1–4：UNIX 访问控制 → confused deputy/DAC 弱点 → BLP/Biba/Clark-Wilson → non-interference/RBAC，完成 HW1/HW2。"
+     "read": "Week 1–4: UNIX access control → confused deputy/DAC weaknesses → BLP/Biba/Clark-Wilson → non-interference/RBAC; complete HW1/HW2."
     },
     {
      "source": "en1",
-     "read": "Week 5 起：k-匿名族与重建攻击 → ε-DP 与机制 → 查询发布/LDP，按讲义手算一次敏感度与隐私预算。"
+     "read": "From Week 5 onward: k-anonymity family and reconstruction attacks → ε-DP and mechanisms → query release/LDP; calculate sensitivity and privacy budget by hand following the lecture notes."
     }
    ],
    "gaps": []

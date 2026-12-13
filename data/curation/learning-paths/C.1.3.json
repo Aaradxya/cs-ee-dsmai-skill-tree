@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "alternative",
-   "covers": "以 ARM 处理器编程模型为主线（寄存器、工作模式、指令与 Keil4 实验），再讲 uC/OS-II 的任务管理、同步通信、中断、时间与内存管理；可建立 ARM 指令集、异常/中断与底层汇编的实践基础。",
-   "access": "课程页公开概述与参考书；视频需注册中国大学MOOC并选课，按学期开放，认证证书收费。课程页未列逐章大纲，异常级细节未核实。",
+   "covers": "Centers on the ARM processor programming model (registers, operating modes, instructions, and Keil4 labs), then covers uC/OS-II task management, synchronization/communication, interrupts, timing, and memory management; builds practical foundations in the ARM ISA, exceptions/interrupts, and low-level assembly.",
+   "access": "Course page publicly shows overview and reference books; videos require registering on Chinese University MOOC and enrolling, open by term, verified certificates are paid. Course page does not list a chapter-by-chapter syllabus; exception-level details not verified.",
    "publisher": "电子科技大学（罗蕾等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/UESTC-1206862805",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "用 C 实现指令模拟器、运行时环境与简单 OS，沿 RISC-V 指令执行理解 ISA、寄存器、函数调用与栈帧；提供 RISC 思想的动手对照。",
-   "access": "GitBook 免费公开；实验需自备 Linux 工具链。",
+   "covers": "Implement an instruction simulator, runtime environment, and simple OS in C, understanding ISA, registers, function calls, and stack frames along RISC-V instruction execution; provides hands-on contrast for RISC concepts.",
+   "access": "Publicly free on GitBook; labs require a self-provided Linux toolchain.",
    "publisher": "南京大学计算机科学与技术系（蒋炎岩等）",
    "evidence": {
     "url": "https://nju-projectn.github.io/ics-pa-gitbook/ics2025/",
@@ -44,15 +44,15 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "官方中文指南列表与每条指南的内容说明（AArch64 ISA、AArch64 异常模型含 EL0–EL3、虚拟化、内存管理与内存模型、通用定时器）；正文在 developer.arm.com，本轮仍 403 未读到。",
-   "access": "Arm 官网免费阅读；指南正文在 developer.arm.com（本次直接打开返回 403，未读到正文），只能确认入口与指南说明。",
+   "covers": "Official Chinese guide list and content summaries for each guide (AArch64 ISA, AArch64 exception model including EL0–EL3, virtualization, memory management and memory models, generic timers); the full text on developer.arm.com still returned 403 and was not readable in this round.",
+   "access": "Free to read on the Arm official website; the guide body is on developer.arm.com (returned 403 on direct access in this check, body text unread), so only the entry page and guide description can be confirmed.",
    "publisher": "Arm Limited",
    "evidence": {
     "url": "https://www.arm.com/zh-cn/architecture/learn-the-architecture/a-profile",
     "location": "“AArch64 异常模型”条目说明段；页面底部指南链接列表（含 developer.arm.com/documentation/102412/latest）",
     "finding": "打开 zh-cn 页面确认官方中文条目存在且明确写 EL0–EL3、Serror/IRQ/FIQ 与虚拟异常，但所有指南正文链接都指向 developer.arm.com（本轮 403）。"
    },
-   "official_search": "本轮复查 Arm 官方中文入口 www.arm.com/zh-cn/architecture/learn-the-architecture/a-profile（原 zh-TW 链接会重定向到 zh-cn）：页面写明“AArch64 异常模型：本指南介绍了 AArch64 中的异常模型和特权模型，涵盖异常级别（EL0、EL1、EL2、EL3）以及同步和异步异常（包括 Serror、IRQ、FIQ 中断）与虚拟异常”，并列出 AArch64 ISA、虚拟化、通用定时器等中文指南条目。但指南正文 developer.arm.com/documentation/102412/latest 用 fetch 与 tavily_extract 都被拒绝（403/Failed to fetch），因此官方中文正文不可读；可读的中文全译本登记为新增来源 r7-zh2。",
+   "official_search": "Re-checked Arm's official Chinese portal www.arm.com/zh-cn/architecture/learn-the-architecture/a-profile (the original zh-TW link redirects to zh-cn): the page states \"AArch64 Exception Model: This guide introduces the exception and privilege models in AArch64, covering exception levels (EL0, EL1, EL2, EL3), synchronous and asynchronous exceptions (including SError, IRQ, FIQ interrupts), and virtual exceptions,\" and lists Chinese guide entries for AArch64 ISA, virtualization, generic timer, etc. However, both fetch and tavily_extract were rejected on the guide body at developer.arm.com/documentation/102412/latest (403/Failed to fetch), making the official Chinese text unreadable; the readable full Chinese translation is registered as new source r7-zh2.",
    "updated_by": [
     "review/pi-additions/C.1.3.json"
    ]
@@ -60,13 +60,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Dive into Systems（Matthews, Newhall, Webb；免费在线教材）",
+   "title": "Dive into Systems (Matthews, Newhall, Webb; free online textbook)",
    "url": "https://diveintosystems.org/book/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 5 章指令集与处理器执行；第 7–9 章分别用 64 位 x86、32 位 x86、ARMv8 (AArch64) 讲汇编、条件/循环、函数调用与栈帧（sp/x29、参数传递）、递归、数组/结构体与缓冲区溢出；第 10 章比较多种汇编与 CISC/RISC。",
-   "access": "免费在线教材，无需注册；英文正文。",
+   "covers": "Ch. 5 instruction sets and processor execution; Chs. 7–9 cover assembly, conditionals/loops, function calls and stack frames (sp/x29, argument passing), recursion, arrays/structs, and buffer overflows using 64-bit x86, 32-bit x86, and ARMv8 (AArch64) respectively; Ch. 10 compares multiple assembly languages and CISC/RISC.",
+   "access": "Free online textbook, no registration required; English body text.",
    "publisher": "Suzanne J. Matthews, Tia Newhall, Kevin C. Webb",
    "evidence": {
     "url": "https://diveintosystems.org/book/C9-ARM64/index.html",
@@ -82,8 +82,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 章：指令系统设计原则、CISC/RISC/VLIW 演变、2.3.3 运行级别的演变（x86 Ring0–Ring3、MIPS user/supervisor/kernel、LoongArch PLV0–PLV3、ARM AArch64 硬件虚拟化引入新运行级别）、2.4 指令系统组成（地址空间/操作数/编码）、2.5 RISC 指令集比较（指令格式、寻址方式、寄存器数量表含 ARMv8/PowerPC/MIPS/x86）、2.6 C 语言的机器表示（过程调用、栈帧）；第 3 章 特权指令系统（3.2 异常与中断：异常分类、异常处理、中断；3.3 存储管理与 TLB 相关异常）；第 4 章 ABI（寄存器约定、函数调用约定、栈帧布局）。",
-   "access": "GitBook 在线免费全文，无需注册；简体中文；有各章习题。正文以 LoongArch 为主线，ARM 作为比较对象出现。",
+   "covers": "Ch. 2: ISA design principles, evolution of CISC/RISC/VLIW, 2.3.3 evolution of privilege levels (x86 Ring0–Ring3, MIPS user/supervisor/kernel, LoongArch PLV0–PLV3, new privilege levels introduced by ARM AArch64 hardware virtualization), 2.4 ISA components (address space/operands/encoding), 2.5 comparison of RISC ISAs (instruction formats, addressing modes, register-count table covering ARMv8/PowerPC/MIPS/x86), 2.6 machine-level representation of C (procedure calls, stack frames); Ch. 3 Privileged Instruction Set (3.2 exceptions and interrupts: exception classification, exception handling, interrupts; 3.3 memory management and TLB-related exceptions); Ch. 4 ABI (register conventions, function calling conventions, stack frame layout).",
+   "access": "Full text free online on GitBook, no registration required; Simplified Chinese; includes chapter exercises. Main text centers on LoongArch, with ARM appearing for comparison.",
    "publisher": "胡伟武（中国科学院计算技术研究所/龙芯）等，机械工业出版社原书，作者授权在线版",
    "reupload": false,
    "official_search": "",
@@ -102,11 +102,11 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 章 ARMv8-A 架构和处理器、第 4 章 ARMv8 寄存器（PSTATE/系统寄存器）、第 5 章 ARMv8 指令集简介、第 6 章 A64 指令集、第 9 章 ARM 64 位架构的 ABI、第 10 章 AArch64 异常处理（10.2 异常类型与系统响应、10.2.4 系统响应到 EL2/EL3、10.2.6 异常状态寄存器 SPSR_ELn、10.3 异常导致的执行状态和异常级别变化、10.4 AArch64 异常向量表、10.5 中断处理、10.6 通用中断处理）、第 13 章内存排序、第 17 章安全（TrustZone）。",
-   "access": "第三方转载，授权未核。readthedocs 免费全文，简体中文翻译；页面顶部夹带“Arm 体系结构付费课”招生广告与微信群链接，正文为指南译文，译文质量个别处有译注。",
+   "covers": "Ch. 2 ARMv8-A architecture and processors, Ch. 4 ARMv8 registers (PSTATE/system registers), Ch. 5 introduction to the ARMv8 instruction set, Ch. 6 A64 instruction set, Ch. 9 ABI for the ARM 64-bit architecture, Ch. 10 AArch64 exception handling (10.2 exception types and system responses, 10.2.4 system response to EL2/EL3, 10.2.6 Saved Program Status Register SPSR_ELn, 10.3 changes in execution state and exception level caused by exceptions, 10.4 AArch64 exception vector tables, 10.5 interrupt handling, 10.6 generic interrupt handling), Ch. 13 memory ordering, Ch. 17 security (TrustZone).",
+   "access": "Third-party re-upload; license unverified. Free full text on readthedocs, Simplified Chinese translation; top of page contains recruitment ads for a \"paid Arm Architecture course\" and WeChat group links, while the body is the guide translation with occasional translator notes on quality.",
    "publisher": "社区中文译本（站点自述系翻译 Arm《Learn the Architecture》A 系列指南）；原文版权属 Arm Limited，译本授权状态未核实",
    "reupload": true,
-   "official_search": "查了 Arm 官方中文页 www.arm.com/zh-cn/architecture/learn-the-architecture/a-profile：官方确有“AArch64 异常模型”中文指南条目并写明涵盖 EL0、EL1、EL2、EL3 与同步/异步异常；但正文页 developer.arm.com/documentation/102412/latest 在 fetch 与 tavily_extract 两种方式下均返回 403/抓取失败，无法核对官方中文正文，故保留这份可读的中文译本并标注转载/翻译。",
+   "official_search": "Checked Arm's official Chinese page www.arm.com/zh-cn/architecture/learn-the-architecture/a-profile: an official Chinese guide entry for \"AArch64 Exception Model\" does exist and states it covers EL0, EL1, EL2, EL3 and synchronous/asynchronous exceptions; however, the body page developer.arm.com/documentation/102412/latest returns 403/fetch failure under both fetch and tavily_extract, making the official Chinese text unverifiable, so this readable Chinese translation is retained and marked as re-upload/translation.",
    "evidence": {
     "url": "https://armv8-doc.readthedocs.io/en/latest/10.html",
     "location": "第 10 章 AArch64 异常处理：10.2.3 系统响应、10.2.4 系统响应到 EL2/EL3、10.2.6 异常状态寄存器、10.3 异常导致的执行状态和异常级别的变化、10.4 AArch64 异常向量表",
@@ -122,8 +122,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "AArch64 异常级别与异常向量表的动手教学：四种执行状态（EL1t/EL1h/EL0_64/EL0_32）、16 个向量项、SPSel 与独立/共享栈指针、IRQ 从 EL0 陷入 EL1 的 entry.S 实现，并逐段对照 Linux 内核同类代码。",
-   "access": "GitHub Pages 免费阅读；英文；每课附源码快照与习题。",
+   "covers": "Hands-on tutorial on AArch64 exception levels and exception vector tables: four execution states (EL1t/EL1h/EL0_64/EL0_32), 16 vector entries, SPSel and separate/shared stack pointers, entry.S implementation for IRQ trapping from EL0 to EL1, compared section by section against equivalent Linux kernel code.",
+   "access": "Free to read on GitHub Pages; in English; each lesson includes source code snapshots and exercises.",
    "publisher": "Sergey Matyukevich（RPi OS 项目作者，课程站点自述按 Linux 内核实现改写）",
    "reupload": false,
    "evidence": {
@@ -136,13 +136,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "AArch64 Exception Levels（Mike Krinkin，写作 ARM hypervisor 系列中的一篇）",
+   "title": "AArch64 Exception Levels (Mike Krinkin, part of a series on writing an ARM hypervisor)",
    "url": "https://krinkinmu.github.io/2021/01/04/aarch64-exception-levels.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "EL0–EL3 四个异常级别的用途与实现取舍：EL0 用户态、EL1 内核、EL2 hypervisor（含在 EL2 上搭建 guest 的寄存器配置）、EL3 Secure Monitor/PSCI/可信启动；以及“芯片不必须实现全部四级”的现实约束。",
-   "access": "个人博客免费阅读；英文；同系列前后文有在 QEMU/树莓派上落地的 hypervisor 代码。",
+   "covers": "Purposes and implementation trade-offs of the four exception levels EL0–EL3: EL0 userspace, EL1 kernel, EL2 hypervisor (including register configuration for hosting guests on EL2), EL3 Secure Monitor/PSCI/trusted boot; plus the practical constraint that \"chips are not required to implement all four levels\".",
+   "access": "Free to read on a personal blog; in English; earlier and later posts in the same series provide hypervisor code running on QEMU/Raspberry Pi.",
    "publisher": "Mike Krinkin（个人技术博客，hypervisor 系列作者）",
    "reupload": false,
    "evidence": {
@@ -155,7 +155,7 @@
  ],
  "topics": [
   {
-   "topic": "ARM指令集/异常级",
+   "topic": "ARM ISA/exception levels",
    "stage": "core",
    "zh": [
     {
@@ -182,24 +182,24 @@
    "en": [
     {
      "source": "en1",
-     "section": "C9 ARMv8：AArch64 指令、寄存器与汇编；未含 EL0–EL3 特权级模型",
+     "section": "C9 ARMv8: AArch64 instructions, registers, and assembly; does not include the EL0–EL3 privilege-level model",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Lesson 3 Interrupt handling → 3.1/3.2 Exception vectors 与 low level exception handling（EL1t/EL1h/EL0_64/EL0_32、16 个向量项、SPSel、entry.S）",
+     "section": "Lesson 3 Interrupt handling → 3.1/3.2 Exception vectors and low level exception handling (EL1t/EL1h/EL0_64/EL0_32, 16 vector entries, SPSel, entry.S)",
      "extent": "covered"
     },
     {
      "source": "r7-en2",
-     "section": "AArch64 Exception Levels 全文（EL0/EL1/EL2/EL3 各自用途、EL2 上跑 guest 的配置、EL3 与 Secure Monitor/PSCI/可信启动）",
+     "section": "Full text of AArch64 Exception Levels (roles of EL0/EL1/EL2/EL3, configuring a guest on EL2, EL3 and Secure Monitor/PSCI/trusted boot)",
      "extent": "covered"
     }
    ],
-   "note": "中文有课程级 ARM 编程模型和官方指南入口，但指南正文未读到；英文教材讲 AArch64 用户态指令与汇编，不讲异常级。两侧都只能算 partial。；这份中文全译本按 Arm 官方指南顺序讲：A64 指令与寄存器→ABI→异常模型，第 10 章正文逐节交代 EL0–EL3 的职责、异常如何从 EL0 陷入 EL1/EL2/EL3、SPSR_ELn/DAIF/SPSel 等寄存器、异常向量表结构与中断处理，正好补上原记录里“只有 Arm 架构手册、没有教学”的缺口。配合 r7-zh1（第 2 章 2.3.3 运行级别演变与第 3 章 异常与中断机制，给出 x86/MIPS/LoongArch/ARM 的运行级别对照）与已有 zh1（电子科技大学 ARM 编程模型与 Keil 实验，给指令/寄存器/中断的实践）形成中文完整链条。；补充“异常级”在体系结构层面的原理：为什么需要运行级别、保护模式/调试模式/虚拟化三级演进、异常分类与处理流程、TLB 相关异常，并明确点出 ARM AArch64 用新增运行级别支持硬件虚拟化。与 r7-zh2 的 ARM 专有 EL0–EL3 细节互补。；英文侧原来只有 Dive into Systems 的 AArch64 用户态指令与汇编，缺异常级。RPi OS 第 3 课用可运行代码讲异常向量表与 EL0→EL1 的陷入/返回，配 r7-en2 讲 EL2/EL3 的职责（hypervisor、Secure Monitor/PSCI），两侧合起来覆盖 EL0–EL3。；补齐 RPi OS 未涉及的 EL2/EL3：说明各级别典型的软件归属、芯片可以不实现全部级别、EL2 上运行虚拟机的寄存器与异常路径，属于带前后文代码系列的讲解而非词条。"
+   "note": "Chinese had course-level ARM programming models and official guide links whose body text was unread; English textbooks taught AArch64 user-mode instructions and assembly without exception levels, so both sides counted only as partial; this complete Chinese translation follows the official Arm guide order: A64 instructions & registers -> ABI -> exception model, where Ch. 10 body text details EL0–EL3 responsibilities, how exceptions trap from EL0 into EL1/EL2/EL3, registers such as SPSR_ELn/DAIF/SPSel, vector-table structure, and interrupt handling—directly filling the earlier gap of \"only Arm manuals, no instruction\". Combined with r7-zh1 (Ch. 2 2.3.3 privilege-level evolution and Ch. 3 exception/interrupt mechanisms comparing x86/MIPS/LoongArch/ARM) and existing zh1 (UESTC ARM programming model and Keil labs for hands-on instructions/registers/interrupts), this forms a complete Chinese chain; supplements architectural principles of \"exception levels\": why privilege levels are needed, the three-stage evolution of protection/debug/virtualization modes, exception taxonomy and handling flow, and TLB-related exceptions, explicitly noting that ARM AArch64 adds privilege levels to support hardware virtualization—complementing r7-zh2's ARM-specific EL0–EL3 details; English previously only had Dive into Systems's AArch64 user-mode instructions and assembly, lacking exception levels. RPi OS Lesson 3 uses runnable code to teach exception vector tables and EL0->EL1 traps/returns, paired with r7-en2 covering EL2/EL3 duties (hypervisor, Secure Monitor/PSCI), together covering EL0–EL3; fills in EL2/EL3 omitted by RPi OS: explaining typical software ownership at each level, optional implementation of levels in silicon, and registers/exception paths for running VMs at EL2, written as part of a contextual code series rather than a glossary entry."
   },
   {
-   "topic": "RISC思想",
+   "topic": "RISC principles",
    "stage": "core",
    "zh": [
     {
@@ -211,14 +211,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "C5 ISA 与处理器执行；C10 多 ISA/汇编比较",
+     "section": "C5 ISA and processor execution; C10 multi-ISA/assembly comparison",
      "extent": "covered"
     }
    ],
-   "note": "中文用 RISC-V 实现体会 load/store、定长指令与寄存器约定；英文从 ISA 设计原则讲到 x86/ARM 对比。"
+   "note": "Chinese uses RISC-V implementation to experience load/store, fixed-width instructions, and register conventions; English progresses from ISA design principles to x86/ARM comparisons."
   },
   {
-   "topic": "ABI与汇编",
+   "topic": "ABI & assembly",
    "stage": "core",
    "zh": [
     {
@@ -235,14 +235,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "C9 ARM64 Functions：栈帧 sp/x29、参数传递、递归；C10 调用约定比较",
+     "section": "C9 ARM64 Functions: stack frames sp/x29, argument passing, recursion; C10 calling convention comparison",
      "extent": "covered"
     }
    ],
-   "note": "中文的 ARM 调用约定未在课程页核实，RISC-V 调用约定由 PA 补；英文 ARMv8 栈帧与参数传递有明确小节。"
+   "note": "Chinese ARM calling conventions were not verified on the course page, while RISC-V calling conventions are supplemented by PA; English has explicit subsections on ARMv8 stack frames and argument passing."
   },
   {
-   "topic": "其他ISA可作比较",
+   "topic": "comparison with other ISAs",
    "stage": "core",
    "zh": [
     {
@@ -259,11 +259,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "C7 x86-64、C8 IA32、C9 ARMv8、C10 汇编与 ISA 比较",
+     "section": "C7 x86-64, C8 IA32, C9 ARMv8, C10 assembly and ISA comparison",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有 ARM 课程 + RISC-V 实验，缺第三种 ISA 的系统对照；英文侧正好补上。；中文里唯一成体系的多 ISA 横向对照：CISC/RISC/VLIW 三种编码、寄存器数量表（ARMv8、PowerPC、MIPS16、ARMv7、X86）、寻址方式与条件转移实现差异（X86/ARM 用标志位，RISC-V 用比较寄存器）、大小尾端与对齐访问策略差异、调用约定与栈帧。正好覆盖“其他 ISA 可作比较”这一知识点，不再只靠英文 Dive into Systems 第 10 章。"
+   "note": "Chinese only had an ARM course + RISC-V lab, lacking a systematic comparison with a third ISA, which English directly supplied; the only systematic multi-ISA side-by-side comparison in Chinese: three encodings (CISC/RISC/VLIW), register-count tables (ARMv8, PowerPC, MIPS16, ARMv7, X86), addressing modes and conditional branch differences (X86/ARM use condition flags; RISC-V uses comparison registers), endianness and aligned-access strategy differences, and calling conventions and stack frames. This directly covers the \"other ISAs for comparison\" knowledge point without relying solely on English Dive into Systems Ch. 10."
   }
  ],
  "routes": {
@@ -294,15 +294,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 C5→C7/C8/C9→C10 学：先 ISA 与处理器执行，再 x86 与 ARMv8 汇编/栈帧，最后做三套汇编对照。"
+     "read": "Study C5 → C7/C8/C9 → C10: first ISA and processor execution, then x86 and ARMv8 assembly/stack frames, and finally a side-by-side comparison across three assembly dialects."
     },
     {
      "source": "r7-en1",
-     "read": "跟 RPi OS 第 3 课写异常向量表（16 项）与 IRQ handler，做到能从 EL0 陷入 EL1 并正确用 SP_EL1，再对照它引用的 Linux entry.S。"
+     "read": "Follow RPi OS Lesson 3 to write the exception vector table (16 entries) and IRQ handler so it can trap from EL0 into EL1 and properly use SP_EL1, then compare against the referenced Linux entry.S."
     },
     {
      "source": "r7-en2",
-     "read": "读 AArch64 Exception Levels 弄清 EL2/EL3 的软件归属（hypervisor、Secure Monitor/PSCI），并顺着系列在 EL2 上搭一个最小 guest。"
+     "read": "Read AArch64 Exception Levels to clarify the software ownership of EL2/EL3 (hypervisor, Secure Monitor/PSCI), and follow the series to bring up a minimal guest at EL2."
     }
    ],
    "gaps": []
@@ -394,7 +394,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "ARM与其他指令集体系",
- "description": "ARM指令集/异常级、RISC思想、ABI与汇编；其他ISA可作比较。",
+ "description": "ARM ISA/exception levels; RISC principles; ABI & assembly; comparison with other ISAs",
  "applied_additions": [
   "review/pi-additions/C.1.3.json@0a67265c1c"
  ]

@@ -1,7 +1,7 @@
 {
  "id": "A.2.3.2",
  "name": "深度模型训练与推理系统",
- "description": "优化器、混合精度、分布式训练、压缩、量化、蒸馏和推理服务。",
+ "description": "Optimizers; mixed precision; distributed training; compression; quantization; distillation & inference serving",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "12.1 编译器和解释器、12.2 异步计算、12.3 自动并行、12.4 多 GPU 训练、12.5 多 GPU 的简洁实现、12.6 参数服务器。覆盖分布式/并行训练的基础实现；不含混合精度、量化、蒸馏与推理服务。",
-   "access": "免费中文正文与 notebook。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）",
+   "covers": "12.1 Compilers and Interpreters, 12.2 Asynchronous Computation, 12.3 Automatic Parallelism, 12.4 Training on Multiple GPUs, 12.5 Concise Implementation for Multiple GPUs, 12.6 Parameter Servers. Covers foundational implementations of distributed/parallel training; excludes mixed precision, quantization, distillation, and inference serving.",
+   "access": "Free Chinese body text and notebooks. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.)",
    "publisher": "d2l.ai 中文版",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/chapter_computational-performance/index.html",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文成体系的推理侧系统课：推理系统介绍/推理流程全景/推理系统架构/推理引擎架构/MindIE 与 AscendCL 示例；模型轻量化总览（模型压缩四件套）、低比特量化原理（饱和/非饱和、线性/非线性、对称/非对称）、感知量化训练 QAT、训练后量化与部署（校准与部署流程）、模型剪枝、知识蒸馏原理（response/feature/relation-based、offline/online/self-distillation）。",
-   "access": "免费在线阅读（GitHub Pages），无注册；中文，配套 PPT 与 B 站「ZOMI酱」视频（视频是否逐节覆盖未核对）。",
+   "covers": "Structured Chinese inference-side systems course: inference systems overview / end-to-end inference flow / inference system architecture / inference engine architecture / MindIE and AscendCL examples; model lightweighting overview (four-piece compression toolkit), low-bit quantization principles (saturated/unsaturated, linear/nonlinear, symmetric/asymmetric), quantization-aware training (QAT), post-training quantization and deployment (calibration and deployment flow), model pruning, and knowledge distillation principles (response/feature/relation-based, offline/online/self-distillation).",
+   "access": "Free online reading (GitHub Pages), no registration required; in Chinese, paired with PPTs and Bilibili \"ZOMI Jiang\" videos (section-by-section video coverage unchecked).",
    "publisher": "Infrasys-AI / ZOMI（华为 AI 系统方向架构师）开源课程",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "混合精度：FP64/FP32/FP16 表示与位宽代价、TensorCore/Cube 为何对低精度有加速、典型混合精度流程（参数 FP32、FP16 算子 cast、Loss 用 FP32、Loss Scale 防下溢、梯度溢出判断跳过更新）、mindspore.amp 接口与手写数字识别实例演示。",
-   "access": "免费在线教程，无需注册；中文；含可运行代码示例。",
+   "covers": "Mixed precision: FP64/FP32/FP16 representations and bit-width costs, why TensorCore/Cube accelerates low-precision compute, typical mixed-precision workflow (FP32 master parameters, casting operators to FP16, FP32 loss, Loss Scaling to prevent underflow, skipping updates on gradient overflow), mindspore.amp APIs, and a handwritten digit recognition walkthrough.",
+   "access": "Free online tutorial, no registration required; in Chinese; includes runnable code examples.",
    "publisher": "昇思 MindSpore 社区（华为）官方教程",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "优化器",
+   "topic": "Optimizers",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
    "note": ""
   },
   {
-   "topic": "混合精度",
+   "topic": "mixed precision",
    "stage": "core",
    "zh": [
     {
@@ -151,7 +151,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "训练大模型讲次涉及内存/并行，未单列混合精度",
+     "section": "Large-model training lectures touch on memory/parallelism; mixed precision is not listed separately",
      "extent": "partial"
     },
     {
@@ -160,10 +160,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有混合精度（FP16/BF16、loss scaling）的专门讲次。；r7-zh2 讲清 FP16 为什么快（位宽与 TensorCore/Cube）、为什么会下溢、Loss Scale 如何按链式法则放大再还原、以及参数保持 FP32 的分工，并给出可运行示例；覆盖了“混合精度”这一知识点，不需要英文补。；dlsyscourse 只在训练大模型讲次顺带提内存与并行，r7-en1 用一份可运行 recipe 讲清哪些算子在 fp16/bf16、哪些必须 fp32、梯度下溢如何用 GradScaler 处理，并实测速度与显存变化，补上英文的混合精度教学。"
+   "note": "Neither side has a dedicated lecture on mixed precision (FP16/BF16, loss scaling).; r7-zh2 clearly explains why FP16 is faster (bit width and TensorCore/Cube), why underflow occurs, how Loss Scale scales gradients up and back down via the chain rule, and the role of keeping parameters in FP32, with runnable examples—covering \"mixed precision\" without needing an English supplement.; dlsyscourse only mentions memory and parallelism in passing during the large-model training lecture, whereas r7-en1 uses a runnable recipe to clarify which operators run in fp16/bf16, which must stay in fp32, and how gradient underflow is handled with GradScaler, alongside measured speed and VRAM changes—filling in English mixed-precision instruction."
   },
   {
-   "topic": "分布式训练",
+   "topic": "distributed training",
    "stage": "core",
    "zh": [
     {
@@ -182,7 +182,7 @@
    "note": ""
   },
   {
-   "topic": "压缩",
+   "topic": "compression",
    "stage": "core",
    "zh": [
     {
@@ -203,10 +203,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有剪枝/压缩章节。；r7-zh1 先给出压缩的整体框架与取舍（为什么要压、压哪一层、精度/速度/体积的权衡），再分别展开量化、剪枝、蒸馏三章，构成中文的“压缩”主线。"
+   "note": "Chinese lacked a pruning/compression chapter; r7-zh1 first lays out the overall compression framework and tradeoffs (why compress, which layers, accuracy/speed/size tradeoffs), then expands into three chapters on quantization, pruning, and distillation, forming the Chinese \"compression\" main track."
   },
   {
-   "topic": "量化",
+   "topic": "quantization",
    "stage": "core",
    "zh": [
     {
@@ -227,10 +227,10 @@
      "extent": "covered"
     }
    ],
-   "note": "三节连起来覆盖量化的原理（映射与截断误差）、训练时量化（QAT 的伪量化与梯度）和部署时量化（校准、PTQ 流程），是完整的中文量化教学。"
+   "note": "Together, the three sections cover quantization principles (mapping and truncation error), quantization-aware training (fake quantization and gradients in QAT), and post-training quantization (calibration and PTQ workflow), forming complete Chinese instruction on quantization."
   },
   {
-   "topic": "蒸馏和推理服务",
+   "topic": "distillation & inference serving",
    "stage": "core",
    "zh": [
     {
@@ -251,7 +251,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：蒸馏由 en2 覆盖，推理服务由 en1 的部署讲次覆盖；中文两边都缺。；蒸馏部分讲 Hinton 经典算法与知识类型、蒸馏方式；推理服务部分讲推理流程全景、推理系统与引擎架构、批处理与参数配置，两半合起来覆盖这个合并知识点。"
+   "note": "Combined item: distillation is covered by en2 and inference serving by en1's deployment lectures, while Chinese lacked both; the distillation part covers Hinton's classic algorithm, knowledge types, and distillation schemes, and the inference-serving part covers the end-to-end inference pipeline, serving systems and engine architecture, batching, and parameter tuning—together both halves cover this merged knowledge point."
   }
  ],
  "routes": {

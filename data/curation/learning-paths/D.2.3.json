@@ -1,7 +1,7 @@
 {
  "id": "D.2.3",
  "name": "搜索与信息检索系统",
- "description": "倒排索引、排序、向量检索、检索评估与在线服务。",
+ "description": "Inverted indexes; ranking; vector retrieval; retrieval evaluation & online serving",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "中文正文：面向文档、索引与检索、全文搜索、分析器、相关性评分、集群内原理、分布式文档存储、分片与副本、搜索执行与近实时。覆盖倒排索引的使用、排序与在线检索服务；不含检索评估指标与稠密向量检索。",
-   "access": "免费在线阅读；页面明确标注基于 Elasticsearch 2.x，部分内容已过时，需对照新版文档。",
+   "covers": "Chinese text: document orientation, indexing and retrieval, full-text search, analyzers, relevance scoring, cluster internals, distributed document storage, shards and replicas, search execution, and near real-time. Covers using inverted indexes, ranking, and online search serving; excludes retrieval evaluation metrics and dense vector search.",
+   "access": "Free online reading; page explicitly notes it is based on Elasticsearch 2.x, so some content is outdated and should be cross-checked against newer docs.",
    "publisher": "Elastic（O'Reilly 书的中文翻译）",
    "evidence": {
     "url": "https://www.elastic.co/guide/cn/elasticsearch/guide/current/index.html",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "BM25 全文搜索、分析器、稀疏向量与稠密向量的混合检索、索引与代码示例。用于补中文的向量检索实践。",
-   "access": "官方中文教程与示例免费；本次直连该 .md 地址遇到 302 重定向循环，未能打开正文，只能根据项目既有条目记录其范围，未把细节当作已核证据。",
+   "covers": "BM25 full-text search, analyzers, hybrid retrieval of sparse and dense vectors, indexing, and code examples. Used to supplement Chinese resources on practical vector retrieval.",
+   "access": "Official Chinese tutorials and examples are free; direct access to this .md URL encountered a 302 redirect loop and the main text could not be opened, so its scope is recorded only from existing project entries without treating details as verified evidence.",
    "publisher": "Zilliz / LF AI & Data（Milvus）",
    "evidence": {
     "url": "https://milvus.io/docs/zh/full-text-search.md",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "相同文档/查询集合与相关性标注的公平比较；P/R/F、Pooling、PR曲线、AP/MAP、GMAP、分级相关性DCG/NDCG、MRR；有逐例计算与练习，末段讲摘要呈现。",
-   "access": "大学原站中文讲义PDF完整公开，无需注册；文字材料，不宣称已核中文视频或字幕。",
+   "covers": "Fair comparison over identical document/query sets and relevance judgments; P/R/F, pooling, PR curves, AP/MAP, GMAP, graded relevance DCG/NDCG, and MRR; includes worked examples and exercises, with snippet presentation at the end.",
+   "access": "Chinese lecture notes PDF fully public on the university's original site, no registration required; text material, not claimed to have verified Chinese video or subtitles.",
    "publisher": "山东大学计算机科学与技术学院，信息检索课程",
    "evidence": {
     "url": "https://ir.sdu.edu.cn/~zhuminchen/ir2020/ir7.pdf",
@@ -98,8 +98,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "图层次、贪婪导航和逐层下降，M/efConstruction/ef的召回、内存与延迟权衡，建索引和搜索代码；配已打开的2.4内存索引说明对比FLAT、IVF与量化。",
-   "access": "中文讲解全文免费，代码/API名为英文；是ANN主题补充，不作为完整IR课程。2.4概念页https://milvus.io/docs/zh/v2.4.x/index.md与当前页版本不同，代码按当前文档使用。",
+   "covers": "Graph hierarchy, greedy navigation and layer-by-layer descent, recall/memory/latency tradeoffs of M/efConstruction/ef, and index construction and search code; paired with the already opened 2.4 in-memory index guide comparing FLAT, IVF, and quantization.",
+   "access": "Full Chinese explanation free, code/API names in English; ANN topic supplement, not a complete IR course. The v2.4 concept page https://milvus.io/docs/zh/v2.4.x/index.md differs in version from the current page; use code per current docs.",
    "publisher": "Milvus项目 / Zilliz",
    "evidence": {
     "url": "https://milvus.io/docs/zh/hnsw.md",
@@ -116,8 +116,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "准备语料和切块、生成稠密文本嵌入、建collection、写入嵌入和文本、以查询嵌入执行top-k语义检索；生成答案部分不属于本节点要求。",
-   "access": "中文教学正文和代码免费；示例语料/提示含英文不改变讲解语言。调用示例OpenAI嵌入API需要账户且可能收费，本轮不调用、不读取key、不购买服务。",
+   "covers": "Preparing a corpus and chunking, generating dense text embeddings, creating a collection, writing embeddings and text, and performing top-k semantic retrieval with query embeddings; answer generation is outside this node's requirements.",
+   "access": "Chinese instructional text and code free; English sample corpora/prompts do not change the language of instruction. Calling the example OpenAI embeddings API requires an account and may incur charges; this round makes no API calls, reads no keys, and purchases no services.",
    "publisher": "Milvus项目 / Zilliz",
    "evidence": {
     "url": "https://milvus.io/docs/zh/build-rag-with-milvus.md",
@@ -129,13 +129,13 @@
   {
    "key": "fix-en-faiss",
    "lang": "en",
-   "title": "James Briggs: Faiss—The Missing Manual（免费在线教学书）",
+   "title": "James Briggs: Faiss—The Missing Manual (free online instructional book)",
    "url": "https://www.pinecone.io/learn/series/faiss/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Ch1 sentence-BERT稠密嵌入、IndexFlatL2/IVF/PQ；Ch2 FLAT/LSH/HNSW/IVF与召回-速度-内存实验；Ch6 HNSW图机制和实现。",
-   "access": "英文全文和代码公开，不要求购买Pinecone；已打开Ch1、Ch2、Ch6，不把Pinecone API参考当主课。旧依赖示例按教材环境理解。",
+   "covers": "Ch1 sentence-BERT dense embeddings, IndexFlatL2/IVF/PQ; Ch2 FLAT/LSH/HNSW/IVF and recall-speed-memory experiments; Ch6 HNSW graph mechanism and implementation.",
+   "access": "English full text and code are public, purchasing Pinecone is not required; opened Ch1, Ch2, and Ch6, not treating Pinecone API reference as the main course. Legacy dependency examples should be understood in the context of the textbook environment.",
    "publisher": "Pinecone Learn，作者James Briggs",
    "evidence": {
     "url": "https://www.pinecone.io/learn/series/faiss/vector-indexes/",
@@ -147,7 +147,7 @@
  ],
  "topics": [
   {
-   "topic": "倒排索引",
+   "topic": "Inverted indexes",
    "stage": "core",
    "zh": [
     {
@@ -159,14 +159,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Efficient text indexing 讲次；IIR Ch1–2",
+     "section": "Efficient text indexing lectures; IIR Ch1–2",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "排序",
+   "topic": "ranking",
    "stage": "core",
    "zh": [
     {
@@ -185,7 +185,7 @@
    "note": ""
   },
   {
-   "topic": "向量检索",
+   "topic": "vector retrieval",
    "stage": "core",
    "zh": [
     {
@@ -202,19 +202,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "无稠密向量检索讲次（2019 版只到 vector-space 模型）",
+     "section": "No dense vector retrieval lecture (2019 edition stops at the vector-space model)",
      "extent": "partial"
     },
     {
      "source": "fix-en-faiss",
-     "section": "Ch1–2和Ch6；原CS276/IIR词项检索课程",
+     "section": "Ch1–2 and Ch6; original CS276/IIR term-based retrieval lectures",
      "extent": "covered"
     }
    ],
-   "note": "两种语言都没有可核实的系统向量检索课程：中文 Milvus 页重定向失败，英文 CS276 只讲向量空间模型而非 embedding/ANN 检索。；现有Elastic文字课程负责词项/倒排与排序；新增中文实例解释文本如何转稠密向量并检索，HNSW教学补ANN机制、参数和效率取舍，联合覆盖现代向量检索，不再依赖原先未打开的zh2页面。；CS276/IIR继续讲传统检索和评估，新增作者免费教学书补稠密语义表示、精确kNN与ANN、IVF/HNSW/量化和召回-效率实验，覆盖初筛遗漏的现代向量索引。"
+   "note": "Neither language has a verifiable systematic vector retrieval course: the Chinese Milvus page redirect fails, and English CS276 only teaches the vector space model rather than embedding/ANN retrieval.; The existing Elastic text course handles terms/inverted indexes and ranking; newly added Chinese examples explain how text is converted into dense vectors and retrieved, and HNSW instruction adds ANN mechanisms, parameters, and efficiency trade-offs—jointly covering modern vector retrieval without relying on the unopened zh2 page.; CS276/IIR continues covering traditional retrieval and evaluation, while a newly added free author textbook covers dense semantic representations, exact kNN vs. ANN, IVF/HNSW/quantization, and recall–efficiency experiments, covering modern vector indexing missed in the initial screening."
   },
   {
-   "topic": "检索评估与在线服务",
+   "topic": "retrieval evaluation & online serving",
    "stage": "core",
    "zh": [
     {
@@ -231,11 +231,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Evaluation and interface issues；web crawling/link analysis；在线检索架构",
+     "section": "Evaluation and interface issues; web crawling/link analysis; online retrieval architecture",
      "extent": "covered"
     }
    ],
-   "note": "中文缺检索评估指标（precision/recall、MAP、NDCG）与离线评测方法。；新增完整评价讲义给出评测集合、相关性标注、指标与算例，补全原Elastic缺的评价方法；原免费中文书仍负责查询服务、分片与近实时/零停机运维，组合覆盖整个知识项。旧书基于ES2.x，服务架构教学可读，实际部署按对应版本。"
+   "note": "Chinese lacked retrieval evaluation metrics (precision/recall, MAP, NDCG) and offline evaluation methods; the added complete evaluation lecture notes give evaluation collections, relevance judgments, metrics, and worked examples, filling the evaluation gap left by Elastic; the existing free Chinese book continues covering query serving, shards, and near-real-time / zero-downtime ops, jointly covering the whole item. Note the older book is based on ES 2.x—service-architecture lessons remain readable, while actual deployment should follow the corresponding version."
   }
  ],
  "routes": {

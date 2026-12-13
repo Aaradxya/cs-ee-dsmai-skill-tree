@@ -2,11 +2,11 @@
  "id": "M.6.5",
  "resource": {
   "tier": "website",
-  "title": "Information Theory, Inference, and Learning Algorithms — David J. C. MacKay（作者主页，全书免费下载 + 16 讲视频）",
+  "title": "Information Theory, Inference, and Learning Algorithms — David J. C. MacKay (author's homepage, full book free to download + 16 lecture videos)",
   "url": "https://www.inference.org.uk/itila/book.html",
   "lang": "en",
   "free": true,
-  "covers": "剑桥大学出版社 2003 年出版、作者主页提供全书（640 页）免费下载：PDF(A4)、Postscript、DJVU、EPUB，另有单独的图与逐章下载入口；本站首页还挂出 MacKay 本人 16 讲的视频。内容范围站点上由 Caltech 的 Bob McEliece 推荐语概括为 'covering everything from Shannon's fundamental theorems to the postmodern theory of LDPC codes'，即香农基本定理（熵、互信息、信源编码、信道容量）一直到 LDPC 等现代纠错码。对应节点的熵、互信息、KL 散度、信源/信道编码与容量；率失真（rate-distortion）不是该书主线，需要时另补。",
+  "covers": "Published by Cambridge University Press in 2003, with the full book (640 pages) freely downloadable from the author's homepage in PDF (A4), Postscript, DJVU, and EPUB, plus separate figure and chapter-by-chapter downloads; the site homepage also hosts 16 lecture videos by MacKay himself. Its scope is summarized on the site by Caltech's Bob McEliece as \"covering everything from Shannon's fundamental theorems to the postmodern theory of LDPC codes\"—i.e., from Shannon's fundamental theorems (entropy, mutual information, source coding, channel capacity) all the way to modern error-correcting codes like LDPC. Corresponds to the node's entropy, mutual information, KL divergence, and source/channel coding and capacity; rate-distortion is not the book's main thread and should be supplemented separately if needed.",
   "verified": true
  },
  "zh_alt": null,

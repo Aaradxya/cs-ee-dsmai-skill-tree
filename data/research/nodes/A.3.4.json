@@ -6,7 +6,7 @@
   "url": "https://cseweb.ucsd.edu/classes/fa26/cse258-001/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页免费放出 slides、notebook、数据集与 YouTube 录播（讲师页 https://cseweb.ucsd.edu/~jmcauley/ 上也挂着往季版本）。课表：监督学习（回归、分类）→ 推荐系统（协同过滤、矩阵分解，对应 PML 教材 ch.4-5）→ 时序与序列数据建模（ch.7）→ 文本挖掘（ch.8）→ 推荐系统中的内容与结构（ch.6）；作业与项目要求对模型做排序/评测。课程用书 Personalized Machine Learning 草稿 PDF 也免费开放。覆盖节点的召回/排序（评分预测与排序任务）、协同过滤、上下文（内容与结构信息）与离线评测。",
+  "covers": "Course homepage releases slides, notebooks, datasets, and YouTube recordings for free (previous terms are also posted on the instructor's page https://cseweb.ucsd.edu/~jmcauley/ ). Schedule: supervised learning (regression, classification) -> recommender systems (collaborative filtering, matrix factorization, corresponding to PML textbook ch.4-5) -> temporal and sequential data modeling (ch.7) -> text mining (ch.8) -> content and structure in recommender systems (ch.6); assignments and projects require ranking/evaluating models. A draft PDF of the course textbook Personalized Machine Learning is also freely available. Covers the node's retrieval/ranking (rating prediction and ranking tasks), collaborative filtering, context (content and structural information), and offline evaluation.",
   "verified": true
  },
  "zh_alt": null,

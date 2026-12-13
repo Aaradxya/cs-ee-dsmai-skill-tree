@@ -2,11 +2,11 @@
  "id": "C.4.2",
  "resource": {
   "tier": "website",
-  "title": "Cornell CS5412 Topics in Cloud Computing（Fall 2022，含逐讲 syllabus、阅读与课堂录像）",
+  "title": "Cornell CS5412 Topics in Cloud Computing (Fall 2022, with per-lecture syllabus, readings, and lecture recordings)",
   "url": "https://www.cs.cornell.edu/courses/cs5412/2022fa/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页公开逐讲 syllabus（每讲有要点说明、必读论文与录像链接）。内容沿云平台展开：云的经济性与规模成本、数据中心硬件与容错、分片与数据放置、hypervisor 虚拟化（Xen）与容器、托管微服务与“弹性池”、函数服务器（serverless/function-as-a-service）、云上的复制与一致性问题、IoT/边缘接入，覆盖 IaaS/PaaS、弹性、编排/托管服务与成本模型；多租户只在按租户隔离与计价处提及。",
+  "covers": "Course homepage publicly provides a lecture-by-lecture syllabus (each lecture with summary notes, required papers, and video links). Contents follow cloud platforms: cloud economics and economies of scale, data center hardware and fault tolerance, sharding and data placement, hypervisor virtualization (Xen) and containers, hosted microservices and \"elastic pools\", serverless / function-as-a-service, replication and consistency in the cloud, IoT/edge access, covering IaaS/PaaS, elasticity, orchestration/managed services, and cost models; multi-tenancy is only mentioned in the context of per-tenant isolation and billing.",
   "verified": true
  },
  "zh_alt": null,
@@ -70,8 +70,8 @@
      "quote": "What background is required? CS5412 assumes that you have a solid background doing systems programming and are comfortable writing small amounts of code in C# or Python or a similar language … ／ Who should take this class? … We welcome undergraduates who are far enough into their studies to have a solid “systems” background, but require that all students will be strong programmers with plenty of experience writing systems software. CS4414 is an ideal background, but some people would have taken operating systems, distributed systems, networking, database systems. So background can come from many kinds of courses — but every student must have a strong background."
     }
    ],
-   "reason": "Cornell CS5412 的 FAQ 在「What background is required?」里写课程「assumes that you have a solid background doing systems programming」；同一页「Who should take this class?」又说背景可以来自 OS、分布式、网络、数据库等多种课程（CS4414 最理想，但不是唯一）。属 expected background，没有把任何一门系统编程/并发课列为必修先修。节点收录的 Tufts CS 118 原文虽把 CS 40 列为必修，但 OS/网络/分布式只写「Though not required, having taken … will help significantly」。",
-   "limits": "课程代码可替代，但 FAQ 明确 every student must have a strong background、require ... experience writing systems software。必须的是系统编程能力，不能因没有唯一课程代码而降级。"
+   "reason": "Under \"What background is required?\", the Cornell CS5412 FAQ states the course \"assumes that you have a solid background doing systems programming\"; under \"Who should take this class?\" on the same page, it notes that background can come from OS, distributed systems, networking, databases, or other courses (CS4414 is ideal, though not the only path). This is expected background, without listing any specific systems programming/concurrency course as a required prerequisite. While the original text of Tufts CS 118 included in the node requires CS 40, for OS/networking/distributed systems it states \"Though not required, having taken ... will help significantly.\"",
+   "limits": "Course codes are substitutable, but the FAQ explicitly states every student must have a strong background and require ... experience writing systems software. What is required is systems programming capability, which cannot be downgraded simply because there is no single fixed course code."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

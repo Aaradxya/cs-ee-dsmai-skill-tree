@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "实数的建构与完备性、不可数性、集合论公理化；ε–δ 极限、Heine–Borel、均匀连续；Riemann 积分与 Darboux 积分、Fubini、Jacobian 与换元；函数列、均匀收敛及相关定理、Weierstrass 逼近、Arzelà–Ascoli；反函数与隐函数定理。",
-   "access": "免费观看与下载 64 讲 MP4；繁体中文授课。影片字幕未核对（课程站无字幕清单）。",
+   "covers": "Construction and completeness of real numbers, uncountability, axiomatic set theory; ε–δ limits, Heine–Borel, uniform continuity; Riemann and Darboux integration, Fubini's theorem, Jacobians and change of variables; sequences of functions, uniform convergence and related theorems, Weierstrass approximation, Arzelà–Ascoli; inverse and implicit function theorems.",
+   "access": "Free to watch and download 64 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked (no subtitle list on course site).",
    "publisher": "国立台湾大学开放式课程（授课教师：陈金次）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/101S130",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§1 实数的公理化描述；§2 区间套公理与确界原理；§3 实数的构造（Dedekind 分割）；§4–§5 极限与收敛判别；§8–§12 连续性、紧性、一致连续、函数列与级数构造连续函数；§18–§23 Riemann 积分、Newton–Leibniz、反常积分。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§1 Axiomatic description of the real numbers; §2 Nested interval axiom and supremum principle; §3 Construction of the real numbers (Dedekind cuts); §4–§5 Limits and convergence tests; §8–§12 Continuity, compactness, uniform continuity, constructing continuous functions from sequences and series of functions; §18–§23 Riemann integration, Newton–Leibniz, improper integrals.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "实数的公理化刻画、最小上界性质、完备性、Bolzano–Weierstrass；数列与级数收敛；连续性、均匀连续、Riemann 积分；函数列与函数级数、均匀收敛、极限交换。附讲义、录影、习题与考试。",
-   "access": "OCW 免费，无需注册；讲义 PDF/TEX、Lecture Videos、Problem Sets、Exams。影片字幕未逐一核对。",
+   "covers": "Axiomatic characterization of real numbers, least upper bound property, completeness, Bolzano–Weierstrass; convergence of sequences and series; continuity, uniform continuity, Riemann integration; sequences and series of functions, uniform convergence, interchange of limits. Includes lecture notes, videos, problem sets, and exams.",
+   "access": "Free on OCW, no registration required; lecture note PDF/TEX, Lecture Videos, Problem Sets, Exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Dr. Casey Rodriguez）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/calendar/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "实数完备性",
+   "topic": "Completeness of real numbers",
    "stage": "core",
    "zh": [
     {
@@ -77,10 +77,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文高微从建构与公理两路讲完备性，于品 §1–§3 给文字版；英文 18.100A 的 L3–L4、L10 明确讲 least upper bound 与完备性。"
+   "note": "Chinese advanced calculus teaches completeness from both constructive and axiomatic approaches, with Yu Pin §1–§3 providing text; English 18.100A L3–L4 and L10 explicitly cover least upper bound and completeness."
   },
   {
-   "topic": "函数序列",
+   "topic": "function sequences",
    "stage": "core",
    "zh": [
     {
@@ -97,14 +97,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "sequences and series of functions; uniformity（课程描述与後段讲次）",
+     "section": "sequences and series of functions; uniformity (course description and later lectures)",
      "extent": "covered"
     }
    ],
-   "note": "函数序列的重点是逐点收敛与均匀收敛的区别、极限函数的连续性与逐项运算；中文高微与于品 §11–§12、英文 18.100A 都独立处理。"
+   "note": "The focus for sequences of functions is the distinction between pointwise and uniform convergence, continuity of the limit function, and term-by-term operations; Chinese advanced calculus, Yu Pin §11–§12, and English 18.100A all treat this independently."
   },
   {
-   "topic": "收敛交换与积分理论",
+   "topic": "interchange of limits & Riemann integration theory",
    "stage": "core",
    "zh": [
     {
@@ -121,11 +121,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Calendar L20–L22（Riemann sums, Riemann integral, FTC）；interchange of limit operations（课程描述）",
+     "section": "Calendar L20–L22 (Riemann sums, Riemann integral, FTC); interchange of limit operations (course description)",
      "extent": "covered"
     }
    ],
-   "note": "「收敛交换」按均匀收敛下极限与积分／微分可交换理解；中文高微有「均匀收敛及相关定理」与「微分与积分的变换」，英文 18.100A 明列 interchange of limit operations，并用 L20–L22 讲 Riemann 积分。"
+   "note": "\"Interchange of convergence\" is understood as interchanging limits with integrals/derivatives under uniform convergence; Chinese Advanced Calculus has \"Uniform Convergence and Related Theorems\" and \"Transformation of Differentiation and Integration,\" and English 18.100A explicitly lists interchange of limit operations and uses L20–L22 for Riemann integration."
   }
  ],
  "routes": {
@@ -199,6 +199,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "实分析",
- "description": "实数完备性、函数序列、收敛交换与积分理论；为现代分析提供严谨基础。",
+ "description": "Completeness of real numbers; function sequences; interchange of limits & Riemann integration theory; provides rigorous foundations for modern analysis",
  "applied_additions": []
 }

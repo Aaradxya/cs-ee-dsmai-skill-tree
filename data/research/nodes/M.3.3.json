@@ -6,7 +6,7 @@
   "url": "https://amuthan.github.io/tensors-intro/tensor_algebra/",
   "lang": "en",
   "free": true,
-  "covers": "多重线性函数与张量的定义、张量积、基表示与换基（坐标变换）、缩并、张量广义点积、体积形式；前接内积空间与线性映射章节",
+  "covers": "Definitions of multilinear functions and tensors, tensor products, basis representation and change of basis (coordinate transformation), contraction, generalized tensor dot products, and volume forms; preceded by chapters on inner product spaces and linear maps.",
   "verified": true
  },
  "zh_alt": null,

@@ -6,8 +6,8 @@
   "url": "https://www.ecb.torontomu.ca/~courses/coe838/",
   "lang": "en",
   "free": true,
-  "access": "多伦多都会大学课程站公开访问（Winter 2026 版），Lecture Notes / Labs-Projects / Problem Sets / 样卷均可下载，无需登录",
-  "covers": "课程目标原文：“This course will cover the basics of system-on-chip (SoC) design, hardware-software co-specification, co-synthesis, network-on-chip (NoC) systems and system-on-programmable-chip technologies……multi-core architectures and embedded systems on a chip……Various SoC soft processor cores such as Nios-II, ARM Cortex A9, and other CPU IPs will be explored……Interconnection structures suitable for SoC design will be studied. On-chip busses (e.g. AMBA, Avalon, IBM Core-connect, etc.) and network-on-chip techniques will be covered in detail.” 对应简介的 SoC 架构与 IP 复用、处理器集成、片上总线（AMBA/Avalon）、片上网络 NoC、软硬件协同设计、SoC 验证（站点另有 lecture 'SoC Verification'）。不覆盖：存储子系统与 DMA、时钟与电源域的专门章节、安全联锁之类不在其中（页面未列）。",
+  "access": "Publicly accessible on the Toronto Metropolitan University course site (Winter 2026 edition); Lecture Notes, Labs-Projects, Problem Sets, and sample exams are all downloadable without login.",
+  "covers": "Course objectives verbatim: \"This course will cover the basics of system-on-chip (SoC) design, hardware-software co-specification, co-synthesis, network-on-chip (NoC) systems and system-on-programmable-chip technologies... multi-core architectures and embedded systems on a chip... Various SoC soft processor cores such as Nios-II, ARM Cortex A9, and other CPU IPs will be explored... Interconnection structures suitable for SoC design will be studied. On-chip busses (e.g. AMBA, Avalon, IBM Core-connect, etc.) and network-on-chip techniques will be covered in detail.\" Matches the overview's SoC architecture and IP reuse, processor integration, on-chip buses (AMBA/Avalon), networks-on-chip (NoC), hardware-software co-design, and SoC verification (the site also has a lecture 'SoC Verification'). Not covered: memory subsystems and DMA, dedicated chapters on clock and power domains, and items like safety interlocks are absent (not listed on the page).",
   "publisher": "",
   "subtitles": "",
   "verified": true

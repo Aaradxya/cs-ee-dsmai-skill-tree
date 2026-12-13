@@ -6,7 +6,7 @@
   "url": "https://appliedcombinatorics.org/appcomb/",
   "lang": "en",
   "free": true,
-  "covers": "基础计数（排列、组合、子集、鸽巢原理）、递归与数学归纳、进阶计数（容斥、普通与指数生成函数、递推关系、Pólya 计数理论）、离散结构（图、有向图、偏序集、区间序）、离散优化（最小生成树、最短路、网络流），另有离散概率、Ramsey 理论（极值/存在性结果）与网络流的组合应用。对应节点的计数、容斥、生成函数、组合设计雏形（Pólya）、极值与概率方法（Ramsey + 概率章）。Georgia Tech MATH 3012 的正式教材，HTML 免费在线阅读。",
+  "covers": "Basic counting (permutations, combinations, subsets, pigeonhole principle), recursion and mathematical induction, advanced counting (inclusion-exclusion, ordinary and exponential generating functions, recurrence relations, Pólya enumeration theory), discrete structures (graphs, directed graphs, posets, interval orders), discrete optimization (minimum spanning trees, shortest paths, network flows), plus discrete probability, Ramsey theory (extremal/existence results), and combinatorial applications of network flows. Corresponds to the node's counting, inclusion-exclusion, generating functions, rudimentary combinatorial design (Pólya), and extremal & probabilistic methods (Ramsey + probability chapter). Official textbook for Georgia Tech MATH 3012, free to read online in HTML.",
   "verified": true
  },
  "zh_alt": null,

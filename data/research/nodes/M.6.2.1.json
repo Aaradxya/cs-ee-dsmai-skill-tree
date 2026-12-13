@@ -6,7 +6,7 @@
   "url": "https://statswithr.github.io/book/",
   "lang": "en",
   "free": true,
-  "covers": "「Statistics with R」课程的配套免费在线教材（bookdown 出版，作者为 Duke 统计系 Merlise Clyde 等）。目录：1 贝叶斯基础（Bayes 法则、贝叶斯更新、频率派与贝叶斯派对比）；2 共轭先验（二项-贝塔、伽马-泊松、正态-正态）、可信区间与预测推断；3 损失函数与贝叶斯决策、Bayes 因子；4 多参数模型（正态-伽马共轭、蒙特卡洛推断、参考先验、共轭混合、MCMC）；5 用 Bayes 因子做假设检验；6 贝叶斯回归；7 模型选择（BIC、模型不确定性、BMA）；8 用 MCMC 做随机搜索。对应节点的先验/似然/后验、后验计算（解析共轭 + MCMC）与模型比较（Bayes 因子/BIC/BMA）；层级模型只到多参数共轭与 BMA 的程度，没有单独讲多层/层级模型章节。",
+  "covers": "Companion free online textbook for the 'Statistics with R' course (published via bookdown, authored by Merlise Clyde et al. at Duke Statistics). Contents: 1 Basics of Bayesian Statistics (Bayes' rule, Bayesian updating, frequentist vs. Bayesian comparison); 2 Conjugate Priors (binomial-beta, gamma-poisson, normal-normal), credible intervals, and predictive inference; 3 Loss Functions and Bayesian Decision Theory, Bayes factors; 4 Multi-Parameter Models (normal-gamma conjugate, Monte Carlo inference, reference priors, mixtures of conjugates, MCMC); 5 Hypothesis Testing with Bayes Factors; 6 Bayesian Regression; 7 Model Selection (BIC, model uncertainty, BMA); 8 Stochastic Search via MCMC. Maps to priors/likelihood/posteriors, posterior computation (analytical conjugacy + MCMC), and model comparison (Bayes factors/BIC/BMA); hierarchical models only go as far as multi-parameter conjugacy and BMA without a dedicated chapter on multilevel/hierarchical modeling.",
   "verified": true
  },
  "zh_alt": null,

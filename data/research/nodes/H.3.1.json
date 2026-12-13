@@ -2,11 +2,11 @@
  "id": "H.3.1",
  "resource": {
   "tier": "website",
-  "title": "Embedded Systems - Shape The World（Valvano & Yerraballi，UT Austin，免费在线教材 + 视频）",
+  "title": "Embedded Systems - Shape The World (Valvano & Yerraballi, UT Austin, free online textbook + videos)",
   "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/",
   "lang": "en",
   "free": true,
-  "covers": "以 ARM Cortex-M 裸机 C 为主线，章节依次是：基本概念、电子学、数字逻辑、C 语言、微控制器端口（GPIO）、设计与调试流程、开关与 LED、数组与功能调试、有限状态机、UART 串口、中断（含定时器/SysTick）、DAC 与声音、ADC 与数据采集、LCD 输出、IoT；每章配套 EE319K 的 lab 与视频，正是 D2 层「写裸机程序、驱动外设、会调试」的内容。",
+  "covers": "Built around bare-metal C on ARM Cortex-M, with chapters covering: fundamental concepts, electronics, digital logic, C language, microcontroller ports (GPIO), design and debugging flow, switches and LEDs, arrays and functional debugging, finite state machines, UART serial, interrupts (including timers/SysTick), DAC and sound, ADC and data acquisition, LCD output, and IoT; each chapter pairs with EE319K labs and videos, directly matching the D2-tier skills of writing bare-metal firmware, driving peripherals, and debugging.",
   "verified": true
  },
  "zh_alt": null,

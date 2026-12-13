@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
   "lang": "en",
   "free": true,
-  "covers": "直接证明、反证与逆否证明、良序原理、归纳法与强归纳法（含递归定义）、状态机与不变式、等价关系与偏序、求和与递推式求解、数论与同余、图论基础、计数与离散概率；配套教材 Mathematics for Computer Science 免费 PDF、完整视频讲座、习题与解答。覆盖节点的‘归纳/反证/不变式/等价关系/偏序/递推/结构化证明’。",
+  "covers": "Direct proof, proof by contradiction and contrapositive, Well-Ordering Principle, induction and strong induction (including recursive definitions), state machines and invariants, equivalence relations and partial orders, summations and solving recurrences, number theory and congruences, graph theory fundamentals, counting and discrete probability; companion textbook Mathematics for Computer Science free PDF, complete video lectures, problem sets and solutions. Covers the node's 'induction/contradiction/invariants/equivalence relations/partial orders/recurrences/structured proofs'.",
   "verified": true
  },
  "zh_alt": null,

@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "MDN Web Docs — Learn web development（Mozilla 官方结构化学习路径）",
+   "title": "MDN Web Docs — Learn web development (Mozilla official structured learning path)",
    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "学习区：入门模块、核心模块（HTML、CSS、JavaScript）、扩展模块（含 Server-side website programming 服务端编程），以及站内 HTTP、Web API（Fetch/Service Worker 等）、可访问性、性能与安全专题。覆盖前后端、浏览器 API、HTTP 应用与服务端开发；认证集成只在安全/服务端章节中零散涉及。",
-   "access": "免费阅读，无需注册；含可运行的 Playground 示例与技能测试。",
+   "covers": "Learn web development area: Getting Started module, Core modules (HTML, CSS, JavaScript), Extension modules (including Server-side website programming), plus dedicated sections on HTTP, Web APIs (Fetch/Service Worker, etc.), accessibility, performance, and security. Covers frontend and backend, browser APIs, HTTP applications, and server-side development; authentication integration is only touched upon sporadically across security/server-side chapters.",
+   "access": "Free to read, no registration required; includes runnable Playground examples and skill checks.",
    "publisher": "Mozilla（MDN Web Docs 社区）",
    "evidence": {
     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文学习区：核心模块（HTML、CSS、JavaScript）与扩展模块；扩展模块下“服务器端网站编程”有独立中文页（服务器端网站编程），另有 Web API、可访问性等中文页面。覆盖前后端、浏览器 API 与服务端开发；认证集成（OAuth/会话）没有专门模块。",
-   "access": "免费阅读，无需注册；页面注明由社区从英文翻译，个别条目可能仍为英文。",
+   "covers": "Chinese learning area: core modules (HTML, CSS, JavaScript) and extension modules; under extension modules, 'Server-side website programming' has its own Chinese page, alongside Chinese pages for Web APIs, accessibility, etc. Covers front-end, back-end, browser APIs, and server-side development; authentication integration (OAuth/sessions) lacks a dedicated module.",
+   "access": "Free to read, no registration required; page notes it is community-translated from English, so isolated entries may remain in English.",
    "publisher": "Mozilla（MDN 中文社区翻译）",
    "evidence": {
     "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Extensions/Server-side",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "模块由六篇带代码的指南组成：Web API 简介（API 是什么、在代码里怎么用、主要类别与用途）、操作文档（用 DOM API 控制 HTML 与样式）、从服务器获取数据（不刷新页面与服务器交互，讲 XMLHttpRequest 与 Fetch API）、第三方 API（浏览器内置 API 与第三方 API 的区别，接入地图/登录类服务）、绘制图形（SVG 与 Canvas API/WebGL）、视频和音频 API（播放控制）。",
-   "access": "免费阅读，无需注册；简体中文（MDN 官方中文，社区翻译）。含可运行示例。",
+   "covers": "The module consists of six code-backed guides: Introduction to web APIs (what APIs are, how to use them in code, main categories and purposes), Manipulating documents (controlling HTML and styles with the DOM API), Fetching data from the server (communicating with servers without page reloads, covering XMLHttpRequest and the Fetch API), Third-party APIs (difference between built-in browser APIs and third-party APIs, integrating map/login services), Drawing graphics (SVG and Canvas API/WebGL), and Video and audio APIs (playback control).",
+   "access": "Free to read, no registration required; Simplified Chinese (official MDN Chinese edition, community-translated). Includes runnable examples.",
    "publisher": "MDN Web Docs（Mozilla）中文站",
    "reupload": false,
    "evidence": {
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "整个无障碍模块：什么是无障碍（要考虑哪些人群、用什么工具上网、如何把无障碍纳入开发流程）、HTML：无障碍的良好基础（用对元素）、CSS 和 JavaScript 无障碍最佳实践（动画/焦点/复杂组件）、WAI-ARIA 基础、无障碍多媒体、移动端无障碍、无障碍排查与工具（含火狐无障碍检查器）。",
-   "access": "免费阅读，无需注册；简体中文（MDN 官方中文，社区翻译）。",
+   "covers": "The entire accessibility module: what accessibility is (which user groups to consider, what tools people use online, how to integrate accessibility into the development workflow), HTML: a good basis for accessibility (using the right elements), CSS and JavaScript accessibility best practices (animations/focus/complex components), WAI-ARIA basics, accessible multimedia, mobile accessibility, and accessibility troubleshooting and tooling (including the Firefox Accessibility Inspector).",
+   "access": "Free to read, no registration required; Simplified Chinese (official MDN Chinese edition, community-translated).",
    "publisher": "MDN Web Docs（Mozilla）中文站",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "用“快递员进小区”的类比把 OAuth 2.0 的授权流程讲清：资源所有者、第三方应用、授权服务器与访问令牌各自的角色，为什么发令牌而不是给密码、令牌的有效期与复用、以及从类比回到互联网场景（微信数据 → 第三方应用 → 门禁系统 → 令牌）的完整四步。",
-   "access": "免费阅读，无需注册；简体中文。作者技术博客（文章发布于 2019-04-04）。",
+   "covers": "Explains the OAuth 2.0 authorization flow using the 'courier entering a gated residential complex' analogy: respective roles of the resource owner, third-party app, authorization server, and access token; why tokens are issued instead of passwords; token expiration and reuse; and the complete four-step mapping back to the internet scenario (WeChat data → third-party app → access-control system → token).",
+   "access": "Free to read, no registration required; Simplified Chinese. Author's tech blog (article published 2019-04-04).",
    "publisher": "阮一峰（个人技术博客 ruanyifeng.com）",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "同一模块的英文版：Introduction to web APIs、Video and audio APIs、Drawing graphics、Client-side storage（localStorage/IndexedDB 等本地存储与离线）、Third-party APIs、Fetching data from the server，每篇带可运行示例与练习。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "English version of the same module: Introduction to web APIs, Video and audio APIs, Drawing graphics, Client-side storage (localStorage/IndexedDB, etc. for local storage and offline use), Third-party APIs, Fetching data from the server, each with runnable examples and exercises.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "MDN Web Docs（Mozilla）",
    "reupload": false,
    "evidence": {
@@ -120,8 +120,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "无障碍模块英文版：What is accessibility?、Accessibility tooling and assistive technology、HTML: A good basis for accessibility、CSS and JavaScript accessibility best practices、WAI-ARIA basics、Accessible multimedia、Mobile accessibility、以及 accessibility troubleshooting/assessment 练习。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "English edition of the accessibility module: What is accessibility?, Accessibility tooling and assistive technology, HTML: A good basis for accessibility, CSS and JavaScript accessibility best practices, WAI-ARIA basics, Accessible multimedia, Mobile accessibility, and accessibility troubleshooting/assessment exercises.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "MDN Web Docs（Mozilla）",
    "reupload": false,
    "evidence": {
@@ -139,8 +139,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把“认证集成”拆成可执行的工程要求：Authentication General Guidelines（User IDs、Usernames、Authentication Solution and Sensitive Accounts）、口令策略与存储、多因素认证、会话管理与令牌、登录失败处理与审计等，并给出反例与推荐做法。",
-   "access": "免费阅读，无需注册；英文（OWASP 官方开源文档）。",
+   "covers": "Breaks \"authentication integration\" down into actionable engineering requirements: Authentication General Guidelines (User IDs, Usernames, Authentication Solution and Sensitive Accounts), password policies and storage, multi-factor authentication, session management and tokens, failed login handling and auditing, etc., with anti-patterns and recommended practices.",
+   "access": "Free to read, no registration required; in English (official OWASP open-source documentation).",
    "publisher": "OWASP（Open Worldwide Application Security Project）Cheat Sheet Series",
    "reupload": false,
    "evidence": {
@@ -153,7 +153,7 @@
  ],
  "topics": [
   {
-   "topic": "HTTP应用",
+   "topic": "HTTP applications",
    "stage": "core",
    "zh": [
     {
@@ -165,14 +165,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Core modules 与 Extensions/Server-side（请求/响应、表单、HTTP 基础）",
+     "section": "Core modules and Extensions/Server-side (requests/responses, forms, HTTP basics)",
      "extent": "covered"
     }
    ],
-   "note": "HTTP 协议细节 MDN 有专题页（HTTP 文档），两语言都有。"
+   "note": "MDN has dedicated topic pages for HTTP protocol details (HTTP documentation), available in both languages."
   },
   {
-   "topic": "前后端",
+   "topic": "frontend/backend",
    "stage": "core",
    "zh": [
     {
@@ -184,14 +184,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Core modules（前端）＋Extensions/Server-side（后端）",
+     "section": "Core modules (frontend) + Extensions/Server-side (backend)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "API",
+   "topic": "APIs",
    "stage": "core",
    "zh": [
     {
@@ -208,7 +208,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Web APIs（Fetch、Service Worker 等）与服务端扩展中的接口章节",
+     "section": "Web APIs (Fetch, Service Worker, etc.) and interface chapters in server-side extensions",
      "extent": "partial"
     },
     {
@@ -217,10 +217,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言都以浏览器 API 为主，API 设计（版本化/错误约定/分页）没有专门模块。；旧记录中文侧对“API”只写“Web API 与 Fetch 等中文条目”，没有具体讲次。这个中文模块把它拆成四篇带示例的指南：API 是什么与怎么用、用 DOM 操作页面、用 Fetch/XHR 与服务端交换数据、以及调用第三方 API（含“接入 Facebook 登录”这类认证式接入），覆盖了该必学点。；英文侧同样由 MDN 的 Client-side web APIs 模块覆盖：API 概念与调用方式、从服务端取数据（Fetch）、调用第三方 API、以及客户端存储/离线能力，均有可运行示例。"
+   "note": "Both languages focus primarily on browser APIs, with no dedicated module on API design (versioning/error conventions/pagination).; Previously the Chinese record for \"API\" only cited \"Chinese entries on Web APIs and Fetch\" without specific lessons. This Chinese module breaks it into four guides with examples: what APIs are and how to use them, manipulating pages with the DOM, exchanging data with servers via Fetch/XHR, and calling third-party APIs (including authenticated integrations like \"integrating Facebook login\"), covering this required point.; On the English side, MDN's Client-side web APIs module likewise covers API concepts and usage, fetching data from servers (Fetch), calling third-party APIs, and client-side storage/offline capabilities, all with runnable examples."
   },
   {
-   "topic": "浏览器",
+   "topic": "browsers",
    "stage": "core",
    "zh": [
     {
@@ -232,14 +232,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Core modules（DOM/事件）与 Web API",
+     "section": "Core modules (DOM/events) and Web APIs",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "服务端",
+   "topic": "servers",
    "stage": "core",
    "zh": [
     {
@@ -258,7 +258,7 @@
    "note": ""
   },
   {
-   "topic": "认证集成与可访问性",
+   "topic": "authentication integration & accessibility",
    "stage": "core",
    "zh": [
     {
@@ -275,16 +275,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Accessibility 模块；认证（Authentication/会话/OAuth）无专门模块",
+     "section": "Accessibility module; no dedicated module for authentication (Authentication/sessions/OAuth)",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Accessibility 模块（What is accessibility? / HTML 基础 / CSS 与 JS 最佳实践 / WAI-ARIA basics / 多媒体 / 移动端）",
+     "section": "Accessibility module (What is accessibility? / HTML basics / CSS and JS best practices / WAI-ARIA basics / multimedia / mobile)",
      "extent": "covered"
     }
    ],
-   "note": "两语言的可访问性都覆盖；认证集成（OAuth/SSO/会话管理）都只有零散内容，没有系统教学。；这一条要两半。可访问性这一半由 MDN 中文无障碍模块整模块覆盖（从“为什么要无障碍”到 WAI-ARIA 与排查工具）；认证集成这一半由 r7-zh3（OAuth 2.0 中文讲解，讲清第三方登录与令牌的完整流程）补上。两者合起来覆盖该点。；可访问性由 MDN 英文无障碍模块覆盖；认证集成由 r7-en3（OWASP 认证备忘单，讲口令存储、多因素、会话与令牌、敏感账户等实现要求）覆盖。旧记录英文侧只有“Accessibility 模块 + 安全章节零散涉及认证”，现在两半都有专门材料。"
+   "note": "Accessibility is covered in both languages; authentication integration (OAuth/SSO/session management) only has scattered coverage with no systematic instruction.; This item requires two halves. The accessibility half is covered in full by MDN's Chinese Accessibility module (from \"why accessibility matters\" to WAI-ARIA and troubleshooting tools); the authentication integration half is filled in by r7-zh3 (Chinese OAuth 2.0 explanation clearly walking through the full third-party login and token flow). Together they cover this point.; Accessibility is covered by MDN's English Accessibility module; authentication integration is covered by r7-en3 (OWASP Authentication Cheat Sheet, covering password storage, MFA, sessions and tokens, and sensitive accounts). Previously the English record only had \"Accessibility module + scattered mentions of authentication in the security chapter\"; now both halves have dedicated materials."
   }
  ],
  "routes": {
@@ -315,19 +315,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Core modules（HTML/CSS/JS）→Extensions/Server-side→Accessibility 与 Web API 专题"
+     "read": "Core modules (HTML/CSS/JS) → Extensions/Server-side → Accessibility and Web API topics"
     },
     {
      "source": "r7-en1",
-     "read": "走完 client-side APIs 模块的 Introduction/Fetching data/Client-side storage/Third-party APIs 四篇，做一个离线可用的页面（storage + fetch）"
+     "read": "Complete the four articles in the client-side APIs module—Introduction/Fetching data/Client-side storage/Third-party APIs—and build an offline-capable page (storage + fetch)."
     },
     {
      "source": "r7-en2",
-     "read": "按 Accessibility 模块逐篇做，重点做 WAI-ARIA basics 与 troubleshooting 的评估练习"
+     "read": "Work through the Accessibility module article by article, focusing on the assessment exercises in WAI-ARIA basics and troubleshooting."
     },
     {
      "source": "r7-en3",
-     "read": "读 Authentication Cheat Sheet 的口令、MFA、会话与敏感账户各节，对着自己的登录接口逐条打勾，写出未达标项"
+     "read": "Read the Authentication Cheat Sheet sections on passwords, MFA, sessions, and sensitive accounts, check your own login endpoint item by item, and list non-compliant items."
     }
    ],
    "gaps": []
@@ -394,7 +394,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "互联网与Web开发",
- "description": "HTTP应用、前后端、API、浏览器、服务端、认证集成与可访问性。",
+ "description": "HTTP applications; frontend/backend; APIs; browsers; servers; authentication integration & accessibility",
  "applied_additions": [
   "review/pi-additions/P.5.1.json"
  ]

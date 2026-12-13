@@ -1,7 +1,7 @@
 {
  "id": "A.4.3",
  "name": "AI安全与模型系统安全",
- "description": "攻击面、对抗样本、数据/模型投毒、滥用评估与模型应用防护；与网络空间安全交叉。",
+ "description": "Attack surfaces; adversarial examples; data/model poisoning; misuse evaluation & application safeguards; intersects with cybersecurity",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "MindSpore Armour 官方中文文档：对抗样本（FGSM/PGD 等攻击与对抗训练防御）、模型安全测试与模糊测试、差分隐私训练、模型水印等工具与示例；作为攻防知识的工程落地参考。",
-   "access": "免费阅读；运行示例需安装 MindSpore。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）（角色复核：按实际内容，本条为API/标准参考，原记 primary。）",
+   "covers": "Official Chinese documentation for MindSpore Armour: adversarial examples (attacks such as FGSM/PGD and adversarial training defenses), model security testing and fuzzing, differential privacy training, model watermarking, and related tools and examples; serves as an engineering implementation reference for attack/defense concepts.",
+   "access": "Free to read; running examples requires installing MindSpore. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.) (Role review: based on actual content, this entry is an API/standard reference, originally marked primary.)",
    "publisher": "昇思 MindSpore 社区",
    "evidence": {
     "url": "https://www.mindspore.cn/mindarmour/docs/zh-CN/master/index.html",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文成课内容（课程大纲）：第一章 AI 安全与伦理概述（概念、重要性、基本范式）、第二章 对抗攻击方法（数字攻击、物理攻击）、第三章 对抗防御方法（预处理/处理中/后处理防御）、第四章 后门攻击与防御（后门攻防概述、数据投毒、训练过程的后门、后门防御）、第五章 AI 伦理技术（算法偏见与歧视、隐私和数据安全、透明和可解释性）、第六章 攻击在 AI 伦理中的良性应用。",
-   "access": "学堂在线开课、国家高等教育智慧教育平台收录；免费注册学习，认证证书另计；页面未标注讲授语言，按开课高校与教师判断为中文，未登录核对视频。",
+   "covers": "Complete Chinese course syllabus: Ch. 1 Overview of AI Security and Ethics (concepts, importance, basic paradigms), Ch. 2 Adversarial Attack Methods (digital attacks, physical attacks), Ch. 3 Adversarial Defense Methods (pre-processing / in-processing / post-processing defenses), Ch. 4 Backdoor Attacks and Defenses (overview, data poisoning, training-time backdoors, backdoor defenses), Ch. 5 AI Ethics Techniques (algorithmic bias and discrimination, privacy and data security, transparency and explainability), Ch. 6 Benign Applications of Attacks in AI Ethics.",
+   "access": "Hosted on XuetangX and indexed on the National Smart Education Platform for Higher Education; free registration and study, verified certificates priced separately; page does not specify instruction language, inferred as Chinese from host university and instructor, videos not verified via login.",
    "publisher": "北京航空航天大学 / 学堂在线（韦星星、黄龙涛）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "在 LLM 产品生命周期内规划负责任 AI 风险的红队测试：确定要测的危害、组织红队成员、设计测试轮次、记录与报告结果。",
-   "access": "微软官方中文文档，免费阅读。",
+   "covers": "Planning red-teaming for responsible AI risks across the LLM product lifecycle: identifying harms to test, assembling the red team, designing testing rounds, and documenting and reporting results.",
+   "access": "Microsoft official Chinese documentation, free to read.",
    "publisher": "Microsoft",
    "reupload": false,
    "evidence": {
@@ -87,8 +87,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "自动化对抗探测扫描、按风险类别与攻击策略评分、攻击成功率（ASR）指标、分数卡与上线前评估。",
-   "access": "微软官方中文文档，免费阅读；实际运行扫描需要 Azure 账号，学习概念不需要。",
+   "covers": "Automated adversarial probing scans, scoring by risk category and attack strategy, Attack Success Rate (ASR) metrics, scorecards, and pre-deployment evaluation.",
+   "access": "Microsoft official Chinese documentation, free to read; actually running scans requires an Azure account, learning concepts does not.",
    "publisher": "Microsoft",
    "reupload": false,
    "evidence": {
@@ -101,7 +101,7 @@
  ],
  "topics": [
   {
-   "topic": "攻击面",
+   "topic": "Attack surfaces",
    "stage": "core",
    "zh": [
     {
@@ -118,14 +118,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Introduction to Adversarial ML（威胁模型与攻击分类）",
+     "section": "Introduction to Adversarial ML (threat models and attack taxonomy)",
      "extent": "covered"
     }
    ],
-   "note": "课程用“基本范式”一节把训练期/推断期、数字/物理、数据/模型等威胁面先框起来，再进入具体攻击，这正是“攻击面”的课程层教学；此前中文只有 MindSpore 文档的工具条目。"
+   "note": "The course uses a \"Basic Paradigms\" section to frame threat surfaces—training vs. inference, digital vs. physical, data vs. model—before diving into specific attacks, providing course-level instruction on \"attack surfaces\" where Chinese previously only had tool entries in MindSpore docs."
   },
   {
-   "topic": "对抗样本",
+   "topic": "adversarial examples",
    "stage": "core",
    "zh": [
     {
@@ -146,10 +146,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有攻击/防御示例，但没有白盒/黑盒的理论与评测方法。；两章连起来覆盖对抗样本的生成（数字与物理场景）与三类防御，形成中文的攻防闭环；MindSpore Armour 文档可作动手工具。"
+   "note": "Chinese had attack/defense examples without white-box/black-box theory or evaluation methods; the two chapters together cover adversarial example generation (digital and physical settings) and three defense classes, forming a Chinese attack-defense closed loop; MindSpore Armour docs serve as a hands-on tool."
   },
   {
-   "topic": "数据/模型投毒",
+   "topic": "data/model poisoning",
    "stage": "core",
    "zh": [
     {
@@ -170,10 +170,10 @@
      "extent": "covered"
     }
    ],
-   "note": "课程把数据投毒与训练过程后门分节讲，并给出后门防御，覆盖“数据/模型投毒”的两种路径与检测防御，而不是只提一句。"
+   "note": "The course covers data poisoning and training-time backdoors in separate sections and gives backdoor defenses, covering both paths of \"data/model poisoning\" plus detection and defense rather than a passing mention."
   },
   {
-   "topic": "滥用评估与模型应用防护",
+   "topic": "misuse evaluation & application safeguards",
    "stage": "core",
    "zh": [
     {
@@ -204,7 +204,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：LLM 越狱/防护与防御方法由 en1 覆盖；滥用评估只到威胁建模案例。；“模型应用防护”由三、四章的防御方法覆盖，但“滥用评估”（misuse risk assessment、能力滥用红队与分级）在课程里只有“良性应用”一章与伦理讨论，没有专门的滥用评估单元；因此这一项只能是部分覆盖。；滥用评估由微软两篇中文文档讲（红队测试规划与自动化红队、攻击成功率），模型应用防护（对抗、后门、隐私防御）由北航《人工智能安全与伦理》对应章节讲。；评估指标部分。"
+   "note": "Combined item: LLM jailbreaking/guardrails and defense methods are covered by en1, while misuse evaluation only reached threat-modeling cases; \"model application safeguards\" is covered by defense methods in Ch. 3 and 4, whereas \"misuse evaluation\" (misuse risk assessment, capability-misuse red teaming and tiering) only has a \"benign applications\" chapter and ethics discussions in the course without a dedicated misuse-evaluation unit, so this item can only be partial coverage; misuse evaluation is covered by two Microsoft Chinese docs (red-teaming planning & automated red teaming, attack success rate), and model application safeguards (adversarial, backdoor, privacy defenses) are covered by corresponding chapters of Beihang's AI Security and Ethics; evaluation metrics part."
   }
  ],
  "routes": {

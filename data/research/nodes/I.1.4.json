@@ -2,11 +2,11 @@
  "id": "I.1.4",
  "resource": {
   "tier": "website",
-  "title": "1.040 Project Management（MIT OpenCourseWare，本科课，含讲义、日程、阅读、项目作业）",
+  "title": "1.040 Project Management (MIT OpenCourseWare, undergraduate course with lecture notes, calendar, readings, project assignments)",
   "url": "https://ocw.mit.edu/courses/1-040-project-management-spring-2004/",
   "lang": "en",
   "free": true,
-  "covers": "课程按 Project Organization / Planning / Monitoring / Control / Learning 五段组织：组织与 OBS、WBS 与成本分解、CPM/PDM/PERT/GERT 进度、Resource Loading、Earned Value 进度与成本监控、scope/schedule/budget 变更控制、Risk Management 与 Quality Monitoring、以及项目复盘学习——覆盖节点的范围、进度、资源、成本、风险、质量与组织沟通；缺点是案例面向建筑/工程（A/E/C），没有 IT 项目专有内容（敏捷、外包、软件估算），需要自行换成 IT 案例。",
+  "covers": "Course is organized into five stages—Project Organization / Planning / Monitoring / Control / Learning: organization and OBS, WBS and cost breakdown, CPM/PDM/PERT/GERT scheduling, Resource Loading, Earned Value schedule and cost monitoring, scope/schedule/budget change control, Risk Management and Quality Monitoring, and post-project review and learning—covering the node's scope, schedule, resources, cost, risk, quality, and organizational communication; a drawback is that case studies target architecture/engineering/construction (A/E/C) without IT-specific project topics (agile, outsourcing, software estimation), requiring self-adaptation to IT cases.",
   "verified": true
  },
  "zh_alt": null,
@@ -23,10 +23,10 @@
    ]
   },
   {
-   "school": "MIT（OpenCourseWare）",
+   "school": "MIT OpenCourseWare",
    "course": "1.040 Project Management",
    "url": "https://ocw.mit.edu/courses/1-040-project-management-spring-2004/pages/syllabus/",
-   "prereq_text": "（syllabus 只有 Course Meeting Times / Course Description / Homework Submission and Evaluation / Academic Honesty 等小节，没有 Prerequisites 小节，也没有写任何先修课）",
+   "prereq_text": "(Syllabus contains Course Meeting Times, Course Description, Homework Submission and Evaluation, and Academic Honesty sections only, with no Prerequisites section or listed prerequisite courses.)",
    "prereq_kind": "unspecified",
    "mapped_ids": []
   }

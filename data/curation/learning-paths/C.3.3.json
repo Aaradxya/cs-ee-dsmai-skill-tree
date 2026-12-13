@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "无线传感器硬件节点架构、无线传感网底层协议、能量管理与时间同步、定位、安全、编程；对应低功耗通信与设备网络。",
-   "access": "课程页公开概述与参考书；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Wireless sensor hardware node architecture, lower-layer WSN protocols, energy management and time synchronization, localization, security, and programming; corresponds to low-power communications and device networks.",
+   "access": "Course page publicly shows overview and reference books; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "武汉理工大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/WHUT-1207190801",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "5G 网络架构、5G 空口、基站部署与调测、基站运维、应用场景；以华为 5G RAN HCIA 内容为参照。",
-   "access": "课程页公开五大模块；视频需注册选课，按学期开放，认证证书收费。高职课程，偏工程运维而非无线理论。",
+   "covers": "5G network architecture, 5G air interface, base station deployment and commissioning, base station O&M, and application scenarios; modeled after Huawei 5G RAN HCIA content.",
+   "access": "Course page publicly shows five major modules; videos require registration and enrollment, open by term, verified certificates are paid. Higher-vocational course, leaning toward engineering operations & maintenance rather than wireless theory.",
    "publisher": "南京信息职业技术学院",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJCIT-1468830185",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "第二单元链路层含 MAC 协议、以太网、VLAN、PPP 与无线局域网；可补 802.11 局域网络基础。",
-   "access": "视频需注册选课；页面只列主题，未列 802.11 细节讲次。",
+   "covers": "Unit 2 Link Layer includes MAC protocols, Ethernet, VLANs, PPP, and wireless LANs; supplements 802.11 WLAN fundamentals.",
+   "access": "Videos require registration and course enrollment; page lists only broad topics without detailing 802.11 lecture sessions.",
    "publisher": "哈尔滨工业大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/HIT-154005",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "无线网络挑战、无线通信/物理层概览、无线 MAC（CSMA/TDMA/FDMA/CDMA）、蜂窝与 LTE/5G、WiFi 与蓝牙、TCP over wireless 与移动性、传感网/RFID/定位/频谱共享。",
-   "access": "课程主页公开描述、handouts 与阅读清单；英文，视频/字幕未核对。",
+   "covers": "Wireless networking challenges, wireless communication/physical-layer overview, wireless MAC (CSMA/TDMA/FDMA/CDMA), cellular and LTE/5G, WiFi and Bluetooth, TCP over wireless and mobility, and sensor networks/RFID/localization/spectrum sharing.",
+   "access": "Course homepage publicly provides description, handouts, and reading list; English, videos/subtitles not verified.",
    "publisher": "Carnegie Mellon University（Peter Steenkiste）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~prs/wirelessS24/",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "移动通信部分的完整教学：蜂窝移动通信系统发展概况及典型代表、大区制/蜂窝小区制/区群、同频道干扰、数字蜂窝网络结构（移动台、基站、网络子系统功能）；无线介质：移动信道快衰落与慢衰落的特点、时延扩展、相关带宽、任意地形地区移动信道衰减估计与接收信号功率计算、分集接收、MIMO 技术、数字频率/相位/正交振幅/OFDM 调制；移动性：信令概念（接入信令、网络信令、信令应用）、移动通信系统区域划分、号码、切换技术、用户位置管理。另有光纤与卫星通信系统（多址 FDMA/TDMA/CDMA、多普勒频移、星地链路功率计算）作对照。",
-   "access": "中国大学MOOC 免费注册学习（认证证书另计）；中文；课程大纲区块未渲染，但课程概述/授课目标已逐条列出上述知识点。",
+   "covers": "Complete instruction on mobile communications: evolution and representative systems of cellular mobile communications, large-zone vs. cellular/cluster architectures, co-channel interference, digital cellular network structure (mobile station, base station, network subsystem functions); wireless medium: characteristics of fast and slow fading in mobile channels, delay spread, coherence bandwidth, attenuation estimation and received signal power calculation over arbitrary terrain, diversity reception, MIMO, and digital frequency/phase/QAM/OFDM modulation; mobility: signaling concepts (access signaling, network signaling, signaling applications), area partitioning in mobile systems, numbering, handover techniques, and user location management. Also includes optical fiber and satellite communication systems (FDMA/TDMA/CDMA multiple access, Doppler shift, satellite-ground link budget calculation) for comparison.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate priced separately); in Chinese; syllabus block did not render, but the course overview/teaching objectives explicitly list the above topics.",
    "publisher": "南京理工大学 / 中国大学MOOC",
    "reupload": false,
    "official_search": "",
@@ -98,8 +98,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "移动性管理的工程视角：SA/NSA 组网架构、无线接入网/承载网/核心网部署、定点优化（语音/高清视频/直播 QoS）、移动性管理（双向重选、切换、漫游功能）、网络切片编排、无线资源管理、波束管理。",
-   "access": "中国大学MOOC 免费注册学习；中文；以网络规划部署与优化实训为主，物理层信道理论不在此课。",
+   "covers": "Engineering perspective on mobility management: SA/NSA networking architectures, RAN/transport/core network deployment, targeted optimization (voice/HD video/live-streaming QoS), mobility management (bidirectional reselection, handover, roaming functions), network slice orchestration, radio resource management, and beam management.",
+   "access": "Free to study on Chinese University MOOC upon registration; in Chinese; focuses on network planning, deployment, and optimization labs; physical-layer channel theory is not in this course.",
    "publisher": "南京邮电大学 / 中国大学MOOC",
    "reupload": false,
    "official_search": "",
@@ -113,7 +113,7 @@
  ],
  "topics": [
   {
-   "topic": "无线介质",
+   "topic": "Wireless media",
    "stage": "core",
    "zh": [
     {
@@ -139,10 +139,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文两门课分别从 WSN 与 5G 空口涉及无线介质，但没有系统的无线信道/衰落/MIMO 教学；英文有专门 PHY 讲次。；原记录中文只有 WSN/5G 工程课与网络课的一个 WLAN 节，没有系统讲无线信道。这门官方 MOOC 的正文明确列出衰落（快/慢）、时延扩展、相关带宽、路径损耗估算、分集接收与 MIMO 这一整套无线介质内容，且要求“对任意地形地区的移动信道衰减进行估算和布站设计”，属成体系的无线信道教学。"
+   "note": "The two Chinese courses touch on wireless media from WSN and 5G air-interface angles respectively, without systematic instruction on wireless channels / fading / MIMO; English has dedicated PHY lectures.; Previously Chinese only had WSN/5G engineering courses and one WLAN section in a networking course, lacking systematic instruction on wireless channels. The body of this official MOOC explicitly lists fading (fast/slow), delay spread, coherence bandwidth, path-loss estimation, diversity reception, and MIMO as a complete suite of wireless-medium topics, and requires \"estimating mobile channel attenuation and designing base-station layouts for arbitrary terrain,\" constituting systematic instruction on wireless channels."
   },
   {
-   "topic": "移动性",
+   "topic": "mobility",
    "stage": "core",
    "zh": [
     {
@@ -164,14 +164,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "TCP over wireless and mobility（L17–L18 一带）",
+     "section": "TCP over wireless and mobility (around L17–L18)",
      "extent": "covered"
     }
    ],
-   "note": "中文 5G 课偏网络部署与运维，移动性管理/切换没有明确讲次。；移动性在此技能里指设备在蜂窝网中移动时的管理：区域划分（位置区/寻呼区）、号码与位置登记、切换（越区切换）与用户位置管理都是课程明列的教学点，并配信令（接入/网络）讲流程，与 r7-zh2 的重选/切换/漫游工程视角互补。；把移动性落到 5G 网络的部署与优化场景里：重选、切换、漫游三项功能如何在网优中实现与验证，补 r7-zh1 的理论之外的工程做法。"
+   "note": "The Chinese 5G course leans toward network deployment and O&M, without explicit lectures on mobility management / handover.; In this skill, mobility refers to management when devices move across cellular networks: area division (location areas/paging areas), numbering and location registration, handover (inter-cell handover), and user location management are all explicitly listed instructional points in the course, paired with signaling (access/network) workflows, complementing r7-zh2's engineering perspective on reselection/handover/roaming.; Grounding mobility in 5G network deployment and optimization scenarios: how reselection, handover, and roaming are implemented and verified in network optimization, supplementing practical engineering beyond r7-zh1's theory."
   },
   {
-   "topic": "蜂窝/局域/低功耗通信与设备网络",
+   "topic": "cellular/LAN/low-power communications & device networks",
    "stage": "core",
    "zh": [
     {
@@ -197,7 +197,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文需要三门课拼起来；英文一门课覆盖蜂窝、WiFi、蓝牙、传感网/RFID。"
+   "note": "Chinese requires piecing together three courses; a single English course covers cellular, WiFi, Bluetooth, and sensor networks/RFID."
   }
  ],
  "routes": {
@@ -232,7 +232,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 L2 挑战→L3–L7 物理层/MIMO→L8–L11 LAN/WiFi→L13–L16 蜂窝→L17–L19 移动性/蓝牙→L21–L22 传感网/RFID 读讲义。"
+     "read": "Read lecture notes following L2 challenges → L3–L7 physical layer/MIMO → L8–L11 LAN/WiFi → L13–L16 cellular → L17–L19 mobility/Bluetooth → L21–L22 sensor networks/RFID."
     }
    ],
    "gaps": []
@@ -283,7 +283,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "无线、移动与物联网网络",
- "description": "无线介质、移动性、蜂窝/局域/低功耗通信与设备网络。",
+ "description": "Wireless media; mobility; cellular/LAN/low-power communications & device networks",
  "applied_additions": [
   "review/pi-additions/C.3.3.json@d95782308c"
  ]

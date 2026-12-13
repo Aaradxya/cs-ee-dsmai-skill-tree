@@ -1,19 +1,19 @@
 {
  "id": "V.3.2",
  "name": "科学可视化与可视分析",
- "description": "场/体数据、时空与图可视化、多视图、人在回路分析与评估。",
+ "description": "Scalar/vector/volume fields; spatiotemporal & graph visualization; multi-view layouts; human-in-the-loop analysis & evaluation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "CSE 332 / ISE 332 Intro to Scientific Visualization（Stony Brook，Klaus Mueller；课程主页 + 逐讲日程 + labs）",
+   "title": "CSE 332 / ISE 332 Intro to Scientific Visualization (Stony Brook, Klaus Mueller; course homepage + per-lecture schedule + labs)",
    "url": "https://www3.cs.stonybrook.edu/~mueller/teaching/cse332/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Summary 写明从 visual perception、cognition、HCI、sense-making、data science、AI、computer graphics、information visualization 出发，讲如何耦合成可交互的 visual analytics pipeline；日程含科学/医学可视化与体绘制、高维数据与降维/PCA、聚类、视觉设计与美学、交互原则、visual analytics/human-centered AI；配 lab 与期末项目视频。",
-   "access": "课程主页、日程与 lab 链接免费公开，无需注册；英文。",
+   "covers": "The Summary states it draws from visual perception, cognition, HCI, sense-making, data science, AI, computer graphics, and information visualization to teach how to couple them into an interactive visual analytics pipeline; schedule includes scientific/medical visualization and volume rendering, high-dimensional data and dimensionality reduction/PCA, clustering, visual design and aesthetics, interaction principles, and visual analytics/human-centered AI; paired with labs and final project videos.",
+   "access": "Course homepage, schedule, and lab links are publicly free without registration; English.",
    "publisher": "Stony Brook University / Prof. Klaus Mueller",
    "evidence": {
     "url": "https://www3.cs.stonybrook.edu/~mueller/teaching/cse332/syllabus.html",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "数据篇按数据类型讲时空数据、地理信息数据、高维非空间数据、层次和网络数据的可视化方法与可视分析入门；基础篇讲人/数据/流程；应用篇讲工具与实例。不含场/体数据与体绘制。",
-   "access": "中国大学MOOC 免费注册学习；认证证书为付费电子证书；视频按学期开放，字幕未核对。",
+   "covers": "The data section covers visualization methods and introductory visual analytics organized by data type: spatiotemporal data, geospatial data, high-dimensional non-spatial data, and hierarchical/network data; the fundamentals section covers people/data/pipelines; the applications section covers tools and case studies. Excludes field/volume data and volume rendering.",
+   "access": "Free to study on Chinese University MOOC upon registration; verified certificate is a paid digital certificate; videos open by term, subtitles unchecked.",
    "publisher": "浙江大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZJU-1206452826",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "Ch8 地理时空数据可视化（地图投影、符号系统、等值区域图、OD 流、时空立方体）；Ch9 科学数据可视化（标量场、流场、特征提取、等值面、流线、体绘制、颜色映射）；Ch10 图数据可视化（力导向布局、邻接矩阵、社区检测、边捆绑）；Ch11 层次数据可视化（节点-链接树、矩形树图、旭日图、圆堆图）；Ch12 可视分析方法论（可视分析流水线、构建方法论、六大分析模式、人在回路、态势感知）；Ch16 科学模拟数据可视分析。",
-   "access": "免费在线交互教材，无需注册；中文；每章配交互演示与知识测验。",
+   "covers": "Ch8 Geospatial and Spatiotemporal Data Visualization (map projections, symbology, choropleth maps, OD flows, space-time cubes); Ch9 Scientific Data Visualization (scalar fields, flow fields, feature extraction, isosurfaces, streamlines, volume rendering, colormaps); Ch10 Graph Data Visualization (force-directed layouts, adjacency matrices, community detection, edge bundling); Ch11 Hierarchical Data Visualization (node-link trees, treemaps, sunburst charts, circle packing); Ch12 Visual Analytics Methodology (visual analytics pipeline, construction methodology, six analysis modes, human-in-the-loop, situational awareness); Ch16 Visual Analytics of Scientific Simulation Data.",
+   "access": "Free online interactive textbook, no registration required; in Chinese; each chapter includes interactive demos and knowledge quizzes.",
    "publisher": "simingchen（陈思明，复旦大学大数据学院/可视分析与智能决策实验室）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "4.3.3 多视图协调关联（p151）；第 12 章 可视化中的交互：12.1 交互准则（交互延时/成本/场景变化）、12.2 交互分类、12.3 交互技术（12.3.1 选择、12.3.2 导航、12.3.3 重配、12.3.4 编码、12.3.5 抽象/具象、12.3.6 过滤、12.3.7 关联 p579、12.3.8 概览+细节 p581、12.3.9 焦点+上下文 p584）、12.4 交互与硬件设备；第 13 章 可视化效果评测与用户实验：13.1 评测流程、13.2 评测方法（13.2.1 用户实验、13.2.2 专家评估/启发式评估、13.2.3 案例研究、13.2.4 指标评估、13.2.5 众包、13.2.6 标注）、13.3 用户实验（13.3.1 确定实验目标、13.3.2 准备实验、13.3.3 进行实验、13.3.4 分析结果并讨论、13.3.5 评测案例分析）、13.4 总结。",
-   "access": "付费纸书，定价 269.99 元（ISBN 9787121450969，756 页，2023-03）；出版社官网可读完整目录与内容简介，正文需购买；中文。",
+   "covers": "4.3.3 Coordinated Multiple Views (p151); Chapter 12 Interaction in Visualization: 12.1 Interaction Principles (latency/cost/context switching), 12.2 Interaction Taxonomy, 12.3 Interaction Techniques (12.3.1 Selection, 12.3.2 Navigation, 12.3.3 Reconfiguration, 12.3.4 Encoding, 12.3.5 Abstraction/Elaboration, 12.3.6 Filtering, 12.3.7 Linking p579, 12.3.8 Overview + Detail p581, 12.3.9 Focus + Context p584), 12.4 Interaction and Hardware Devices; Chapter 13 Evaluation of Visualization Effectiveness and User Studies: 13.1 Evaluation Pipeline, 13.2 Evaluation Methods (13.2.1 User studies, 13.2.2 Expert/heuristic evaluation, 13.2.3 Case studies, 13.2.4 Metric-based evaluation, 13.2.5 Crowdsourcing, 13.2.6 Annotation), 13.3 User Studies (13.3.1 Defining goals, 13.3.2 Preparing experiments, 13.3.3 Conducting experiments, 13.3.4 Analyzing results and discussion, 13.3.5 Evaluation case studies), 13.4 Summary.",
+   "access": "Paid print book, list price RMB 269.99 (ISBN 9787121450969, 756 pages, 2023-03); official publisher website lets you read full TOC and synopsis, body text requires purchase; in Chinese.",
    "publisher": "电子工业出版社（陈为 等；出版社页未注明作者单位）",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "final-en1",
    "lang": "en",
-   "title": "Fundamentals of Data Visualization（Claus O. Wilke, O'Reilly；作者官网免费全文：Ch13 Visualizing time series and other functions of an independent variable / Ch15 Visualizing geospatial data / Ch11 Visualizing nested proportions / Ch21 Multi-panel figures）",
+   "title": "Fundamentals of Data Visualization (Claus O. Wilke, O'Reilly; free full text on author's official site: Ch13 Visualizing time series and other functions of an independent variable / Ch15 Visualizing geospatial data / Ch11 Visualizing nested proportions / Ch21 Multi-panel figures)",
    "url": "https://clauswilke.com/dataviz/",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "Ch13 时间序列与其他自变量函数（13.1 单序列、13.2 多序列与剂量-响应曲线、13.3 两个以上响应变量的时间序列）；Ch15 地理空间数据可视化（含投影问题）；Ch11 嵌套比例（11.2 马赛克图与矩形树图）；Ch21 多面板图（21.1 小倍数、21.2 复合图）。全书无网络/图数据专章。",
-   "access": "作者官网免费全文（HTML），英文；可在线读，也可下载；无视频与练习。",
+   "covers": "Ch13 Time Series and Other Functions of an Independent Variable (13.1 single series, 13.2 multiple series and dose-response curves, 13.3 time series of two or more response variables); Ch15 Visualizing Geospatial Data (including projection issues); Ch11 Visualizing Nested Proportions (11.2 mosaic plots and treemaps); Ch21 Multi-Panel Figures (21.1 small multiples, 21.2 compound figures). Book has no dedicated chapter on network/graph data.",
+   "access": "Free full text (HTML) on the author's official site, in English; readable online and downloadable; no videos or exercises.",
    "publisher": "Claus O. Wilke（德克萨斯大学奥斯汀分校），O'Reilly Media 出版",
    "reupload": false,
    "evidence": {
@@ -98,13 +98,13 @@
   {
    "key": "final-en2",
    "lang": "en",
-   "title": "Network diagram — from Data to Viz（Yan Holtz 等，免费图表选择指南，含 definition / common mistakes / related chart types / code）",
+   "title": "Network diagram — from Data to Viz (Yan Holtz et al., free chart selection guide covering definition / common mistakes / related chart types / code)",
    "url": "https://www.data-to-viz.com/graph/network.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "网络图（graph）的定义：实体=节点、关系=边，以共同作者网络为例说明「同一篇论文至少合作一次就连边」；随后给常见错误（mistake）、相关图表类型（related）与可运行代码（R/ggplot2、networkD3 等），用于判断什么数据该用网络图、什么情况该换别的图。",
-   "access": "免费网页，英文；是图表选择指南 + 代码，不是课程；不含布局算法推导。",
+   "covers": "Definition of a network graph: entities = nodes, relationships = edges, illustrated with a co-authorship network where \"co-authoring at least one paper creates an edge\"; then provides common mistakes, related chart types, and runnable code (R/ggplot2, networkD3, etc.) to help decide what data suits a network graph and when to switch to another chart type.",
+   "access": "Free webpage, in English; chart-selection guide + code, not a course; excludes layout algorithm derivations.",
    "publisher": "Yan Holtz（data-to-viz.com）",
    "reupload": false,
    "evidence": {
@@ -117,13 +117,13 @@
   {
    "key": "final-en3",
    "lang": "en",
-   "title": "Network Graph — the D3 Graph Gallery（Yan Holtz，网络图实现的分步示例集：输入格式、force 参数、交互、模板）",
+   "title": "Network Graph — the D3 Graph Gallery (Yan Holtz, step-by-step example gallery for network graph implementation: input format, force parameters, interactivity, templates)",
    "url": "https://d3-graph-gallery.com/network.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "网络图实现的分步路径：先讲输入数据必须是 nodes + links 的 JSON（给示例），再解释 d3-force 三种力（Link 按 link distance 拉近、Many-Body 正吸引/负排斥、Positioning 推向目标位置）与「先理解 force 参数」；然后 Step by step 从「Most basic」最小可运行例子开始，到 Interactivity（tooltip、拖拽、高亮某节点的关系）、Template（以研究者共同作者网络为模板）、Selection of blocks（Les Misérables 人物共现网络等真实数据例子），最后给 d3-force 文档与可调参数的测试场。",
-   "access": "免费网页，英文；示例代码可复制运行；无视频、无系统讲解布局算法分类。",
+   "covers": "Step-by-step path for implementing network graphs: first explains that input data must be JSON with nodes + links (with examples), then explains the three forces in d3-force (Link pulling connected nodes to link distance, Many-Body positive attraction/negative repulsion, Positioning pushing toward target positions) and \"understanding force parameters first\"; then walks step by step from the \"Most basic\" minimal runnable example to Interactivity (tooltips, dragging, highlighting a node's connections), Template (using a researcher co-authorship network as a template), and Selection of blocks (real-data examples like the Les Misérables character co-occurrence network), concluding with d3-force documentation and an interactive parameter playground.",
+   "access": "Free webpage, in English; example code can be copied and run; no videos and no systematic taxonomy of layout algorithms.",
    "publisher": "Yan Holtz（d3-graph-gallery.com）",
    "reupload": false,
    "evidence": {
@@ -141,8 +141,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文步骤用地图、柱图、折线图解释同一选择如何影响其他视图，指导选择筛选/突出显示/无影响，附示例文件。",
-   "access": "教学正文与示例文件免费；可用Power BI Desktop本地练习，云服务分享可能收费。不是要求购买云服务；也可用下一份开源G2练习实现。",
+   "covers": "Actual Chinese steps use maps, bar charts, and line charts to explain how a single selection affects other views, guiding choices between filter/highlight/no-impact, with sample files attached.",
+   "access": "Instructional text and sample files are free; can practice locally with Power BI Desktop, while cloud service sharing may incur fees. Purchasing cloud services is not required; can also practice implementation using the next open-source G2 resource.",
    "publisher": "Microsoft Power BI 中文教学",
    "reupload": false,
    "evidence": {
@@ -160,8 +160,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "官方中文教程用代码讲视图管理、配置继承、多图层/分面/spaceFlex布局；结合交叉筛选教程构成概念到实现的免费学习。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Official Chinese tutorial explaining view management, config inheritance, multi-layer/faceted/spaceFlex layouts with code; combined with the cross-filtering tutorial, provides free concept-to-implementation learning.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "AntV G2 开源项目官方教学",
    "reupload": false,
    "evidence": {
@@ -179,8 +179,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文课件区分设计实验与系统评估，说明任务/用户/情景、有效性和现场研究；实验具体流程配高志军可用性实验。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Actual Chinese slides distinguish design experiments from system evaluation, explaining tasks/users/contexts, validity, and field studies; concrete experimental procedures are paired with Gao Zhijun's usability experiments.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "ChinaVis 2016 官方会议信息与讲者公开课件",
    "reupload": false,
    "evidence": {
@@ -198,8 +198,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "作者公开教程给可执行任务与记录流程；和ChinaVis的领域评估原则、既有可视分析教材共同用于人在回路的设计/评价。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Author's public tutorial provides executable tasks and logging workflows; combined with ChinaVis domain evaluation principles and existing visual analytics textbooks for human-in-the-loop design and evaluation.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "高志军，作者教学站",
    "reupload": false,
    "evidence": {
@@ -212,7 +212,7 @@
  ],
  "topics": [
   {
-   "topic": "场/体数据",
+   "topic": "Scalar/vector/volume fields",
    "stage": "core",
    "zh": [
     {
@@ -224,14 +224,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "科学/医学可视化与体绘制讲次（summary 与 schedule 中的 scientific & medical visualization）",
+     "section": "Scientific/medical visualization and volume rendering lectures (scientific & medical visualization in summary and schedule)",
      "extent": "covered"
     }
    ],
-   "note": "中文课程是信息可视化向（时空/高维/层次网络），完全不讲标量场、等值面与体绘制。；整章按标量场/流场讲等值面与流线，并专门讲体绘制与颜色映射，第 16 章再把科学模拟数据接上；这是中文侧第一次有教材级的场/体数据可视化教学（此前「中文课程完全不讲」不成立）。"
+   "note": "The Chinese course leaned toward information visualization (spatiotemporal / high-dimensional / hierarchical networks) and completely omitted scalar fields, isosurfaces, and volume rendering; an entire chapter teaches isosurfaces and streamlines by scalar/vector fields and specifically covers volume rendering and color mapping, while Ch. 16 connects to scientific simulation data—providing Chinese textbook-level instruction on field/volume visualization for the first time (overturning \"the Chinese course completely omits it\")."
   },
   {
-   "topic": "时空与图可视化",
+   "topic": "spatiotemporal & graph visualization",
    "stage": "core",
    "zh": [
     {
@@ -243,29 +243,29 @@
    "en": [
     {
      "source": "en1",
-     "section": "日程中的 temporal/cluster 与 visual analytics 部分（非专章）",
+     "section": "Temporal/cluster and visual analytics sections in the schedule (not standalone chapters)",
      "extent": "partial"
     },
     {
      "source": "final-en1",
-     "section": "Ch13 Visualizing time series（13.1 单序列、13.2 多序列与剂量-响应、13.3 多响应变量）；Ch15 Visualizing geospatial data（含投影）；Ch11 Visualizing nested proportions（11.2 马赛克图与矩形树图）；Ch21 Multi-panel figures（21.1 小倍数）",
+     "section": "Ch13 Visualizing time series (13.1 individual time series, 13.2 multiple time series and dose-response curves, 13.3 multiple response variables); Ch15 Visualizing geospatial data (including projections); Ch11 Visualizing nested proportions (11.2 mosaic plots and treemaps); Ch21 Multi-panel figures (21.1 small multiples)",
      "extent": "covered"
     },
     {
      "source": "final-en2",
-     "section": "Network diagram 页：Definition（节点/边、共同作者网络示例）、mistake、related chart types、code",
+     "section": "Network diagram page: Definition (nodes/edges, co-authorship network example), mistake, related chart types, code",
      "extent": "covered"
     },
     {
      "source": "final-en3",
-     "section": "Network Graph 页：输入数据 nodes+links JSON → 三种 force 参数 → Most basic → Interactivity → Template → 真实数据块",
+     "section": "Network Graph page: input data nodes+links JSON → three force parameters → Most basic → Interactivity → Template → real data block",
      "extent": "covered"
     }
    ],
-   "note": "中文对时空/地理/层次/网络数据的类型方法覆盖更细；英文课偏科学可视化与高维。；时空一侧 Wilke 有完整两章（时序 Ch13、地理时空 Ch15）并含投影问题，层次/嵌套也有 Ch11；但「图/网络数据」在 FoDV 里没有专章，英文侧这一半仍空。；英文侧的「时空」现在挂在正确的来源名下：Wilke 全书免费，第 13 章整章讲时序（单序列→多序列→多响应变量），第 15 章整章讲地理空间（含投影选择），第 11 章补层次/嵌套比例、第 21 章补小倍数与复合图。旧记录把这几章写在 en1（Stony Brook CSE332）名下是来源映射错误——CSE332 日程里没有这些章，本轮用 final-en1 单独登记后，这部分不再依赖 zh 材料。；补英文侧一直缺的「图/网络数据」这一半：先给网络图的定义与一个真实例子（共同作者网络），再用 mistake 区说明常见误用、用 related 区给出该换用什么图型（弦图/桑基/弧线图/边捆绑），最后给可运行代码。它解决的是「什么时候该用网络图、什么时候不该」，正好是旧记录里英文侧空着的那一半。；补实现层：把网络图拆成「数据格式—力导向参数—最小可运行例子—交互（tooltip/拖拽/高亮邻居）—模板—真实数据案例」的递进步骤，并给出 d3-force 文档与参数测试场。与 final-en2 的概念层合起来，英文侧「图可视化」从选型到画出来都有分步例子，不需要再借中文 Ch10。"
+   "note": "Chinese covers types and methods for spatiotemporal/geographic/hierarchical/network data in greater detail; the English course leans toward scientific visualization and high-dimensional data; on the spatiotemporal side, Wilke has two full chapters (time series Ch. 13, geospatial Ch. 15) including projection issues, and Ch. 11 covers hierarchical/nested proportions, but \"graph/network data\" has no dedicated chapter in FoDV, leaving that half blank on the English side; the English \"spatiotemporal\" half is now attached to the correct source: Wilke's entire book is free, with Ch. 13 devoted to time series (single series -> multiple series -> multiple response variables), Ch. 15 devoted to geospatial data (including projection choices), Ch. 11 covering hierarchical/nested proportions, and Ch. 21 covering small multiples and compound plots. Attributing these chapters to en1 (Stony Brook CSE332) in old records was a source-mapping error—CSE332's schedule does not contain these chapters—and registering them separately under final-en1 this round means this part no longer depends on Chinese materials; fills the long-missing \"graph/network data\" half on the English side: first giving a definition of network graphs and a real example (co-authorship network), then using a \"mistake\" section to explain common misuses and a \"related\" section to show alternative chart types (chord/Sankey/arc/edge bundling), and finally providing runnable code. It addresses \"when to use a network graph and when not to\"—the exact half left blank on the English side in old records; fills the implementation layer: breaking network graphs into progressive steps—\"data format, force-directed parameters, minimal runnable example, interactions (tooltip/drag/highlight neighbors), templates, real-data case study\"—and providing d3-force docs and a parameter playground. Combined with final-en2's conceptual layer, English \"graph visualization\" has step-by-step examples from chart selection to rendering and no longer needs to borrow Chinese Ch. 10."
   },
   {
-   "topic": "多视图",
+   "topic": "multi-view layouts",
    "stage": "core",
    "zh": [
     {
@@ -292,14 +292,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Visual analytics pipeline 与 interaction 讲次（多视图协调作为 VA 的分析机制）",
+     "section": "Visual analytics pipeline and interaction lectures (coordinated multiple views as a VA analytical mechanism)",
      "extent": "covered"
     }
    ],
-   "note": "两边都没有“多视图协调（linking/brushing、视图一致性）”的独立章；英文把它放在 VA pipeline/交互讲次里讲，中文只在概述提到。；中文侧终于有把「多视图」当方法单元讲的内容：4.3.3 直接讲多视图协调关联，第 12 章再把协调所需的交互技术拆成关联（视图间联动）、概览+细节（总览与细看分工）、焦点+上下文（局部放大不丢全局）三种范式，并先给交互延时/成本与交互分类作判据。这样「多视图 = 多个视图 + 联动 + 布局与一致性」在中文里有章节级依据，不再只是课程概述里的一句话。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Neither side has a standalone chapter on \"multi-view coordination (linking/brushing, view consistency)\": English places it inside VA pipeline/interaction lectures, and Chinese only mentions it in the overview.; The Chinese side finally has content treating \"multi-view\" as a methodological unit: 4.3.3 directly teaches multi-view coordination and linking, and Ch. 12 breaks the required interaction techniques into three paradigms—linking (cross-view coordination), overview+detail (division between overview and close inspection), and focus+context (local magnification without losing global context)—preceded by interaction latency/cost and interaction taxonomy as criteria. Thus \"multi-view = multiple views + linking + layout and consistency\" now has chapter-level backing in Chinese rather than just a single sentence in a course overview.; Added actual free Chinese instruction in this round to be studied alongside existing materials in this track; the paid book becomes optional and is no longer the sole complete source for this topic.; Added actual free Chinese instruction in this round to be studied alongside existing materials in this track; the paid book becomes optional and is no longer the sole complete source for this topic."
   },
   {
-   "topic": "人在回路分析与评估",
+   "topic": "human-in-the-loop analysis & evaluation",
    "stage": "core",
    "zh": [
     {
@@ -331,11 +331,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Visual analytics / human-centered AI / mixed-initiative、sense-making、labs 与期末项目",
+     "section": "Visual analytics / human-centered AI / mixed-initiative, sense-making, labs, and final project",
      "extent": "covered"
     }
    ],
-   "note": "中文只有可视分析概念，没有用户研究/任务分析与 VA 系统评估方法；英文把 sense-making 与 human-centered AI 作为主线并有项目。；「人在回路」在方法论章有明确定位（分析流水线中各环节的人机分工与六种分析模式），可视分析的整体流程也讲了；但「评估方法」（用户研究、任务分析、对照实验）在目录里看不到独立章节，这部分仍薄，故记为 partial 并列入 unresolved。；「人在回路」的概念已有 r7-zh1 第 12 章（可视分析流水线中人与机器的分工），缺的是「怎么评估」；这一章正好补上：先给评测流程，再列六种评测方法及其适用场景（用户实验、专家启发式评估、案例研究、指标、众包、标注），然后把用户实验拆成定目标—准备—实施—分析四步并附完整案例分析。中文侧现在可以做一次可视分析系统的用户实验并写评测报告。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese only had visual analytics concepts without user studies/task analysis or VA system evaluation methods; English centers on sense-making and human-centered AI with projects; \"human-in-the-loop\" has a clear role in the methodology chapter (human–machine division of labor across pipeline stages and six analysis modes), and the overall visual-analytics workflow is covered, but \"evaluation methods\" (user studies, task analysis, controlled experiments) lack a standalone chapter in the TOC and remain thin, so it is recorded as partial and listed in unresolved; the \"human-in-the-loop\" concept is already in r7-zh1 Ch. 12 (division of labor between humans and machines in the VA pipeline), leaving \"how to evaluate\" missing, which this chapter fills: first giving the evaluation workflow, then listing six evaluation methods and their applicability (user experiments, expert heuristic evaluation, case studies, metrics, crowdsourcing, annotation), then breaking user experiments into four steps—goal setting, preparation, execution, analysis—with a full case study. Chinese can now conduct a VA system user study and write an evaluation report; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   }
  ],
  "routes": {
@@ -378,23 +378,23 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先读 summary 与 perception/cognition 讲次建立视觉通道与感知限制，再做高维/聚类 lab。"
+     "read": "First read the summary and perception/cognition lectures to establish visual channels and perceptual limits, then do the high-dimensional/clustering lab."
     },
     {
      "source": "en1",
-     "read": "跟 scientific & medical visualization 与体绘制讲次实现一次体渲染；最后用 interaction/VA 讲次与期末项目做人在回路的分析流程。"
+     "read": "Follow the scientific & medical visualization and volume rendering lectures to implement a volume renderer, then use the interaction/VA lectures and final project to build a human-in-the-loop analytical workflow."
     },
     {
      "source": "final-en1",
-     "read": "用 Wilke Ch13 画同一组数据的单序列/多序列/多响应变量三种时序图并比较；用 Ch15 处理一份带经纬度的数据，说明投影选择对结论的影响；Ch21 的小倍数用来把多个时空切片并排比较。"
+     "read": "Use Wilke Ch. 13 to plot single-series, multi-series, and multi-response time-series charts of the same dataset and compare them; use Ch. 15 on a dataset with latitude/longitude to explain how projection choices affect conclusions; use Ch. 21 small multiples to compare multiple spatiotemporal slices side by side."
     },
     {
      "source": "final-en2",
-     "read": "先读 Network diagram 页的 definition 与 mistake，判断手上这份关系数据该用网络图还是换成矩阵/桑基/弧线图，并写下理由。"
+     "read": "First read the definition and mistake sections on the Network diagram page, decide whether your relational data should use a network diagram or be replaced by a matrix/Sankey/arc diagram, and write down the justification."
     },
     {
      "source": "final-en3",
-     "read": "把关系数据整理成 nodes+links 的 JSON，照 Most basic 例子画出最小网络图，再调 Link/Many-Body/Positioning 三个 force 参数观察布局变化，最后加 tooltip、拖拽与「高亮邻居」交互，用 Les Misérables 例子对照自己的图。"
+     "read": "Format relational data as nodes+links JSON, draw a minimal network graph following the Most basic example, then tune the three force parameters (Link/Many-Body/Positioning) to observe layout changes; finally add tooltips, dragging, and \"highlight neighbors\" interaction, checking your graph against the Les Misérables example."
     }
    ],
    "gaps": []

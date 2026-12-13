@@ -2,11 +2,11 @@
  "id": "V.2.2",
  "resource": {
   "tier": "website",
-  "title": "University of Washington CSE 440 Introduction to HCI: User Interface Design, Prototyping, and Evaluation（课程主页，含项目 milestone、作业与日程，往季存档公开）",
+  "title": "University of Washington CSE 440 Introduction to HCI: User Interface Design, Prototyping, and Evaluation (course homepage with project milestones, assignments, and schedule; past-term archives public)",
   "url": "https://courses.cs.washington.edu/courses/cse440/24au/",
   "lang": "en",
   "free": true,
-  "covers": "官方课程描述：整门课围绕一个小组设计项目，学生要 Ideate and Propose Design Problems → Study Existing Practices and Challenges → Explore Potential Design Opportunities and Tradeoffs → Evaluate and Iterate Upon a Design；学习目标明确写 Design Research Methods and Skills、Task-Focused Scenario Development / Sketching / Storyboarding、Rapid Prototyping and Iteration、Critical Perspective on Design Solutions。对应节点里的访谈类用户研究、原型、交互流程、可用性实验与迭代；量化 UX 评估（问卷量表/统计）较少。",
+  "covers": "Official course description: the entire course revolves around a team design project where students \"Ideate and Propose Design Problems → Study Existing Practices and Challenges → Explore Potential Design Opportunities and Tradeoffs → Evaluate and Iterate Upon a Design\"; learning objectives explicitly state Design Research Methods and Skills, Task-Focused Scenario Development / Sketching / Storyboarding, Rapid Prototyping and Iteration, and Critical Perspective on Design Solutions. Corresponds to interview-based user research, prototyping, interaction flows, usability experiments, and iteration in the node; quantitative UX evaluation (questionnaires/scales/statistics) is minimal.",
   "verified": true
  },
  "zh_alt": null,

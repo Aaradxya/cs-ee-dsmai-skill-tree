@@ -2,13 +2,13 @@
  "id": "F.3.1",
  "resource": {
   "tier": "website",
-  "title": "Programming Language Principles and Paradigms（University of Michigan EECS 390）在线讲义",
+  "title": "Programming Language Principles and Paradigms (University of Michigan EECS 390) online lecture notes",
   "url": "https://eecs390.github.io/notes/",
   "lang": "en",
   "free": true,
-  "covers": "自成体系的公开在线讲义：基础部分讲名字、环境、作用域、参数传递、函数调用求值、递归与尾递归、高阶函数、lambda 函数；然后分范式展开——函数式编程（Scheme：表达式、递归、高阶函数、函数对象）与声明式/逻辑编程（Logic Programming、Prolog：事实规则、列表、算术）；最后是理论章 Lambda Calculus（非终止计算、正规序求值 normal-order evaluation、替换、Church 数、递归、'Equivalent Models'（与图灵机等其他计算模型等价）、λ 演算的操作语义与形式类型系统）。正对应节点的函数式/逻辑式计算、替换、求值策略与计算模型。",
+  "covers": "Self-contained public online lecture notes: foundational section covers names, environments, scope, parameter passing, function call evaluation, recursion and tail recursion, higher-order functions, and lambda functions; then expands by paradigm - functional programming (Scheme: expressions, recursion, higher-order functions, function objects) and declarative/logic programming (Logic Programming, Prolog: facts and rules, lists, arithmetic); concluding with the theory chapter Lambda Calculus (non-terminating computations, normal-order evaluation, substitution, Church numerals, recursion, 'Equivalent Models' (equivalence to Turing machines and other models of computation), operational semantics and formal type systems of λ-calculus). Directly matches the node's functional/logic computation, substitution, evaluation strategies, and models of computation.",
   "verified": true,
-  "note": "资源讲义原为 University of Michigan EECS 490 Programming Languages 编写；EECS 390 Programming Paradigms 是相关课程，不能把讲义归成同一门课。"
+  "note": "The resource lecture notes were originally written for University of Michigan EECS 490 Programming Languages; EECS 390 Programming Paradigms is a related course, and the notes must not be attributed to the same course."
  },
  "zh_alt": null,
  "courses": [
@@ -62,8 +62,8 @@
      "quote": "[3] C S 314. Data Structures. … Prerequisite: Computer Science 312 or 312H with a grade of at least C-. ；C S 312. Introduction to Programming. First part of a two-part sequence in programming. Fundamental concepts of structured programming; procedures and data structures …"
     }
    ],
-   "reason": "[1] UT Austin CS 345H 官方 syllabus：先修 CS 429 或 429H，C- 以上；[2] UT CS 429 课程页：必需先修 C S 311（离散数学）与 C S 314（Data Structures）；[3] UT 官方课程目录：C S 314 的先修是 Computer Science 312 or 312H（C- 以上），C S 312 是「First part of a two-part sequence in programming. Fundamental concepts of structured programming; procedures and data structures …」，即 P.1.1 的内容。",
-   "limits": "三跳链，每环都有官方页可核。Berkeley CS 61A 在节点里只是 recommended（它的先修段写的是「Programming experience equivalent to AP CS」），不能单独当必须依据，所以没用它。λ 演算要用程序/求值器来体会，P.1.1 属入门层必需。"
+   "reason": "[1] UT Austin CS 345H official syllabus: prerequisite CS 429 or 429H with C- or better; [2] UT CS 429 course page: required prerequisites C S 311 (Discrete Math) and C S 314 (Data Structures); [3] UT official course catalog: C S 314's prerequisite is Computer Science 312 or 312H (C- or better), and C S 312 is \"First part of a two-part sequence in programming. Fundamental concepts of structured programming; procedures and data structures ...\", which corresponds to P.1.1.",
+   "limits": "Three-hop chain, with every link verifiable on an official page. Berkeley CS 61A is only marked recommended at the node (its prerequisites section states \"Programming experience equivalent to AP CS\") and cannot serve alone as required evidence, so it was not used. Lambda calculus requires hands-on understanding via programs/evaluators, so P.1.1 is essential at the introductory level."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

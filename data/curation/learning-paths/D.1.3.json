@@ -1,7 +1,7 @@
 {
  "id": "D.1.3",
  "name": "分布式数据库与NoSQL",
- "description": "分片、复制、分布式事务、键值/文档/列族/图数据模型。",
+ "description": "Sharding; replication; distributed transactions; key-value/document/column-family/graph models",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第3章 HDFS（3.5.1 数据的冗余存储即副本机制）、第4章 HBase（4.3 数据模型/概念视图/物理视图/面向列存储，4.4.2 表和 Region＝按行键范围的分片）、第5章 NoSQL（5.1–5.3 兴起与比较，5.4 四大类型：键值/列族/文档/图数据库，5.5 CAP、BASE、最终一致性）。教材官网写明全部配套资源（讲义 PPT、学习指南、上机习题、授课视频）免费在线。",
-   "access": "配套讲义与实验材料免费在线浏览/下载；纸质教材本身需购买。详细目录页可逐节核对，正文以讲义与教材为准。",
+   "covers": "Ch. 3 HDFS (3.5.1 redundant data storage, i.e., replication mechanism), Ch. 4 HBase (4.3 data model/conceptual view/physical view/column-oriented storage, 4.4.2 tables and Regions = sharding by row-key range), Ch. 5 NoSQL (5.1–5.3 rise and comparison, 5.4 four major types: key-value/column-family/document/graph databases, 5.5 CAP, BASE, eventual consistency). The textbook's official website states that all companion resources (lecture PPTs, study guides, lab exercises, lecture videos) are freely available online.",
+   "access": "Companion lecture notes and lab materials are free to browse/download online; the print textbook itself requires purchase. Detailed TOC page can be verified section by section; main text is governed by the lecture notes and textbook.",
    "publisher": "厦门大学数据库实验室 林子雨",
    "evidence": {
     "url": "https://dblab.xmu.edu.cn/post/2020112601/",
@@ -80,8 +80,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "40 个分 P 的实际内容是 1.x 分布式数据库概述与 ACID/BASE、NoSQL 分类，2.x–4.x 全部是 HBase（简介、数据模型、Shell、Java/Thrift 编程、Region 管理、集群管理），不含两阶段提交/Paxos/Raft 等提交协议。",
-   "access": "第三方转载，授权未核。B站免费播放；个人教师账号（计算机杨老师），非高校官方账号；未核对字幕。",
+   "covers": "The actual content of the 40 parts is 1.x distributed database overview with ACID/BASE and NoSQL taxonomy, and 2.x–4.x all about HBase (intro, data model, Shell, Java/Thrift programming, Region management, cluster management); excludes commit protocols such as two-phase commit, Paxos, or Raft.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili; personal instructor account (Teacher Yang CS), not an official university account; subtitles not verified.",
    "publisher": "B 站个人账号「计算机杨老师」（页面标注「自制」），身份为个人 UP 主，未见学校或平台官方账号背书",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV17h411f74N/",
@@ -89,7 +89,7 @@
     "finding": "视频接口返回 40 个分P，标题包含分布式数据库的数据管理、ACID与BASE、NoSQL分类、HBase数据模型、Region管理与MongoDB。"
    },
    "reupload": true,
-   "official_search": "（本轮补查）用 bvinfo 读页面元信息：owner=计算机杨老师、copyright=自制，视频简介只有「分布式数据库课程学习」。按 site:bilibili.com 与站内检索查过「分布式数据库 公开课/两阶段提交」，未见同一套 40 讲的学校官方号或 MOOC 官方版；中国大学MOOC/国家智慧高教平台检索「分布式数据库」未得到对应课程页。另读全 40 个分 P 标题后确认此课以 HBase 为主（第2–4 章），与「分布式事务」知识点无关，故不能作为该知识点的覆盖来源，保留转载标记并降为 alternative。",
+   "official_search": "(Supplemented in this round) Read page metadata via bvinfo: owner=\"Jisuanji Yang Laoshi\", copyright=original, video description only reads \"Distributed Database Course Study.\" Searched via site:bilibili.com and in-site search for \"distributed database open course / two-phase commit,\" finding no official university account or MOOC version of the same 40-lecture set; searches on iCourse163/National Smart Education Platform for \"distributed database\" yielded no corresponding course page. Moreover, reading all 40 part titles confirmed this course focuses mainly on HBase (Ch. 2–4) and is unrelated to the \"distributed transactions\" topic, so it cannot serve as coverage evidence for that topic; retain the re-upload tag and downgrade to alternative.",
    "updated_by": [
     "review/pi-additions/D.1.3.json"
    ]
@@ -102,8 +102,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "架构页说明 TiKV 以 Region（左闭右开的 Key Range）为存储单位、每个 TiKV 节点承载多个 Region，并在 KV 层原生支持分布式事务、默认 SI 隔离级别；同站另有「事务概览/隔离级别/乐观事务/悲观事务」子页。作为分片与分布式事务的工程实例参考。",
-   "access": "官方中文文档免费阅读；文档随版本更新，示例不要求部署集群。工具文档不能单独充当分布式理论课程。",
+   "covers": "The architecture page explains that TiKV uses Regions (half-open key ranges [start, end)) as its unit of storage, each TiKV node hosts multiple Regions, and distributed transactions are natively supported at the KV layer with SI as the default isolation level; the same site also has subpages on 'Transaction Overview / Isolation Levels / Optimistic Transactions / Pessimistic Transactions'. Serves as an engineering reference for sharding and distributed transactions.",
+   "access": "Official Chinese documentation free to read; docs update with versions and examples do not require deploying a cluster. Tool documentation alone cannot serve as a distributed systems theory course.",
    "publisher": "PingCAP",
    "evidence": {
     "url": "https://docs.pingcap.com/zh/tidb/stable/tidb-architecture/",
@@ -119,8 +119,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "101 课程第 01 章「TiDB 数据库架构」含 TiKV 架构与数据持久化、TiKV 如何提供 MVCC 和分布式事务支持、TiKV 基于 Raft 算法的分布式一致性；另有第 02 章起的存储与调度等章节；204 课程「TiDB 特有功能与事务控制」讲事务控制。课程为在线学习，标注 9 小时、限时免费。",
-   "access": "PingCAP 官方培训认证手册 PDF 免费下载，列明课程大纲与在线学习地址 cn.pingcap.com/courses-catalog；在线课程需在该站注册（限时免费，认证考试另收费）；中文课件与中文讲授（视频讲解语言与字幕未核对，本轮只核对了课程大纲）。",
+   "covers": "Course 101 Chapter 01 \"TiDB Database Architecture\" covers TiKV architecture and data persistence, how TiKV provides MVCC and distributed transaction support, and TiKV's Raft-based distributed consensus; Chapter 02 onward covers storage, scheduling, etc.; Course 204 \"TiDB-Specific Features and Transaction Control\" covers transaction control. Courses are online self-study, labeled 9 hours, free for a limited time.",
+   "access": "Official PingCAP training and certification handbook PDF free to download, listing the syllabus and online learning URL cn.pingcap.com/courses-catalog; online courses require registration on that site (free for a limited time, certification exam paid separately); Chinese slides and Chinese instruction (spoken language and subtitles unchecked in this round; only the syllabus was verified).",
    "publisher": "PingCAP（厂商官方培训与认证项目，手册封面为 PingCAP Training & Certification）",
    "reupload": false,
    "evidence": {
@@ -138,8 +138,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第4章 分布式数据库中的事务管理和恢复（8 学时）：4.1 分布式事务的基本概念、4.2 分布式事务模型、4.3 分布式事务的执行与恢复、4.4 分布式事务的两阶段提交协议、4.5 分布式事务与数据库的一致性；第5章 分布式并发控制（6 学时）：5.1 概念和理论、5.2 封锁技术；另有分布式数据库系统设计（6 学时）与分布式查询处理与优化（6 学时）。",
-   "access": "北理工研究生院官网公开的课程教学大纲 PDF，免费、无需注册；只有章节与学时，没有配套讲义/录像公开（未找到）。",
+   "covers": "Ch. 4 Transaction Management and Recovery in Distributed Databases (8 credit hours): 4.1 basic concepts of distributed transactions, 4.2 distributed transaction models, 4.3 execution and recovery of distributed transactions, 4.4 two-phase commit protocol for distributed transactions, 4.5 distributed transactions and database consistency; Ch. 5 Distributed Concurrency Control (6 credit hours): 5.1 concepts and theory, 5.2 locking techniques; also includes distributed database system design (6 credit hours) and distributed query processing and optimization (6 credit hours).",
+   "access": "Course syllabus PDF publicly available on the Beijing Institute of Technology Graduate School official website, free and no registration required; contains only chapters and credit hours, with no accompanying lecture notes or recordings publicly available (none found).",
    "publisher": "北京理工大学研究生院（课程名《分布式数据库》，研究生课程教学大纲）",
    "reupload": false,
    "evidence": {
@@ -152,7 +152,7 @@
  ],
  "topics": [
   {
-   "topic": "分片",
+   "topic": "Sharding",
    "stage": "core",
    "zh": [
     {
@@ -183,10 +183,10 @@
      "extent": "covered"
     }
    ],
-   "note": "zh3 只给 TiDB 的 Region 实现，理论定义由 zh1/zh2 的 HBase 表与 Region 提供。"
+   "note": "zh3 only provides TiDB's Region implementation; theoretical definitions are provided by HBase tables and Regions in zh1/zh2."
   },
   {
-   "topic": "复制",
+   "topic": "replication",
    "stage": "core",
    "zh": [
     {
@@ -215,7 +215,7 @@
    "note": ""
   },
   {
-   "topic": "分布式事务",
+   "topic": "distributed transactions",
    "stage": "core",
    "zh": [
     {
@@ -256,10 +256,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文三处都讲到 ACID/BASE、最终一致性与 TiKV 的分布式事务存在，但没有课程级讲两阶段提交、Paxos/Raft 提交协议与跨节点异常处理；这是本节点中文路线的真实缺口。；两阶段提交（TiDB 在 TiKV 上以 Percolator 两阶段提交实现跨节点原子提交）与 Raft 提交/多副本复制、以及节点故障时靠多数派副本保证已提交事务不丢，这三块在这门 9 小时中文官方课程里是专门章节；跨节点故障处理由 TiKV 的 Region 多副本 + Raft 日志复制讲解。属实现层课程，经典 3PC/Spanner 的理论对照仍用 en1 的 CS186 笔记补，但中文侧已有成体系教学，不再算「没有」。；中文研究生课程把「两阶段提交协议」列为 8 学时专题里的独立小节，可与 r7-zh1 的实现讲法对照，确认这是中文课程的标准教学内容（大纲无讲稿，只作建制证据）。"
+   "note": "All three Chinese sources mention ACID/BASE, eventual consistency, and the existence of distributed transactions in TiKV, but lack course-level instruction on two-phase commit, Paxos/Raft commit protocols, and cross-node exception handling; this was a genuine gap in this node's Chinese track.; Two-phase commit (TiDB implementing cross-node atomic commit on TiKV via Percolator 2PC), Raft commit/multi-replica replication, and ensuring committed transactions are not lost upon node failure via majority replicas are dedicated chapters in this 9-hour official Chinese course; cross-node failure handling is taught via TiKV's multi-replica Regions + Raft log replication. It is an implementation-level course, so CS186 notes from en1 remain used for theoretical contrast with classic 3PC/Spanner, yet the Chinese side now has systematic instruction rather than \"none.\"; The Chinese graduate course lists \"Two-Phase Commit Protocol\" as an independent subsection within an 8-hour topic unit, which can be contrasted with r7-zh1's implementation treatment to confirm this is standard Chinese course material (syllabus has no lecture notes and serves only as institutional evidence)."
   },
   {
-   "topic": "键值/文档/列族/图数据模型",
+   "topic": "key-value/document/column-family/graph models",
    "stage": "core",
    "zh": [
     {
@@ -285,7 +285,7 @@
      "extent": "covered"
     }
    ],
-   "note": "四类模型合为一项：zh1 概念讲全四类，zh2 给列族与文档的操作；英文图模型由 en3 的厂商免费课程补，en1 未讲图存储。"
+   "note": "Four data models combined into one item: zh1 introduces all four conceptually, and zh2 provides operations on column-family and document stores; English graph models are supplemented by en3's free vendor course, as en1 does not cover graph storage."
   }
  ],
  "routes": {

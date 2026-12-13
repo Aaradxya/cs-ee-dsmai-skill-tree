@@ -2,11 +2,11 @@
  "id": "A.1.2",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS228 Probabilistic Graphical Models — 公开课程讲义（Kuleshov & Ermon）",
+  "title": "Stanford CS228 Probabilistic Graphical Models — public course lecture notes (Kuleshov & Ermon)",
   "url": "https://ermongroup.github.io/cs228-notes/",
   "lang": "en",
   "free": true,
-  "covers": "由 CS228 课程讲义整理成的免费在线教材网站（按 Representation / Inference / Learning 三部分组织，逐节网页可读）。Representation：贝叶斯网络、马尔可夫随机场、条件随机场、有向与无向模型的独立性；Inference：变量消去与推断复杂度、置信传播与 junction tree、MAP 推断（max-sum、graph cuts、LP 松弛、对偶分解）、采样推断（前向/拒绝/重要性采样、MCMC）、变分推断（平均场、边缘多面体）；Learning：有向与无向模型的极大似然、隐变量模型与 EM、结构学习，末尾讲到 VAE。结构建模与学习两路都有，正好覆盖节点 D2 的主体。",
+  "covers": "Free online textbook website compiled from CS228 lecture notes (organized into three parts—Representation / Inference / Learning—readable section by section online). Representation: Bayesian networks, Markov random fields, conditional random fields, independencies in directed and undirected models; Inference: variable elimination and inference complexity, belief propagation and junction trees, MAP inference (max-sum, graph cuts, LP relaxation, dual decomposition), sampling inference (forward/rejection/importance sampling, MCMC), variational inference (mean-field, marginal polytope); Learning: maximum likelihood in directed and undirected models, latent-variable models and EM, structure learning, concluding with VAEs. Covers both structural modeling and learning, directly spanning the bulk of node D2.",
   "verified": true
  },
  "zh_alt": null,

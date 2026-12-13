@@ -2,11 +2,11 @@
  "id": "C.2.2",
  "resource": {
   "tier": "website",
-  "title": "CSE 333 Systems Programming（University of Washington，公开讲义）",
+  "title": "CSE 333 Systems Programming (University of Washington, public lecture notes)",
   "url": "https://courses.cs.washington.edu/courses/cse333/25au/",
   "lang": "en",
   "free": true,
-  "covers": "讲义与作业围绕 C/C++ 系统编程：C 内存模型与指针、malloc/free 等动态内存管理、链接与库和底层 OS 服务的关系、编译/调试/make/内存泄漏检测等工具链，以及网络编程（TCP/IP 客户端与服务器）和 C/C++ 并发（线程、异步 I/O）；课程有大作业逐层递进，24au 讲义目录公开可见并发、线程、进程的讲义 PDF。",
+  "covers": "Lectures and assignments center on C/C++ systems programming: C memory model and pointers, dynamic memory management (malloc/free, etc.), linking and how libraries interact with underlying OS services, toolchains for compiling/debugging/make/memory-leak detection, as well as network programming (TCP/IP clients and servers) and C/C++ concurrency (threads, asynchronous I/O); the course includes progressive major projects, and the 24au lecture index publicly provides PDF lecture notes on concurrency, threads, and processes.",
   "verified": true
  },
  "zh_alt": null,

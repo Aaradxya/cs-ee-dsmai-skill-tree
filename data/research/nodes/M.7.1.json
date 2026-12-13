@@ -2,11 +2,11 @@
  "id": "M.7.1",
  "resource": {
   "tier": "website",
-  "title": "Applied Mathematical Programming — Bradley, Hax & Magnanti（MIT 15.053 Optimization Methods in Business Analytics 的官方在线参考书，分章免费下载）",
+  "title": "Applied Mathematical Programming — Bradley, Hax & Magnanti (official online reference book for MIT 15.053 Optimization Methods in Business Analytics, free chapter-by-chapter download)",
   "url": "https://web.mit.edu/15.053/www/AMP.htm",
   "lang": "en",
   "free": true,
-  "covers": "MIT 15.053 课程网站上放的全书（Addison-Wesley 1977，页面自述 'This book is a reference book for 15.053, Optimization Methods in Business Analytics, taught at MIT'），可按整本或分章下载。章节：1 Mathematical Programming: An Overview；2 Solving Linear Programs（单纯形）；3 Sensitivity Analysis；4 Duality in Linear Programming；5 Mathematical Programming in Practice（建模实务）；6/7 铝业与海运船队的规划案例（扫描版）；8 Network Models；9 Integer Programming；10 海军修船厂案例；11 Dynamic Programming；12 Large-Scale Systems；13 Nonlinear Programming；14 A System for Bank Portfolio Planning；附录 A 向量与矩阵、B 矩阵形式的线性规划、C 最大流标号算法。正好覆盖节点的目标与约束建模、线性规划、对偶、灵敏度分析、网络优化与资源配置（第5章与第14章银行组合规划）。",
+  "covers": "Full book hosted on the MIT 15.053 course website (Addison-Wesley 1977; the page states 'This book is a reference book for 15.053, Optimization Methods in Business Analytics, taught at MIT'), downloadable in full or by chapter. Chapters: 1 Mathematical Programming: An Overview; 2 Solving Linear Programs (simplex); 3 Sensitivity Analysis; 4 Duality in Linear Programming; 5 Mathematical Programming in Practice (modeling practice); 6/7 planning case studies for aluminum and maritime fleets (scanned); 8 Network Models; 9 Integer Programming; 10 Naval shipyard case study; 11 Dynamic Programming; 12 Large-Scale Systems; 13 Nonlinear Programming; 14 A System for Bank Portfolio Planning; Appendix A vectors and matrices, B linear programming in matrix form, C max-flow labeling algorithm. Directly covers objective and constraint modeling, linear programming, duality, sensitivity analysis, network optimization, and resource allocation (Chapters 5 and 14 on bank portfolio planning).",
   "verified": true
  },
  "zh_alt": null,

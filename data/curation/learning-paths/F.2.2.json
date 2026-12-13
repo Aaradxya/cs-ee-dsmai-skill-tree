@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Calendar 逐讲核对：Lec 6 Turing machines、7 Decidability、8 Undecidable problems and Post correspondence problem (PCP)、9 Mapping reducibility and Rice's theorem、10 Self-reference and the recursion theorem；前后为 Lec 3–5 DFA/NFA/正则语言与 Lec 12 起的时间复杂性、NP 完全性、概率图灵机、密码学与量子计算。正好覆盖图灵机、可判定/不可判定、映射归约与递归定理。",
-   "access": "OCW 免费，无需注册；有讲义、6 套习题（OCW 未列习题解答）；本课程无讲课录像。英文字幕不适用（无视频）。",
+   "covers": "Calendar verified lecture by lecture: Lec 6 Turing machines, 7 Decidability, 8 Undecidable problems and Post correspondence problem (PCP), 9 Mapping reducibility and Rice's theorem, 10 Self-reference and the recursion theorem; preceded by Lec 3–5 DFA/NFA/regular languages and followed from Lec 12 onward by time complexity, NP-completeness, probabilistic Turing machines, cryptography, and quantum computation. Covers Turing machines, decidability/undecidability, mapping reducibility, and the recursion theorem.",
+   "access": "Free on OCW, no registration required; lecture notes and 6 problem sets (solutions not listed on OCW); no lecture recordings for this course. English subtitles N/A (no videos).",
    "publisher": "MIT OpenCourseWare（Scott Aaronson）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/pages/calendar/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "授课目标原文：有穷自动机与正则语言、上下文无关文法与下推自动机、丘奇-图灵论题、可判定性、可规约性、时间复杂性；页面未列分讲大纲，未确认含递归定理与不可解度。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Verbatim teaching objectives: finite automata and regular languages, context-free grammars and pushdown automata, Church–Turing thesis, decidability, reducibility, and time complexity; the page does not list a lecture-by-lecture outline, and coverage of the recursion theorem and degrees of unsolvability is unconfirmed.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "北京航空航天大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/BUAA-1473089162",
@@ -47,8 +47,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "部分递归函数与可计算函数的定义（存在图灵机/程序 P 计算）、通用图灵机 Ξ、s-m-n 引理（参数引理：对每个二元部分可计算函数 Θ 存在严格递增可计算 q 使 Φ_{q(x)}(y)=Θ(x,y)）、s-m-n 引理的一般形式，以及递归定理（Recursion Theorem）的陈述与证明：对可计算 g 存在 e 使 Φ_{g(e)}=Φ_e，e 是 g 的不动点，并可由 g 的编号能行得到。",
-   "access": "免费 PDF（39 页，课程讲义，可直接下载），无需注册；简体中文；正文为幻灯片式提要＋证明。",
+   "covers": "Definitions of partial recursive functions and computable functions (existence of a Turing machine/program P computing them), universal Turing machine Ξ, s-m-n lemma (parameter theorem: for every binary partial computable function Θ there exists a strictly increasing computable q such that Φ_{q(x)}(y)=Θ(x,y)), general form of the s-m-n lemma, and statement and proof of the Recursion Theorem: for computable g there exists e such that Φ_{g(e)}=Φ_e, where e is a fixed point of g and can be effectively obtained from an index of g.",
+   "access": "Free PDF (39 pages, lecture notes, directly downloadable), no registration required; Simplified Chinese; body consists of slide-style summaries + proofs.",
    "publisher": "杨睿之（复旦大学哲学学院）；课程参考书《递归论：算法与随机性基础》（复旦大学出版社）与《数理逻辑：证明及其限度》",
    "reupload": false,
    "official_search": "",
@@ -67,8 +67,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "s-m-n 定理与递归定理的应用；递归可枚举集（c.e.）与多一归约 ≤m（含“A 是 c.e. 的当且仅当 A ≤m 0′”）；图灵归约 ≤T 与图灵跃迁（Turing jump），含“X ≤T Y 当且仅当 X′ ≤m Y′”。",
-   "access": "免费 PDF（课程讲义），无需注册；简体中文。",
+   "covers": "Applications of the s-m-n theorem and recursion theorem; recursively enumerable (c.e.) sets and many-one reductions ≤m (including 'A is c.e. iff A ≤m 0′'); Turing reductions ≤T and the Turing jump, including 'X ≤T Y iff X′ ≤m Y′'.",
+   "access": "Free PDF (lecture notes), no registration required; Simplified Chinese.",
    "publisher": "杨睿之（复旦大学哲学学院）",
    "reupload": false,
    "official_search": "",
@@ -82,7 +82,7 @@
  ],
  "topics": [
   {
-   "topic": "Turing机",
+   "topic": "Turing machines",
    "stage": "core",
    "zh": [
     {
@@ -98,10 +98,10 @@
      "extent": "covered"
     }
    ],
-   "note": "北航课程授课目标点名图灵机与可判定性；无分讲大纲，讲次未核。"
+   "note": "Beihang's course objectives name Turing machines and decidability; no lecture-by-lecture syllabus, so lecture numbers are unverified."
   },
   {
-   "topic": "可判定与不可判定问题",
+   "topic": "decidable & undecidable problems",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
    "note": ""
   },
   {
-   "topic": "归约与递归理论",
+   "topic": "reductions & recursion theory",
    "stage": "core",
    "zh": [
     {
@@ -146,7 +146,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有“可规约性”一个词，递归定理/自指没有对应内容。；“归约”这一半由 r7-zh2 给全：先定义 c.e. 集与多一归约 ≤m，给出 A c.e. ⇔ A ≤m 0′ 的刻画（这正是用归约把不可判定性搬到具体问题的工具），再定义图灵归约 ≤T 与图灵跃迁，并给 X ≤T Y ⇔ X′ ≤m Y′ 的关系定理。北航《计算理论》（zh1）只到“可规约性（映射归约）”的概念层，这里补上了 c.e. 集、跃迁与两套归约的相互刻画。；“递归理论”这一半由 r7-zh1 覆盖：先给部分递归函数/可计算函数与通用图灵机的形式定义，再证参数引理（s-m-n）与递归定理（对任意可计算 g 存在 e 使 Φ_{g(e)}=Φ_e，且 e 能行可得）。递归定理是递归论的核心（自指、病毒与自再生系统的理论基础），旧材料没有；与 r7-zh2 的归约部分合起来，正好是“归约与递归理论”的完整入门。"
+   "note": "Chinese only had the single term \"reducibility\", with no content on the recursion theorem/self-reference; the \"reductions\" half is fully provided by r7-zh2: first defining c.e. sets and many-one reduction ≤m, giving the characterization A c.e. ⇔ A ≤m 0′ (the exact tool for transferring undecidability via reductions to concrete problems), then defining Turing reduction ≤T and Turing jump, and proving X ≤T Y ⇔ X′ ≤m Y′. Beihang's Theory of Computation (zh1) only reached the conceptual level of \"reducibility (mapping reduction)\", and this adds c.e. sets, jumps, and the mutual characterization of both reductions; the \"recursion theory\" half is covered by r7-zh1: first giving formal definitions of partial recursive / computable functions and universal Turing machines, then proving the parameter lemma (s-m-n) and the recursion theorem (for any computable g there exists e such that Φ_{g(e)}=Φ_e, with e effectively obtainable). The recursion theorem is the core of recursion theory (the theoretical foundation of self-reference, viruses, and self-reproducing systems), absent from older materials; combined with the reductions part of r7-zh2, this provides a complete introduction to \"reductions and recursion theory\"."
   }
  ],
  "routes": {
@@ -173,7 +173,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Lec 6（图灵机）→7（可判定性）→8（不可判定与 PCP）→9（映射归约与 Rice 定理）→10（自指与递归定理），配 3 套 problem set"
+     "read": "Lec 6 (Turing machines) → 7 (decidability) → 8 (undecidability and PCP) → 9 (mapping reductions and Rice's theorem) → 10 (self-reference and the recursion theorem), paired with 3 problem sets."
     }
    ],
    "gaps": []
@@ -222,7 +222,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "可计算性理论",
- "description": "Turing机、可判定与不可判定问题、归约与递归理论。",
+ "description": "Turing machines; decidable & undecidable problems; reductions & recursion theory",
  "applied_additions": [
   "review/pi-additions/F.2.2.json@88fe6609c8"
  ]

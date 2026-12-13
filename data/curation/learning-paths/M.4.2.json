@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "三维欧氏空间曲线曲面的局部理论：曲线的定义与平面曲线、三维曲线、曲线论基本定理；曲面的定义、切平面与法线；第一／第二基本形式、法曲率、Weingarten 变换、主曲率、Gauss／平均曲率；Gauss 映射、可展曲面、旋转曲面；自然标架运动方程、Riemann 曲率张量记号下的 Gauss 方程、Gauss 绝妙定理、曲面论基本定理；正交活动标架、联络 1-形式、协变微分、Levi-Civita 平行移动、测地线、指数映射、Gauss–Bonnet 公式。",
-   "access": "B 站免费观看，25 讲合集，中文授课；手写讲稿经简介网盘获取；讲授者为个人账号（非学校官方）；字幕未核对。简介另注明“课时原因，有的内容不会涉及或不会讲太细，如渐近线、包络等”。",
+   "covers": "Local theory of curves and surfaces in 3D Euclidean space: definition of curves, plane curves, space curves, fundamental theorem of curve theory; definition of surfaces, tangent planes and normals; first/second fundamental forms, normal curvature, Weingarten map, principal curvatures, Gauss/mean curvature; Gauss map, developable surfaces, surfaces of revolution; motion equations of the natural frame, Gauss equation in Riemann curvature tensor notation, Gauss's Theorema Egregium, fundamental theorem of surface theory; orthonormal moving frames, connection 1-forms, covariant differentiation, Levi-Civita parallel transport, geodesics, exponential map, and Gauss–Bonnet formula.",
+   "access": "Free to watch on Bilibili, 25-lecture playlist, taught in Chinese; handwritten lecture notes available via cloud drive link in the description; lecturer uses a personal account (not university-official); subtitles unchecked. Description also notes that due to class-hour limits, some topics such as asymptotes and envelopes are omitted or not covered in detail.",
    "publisher": "B 站账号“perrogg”（6999 粉）。依据：视频页简介写“主要内容：三维欧氏空间曲线曲面的局部理论。教材：《微分几何》，彭家贵，陈卿，高等教育出版社，2002……手写讲稿: [网盘链接] 提取码: pkh3。视频中的已发现的笔误在讲稿中更正，欢迎指出其他错误”——是讲授者本人在发布自己的课堂录像与手写讲稿，页面版权位标“未经作者授权，禁止转载”，未见转载措辞；账号为个人教师账号，不是学校/院系官方号。",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1g741127bb/",
@@ -31,8 +31,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "可微流形简介 1–18：拓扑流形、地图与图册、C^k 流形与可微映射、切向量与切空间、切映射、子流形、定向、微分形式、流形上的 Stokes 定理；提供一般 n 维流形与切空间的严格处理。",
-   "access": "免费观看与下载 83 讲 MP4；繁体中文授课。影片字幕未核对。",
+   "covers": "Introduction to Differentiable Manifolds 1–18: topological manifolds, charts and atlases, C^k manifolds and differentiable maps, tangent vectors and tangent spaces, tangent maps, submanifolds, orientation, differential forms, and Stokes' theorem on manifolds; provides rigorous treatment of general n-dimensional manifolds and tangent spaces.",
+   "access": "Free to watch and download 83 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：齐震宇）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/105S107",
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Local and global geometry of plane curves；local geometry of hypersurfaces；global geometry of hypersurfaces；geometry of lengths and distances；以曲率概念为核心。附讲义与习题。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments。无影片；影片字幕不适用。",
+   "covers": "Local and global geometry of plane curves; local geometry of hypersurfaces; global geometry of hypersurfaces; geometry of lengths and distances; centered on the concept of curvature. Includes lecture notes and exercises.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Paul Seidel）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/pages/syllabus/",
@@ -65,8 +65,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Differentiable manifolds、vector fields and forms、de Rham theorem、Lie groups 入门、Riemannian manifolds 入门；补 18.950 只讲曲线曲面、不讲一般流形与黎曼几何的缺口。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments。无影片；影片字幕不适用。",
+   "covers": "Differentiable manifolds, vector fields and forms, de Rham theorem, intro to Lie groups, intro to Riemannian manifolds; fills the gap where 18.950 covers only curves and surfaces without general manifolds and Riemannian geometry.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Tomasz Mrowka）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/",
@@ -77,7 +77,7 @@
  ],
  "topics": [
   {
-   "topic": "曲线曲面",
+   "topic": "Curves & surfaces",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 25 讲课程用 03–12 讲完整讲曲线与曲面局部理论；英文 18.950 的曲线／超曲面主题对应。"
+   "note": "The 25-lecture Chinese course uses Lectures 03–12 to thoroughly cover local theory of curves and surfaces; English 18.950's curves/hypersurfaces topics correspond."
   },
   {
-   "topic": "流形",
+   "topic": "manifolds",
    "stage": "core",
    "zh": [
     {
@@ -118,14 +118,14 @@
     },
     {
      "source": "en1",
-     "section": "hypersurfaces（二维／超曲面版本）",
+     "section": "hypersurfaces (2D / hypersurface version)",
      "extent": "partial"
     }
    ],
-   "note": "「流形」按一般 n 维可微流形理解：中文由台大《分析》的可微流形 18 讲覆盖，英文由 18.965 覆盖；曲面课只给二维例子，标 partial。"
+   "note": "\"Manifolds\" are understood as general n-dimensional differentiable manifolds: covered on the Chinese side by the 18 lectures on differentiable manifolds in NTU's Analysis and on the English side by 18.965; the surface course only gives 2D examples and is marked partial."
   },
   {
-   "topic": "切空间",
+   "topic": "tangent spaces",
    "stage": "core",
    "zh": [
     {
@@ -142,19 +142,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "vector fields and forms（切空间／切向量场）",
+     "section": "vector fields and forms (tangent spaces / tangent vector fields)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "local geometry of hypersurfaces（切平面）",
+     "section": "local geometry of hypersurfaces (tangent planes)",
      "extent": "covered"
     }
    ],
-   "note": "切空间在中文流形讲次与曲面课的切平面都有；英文 18.965 的 vector fields/forms 与 18.950 的 hypersurface 切平面对应。"
+   "note": "Tangent spaces appear in both Chinese manifold lectures and tangent planes in the curves-and-surfaces course; English 18.965's vector fields/forms and 18.950's tangent planes to hypersurfaces correspond."
   },
   {
-   "topic": "度量",
+   "topic": "metrics",
    "stage": "core",
    "zh": [
     {
@@ -166,19 +166,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Geometry of lengths and distances（first fundamental form／度量）",
+     "section": "Geometry of lengths and distances (first fundamental form / metric)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Riemannian manifolds（度量）",
+     "section": "Riemannian manifolds (metrics)",
      "extent": "covered"
     }
    ],
-   "note": "度量按第一基本形式／黎曼度量理解；中文第 7 讲与第 20 讲等距／共形变换，英文 18.950 的 lengths and distances 与 18.965 的 Riemannian manifolds 对应。"
+   "note": "Metrics are understood as first fundamental form / Riemannian metrics; Chinese Lectures 7 and 20 cover isometries / conformal maps, corresponding to English 18.950's lengths and distances and 18.965's Riemannian manifolds."
   },
   {
-   "topic": "联络与曲率",
+   "topic": "connections & curvature",
    "stage": "core",
    "zh": [
     {
@@ -195,11 +195,11 @@
     },
     {
      "source": "en2",
-     "section": "Riemannian manifolds（联络与曲率入门）",
+     "section": "Riemannian manifolds (introduction to connections and curvature)",
      "extent": "covered"
     }
    ],
-   "note": "中文课程明确讲联络 1-形式、协变微分、平行移动、Riemann 曲率张量与 Gauss–Bonnet；英文 18.950 以曲率为核心，18.965 补黎曼流形入门。"
+   "note": "The Chinese course explicitly covers connection 1-forms, covariant differentiation, parallel transport, the Riemann curvature tensor, and Gauss–Bonnet; English 18.950 centers on curvature, and 18.965 adds an introduction to Riemannian manifolds."
   }
  ],
  "routes": {
@@ -284,7 +284,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "微分几何",
- "description": "曲线曲面、流形、切空间、度量、联络与曲率。",
+ "description": "Curves & surfaces; manifolds; tangent spaces; metrics; connections & curvature",
  "applied_additions": [
   "review/pi-additions/M.4.2.json"
  ]

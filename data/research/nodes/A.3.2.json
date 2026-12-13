@@ -2,11 +2,11 @@
  "id": "A.3.2",
  "resource": {
   "tier": "website",
-  "title": "First Principles of Computer Vision（Shree Nayar, Columbia 免费公开课站）",
+  "title": "First Principles of Computer Vision (Shree Nayar, Columbia free public course site)",
   "url": "https://fpcv.cs.columbia.edu/",
   "lang": "en",
   "free": true,
-  "covers": "按主题组织的免费系列讲座 + 专论（monographs），官方写明 'designed for students ... who have no prior knowledge of computer vision'。涵盖：成像（针孔/透镜/景深、传感器、色彩与 HDR）、二值图像、图像处理 I/II（卷积与线性/非线性滤波、模板匹配、傅里叶变换与卷积定理、频域滤波、去卷积、采样与混叠）、特征（梯度/Laplacian/Canny 边缘、角点、主动轮廓、Hough、SIFT）、图像拼接（2x2/3x3 变换、单应、RANSAC、warping/blending）、人脸检测（Haar、积分图、最近邻、SVM）、重建 I（辐射度、BRDF、光度立体、shape from shading、离焦深度、结构光/ToF）、重建 II（相机标定、极线几何、双目深度）、光流、Structure from Motion（观测矩阵秩、Tomasi-Kanade 分解）、跟踪、分割（k-means、mean-shift、图割）、外观匹配与 PCA、神经网络与反向传播。对应节点的滤波、变换、检测、分割、三维理解（重建/SfM/双目）。",
+  "covers": "Free topic-organized lecture series + monographs, officially stated as \"designed for students ... who have no prior knowledge of computer vision\". Covers: imaging (pinhole/lenses/depth of field, sensors, color and HDR), binary images, image processing I/II (convolution and linear/nonlinear filtering, template matching, Fourier transform and convolution theorem, frequency-domain filtering, deconvolution, sampling and aliasing), features (gradients/Laplacian/Canny edges, corners, active contours, Hough, SIFT), image stitching (2x2/3x3 transforms, homography, RANSAC, warping/blending), face detection (Haar, integral images, nearest neighbor, SVM), reconstruction I (radiometry, BRDF, photometric stereo, shape from shading, depth from defocus, structured light/ToF), reconstruction II (camera calibration, epipolar geometry, stereo depth), optical flow, Structure from Motion (observation matrix rank, Tomasi–Kanade factorization), tracking, segmentation (k-means, mean-shift, graph cuts), appearance matching and PCA, and neural networks and backpropagation. Corresponds to filtering, transforms, detection, segmentation, and 3D understanding (reconstruction/SfM/stereo) in the node.",
   "verified": true
  },
  "zh_alt": null,
@@ -86,8 +86,8 @@
      "quote": "[2] You must have gotten a 5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent."
     }
    ],
-   "reason": "CMU 16-385 官方 Prerequisites 把 15-122 Principles of Imperative Computation 列为必修先修（两套课程组合里都含 15-122）；15-122 官方 syllabus 先修「5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent」。即 16-385 → 15-122 → 15-112 = P.1.1。",
-   "limits": "16-385 里 15-122 更直接对应 P.2.2（节点已这样映射）；P.1.1 这一环靠 15-122 自己的先修（15-112/AP CS A）成立，是两跳链。视觉课作业要写代码，P.1.1 属入门层必需。"
+   "reason": "CMU 16-385 official Prerequisites list 15-122 Principles of Imperative Computation as a required prerequisite (included in both course combinations); the official 15-122 syllabus requires \"5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent.\" Thus 16-385 → 15-122 → 15-112 = P.1.1.",
+   "limits": "In 16-385, 15-122 maps more directly to P.2.2 (already mapped at the node); the P.1.1 link holds via 15-122's own prerequisite (15-112 / AP CS A) as a two-hop chain. Computer vision assignments require writing code, so P.1.1 is essential at the introductory level."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

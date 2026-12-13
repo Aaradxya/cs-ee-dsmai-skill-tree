@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 课程页含 Lecture Notes（按周组织）、Problem Sets 与解答、考试。官方描述：'an advanced introduction to numerical linear algebra and related numerical methods. Topics include direct and iterative methods for linear systems, eigenvalue decompositions and QR/SVD factorizations, stability and accuracy of numerical algorithms, the IEEE floating-point standard, sparse and structured matrices, and linear algebra software'，另可能涉及内存层次与 cache、数值积分、FFT、灵敏度分析 —— 正对节点的浮点数、条件数/后向稳定性、直接与迭代线性求解、特征值计算。课程用 Julia（'little or no prior experience required'）。层次在 OCW 标 Graduate，但先修只要 18.06，内容自洽，是这门课最标准的免费讲义来源。",
+  "covers": "OCW course page includes Lecture Notes (organized by week), Problem Sets with solutions, and exams. Official description: 'an advanced introduction to numerical linear algebra and related numerical methods. Topics include direct and iterative methods for linear systems, eigenvalue decompositions and QR/SVD factorizations, stability and accuracy of numerical algorithms, the IEEE floating-point standard, sparse and structured matrices, and linear algebra software', and may also touch on memory hierarchy and cache, numerical integration, FFT, and sensitivity analysis — matching the node's floating-point arithmetic, condition numbers/backward stability, direct and iterative linear solvers, and eigenvalue computation. Uses Julia ('little or no prior experience required'). Listed as Graduate on OCW, but the only prerequisite is 18.06; the content is self-contained and serves as the most standard free lecture-note source for this subject.",
   "verified": true
  },
  "zh_alt": null,

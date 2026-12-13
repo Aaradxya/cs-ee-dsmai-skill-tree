@@ -2,12 +2,12 @@
  "id": "E.1.6",
  "resource": {
   "tier": "website",
-  "title": "LearnEMC — EMC Resources（分级的电磁兼容教程站点）",
+  "title": "LearnEMC — EMC Resources (tiered electromagnetic compatibility tutorial site)",
   "url": "https://learnemc.com/",
   "lang": "en",
   "free": true,
-  "access": "免费浏览，无需注册。注意：站内《Electromagnetic Compatibility Course Notes》一书现在改为 Lulu/站内下单的付费印刷书（页面原文 'Available Now!'、'there are currently two options available for ordering this book'），免费的是站上的分级教程与资源页；部分 Level 页自述『still under construction』",
-  "covers": "首页分级目录对应简介：电磁干扰三要素与四种耦合机制、发射与抗扰度测试布置与要求、寄生参数（互容/对地电容/互感/自感/线阻）、辐射机理、时域与频域波形、传播时延与信号完整性、串扰（电缆与板内）、共模/差模与模式转换、接地（安全地/电路地/EMC 地）、滤波、屏蔽、PCB 布局与叠层、系统级（机箱、线缆、连接器）。不覆盖：EMC 标准条文与限值的逐项解读只到测试布置层面；电源分配网络 PDN 与眼图/时序预算没有单列章节",
+  "access": "Free to browse, no registration required. Note: the book Electromagnetic Compatibility Course Notes on the site is now a paid print book via Lulu/on-site ordering (page reads 'Available Now!' and 'there are currently two options available for ordering this book'); what is free on the site are the tiered tutorials and resource pages, with some Level pages stating 'still under construction'.",
+  "covers": "Summary corresponding to the homepage tiered directory: three elements of EMI and four coupling mechanisms, emissions and immunity test setups and requirements, parasitics (mutual capacitance/capacitance to ground/mutual inductance/self-inductance/trace resistance), radiation mechanisms, time- and frequency-domain waveforms, propagation delay and signal integrity, crosstalk (cable and on-board), common-mode/differential-mode and mode conversion, grounding (safety/circuit/EMC ground), filtering, shielding, PCB layout and stackup, and system-level topics (enclosures, cables, connectors). Not covered: item-by-item interpretation of EMC standard clauses and limits stops at test setups; power distribution networks (PDN) and eye-diagram/timing budgets have no dedicated chapters.",
   "publisher": "",
   "subtitles": "",
   "verified": true

@@ -1,19 +1,19 @@
 {
  "id": "I.1.4",
  "name": "信息技术项目管理",
- "description": "范围、进度、资源、成本、风险、沟通、质量和利益相关者。",
+ "description": "Scope; scheduling; resources; cost; risk; communication; quality & stakeholders",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "1.040 Project Management（MIT OCW，Spring 2004；讲义、日程、项目作业）",
+   "title": "1.040 Project Management (MIT OCW, Spring 2004; lecture notes, calendar, project assignments)",
    "url": "https://ocw.mit.edu/courses/1-040-project-management-spring-2004/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "以 project life-cycle 的 organizing / planning / monitoring / controlling / learning 为框架：组织与 OBS、WBS 与成本分解、CPM/PDM/PERT 进度、Resource Loading、Earned Value、变更控制、Risk Management、Quality Monitoring，案例面向建筑/工程（A/E/C）。",
-   "access": "OCW 免费公开讲义、日程与项目作业，无需注册；英文。",
+   "covers": "Structured around the project life-cycle of organizing / planning / monitoring / controlling / learning: organization and OBS, WBS and cost breakdown, CPM/PDM/PERT scheduling, Resource Loading, Earned Value, change control, Risk Management, and Quality Monitoring, with case studies focused on architecture/engineering/construction (A/E/C).",
+   "access": "Free lecture notes, schedule, and project assignments on OCW, no registration required; in English.",
    "publisher": "MIT / Civil and Environmental Engineering",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/1-040-project-management-spring-2004/pages/syllabus/",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "第1章 项目与项目管理；第2章 项目组织与项目团队；第3章 项目计划与控制（启动与目标、范围分解、时间计划、资源与费用计划、进度控制、验收管理）；第4章 项目综合管理（利益相关者、质量、采购、信息与沟通、冲突、风险管理）；第5章 成功项目管理的应用与案例。",
-   "access": "中国大学MOOC 免费注册学习；页面说明可申请 IPMP D 级证书/在线认证考试（付费）；视频按学期开放，字幕未核对。",
+   "covers": "Ch. 1 projects and project management; Ch. 2 project organization and project teams; Ch. 3 project planning and control (initiation and objectives, scope decomposition, schedule planning, resource and cost planning, progress control, acceptance management); Ch. 4 integrated project management (stakeholders, quality, procurement, information and communications, conflict, risk management); Ch. 5 applications and case studies of successful project management.",
+   "access": "Free to study on Chinese University MOOC upon registration; page notes eligibility to apply for IPMP Level D certification / online certification exam (paid); videos open by term, subtitles unchecked.",
    "publisher": "西北工业大学 / 白思俊、郭云涛等",
    "evidence": {
     "url": "https://www.icourse163.org/course/NWPU-1003729004",
@@ -41,13 +41,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Project Management – 2nd Edition, Chapter 15: Communications Planning（Adrienne Watt 等，BCcampus 开放教材，CC BY）",
+   "title": "Project Management – 2nd Edition, Chapter 15: Communications Planning (Adrienne Watt et al., BCcampus open textbook, CC BY)",
    "url": "https://opentextbc.ca/projectmanagement/chapter/chapter-15-communications-planning-project-management/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "沟通规划：什么是沟通计划、为什么需要它；沟通模型中的发送者/接收者/渠道与沟通复杂度；新沟通技术的取舍（是否带来竞争优势、团队能否快速掌握）；沟通计划模板（Figure 15.2 Communications Plan Template）及按干系人分配信息、频率与责任；章末附改编来源与许可。",
-   "access": "免费在线阅读，CC BY-NC-SA 4.0（部分图表另有许可），无需注册；英文。",
+   "covers": "Communications planning: what a communications plan is and why it is needed; senders/receivers/channels and communication complexity in the communication model; trade-offs of new communication technologies (whether they bring competitive advantage and whether the team can adopt them quickly); communications plan template (Figure 15.2 Communications Plan Template) and assigning information, frequency, and responsibility by stakeholder; adaptation sources and licensing at chapter end.",
+   "access": "Free online reading, CC BY-NC-SA 4.0 (some figures under separate licenses), no registration required; in English.",
    "publisher": "Adrienne Watt（Douglas College）等，BCcampus Open Education / Pressbooks",
    "reupload": false,
    "official_search": "",
@@ -61,13 +61,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Project Management – 2nd Edition, Chapter 14: Quality Planning 与 Chapter 5: Stakeholder Management（同上开放教材）",
+   "title": "Project Management – 2nd Edition, Chapter 14: Quality Planning and Chapter 5: Stakeholder Management (same open textbook as above)",
    "url": "https://opentextbc.ca/projectmanagement/chapter/chapter-14-quality-planning-project-management/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 14 章质量规划：项目管理的质量定义（客户满意、适用性 fitness to use、符合需求 conformance to requirements）、质量方针与组织/法规约束、质量与等级（quality and grade）的区别、质量测量活动与测试设计、质量成本；第 5 章干系人管理：干系人识别与角色、干系人分析模板（姓名/角色、重要程度、增强支持的战略）、用沟通计划维系干系人支持、干系人沟通模板。",
-   "access": "免费在线阅读，CC BY-NC-SA 4.0；英文。",
+   "covers": "Ch. 14 Quality Planning: project management definitions of quality (customer satisfaction, fitness to use, conformance to requirements), quality policy and organizational/regulatory constraints, distinction between quality and grade, quality measurement activities and test design, cost of quality; Ch. 5 Stakeholder Management: stakeholder identification and roles, stakeholder analysis template (name/role, level of importance, strategy for increasing support), maintaining stakeholder support through a communications plan, and stakeholder communication template.",
+   "access": "Free online reading, CC BY-NC-SA 4.0; in English.",
    "publisher": "Adrienne Watt、Merrie Barron、Andrew Barron、Erin Palmer、Jose Solera 等，BCcampus Open Education",
    "reupload": false,
    "official_search": "",
@@ -81,7 +81,7 @@
  ],
  "topics": [
   {
-   "topic": "范围",
+   "topic": "Scope",
    "stage": "core",
    "zh": [
     {
@@ -93,14 +93,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Planning：WBS 与 scope 定义",
+     "section": "Planning: WBS and scope definition",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "进度",
+   "topic": "scheduling",
    "stage": "core",
    "zh": [
     {
@@ -119,7 +119,7 @@
    "note": ""
   },
   {
-   "topic": "资源",
+   "topic": "resources",
    "stage": "core",
    "zh": [
     {
@@ -138,7 +138,7 @@
    "note": ""
   },
   {
-   "topic": "成本",
+   "topic": "cost",
    "stage": "core",
    "zh": [
     {
@@ -150,14 +150,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "成本分解与 Earned Value",
+     "section": "Cost breakdown and Earned Value",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "风险",
+   "topic": "risk",
    "stage": "core",
    "zh": [
     {
@@ -176,7 +176,7 @@
    "note": ""
   },
   {
-   "topic": "沟通",
+   "topic": "communication",
    "stage": "core",
    "zh": [
     {
@@ -188,19 +188,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "组织与团队部分涉及沟通，无沟通管理专章",
+     "section": "Communication is touched on in the organizations and teams section; no dedicated communication management chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Chapter 15 Communications Planning：沟通计划、沟通渠道与技术取舍、沟通计划模板",
+     "section": "Chapter 15 Communications Planning: communications plan, communication channels and technology trade-offs, communications plan template",
      "extent": "covered"
     }
    ],
-   "note": "中文把信息沟通与冲突管理列为独立内容；英文 1.040 偏工程控制，沟通散在组织部分。；英文缺口是“沟通”：MIT 1.040 偏工程控制，沟通只在组织/团队部分带过。r7-en1 第 15 章是专门的沟通规划章：说明沟通计划要覆盖谁、什么信息、什么频率、由谁负责，讨论沟通渠道与新技术的取舍（成本/时间/错误 vs 团队学习成本），并给出可填的沟通计划模板。沟通管理的“规划—渠道—责任分配”三件事都有。"
+   "note": "Chinese lists information communication and conflict management as standalone content; English 1.040 focuses on engineering control with communication scattered in the organization section; the English gap is \"communication\": MIT 1.040 focuses on engineering control and only touches on communication in the organization/team sections. r7-en1 Ch. 15 is a dedicated communication-planning chapter: explaining who the communication plan covers, what information, at what frequency, and who is responsible; discussing tradeoffs between communication channels and new technologies (cost/time/errors vs. team learning cost); and providing a fillable communication-plan template. All three parts of communication management—planning, channels, and responsibility assignment—are present."
   },
   {
-   "topic": "质量和利益相关者",
+   "topic": "quality & stakeholders",
    "stage": "core",
    "zh": [
     {
@@ -212,16 +212,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Quality Monitoring 有；利益相关者无专章",
+     "section": "Covers Quality Monitoring; no dedicated chapter on stakeholders",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Chapter 14 Quality Planning（质量定义、质量方针、质量与等级、测量与测试）+ Chapter 5 Stakeholder Management（识别、分析模板、增强支持战略）",
+     "section": "Chapter 14 Quality Planning (quality definition, quality policy, quality vs. grade, measurement and testing) + Chapter 5 Stakeholder Management (identification, analysis template, strategies for building support)",
      "extent": "covered"
     }
    ],
-   "note": "英文缺口是“质量和利益相关者”。r7-en2 第 14 章从“客户满意/适用性/符合需求”三面定义质量，讲质量方针与质量规划、质量与等级的区别、质量测量活动与质量成本；第 5 章讲干系人识别与角色、干系人分析模板（重要程度、增强支持的战略）以及用沟通计划维持支持。两章分别覆盖质量与干系人，且第 5 章把沟通接回第 15 章，形成闭环。"
+   "note": "The English gaps are \"quality and stakeholders\". r7-en2 Ch. 14 defines quality from three angles (customer satisfaction / fitness for use / conformance to requirements) and covers quality policy and planning, quality vs. grade, quality-measurement activities, and cost of quality; Ch. 5 covers stakeholder identification and roles, a stakeholder-analysis template (importance, strategies to build support), and sustaining support via communication plans. Together the two chapters cover quality and stakeholders, and Ch. 5 ties communication back to Ch. 15 to form a closed loop."
   }
  ],
  "routes": {
@@ -240,15 +240,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 organizing → planning → monitoring → controlling → learning 读讲义，做 WBS/CPM/Earned Value 练习，并用 A/E/C 案例换成一个 IT 交付案例。"
+     "read": "Read lecture notes following organizing → planning → monitoring → controlling → learning, do the WBS/CPM/Earned Value exercises, and adapt an A/E/C case study into an IT delivery case."
     },
     {
      "source": "r7-en1",
-     "read": "读第 15 章：先写一份沟通计划（干系人/信息/频率/渠道/负责人/反馈方式），再用章里的问题清单评估是否引入新沟通技术，最后对照 Figure 15.2 模板补齐缺项。"
+     "read": "Read Ch. 15: first draft a communications plan (stakeholder/information/frequency/channel/owner/feedback mechanism), then use the chapter's checklist to evaluate whether to adopt new communication technologies, and finally fill in any missing items against the Figure 15.2 template."
     },
     {
      "source": "r7-en2",
-     "read": "读第 14 章：把质量写成可测量的指标（客户满意、适用性、符合需求各一条），区分 quality 与 grade，列出质量成本项；读第 5 章：用 Table 5.2 模板为你的项目做一次干系人分析（角色、重要程度、增强支持的战略），并把结果接进第 15 章的沟通计划。"
+     "read": "Read Ch. 14: translate quality into measurable metrics (one each for customer satisfaction, fitness for use, and conformance to requirements), distinguish quality from grade, and list cost-of-quality items; read Ch. 5: use the Table 5.2 template to conduct a stakeholder analysis for your project (role, importance, strategy to build support) and feed the results into the Ch. 15 communications plan."
     }
    ],
    "gaps": []

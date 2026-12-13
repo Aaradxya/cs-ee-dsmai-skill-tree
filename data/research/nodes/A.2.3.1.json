@@ -2,11 +2,11 @@
  "id": "A.2.3.1",
  "resource": {
   "tier": "website",
-  "title": "Dive into Deep Learning（d2l.ai，交互式在线教材，按架构分章 + 可运行代码）",
+  "title": "Dive into Deep Learning (d2l.ai, interactive online textbook organized by architecture + runnable code)",
   "url": "https://d2l.ai/",
   "lang": "en",
   "free": true,
-  "covers": "免费在线教材网站，正文可在浏览器逐节读，每节配 PyTorch/MXNet notebook。按架构铺开：第 5 章多层感知机（含 5.3 前向/反向传播与计算图、5.6 dropout）、第 6 章 Builders' Guide（自己搭层与训练循环）、第 7–8 章卷积网络与现代 CNN（VGG/ResNet 等设计模式）、第 9–10 章循环网络与现代 RNN（LSTM/GRU、seq2seq）、第 11 章注意力机制与 Transformer（含自注意力、位置编码）、第 14 章计算机视觉（数据增广、微调、目标检测、风格迁移）、第 15–16 章 NLP 预训练（word2vec、BERT 式预训练——即自监督表征学习的一支）。图神经网络（GNN）不在其覆盖范围，属该资源之外。",
+  "covers": "Free online textbook site readable section-by-section in the browser, with PyTorch/MXNet notebooks in every section. Organized by architecture: Ch. 5 Multilayer Perceptrons (including 5.3 forward/backward propagation and computational graphs, 5.6 dropout), Ch. 6 Builders' Guide (custom layers and training loops), Ch. 7–8 Convolutional Networks and Modern CNNs (VGG/ResNet design patterns), Ch. 9–10 Recurrent Networks and Modern RNNs (LSTM/GRU, seq2seq), Ch. 11 Attention Mechanisms and Transformers (including self-attention and positional encoding), Ch. 14 Computer Vision (data augmentation, fine-tuning, object detection, style transfer), Ch. 15–16 NLP Pretraining (word2vec, BERT-style pretraining—a branch of self-supervised representation learning). Graph neural networks (GNNs) are not covered and fall outside this resource.",
   "verified": true
  },
  "zh_alt": null,
@@ -80,8 +80,8 @@
      "quote": "Lecture 3: Regularization and Optimization … Lecture 4: Neural Networks and Backpropagation … Lecture 5: Image Classification with CNNs … Lecture 7: Recurrent Neural Networks … Lecture 8: Attention and Transformers"
     }
    ],
-   "reason": "Stanford cs231n（Spring 2026）课表：Lecture 3 Regularization and Optimization、Lecture 4 Neural Networks and Backpropagation 在前；Lecture 5 Image Classification with CNNs、Lecture 7 Recurrent Neural Networks、Lecture 8 Attention and Transformers 在后。同一门课先讲优化/正则、MLP 与反向传播（A.2.3），再讲各类架构（A.2.3.1）。",
-   "limits": "CS224N / CS231n 的先修段都没有把「深度学习」写成必修先修（CS224N 只说已有 ML/DL 基础会更轻松，但可以不带），所以只能靠同课顺序；原 candidate_check 给的建议是 recommended，与本判定方向一致。节点资源 d2l 也是按「先训练/反向传播、再架构」组织章节，但那属教材顺序，不作依据。"
+   "reason": "Stanford cs231n (Spring 2026) schedule: Lecture 3 Regularization and Optimization and Lecture 4 Neural Networks and Backpropagation precede Lecture 5 Image Classification with CNNs, Lecture 7 Recurrent Neural Networks, and Lecture 8 Attention and Transformers. Within the same course, optimization/regularization, MLPs, and backpropagation (A.2.3) are taught before the various architectures (A.2.3.1).",
+   "limits": "Neither CS224N nor CS231n lists \"deep learning\" as a required prerequisite in their prerequisites sections (CS224N only notes that prior ML/DL background makes it easier, though it is not strictly needed), so only within-course ordering applies; the original candidate_check recommended \"recommended,\" consistent with this decision. Node resource d2l also organizes chapters as \"training/backpropagation first, architectures second,\" but that is textbook ordering and not used as evidence."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

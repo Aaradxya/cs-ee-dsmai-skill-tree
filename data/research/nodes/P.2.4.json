@@ -2,11 +2,11 @@
  "id": "P.2.4",
  "resource": {
   "tier": "website",
-  "title": "The Missing Semester of Your CS Education（MIT，2026 版课程网站，视频+讲义全公开）",
+  "title": "The Missing Semester of Your CS Education (MIT, 2026 edition course website, videos + lecture notes all public)",
   "url": "https://missing.csail.mit.edu/",
   "lang": "en",
   "free": true,
-  "covers": "2026 版 syllabus 逐讲：Course Overview + Introduction to the Shell、Command-line Environment（shell 脚本、alias、dotfiles）、Development Environment and Tools、Debugging and Profiling（gdb/valgrind/perf 与性能剖析）、Version Control and Git、Packaging and Shipping Code（包管理、依赖、发布）、Agentic Coding、Beyond the Code、Code Quality；每讲配讲义与视频，往届还有 Data Wrangling、Security and Cryptography 等专题。站点首页写明『We’ll teach you how to master the command-line, use a powerful text editor, use fancy features of version control systems』，正好是节点里的 Git、调试器、构建/包管理与自动化工作流。",
+  "covers": "2026 edition syllabus lecture by lecture: Course Overview + Introduction to the Shell, Command-line Environment (shell scripting, aliases, dotfiles), Development Environment and Tools, Debugging and Profiling (gdb/valgrind/perf and profiling), Version Control and Git, Packaging and Shipping Code (package management, dependencies, releases), Agentic Coding, Beyond the Code, Code Quality; each lecture comes with notes and videos, and past terms also include topics like Data Wrangling, Security and Cryptography, etc. The homepage states \"We’ll teach you how to master the command-line, use a powerful text editor, use fancy features of version control systems\", aligning directly with Git, debuggers, build/package management, and automated workflows in the node.",
   "verified": true
  },
  "zh_alt": null,

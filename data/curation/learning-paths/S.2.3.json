@@ -1,19 +1,19 @@
 {
  "id": "S.2.3",
  "name": "移动应用与设备安全",
- "description": "移动平台与沙箱、权限与设备身份、应用数据与通信保护、移动应用威胁建模与测试。",
+ "description": "Mobile platforms & sandboxes; permissions & device identity; app data & communication protection; mobile app threat modeling & testing",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "OWASP Mobile Application Security（MASVS / MASTG / MASWE，官方免费在线）",
+   "title": "OWASP Mobile Application Security (MASVS / MASTG / MASWE, official free online)",
    "url": "https://mas.owasp.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "MASVS 按 MASVS-STORAGE、MASVS-CRYPTO、MASVS-AUTH、MASVS-NETWORK、MASVS-PLATFORM、MASVS-CODE、MASVS-RESILIENCE、MASVS-PRIVACY 组织；MASTG 给 Android/iOS 两条测试线（平台交互、Keystore/Keychain、生物识别、attestation、TLS 与证书固定、存储加密、Root/Jailbreak 检测）；MASWE 给弱点分类，MAS Profiles 给 L1/L2/R 的测试范围。",
-   "access": "免费在线（CC BY-SA），无需注册；动手需要 Android/iOS 设备或模拟器与 Frida/objection 等工具。英文。",
+   "covers": "MASVS is organized into MASVS-STORAGE, MASVS-CRYPTO, MASVS-AUTH, MASVS-NETWORK, MASVS-PLATFORM, MASVS-CODE, MASVS-RESILIENCE, and MASVS-PRIVACY; MASTG provides dual Android/iOS testing tracks (platform interaction, Keystore/Keychain, biometrics, attestation, TLS and certificate pinning, storage encryption, root/jailbreak detection); MASWE provides weakness categorization, and MAS Profiles define testing scope for L1/L2/R.",
+   "access": "Free online (CC BY-SA), no registration required; hands-on work requires an Android/iOS device or emulator and tools like Frida/objection. In English.",
    "publisher": "OWASP Mobile Application Security 项目",
    "evidence": {
     "url": "https://mas.owasp.org/",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "APK 构建/打包/签名流程与 APK 文件结构（AndroidManifest 组件与权限声明、classes.dex、resources.arsc、META-INF 签名），以及 Android 逆向/调试条目；讲应用结构与分析，不讲 MASVS 的域化测试、Keystore/attestation。",
-   "access": "免费在线阅读（社区维护）；中文页面，随站点更新。",
+   "covers": "APK build/packaging/signing flow and APK file structure (AndroidManifest component and permission declarations, classes.dex, resources.arsc, META-INF signatures), plus Android reverse-engineering/debugging topics; covers app structure and analysis, not MASVS domain-based testing or Keystore/attestation.",
+   "access": "Free online reading (community-maintained); Chinese pages, updated with the site.",
    "publisher": "CTF Wiki 社区",
    "evidence": {
     "url": "https://ctf-wiki.org/android/basic_develop/basic_develop/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程 7 个单元中的“Android 安全实践”和“软件逆向安全实践”两个单元；覆盖移动应用分析与攻防的入门操作，不含 MASVS 域化清单、Keystore/生物识别/attestation 与 iOS。",
-   "access": "中国大学MOOC 免费注册学习；单元制考核（必修2+选修2+自选1），认证证书可能收费；视频按学期开放，字幕未核对。",
+   "covers": "Two units out of the course's 7 units: \"Android Security Practice\" and \"Software Reverse Engineering Security Practice\"; covers introductory operations in mobile app analysis and offense/defense, excluding MASVS domain checklists, Keystore/biometrics/attestation, and iOS.",
+   "access": "Free to study on Chinese University MOOC upon registration; module-based assessment (2 required + 2 elective + 1 self-selected), verified certificate may charge a fee; videos open by term, subtitles unchecked.",
    "publisher": "北京理工大学 罗森林团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1206619844",
@@ -63,8 +63,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "12 章：分析环境与逆向工具、Dalvik 字节码、APK/DEX/ARSC/META-INF 格式、静态与动态分析、Hook 与注入（含绕过 SSL Pinning）、软件保护（混淆/完整性校验/反调试/Root 检测）、软件壳。偏逆向与加固，不含设备身份（Keystore/生物识别/attestation）与测试标准。",
-   "access": "出版社商品页与完整目录可核，全文需购买；核实时页面显示无库存。未购买。",
+   "covers": "12 chapters: analysis environment and reverse-engineering tools, Dalvik bytecode, APK/DEX/ARSC/META-INF formats, static and dynamic analysis, hooking and injection (including SSL Pinning bypass), software protection (obfuscation/integrity checks/anti-debugging/Root detection), and packers. Focused on reverse engineering and hardening; excludes device identity (Keystore/biometrics/attestation) and testing standards.",
+   "access": "Publisher's product page and full table of contents are verifiable, while full text requires purchase; the page showed out of stock at verification time. Not purchased.",
    "publisher": "电子工业出版社 / 丰生强",
    "evidence": {
     "url": "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=53531",
@@ -83,8 +83,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "移动平台沙箱的内核实现：每个应用分配唯一 UID 并在自己进程中运行，内核用 Linux UID/GID 实现内核级应用沙盒，默认应用之间不能互相交互；保护机制的演进（Android 5.0 SELinux 提供 MAC 隔离系统与应用；6.0 跨用户边界隔离并把应用家目录默认权限由 751 改 700；8.0 全部应用跑 seccomp-bpf 系统调用过滤；9.0 targetSdk≥28 的非特权应用各自独立 SELinux 沙盒；10.0 过滤外部存储视图）；共享文件的正确做法（ContentProvider、MediaStore）与“把应用数据设为所有人可读”为何危险。",
-   "access": "免费中文文档（AOSP 官方站点简体中文），无需注册；无视频；面向平台开发者/ROM 维护者，术语偏底层。",
+   "covers": "Kernel implementation of mobile platform sandboxing: each app is assigned a unique UID and runs in its own process, with the kernel using Linux UID/GID for kernel-level application sandboxing so apps cannot interact by default; evolution of protection mechanisms (Android 5.0 SELinux MAC isolating system and apps; 6.0 cross-user boundary isolation and tightening default app home directory permissions from 751 to 700; 8.0 seccomp-bpf syscall filtering for all apps; 9.0 separate SELinux sandboxes for non-privileged apps with targetSdk≥28; 10.0 filtered external storage views); proper ways to share files (ContentProvider, MediaStore) and why making app data world-readable is dangerous.",
+   "access": "Free Chinese documentation (Simplified Chinese on the official AOSP site), no registration required; no videos; aimed at platform developers/ROM maintainers with low-level terminology.",
    "publisher": "Google / Android Open Source Project（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -102,8 +102,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "设备身份与密钥保护：由硬件支持的密钥库（TEE/StrongBox 中生成与保存密钥）、密钥认证与 ID 认证（attestation）、版本绑定（version binding，绑定到系统版本/补丁级别）、授权标记（auth-bound，如用户认证后才能使用密钥）；文档页还并列给出生物识别（指纹/人脸 HIDL 与“衡量生物识别安全性”）与 DICE 等相邻机制。",
-   "access": "免费中文文档（AOSP 官方站点简体中文），无需注册；无视频。",
+   "covers": "Device identity and key protection: hardware-backed keystores (generating and storing keys inside TEE/StrongBox), key attestation and ID attestation, version binding (binding keys to OS version/patch level), authorization-bound keys (requiring user authentication before key use); the documentation page also lists adjacent mechanisms such as biometrics (fingerprint/face HIDL and \"measuring biometric security\") and DICE.",
+   "access": "Free Chinese documentation (Simplified Chinese on the official AOSP site), no registration required; no videos.",
    "publisher": "Google / Android Open Source Project（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "应用数据落盘保护：文件级加密（FBE）的目录与密钥划分、加密数据单元、算法与参数选择（默认 fileencryption=aes-256-xts；有内嵌加密硬件时 inlinecrypt_optimized；文件名加密 aes-256-hctr2）、硬件封装密钥（wrappedkey_v0）与内联加密硬件、OTA 不能改加密格式等工程约束；同页导航并列全盘加密。",
-   "access": "免费中文文档（AOSP 官方站点简体中文），无需注册；无视频。",
+   "covers": "At-rest protection for application data: directory and key separation in File-Based Encryption (FBE), encrypted data units, algorithm and parameter selection (default fileencryption=aes-256-xts; inlinecrypt_optimized when inline crypto hardware is present; aes-256-hctr2 for filename encryption), hardware-wrapped keys (wrappedkey_v0) and inline encryption hardware, and engineering constraints such as OTA updates being unable to change encryption formats; same-page navigation pairs this with full-disk encryption.",
+   "access": "Free Chinese documentation (Simplified Chinese on the official AOSP site), no registration required; no videos.",
    "publisher": "Google / Android Open Source Project（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -140,8 +140,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "应用通信保护：用声明式配置文件（network_security_config）而非改代码来定制网络安全设置，主要特性包括自定义信任锚（指定信任哪些 CA、限制信任的公共 CA 集合、信任特定自签名证书）、仅调试替换（debug-overrides 安全调试）、停用明文流量（cleartextTrafficPermitted=false）、按域名/按应用的粒度。",
-   "access": "免费中文文档（Android Developers 官方站点简体中文），无需注册；无视频。",
+   "covers": "Application communication protection: customizing network security settings via a declarative config file (network_security_config) rather than code changes, with key features including custom trust anchors (specifying trusted CAs, restricting the set of trusted public CAs, trusting specific self-signed certificates), debug-only overrides (debug-overrides for safe debugging), opting out of cleartext traffic (cleartextTrafficPermitted=false), and per-domain/per-app granularity.",
+   "access": "Free Chinese documentation (Simplified Chinese on the official Android Developers site), no registration required; no videos.",
    "publisher": "Google / Android Developers（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -159,8 +159,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "画数据流图与信任边界、用框架（STRIDE）识别威胁、按风险排序、选择安全控制；方法与平台无关，可直接用于移动应用。",
-   "access": "微软官方中文培训正文免费阅读；成就记录需登录，学习内容不需要。",
+   "covers": "Draw data-flow diagrams and trust boundaries, identify threats using a framework (STRIDE), prioritize by risk, and select security controls; platform-agnostic methodology directly applicable to mobile applications.",
+   "access": "Microsoft official Chinese training text is free to read; tracking achievements requires login, but learning content does not.",
    "publisher": "Microsoft",
    "reupload": false,
    "evidence": {
@@ -173,7 +173,7 @@
  ],
  "topics": [
   {
-   "topic": "移动平台与沙箱",
+   "topic": "Mobile platforms & sandboxes",
    "stage": "core",
    "zh": [
     {
@@ -195,14 +195,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "MASVS-PLATFORM（平台交互、沙箱边界、WebView/IPC）与 MASTG 平台测试线",
+     "section": "MASVS-PLATFORM (platform interaction, sandbox boundaries, WebView/IPC) and MASTG platform testing tracks",
      "extent": "covered"
     }
    ],
-   "note": "中文能讲清 APK/Manifest/组件这些平台结构，但不系统讲应用沙箱（UID 隔离、SELinux、IPC 边界）与越权路径。；旧结论说中文只讲 APK/Manifest/组件结构，没有应用沙箱与平台交互边界的教学；此官方中文文档把“沙箱”讲成内核机制：UID/GID 的 DAC 沙盒是基线，SELinux 提供 MAC 并把每个应用放进独立沙盒，seccomp-bpf 收紧系统调用，再叠加外部存储视图隔离，并给出跨应用共享数据的正确边界（ContentProvider/MediaStore）。这正好补上平台-应用交互边界这一层。"
+   "note": "Chinese clearly explained platform structures like APK/Manifest/components, without systematically teaching app sandboxes (UID isolation, SELinux, IPC boundaries) and privilege-escalation paths; an earlier conclusion said Chinese only taught APK/Manifest/component structures without app sandboxes and platform-interaction boundaries; this official Chinese doc explains \"sandboxing\" as a kernel mechanism: UID/GID DAC sandboxing as baseline, SELinux providing MAC and placing each app in its own sandbox, seccomp-bpf tightening syscalls, plus isolated external storage views, and giving proper boundaries for cross-app data sharing (ContentProvider/MediaStore)—directly filling the platform-app interaction boundary layer."
   },
   {
-   "topic": "权限与设备身份",
+   "topic": "permissions & device identity",
    "stage": "core",
    "zh": [
     {
@@ -219,14 +219,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "MASVS-AUTH（生物识别、Keystore/Keychain、硬件支持的密钥与 attestation）",
+     "section": "MASVS-AUTH (biometrics, Keystore/Keychain, hardware-backed keys, and attestation)",
      "extent": "covered"
     }
    ],
-   "note": "中文只到 Manifest 里的权限声明（声明了什么权限），没有运行时权限授予、Keystore/Keychain、生物识别与 attestation 的教学。；旧结论说中文停在 Manifest 权限声明；此文档从设备身份一侧补齐：密钥在 TEE/StrongBox 内生成与使用、密钥认证（attestation）可以把“这把密钥确实在受支持的硬件里、系统版本是多少”证明给远端、版本绑定把密钥与系统/补丁级别绑定、授权标记要求用户认证后才能用密钥；配合生物识别与 DICE 就是移动设备身份的完整链条。权限模型本身由 Android 权限文档与 r7-zh1 的沙箱边界共同界定。"
+   "note": "Chinese only reached permission declarations in the Manifest (what permissions are declared), without teaching runtime permission granting, Keystore/Keychain, biometrics, or attestation; an earlier conclusion stated Chinese stopped at Manifest permission declarations; this documentation fills in the device-identity side: keys generated and used inside TEE/StrongBox, key attestation proving to a remote party that \"this key is indeed in supported hardware and what OS version is running\", version binding tying keys to OS/patch levels, and authorization flags requiring user authentication before key usage—paired with biometrics and DICE, this forms the complete mobile device-identity chain. The permission model itself is defined jointly by Android permission docs and the sandbox boundary in r7-zh1."
   },
   {
-   "topic": "应用数据与通信保护",
+   "topic": "app data & communication protection",
    "stage": "core",
    "zh": [
     {
@@ -248,14 +248,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "MASVS-STORAGE、MASVS-CRYPTO、MASVS-NETWORK（存储加密、密钥使用、TLS 与证书固定）",
+     "section": "MASVS-STORAGE, MASVS-CRYPTO, MASVS-NETWORK (storage encryption, key usage, TLS and certificate pinning)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有“如何绕过证书固定/校验”的攻击视角，没有存储加密、密钥管理与安全通信配置的防守教学。；负责“数据存储保护”这一半：应用数据落盘由 FBE 按文件加密，密钥受硬件保护（wrappedkey_v0/TEE），算法与文件名加密模式有明确默认值与硬件约束，且加密格式不能靠 OTA 偷改——这是防守侧“存储加密与密钥使用”的教学，而不是只讲怎么绕过 SSL Pinning。；负责“通信保护”这一半：用 network security config 明确信任哪些 CA（含自签名与公共 CA 收敛）、禁止明文流量、把调试期放宽限制限定在 debug 构建，正是旧结论所缺的“TLS 配置与密钥使用”的防守教学。"
+   "note": "Chinese only had the offensive perspective of \"how to bypass certificate pinning/validation\", lacking defensive instruction on storage encryption, key management, and secure communication configuration; covers the \"data-at-rest protection\" half: app data on disk is encrypted per file by FBE with hardware-protected keys (wrappedkey_v0/TEE), clear defaults and hardware constraints for ciphers and filename encryption modes, and encryption formats cannot be silently altered via OTA—defensive instruction on \"storage encryption and key usage\" rather than just SSL pinning bypass; covers the \"communication protection\" half: using network security config to explicitly specify trusted CAs (including self-signed and narrowing public CAs), disallowing cleartext traffic, and restricting relaxed debugging rules to debug builds—precisely the defensive \"TLS configuration and key usage\" instruction missing from the earlier conclusion."
   },
   {
-   "topic": "移动应用威胁建模与测试",
+   "topic": "mobile app threat modeling & testing",
    "stage": "core",
    "zh": [
     {
@@ -282,11 +282,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "MASVS 域化清单 + MASTG 测试用例 + MASWE 弱点 + MAS Profiles（L1/L2/R）",
+     "section": "MASVS domain checklists + MASTG test cases + MASWE weaknesses + MAS Profiles (L1/L2/R)",
      "extent": "covered"
     }
    ],
-   "note": "中文是零散的攻击/逆向操作，没有“按域定测试范围→列测试用例→记录证据→评级”的威胁建模与测试流程。；测试一半由丰生强《Android 软件安全权威指南》讲应用的静态分析、动态调试和 Hook 注入；威胁建模一半由微软中文威胁建模培训讲 DFD、STRIDE 与风险排序，套用到移动应用。iOS 与 MASTG 的系统化测试清单中文仍缺，已在说明里写明。该书为付费正版教材，范围依据出版社目录。；威胁建模部分。"
+   "note": "Chinese had scattered attack/reversing operations without a threat-modeling and testing workflow of \"scope by domain -> list test cases -> record evidence -> rate\"; the testing half is covered by Feng Shengqiang's Authoritative Guide to Android Software Security (static analysis, dynamic debugging, and Hook injection), while the threat-modeling half is covered by Microsoft's Chinese threat-modeling training (DFD, STRIDE, and risk ranking applied to mobile apps). Systematic testing checklists for iOS and MASTG remain missing in Chinese, as noted in the description. The book is a paid licensed textbook, with scope based on the publisher's TOC; threat modeling part."
   }
  ],
  "routes": {
@@ -325,11 +325,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先读 MASVS 八个域，按 MAS Profiles 选 L1/L2，建立“域→控制项”的表。"
+     "read": "First read the eight MASVS domains, select L1/L2 per MAS Profiles, and build a \"domain → control\" mapping table."
     },
     {
      "source": "en1",
-     "read": "按 MASTG 的 Android 测试线逐条做：存储、加密、认证（Keystore/生物识别/attestation）、网络（TLS/证书固定）、平台交互、代码质量、防篡改、隐私，并用 MASWE 给发现归类。"
+     "read": "Work through the MASTG Android testing track item by item: storage, cryptography, authentication (Keystore/biometrics/attestation), networking (TLS/certificate pinning), platform interaction, code quality, anti-tampering, and privacy, and classify findings using MASWE."
     }
    ],
    "gaps": []

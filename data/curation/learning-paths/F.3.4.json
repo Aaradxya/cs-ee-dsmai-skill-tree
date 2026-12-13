@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Software Foundations（University of Pennsylvania，Benjamin C. Pierce 等，7 卷全免费在线，Rocq/Coq）",
+   "title": "Software Foundations (University of Pennsylvania, Benjamin C. Pierce et al., all 7 volumes free online, Rocq/Coq)",
    "url": "https://softwarefoundations.cis.upenn.edu/",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "首页逐卷说明：Vol 1 Logical Foundations（函数式编程、逻辑基础、计算机辅助定理证明、Rocq）、Vol 2 Programming Language Foundations（操作语义、Hoare 逻辑、类型系统）、Vol 3 Verified Functional Algorithms、Vol 4 QuickChick、Vol 5 Verifiable C（用 Princeton Verified Software Toolchain 规格化并验证真实 C 程序）、Vol 6 Separation Logic Foundations（在上面搭验证工具）、Vol 7 Security Foundations。覆盖命题即类型/机器检查证明（Vol 1–2）与精化到真实 C 程序、可信工具链（Vol 5–6）。",
-   "access": "免费在线全书（每卷含练习，全部是 Rocq 证明脚本），无需注册；需安装 Rocq/Coq。首页写明“No specific background in logic or programming languages is assumed”。",
+   "covers": "Volume-by-volume description on the homepage: Vol 1 Logical Foundations (functional programming, logic foundations, computer-assisted theorem proving, Rocq), Vol 2 Programming Language Foundations (operational semantics, Hoare logic, type systems), Vol 3 Verified Functional Algorithms, Vol 4 QuickChick, Vol 5 Verifiable C (specifying and verifying real C programs with the Princeton Verified Software Toolchain), Vol 6 Separation Logic Foundations (building verification tools on top), Vol 7 Security Foundations. Covers propositions-as-types/machine-checked proofs (Vol 1–2) and refinement to real C programs and trusted toolchains (Vol 5–6).",
+   "access": "Free online full book (each volume contains exercises, all as Rocq proof scripts), no registration required; requires installing Rocq/Coq. Homepage states \"No specific background in logic or programming languages is assumed\".",
    "publisher": "University of Pennsylvania（Pierce 等）",
    "evidence": {
     "url": "https://softwarefoundations.cis.upenn.edu/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Mathematics in Lean（Avigad 等，Lean4/mathlib 形式化数学教材，免费在线）",
+   "title": "Mathematics in Lean (Avigad et al., Lean4/mathlib formalized mathematics textbook, free online)",
    "url": "https://avigad.github.io/mathematics_in_lean/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "13 章目录：Introduction、Basics、Logic、Sets and Functions、Elementary Number Theory、Discrete Mathematics、Structures、Hierarchies、Groups and Rings、Linear algebra、Topology、Differential Calculus、Integration and Measure Theory。提供 Lean 侧的“命题即类型＋机器检查证明”与真实数学形式化练习，不必与 Rocq 同时学。",
-   "access": "免费在线阅读（Lean 4 版本），无需注册；练习需装 Lean/mathlib。",
+   "covers": "13-chapter TOC: Introduction, Basics, Logic, Sets and Functions, Elementary Number Theory, Discrete Mathematics, Structures, Hierarchies, Groups and Rings, Linear algebra, Topology, Differential Calculus, Integration and Measure Theory. Provides Lean-side \"propositions-as-types + machine-checked proofs\" and real math formalization exercises without needing to learn Rocq simultaneously.",
+   "access": "Free online reading (Lean 4 edition), no registration required; exercises require installing Lean/mathlib.",
    "publisher": "Jeremy Avigad 等（CMU/NYU 等）",
    "evidence": {
     "url": "https://avigad.github.io/mathematics_in_lean/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "中译 13 章：引言、基础、逻辑、集合和函数、初等数论、离散数学、结构体、层次结构、群与环、线性代数、拓扑学、微分学、积分和测度论。覆盖命题即类型（第 3 章逻辑）与用 Lean/mathlib 做机器检查证明；不含精化到真实程序与可信计算基。",
-   "access": "免费在线阅读，无需注册；练习需按页面说明安装 Lean 与 mathlib（版本以页面为准）。",
+   "covers": "13-chapter Chinese translation: Introduction, Basics, Logic, Sets and Functions, Elementary Number Theory, Discrete Mathematics, Structures, Hierarchies, Groups and Rings, Linear Algebra, Topology, Differential Calculus, Integration and Measure Theory. Covers propositions-as-types (Ch. 3 Logic) and machine-checked proofs in Lean/mathlib; excludes refinement to real programs and trusted computing base.",
+   "access": "Free online reading, no registration required; exercises require installing Lean and mathlib per page instructions (versions per page).",
    "publisher": "Jeremy Avigad 等原着，Lean 中文社区翻译",
    "evidence": {
     "url": "https://www.leanprover.cn/math-in-lean-zh/",
@@ -61,8 +61,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "通过打印公理、内核重放与外部检查器讲可信计算基及其限制；只补当前组合知识点的TCB部分，精化仍需所列英文教材。",
-   "access": "Lean中文社区翻译的免费教程；对照原官方手册，命令与信任模型取决于Lean版本。",
+   "covers": "Explains the Trusted Computing Base and its limits via print axioms, kernel replay, and external checkers; covers only the TCB portion of this combined knowledge node—refinement still requires the listed English textbooks.",
+   "access": "Free tutorial translated by the Lean Chinese community; cross-check with the official manual, as commands and trust models depend on the Lean version.",
    "publisher": "Lean-zh 中文翻译社区（原手册由Lean官方维护）",
    "evidence": {
     "url": "https://www.leanprover.cn/reference-manual/latest/ValidatingProofs/",
@@ -74,7 +74,7 @@
  ],
  "topics": [
   {
-   "topic": "命题即类型",
+   "topic": "Propositions as types",
    "stage": "core",
    "zh": [
     {
@@ -86,7 +86,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Vol 1 Logical Foundations（命题/谓词逻辑与 Coq 证明项）",
+     "section": "Vol 1 Logical Foundations (propositional/predicate logic and Coq proof terms)",
      "extent": "covered"
     },
     {
@@ -95,10 +95,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧用 Lean 讲；英文侧 Rocq（SF）与 Lean（MiL）两条都可。"
+   "note": "Chinese teaches this with Lean; on the English side, both Rocq (SF) and Lean (MiL) are viable tracks."
   },
   {
-   "topic": "机器检查证明",
+   "topic": "machine-checked proofs",
    "stage": "core",
    "zh": [
     {
@@ -110,14 +110,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Vol 1–3（Coq 证明脚本，含 Verified Functional Algorithms）",
+     "section": "Vol 1–3 (Coq proof scripts, including Verified Functional Algorithms)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "精化与可信计算基",
+   "topic": "refinement & trusted computing bases",
    "stage": "core",
    "zh": [
     {
@@ -134,11 +134,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Vol 5 Verifiable C（用 VST 验证真实 C 程序）、Vol 6 Separation Logic Foundations（自建验证工具）",
+     "section": "Vol 5 Verifiable C (verifying real C programs with VST), Vol 6 Separation Logic Foundations (building a verification tool from scratch)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只能靠“证明内核即 TCB”的隐含理解，没有精化（refinement）到真实 C 程序的中文教材。；中文可学习可信计算基；未核到规格到实现精化的完整同语言路线，保留该组合项英文补读，不将策略refine冒充程序精化。"
+   "note": "Chinese relies only on the implicit understanding that \"the proof kernel is the TCB\", with no Chinese textbook on refinement down to real C programs; in Chinese one can study the trusted computing base; no complete same-language track for specification-to-implementation refinement was verified, so English supplementary reading is retained for this combined item rather than passing off tactic refine as program refinement."
   }
  ],
  "routes": {
@@ -155,7 +155,7 @@
     }
    ],
    "gaps": [
-    "精化与可信计算基"
+    "refinement & trusted computing bases"
    ]
   },
   "en": {
@@ -163,15 +163,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Vol 1 Logical Foundations（逻辑与机器检查证明）→Vol 2 Programming Language Foundations→Vol 3 Verified Functional Algorithms"
+     "read": "Vol 1 Logical Foundations (logic and machine-checked proofs) → Vol 2 Programming Language Foundations → Vol 3 Verified Functional Algorithms"
     },
     {
      "source": "en1",
-     "read": "Vol 5 Verifiable C（规格化并验证真实 C 程序，理解工具链的信任边界）与 Vol 6 Separation Logic Foundations"
+     "read": "Vol 5 Verifiable C (specifying and verifying real C programs, understanding toolchain trust boundaries) and Vol 6 Separation Logic Foundations"
     },
     {
      "source": "en2",
-     "read": "选数学分支（第 5–13 章）在 Lean4/mathlib 里做形式化练习"
+     "read": "Pick mathematical branches (Ch. 5–13) to do formalization exercises in Lean4/mathlib."
     }
    ],
    "gaps": []
@@ -265,9 +265,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "精化与可信计算基",
+   "topic": "refinement & trusted computing bases",
    "source": "en1",
-   "reason": "已查中文文字、视频和付费教材。Lean中文参考手册的“验证证明”已补可信计算基与内核边界；程序从形式规格到实现的精化仍未核到合适中文教学，不能用Lean的refine战术替代程序精化。该组合项继续配读Software Foundations；其他主题仍按中文路线学习。",
+   "reason": "Chinese text, video, and paid textbooks have been searched. The \"Verified Proofs\" section of the Lean Chinese Reference Manual already supplements the trusted computing base and kernel boundaries; however, no suitable Chinese instruction was verified for program refinement from formal specifications to implementations, and Lean's refine tactic cannot substitute for program refinement. Keep reading Software Foundations alongside for this combined topic; other topics continue along the Chinese track.",
    "searched_channels": [
     "text",
     "video",
@@ -277,7 +277,7 @@
   }
  ],
  "name": "证明助手与形式化数学",
- "description": "命题即类型、机器检查证明、精化与可信计算基。",
+ "description": "Propositions as types; machine-checked proofs; refinement & trusted computing bases",
  "applied_additions": [
   "review/pi-additions/F.3.4.json@82cb057ff9",
   "review/publication-additions/F.3.4.json@a41b203879"

@@ -1,19 +1,19 @@
 {
  "id": "S.1.2",
  "name": "密码学",
- "description": "对称/公钥、哈希、MAC、签名、密钥管理、协议与安全定义。",
+ "description": "Symmetric/public-key crypto; hashing; MACs; digital signatures; key management; protocols & security definitions",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "CS255 Introduction to Cryptography（Stanford，Dan Boneh；syllabus + 逐讲 reading + cs255 online 录像）",
+   "title": "CS255 Introduction to Cryptography (Stanford, Dan Boneh; syllabus + per-lecture readings + cs255 online videos)",
    "url": "https://crypto.stanford.edu/~dabo/cs255/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lec 2–4 一次一密/流密码、语义安全、分组密码与 PRP/PRF 模式；Lec 6 消息完整性（CBC-MAC、PMAC）；Lec 7 抗碰撞哈希（Merkle-Damgård、Davies-Meyer、SHA/HMAC）；Lec 8 AEAD；Lec 9–12 有限循环群、Diffie-Hellman、ElGamal、RSA trapdoor；Lec 13–15 数字签名、证书/CT/吊销、密钥交换与 TLS；其后为后量子签名与零知识入门。",
-   "access": "课程主页、syllabus、讲义 PDF 与 cs255 online 录像入口免费公开，无需注册；英文授课，讲义可替代字幕（视频字幕未核对）。",
+   "covers": "Lec 2–4 One-time pad / stream ciphers, semantic security, block ciphers and PRP/PRF modes; Lec 6 Message integrity (CBC-MAC, PMAC); Lec 7 Collision-resistant hashing (Merkle-Damgård, Davies-Meyer, SHA/HMAC); Lec 8 AEAD; Lec 9–12 Finite cyclic groups, Diffie-Hellman, ElGamal, RSA trapdoor; Lec 13–15 Digital signatures, certificates/CT/revocation, key exchange and TLS; followed by post-quantum signatures and intro to zero-knowledge.",
+   "access": "Course homepage, syllabus, lecture note PDFs, and cs255 online recording portal are publicly free without registration; taught in English, lecture notes can substitute for subtitles (video subtitles not verified).",
    "publisher": "Stanford University / Dan Boneh",
    "evidence": {
     "url": "https://crypto.stanford.edu/~dabo/cs255/syllabus.html",
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "infoSec02(1).pdf：2.x 对称密码（DES/AES 思路）、公钥密码（RSA/ElGamal）、2.4 散列函数和消息认证码（单向性、抗碰撞性、MAC）、2.5 数字签名、2.6 密钥管理与公钥分配；infoSec03.pdf：数字签名算法与密钥管理续；infoSec11.pdf：IPSec/SSL-TLS/SET 协议。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF。学生整理上传的授课课件，不是学校官方发布页，版权归授课教师；课程为 USTC 3 学分（40 学时+实验）。第2章 2.6 密钥管理在课件里标注“自学，不考核”。",
+   "covers": "infoSec02(1).pdf: 2.x symmetric cryptography (DES/AES principles), public-key cryptography (RSA/ElGamal), 2.4 hash functions and message authentication codes (one-wayness, collision resistance, MAC), 2.5 digital signatures, 2.6 key management and public-key distribution; infoSec03.pdf: digital signature algorithms and key management continued; infoSec11.pdf: IPSec/SSL-TLS/SET protocols.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository. Lecture slides compiled and uploaded by students rather than an official university release page, and copyright belongs to the course instructor; the course is a 3-credit USTC course (40 lecture hours + labs). Section 2.6 Key Management in Chapter 2 is marked \"self-study, not tested\" on the slides.",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec02%281%29.pdf",
@@ -38,7 +38,7 @@
     "finding": "PDF 正文写“2.4 散列函数和消息认证码 2.4.1 散列函数……消息摘要相当于是消息的指纹”，并给单向性/强抗碰撞性/弱抗碰撞性；目录含 2.5 数字签名与 2.6 密钥管理（公钥分配）。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认：课程编号 011184、第1–16周，章节表列出“2 密码技术”“3 身份认证”，但“资源地址”列没有任何课件/录像链接）；②教师主页教学栏（写明主讲“信息安全导论”，只列教材《网络信息安全》机械工业出版社 2016，无课件下载）；③中国大学MOOC：检索未出现中国科大该课（只有青岛大学同名《信息安全导论》 https://www.icourse163.org/learn/QDU-1454026183 等别校课）；④学堂在线：检索无该课；⑤中国科学技术大学教务处“国家级精品课程/精品在线开放课程”页 https://www.teach.ustc.edu.cn/category/education/edu-course 无信息安全导论。结论：密码技术两章只有学生上传的 PDF，无官方课件或录像，保留并标 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed: course code 011184, Weeks 1–16, chapter table lists \"2 Cryptographic Techniques\" and \"3 Identity Authentication,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (states instructor teaches \"Introduction to Information Security,\" lists only textbook Network Information Security, China Machine Press, 2016, with no slide downloads); (3) iCourse163: search did not return this USTC course (only Qingdao University's identically named Introduction to Information Security https://www.icourse163.org/learn/QDU-1454026183 and courses from other universities); (4) XuetangX: search found no such course; (5) USTC Academic Affairs \"National Quality Courses / Quality Online Open Courses\" page https://www.teach.ustc.edu.cn/category/education/edu-course has no Introduction to Information Security. Conclusion: for the two cryptography chapters, only student-uploaded PDFs exist with no official slides or recordings; retain and mark reupload:true.",
    "updated_by": [
     "review/pi-additions/S.1.2.json"
    ]
@@ -51,8 +51,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "第1章 概述与古典密码；第2–6章 流密码、分组密码、公钥密码、杂凑函数、数字签名；第7章 密码协议（Diffie-Hellman 密钥交换、Shamir 秘密分享）；第8章 可证明安全初步；第9章 属性基加密、全同态加密、后量子密码学。",
-   "access": "中国大学MOOC 免费注册学习；页面标注“认证学习”，认证证书收费；视频按开课学期提供。字幕未核对（MOOC 字幕需登录才显示）。",
+   "covers": "Ch. 1 overview and classical ciphers; Chs. 2–6 stream ciphers, block ciphers, public-key cryptography, hash functions, digital signatures; Ch. 7 cryptographic protocols (Diffie-Hellman key exchange, Shamir secret sharing); Ch. 8 introduction to provable security; Ch. 9 attribute-based encryption, fully homomorphic encryption, post-quantum cryptography.",
+   "access": "Free to study on Chinese University MOOC upon registration; page labeled \"Certified Learning\", verified certificate paid; videos provided by active term. Subtitles unchecked (MOOC subtitles only appear after login).",
    "publisher": "电子科技大学（课程团队）；教材 杨波《现代密码学》第5版，清华大学出版社 2022",
    "evidence": {
     "url": "https://www.icourse163.org/course/UESTC-1003046001",
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "alternative",
-   "covers": "古典密码、对称/公钥、哈希与签名的题目式练习入口；用于动手验证，不承担安全定义与可证明安全的讲解。",
-   "access": "免费在线阅读，社区维护；随站点更新。",
+   "covers": "Challenge-based practice portal for classical ciphers, symmetric/public-key cryptography, hashing, and signatures; used for hands-on verification and does not cover security definitions or provable security explanations.",
+   "access": "Free online reading, community-maintained; updated with the site.",
    "publisher": "CTF Wiki 社区",
    "evidence": {
     "url": "https://ctf-wiki.org/crypto/introduction/",
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "对称/公钥",
+   "topic": "Symmetric/public-key crypto",
    "stage": "core",
    "zh": [
     {
@@ -97,14 +97,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lec 2–4 流/分组密码；Lec 9–12 群运算、DH、ElGamal、RSA",
+     "section": "Lec 2–4 Stream/block ciphers; Lec 9–12 Group operations, DH, ElGamal, RSA",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "哈希",
+   "topic": "hashing",
    "stage": "core",
    "zh": [
     {
@@ -128,7 +128,7 @@
    "note": ""
   },
   {
-   "topic": "MAC",
+   "topic": "MACs",
    "stage": "core",
    "zh": [
     {
@@ -149,10 +149,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以“消息认证码”讲定义与用途，构造（CBC-MAC/PMAC、AEAD）由英文 Lec 6/8 补。"
+   "note": "Chinese teaches definitions and uses under \"message authentication codes,\" while constructions (CBC-MAC/PMAC, AEAD) are supplemented by English Lec 6/8."
   },
   {
-   "topic": "签名",
+   "topic": "digital signatures",
    "stage": "core",
    "zh": [
     {
@@ -169,14 +169,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lec 13–14 签名定义、RSA 签名、hash-based 签名、证书/CT/吊销",
+     "section": "Lec 13–14 Signature definitions, RSA signatures, hash-based signatures, certificates / CT / revocation",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "密钥管理",
+   "topic": "key management",
    "stage": "core",
    "zh": [
     {
@@ -193,14 +193,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lec 10 DH key exchange；Lec 14 证书与信任链；Lec 15 密钥交换/TLS",
+     "section": "Lec 10 DH key exchange; Lec 14 Certificates and trust chains; Lec 15 Key exchange / TLS",
      "extent": "covered"
     }
    ],
-   "note": "中文的密钥管理在课件中列为自学内容，PKI/证书链的工程细节靠英文 Lec 14–15 补。"
+   "note": "Chinese key management is listed as self-study in the slides, with engineering details of PKI/certificate chains supplemented by English Lec 14–15."
   },
   {
-   "topic": "协议与安全定义",
+   "topic": "protocols & security definitions",
    "stage": "core",
    "zh": [
     {
@@ -217,11 +217,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lec 1–2 语义安全定义；Lec 8 AEAD/主动攻击；Lec 15 TLS 会话",
+     "section": "Lec 1–2 Semantic security definition; Lec 8 AEAD / active attacks; Lec 15 TLS sessions",
      "extent": "covered"
     }
    ],
-   "note": "中文把“安全定义”放在可证明安全一章讲，协议结构在 IPSec/TLS 一章；英文把定义（IND-CPA/CCA）贯穿在各构造讲次。"
+   "note": "Chinese places \"security definitions\" in a provable-security chapter and protocol structure in an IPSec/TLS chapter; English weaves definitions (IND-CPA/CCA) throughout the construction lectures."
   }
  ],
  "routes": {
@@ -244,11 +244,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 syllabus 从 Lec 1–4 建立 cipher/语义安全，Lec 6–8 学 MAC、抗碰撞哈希、AEAD，Lec 9–12 学群、DH、ElGamal、RSA，Lec 13–15 学签名、证书与 TLS。"
+     "read": "Follow the syllabus from Lec 1–4 to establish ciphers/semantic security, Lec 6–8 for MACs, collision-resistant hashes, and AEAD, Lec 9–12 for groups, DH, ElGamal, and RSA, and Lec 13–15 for signatures, certificates, and TLS."
     },
     {
      "source": "en1",
-     "read": "每讲做完 reading（AC/KL 对应章）后，用历年 final 题检查是否能写出安全定义与归约。"
+     "read": "After completing the reading (corresponding chapters of AC/KL) for each lecture, check whether you can write out security definitions and reductions using past final exam questions."
     }
    ],
    "gaps": []

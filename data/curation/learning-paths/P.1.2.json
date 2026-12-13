@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Cornell CS 2110: Object-Oriented Programming and Data Structures（Fall 2023 课程站）",
+   "title": "Cornell CS 2110: Object-Oriented Programming and Data Structures (Fall 2023 course site)",
    "url": "https://www.cs.cornell.edu/courses/cs2110/2023fa/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "lectures.html 逐讲核对（标题＋指定阅读章节）：Lecture 1 Course overview、2 Objects、3 Abstraction, encapsulation、4 Specifications, testing、5 Interfaces, subtyping、6 Inheritance、7 Exceptions, I/O、8 Generics、9 Linked structures、10 Ordered collections、17 Dictionaries and hashing、20 Concurrency、21 Synchronization。覆盖对象、封装、继承、接口、泛型、Java 类型实践、集合、异常、I/O 与并发基础；没有构建工具（Maven/Gradle）讲次，也没有单列“组合/对象协作”。",
-   "access": "免费公开课程站：lectures 页给出每讲指定阅读与教师注释，另有 schedule/assignments/resources；无公开录像。",
+   "covers": "lectures.html checked lecture-by-lecture (titles + assigned reading chapters): Lecture 1 Course overview, 2 Objects, 3 Abstraction, encapsulation, 4 Specifications, testing, 5 Interfaces, subtyping, 6 Inheritance, 7 Exceptions, I/O, 8 Generics, 9 Linked structures, 10 Ordered collections, 17 Dictionaries and hashing, 20 Concurrency, 21 Synchronization. Covers objects, encapsulation, inheritance, interfaces, generics, Java type practice, collections, exceptions, I/O, and concurrency basics; lacks lectures on build tools (Maven/Gradle) and a standalone lecture on 'composition/object collaboration'.",
+   "access": "Free public course site: lectures page lists assigned readings and instructor notes per lecture, plus schedule/assignments/resources; no public recordings.",
    "publisher": "Cornell University（CS 2110 教学团队）",
    "evidence": {
     "url": "https://www.cs.cornell.edu/courses/cs2110/2023fa/lectures.html",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "逐节目录核对：第 3 章 面向对象编程（方法、构造方法、重载、继承、多态、抽象类、接口、静态字段/方法、包、作用域、内部类、classpath 和 jar、模块）；第 4 章 异常处理；第 7 章 泛型（擦拭法、extends/super 通配符）；第 8 章 集合（List/Map/Set/Queue/Deque/Stack/Iterator/Collections）；第 9 章 IO（File/InputStream/OutputStream/Reader/Writer/序列化/Files）；第 14 章 多线程（同步、死锁、ReentrantLock、Condition、ReadWriteLock、并发集合、Atomic、线程池、CompletableFuture、ForkJoin）；第 15 章 Maven 基础（介绍、依赖管理、构建流程）。",
-   "access": "免费在线阅读（网页版），无需注册；示例代码需本地 JDK。",
+   "covers": "Section-by-section TOC verification: Ch. 3 Object-Oriented Programming (methods, constructors, overloading, inheritance, polymorphism, abstract classes, interfaces, static fields/methods, packages, scope, inner classes, classpath and jar, modules); Ch. 4 Exception Handling; Ch. 7 Generics (type erasure, extends/super wildcards); Ch. 8 Collections (List/Map/Set/Queue/Deque/Stack/Iterator/Collections); Ch. 9 IO (File/InputStream/OutputStream/Reader/Writer/serialization/Files); Ch. 14 Multithreading (synchronization, deadlock, ReentrantLock, Condition, ReadWriteLock, concurrent collections, Atomic, thread pools, CompletableFuture, ForkJoin); Ch. 15 Maven Basics (introduction, dependency management, build lifecycle).",
+   "access": "Free online reading (web edition), no registration required; example code requires a local JDK.",
    "publisher": "廖雪峰（个人作者，中文技术教程）",
    "evidence": {
     "url": "https://liaoxuefeng.com/books/java/introduction/index.html",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "8 周课程，逐讲标题经 B 站同名镜像分 P 核对：第 1 周 类和对象（1.1 用类制造对象、1.2 定义类、1.4 对象初始化）、第 2 周 对象交互（2.1 对象的识别、2.2 对象的交互、2.3 封闭的访问属性）、第 3 周 对象容器（3.2 泛型容器类、3.3 ArrayList 的操作、3.6 集合容器、3.7 Hash 表）、第 4 周 继承与多态、第 5 周 面向对象设计原则（城堡游戏重构）、第 6 周 抽象与接口、第 8 周 异常与输入输出。补的是中文侧“对象协作（对象交互）”与“泛型”两块。",
-   "access": "中国大学MOOC 免费注册后可学习课程视频（认证证书另收费）；中文授课；字幕未核对。",
+   "covers": "8-week course, lecture titles verified against the identically named Bilibili mirror parts: Week 1 Classes and Objects (1.1 Creating Objects with Classes, 1.2 Defining Classes, 1.4 Object Initialization), Week 2 Object Interaction (2.1 Identifying Objects, 2.2 Object Interaction, 2.3 Encapsulation and Access Attributes), Week 3 Object Containers (3.2 Generic Container Classes, 3.3 ArrayList Operations, 3.6 Set Containers, 3.7 Hash Tables), Week 4 Inheritance and Polymorphism, Week 5 OOP Design Principles (Castle Game Refactoring), Week 6 Abstraction and Interfaces, Week 8 Exceptions and I/O. Supplements the Chinese side on \"object collaboration (object interaction)\" and \"generics\".",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked.",
    "publisher": "浙江大学（课程团队：翁恺），中国大学MOOC 平台（高教社＋网易）",
    "reupload": false,
    "official_search": "",
@@ -64,11 +64,11 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "110 个分 P 的“进阶”部分逐讲可核：1.1 用类制造对象、1.2 定义类、1.4 对象初始化、2.1 对象的识别、2.2 对象的交互、2.3 封闭的访问属性、3.2 泛型容器类、3.3 ArrayList 的操作、3.4 对象数组、3.6 集合容器、3.7 Hash 表、4.2 继承、4.3 子类继承了什么、5.1 城堡游戏、5.2 消除代码复制、5.3 封装、5.4 可扩展性、5.5 框架加数据、6.1 抽象、6.5 接口、6.6 接口设计模式、8.7 异常遇到继承、8.8 流、8.15 对象串行化。",
-   "access": "第三方转载，授权未核。B 站免费观看，无需登录即可看（登录可看高清）；中文授课；无字幕信息（未核对）。",
+   "covers": "The \"Advanced\" portion across 110 parts is verifiable lecture by lecture: 1.1 Creating Objects with Classes, 1.2 Defining Classes, 1.4 Object Initialization, 2.1 Identifying Objects, 2.2 Object Interaction, 2.3 Encapsulation and Access Attributes, 3.2 Generic Container Classes, 3.3 ArrayList Operations, 3.4 Object Arrays, 3.6 Set Containers, 3.7 Hash Tables, 4.2 Inheritance, 4.3 What Subclasses Inherit, 5.1 Castle Game, 5.2 Eliminating Code Duplication, 5.3 Encapsulation, 5.4 Extensibility, 5.5 Framework Plus Data, 6.1 Abstraction, 6.5 Interfaces, 6.6 Interface Design Patterns, 8.7 Exceptions Meet Inheritance, 8.8 Streams, 8.15 Object Serialization.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili without login (login required for HD); taught in Chinese; no subtitle info (not verified).",
    "publisher": "课程作者为浙江大学翁恺；B 站 UP 主“农夫CC”（非浙大官方账号、非课程团队账号），属第三方转载",
    "reupload": true,
-   "official_search": "已打开中国大学MOOC 官方课程页（ZJU-1001542001）确认同名官方课存在，并作为 r7-zh1 登记；官方页课程大纲为 JS 渲染，取不到逐讲标题，故保留该转载版作逐讲证据；B 站检索“翁恺 面向对象程序设计 Java”“Java语言程序设计进阶 浙大”均未见浙大官方账号发布本课程。",
+   "official_search": "Opened the official iCourse163 course page (ZJU-1001542001), confirming an official course of the same name exists and registering it as r7-zh1; because the official syllabus is JS-rendered and lecture-by-lecture titles cannot be extracted, this re-uploaded version is retained as lecture-by-lecture evidence. Bilibili searches for \"Weng Kai object-oriented programming Java\" and \"Java programming advanced ZJU\" found no official ZJU account publishing this course.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1wL411L7A3/",
     "location": "视频选集（1/110）分 P 标题：2.1 对象的识别、2.2 对象的交互、3.2 泛型容器类、5.1 城堡游戏 … 5.5 框架加数据、6.5 接口",
@@ -79,13 +79,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Refactoring Guru — Replace Inheritance with Delegation（免费在线重构技法页）",
+   "title": "Refactoring Guru — Replace Inheritance with Delegation (free online refactoring technique page)",
    "url": "https://refactoring.guru/replace-inheritance-with-delegation",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以委托（组合）取代继承的完整教学：Problem（子类只用到父类一部分方法/违反里氏替换）、Solution（放一个父类对象到字段里并把方法委托过去）、Why Refactor（“Replacing inheritance with composition can substantially improve class design if…”）、Benefits/Drawbacks、How to Refactor 五步操作，并有 Before/After 代码对照和视频。",
-   "access": "免费在线阅读，无注册；英文；含交互式重构课程广告（付费，可不看）。",
+   "covers": "Complete tutorial on replacing inheritance with delegation (composition): Problem (subclass uses only part of superclass methods / violates Liskov substitution), Solution (store a superclass object in a field and delegate methods to it), Why Refactor ('Replacing inheritance with composition can substantially improve class design if…'), Benefits/Drawbacks, and a five-step How to Refactor guide, with Before/After code comparisons and video.",
+   "access": "Free online reading, no registration required; in English; includes ads for an interactive refactoring course (paid, optional).",
    "publisher": "Alexander Shvets（refactoring.guru 作者站点）",
    "reupload": false,
    "official_search": "",
@@ -99,13 +99,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Apache Maven — Maven Getting Started Guide（官方入门指南）",
+   "title": "Apache Maven — Maven Getting Started Guide (official getting-started guide)",
    "url": "https://maven.apache.org/guides/getting-started/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "构建工具的系统入门：How can Maven benefit my development process、How do I setup Maven、How do I make my first Maven project、How do I compile my application sources、How do I compile my test sources and run my unit tests、How do I create a JAR and install it in my local repository、What is a SNAPSHOT version、How do I use plugins、How do I use external dependencies、How do I build more than one project at once。",
-   "access": "免费官方文档，无注册；英文；按步骤给命令与 pom 片段示例。",
+   "covers": "Systematic introduction to the build tool: How can Maven benefit my development process, How do I setup Maven, How do I make my first Maven project, How do I compile my application sources, How do I compile my test sources and run my unit tests, How do I create a JAR and install it in my local repository, What is a SNAPSHOT version, How do I use plugins, How do I use external dependencies, How do I build more than one project at once.",
+   "access": "Free official documentation, no registration required; in English; provides step-by-step commands and pom snippet examples.",
    "publisher": "Apache Maven Project（Apache 软件基金会）",
    "reupload": false,
    "official_search": "",
@@ -119,13 +119,13 @@
   {
    "key": "r7-en3",
    "lang": "en",
-   "title": "MIT 6.031 Software Construction, Reading 12: Defining ADTs with Interfaces, Generics, Enums, and Functions（Spring 2021，公开阅读材料）",
+   "title": "MIT 6.031 Software Construction, Reading 12: Defining ADTs with Interfaces, Generics, Enums, and Functions (Spring 2021, public reading material)",
    "url": "https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "Interfaces、Subtypes、Example: MyString、Why interfaces?、Subclassing、Generic types、Enumerations、ADTs in non-OOP languages、ADTs in Java，即接口定义类型、子类型关系、泛型类型与枚举，以及客户端只依赖接口（对象之间通过接口协作）。",
-   "access": "免费公开课程阅读页，无注册；英文；配 Java Tutor 练习。",
+   "covers": "Interfaces, Subtypes, Example: MyString, Why interfaces?, Subclassing, Generic types, Enumerations, ADTs in non-OOP languages, ADTs in Java — i.e., interfaces defining types, subtyping relationships, generic types and enums, and clients depending only on interfaces (objects collaborating through interfaces).",
+   "access": "Free public course reading page, no registration required; in English; paired with Java Tutor exercises.",
    "publisher": "MIT 6.031 教学团队（Spring 2021 课程站）",
    "reupload": false,
    "official_search": "",
@@ -139,7 +139,7 @@
  ],
  "topics": [
   {
-   "topic": "对象",
+   "topic": "Objects",
    "stage": "core",
    "zh": [
     {
@@ -158,7 +158,7 @@
    "note": ""
   },
   {
-   "topic": "封装",
+   "topic": "encapsulation",
    "stage": "core",
    "zh": [
     {
@@ -174,10 +174,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧把封装与规格/测试连起来讲，中文侧偏语言机制（包、作用域、访问修饰符）。"
+   "note": "English connects encapsulation with specifications and testing, while Chinese leans toward language mechanisms (packages, scope, access modifiers)."
   },
   {
-   "topic": "继承",
+   "topic": "inheritance",
    "stage": "core",
    "zh": [
     {
@@ -196,7 +196,7 @@
    "note": ""
   },
   {
-   "topic": "接口",
+   "topic": "interfaces",
    "stage": "core",
    "zh": [
     {
@@ -212,10 +212,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧接口与子类型化一起讲，中文侧只讲接口语法与默认方法。"
+   "note": "English teaches interfaces together with subtyping, while Chinese only teaches interface syntax and default methods."
   },
   {
-   "topic": "组合",
+   "topic": "composition",
    "stage": "core",
    "zh": [
     {
@@ -237,19 +237,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 2–3 的对象/抽象讲“对象由字段组成”，无组合优先于继承的专门讲次",
+     "section": "Lecture 2–3 on objects/abstraction state \"objects are composed of fields\"; no dedicated lecture on composition over inheritance",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Replace Inheritance with Delegation：Problem / Solution / Why Refactor / How to Refactor（五步）/ Before-After 代码",
+     "section": "Replace Inheritance with Delegation: Problem / Solution / Why Refactor / How to Refactor (5 steps) / Before-After code",
      "extent": "covered"
     }
    ],
-   "note": "两语言都缺“组合与委托、组合优于继承”的明确教学单元；中文侧要到设计模式章（组合模式）才出现相关话题，属 P.4.3 范围。；廖雪峰教程“继承”一页正文专门讲何时用组合而不用继承，给出反例、改写和练习；配合浙大翁恺课第 5 周的设计改进讲次，中文即可学完组合。pi 只核了目录就判定中文没有，此条推翻其跨语言补充。；这一周用城堡游戏做重构：先消除代码复制，再用封装与“框架加数据”把可变部分抽出去由外部对象提供，实际讲的是组合/委托的用法；但没有以“组合优于继承（合成复用原则）”为标题的单元，也没有系统对比 is-a/has-a，所以只算部分覆盖。；页面给出“把父类对象放进字段、方法委托给它、去掉继承”的完整步骤与前后代码对照，并解释何时该用组合代替继承（子类只用父类部分方法、违反里氏替换），这就是组合优于继承的具体教学。"
+   "note": "Both languages lack an explicit instructional unit on \"composition and delegation, composition over inheritance\"; on the Chinese side, related topics only appear in the design patterns chapter (Composite pattern), which falls under P.4.3.; The body text of the \"Inheritance\" page in Liao Xuefeng's tutorial specifically discusses when to use composition instead of inheritance, providing counterexamples, rewrites, and exercises; paired with Week 5's design improvement lectures in Weng Kai's ZJU course, composition can be learned completely in Chinese. pi judged Chinese lacked it by checking only the table of contents, and this entry overturns that cross-language supplement.; That week refactors a castle game: first eliminating code duplication, then using encapsulation and \"framework + data\" to extract varying parts to external objects—in effect teaching composition/delegation, though without a unit titled \"composition over inheritance (composite reuse principle)\" or a systematic comparison of is-a vs. has-a, so it counts only as partial coverage.; The page provides a complete step-by-step guide to \"placing a parent-class object in a field, delegating methods to it, and removing inheritance\" with before-and-after code comparisons, and explains when composition should replace inheritance (when a subclass only uses part of the parent's methods or violates Liskov substitution), constituting concrete instruction on composition over inheritance."
   },
   {
-   "topic": "泛型与对象协作",
+   "topic": "generics & object collaboration",
    "stage": "core",
    "zh": [
     {
@@ -271,7 +271,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 8 Generics；对象协作由 Lecture 5 接口与动态分派支撑",
+     "section": "Lecture 8 Generics; object collaboration is supported by interfaces and dynamic dispatch in Lecture 5",
      "extent": "partial"
     },
     {
@@ -280,10 +280,10 @@
      "extent": "covered"
     }
    ],
-   "note": "泛型两语言都覆盖（含类型擦除/通配符）；“对象协作”没有独立单元，靠接口与多态的例子。；官方版优先：同一门课的覆盖记在中国大学MOOC 官方版名下，转载只用来核对讲次标题。；“对象协作”由第 2 周“对象的交互/封闭的访问属性”承担（对象之间如何互相调用、哪些成员暴露给协作者），泛型由第 3 周“泛型容器类”承担（泛型类与泛型容器的定义和使用），两处合起来正好覆盖这个知识点；官方 MOOC 版同课程，r7-zh1 为其官方来源。；泛型的语法与实践已由 en1 的 Lecture 8 Generics 覆盖；这一讲补的是对象协作的契约面：用接口定义抽象类型、子类型关系、客户端只依赖接口，以及泛型类型如何参数化这些接口。两者合起来覆盖“泛型与对象协作”。"
+   "note": "Both languages cover generics (including type erasure/wildcards); \"object collaboration\" had no standalone unit and relied on examples of interfaces and polymorphism; official edition prioritized: coverage of the same course is recorded under the official China University MOOC edition, with re-uploads used only to verify lecture titles; \"object collaboration\" is covered by Week 2 \"Object Interaction / Encapsulated Access Attributes\" (how objects call one another and which members are exposed to collaborators), and generics by Week 3 \"Generic Container Classes\" (defining and using generic classes and generic containers)—together these two places cleanly cover this knowledge point, and the official MOOC edition is the same course with r7-zh1 as its official source; syntax and practice of generics are already covered by en1's Lecture 8 Generics; this lecture fills in the contract side of object collaboration: defining abstract types via interfaces, subtyping relations, clients depending only on interfaces, and how generic types parameterize these interfaces—together they cover \"generics and object collaboration\"."
   },
   {
-   "topic": "以 Java 等语言实践类型",
+   "topic": "practicing types in Java or similar OOP languages",
    "stage": "core",
    "zh": [
     {
@@ -295,14 +295,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 1–8 全程用 Java 讲静态类型与类型检查",
+     "section": "Lecture 1–8 Static typing and type checking taught in Java throughout",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "集合",
+   "topic": "collections",
    "stage": "core",
    "zh": [
     {
@@ -318,10 +318,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧从数据结构角度讲集合（列表/字典），中文侧按 Java 集合框架 API 组织。"
+   "note": "English teaches collections (lists/dictionaries) from a data-structures perspective, while Chinese organizes around the Java Collections Framework API."
   },
   {
-   "topic": "异常",
+   "topic": "exceptions",
    "stage": "core",
    "zh": [
     {
@@ -359,7 +359,7 @@
    "note": ""
   },
   {
-   "topic": "并发基础与构建工具",
+   "topic": "concurrency basics & build tools",
    "stage": "core",
    "zh": [
     {
@@ -371,7 +371,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 20 Concurrency、Lecture 21 Synchronization；无构建工具讲次",
+     "section": "Lecture 20 Concurrency, Lecture 21 Synchronization; no build-tool lectures",
      "extent": "partial"
     },
     {
@@ -380,7 +380,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧并发与 Maven 都有；英文侧只有并发，构建工具（Maven/Gradle）不在 2110 课程内。；并发基础部分仍由 en1 的 Lecture 20 Concurrency、Lecture 21 Synchronization 承担；构建工具部分由这份官方入门指南承担：从建工程、编译、跑测试到打 JAR、装本地仓库、外部依赖与多模块，正是简介里“构建工具”的最小完整范围。上一轮“英文无构建工具教学”的结论据此撤销。"
+   "note": "Chinese covers both concurrency and Maven; English only had concurrency, as build tools (Maven/Gradle) are outside the 2110 course; concurrency fundamentals continue to be covered by en1's Lecture 20 Concurrency and Lecture 21 Synchronization; the build-tools half is covered by this official getting-started guide: from creating a project, compiling, and running tests to packaging JARs, installing to the local repo, external dependencies, and multi-module builds—precisely the minimal complete scope of \"build tools\" in the description. The previous conclusion that \"English lacks build-tool instruction\" is hereby revoked."
   }
  ],
  "routes": {
@@ -407,19 +407,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Lecture 1–6（对象、抽象与封装、规格与测试、接口与子类型、继承）→7 异常与 IO→8 泛型→10 有序集合→17 字典与哈希→20–21 并发与同步，按每讲 required reading 读教材章节"
+     "read": "Lecture 1–6 (objects, abstraction and encapsulation, specifications and testing, interfaces and subtyping, inheritance) → 7 exceptions and IO → 8 generics → 10 ordered collections → 17 dictionaries and hashing → 20–21 concurrency and synchronization; read textbook chapters per each lecture's required reading."
     },
     {
      "source": "r7-en1",
-     "read": "读完 2110 的 Lecture 6 Inheritance 后看 Replace Inheritance with Delegation 的 Problem/Why Refactor/How to Refactor，按五步把一个小继承层次改成委托，并写一两句说明为什么此处组合更合适。"
+     "read": "After reading 2110 Lecture 6 Inheritance, read Problem/Why Refactor/How to Refactor in Replace Inheritance with Delegation, convert a small inheritance hierarchy to delegation in five steps, and write one or two sentences explaining why composition fits better here."
     },
     {
      "source": "r7-en3",
-     "read": "配合 2110 Lecture 8 Generics 读 Reading 12 的 Interfaces、Subtypes、Why interfaces?、Subclassing、Generic types 五节，做到能用接口＋泛型写一个客户端与实现分离的小模块。"
+     "read": "Paired with 2110 Lecture 8 Generics, read the five sections Interfaces, Subtypes, Why interfaces?, Subclassing, and Generic types in Reading 12, until you can write a small module decoupling client and implementation using interfaces + generics."
     },
     {
      "source": "r7-en2",
-     "read": "跟着 Maven Getting Started Guide 走一遍：建第一个工程→编译→跑单元测试→打 JAR 并 install 到本地仓库→加一个外部依赖→建一个多模块工程。"
+     "read": "Walk through the Maven Getting Started Guide: create the first project → compile → run unit tests → package a JAR and install it to the local repository → add an external dependency → create a multi-module project."
     }
    ],
    "gaps": []
@@ -529,7 +529,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "面向对象程序设计",
- "description": "对象、封装、继承、接口、组合、泛型与对象协作；以 Java 等语言实践类型、集合、异常、I/O、并发基础与构建工具。",
+ "description": "Objects; encapsulation; inheritance; interfaces; composition; generics & object collaboration; practicing types in Java or similar OOP languages; collections; exceptions; I/O; concurrency basics & build tools",
  "applied_additions": [
   "review/main-additions/P.1.2.json",
   "review/pi-additions/P.1.2.json"

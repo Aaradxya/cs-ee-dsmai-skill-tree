@@ -2,11 +2,11 @@
  "id": "D.2.3",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS 276 / LING 286 Information Retrieval and Web Search（课程主页，逐讲 slides 与必读书目公开）",
+  "title": "Stanford CS 276 / LING 286 Information Retrieval and Web Search (course homepage, per-lecture slides and required reading list public)",
   "url": "https://web.stanford.edu/class/cs276/",
   "lang": "en",
   "free": true,
-  "covers": "官方 schedule 逐讲核对：Introduction、Inverted Indices（dictionary/postings、boolean query、skip list、Porter stemming）、Index Construction、postings list 压缩、dictionary 与 tolerant retrieval、Vector space model 与 tf-idf 排序、IR 评估（precision/recall 等）、文本分类与聚类、web crawling 与 link analysis（PageRank 类）、machine-learning based ranking（learning to rank）。每讲都有 PPT/PDF slides 与 IIR 章节阅读，正好覆盖倒排索引、排序、检索评估与在线检索服务这条主线；词向量/稠密向量检索与推荐系统在线服务不是这门 2019 版的重点（视频在 Canvas，需校内外身份）。",
+  "covers": "Official schedule verified lecture-by-lecture: Introduction, Inverted Indices (dictionary/postings, boolean query, skip list, Porter stemming), Index Construction, postings list compression, dictionary and tolerant retrieval, Vector space model and tf-idf ranking, IR evaluation (precision/recall, etc.), text classification and clustering, web crawling and link analysis (PageRank-style), machine-learning based ranking (learning to rank). Each lecture has PPT/PDF slides and IIR chapter readings, neatly covering the main thread of inverted indexes, ranking, retrieval evaluation, and online search serving; word vectors / dense vector retrieval and online serving for recommender systems are not the focus of this 2019 edition (videos are on Canvas and require university login).",
   "verified": true
  },
  "zh_alt": null,

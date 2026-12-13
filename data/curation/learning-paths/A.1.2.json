@@ -1,7 +1,7 @@
 {
  "id": "A.1.2",
  "name": "概率图模型与不确定推理",
- "description": "Bayes网络、Markov网络、推断、学习与结构建模。",
+ "description": "Bayesian networks; Markov networks; inference; learning & structural modeling",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "对西瓜书第14章概率图模型（隐马尔可夫模型、马尔可夫随机场、条件随机场等）的公式推导与补充；README 明确说明全书以西瓜书内容为前置知识。",
-   "access": "GitHub 开源（CC BY-NC-SA 4.0），另有 PDF 与 B站配套视频；必须配合周志华《机器学习》原书使用，不能单独作为教材。",
+   "covers": "Formula derivations and supplements for Ch. 14 Probabilistic Graphical Models (HMMs, Markov random fields, CRFs, etc.) of the \"Watermelon Book\"; the README explicitly states the entire book assumes the Watermelon Book as a prerequisite.",
+   "access": "Open-source on GitHub (CC BY-NC-SA 4.0), with PDF and companion Bilibili videos; must be used alongside Zhou Zhihua's Machine Learning textbook and cannot serve as a standalone textbook.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://raw.githubusercontent.com/datawhalechina/pumpkin-book/master/README.md",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "作者官方书页：第12章 计算学习理论（PAC、VC 维、泛化界、稳定性）、第14章 概率图模型（HMM、MRF、CRF）；南瓜书是它的配套推导。",
-   "access": "付费纸书（ISBN 978-7-302-206853-6，425 页），作者页提供目录与样章，未标价、未购买、无免费全文。",
+   "covers": "Official author book page: Ch. 12 Computational Learning Theory (PAC, VC dimension, generalization bounds, stability) and Ch. 14 Probabilistic Graphical Models (HMM, MRF, CRF); the Pumpkin Book provides its companion derivations.",
+   "access": "Paid print book (ISBN 978-7-302-206853-6, 425 pages); author's page provides TOC and sample chapters; price unlisted, unpurchased, no free full text.",
    "publisher": "清华大学出版社 / 周志华",
    "evidence": {
     "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "Lesson06–08 变量消除、团树消息传递与三角化；Lesson10 采样/MCMC、Lesson11 变分推理；Lesson04–05 参数估计、Lesson12 贝叶斯估计、Lesson13 结构学习。",
-   "access": "作者大学主页免费课件；版权保留，仅链接学习，不镜像。数学符号和若干术语为英文，正文含中文讲解；参考书为补充阅读。",
+   "covers": "Lesson06–08 variable elimination, clique-tree message passing, and triangulation; Lesson10 sampling/MCMC, Lesson11 variational inference; Lesson04–05 parameter estimation, Lesson12 Bayesian estimation, Lesson13 structure learning.",
+   "access": "Free slides on the author's university homepage; copyright reserved, link for study only without mirroring. Math notation and some terms are in English, body includes Chinese explanations; reference books are supplementary reading.",
    "publisher": "清华大学电子工程系 / 欧智坚",
    "evidence": {
     "url": "https://oa.ee.tsinghua.edu.cn/ouzhijian/pdf/L3_exact.pdf",
@@ -81,8 +81,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "已获取视频实际页面，原作者shuhuai008，完整15集目录；有向/无向图表示及推断均有具体讲次。",
-   "access": "原作者公开B站中文教学视频；本轮核到作者、15集目录及免费入口，未逐集播放，字幕未核对。",
+   "covers": "Retrieved the actual video page by original author shuhuai008, with the complete 15-episode TOC; both directed/undirected graphical representations and inference have dedicated lectures.",
+   "access": "Chinese instructional videos on Bilibili by the original author; verified author, 15-episode table of contents, and free access in this round; not played episode by episode and subtitles not checked.",
    "publisher": "shuhuai008 原作者账号；配套作者仓库 shuhuai007/Machine-Learning-Session",
    "reupload": false,
    "evidence": {
@@ -95,7 +95,7 @@
  ],
  "topics": [
   {
-   "topic": "Bayes网络",
+   "topic": "Bayesian networks",
    "stage": "core",
    "zh": [
     {
@@ -121,10 +121,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有配套推导，缺独立正文与独立性判定的系统讲解。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese only had companion derivations without standalone body text or systematic instruction on independence testing; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "Markov网络",
+   "topic": "Markov networks",
    "stage": "core",
    "zh": [
     {
@@ -150,10 +150,10 @@
      "extent": "covered"
     }
    ],
-   "note": "本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "This round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "推断",
+   "topic": "inference",
    "stage": "core",
    "zh": [
     {
@@ -179,10 +179,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有变量消去/置信传播/变分推断的系统材料。；先用现有 zh2 第14章建立有向/无向模型，再跟中文课件手算变量消去、消息传递，比较采样和变分近似；补齐原中文仅 HMM 推断的缺口。"
+   "note": "Chinese lacked systematic materials on variable elimination / belief propagation / variational inference; first use Ch. 14 of existing zh2 to establish directed/undirected models, then work through variable elimination and message passing by hand with Chinese slides, comparing sampling and variational approximations—closing the earlier Chinese gap of having only HMM inference."
   },
   {
-   "topic": "学习与结构建模",
+   "topic": "learning & structural modeling",
    "stage": "core",
    "zh": [
     {
@@ -208,7 +208,7 @@
      "extent": "covered"
     }
    ],
-   "note": "以现有西瓜书/南瓜书作参数学习入口，再读最大似然、无向模型估计与结构学习课件，区分固定图上的参数学习和图结构搜索。"
+   "note": "Use existing Watermelon Book / Pumpkin Book as the entry point for parameter learning, then read slides on maximum likelihood, undirected model estimation, and structure learning, distinguishing parameter learning on a fixed graph from graph-structure search."
   }
  ],
  "routes": {

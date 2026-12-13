@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 微分 (1)–(4)：导数定义、求导法则、高阶导数与隐函数求导；第 3 章 超越函数 (1)–(4)；第 4 章 微分和导函数的应用 (1)–(6)：极值、均值定理、单调性与凹凸、L'Hôpital、最佳化；第 9 章 无限级数 (1)–(6)：幂级数与 Taylor／Maclaurin 展开。",
-   "access": "免费观看与下载 64 讲 MP4，附新版讲义及参考答案；繁体中文授课。影片字幕未核对（课程站无字幕清单）。",
+   "covers": "Ch. 2 Differentiation (1)–(4): definition of derivatives, differentiation rules, higher-order derivatives, and implicit differentiation; Ch. 3 Transcendental Functions (1)–(4); Ch. 4 Applications of Derivatives (1)–(6): extrema, Mean Value Theorem, monotonicity and concavity, L'Hôpital's rule, optimization; Ch. 9 Infinite Series (1)–(6): power series and Taylor/Maclaurin expansions.",
+   "access": "Free to watch and download 64 MP4 lectures, with updated lecture notes and reference solutions; taught in Traditional Chinese. Video subtitles unchecked (no subtitle list on course site).",
    "publisher": "国立台湾大学开放式课程（授课教师：朱桦）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/100S111",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§13 导数的定义与计算；§14 导数的基本性质、应用与推广；§15 中值定理的应用；§16 空间填充曲线、L'Hôpital 法则、Taylor 展开；§17 凸函数与 Jensen 不等式。提供比应用微积分更严谨的证明与余项处理。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§13 Definition and computation of derivatives; §14 Basic properties, applications, and generalizations of derivatives; §15 Applications of the Mean Value Theorem; §16 Space-filling curves, L'Hôpital's rule, Taylor expansion; §17 Convex functions and Jensen's inequality. Provides more rigorous proofs and remainder handling than applied calculus.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -45,7 +45,7 @@
    "free": true,
    "role": "primary",
    "covers": "3.1 Defining the Derivative；3.2 The Derivative as a Function；3.3 Differentiation Rules；3.4 Derivatives as Rates of Change；3.5 Derivatives of Trigonometric Functions；3.6 The Chain Rule；3.7 Derivatives of Inverse Functions；3.8 Implicit Differentiation；3.9 Derivatives of Exponential and Logarithmic Functions。",
-   "access": "OpenStax 免费在线全文（CC BY），无需注册；英文正文与习题。",
+   "access": "Free online full text on OpenStax (CC BY), no registration required; English text and exercises.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-1/pages/3-introduction",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "线性近似、线性化、微分 dy = f'(x)dx、用微分估计函数改变量、相对误差与百分比误差。",
-   "access": "OpenStax 免费在线全文，无需注册；英文正文。",
+   "covers": "Linear approximation, linearization, differentials dy = f'(x)dx, using differentials to estimate function changes, relative error and percentage error.",
+   "access": "Free online full text on OpenStax, no registration required; English text.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-1/pages/4-2-linear-approximations-and-differentials",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Rolle 定理、Mean Value Theorem、由 MVT 推出的单调性／常数函数／导数符号等推论。",
-   "access": "OpenStax 免费在线全文，无需注册；英文正文。",
+   "covers": "Rolle's theorem, Mean Value Theorem, and corollaries derived from MVT such as monotonicity, constant functions, and derivative sign.",
+   "access": "Free online full text on OpenStax, no registration required; English text.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-1/pages/4-4-the-mean-value-theorem",
@@ -95,8 +95,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Taylor 多项式、Taylor 定理与余项、用余项估计误差、Taylor／Maclaurin 级数展开。",
-   "access": "OpenStax 免费在线全文，无需注册；英文正文。",
+   "covers": "Taylor polynomials, Taylor's theorem and remainder terms, error estimation via remainder terms, and Taylor/Maclaurin series expansions.",
+   "access": "Free online full text on OpenStax, no registration required; English text.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series",
@@ -107,7 +107,7 @@
  ],
  "topics": [
   {
-   "topic": "导数",
+   "topic": "Derivatives",
    "stage": "core",
    "zh": [
     {
@@ -124,14 +124,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "3.1–3.9（导数定义、求导法则、链式法则、隐函数与反函数求导）",
+     "section": "3.1–3.9 (definition of derivative, differentiation rules, chain rule, implicit and inverse-function differentiation)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片给应用型计算与例题，于品 §13–§14 给 ε–δ 定义与证明；英文 OpenStax 第 3 章逐节对应。"
+   "note": "Chinese videos give applied computations and worked examples, while Yu Pin §13–§14 gives ε–δ definitions and proofs; English OpenStax Ch. 3 corresponds section by section."
   },
   {
-   "topic": "微分",
+   "topic": "differentials",
    "stage": "core",
    "zh": [
     {
@@ -152,10 +152,10 @@
      "extent": "covered"
     }
    ],
-   "note": "「微分」按一元微分 dy = f'(x)dx 与线性近似理解；中文微积分第 2 章含微分定义与应用，于品 §13–§14 给映射微分的一元版本。不把多元全微分混入本节。"
+   "note": "\"Differentials\" are understood as single-variable differentials dy = f'(x)dx and linear approximation; Chinese Calculus Ch. 2 covers the definition and applications of differentials, and Yu Pin §13–§14 gives the single-variable version of mapping differentials. Multivariate total differentials are not mixed into this section."
   },
   {
-   "topic": "微分中值定理",
+   "topic": "mean value theorems",
    "stage": "core",
    "zh": [
     {
@@ -172,14 +172,14 @@
    "en": [
     {
      "source": "en3",
-     "section": "4.4 The Mean Value Theorem（含 Rolle 定理）",
+     "section": "4.4 The Mean Value Theorem (including Rolle's theorem)",
      "extent": "covered"
     }
    ],
-   "note": "NTU 第 4 章把均值定理放在导数应用单元；于品 §15 进一步讲应用与证明。"
+   "note": "NTU Ch. 4 places the mean value theorem in the derivative applications unit; Yu Pin §15 further covers applications and proofs."
   },
   {
-   "topic": "泰勒公式与局部近似",
+   "topic": "Taylor formula & local approximation",
    "stage": "core",
    "zh": [
     {
@@ -205,7 +205,7 @@
      "extent": "covered"
     }
    ],
-   "note": "局部近似同时涵盖一阶线性近似（4.2）与高阶 Taylor 多项式（6.3）；中文第 9 章按级数单元讲 Taylor，于品 §16 给余项与证明。"
+   "note": "Local approximation covers both first-order linear approximation (4.2) and higher-order Taylor polynomials (6.3); Chinese Ch. 9 teaches Taylor within the series unit, while Yu Pin §16 gives remainder terms and proofs."
   }
  ],
  "routes": {
@@ -273,6 +273,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "一元微分学",
- "description": "导数、微分、微分中值定理、泰勒公式与局部近似。",
+ "description": "Derivatives; differentials; mean value theorems; Taylor formula & local approximation",
  "applied_additions": []
 }

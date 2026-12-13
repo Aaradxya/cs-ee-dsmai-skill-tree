@@ -2,11 +2,11 @@
  "id": "X.3.2",
  "resource": {
   "tier": "website",
-  "title": "CS 251: Blockchain Technologies（Stanford，Dan Boneh 组课程主页，公开 syllabus + 每讲讲义 pdf/pptx）",
+  "title": "CS 251: Blockchain Technologies (Stanford, Dan Boneh's group course homepage, public syllabus + per-lecture notes pdf/pptx)",
   "url": "https://cs251.stanford.edu/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页公开 syllabus 与每讲 slides（pdf/pptx 可直接下载），自述覆盖 'distributed consensus, smart contracts, economics, scalability, and applications'，以 Bitcoin 和 Ethereum 为案例，讲义含 'Intro to cryptography & cryptocurrencies'、同步/异步共识下界、'Foundations of Distributed Consensus and Blockchains' 阅读，并要求用 Python 与 Solidity 写项目。对应节点里'密码承诺、共识、账本、智能合约和机制'全套（机制/经济学与可扩展性也在 syllabus 里）。",
+  "covers": "Course homepage publicly provides the syllabus and per-lecture slides (pdf/pptx directly downloadable), stating coverage of 'distributed consensus, smart contracts, economics, scalability, and applications', using Bitcoin and Ethereum as case studies; lectures include 'Intro to cryptography & cryptocurrencies', synchronous/asynchronous consensus lower bounds, 'Foundations of Distributed Consensus and Blockchains' readings, and projects in Python and Solidity. Matches the full suite of 'cryptographic commitments, consensus, ledgers, smart contracts, and mechanisms' in the node (mechanism/economics and scalability are also in the syllabus).",
   "verified": true
  },
  "zh_alt": null,

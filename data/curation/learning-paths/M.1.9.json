@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "Fourier Series Representation of Periodic Signals (1)–(2)；The Continuous-Time Fourier Transform (1)–(2)；The Discrete-Time Fourier Transform (1)–(2)；Sampling Theorem；Modulation & Laplace Transform；z-Transform。以 Oppenheim《Signals and Systems》为教材。",
-   "access": "免费观看与下载 12 讲 MP4；中文授课（课程页为英文标题，讲授语言为中文）。影片字幕未核对。",
+   "covers": "Fourier Series Representation of Periodic Signals (1)–(2); The Continuous-Time Fourier Transform (1)–(2); The Discrete-Time Fourier Transform (1)–(2); Sampling Theorem; Modulation & Laplace Transform; z-Transform. Uses Oppenheim's Signals and Systems as textbook.",
+   "access": "Free to watch and download 12 MP4 lectures; taught in Chinese (course page has an English title, spoken instruction is in Chinese). Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：I-Fan Lin 林以凡）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/114S203",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "3.1.1 傅里叶级数 FS；3.1.2 傅里叶变换 FT；3.1.3 离散时间傅里叶变换 DTFT；3.2 离散傅里叶级数 DFS；3.3 离散傅里叶变换 DFT 的定义与性质；3.4 用 DFT 求系统输出；3.5 频域取样定理；3.6 模拟信号的谱分析；4.1–4.5 基 2 DIT/DIF FFT 与快速反变换。",
-   "access": "B 站免费观看，163 个分 P（约 23.7 小时），中文授课；上传者为「华东理工大学万永菁」本人账号，课程说明提供 DSP 慕课课件与习题网盘连结。字幕未核对。",
+   "covers": "3.1.1 Fourier Series FS; 3.1.2 Fourier Transform FT; 3.1.3 Discrete-Time Fourier Transform DTFT; 3.2 Discrete Fourier Series DFS; 3.3 Definition and Properties of Discrete Fourier Transform DFT; 3.4 Computing System Output with DFT; 3.5 Frequency-Domain Sampling Theorem; 3.6 Spectral Analysis of Analog Signals; 4.1–4.5 Radix-2 DIT/DIF FFT and Inverse FFT.",
+   "access": "Free to watch on Bilibili, 163 parts (approx. 23.7 hours), taught in Chinese; uploader is instructor Wan Yongjing's own account (ECUST), with cloud drive links in the description for DSP MOOC slides and exercises. Subtitles unchecked.",
    "publisher": "华东理工大学 万永菁（B 站账号：华东理工大学万永菁）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1qTCDYpEFr/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§52 L¹ 函数的光滑逼近、Fourier 级数；§53 Fourier 的 L² 理论（正交展开与 Parseval）；§54 光滑性–衰减速率关系、积分核；§55 Fourier 级数的收敛理论；§66 L¹ 上的 Fourier 变换；§67 L² 上的 Fourier 变换、Schwartz 空间；§68–§69 缓增分布的 Fourier 变换。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§52 Smooth approximation of L¹ functions, Fourier series; §53 L² theory of Fourier series (orthogonal expansion and Parseval's identity); §54 Smoothness–decay rate relationship, integral kernels; §55 Convergence theory of Fourier series; §66 Fourier transform on L¹; §67 Fourier transform on L², Schwartz space; §68–§69 Fourier transform of tempered distributions.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Fourier 级数（系数、收敛与不连续点、均方／能量收敛）、正交展开（内积、复指数正交完备、系数即投影、Rayleigh 恒等式 = Parseval）、Fourier 变换及其性质、δ 与广义函数、卷积与相关、取样与插值、离散 Fourier 变换与 FFT、LTI 系统与滤波、n 维 Fourier 变换。30 讲影片 + 讲义 + transcript + 习题。",
-   "access": "课程页公开 30 讲在线观看／下载、每讲 HTML 与 PDF transcript、习题；配套讲义书 PDF 可直接下载；未见登录或付费要求；影片字幕未核对，正文可用 transcript。",
+   "covers": "Fourier series (coefficients, convergence and discontinuities, mean-square/energy convergence), orthogonal expansions (inner product, orthogonal completeness of complex exponentials, coefficients as projections, Rayleigh's identity = Parseval), Fourier transform and properties, δ and generalized functions, convolution and correlation, sampling and interpolation, discrete Fourier transform and FFT, LTI systems and filtering, n-dimensional Fourier transform. 30 lecture videos + lecture notes + transcripts + problem sets.",
+   "access": "Course page publicly provides online viewing/downloading for 30 lectures, per-lecture HTML and PDF transcripts, and problem sets; companion lecture-notes book PDF is directly downloadable; no login or payment requirement observed; video subtitles not verified, transcripts available for text.",
    "publisher": "Stanford Engineering Everywhere（Brad Osgood）",
    "evidence": {
     "url": "https://see.stanford.edu/Course/EE261",
@@ -73,7 +73,7 @@
  ],
  "topics": [
   {
-   "topic": "傅里叶级数与收敛",
+   "topic": "Fourier series & convergence",
    "stage": "core",
    "zh": [
     {
@@ -90,14 +90,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Fourier series 讲次（系数、收敛与不连续点、均方／能量收敛）",
+     "section": "Fourier series lectures (coefficients, convergence and discontinuities, mean-square/energy convergence)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片讲级数展开与频谱，于品 §52／§55 补收敛理论；英文 EE261 把收敛与不连续点放在 Fourier 级数讲次。"
+   "note": "Chinese videos cover series expansions and spectra, while Yu Pin §52/§55 supplements convergence theory; English EE261 places convergence and discontinuities in its Fourier series lectures."
   },
   {
-   "topic": "傅里叶变换",
+   "topic": "Fourier transforms",
    "stage": "core",
    "zh": [
     {
@@ -118,10 +118,10 @@
      "extent": "covered"
     }
    ],
-   "note": "连续与离散时间 Fourier 变换都在中文影片中；于品 §66–§67 补 L¹／L² 与 Schwartz 空间的严格处理。"
+   "note": "Both continuous- and discrete-time Fourier transforms are in the Chinese videos; Yu Pin §66–§67 supplements rigorous treatments of L¹/L² and Schwartz space."
   },
   {
-   "topic": "离散傅里叶变换与频域表示",
+   "topic": "discrete Fourier transform & frequency-domain representations",
    "stage": "core",
    "zh": [
     {
@@ -142,10 +142,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文影片 zh1 只到 DTFT 与取样，没有 DFT；由 zh2 的 DFS／DFT／FFT 与频谱分析讲次补齐。英文 EE261 明列 DFT 与 FFT。"
+   "note": "Chinese video zh1 only reaches DTFT and sampling without DFT; zh2's lectures on DFS/DFT/FFT and spectral analysis fill the gap. English EE261 explicitly lists DFT and FFT."
   },
   {
-   "topic": "正交展开与 Parseval 等式",
+   "topic": "orthogonal expansions & Parseval's identity",
    "stage": "core",
    "zh": [
     {
@@ -162,11 +162,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Orthogonality of Complex Exponentials, The Inner Product, Parseval's / Rayleigh 恒等式",
+     "section": "Orthogonality of Complex Exponentials, The Inner Product, Parseval's / Rayleigh identities",
      "extent": "covered"
     }
    ],
-   "note": "中文以于品 §53 的 L² 理论提供 Parseval 的严格陈述；影片 zh1 有正交展开与能量／功率的工程讲法，但讲次标题未逐条列出 Parseval，故只标 partial。英文 EE261 明确讲正交性、内积与 Parseval。"
+   "note": "Chinese provides the rigorous statement of Parseval's theorem via Yu Pin §53's L² theory; video zh1 has an engineering treatment of orthogonal expansions and energy/power, though its lecture titles do not list Parseval explicitly, so it is marked partial. English EE261 explicitly teaches orthogonality, inner products, and Parseval's theorem."
   }
  ],
  "routes": {
@@ -238,6 +238,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "傅里叶分析",
- "description": "傅里叶级数与收敛、傅里叶变换、离散傅里叶变换与频域表示、正交展开与 Parseval 等式。",
+ "description": "Fourier series & convergence; Fourier transforms; discrete Fourier transform & frequency-domain representations; orthogonal expansions & Parseval's identity",
  "applied_additions": []
 }

@@ -2,11 +2,11 @@
  "id": "M.6.3.1",
  "resource": {
   "tier": "book",
-  "title": "Markov Chains and Mixing Times, 2nd Edition — David A. Levin & Yuval Peres（作者主页提供全书免费 PDF，AMS 出版）",
+  "title": "Markov Chains and Mixing Times, 2nd Edition — David A. Levin & Yuval Peres (full-book free PDF provided on authors' homepage, published by AMS)",
   "url": "https://pages.uoregon.edu/dlevin/MARKOV/",
   "lang": "en",
   "free": true,
-  "covers": "作者主页可直接下第二版与第一版全书 PDF（另有勘误表）。全书讲有限状态离散时间 Markov 链：转移矩阵、类结构与不可约性、首达时间与吸收概率、强 Markov 性、常返与瞬态、平稳分布与极限定理、可逆性、遍历定理、混合时间（coupling、谱隙、对数 Sobolev 等）以及 MCMC 与 Coupling from the Past。正好覆盖节点的离散时间链、转移、平稳分布、混合与遍历性；连续时间链只在书末/附录提及，需另补。",
+  "covers": "Full PDFs of the 2nd and 1st editions (plus errata) are directly downloadable from the author's homepage. Covers finite-state discrete-time Markov chains: transition matrices, class structure and irreducibility, hitting times and absorption probabilities, strong Markov property, recurrence and transience, stationary distributions and limit theorems, reversibility, ergodic theorem, mixing times (coupling, spectral gap, log-Sobolev, etc.), as well as MCMC and Coupling from the Past. Directly covers discrete-time chains, transitions, stationary distributions, mixing, and ergodicity; continuous-time chains are mentioned only at the end/appendix and require supplementation.",
   "verified": true
  },
  "zh_alt": null,

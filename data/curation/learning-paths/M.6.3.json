@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lecture 1 独立随机变量与集中不等式；2–5 离散马尔可夫链、基本定理、无限状态链、常返；6 泊松过程；7 泊松近似；8 连续时间离散空间马尔可夫过程；9 σ-代数与条件期望；10 离散鞅与可选停时定理；11 鞅与集中不等式；12 布朗运动；13 扩散过程与伊藤积分；14 马尔可夫过程、Langevin 与扩散模型。",
-   "access": "教师课程站逐讲中文 PDF 公开，免费；无需注册；课程标题英文、讲义正文中文。无影片（PDF）。",
+   "covers": "Lecture 1 independent random variables and concentration inequalities; 2–5 discrete Markov chains, fundamental theorem, infinite-state chains, recurrence; 6 Poisson processes; 7 Poisson approximation; 8 continuous-time discrete-space Markov processes; 9 σ-algebras and conditional expectation; 10 discrete martingales and optional stopping theorem; 11 martingales and concentration inequalities; 12 Brownian motion; 13 diffusion processes and Itô integration; 14 Markov processes, Langevin dynamics, and diffusion models.",
+   "access": "Lecture-by-lecture Chinese PDFs publicly posted on the instructor's course site, free; no registration required; course title in English, lecture note text in Chinese. No videos (PDF).",
    "publisher": "张驰豪（上海交通大学）",
    "evidence": {
     "url": "https://chihaozhang.com/teaching/SP2025/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第一章随机过程预备知识、常见分布、条件分布与重期望；第二章随机过程举例、数字特徵、基本类型；第三章 Poisson 过程及推广；第四章更新过程；第五章 Markov 链（C-K 方程、状态分类、极限定理与平稳分布）；第七章 Brown 运动与 Gauss 过程。",
-   "access": "第三方转载，授权未核。B 站免费观看，65 个分 P，中文授课。上传者「必须很努力」非官方账号；课程说明称前七章仍有知识点缺失，并补上北京交通大学公开课；字幕未核对。",
+   "covers": "Chapter 1 Stochastic Process Preliminaries, Common Distributions, Conditional Distributions, and Iterated Expectation; Chapter 2 Examples of Stochastic Processes, Numerical Characteristics, and Basic Types; Chapter 3 Poisson Processes and Generalizations; Chapter 4 Renewal Processes; Chapter 5 Markov Chains (Chapman-Kolmogorov equations, state classification, limit theorems, and stationary distributions); Chapter 7 Brownian Motion and Gaussian Processes.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 65 parts, taught in Chinese. Uploader \"Bixu Hen Nuli\" is an unofficial account; course description notes missing topics in the first seven chapters and supplements with Beijing Jiaotong University open lectures; subtitles not verified.",
    "publisher": "张波、商豪《应用随机过程》教材课程；B 站上传者：必须很努力",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1yy421v76G/",
@@ -36,7 +36,7 @@
     "finding": "实际打开 B 站页，看到章节与分 P 标题；随机过程基本类型、Poisson、Markov、Brown 运动都有讲次，但没有独立「鞅」章。"
    },
    "reupload": true,
-   "official_search": "原视频页说明（yt-dlp 读到）：上传者「必须很努力」写明「应用随机过程 张波商豪 前七章里面还有一些知识点的缺失…我把北京交通大学的应用随机过程公开课上传上来了」，即这是北交大课堂公开课的第三方转载；查中国大学 MOOC 只有北京科技大学《应用随机过程》（USTB-1471187182，另一门课），查爱课程 icourses.cn 无北交大该课，未找到官方发布版。",
+   "official_search": "Original video page description (fetched via yt-dlp): uploader \"Bixu hen nuli\" writes \"Applied Stochastic Processes by Zhang Bo & Shang Hao is missing some knowledge points in the first seven chapters... I uploaded Beijing Jiaotong University's public Applied Stochastic Processes course,\" meaning this is a third-party re-upload of BJTU classroom lectures; checking iCourse163 only found USTB's Applied Stochastic Processes (USTB-1471187182, a different course), checking iCourses (icourses.cn) found no such BJTU course, and no official release was found.",
    "updated_by": [
     "review/pi-additions/M.6.3.json"
    ]
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "严平稳／宽平稳随机过程的定义、自相关函数与数字特徵；补随机过程课没有独立平稳性章节的缺口。",
-   "access": "B 站免费观看，单讲约 21 分钟，中文授课；上传者张锦皓 Roger 为个人教学频道；字幕未核对。",
+   "covers": "Definitions of strict-sense and wide-sense stationary stochastic processes, autocorrelation functions, and numerical characteristics; fills the gap where stochastic processes courses lack a standalone stationarity chapter.",
+   "access": "Free to watch on Bilibili, single ~21-minute lecture, taught in Chinese; uploader Zhang Jinhao Roger is a personal teaching channel; subtitles unchecked.",
    "publisher": "张锦皓（B 站个人教学频道）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1834y1e7PY/",
@@ -61,13 +61,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "STAT 150: Stochastic Processes — Prof. David Aldous, UC Berkeley（公开课程主页）",
+   "title": "STAT 150: Stochastic Processes — Prof. David Aldous, UC Berkeley (public course homepage)",
    "url": "https://www.stat.berkeley.edu/~aldous/150/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "条件概率与条件期望、Markov 链与长期行为、Poisson 过程、连续时间 Markov 链、鞅、Brown 运动；每周作业、两次期中与期末卷。",
-   "access": "UC Berkeley 课程主页公开逐次课提要、阅读任务、每周作业与考试；免费；英文。",
+   "covers": "Conditional probability and conditional expectation, Markov chains and long-term behavior, Poisson processes, continuous-time Markov chains, martingales, and Brownian motion; weekly homework, two midterms, and a final exam.",
+   "access": "UC Berkeley course homepage publicly provides per-lecture summaries, reading assignments, weekly homework, and exams; free; in English.",
    "publisher": "David Aldous（UC Berkeley）",
    "evidence": {
     "url": "https://www.stat.berkeley.edu/~aldous/150/",
@@ -78,13 +78,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Forecasting: Principles and Practice, 3rd Edition — Hyndman & Athanasopoulos（OTexts，全文免费）",
+   "title": "Forecasting: Principles and Practice, 3rd Edition — Hyndman & Athanasopoulos (OTexts, free full text)",
    "url": "https://otexts.com/fpp3/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 章时间序列图形（ACF、白噪声）、第 4 章时间序列特徵（平稳性、差分、单位根检验）；补随机过程课没有独立平稳性章节的缺口。",
-   "access": "免费在线全文（Quarto 逐章 HTML），英文；纸质版另售。",
+   "covers": "Ch. 2 Time series graphics (ACF, white noise), Ch. 4 Time series features (stationarity, differencing, unit root tests); fills the gap left by stochastic processes courses lacking a dedicated chapter on stationarity.",
+   "access": "Free online full text (Quarto chapter-by-chapter HTML), in English; print edition sold separately.",
    "publisher": "Rob J Hyndman & George Athanasopoulos（Monash University）",
    "evidence": {
     "url": "https://otexts.com/fpp3/",
@@ -95,7 +95,7 @@
  ],
  "topics": [
   {
-   "topic": "随机序列与随机函数",
+   "topic": "Random sequences & functions",
    "stage": "core",
    "zh": [
     {
@@ -116,10 +116,10 @@
      "extent": "covered"
     }
    ],
-   "note": "随机序列与随机函数按离散／连续时间过程的定义与例子理解；中文张驰豪与张波商豪、英文 Aldous 都有对应。"
+   "note": "Random sequences and random functions are understood as definitions and examples of discrete/continuous-time processes; both Chinese Zhang Chihao & Zhang Bo/Shang Hao and English Aldous correspond."
   },
   {
-   "topic": "平稳性",
+   "topic": "stationarity",
    "stage": "core",
    "zh": [
     {
@@ -140,10 +140,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文张驰豪没有平稳过程独立讲次，故补通信原理的平稳随机过程单讲；张波商豪第二章只作部分介绍。英文 Aldous 也没有系统平稳性章节，由 fpp3 的时间序列平稳性章节补。"
+   "note": "Chinese Zhang Chihao has no standalone lecture on stationary processes, so a single lecture on stationary stochastic processes from Principles of Communications is added; Zhang Bo & Shang Hao Ch. 2 serves only as a partial introduction. English Aldous also lacks a systematic stationarity chapter, which is supplemented by fpp3's time-series stationarity chapter."
   },
   {
-   "topic": "鞅",
+   "topic": "martingales",
    "stage": "core",
    "zh": [
     {
@@ -155,14 +155,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "martingales（topic outline 与课堂提要）",
+     "section": "martingales (topic outline and lecture summary)",
      "extent": "covered"
     }
    ],
-   "note": "中文张驰豪第 10–11 讲专讲鞅与可选停时；英文 Aldous 的 topic outline 有 martingales。张波商豪课没有独立鞅章，故不列为该项来源。"
+   "note": "Chinese Zhang Chihao Lectures 10–11 specifically cover martingales and optional stopping; English Aldous's topic outline includes martingales. Zhang Bo & Shang Hao's course has no standalone martingale chapter, so it is not listed as a source for this item."
   },
   {
-   "topic": "Poisson过程与Brown运动",
+   "topic": "Poisson processes & Brownian motion",
    "stage": "core",
    "zh": [
     {
@@ -183,7 +183,7 @@
      "extent": "covered"
     }
    ],
-   "note": "Poisson 与 Brown 运动合并映射：中文张驰豪第 6／12 讲与张波商豪第三／七章，英文 Aldous 的 Poisson／Brownian 主题。"
+   "note": "Poisson processes and Brownian motion are mapped together: Chinese Zhang Chihao Lectures 6 and 12 plus Zhang Bo & Shang Hao Ch. 3 and 7; English Aldous's Poisson/Brownian topics."
   }
  ],
  "routes": {
@@ -280,7 +280,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "随机过程",
- "description": "随机序列与随机函数、平稳性、鞅、Poisson过程与Brown运动。",
+ "description": "Random sequences & functions; stationarity; martingales; Poisson processes & Brownian motion",
  "applied_additions": [
   "review/pi-additions/M.6.3.json@a38f5e3162"
  ]

@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/",
   "lang": "en",
   "free": true,
-  "access": "免费，无需注册（MIT OpenCourseWare）；讲义 PDF、实验说明、作业与考试均开放",
-  "covers": "讲义目录含：Overview/Safety/Lab（含安全与实验概述）、IC Lab Overview、Oxidation、Diffusion、Diffusion/Implantation、真空系统、CVD、Sputtering、Evaporation、Lithography、Lithography/Soft Lithography、Etching (Dry)、CMOS 等讲次，覆盖简介里的氧化、光刻、刻蚀、扩散与离子注入、薄膜沉积（CVD/溅射/蒸发）与 CMOS 集成讲座。未覆盖晶圆制备与洁净室规范、化学机械抛光（CMP）、良率与工艺监控。",
+  "access": "Free, no registration required (MIT OpenCourseWare); lecture note PDFs, lab instructions, assignments, and exams are all open.",
+  "covers": "Lecture list includes: Overview/Safety/Lab (including safety and lab overview), IC Lab Overview, Oxidation, Diffusion, Diffusion/Implantation, vacuum systems, CVD, Sputtering, Evaporation, Lithography, Lithography/Soft Lithography, Etching (Dry), and CMOS, covering oxidation, lithography, etching, diffusion and ion implantation, thin-film deposition (CVD/sputtering/evaporation), and CMOS integration lectures from the overview. Does not cover wafer preparation and cleanroom protocols, chemical mechanical planarization (CMP), or yield and process monitoring.",
   "publisher": "",
   "subtitles": "",
   "verified": true
@@ -45,7 +45,7 @@
    "school": "UC Berkeley",
    "course": "EE 143 Microfabrication Technology",
    "url": "https://www2.eecs.berkeley.edu/Courses/EE143",
-   "prereq_text": "Prerequisites: PHYSICS 7B（课表备注原文：Physics 7B or 5B,BL is an enforced prerequisite.）",
+   "prereq_text": "Prerequisites: PHYSICS 7B (Class schedule note: Physics 7B or 5B,BL is an enforced prerequisite.)",
    "prereq_kind": "required",
    "mapped_ids": [
     "N.1.2",

@@ -2,11 +2,11 @@
  "id": "V.2.4",
  "resource": {
   "tier": "book",
-  "title": "Virtual Reality（Steven M. LaValle, Cambridge University Press, 2023；作者主页免费全文 + 配套免费 MOOC 讲座）",
+  "title": "Virtual Reality (Steven M. LaValle, Cambridge University Press, 2023; free full text on author's homepage + companion free MOOC lectures)",
   "url": "https://lavalle.pl/vr/",
   "lang": "en",
   "free": true,
-  "covers": "作者主页原文：这本免费 VR 书覆盖 'geometric modeling, transformations, graphical rendering, optics, the human vision, auditory, and vestibular systems, tracking systems, interface design, human factors, developer recommendations, and technological issues'；配套 YouTube 讲座属于免费 MOOC。对应节点里的虚实融合显示与光学、追踪（tracking，含 inertial/optical 等）、空间界面与交互设计、人的视觉/前庭系统与舒适度（human factors）、协作与沉浸体验的设计建议；多用户协作系统只在人因/设计章节间接触及。",
+  "covers": "From the author's homepage: this free VR book covers 'geometric modeling, transformations, graphical rendering, optics, the human vision, auditory, and vestibular systems, tracking systems, interface design, human factors, developer recommendations, and technological issues'; companion YouTube lectures are a free MOOC. Maps to mixed-reality display and optics, tracking (inertial/optical, etc.), spatial interfaces and interaction design, human visual/vestibular systems and comfort (human factors), and design guidance for collaboration and immersion; multi-user collaborative systems are touched on only indirectly in human-factors/design chapters.",
   "verified": true
  },
  "zh_alt": null,

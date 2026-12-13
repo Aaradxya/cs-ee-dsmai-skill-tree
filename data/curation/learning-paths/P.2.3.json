@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Scipy Lecture Notes — One document to learn numerics, science, and data with Python（EuroSciPy 社区维护，免费 HTML+PDF）",
+   "title": "Scipy Lecture Notes — One document to learn numerics, science, and data with Python (maintained by the EuroSciPy community, free HTML+PDF)",
    "url": "https://scipy-lectures.org/",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：1.1 Python scientific computing ecosystem（1.1.3 Installing a working environment、1.1.4 交互环境与编辑器）、1.2 The Python language、1.4 NumPy、1.5 Matplotlib、1.6 SciPy、第 3 章 pandas 统计表。覆盖脚本、NumPy 数组与 pandas 数据框、SciPy 科学计算；环境管理只到“装一个可用环境”，不含 venv/依赖锁定与自动化脚本。",
-   "access": "免费在线 HTML 与 PDF（可下载代码），无需注册；每章约 1–2 小时。",
+   "covers": "Verified TOC: 1.1 Python scientific computing ecosystem (1.1.3 Installing a working environment, 1.1.4 interactive environments and editors), 1.2 The Python language, 1.4 NumPy, 1.5 Matplotlib, 1.6 SciPy, Ch. 3 pandas statistical tables. Covers scripting, NumPy arrays and pandas DataFrames, and SciPy scientific computing; environment management stops at 'installing a working environment', without venv/dependency locking or automation scripts.",
+   "access": "Free online HTML and PDF (with downloadable code), no registration required; approx. 1-2 hours per chapter.",
    "publisher": "EuroSciPy / Scipy Lecture Notes 社区作者群",
    "evidence": {
     "url": "https://scipy-lectures.org/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "The Missing Semester of Your CS Education（MIT，2026 版）：Command-line Environment / Packaging and Shipping Code",
+   "title": "The Missing Semester of Your CS Education (MIT, 2026 edition): Command-line Environment / Packaging and Shipping Code",
    "url": "https://missing.csail.mit.edu/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "补环境管理与自动化：Command-line Environment（shell 脚本、环境变量、dotfiles）、Packaging and Shipping Code（虚拟环境、依赖与打包发布）、Debugging and Profiling。",
-   "access": "免费公开课程站（讲义＋视频），无需注册。",
+   "covers": "Supplements environment management and automation: Command-line Environment (shell scripts, environment variables, dotfiles), Packaging and Shipping Code (virtual environments, dependencies, and packaging/distribution), Debugging and Profiling.",
+   "access": "Free public course site (lecture notes + videos), no registration required.",
    "publisher": "MIT（Missing Semester 课程组）",
    "evidence": {
     "url": "https://missing.csail.mit.edu/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：Python 基础（数据类型、函数、高级特性、函数式编程、模块、面向对象、错误处理/调试/测试、IO、进程和线程、正则表达式）、常用内建模块（16.3 argparse、16.13 venv 等）、常用第三方模块（Pillow、requests 等）。覆盖脚本编写、命令行参数与虚拟环境、进程/线程自动化；不含 NumPy/pandas/SciPy。",
-   "access": "免费在线阅读（网页），无需注册；示例可直接运行。",
+   "covers": "Verified TOC: Python fundamentals (data types, functions, advanced features, functional programming, modules, object-oriented programming, error handling/debugging/testing, I/O, processes and threads, regular expressions), common built-in modules (16.3 argparse, 16.13 venv, etc.), and common third-party modules (Pillow, requests, etc.). Covers scripting, CLI arguments and virtual environments, and process/thread automation; excludes NumPy/pandas/SciPy.",
+   "access": "Free online reading (webpage), no registration required; examples are directly runnable.",
    "publisher": "廖雪峰",
    "evidence": {
     "url": "https://liaoxuefeng.com/books/python/introduction/index.html",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述按周列出内容：（1）NumPy——“讲解 N 维数据的表达及科学计算的基本概念和运算方法”；（2）Matplotlib（坐标系、散点图、极坐标图）；（3）Pandas——“介绍并讲解 Series 和 DataFrame 数据类型的表示和基本使用”。补中文侧缺的数组与数据框，以及 Python 里数组式科学计算的基础运算。",
-   "access": "中国大学MOOC 免费注册后可学习视频（认证证书另收费）；中文授课；字幕未核对。参考资料列《Python语言程序设计基础（第3版）》与《利用Python进行数据分析》。",
+   "covers": "Course overview lists content week by week: (1) NumPy—\"explains representation of N-dimensional data and basic concepts and operations of scientific computing\"; (2) Matplotlib (coordinate systems, scatter plots, polar plots); (3) Pandas—\"introduces and explains representation and basic usage of Series and DataFrame data types\". Fills the Chinese-side gap for arrays and DataFrames as well as basic operations of array-based scientific computing in Python.",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked. References list Fundamentals of Python Language Programming (3rd ed.) and Python for Data Analysis.",
    "publisher": "北京理工大学（课程团队：嵩天），中国大学MOOC 平台",
    "reupload": false,
    "official_search": "",
@@ -81,8 +81,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "SciPy 安装与模块列表；优化器（scipy.optimize.minimize、求根）、插值（interp1d、样条、径向基函数）、显着性检验（scipy.stats）、稀疏矩阵、图结构、空间数据；每节配可运行实例和输出。",
-   "access": "免费中文网页教程，无需注册；页面有广告。",
+   "covers": "SciPy installation and module list; optimizers (scipy.optimize.minimize, root finding), interpolation (interp1d, splines, radial basis functions), significance testing (scipy.stats), sparse matrices, graph structures, and spatial data; each section includes runnable examples and outputs.",
+   "access": "Free Chinese web tutorial, no registration required; page contains ads.",
    "publisher": "菜鸟教程（runoob.com）",
    "reupload": false,
    "evidence": {
@@ -95,7 +95,7 @@
  ],
  "topics": [
   {
-   "topic": "脚本",
+   "topic": "Scripting",
    "stage": "core",
    "zh": [
     {
@@ -107,14 +107,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "1.2 The Python language（容器、控制流、函数、脚本）",
+     "section": "1.2 The Python language (containers, control flow, functions, scripts)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "数组与数据框",
+   "topic": "arrays & data frames",
    "stage": "core",
    "zh": [
     {
@@ -126,14 +126,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "1.4 NumPy（数组、dtype、索引切片、broadcasting）、第 3 章 pandas 数据框与统计",
+     "section": "1.4 NumPy (arrays, dtype, indexing/slicing, broadcasting), Ch. 3 pandas DataFrames and statistics",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有可核的 NumPy/pandas 教学正文：中文材料只有官方文档类 reference 与培训机构视频（尚硅谷等），按规则不充教学来源。；NumPy 周讲 N 维数组的表达与运算，Pandas 周明确讲 Series/DataFrame 两种数据框结构，正好是“数组与数据框”这一项；廖雪峰教程（zh1）只到脚本与标准库，此课补上第三方科学栈。"
+   "note": "Chinese had no verifiable NumPy/pandas instructional body text: Chinese materials were only official-doc references and training-bootcamp videos (Atguigu, etc.), which by rule do not count as instructional sources; the NumPy week teaches N-dimensional array representation and operations, and the Pandas week explicitly teaches the two DataFrame structures Series/DataFrame, matching \"arrays and data frames\"; Liao Xuefeng's tutorial (zh1) only reaches scripting and the standard library, and this course fills in the third-party scientific stack."
   },
   {
-   "topic": "科学计算",
+   "topic": "scientific computing",
    "stage": "core",
    "zh": [
     {
@@ -150,14 +150,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "1.6 SciPy（插值、优化与拟合等）与 1.5 Matplotlib 可视化",
+     "section": "1.6 SciPy (interpolation, optimization, curve fitting, etc.) and 1.5 Matplotlib visualization",
      "extent": "covered"
     }
    ],
-   "note": "中文侧同样缺 SciPy 教学材料。；这一周覆盖 Python 里数组式科学计算的基础：N 维数组、向量化运算、随机数、CSV 与多维数据存取，够用但不含 SciPy 的插值、优化与拟合、数值积分、信号处理等模块级内容，所以中文侧只算部分覆盖。；NumPy 层面由北理工课第 1 周讲，SciPy 的优化、插值、统计检验由菜鸟教程逐模块配例子讲，组合起来与英文 SciPy Lecture Notes 1.6 的入门范围相当。pi 查了莫烦、scipy-lectures、MOOC 与 B 站后判定中文没有，漏查了这套中文教程，跨语言补充撤销。"
+   "note": "Chinese similarly lacks SciPy instructional materials; this week covers the basics of array-based scientific computing in Python: N-dimensional arrays, vectorized operations, random numbers, CSV, and multidimensional data I/O—sufficient for basics, but lacking SciPy module-level content such as interpolation, optimization and fitting, numerical integration, and signal processing, so Chinese counts only as partial coverage; the NumPy level is taught in Week 1 of BIT's course, and SciPy's optimization, interpolation, and statistical testing are taught module by module with examples in Runoob tutorials—combined, their introductory scope matches English SciPy Lecture Notes 1.6. Previously pi checked Mofan, scipy-lectures, MOOC, and Bilibili and concluded there was none in Chinese, missing this Chinese tutorial set; cross-language supplementation is revoked."
   },
   {
-   "topic": "环境管理与自动化",
+   "topic": "environment management & automation",
    "stage": "core",
    "zh": [
     {
@@ -169,7 +169,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "1.1.3 Installing a working environment（只到装环境）",
+     "section": "1.1.3 Installing a working environment (environment setup only)",
      "extent": "partial"
     },
     {
@@ -178,7 +178,7 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧靠 Missing Semester 补依赖/虚拟环境与自动化；中文侧廖雪峰已有 venv/argparse/进程线程。"
+   "note": "English relies on Missing Semester to supplement dependencies/virtual environments and automation; Chinese Liao Xuefeng already covers venv/argparse/processes & threads."
   }
  ],
  "routes": {
@@ -205,11 +205,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "1.1（装环境）→1.2（语言基础）→1.4（NumPy）→1.5（Matplotlib）→1.6（SciPy）→第 3 章（pandas 数据框）"
+     "read": "1.1 (environment setup) → 1.2 (language basics) → 1.4 (NumPy) → 1.5 (Matplotlib) → 1.6 (SciPy) → Ch. 3 (pandas DataFrames)"
     },
     {
      "source": "en2",
-     "read": "Command-line Environment 与 Packaging and Shipping Code 两讲，学虚拟环境、依赖与自动化脚本"
+     "read": "Read the Command-line Environment and Packaging and Shipping Code lectures to learn virtual environments, dependencies, and automation scripts."
     }
    ],
    "gaps": []
@@ -299,7 +299,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "Python与科学计算工具",
- "description": "脚本、数组与数据框、科学计算、环境管理与自动化。",
+ "description": "Scripting; arrays & data frames; scientific computing; environment management & automation",
  "applied_additions": [
   "review/pi-additions/P.2.3.json",
   "review/main-additions/P.2.3.json"

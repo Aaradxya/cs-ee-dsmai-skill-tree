@@ -1,19 +1,19 @@
 {
  "id": "S.4.2",
  "name": "计算机取证与事件响应",
- "description": "证据保全、磁盘/内存/网络取证、时间线、响应、恢复与复盘。",
+ "description": "Evidence preservation; disk/memory/network forensics; timelining; incident response; recovery & post-incident review",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "A Course on Digital Forensics（Texas Tech University，Dr. Akbar Siami Namin；讲义、实验与工具教程公开在 GitHub）",
+   "title": "A Course on Digital Forensics (Texas Tech University, Dr. Akbar Siami Namin; lecture notes, labs, and tool tutorials publicly available on GitHub)",
    "url": "https://github.com/asiamina/A-Course-on-Digital-Forensics",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "隔离实验环境；live collection and acquisition；磁盘与介质分析（磁盘结构、NTFS/HFS、SleuthKit/Autopsy/foremost/scalpel、FTK/WinHex 镜像）；内存取证（Volatility、Rekall、WinDBG）；网络取证（Wireshark、NetworkMiner、Snort 日志用 SQL 查）；Windows/Linux/macOS 取证；移动设备取证（恶意 APK/PDF 样本）；事件响应基础与 malware analysis、Cuckoo 沙箱。",
-   "access": "免费公开 GitHub 仓库（模块、讲义、工具教程、样本说明）；样本为恶意文件、需隔离环境。英文。",
+   "covers": "Isolated lab environments; live collection and acquisition; disk and media analysis (disk structures, NTFS/HFS, SleuthKit/Autopsy/foremost/scalpel, FTK/WinHex imaging); memory forensics (Volatility, Rekall, WinDBG); network forensics (Wireshark, NetworkMiner, querying Snort logs with SQL); Windows/Linux/macOS forensics; mobile forensics (malicious APK/PDF samples); incident response fundamentals, malware analysis, and Cuckoo sandbox.",
+   "access": "Free public GitHub repository (modules, lecture notes, tool tutorials, sample descriptions); samples are malicious files requiring an isolated environment. In English.",
    "publisher": "Texas Tech University / Dr. Akbar Siami Namin",
    "evidence": {
     "url": "https://raw.githubusercontent.com/asiamina/A-Course-on-Digital-Forensics/master/README.md",
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "取证流程（收集/检验/分析/报告）与数据完整性；用文件 MAC 时间、系统时间与工具重建事件时间线的具体做法；补课程里没有单列的时间线分析。",
-   "access": "NIST 官方 PDF 免费下载，无需注册；英文指南（非课程）。",
+   "covers": "Forensics workflow (collection/examination/analysis/reporting) and data integrity; concrete practices for reconstructing event timelines using file MAC timestamps, system time, and tools; fills the timeline analysis topic not listed separately in the course.",
+   "access": "Official NIST PDF free to download, no registration required; English guide (not a course).",
    "publisher": "NIST",
    "evidence": {
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "事件响应生命周期（准备、检测与分析、遏制/根除/恢复、事后活动）；3.4 Post-Incident Activity 含 3.4.1 Lessons Learned、3.4.2 Using Collected Incident Data、3.4.3 Evidence Retention；补“恢复与复盘”。",
-   "access": "NIST 官方 PDF 免费；英文指南（非课程）。",
+   "covers": "Incident response lifecycle (Preparation, Detection & Analysis, Containment/Eradication/Recovery, Post-Incident Activity); 3.4 Post-Incident Activity includes 3.4.1 Lessons Learned, 3.4.2 Using Collected Incident Data, and 3.4.3 Evidence Retention; fills in 'recovery and postmortem'.",
+   "access": "Official NIST PDF free; English guide (not a course).",
    "publisher": "NIST",
    "evidence": {
     "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "电子证据及其形成过程、取证技术/流程/工具；法律基础概述；主机取证、手机取证、网络取证等专题；以实战方式练习取证工具。",
-   "access": "中国大学MOOC 免费注册学习；视频按学期开放，字幕未核对；先修要求为密码学、操作系统结构分析、网络信息安全。",
+   "covers": "Digital evidence and its formation process, forensics techniques/workflows/tools; overview of legal foundations; specialized topics on host forensics, mobile forensics, and network forensics; hands-on practice with forensic tools.",
+   "access": "Free to study on Chinese University MOOC upon registration; videos open by term, subtitles unchecked; prerequisites are cryptography, OS architecture analysis, and network information security.",
    "publisher": "南京邮电大学（课程团队）；参考书 刘浩阳等《电子数据取证》（清华大学出版社 2015）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJUPT-1462725169",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "9.2 数字取证概述、9.2.2 电子证据特点与取证基本原则、9.2.3 数字取证过程、9.3 关键技术与工具（文件/操作系统/网络数据取证）；第9章另有安全审计与责任认定、8.4 应急响应技术。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "9.2 Overview of Digital Forensics, 9.2.2 Characteristics of Electronic Evidence and Basic Forensic Principles, 9.2.3 Digital Forensics Process, 9.3 Key Technologies and Tools (file/OS/network data forensics); Chapter 9 also covers security auditing and accountability, and 8.4 covers incident response techniques.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec10.pdf",
@@ -89,7 +89,7 @@
     "finding": "infoSec10 目录逐节列出 9.2.1 数字取证概述、9.2.2 电子证据的特点和取证基本原则、9.2.3 数字取证的过程、9.3.1 证据信息类别、9.3.2 来自文件的数据取证、9.3.3 来自操作系统的数据取证；infoSec09 含 8.4 应急响应技术。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认章节表列出“9 安全审计与责任认定技术”“10 Internet安全”，无数字取证专章，且“资源地址”列无课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：审计与取证相关课件只有学生上传 PDF，无官方版本，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed chapter table lists \"9 Security Auditing and Accountability Techniques\" and \"10 Internet Security,\" with no dedicated chapter on digital forensics, and the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for auditing and forensics slides, only student-uploaded PDFs exist with no official version; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.4.2.json"
    ]
@@ -102,8 +102,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把事件响应拆成 7 个阶段并逐段给做法：阶段一 响应计划与准备（EDR 覆盖与行为基线、桌面推演并要求每次演练后输出总结与完善建议）、阶段二 攻击事件识别、…、阶段五 业务恢复（系统恢复运行后做渗透测试/红队验证边界与权限控制，恢复后 72 小时内提升告警级别、复核异常日志、用 EDR/XDR 持续监控）、阶段六 经验总结（事件结束后 14 天内完成复盘：按分钟级精度重建时间线并标注延迟节点与原因、评估响应计划执行偏差与量化指标如平均检测时间）。",
-   "access": "免费网页，无需注册；简体中文；行业实践指南（非标准、非课程）。",
+   "covers": "Breaks incident response into 7 phases with step-by-step practices: Phase 1 Response Planning & Preparation (EDR coverage and behavioral baselines, tabletop exercises requiring a post-drill summary and improvement recommendations after every exercise), Phase 2 Attack Incident Identification, …, Phase 5 Business Recovery (conducting penetration testing / red-teaming after systems resume operation to verify boundaries and access controls, raising alert sensitivity for 72 hours post-recovery, reviewing anomalous logs, continuous monitoring with EDR/XDR), Phase 6 Lessons Learned (completing post-mortem within 14 days after incident closure: reconstructing a minute-level timeline annotating delay nodes and causes, evaluating deviations from the response plan and quantitative metrics such as mean time to detect).",
+   "access": "Free webpage, no registration required; Simplified Chinese; industry practice guide (neither a standard nor a course).",
    "publisher": "安全内参（secrss.com）转载“安全牛”文章",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "取证方法论骨架：定义与范畴（主机/移动/网络/云）、核心阶段（识别、固定、提取、检验分析——“在副本上恢复数据、检索关键词、构建时间线”、关联重建）、完整性（哈希校验、可追溯、可质证）；知识体系按“数据与格式（文件签名与元数据、浏览器与即时通讯痕迹、超级时间线分析、图像与视频取证、密码与加密分析）”“对抗与前沿（反取证识别、云与虚拟化取证、物联网与车载取证）”组织，并含“用户行为时间线”“注册表与系统痕迹”等条目。",
-   "access": "免费网页，无需注册；简体中文；站点为知识库/索引式内容，单页深度有限。",
+   "covers": "Forensics methodology skeleton: definition and scope (host/mobile/network/cloud), core phases (identification, preservation, extraction, examination & analysis—\"recovering data on a replica, searching keywords, constructing timelines\", correlation & reconstruction), integrity (hash verification, traceability, admissibility); the knowledge system is organized into \"Data & Formats (file signatures and metadata, browser and instant messaging artifacts, super-timeline analysis, image and video forensics, password and encryption analysis)\" and \"Adversarial & Frontier (anti-forensics detection, cloud and virtualization forensics, IoT and automotive forensics)\", and includes entries on \"User Behavior Timelines\" and \"Registry and System Artifacts\".",
+   "access": "Free webpage, no registration required; Simplified Chinese; knowledge-base/index-style site with limited per-page depth.",
    "publisher": "didctf.com（中文电子数据取证知识库）",
    "reupload": false,
    "evidence": {
@@ -135,7 +135,7 @@
  ],
  "topics": [
   {
-   "topic": "证据保全",
+   "topic": "Evidence preservation",
    "stage": "core",
    "zh": [
     {
@@ -152,19 +152,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Live collection and acquisition 模块",
+     "section": "Live collection and acquisition module",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "取证流程与数据完整性（哈希、只读采集）",
+     "section": "Forensic workflow and data integrity (hashing, read-only acquisition)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "磁盘/内存/网络取证",
+   "topic": "disk/memory/network forensics",
    "stage": "core",
    "zh": [
     {
@@ -188,7 +188,7 @@
    "note": ""
   },
   {
-   "topic": "时间线",
+   "topic": "timelining",
    "stage": "core",
    "zh": [
     {
@@ -210,19 +210,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "文件 MAC 时间与系统时间、用工具生成 forensic timeline",
+     "section": "File MAC times and system time; generating a forensic timeline with tools",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "磁盘/文件系统分析中的时间戳分析（非单列模块）",
+     "section": "Timestamp analysis within disk/filesystem analysis (not a standalone module)",
      "extent": "partial"
     }
    ],
-   "note": "中文没有“把多源事件按时间排序、处理时区/时钟偏移”的时间线方法；英文由 NIST 800-86 的方法段承担，课程本身也未单列。；旧结论说中文只有“时间戳”提及、没有时间线重建方法。这里给出的是响应侧的时间线重建法：以关键节点为锚、按分钟级精度排序、把延迟节点与其原因一并标注，最后用时间线支撑流程偏差分析——即“时间线不是流水账，而是用来定位响应瓶颈的证据链”。取证侧的超级时间线（MACB/log2timeline）本轮仍未找到中文系统教学，仅在本条 explanation 内说明边界。；补充取证侧的时间线位置：把“构建时间线”放在“检验分析”环节（先做副本、再检索、再上时间线），并把它与关联重建、注册表/系统痕迹、用户行为时间线放在同一知识体系里，说明时间线是把离散痕迹串成事件序列的手段。"
+   "note": "Chinese lacked a timeline method for \"ordering multi-source events chronologically and handling timezones/clock skew\"; English relies on the methodology section of NIST 800-86, as the course itself did not list it separately; an earlier conclusion said Chinese only mentioned \"timestamps\" without timeline reconstruction methods. This gives an incident-response timeline reconstruction method: anchoring on key milestones, sorting at minute-level precision, annotating delayed nodes with their causes, and using the timeline to support process-deviation analysis—i.e., \"a timeline is not a running log, but an evidence chain for locating response bottlenecks\". Forensics super-timelines (MACB/log2timeline) still lack systematic Chinese instruction this round, and this boundary is noted in this explanation; adds the forensics placement of timelines: putting \"timeline construction\" in the \"examination & analysis\" stage (make a copy first, then search, then build timeline) and grouping it with correlation reconstruction, registry/system artifacts, and user-activity timelines in the same knowledge system to show timelines as the means to string discrete artifacts into event sequences."
   },
   {
-   "topic": "响应",
+   "topic": "incident response",
    "stage": "core",
    "zh": [
     {
@@ -234,19 +234,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "事件响应基础模块",
+     "section": "Incident response fundamentals module",
      "extent": "covered"
     },
     {
      "source": "en3",
-     "section": "事件响应生命周期：准备、检测与分析、遏制/根除/恢复",
+     "section": "Incident response lifecycle: preparation, detection and analysis, containment/eradication/recovery",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "恢复与复盘",
+   "topic": "recovery & post-incident review",
    "stage": "core",
    "zh": [
     {
@@ -267,7 +267,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有恢复操作，没有事后复盘的方法（会议议程、指标、改进项跟踪）。；旧结论说中文只有恢复操作、没有事后复盘方法。此文把“恢复”与“复盘”都写成有判据的动作：恢复后要重新验证防御是否真的有效（渗透测试/红队）、并在 72 小时内提升监控级别；复盘要在 14 天内完成，输出时间线、流程偏差与量化指标（如平均检测时间），把教训转成改进项——这正是一个可跟踪的 lessons-learned 闭环。"
+   "note": "Chinese only had recovery actions without post-incident retrospective methods (meeting agendas, metrics, action-item tracking); an earlier conclusion said Chinese only had recovery actions without post-mortem methods. This article makes both \"recovery\" and \"retrospective\" criteria-driven actions: after recovery, defenses must be re-validated for actual effectiveness (pentesting/red teaming) with monitoring elevated for 72 hours; the retrospective must finish within 14 days, producing a timeline, process deviations, and quantitative metrics (e.g., MTTD), converting lessons into improvement items—forming a trackable lessons-learned loop."
   }
  ],
  "routes": {
@@ -294,15 +294,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按模块做 live acquisition、磁盘/内存/网络/移动取证实验，每个实验保存哈希与采集命令。"
+     "read": "Follow the modules to perform live acquisition and disk/memory/network/mobile forensics labs, saving hashes and acquisition commands for every lab."
     },
     {
      "source": "en2",
-     "read": "用 800-86 的流程与时间线方法，把实验里的文件 MAC 时间与日志事件排成一条时间线。"
+     "read": "Use the 800-86 process and timeline methodology to order file MAC times and log events from the labs into a single timeline."
     },
     {
      "source": "en3",
-     "read": "按 800-61r2 的响应生命周期写一份事件报告，并用 3.4.1 Lessons Learned 做复盘清单。"
+     "read": "Write an incident report following the 800-61r2 response lifecycle, and use 3.4.1 Lessons Learned as a post-incident review checklist."
     }
    ],
    "gaps": []

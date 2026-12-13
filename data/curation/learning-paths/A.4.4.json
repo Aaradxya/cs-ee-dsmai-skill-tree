@@ -1,7 +1,7 @@
 {
  "id": "A.4.4",
  "name": "多智能体强化学习",
- "description": "多智能体交互的博弈模型、解概念（纳什均衡等）、多智能体强化学习的基础算法与挑战、多智能体深度强化学习。",
+ "description": "Game models of multi-agent interaction; solution concepts (Nash equilibrium etc.); foundational algorithms & challenges of MARL; multi-agent deep reinforcement learning",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第20章：多智能体强化学习的问题建模、基本范式与 IPPO（含代码）；第21章：中心化训练分散执行（CTDE）、MADDPG（含代码）。前19章为单智能体强化学习基础。书中没有系统讲博弈论解概念（纳什均衡等），也没有 QMIX 类值分解。",
-   "access": "免费中文正文、notebook 与视频课；纸书另售。",
+   "covers": "Ch. 20: problem formulation of multi-agent reinforcement learning, basic paradigms, and IPPO (with code); Ch. 21: centralized training with decentralized execution (CTDE) and MADDPG (with code). The first 19 chapters cover single-agent reinforcement learning fundamentals. The book does not systematically cover game-theoretic solution concepts (such as Nash equilibrium) or value-decomposition methods like QMIX.",
+   "access": "Free Chinese body text, notebooks, and video lectures; print book sold separately.",
    "publisher": "上海交通大学 张伟楠等 / 伯禹学习平台",
    "evidence": {
     "url": "https://hrl.boyuai.com/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "多智能体强化学习的中文课堂：MARL 背景、博弈论基础（Normal-form Game 正则形式/策略式博弈、Zero-sum Game 零和博弈、策略剖面与 best response、Nash Equilibrium 的严格/弱定义）、Independent Learning、Centralized Training & Decentralized Execution（COMA、MADDPG、QMIX 等）、对手建模、Multi-Agent 到 Many-Agent 的扩展；讲次说明对应《动手学强化学习》第20章。",
-   "access": "课程页 https://wnzhang.net/teaching/sjtu-rl-2024/index.html 与课件 PDF 免费；B 站有课堂录像；课件为中英混排（术语中英对照），视频讲解语言未逐条核对。",
+   "covers": "Chinese lecture on multi-agent reinforcement learning: MARL background, game theory foundations (Normal-form Game, Zero-sum Game, strategy profiles and best response, strict/weak definitions of Nash Equilibrium), Independent Learning, Centralized Training & Decentralized Execution (COMA, MADDPG, QMIX, etc.), opponent modeling, and scaling from Multi-Agent to Many-Agent; lecture notes correspond to Chapter 20 of \"Hands-on Reinforcement Learning\".",
+   "access": "Course page https://wnzhang.net/teaching/sjtu-rl-2024/index.html and slide PDFs are free; classroom recordings are on Bilibili; slides are mixed Chinese-English (bilingual terminology), video narration language not verified item by item.",
    "publisher": "上海交通大学 张伟楠（课程页 wnzhang.net）",
    "reupload": false,
    "evidence": {
@@ -60,7 +60,7 @@
  ],
  "topics": [
   {
-   "topic": "多智能体交互的博弈模型",
+   "topic": "Game models of multi-agent interaction",
    "stage": "core",
    "zh": [
     {
@@ -81,10 +81,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有把交互建模成博弈（策略式/扩展式）的章节。；《动手学强化学习》第20章只做 MARL 场景建模，不讲博弈模型；r7-zh1 的讲次先用正则形式/零和博弈把多智能体交互写成博弈（参与者、策略、收益），补上中文的“博弈模型”。"
+   "note": "Chinese lacked a chapter modeling interactions as games (strategic/extensive form); Hands-on RL Ch. 20 only builds MARL environments without teaching game models; r7-zh1's lectures first formalize multi-agent interactions as games (players, strategies, payoffs) via normal-form / zero-sum games, filling in \"game models\" in Chinese."
   },
   {
-   "topic": "解概念（纳什均衡等）",
+   "topic": "solution concepts (Nash equilibrium etc.)",
    "stage": "core",
    "zh": [
     {
@@ -101,14 +101,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch4 Solution Concepts for Games（Nash equilibrium 等）",
+     "section": "Ch4 Solution Concepts for Games (Nash equilibrium, etc.)",
      "extent": "covered"
     }
    ],
-   "note": "同一份课件第 32 页给出纳什均衡的定义（无人愿意单方面改变策略）与 best response、strict/weak 的区分，正是“解概念”的核心；中文侧原本完全没有这部分。"
+   "note": "Page 32 of the same slide deck defines Nash equilibrium (no player wishes to unilaterally deviate) and distinguishes best response and strict/weak equilibria—precisely the core of \"solution concepts\", which Chinese previously lacked entirely."
   },
   {
-   "topic": "多智能体强化学习的基础算法与挑战",
+   "topic": "foundational algorithms & challenges of MARL",
    "stage": "core",
    "zh": [
     {
@@ -127,7 +127,7 @@
    "note": ""
   },
   {
-   "topic": "多智能体深度强化学习",
+   "topic": "multi-agent deep reinforcement learning",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只讲 IPPO/MADDPG，缺 QMIX/VDN 等值分解与更完整的深度 MARL 谱系。；原来只有《动手学强化学习》第21章的 CTDE 与 MADDPG，r7-zh1 把 Independent Learning、CTDE 下的多种深度 MARL 算法（COMA/MADDPG/QMIX）与对手建模串成课堂主线，再回到书里的代码，中文侧可完整覆盖“多智能体深度强化学习”。"
+   "note": "Chinese only covered IPPO/MADDPG, lacking value-decomposition methods like QMIX/VDN and a fuller taxonomy of deep MARL; previously only Ch. 21 of Hands-on RL covered CTDE and MADDPG; r7-zh1 threads Independent Learning, multiple deep MARL algorithms under CTDE (COMA/MADDPG/QMIX), and opponent modeling into a classroom main line, and returning to the book's code allows Chinese to completely cover \"multi-agent deep reinforcement learning\"."
   }
  ],
  "routes": {

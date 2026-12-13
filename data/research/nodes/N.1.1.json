@@ -6,8 +6,8 @@
   "url": "https://oyc.yale.edu/physics/phys-200",
   "lang": "en",
   "free": true,
-  "access": "Open Yale Courses 免费公开：课程页提供授课视频、课程大纲与习题，无需注册",
-  "covers": "课程页原文 'This course covers Newtonian mechanics, special relativity, gravitation, thermodynamics, and waves'：牛顿力学（运动学、牛顿定律、动量与能量、转动、振荡）与热力学（thermodynamics）两大块都覆盖，正好对应本技能的力学+热学；刚体转动与气体动理论是否单列未逐讲核对；光学、电磁学不在本技能范围",
+  "access": "Free and open on Open Yale Courses: course page provides lecture videos, syllabus, and problem sets, no registration required.",
+  "covers": "Course page verbatim 'This course covers Newtonian mechanics, special relativity, gravitation, thermodynamics, and waves': both major blocks—Newtonian mechanics (kinematics, Newton's laws, momentum and energy, rotation, oscillations) and thermodynamics—are covered, directly matching this skill's mechanics + thermodynamics; whether rigid-body rotation and kinetic theory of gases are listed as standalone lectures was not verified lecture by lecture; optics and electromagnetism are outside the scope of this skill.",
   "publisher": "耶鲁大学 Open Yale Courses（站点为耶鲁官方公开课平台，课程页标注 Fall 2006 课堂录制、授课教师 Ramamurti Shankar）",
   "subtitles": "未核对",
   "verified": true

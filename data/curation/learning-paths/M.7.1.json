@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "线性规划、整数规划、非线性规划的建模，人员排班案例；同系列（二）（三）另列为补充来源。",
-   "access": "免费观看 6＋6＋8 讲影片；中文授课（部分教材英文）。Coursera 版自 2025 年 8 月起免费只能看第一模组，但 NTU OCW 课程页仍提供完整影片。字幕未核对。",
+   "covers": "Modeling of linear programming, integer programming, and nonlinear programming, with a staff scheduling case study; parts (II) and (III) of the same series are listed separately as supplementary sources.",
+   "access": "Free to watch 6+6+8 lecture videos; taught in Chinese (some materials in English). As of August 2025, the Coursera version only allows free viewing of Module 1, while the NTU OCW course page still provides full videos. Subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（孔令杰 Ling-Chieh Kung）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/mooc0052",
@@ -25,13 +25,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Applied Mathematical Programming — Bradley, Hax & Magnanti（MIT 15.053 官方在线参考书，分章免费下载）",
+   "title": "Applied Mathematical Programming — Bradley, Hax & Magnanti (official online reference book for MIT 15.053, free chapter-by-chapter download)",
    "url": "https://web.mit.edu/15.053/www/AMP.htm",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章 Mathematical Programming: An Overview；第 2 章 Solving Linear Programs（单纯形）；第 3 章 Sensitivity Analysis；第 4 章 Duality in Linear Programming；第 5 章 Mathematical Programming in Practice（建模实务）；第 8 章 Network Models；第 9 章 Integer Programming；第 11 章 Dynamic Programming；第 13 章 Nonlinear Programming；第 14 章 A System for Bank Portfolio Planning（资源配置案例）。",
-   "access": "MIT 15.053 课程网站上的全书（Addison-Wesley 1977），可按整本或分章免费下载；英文。",
+   "covers": "Ch. 1 Mathematical Programming: An Overview; Ch. 2 Solving Linear Programs (simplex); Ch. 3 Sensitivity Analysis; Ch. 4 Duality in Linear Programming; Ch. 5 Mathematical Programming in Practice (modeling practice); Ch. 8 Network Models; Ch. 9 Integer Programming; Ch. 11 Dynamic Programming; Ch. 13 Nonlinear Programming; Ch. 14 A System for Bank Portfolio Planning (resource allocation case study).",
+   "access": "Full book (Addison-Wesley 1977) on the MIT 15.053 course website, free to download in full or by chapter; in English.",
    "publisher": "Bradley, Hax & Magnanti（MIT 15.053 Optimization Methods in Business Analytics 参考书）",
    "evidence": {
     "url": "https://web.mit.edu/15.053/www/AMP.htm",
@@ -47,8 +47,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "单纯形法、分支定界、梯度下降与牛顿法、启发式算法设计。",
-   "access": "免费观看；中文授课（部分教材英文），与（一）同一系列；字幕未核对。",
+   "covers": "Simplex method, branch and bound, gradient descent and Newton's method, and heuristic algorithm design.",
+   "access": "Free to watch; taught in Chinese (some materials in English), in the same series as Part (I); subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（资讯管理学系 孔令杰）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "对偶、灵敏度分析与对偶单纯形、网络流、凸分析、Lagrangian 对偶与 KKT 条件、案例研究。",
-   "access": "免费观看；中文授课（部分教材英文），与（一）同一系列；字幕未核对。",
+   "covers": "Duality, sensitivity analysis and dual simplex, network flows, convex analysis, Lagrangian duality and KKT conditions, and case studies.",
+   "access": "Free to watch; taught in Chinese (some materials in English), in the same series as Part (I); subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（资讯管理学系 孔令杰）",
    "reupload": false,
    "evidence": {
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "目标与约束",
+   "topic": "Objectives & constraints",
    "stage": "core",
    "zh": [
     {
@@ -96,10 +96,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(1) 以模型与案例讲目标／约束；英文第 1、5 章讲建模与实务。"
+   "note": "Chinese OR(1) uses models and cases to teach objectives/constraints; English Ch. 1 and 5 cover modeling and practice."
   },
   {
-   "topic": "线性规划",
+   "topic": "linear programming",
    "stage": "core",
    "zh": [
     {
@@ -120,10 +120,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(1) 建模、OR(2) 单纯形；英文第 2 章 Solving Linear Programs。；原记录把三门课合成一个来源、链接只指向（一），读者找不到单纯形与对偶讲次；现在拆开，引用指向实际讲授的那门。"
+   "note": "Chinese OR(1) covers modeling and OR(2) covers simplex; English Ch. 2 Solving Linear Programs corresponds.; The original record merged three courses into one source with a link pointing only to (I), leaving readers unable to find the simplex and duality lectures; they are now split so citations point to the course that actually teaches them."
   },
   {
-   "topic": "对偶",
+   "topic": "duality",
    "stage": "core",
    "zh": [
     {
@@ -144,10 +144,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(3) 与英文第 4 章都专讲线性规划对偶。；对偶在（三）。"
+   "note": "Both Chinese OR(3) and English Ch. 4 are dedicated to linear programming duality.; Duality is in (III)."
   },
   {
-   "topic": "灵敏度",
+   "topic": "sensitivity analysis",
    "stage": "core",
    "zh": [
     {
@@ -168,10 +168,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 OR(3) 与英文第 3 章都讲灵敏度分析。；灵敏度在（三）。"
+   "note": "Both Chinese OR(3) and English Ch. 3 cover sensitivity analysis.; Sensitivity analysis is in (III)."
   },
   {
-   "topic": "网络优化与资源配置",
+   "topic": "network optimization & resource allocation",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
      "extent": "covered"
     }
    ],
-   "note": "网络优化与资源配置合并映射：中文 OR(3) 网络流与 OR(1) 排班案例，英文第 8 章网络模型与第 14 章银行组合规划。；网络流在（三），资源配置案例在（一）。"
+   "note": "Network optimization and resource allocation are mapped together: Chinese OR(3) network flows and OR(1) scheduling cases correspond to English Ch. 8 network models and Ch. 14 bank portfolio planning; network flows are in (III) and resource-allocation cases in (I)."
   }
  ],
  "routes": {
@@ -271,7 +271,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "优化建模与运筹基础",
- "description": "目标与约束、线性规划、对偶、灵敏度、网络优化与资源配置。",
+ "description": "Objectives & constraints; linear programming; duality; sensitivity analysis; network optimization & resource allocation",
  "applied_additions": [
   "review/main-additions/M.7.1.json@61ca74fbe3"
  ]

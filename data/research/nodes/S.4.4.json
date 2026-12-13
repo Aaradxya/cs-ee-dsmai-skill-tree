@@ -1,13 +1,13 @@
 {
  "id": "S.4.4",
  "resource": {
-  "title": "MITRE ATT&CK®（官方知识库：Matrices / Tactics / Techniques / Mitigations / Detections / CTI）",
+  "title": "MITRE ATT&CK® (official knowledge base: Matrices / Tactics / Techniques / Mitigations / Detections / CTI)",
   "url": "https://attack.mitre.org/",
   "tier": "website",
   "lang": "en",
   "free": true,
-  "covers": "对手行为与威胁情报建模（Groups、Software、Campaigns 的 CTI 部分）、按战术-技术组织的攻击行为目录（Enterprise/Mobile/ICS 三套矩阵）、检测工程侧（Defenses 下的 Detection Strategies、Analytics、Data Components，说明每个技术该看哪些数据源与日志组件）、缓解（Mitigations）；可用来把红队模拟与蓝队覆盖对齐、给检测覆盖率定口径。它是知识库不是课程：没有练习、没有日志/SIEM 实操、没有度量方法，这三块见 notes 的补充。",
-  "access": "免费在线（MITRE 官方）；矩阵可按平台筛选，技术与缓解页可深链；无注册。"
+  "covers": "Modeling adversary behavior and threat intelligence (CTI portion for Groups, Software, Campaigns), tactic-technique attack behavior catalog (Enterprise/Mobile/ICS matrices), detection engineering side (Detection Strategies, Analytics, Data Components under Defenses, specifying which data sources and log components to inspect for each technique), and Mitigations; can be used to align red-team emulation with blue-team coverage and standardize detection coverage definitions. It is a knowledge base rather than a course: no exercises, no hands-on log/SIEM labs, and no metrics methodology—those three areas are covered in the supplementary notes.",
+  "access": "Free online (official MITRE); matrix filterable by platform, technique and mitigation pages deep-linkable; no registration required."
  },
  "zh_alt": {
   "title": "Microsoft Sentinel 官方中文文档：检测、调查、响应与威胁搜寻",
@@ -15,8 +15,8 @@
   "tier": "website",
   "lang": "zh",
   "free": true,
-  "access": "文档与教程免费；实际工作区、日志摄取、存储与自动化按 Azure 订阅计费，动手前需确认额度。",
-  "covers": "中文文档按 SOC 工作流组织：日志接入与规范化（数据连接器、规范化和分析数据）、分析规则与告警、威胁情报与 ATT&CK 框架、UEBA、事件调查与案例管理、KQL 搜寻、自动化规则与攻略（playbook）、工作簿与监控。适合把“日志关联→检测→调查→响应”走一遍；通用演练方法、检测覆盖率度量与厂商无关的检测工程不在其中。"
+  "access": "Documentation and tutorials are free; actual workspaces, log ingestion, storage, and automation are billed per Azure subscription, check quotas before hands-on use.",
+  "covers": "Chinese documentation organized around the SOC workflow: log ingestion and normalization (data connectors, normalization and analytics data), analytics rules and alerts, threat intelligence and ATT&CK framework, UEBA, incident investigation and case management, KQL hunting, automation rules and playbooks, workbooks and monitoring. Useful for walking through 'log correlation → detection → investigation → response'; general exercise methodology, detection coverage metrics, and vendor-neutral detection engineering are not included."
  },
  "courses": [
   {

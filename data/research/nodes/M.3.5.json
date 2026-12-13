@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/",
   "lang": "en",
   "free": true,
-  "covers": "素数性与算术基本定理、GCD 与欧几里得算法、同余与中国剩余定理、原根、二次剩余与互反律、算术函数、丢番图方程、连分数；含讲义、习题与解答",
+  "covers": "Primality and the Fundamental Theorem of Arithmetic, GCD and the Euclidean algorithm, congruences and the Chinese Remainder Theorem, primitive roots, quadratic residues and reciprocity laws, arithmetic functions, Diophantine equations, continued fractions; includes lecture notes, problem sets, and solutions.",
   "verified": true
  },
  "zh_alt": null,

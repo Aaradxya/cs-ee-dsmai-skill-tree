@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "§1 朴素逻辑：一阶语言、一阶语言中的证明、哲学注记；§2 一阶逻辑：命题逻辑、一阶逻辑的语法、语义、Gödel 完备性定理、理论与模型、泛代数概述、紧致性定理的超积证明及应用、型与量词消去。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§1 Naive logic: first-order languages, proofs in first-order languages, philosophical notes; §2 First-order logic: propositional logic, syntax and semantics of first-order logic, Gödel's completeness theorem, theories and models, overview of universal algebra, ultraproduct proof of the compactness theorem and applications, types and quantifier elimination.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "OperatorP（香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E9%9B%86%E5%90%88%E8%AE%BA%E5%9F%BA%E7%A1%80/",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "forall x: Calgary — A Free and Open Introduction to Formal Logic（Open Logic Project / Richard Zach 等）",
+   "title": "forall x: Calgary — A Free and Open Introduction to Formal Logic (Open Logic Project / Richard Zach et al.)",
    "url": "https://forallx.openlogicproject.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "论元的後果与有效性、真值函项命题逻辑 TFL 的语法与真值表语义、一阶（谓词）逻辑 FOL（含等词）的语法与一阶解释（模型）、英译逻辑、TFL 与 FOL 的 Fitch 式自然演绎证明系统、soundness、函数完全性、模态逻辑等进阶章节。",
-   "access": "Open Logic Project 免费在线 HTML（可加交互／答案）与免费 PDF；英文。",
+   "covers": "Consequence and validity of arguments, syntax and truth-table semantics of truth-functional propositional logic (TFL), syntax and first-order interpretations (models) of first-order (predicate) logic (FOL, with identity), translating English into logic, Fitch-style natural deduction proof systems for TFL and FOL, plus advanced chapters on soundness, functional completeness, modal logic, etc.",
+   "access": "Open Logic Project free online HTML (with optional interactive features/solutions) and free PDF; in English.",
    "publisher": "Open Logic Project（Richard Zach 等，University of Calgary）",
    "evidence": {
     "url": "https://forallx.openlogicproject.org/",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "命题与谓词逻辑",
+   "topic": "Propositional & predicate logic",
    "stage": "core",
    "zh": [
     {
@@ -51,14 +51,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "TFL syntax and truth-table semantics；FOL syntax and semantics（含等词）",
+     "section": "TFL syntax and truth-table semantics; FOL syntax and semantics (with identity)",
      "extent": "covered"
     }
    ],
-   "note": "中文 §2.1–§2.3 分命题逻辑与一阶逻辑语法／语义；英文 forall x 的 TFL／FOL 章节对应。"
+   "note": "Chinese §2.1–§2.3 divide into syntax and semantics of propositional logic and first-order logic; the TFL/FOL chapters of English forall x correspond."
   },
   {
-   "topic": "推理",
+   "topic": "inference",
    "stage": "core",
    "zh": [
     {
@@ -74,10 +74,10 @@
      "extent": "covered"
     }
    ],
-   "note": "推理按自然演绎／形式证明理解：中文 §1.2 与 §2.4 讲证明与完备性，英文 forall x 的 Fitch 系统给逐步证明规则。"
+   "note": "Deduction is understood as natural deduction / formal proofs: Chinese §1.2 and §2.4 teach proofs and completeness, while English forall x's Fitch system gives step-by-step proof rules."
   },
   {
-   "topic": "形式系统",
+   "topic": "formal systems",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "形式系统按语言、语法、语义、证明系统四部分理解；中英文来源都按此结构讲。"
+   "note": "Formal systems are understood via four parts: language, syntax, semantics, and proof system; both Chinese and English sources follow this structure."
   },
   {
-   "topic": "模型论与证明论基础",
+   "topic": "foundations of model theory & proof theory",
    "stage": "core",
    "zh": [
     {
@@ -108,11 +108,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Interpretations/models；soundness；completeness；函数完全性与模态逻辑进阶章",
+     "section": "Interpretations/models; soundness; completeness; functional completeness and advanced modal logic chapters",
      "extent": "covered"
     }
    ],
-   "note": "模型论基础按结构／解释、理论、紧致性、型与量词消去理解；证明论基础按可靠性和完全性理解。中文 §2.4–§2.8 明确覆盖，英文 forall x 的 interpretations／soundness／completeness 对应；不宣称提供完整模型论或证明论课程。"
+   "note": "Model-theory basics are understood as structures/interpretations, theories, compactness, types, and quantifier elimination; proof-theory basics are understood as soundness and completeness. Chinese §2.4–§2.8 explicitly cover them, corresponding to English forall x's interpretations/soundness/completeness; does not claim to provide full model-theory or proof-theory courses."
   }
  ],
  "routes": {
@@ -175,6 +175,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数理逻辑",
- "description": "命题与谓词逻辑、推理、形式系统、模型论与证明论基础。",
+ "description": "Propositional & predicate logic; inference; formal systems; foundations of model theory & proof theory",
  "applied_additions": []
 }

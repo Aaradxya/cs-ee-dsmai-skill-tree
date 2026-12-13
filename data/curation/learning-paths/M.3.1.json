@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "矩阵与向量基本概念、线性方程组与 Gaussian 消去、生成空间、线性相依／独立、矩阵乘法与可逆性、线性变换与矩阵表示、行列式、子空间、基底与维数、座标系、特徵值／特徵向量与对角化、内积空间、正交向量与正交投影、最小二乘、正交矩阵、对称矩阵。",
-   "access": "免费观看与下载 68 讲 MP4；繁体中文授课。影片字幕未核对（课程站无字幕清单）。",
+   "covers": "Basic concepts of matrices and vectors, systems of linear equations and Gaussian elimination, span, linear dependence/independence, matrix multiplication and invertibility, linear transformations and matrix representations, determinants, subspaces, basis and dimension, coordinate systems, eigenvalues/eigenvectors and diagonalization, inner product spaces, orthogonal vectors and orthogonal projection, least squares, orthogonal matrices, and symmetric matrices.",
+   "access": "Free to watch and download 68 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked (no subtitle list on course site).",
    "publisher": "国立台湾大学开放式课程（授课教师：苏柏青）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/102S207",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§1 线性空间与子空间、线性组合与相关性、基底与维数、线性映射与矩阵；§2 矩阵与线性方程组；§3 行列式；§4 特徵值理论、相似变换、Jordan 标准型；§5 内积空间、正交基与正交化、正交方阵、正交相似与奇异值分解、酉空间。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；另提供 PDF 连结；中文正文。",
+   "covers": "§1 Vector spaces and subspaces, linear combinations and dependence, bases and dimension, linear maps and matrices; §2 Matrices and systems of linear equations; §3 Determinants; §4 Eigenvalue theory, similarity transformations, Jordan normal form; §5 Inner product spaces, orthonormal bases and orthogonalization, orthogonal matrices, orthogonal similarity and singular value decomposition, unitary spaces.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; PDF link also provided; Chinese main text.",
    "publisher": "李思（香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "线性方程组与消元、向量空间与子空间、正交性与投影、行列式、特徵值与对角化、正定矩阵与 SVD；影片、讲义与习题。",
-   "access": "OCW 免费，无须注册；Lecture Videos、Lecture Notes、Problem Sets、Exams。影片字幕未逐一核对。",
+   "covers": "Linear equations and elimination, vector spaces and subspaces, orthogonality and projections, determinants, eigenvalues and diagonalization, positive definite matrices and SVD; videos, lecture notes, and problem sets.",
+   "access": "Free on OCW, no registration required; Lecture Videos, Lecture Notes, Problem Sets, Exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Gilbert Strang）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "向量空间",
+   "topic": "Vector spaces",
    "stage": "core",
    "zh": [
     {
@@ -77,10 +77,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文影片第 1–3 章与李思 §1 都讲向量空间、子空间、基底与维数；英文 18.06 Unit 3 对应。"
+   "note": "Chinese video Ch. 1–3 and Li Si §1 both cover vector spaces, subspaces, bases, and dimension; English 18.06 Unit 3 corresponds."
   },
   {
-   "topic": "线性映射",
+   "topic": "linear maps",
    "stage": "core",
    "zh": [
     {
@@ -97,14 +97,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Unit 3: Vector Spaces and Subspaces（线性变换与矩阵表示）",
+     "section": "Unit 3: Vector Spaces and Subspaces (linear transformations and matrix representations)",
      "extent": "covered"
     }
    ],
-   "note": "线性映射与矩阵表示在中文影片有多讲，李思 §1.4 给文字定义；英文 18.06 在向量空间单元中讲线性变换。"
+   "note": "Linear maps and matrix representations span multiple lectures in the Chinese videos, with Li Si §1.4 giving textual definitions; English 18.06 covers linear transformations in the vector-spaces unit."
   },
   {
-   "topic": "线性方程组",
+   "topic": "systems of linear equations",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文影片从方程组与 Gaussian 消去讲起，李思 §2 补解空间；英文 18.06 Unit 1–2 对应。"
+   "note": "Chinese videos start from linear systems and Gaussian elimination, with Li Si §2 supplementing solution spaces; English 18.06 Unit 1–2 corresponds."
   },
   {
-   "topic": "矩阵",
+   "topic": "matrices",
    "stage": "core",
    "zh": [
     {
@@ -149,10 +149,10 @@
      "extent": "covered"
     }
    ],
-   "note": "矩阵运算、可逆性与行列式在中文影片与李思 §2–§3 都有；英文 18.06 Unit 2、Unit 5 对应。"
+   "note": "Matrix operations, invertibility, and determinants appear in both Chinese videos and Li Si §2–§3; English 18.06 Unit 2 and Unit 5 correspond."
   },
   {
-   "topic": "特征值",
+   "topic": "eigenvalues",
    "stage": "core",
    "zh": [
     {
@@ -173,10 +173,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文影片讲特徵多项式与对角化，李思 §4 进一步讲 Jordan 标准型；英文 18.06 Unit 6 对应。"
+   "note": "Chinese videos cover characteristic polynomials and diagonalization, and Li Si §4 goes further into Jordan normal form; English 18.06 Unit 6 corresponds."
   },
   {
-   "topic": "内积与正交分解",
+   "topic": "inner products & orthogonal decompositions",
    "stage": "core",
    "zh": [
     {
@@ -197,7 +197,7 @@
      "extent": "covered"
     }
    ],
-   "note": "内积、正交投影、最小二乘与对称矩阵在中文影片有多讲，李思 §5 补 SVD；英文 18.06 Unit 4／7／8 对应。"
+   "note": "Inner products, orthogonal projection, least squares, and symmetric matrices span multiple lectures in the Chinese videos, with Li Si §5 supplementing SVD; English 18.06 Unit 4/7/8 corresponds."
   }
  ],
  "routes": {
@@ -267,6 +267,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "线性代数",
- "description": "向量空间、线性映射、线性方程组、矩阵、特征值、内积与正交分解。",
+ "description": "Vector spaces; linear maps; systems of linear equations; matrices; eigenvalues; inner products & orthogonal decompositions",
  "applied_additions": []
 }

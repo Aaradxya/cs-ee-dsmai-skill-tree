@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供完整课程讲义（含分章 PDF，第 2 章含 '2.7 Waveguides and Integrated Optics'，讲述光纤低损耗、掺铒光纤放大器、光子晶体光纤等）、作业与考试",
-  "covers": "按课程描述原文覆盖：Maxwell 电磁波、谐振腔与光束、经典光线光学与光学系统、光的量子理论、噪声、激光器与激光动力学、连续波与短脉冲产生、光调制，并 'examples from integrated optics and semiconductor optoelectronics and nonlinear optics'；讲义含光波导、光纤与光纤放大器。不覆盖：光纤通信系统与 WDM 网络（需配中文《光通信原理》）、光电探测器的器件级细节（讲义偏激光/调制）",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides full course notes (including chapter PDFs; Ch. 2 includes '2.7 Waveguides and Integrated Optics' covering low-loss optical fibers, erbium-doped fiber amplifiers, photonic crystal fibers, etc.), assignments, and exams.",
+  "covers": "Verbatim per the course description, covers: Maxwell electromagnetic waves, optical resonators and beams, classical ray optics and optical systems, quantum theory of light, noise, lasers and laser dynamics, CW and short-pulse generation, optical modulation, plus \"examples from integrated optics and semiconductor optoelectronics and nonlinear optics\"; lecture notes include optical waveguides, optical fibers, and fiber amplifiers. Does not cover: optical fiber communication systems and WDM networks (needs a Chinese \"Optical Communication Principles\" resource) or device-level details of photodetectors (notes focus on lasers/modulation).",
   "publisher": "",
   "subtitles": "",
   "verified": true

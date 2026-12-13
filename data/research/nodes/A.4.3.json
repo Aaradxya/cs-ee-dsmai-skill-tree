@@ -2,11 +2,11 @@
  "id": "A.4.3",
  "resource": {
   "tier": "website",
-  "title": "CS 4727/5727 Adversarial Machine Learning（Alex Vakanski, Boise State，讲稿 ppt/pdf 全公开）",
+  "title": "CS 4727/5727 Adversarial Machine Learning (Alex Vakanski, Boise State, lecture slides ppt/pdf all public)",
   "url": "https://www.idahofallshighered.org/vakanski/Courses/Adversarial_Machine_Learning.html",
   "lang": "en",
   "free": true,
-  "covers": "课程页把每讲讲稿（ppt + pdf）挂在网上，页面还给出往季（2023/2024/2025）存档：Introduction to Adversarial Machine Learning、Deep Learning Overview、Mathematics for Machine Learning、White-box Evasion Attacks、Black-box Evasion Attacks、Introduction to Large Language Models、Adversarial Attacks on Large Language Models、Defenses Against Evasion Attacks、Poisoning Attacks and Defenses、Adversarial ML in Cybersecurity（Network Intrusion Detection / Malware Detection and Classification / Spam Filtering, URL Detection, and Cyber-physical Systems）、Privacy Attacks and Defenses、Explainability in ML、Bias and Fairness in ML。对应节点的攻击面与威胁模型、对抗样本（白盒/黑盒 evasion）、数据投毒、隐私攻击、LLM 越狱与模型应用防护（defenses/robust ML），并且明确把攻击与防御落到网络安全场景（入侵检测、恶意软件分类器、垃圾邮件），正好接上节点的「与网络空间安全交叉」。",
+  "covers": "Course page hosts every lecture's slides (ppt + pdf) online and provides archives of prior offerings (2023/2024/2025): Introduction to Adversarial Machine Learning, Deep Learning Overview, Mathematics for Machine Learning, White-box Evasion Attacks, Black-box Evasion Attacks, Introduction to Large Language Models, Adversarial Attacks on Large Language Models, Defenses Against Evasion Attacks, Poisoning Attacks and Defenses, Adversarial ML in Cybersecurity (Network Intrusion Detection / Malware Detection and Classification / Spam Filtering, URL Detection, and Cyber-physical Systems), Privacy Attacks and Defenses, Explainability in ML, Bias and Fairness in ML. Corresponds to the node's attack surfaces and threat models, adversarial examples (white-box/black-box evasion), data poisoning, privacy attacks, LLM jailbreaking, and model/application defenses (defenses/robust ML), and explicitly grounds attacks and defenses in cybersecurity scenarios (intrusion detection, malware classifiers, spam), connecting directly to the node's \"intersection with cyberspace security\".",
   "verified": true
  },
  "zh_alt": null,

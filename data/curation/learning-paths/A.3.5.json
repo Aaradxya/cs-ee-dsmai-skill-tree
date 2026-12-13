@@ -1,7 +1,7 @@
 {
  "id": "A.3.5",
  "name": "生成式AI",
- "description": "自回归、潜变量、对抗与扩散模型，多模态生成、对齐与可靠评估。",
+ "description": "Autoregressive models; latent-variable models; adversarial & diffusion models; multimodal generation; alignment & reliable evaluation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "中文视频：Transformer（上/下）、生成式 AI 基本原理、VAE/Flow、GAN、Diffusion 综述与 fine-tuning、第8讲 RLHF、评估生成式AI 与道德议题（两讲）、可解释性，以及第17–18讲「有关影像的生成式AI（上/下）」——快速导读 VAE/Flow/Diffusion/GAN 等影像生成方法、与生成视频互动，并附 An Introduction to Vision-Language Modeling 等阅读。",
-   "access": "课程网页与 YouTube 视频免费；slides 为英文、授课中文；未核对字幕。",
+   "covers": "Chinese videos: Transformer (Parts 1 & 2), basic principles of generative AI, VAE/Flow, GAN, Diffusion overview and fine-tuning, Lecture 8 RLHF, evaluating generative AI and ethical issues (two lectures), explainability, and Lectures 17–18 'Generative AI for Images (Parts 1 & 2)'—a fast walkthrough of image generation methods such as VAE/Flow/Diffusion/GAN and video-generation interaction, accompanied by readings like 'An Introduction to Vision-Language Modeling'.",
+   "access": "Course webpage and YouTube videos are free; slides in English, taught in Chinese; subtitles not verified.",
    "publisher": "National Taiwan University, Hung-yi Lee",
    "evidence": {
     "url": "https://speech.ee.ntu.edu.tw/~hylee/genai/2024-spring.php",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多模态生成：Unit 2 Fine-Tuning, Guidance and Conditioning（含 Making a Class-Conditioned Diffusion Model）、Unit 3 Stable Diffusion（文本条件文生图：文本编码器、prompt、img2img）、Unit 4 Going Further（DDIM Inversion、Diffusion for Audio，即条件音频生成）。",
-   "access": "免费在线课程，无需注册即可阅读单元正文与 notebook；英文；配套 Colab 练习。",
+   "covers": "Multimodal generation: Unit 2 Fine-Tuning, Guidance and Conditioning (including Making a Class-Conditioned Diffusion Model), Unit 3 Stable Diffusion (text-conditioned text-to-image: text encoder, prompt, img2img), and Unit 4 Going Further (DDIM Inversion, Diffusion for Audio—i.e., conditional audio generation).",
+   "access": "Free online course, unit text and notebooks readable without registration; in English; companion Colab exercises.",
    "publisher": "Hugging Face（官方课程）",
    "reupload": false,
    "evidence": {
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "对齐与可靠评估：Lecture 1 Overview（Ch1–3 RLHF 与后训练基础）、Lecture 2 IFT, Reward Models & Rejection Sampling（Ch4/5/9）、Lecture 3–4 RL 动机与实现（Ch6）、Lecture 5 推理模型（Ch7）、Lecture 6 DPO 逐步推导（Ch8）、Lecture 7 合成数据与 Constitutional AI/rubrics（Ch12）；书内含第 16 章评估（含 agentic evaluation）。",
-   "access": "网页版书与课程页免费（PDF/slides/录播链接），英文；纸质书另售（Manning）。",
+   "covers": "Alignment and reliable evaluation: Lecture 1 Overview (Ch1–3 RLHF and post-training basics), Lecture 2 IFT, Reward Models & Rejection Sampling (Ch4/5/9), Lectures 3–4 RL motivation and implementation (Ch6), Lecture 5 Reasoning models (Ch7), Lecture 6 Step-by-step DPO derivation (Ch8), Lecture 7 Synthetic data and Constitutional AI/rubrics (Ch12); the book includes Ch. 16 Evaluation (including agentic evaluation).",
+   "access": "Web edition of the book and course page are free (PDF/slides/recording links), English; print book sold separately (Manning).",
    "publisher": "Nathan Lambert（Allen Institute for AI）",
    "reupload": false,
    "evidence": {
@@ -82,7 +82,7 @@
  ],
  "topics": [
   {
-   "topic": "自回归",
+   "topic": "Autoregressive models",
    "stage": "core",
    "zh": [
     {
@@ -101,7 +101,7 @@
    "note": ""
   },
   {
-   "topic": "潜变量",
+   "topic": "latent-variable models",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
    "note": ""
   },
   {
-   "topic": "对抗与扩散模型",
+   "topic": "adversarial & diffusion models",
    "stage": "core",
    "zh": [
     {
@@ -139,7 +139,7 @@
    "note": ""
   },
   {
-   "topic": "多模态生成",
+   "topic": "multimodal generation",
    "stage": "core",
    "zh": [
     {
@@ -156,7 +156,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "不在 CS236 周次内（文生图/音频只在项目/扩展阅读）",
+     "section": "Not in CS236 weekly schedule (text-to-image/audio appears only in projects / extended reading)",
      "extent": "partial"
     },
     {
@@ -165,10 +165,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有多模态生成（文生图/文生音频）的系统章节。；原先只在示例里带过，实际课程后段有两讲专讲影像生成（文本/条件生成图像与视频），并给出视觉-语言建模的延伸阅读；因此中文侧可以用这门课覆盖“多模态生成”的图像/视频生成部分。；CS236 只在项目/扩展阅读里涉及文生图与音频，r7-en1 用三个单元把条件生成讲透：条件注入（class/text conditioning）、Stable Diffusion 的文本编码与 prompt、以及音频扩散，覆盖“多模态生成”的图像与音频两条线。"
+   "note": "Neither side has a systematic chapter on multimodal generation (text-to-image / text-to-audio).; Previously thought to appear only in passing examples, the latter part of the actual course actually has two lectures specifically on image/video generation (text/conditional generation of images and video) and provides further reading on vision-language modeling; thus the Chinese side can use this course to cover the image/video generation portion of \"multimodal generation.\"; CS236 only touches on text-to-image and audio in projects/further reading, whereas r7-en1 thoroughly teaches conditional generation across three units: conditioning injection (class/text conditioning), Stable Diffusion's text encoding and prompts, and audio diffusion, covering both image and audio threads of \"multimodal generation.\""
   },
   {
-   "topic": "对齐与可靠评估",
+   "topic": "alignment & reliable evaluation",
    "stage": "core",
    "zh": [
     {
@@ -180,16 +180,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Evaluation of Generative Models 专讲；对齐（RLHF）不在周次内",
+     "section": "Dedicated lecture Evaluation of Generative Models; alignment (RLHF) is outside the weekly schedule",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Course Lectures 1–7（RLHF 基础、奖励模型、RL、DPO、合成数据/Constitutional AI）+ 书第16章评估",
+     "section": "Course Lectures 1–7 (RLHF basics, reward modeling, RL, DPO, synthetic data/Constitutional AI) + Ch. 16 Evaluation in the book",
      "extent": "covered"
     }
    ],
-   "note": "组合项：评估中英都有，RLHF 对齐只有中文讲次；英文侧 partial。；CS236 有生成模型评估的专讲但没有对齐；r7-en2 从 RLHF 基础、奖励模型与拒绝采样讲到 DPO 推导与 rubrics，并单列评估章，补齐“对齐与可靠评估”的英文教学。"
+   "note": "Combined item: both Chinese and English have evaluation, while RLHF alignment only had Chinese lectures, leaving English partial; CS236 has a dedicated lecture on generative-model evaluation without alignment; r7-en2 progresses from RLHF basics, reward models, and rejection sampling to DPO derivations and rubrics plus a standalone evaluation chapter, completing English instruction for \"alignment and reliable evaluation\"."
   }
  ],
  "routes": {

@@ -1,7 +1,7 @@
 {
  "id": "A.3.1",
  "name": "自然语言处理",
- "description": "文本表示、语言建模、结构预测、信息抽取、检索与语言评测。",
+ "description": "Text representations; language modeling; structured prediction; information extraction; retrieval & language evaluation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文正文：Transformer 模型、分词、数据集处理、微调与共享模型；偏现代 NLP/LLM 实践，覆盖文本表示（tokenization/embeddings）与预训练语言模型的使用，但不含 n-gram 语言建模、序列标注、句法分析、信息抽取与检索评估。",
-   "access": "免费阅读，可在线跑示例；部分章节需 Hugging Face 账号。",
+   "covers": "Chinese text: Transformer models, tokenization, dataset processing, fine-tuning, and sharing models; oriented toward modern NLP/LLM practice, covering text representation (tokenization/embeddings) and use of pretrained language models, without covering n-gram language modeling, sequence labeling, syntactic parsing, information extraction, or retrieval evaluation.",
+   "access": "Free to read with online runnable examples; some chapters require a Hugging Face account.",
    "publisher": "Hugging Face",
    "evidence": {
     "url": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "语言建模与结构预测的中文系统课：Counting relative frequencies（概率模型、语言模型、朴素贝叶斯文本分类）、Using Information Theory（信息论、最大熵、交叉熵与困惑度）、Hidden Variables/EM、Generative Sequence Labeling（序列标注、HMM）、Discriminative Sequence Labeling（MEMM、标签偏置、CRF）、Sequence Segmentation（半马尔可夫 CRF）、Predicting Tree Structures 与 Transition-based structure prediction（句法树结构预测）、Neural structured prediction（Ch15：序列标注、依存句法、成分句法）、Representation learning、Working with two texts（seq2seq：机器翻译/摘要/对话）。",
-   "access": "B 站免费播放（西湖大学公开课，官方账号）；配套 slides/notes/作业在课程页 https://westlakenlp.github.io/nlpml/ 免费下载；课程页写明 “The course is taught in Chinese”。未核对是否有字幕。",
+   "covers": "Systematic Chinese course on language modeling and structured prediction: Counting relative frequencies (probabilistic models, language models, Naive Bayes text classification), Using Information Theory (information theory, maximum entropy, cross-entropy and perplexity), Hidden Variables/EM, Generative Sequence Labeling (sequence labeling, HMM), Discriminative Sequence Labeling (MEMM, label bias, CRF), Sequence Segmentation (semi-Markov CRF), Predicting Tree Structures and Transition-based structure prediction (syntactic tree prediction), Neural structured prediction (Ch15: sequence labeling, dependency parsing, constituency parsing), Representation learning, Working with two texts (seq2seq: machine translation/summarization/dialogue).",
+   "access": "Free playback on Bilibili (Westlake University open course, official account); companion slides/notes/assignments are free to download at https://westlakenlp.github.io/nlpml/; course page states \"The course is taught in Chinese\". Subtitle availability unchecked.",
    "publisher": "西湖大学文本智能实验室 / 张岳（工学院副院长）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "中文教材：第6章 语言模型（6.1 n 元语言模型、6.1.3 语言模型性能评价、6.1.4 平滑、6.2 神经网络语言模型）、第7章 词法分析、第8章 句法分析（8.2.4/8.3.3 评价指标）、第9章 语义分析、第10章 信息抽取（10.1 命名实体识别：规则/统计/深度学习，10.2 实体关系抽取）、第14–16 章 问答/对话/机器翻译。",
-   "access": "需购买（高教社官方页标价 54.00 元，ISBN 978-7-04-056177-7，432 页）；无免费全文，未购买。",
+   "covers": "Chinese textbook: Ch. 6 Language Models (6.1 n-gram language models, 6.1.3 language model evaluation, 6.1.4 smoothing, 6.2 neural language models), Ch. 7 Lexical Analysis, Ch. 8 Syntactic Parsing (8.2.4/8.3.3 evaluation metrics), Ch. 9 Semantic Analysis, Ch. 10 Information Extraction (10.1 named entity recognition: rule-based/statistical/deep learning, 10.2 entity relation extraction), and Ch. 14–16 QA/dialogue/machine translation.",
+   "access": "Requires purchase (Higher Education Press official page lists 54.00 CNY, ISBN 978-7-04-056177-7, 432 pages); no free full text, not purchased.",
    "publisher": "高等教育出版社（作者含哈工大 SCIR 刘挺、车万翔等）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "检索与检索评测的中文课件：第2章 布尔检索及倒排索引、第5章 向量空间模型与评分、第6章 检索的评价（查全率/查准率、效果与效率评价、评测语料与评测会议）、第7章 相关反馈与查询扩展、第8章 概率模型（概率排序原理、BIM 与 BM25）、第9章 基于语言建模的检索模型、第12章 web 搜索。",
-   "access": "大学课程主页公开 PDF 课件，免费；中文；课程主页为 2016 年开课、课件标注 2019/4/7，教材为 Manning《信息检索导论》（中文译本，人民邮电）。",
+   "covers": "Chinese-language lecture slides on information retrieval and retrieval evaluation: Ch. 2 Boolean retrieval and inverted indexes, Ch. 5 vector space model and scoring, Ch. 6 retrieval evaluation (recall/precision, effectiveness and efficiency evaluation, test collections and evaluation conferences), Ch. 7 relevance feedback and query expansion, Ch. 8 probabilistic models (probability ranking principle, BIM and BM25), Ch. 9 language-modeling-based retrieval models, and Ch. 12 web search.",
+   "access": "Public PDF courseware on a university course homepage, free; Chinese; course homepage is from Spring/2016 offering, slides dated 2019/4/7, textbook is Manning's Introduction to Information Retrieval (Chinese translation, Posts & Telecom Press).",
    "publisher": "中国科学技术大学（课程主页 staff.ustc.edu.cn/~network/ir/）",
    "reupload": false,
    "evidence": {
@@ -103,8 +103,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "已下载作者明确公开的604页PDF并核目录；信息抽取一整章从实体到关系与事件，正文文件免费可读，不只是纸书目录。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Downloaded the 604-page PDF explicitly made public by the author and verified the table of contents; a full chapter on information extraction covers entities through relations and events, and the main text file is freely readable rather than just a print-book TOC.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "复旦大学NLP团队；作者官网",
    "reupload": false,
    "evidence": {
@@ -117,7 +117,7 @@
  ],
  "topics": [
   {
-   "topic": "文本表示",
+   "topic": "Text representations",
    "stage": "core",
    "zh": [
     {
@@ -133,10 +133,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到子词/嵌入表示，不含 one-hot/tf-idf 等传统表示。"
+   "note": "Chinese only reaches subword/embedding representations and excludes traditional representations like one-hot/tf-idf."
   },
   {
-   "topic": "语言建模",
+   "topic": "language modeling",
    "stage": "core",
    "zh": [
     {
@@ -157,10 +157,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文缺 n-gram、平滑、困惑度与语言模型评测。；现有 HF 中文课只把语言模型当背景，r7-zh1 用两讲从相对频率估计讲到 n 元语言模型、再用交叉熵与困惑度给出评价口径，中文侧因此有真正的语言建模教学；r7-zh2 第6章（n 元语言模型、平滑、神经网络语言模型）可作配套书面材料。"
+   "note": "Chinese lacked n-grams, smoothing, perplexity, and language-model evaluation; existing HF Chinese courses only treat language models as background, whereas r7-zh1 uses two lectures to progress from relative-frequency estimation to n-gram language models and then gives evaluation criteria via cross-entropy and perplexity, providing genuine language-modeling instruction in Chinese; r7-zh2 Ch. 6 (n-gram language models, smoothing, neural language models) serves as companion written material."
   },
   {
-   "topic": "结构预测",
+   "topic": "structured prediction",
    "stage": "core",
    "zh": [
     {
@@ -181,10 +181,10 @@
      "extent": "covered"
     }
    ],
-   "note": "从序列标注的生成式与判别式模型，到序列切分、树结构预测与转移式句法分析，再到神经结构预测，r7-zh1 把“结构预测”作为一条主线讲完，并配套作业；这是现有中文来源里唯一成体系覆盖的部分，故记在它名下。"
+   "note": "From generative and discriminative models for sequence labeling, to sequence segmentation, tree-structure prediction and transition-based parsing, and onto neural structured prediction, r7-zh1 teaches \"structured prediction\" as a coherent thread with companion assignments—the only existing Chinese source covering it systematically, so coverage is recorded under it."
   },
   {
-   "topic": "信息抽取",
+   "topic": "information extraction",
    "stage": "core",
    "zh": [
     {
@@ -206,14 +206,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch21 Information Extraction；Ch24 Coreference和entity linking",
+     "section": "Ch21 Information Extraction; Ch24 Coreference and entity linking",
      "extent": "covered"
     }
    ],
-   "note": "r7-zh2 第10章把信息抽取拆成命名实体识别与实体关系抽取两条主线，并给三类 NER 方法；模型基础由 r7-zh1 的序列标注（HMM/CRF）提供，两者合起来构成中文的信息抽取教学。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chapter 10 of r7-zh2 splits information extraction into two main threads—named entity recognition and entity relation extraction—and presents three categories of NER methods; the model foundations are provided by sequence labeling (HMM/CRF) in r7-zh1, together forming Chinese instruction on information extraction.; Added actual free Chinese instruction in this round to be studied alongside existing materials in this track; the paid book becomes optional and is no longer the sole complete source for this topic."
   },
   {
-   "topic": "检索与语言评测",
+   "topic": "retrieval & language evaluation",
    "stage": "core",
    "zh": [
     {
@@ -230,11 +230,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch11 Information Retrieval and RAG；各章附评测指标与基准讨论",
+     "section": "Ch11 Information Retrieval and RAG; chapters include evaluation metrics and benchmark discussions",
      "extent": "covered"
     }
    ],
-   "note": "组合项：检索与（分散在各章的）语言评测都由 SLP3 覆盖；中文两块都缺。；r7-zh3 提供检索侧的中文课件：向量空间与概率检索模型、查询似然检索，以及第6章专门讲查全率/查准率与评测语料；语言评测部分由 r7-zh1 的交叉熵/困惑度与 r7-zh2 第6章 6.1.3 语言模型性能评价、第8章 8.2.4/8.3.3 评价指标补上，两者合起来覆盖“检索与语言评测”。"
+   "note": "Combined item: both retrieval and language evaluation (scattered across chapters) are covered by SLP3, while Chinese lacked both; r7-zh3 provides Chinese slides on the retrieval side: vector-space and probabilistic retrieval models, query-likelihood retrieval, and Ch. 6 dedicated to precision/recall and evaluation corpora; language evaluation is filled by r7-zh1's cross-entropy/perplexity and r7-zh2 Ch. 6 6.1.3 language-model evaluation and Ch. 8 8.2.4/8.3.3 evaluation metrics—together covering \"retrieval and language evaluation\"."
   }
  ],
  "routes": {

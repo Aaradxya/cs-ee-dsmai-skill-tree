@@ -2,11 +2,11 @@
  "id": "V.1.1",
  "resource": {
   "tier": "website",
-  "title": "UC Berkeley CS184/284A Computer Graphics and Imaging（课程主页，含全部讲义、公开录像、作业与项目）",
+  "title": "UC Berkeley CS184/284A Computer Graphics and Imaging (course homepage, with all lecture notes, public recordings, assignments, and projects)",
   "url": "https://cs184.eecs.berkeley.edu/sp24",
   "lang": "en",
   "free": true,
-  "covers": "官方课程描述：broad introduction to the fundamentals of computer graphics，主线为 modeling / rendering / animation / imaging；专题含 2D 与 3D 变换、光栅显示与绘制、采样与抗锯齿、纹理、几何建模、光线追踪与全局光照、动画、相机、图像处理与计算成像，并强调数学与几何、要求学生写出完整 3D 图形程序（栅格器与路径追踪器项目）。对应节点里的几何表示、变换、光栅化、光照、渲染、动画；物理仿真只在动画/成像部分一带而过。",
+  "covers": "Official course description: \"broad introduction to the fundamentals of computer graphics\", structured around modeling / rendering / animation / imaging; topics include 2D and 3D transformations, raster display and drawing, sampling and antialiasing, textures, geometric modeling, ray tracing and global illumination, animation, cameras, image processing, and computational imaging, emphasizing math and geometry and requiring students to build complete 3D graphics programs (rasterizer and path tracer projects). Corresponds to geometric representation, transformations, rasterization, lighting, rendering, and animation in the node; physics simulation is only briefly touched upon in the animation/imaging sections.",
   "verified": true
  },
  "zh_alt": null,

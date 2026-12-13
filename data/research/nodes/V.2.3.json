@@ -2,11 +2,11 @@
  "id": "V.2.3",
  "resource": {
   "tier": "website",
-  "title": "W3C Web Accessibility Initiative (WAI) Tutorials（官方免费教程，按 Accessibility Fundamentals / Design & Develop / Test & Evaluate 组织）",
+  "title": "W3C Web Accessibility Initiative (WAI) Tutorials (official free tutorials, organized by Accessibility Fundamentals / Design & Develop / Test & Evaluate)",
   "url": "https://www.w3.org/WAI/tutorials/",
   "lang": "en",
   "free": true,
-  "covers": "W3C WAI 的官方教程门户：Accessibility Fundamentals（无障碍基本概念，含 Introduction to Web Accessibility 里对各类残障与辅助技术如何配合浏览器的说明）、Design & Develop（可感知/可操作的具体做法：图片替代文本、表格、表单、菜单与页面结构）、Test & Evaluate（评估方法与工具）。对应节点里的多种能力、辅助技术、可感知/可操作与设计评估；覆盖面偏 Web，非 Web 端（桌面/移动原生、硬件辅助设备适配）需要另找。",
+  "covers": "Official W3C WAI tutorials portal: Accessibility Fundamentals (core accessibility concepts, including Introduction to Web Accessibility explaining diverse disabilities and how assistive technologies work with browsers), Design & Develop (practical techniques for perceivability/operability: alt text for images, tables, forms, menus, and page structure), and Test & Evaluate (evaluation methods and tools). Maps to diverse abilities, assistive technologies, perceivability/operability, and design evaluation; coverage is Web-focused, so non-Web targets (native desktop/mobile, hardware assistive device adaptation) require other sources.",
   "verified": true
  },
  "zh_alt": null,

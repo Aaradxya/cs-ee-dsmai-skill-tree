@@ -2,11 +2,11 @@
  "id": "F.1.1",
  "resource": {
   "tier": "website",
-  "title": "UC Berkeley CS 61B Data Structures (Spring 2021, Josh Hug) 课程网站",
+  "title": "UC Berkeley CS 61B Data Structures (Spring 2021, Josh Hug) course website",
   "url": "https://sp21.datastructur.es/",
   "lang": "en",
   "free": true,
-  "covers": "39 讲完整课程（1–39 讲，均已核对题目）：链表、数组/动态数组（AList, resizing）、不相交集 union-find、渐近分析、ADT/集合/映射与 BST、B-树、红黑树、哈希表、堆与优先队列、树与图的遍历（BFS/DFS）、最短路径、最小生成树、范围搜索、trie、各类排序（快排/基数排序）与压缩；每讲有 slides、视频与学习指南，另有 lab/项目与往年考题。覆盖节点的数组、链表、哈希、树、堆、图存储与不变式。",
+  "covers": "39-lecture complete course (Lectures 1–39, all titles verified): linked lists, arrays/dynamic arrays (AList, resizing), disjoint sets (union-find), asymptotic analysis, ADTs/sets/maps and BSTs, B-trees, red-black trees, hash tables, heaps and priority queues, tree and graph traversals (BFS/DFS), shortest paths, minimum spanning trees, range search, tries, various sorting algorithms (quicksort/radix sort), and compression; each lecture has slides, videos, and study guides, plus labs/projects and past exams. Covers arrays, linked lists, hashing, trees, heaps, graph representations, and invariants in the node.",
   "verified": true
  },
  "zh_alt": null,

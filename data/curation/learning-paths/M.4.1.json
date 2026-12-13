@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "向量的概念、加法、数乘、线性关系与分解；标架与坐标、轴上投影、数量积、向量积、混合积；轨迹与方程；平面方程、点／平面／直线的相互位置、平面束；柱面、锥面、旋转曲面、椭球面、双曲面、抛物面；二次曲线与直线的位置、渐近方向／中心／渐近线、切线、直径。",
-   "access": "B 站免费观看，36 讲教学实录，中文授课；课件通过简介里的网盘链接获取；上传者是主讲教师本人（非学校官方账号）；字幕未核对。",
+   "covers": "Concept of vectors, addition, scalar multiplication, linear relations and decomposition; frames and coordinates, projection onto an axis, dot product, cross product, scalar triple product; loci and equations; plane equations, relative positions of points/planes/lines, pencils of planes; cylinders, cones, surfaces of revolution, ellipsoids, hyperboloids, paraboloids; relative positions of conics and lines, asymptotic directions/centers/asymptotes, tangents, and diameters.",
+   "access": "Free to watch on Bilibili, 36 recorded classroom lectures, taught in Chinese; slides available via cloud drive link in the description; uploader is the lead instructor (not an official university account); subtitles unchecked.",
    "publisher": "B 站账号“似水流年Victor”（8663 粉）。依据：视频页简介写“2022-2023-1《空间解析几何》教学实录，选用教材：吕林根，许子道编《解析几何》第五版，高等教育出版社”，并附上该课课件网盘链接（提取码形式）——是开课教师本人在发布自己的课堂实录与课件，页面版权位标“未经作者授权，禁止转载”，未见转载/搬运措辞；账号为个人教师账号，不是学校/院系官方号。",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV168411Y72i/",
@@ -32,7 +32,7 @@
    "free": true,
    "role": "primary",
    "covers": "2.1 Vectors in the Plane；2.2 Vectors in Three Dimensions；2.3 The Dot Product；2.4 The Cross Product；2.5 Equations of Lines and Planes in Space；2.6 Quadric Surfaces；2.7 Cylindrical and Spherical Coordinates。",
-   "access": "OpenStax 免费在线全文（CC BY），无需注册；英文正文与习题。",
+   "access": "Free online full text on OpenStax (CC BY), no registration required; English text and exercises.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-3/pages/2-introduction",
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "圆锥曲线（抛物线、椭圆、双曲线）的标准方程、焦点／准线、离心率与图形；补第 2 章只讲三维二次曲面、不讲平面二次曲线的缺口。",
-   "access": "OpenStax 免费在线全文，无需注册；英文正文。",
+   "covers": "Standard equations, foci/directrices, eccentricity, and graphs of conic sections (parabolas, ellipses, hyperbolas); fills the gap left by Ch. 2 covering only 3D quadric surfaces without planar conics.",
+   "access": "Free online full text on OpenStax, no registration required; English text.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-3/pages/1-5-conic-sections",
@@ -60,7 +60,7 @@
  ],
  "topics": [
   {
-   "topic": "坐标",
+   "topic": "Coordinates",
    "stage": "core",
    "zh": [
     {
@@ -76,10 +76,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程以标架、坐标与轨迹方程讲坐标系；英文 OpenStax 2.2 讲三维坐标，2.7 补柱／球座标。"
+   "note": "The Chinese course teaches coordinate systems via frames, coordinates, and locus equations; English OpenStax 2.2 covers 3D coordinates and 2.7 adds cylindrical/spherical coordinates."
   },
   {
-   "topic": "向量运算",
+   "topic": "vector operations",
    "stage": "core",
    "zh": [
     {
@@ -95,10 +95,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程从向量加减、数乘到数量积／向量积／混合积完整讲；英文 OpenStax 2.1–2.4 对应。"
+   "note": "The Chinese course thoroughly covers vector addition/subtraction, scalar multiplication, and dot/cross/scalar triple products; English OpenStax 2.1–2.4 corresponds."
   },
   {
-   "topic": "直线/平面",
+   "topic": "lines/planes",
    "stage": "core",
    "zh": [
     {
@@ -114,10 +114,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 3 章用 8 个讲次讲平面、直线、相互位置与平面束；英文 OpenStax 2.5 集中讲直线与平面方程。"
+   "note": "Chinese Ch. 3 uses 8 lectures to cover planes, lines, relative positions, and pencils of planes; English OpenStax 2.5 covers equations of lines and planes together."
   },
   {
-   "topic": "二次曲线/曲面",
+   "topic": "conics/quadric surfaces",
    "stage": "core",
    "zh": [
     {
@@ -138,7 +138,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 4–5 章同时讲二次曲面与平面二次曲线；英文 OpenStax 2.6 讲三维二次曲面，1.5 补平面圆锥曲线。"
+   "note": "Chinese Ch. 4–5 cover both quadric surfaces and planar conics; English OpenStax 2.6 covers 3D quadric surfaces and 1.5 supplements planar conic sections."
   }
  ],
  "routes": {
@@ -217,7 +217,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "向量代数与解析几何",
- "description": "坐标、向量运算、直线/平面、二次曲线/曲面；与线性代数共享向量工具。",
+ "description": "Coordinates; vector operations; lines/planes; conics/quadric surfaces; shares vector tools with linear algebra",
  "applied_additions": [
   "review/pi-additions/M.4.1.json"
  ]

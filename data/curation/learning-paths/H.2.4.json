@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "VLSI 概述、MOS 器件原理与模型、反相器与组合逻辑、时序逻辑与同步设计、标准单元与 IO 设计、存储器电路与架构、微处理器/加法器/乘法器、低功耗专题。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "VLSI overview, MOS device physics and models, inverters and combinational logic, sequential logic and synchronous design, standard-cell and I/O design, memory circuits and architectures, microprocessors/adders/multipliers, and low-power topics.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "东南大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/SEU-1001752359",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "集成电路测试背景、可测试性分析、故障模拟与仿真、自动测试生成（ATPG）、扫描设计、内建自测试（BIST）、测试经济学。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Background of IC testing, testability analysis, fault simulation and modeling, automatic test pattern generation (ATPG), scan design, built-in self-test (BIST), and test economics.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "东北大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/NEU-1206704818",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "RTL 到可流片版图的后端流程：逻辑综合、布局布线、时序/面积/功耗权衡与流片准备（开源 EDA 工具链）。",
-   "access": "讲义与 B 站录播免费；实验需 Linux 与开源 EDA。",
+   "covers": "Back-end flow from RTL to tape-out-ready layout: logic synthesis, place and route, timing/area/power trade-offs, and tape-out preparation (open-source EDA toolchain).",
+   "access": "Lecture notes and Bilibili recordings are free; labs require Linux and open-source EDA.",
    "publisher": "“一生一芯”教学团队",
    "evidence": {
     "url": "https://ysyx.oscc.cc/docs/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "MOS 器件模型（深亚微米效应）、逻辑/算术/时序单元电路、功耗估算与最小化、互连模型与寄生、器件尺寸/logical effort、时钟偏斜与抖动、低功耗、IC 测试；Magic 版图与 SPICE 实验。",
-   "access": "MIT OCW 免费公开讲义、习题与实验；英文，字幕未核对。",
+   "covers": "MOS device models (deep-submicron effects), logic/arithmetic/sequential cell circuits, power estimation and minimization, interconnect models and parasitics, device sizing/logical effort, clock skew and jitter, low power, and IC testing; Magic layout and SPICE labs.",
+   "access": "MIT OCW publicly provides lecture notes, exercises, and labs free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "VLSI CAD 与 ASIC 设计流程、布尔逻辑/可满足性、BDD、逻辑综合与优化、时序分析；以编程作业实现 CAD 算法。",
-   "access": "Coursera 课程，6 模块；旁听/证书政策随平台变化，未验证免费旁听全部作业。",
+   "covers": "VLSI CAD and ASIC design flow, Boolean logic/satisfiability, BDDs, logic synthesis and optimization, timing analysis; CAD algorithms implemented through programming assignments.",
+   "access": "Coursera course, 6 modules; audit/certificate policies vary with the platform; free auditing of all assignments unverified.",
    "publisher": "University of Illinois Urbana-Champaign（Rob A. Rutenbar）",
    "evidence": {
     "url": "https://www.coursera.org/learn/vlsi-cad-logic",
@@ -95,8 +95,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "ASIC 布局布线：ASIC layout 流程概述、technology library 与 technology mapping 的作用、placement（迭代改进、模拟退火、二次解析放置、递归划分）、routing（迷宫布线及其扩展）、时序评估；含放置器/布线器编程作业。",
-   "access": "Coursera 可免费旁听（作业与证书收费），英文授课，字幕未核对。",
+   "covers": "ASIC physical layout: overview of ASIC layout flow, role of technology libraries and technology mapping, placement (iterative improvement, simulated annealing, quadratic analytical placement, recursive partitioning), routing (maze routing and extensions), and timing evaluation; includes placer/router programming assignments.",
+   "access": "Free to audit on Coursera (assignments and certificates require payment), taught in English, subtitles unchecked.",
    "publisher": "University of Illinois Urbana-Champaign / Coursera（Rob A. Rutenbar）",
    "reupload": false,
    "evidence": {
@@ -114,8 +114,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "标准单元库在流程中的实际形态：STD_CELL_LIBRARY 选择、tech LEF 与 cell LEF 视图、GDS 视图、liberty 时序库、tracks/site 定义、DRC 排除单元与 no-synthesis 单元列表；说明综合与布图工具如何消费同一套标准单元视图。",
-   "access": "OpenLane 官方文档免费，英文；需配合 sky130 PDK 与开源工具链。",
+   "covers": "Practical artifacts of standard cell libraries in the flow: STD_CELL_LIBRARY selection, tech LEF and cell LEF views, GDS views, Liberty timing libraries, tracks/site definitions, DRC-excluded cells, and no-synthesis cell lists; explains how synthesis and place-and-route tools consume the same set of standard cell views.",
+   "access": "Official OpenLane documentation free, in English; requires sky130 PDK and open-source toolchain.",
    "publisher": "OpenLane（efabless / OpenROAD 生态）",
    "reupload": false,
    "evidence": {
@@ -128,7 +128,7 @@
  ],
  "topics": [
   {
-   "topic": "CMOS 数字设计",
+   "topic": "CMOS digital design",
    "stage": "core",
    "zh": [
     {
@@ -144,10 +144,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从器件到 CMOS 门/时序单元。"
+   "note": "Both sides progress from devices to CMOS gates / sequential elements."
   },
   {
-   "topic": "标准单元",
+   "topic": "standard cells",
    "stage": "core",
    "zh": [
     {
@@ -159,24 +159,24 @@
    "en": [
     {
      "source": "en1",
-     "section": "标准单元式电路设计（课程以单元电路为主，未单列库章）",
+     "section": "Standard-cell circuit design (course focuses on cell circuits; no standalone library chapter)",
      "extent": "partial"
     },
     {
      "source": "en1",
-     "section": "6.374 的单元电路设计（反相器/逻辑门/时序单元）与 Magic 版图实验",
+     "section": "6.374 cell circuit design (inverters/logic gates/sequential cells) and Magic layout labs",
      "extent": "covered"
     },
     {
      "source": "r7-en2",
-     "section": "OpenLane PDK 配置：STD_CELL_LIBRARY、CELLS_LEF/GDS_FILES/liberty/tracks、DRC 排除与 no-synthesis 单元",
+     "section": "OpenLane PDK configuration: STD_CELL_LIBRARY, CELLS_LEF/GDS_FILES/liberty/tracks, DRC exclusions, and no-synthesis cells",
      "extent": "covered"
     }
    ],
-   "note": "中文有标准单元/IO 专章；英文 6.374 讲单元电路但不讲标准单元库。；6.374 用 Magic 让学生画出可复用逻辑单元的版图并做 SPICE 验证，这正是标准单元电路级设计。；标准单元不只是一张电路图：它要作为库交给综合和布图工具。OpenLane 文档把库的 LEF/GDS/liberty/tracks 视图及配置讲清楚，补上“标准单元库如何被工具消费”的一面，与 6.374 的单元电路/版图设计合起来覆盖该知识点。"
+   "note": "Chinese has a dedicated chapter on standard cells/I/O; English 6.374 teaches cell circuits without covering standard-cell libraries; 6.374 has students draw layouts of reusable logic cells in Magic and run SPICE verification, which is standard-cell circuit-level design; a standard cell is more than a schematic: it must be delivered as a library to synthesis and place-and-route tools. OpenLane docs clearly explain the library's LEF/GDS/liberty/tracks views and configuration, filling in \"how standard-cell libraries are consumed by tools\", which together with 6.374's cell circuit/layout design covers this knowledge point."
   },
   {
-   "topic": "时序/功耗/面积",
+   "topic": "timing/power/area",
    "stage": "core",
    "zh": [
     {
@@ -188,14 +188,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "功耗估算与最小化、logical effort、clock skew/jitter、低功耗",
+     "section": "Power estimation and minimization, logical effort, clock skew/jitter, low power",
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖时序与功耗；面积通过 logical effort/版图讨论。"
+   "note": "Both sides cover timing and power; area is discussed through logical effort / layout."
   },
   {
-   "topic": "逻辑综合与布局布线",
+   "topic": "logic synthesis & place-and-route",
    "stage": "core",
    "zh": [
     {
@@ -207,19 +207,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "VLSI CAD：逻辑综合与时序分析（布局布线未逐一核实）",
+     "section": "VLSI CAD: logic synthesis and timing analysis (placement and routing not individually verified)",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Modules：Technology Mapping（Detailed Covering Example）、ASIC Placement（迭代/模拟退火/解析放置/递归划分）、ASIC Routing（迷宫布线）、时序评估",
+     "section": "Modules: Technology Mapping (Detailed Covering Example), ASIC Placement (iterative / simulated annealing / analytical placement / recursive partitioning), ASIC Routing (maze routing), timing evaluation",
      "extent": "covered"
     }
    ],
-   "note": "中文有完整 RTL-to-GDS 实践；英文 6.374 不含综合/P&R，Coursera 只到逻辑综合。；旧的 en2 只有 VLSI CAD Part I（布尔/BDD/逻辑综合），布局布线没有；Part II 正是 placement 与 routing 的算法课，并含 technology mapping，两者合起来覆盖“逻辑综合与布局布线”。"
+   "note": "Chinese has full RTL-to-GDS practice; English 6.374 excludes synthesis/P&R, and Coursera stops at logic synthesis; old en2 only had VLSI CAD Part I (Boolean/BDD/logic synthesis) without place and route; Part II specifically covers placement and routing algorithms plus technology mapping, and together they cover \"logic synthesis and place-and-route\"."
   },
   {
-   "topic": "芯片测试",
+   "topic": "chip testing",
    "stage": "core",
    "zh": [
     {
@@ -231,11 +231,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "IC testing（6.374 测试章）",
+     "section": "IC testing (6.374 testing chapter)",
      "extent": "covered"
     }
    ],
-   "note": "中文有专门测试课；英文 6.374 有测试章。"
+   "note": "Chinese has a dedicated testing course; English 6.374 has a testing chapter."
   }
  ],
  "routes": {
@@ -262,7 +262,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按器件模型→单元电路→功耗/互连→时序/时钟→测试学，做 Magic/SPICE 实验。"
+     "read": "Study device models → cell circuits → power/interconnects → timing/clocking → testing, completing Magic/SPICE labs."
     },
     {
      "source": "r7-en1",
@@ -321,7 +321,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "VLSI与芯片设计",
- "description": "CMOS 数字设计、标准单元、时序/功耗/面积、逻辑综合与布局布线、芯片测试。",
+ "description": "CMOS digital design; standard cells; timing/power/area; logic synthesis & place-and-route; chip testing",
  "applied_additions": [
   "review/pi-additions/H.2.4.json@3fa62f0f59"
  ]

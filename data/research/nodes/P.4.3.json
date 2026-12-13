@@ -2,11 +2,11 @@
  "id": "P.4.3",
  "resource": {
   "tier": "website",
-  "title": "Refactoring.Guru — Design Patterns 与 Refactoring（含 22 个经典模式的分类目录、代码坏味与重构手法）",
+  "title": "Refactoring.Guru — Design Patterns and Refactoring (classified catalog of 22 classic patterns, code smells, and refactoring techniques)",
   "url": "https://refactoring.guru/design-patterns",
   "lang": "en",
   "free": true,
-  "covers": "按创建型/结构型/行为型组织的 22 个经典设计模式（每个含意图、类图、优缺点、多语言示例），另一板块 Refactoring 讲代码坏味与逐条重构手法；覆盖设计模式、接口与职责划分、重构，并以类图（UML 子集）表达结构。",
+  "covers": "22 classic design patterns organized by Creational/Structural/Behavioral (each with intent, class diagram, pros/cons, and multi-language examples), plus a Refactoring section on code smells and step-by-step refactoring techniques; covers design patterns, interfaces and responsibility separation, and refactoring, expressing structure via class diagrams (a subset of UML).",
   "verified": true
  },
  "zh_alt": null,

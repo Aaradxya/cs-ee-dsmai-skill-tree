@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "云计算概述、关键技术（虚拟化）、云服务体系（IaaS/PaaS/SaaS）、Google/Amazon/阿里云方案、OpenStack/Docker/Hadoop 开源平台及实验。",
-   "access": "课程页公开概述与授课目标；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Cloud computing overview, key technologies (virtualization), cloud service models (IaaS/PaaS/SaaS), Google/Amazon/Alibaba Cloud solutions, and OpenStack/Docker/Hadoop open-source platforms and labs.",
+   "access": "Course page publicly shows overview and teaching objectives; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "河海大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/HHU-1001755117",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Cornell CS5412 Topics in Cloud Computing（Fall 2022，逐讲 syllabus + 录像）",
+   "title": "Cornell CS5412 Topics in Cloud Computing (Fall 2022, per-lecture syllabus + recordings)",
    "url": "https://www.cs.cornell.edu/courses/cs5412/2022fa/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "云经济性与规模成本、数据中心硬件与容错、分片与数据放置、hypervisor 虚拟化（Xen）与容器、托管微服务与弹性池、函数服务器（serverless）、云上复制与一致性、IoT/边缘接入。",
-   "access": "课程主页免费公开逐讲 syllabus、阅读与课堂录像链接；英文，字幕未核对。",
+   "covers": "Cloud economics and cost at scale, data center hardware and fault tolerance, sharding and data placement, hypervisor virtualization (Xen) and containers, managed microservices and elastic pools, serverless functions, cloud replication and consistency, and IoT/edge access.",
+   "access": "Course homepage publicly provides lecture-by-lecture syllabus, readings, and classroom recording links for free; English, subtitles not verified.",
    "publisher": "Cornell University（Kenyon Levitt 等）",
    "evidence": {
     "url": "https://www.cs.cornell.edu/courses/cs5412/2022fa/Syllabus.html",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多租户：集群内用 Namespace 隔离 API 资源（同名对象可在不同命名空间共存、RBAC 角色与 NetworkPolicy 等安全策略按命名空间作用域生效）、不同隔离技术的适用范围与强度取舍，以及“共享集群 vs 每租户专用集群/专用硬件”的成本与隔离权衡（专用集群的管理开销 vs 更强隔离）；Pod 水平自动扩缩：按资源利用率（如平均 CPU 利用率 60%）或自定义/外部指标扩缩副本数，利用率的定义（当前用量 ÷ 请求值）、平均值算法与扩缩行为。",
-   "access": "kubernetes.io 官方中文文档免费阅读，简体中文；带 YAML 示例与“接下来”延伸阅读。",
+   "covers": "Multi-tenancy: using Namespaces within a cluster to isolate API resources (same-named objects can coexist in different namespaces, and security policies such as RBAC roles and NetworkPolicy take effect at namespace scope), scope and strength tradeoffs of different isolation techniques, and cost vs. isolation tradeoffs between \"shared clusters vs. dedicated clusters/hardware per tenant\" (management overhead of dedicated clusters vs. stronger isolation); Horizontal Pod Autoscaling: scaling replica counts by resource utilization (e.g., 60% average CPU utilization) or custom/external metrics, definition of utilization (current usage ÷ requested value), averaging formula, and scaling behavior.",
+   "access": "Official kubernetes.io Chinese documentation free to read, Simplified Chinese; includes YAML examples and \"What's next\" further reading.",
    "publisher": "Kubernetes（CNCF）官方文档，中文本地化版本",
    "reupload": false,
    "official_search": "",
@@ -64,8 +64,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "无服务器：函数计算是事件驱动的全托管计算服务，开发者无需管理服务器，只上传代码即自动准备计算资源并以弹性、可靠方式运行；Serverless 与 Serverful 的差别（不关注服务器、只为实际使用付费）；与传统“客户端-服务器”模型的对比（传统模型不管有无请求服务器常开）。成本模型：计费概述讲按量付费（默认最小实例数为 0，无调用不计费）、资源包、常驻资源池（包年包月）、CU 使用量作为统一计费项及 vCPU/内存/调用次数等的换算系数与阶梯单价、公网出流量另计。",
-   "access": "阿里云帮助中心免费阅读，简体中文；带计费项表格、换算系数与单价，可配合价格计算器估算。",
+   "covers": "Serverless: Function Compute is an event-driven, fully managed compute service where developers need not manage servers and simply upload code, which automatically provisions compute resources and runs elastically and reliably; differences between Serverless and Serverful (no server management, pay only for actual usage); comparison with the traditional 'client-server' model (where servers remain running regardless of incoming requests). Cost model: billing overview covers pay-as-you-go (default minimum instances = 0, no charges without invocations), resource plans, resident resource pools (subscription), CU consumption as the unified billing metric with conversion coefficients and tiered unit prices for vCPU/memory/invocations, and separate billing for public outbound traffic.",
+   "access": "Alibaba Cloud Help Center is free to read, Simplified Chinese; includes billing-item tables, conversion factors, and unit prices, usable with a pricing calculator for estimation.",
    "publisher": "阿里云（Alibaba Cloud）官方产品文档",
    "reupload": false,
    "official_search": "",
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多租户的定义与实现手段：Namespace 作为单集群内 API 资源隔离机制（对象名可重叠、让各租户不必关心他人命名）、RBAC Roles 与 NetworkPolicy 等按命名空间作用域的安全策略；不同隔离技术的强度比较；共享集群与每租户专用集群/专用硬件的成本-隔离权衡（专用集群管理开销与成本 vs 更强隔离，Multi-Cluster SIG 负责此类用例）。",
-   "access": "kubernetes.io 官方英文文档免费；英文；含示例清单。",
+   "covers": "Definition and mechanisms of multi-tenancy: Namespaces as the API resource isolation mechanism within a single cluster (allowing overlapping object names so tenants need not worry about others' naming), namespace-scoped security policies such as RBAC Roles and NetworkPolicy; strength comparison across isolation techniques; cost-isolation tradeoffs between shared clusters and per-tenant dedicated clusters / dedicated hardware (management overhead and cost of dedicated clusters vs. stronger isolation, with SIG Multi-Cluster handling such use cases).",
+   "access": "Official kubernetes.io English documentation free; in English; includes example manifests.",
    "publisher": "Kubernetes (CNCF) Documentation",
    "reupload": false,
    "official_search": "",
@@ -115,10 +115,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按服务模型讲，英文按平台实现讲。"
+   "note": "Chinese teaches by service model; English teaches by platform implementation."
   },
   {
-   "topic": "弹性",
+   "topic": "elasticity",
    "stage": "core",
    "zh": [
     {
@@ -135,14 +135,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "managed microservices 与 elastic pools 讲次",
+     "section": "managed microservices and elastic pools lectures",
      "extent": "covered"
     }
    ],
-   "note": "中文课程页未明确讲弹性伸缩策略；英文有弹性池专讲。；原记录中文只把“弹性”挂在云计算课的概述上。这份官方文档正面讲了弹性伸缩的机制：控制器如何按指标计算出期望副本数、利用率口径怎么定义、扩缩容有哪些行为约束，属于可操作的弹性教学；配合已有 zh1 的 IaaS/PaaS 资源管理与编排概念即可闭环。"
+   "note": "The Chinese course page did not explicitly teach auto-scaling policies; English has a dedicated lecture on elastic pools; old Chinese records only attached \"elasticity\" to the cloud-computing course overview. This official doc directly teaches auto-scaling mechanisms: how the controller computes desired replica counts from metrics, how utilization metrics are defined, and what behavioral constraints govern scaling out/in—actionable elasticity instruction that closes the loop with existing zh1's IaaS/PaaS resource management and orchestration concepts."
   },
   {
-   "topic": "多租户",
+   "topic": "multi-tenancy",
    "stage": "core",
    "zh": [
     {
@@ -159,19 +159,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "按租户隔离与计价处提及，未单列多租户架构",
+     "section": "Mentioned under per-tenant isolation and billing; no standalone multi-tenant architecture section",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Multi-tenancy：Namespace 隔离、RBAC/NetworkPolicy 作用域、隔离强度比较、共享 vs 专用集群权衡",
+     "section": "Multi-tenancy: Namespace isolation, RBAC/NetworkPolicy scoping, isolation strength comparison, shared vs. dedicated cluster trade-offs",
      "extent": "covered"
     }
    ],
-   "note": "两侧都只到隔离/计价层，没有系统的多租户资源隔离与配额设计。；中文侧原来只有“按租户隔离”一句。该页把多租户拆成“隔离什么（API 资源/网络/权限）”与“用共享还是专用集群换隔离”两个决策，并给出成本与复杂性的权衡，正是多租户的核心内容。；英文侧 Cornell CS5412 只把多租户当作云的一个属性提到，没有讲实现。这份官方英文文档补上隔离机制（Namespace/RBAC/NetworkPolicy）与“共享集群换成本、专用集群换隔离”的工程权衡，使英文侧的多租户也有可学的正文。"
+   "note": "Both sides stop at the isolation/pricing layer without systematic multi-tenant resource isolation and quota design.; Previously the Chinese side only had a single sentence \"isolate by tenant.\" This page breaks multi-tenancy into two decisions—\"what to isolate (API resources/network/permissions)\" and \"trading off shared vs. dedicated clusters for isolation\"—and lays out cost and complexity trade-offs, hitting the core of multi-tenancy.; On the English side, Cornell CS5412 only mentions multi-tenancy as a property of the cloud without teaching implementation. This official English documentation adds isolation mechanisms (Namespace/RBAC/NetworkPolicy) and the engineering trade-off of \"shared clusters for cost vs. dedicated clusters for isolation,\" giving the English side learnable substantive content on multi-tenancy."
   },
   {
-   "topic": "编排",
+   "topic": "orchestration",
    "stage": "core",
    "zh": [
     {
@@ -183,14 +183,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Xen/containers、托管的微服务与弹性池、数据中心调度",
+     "section": "Xen/containers, managed microservices and elastic pools, datacenter scheduling",
      "extent": "covered"
     }
    ],
-   "note": "中文用 OpenStack 编排 VM/资源；英文讲容器与托管服务编排。"
+   "note": "Chinese uses OpenStack to orchestrate VMs/resources; English covers container and managed-service orchestration."
   },
   {
-   "topic": "无服务器与成本模型",
+   "topic": "serverless & cost models",
    "stage": "core",
    "zh": [
     {
@@ -207,11 +207,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Function servers/serverless 讲次；cloud economics and cost 讲次",
+     "section": "Function servers/serverless lecture; cloud economics and cost lecture",
      "extent": "covered"
     }
    ],
-   "note": "中文缺 serverless 与成本模型；英文两项都有专讲。；原记录中文只有 OpenStack/Docker 实验。这两页官方文档补上两半：无服务器一侧讲清“不管理服务器、按事件触发、自动准备与释放资源”的模型，以及与传统常开服务器在成本结构上的差别；成本模型一侧给出按量付费/预付费资源包/常驻资源池三种计价方式、统一计费项 CU 的换算与阶梯单价，能据此算一次函数与常驻实例的成本对比，属可核算的成本模型教学。"
+   "note": "Chinese lacked serverless and cost models, while English had dedicated lectures for both; old Chinese records only had OpenStack/Docker labs. These two official doc pages fill both halves: the serverless side explains the model of \"no server management, event-triggered, automatic resource provisioning and release\" and how its cost structure differs from traditional always-on servers; the cost-model side gives three billing modes (pay-as-you-go, prepaid resource packages, reserved resource pools), unified billing-unit CU conversions, and tiered unit prices, enabling cost comparisons between functions and always-on instances—providing calculable cost-model instruction."
   }
  ],
  "routes": {
@@ -238,11 +238,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按日程学云经济性→数据中心→分片→虚拟化/容器→弹性池→serverless→复制一致性，配合阅读论文与录像。"
+     "read": "Follow the schedule to learn cloud economics → data centers → sharding → virtualization/containers → elastic pools → serverless → replication consistency, paired with assigned papers and videos."
     },
     {
      "source": "r7-en1",
-     "read": "读 Multi-tenancy 页，写一份“把一个共享集群改成每租户一集群”的成本/隔离对比清单，说明 Namespace 隔离在哪些攻击面下不够。"
+     "read": "Read the Multi-tenancy page and write a cost/isolation comparison checklist for \"converting a shared cluster into one cluster per tenant\", explaining under which attack surfaces Namespace isolation is insufficient."
     }
    ],
    "gaps": []
@@ -296,7 +296,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "云计算",
- "description": "IaaS/PaaS、弹性、多租户、编排、无服务器与成本模型。",
+ "description": "IaaS/PaaS; elasticity; multi-tenancy; orchestration; serverless & cost models",
  "applied_additions": [
   "review/pi-additions/C.4.2.json@d454ba04e4"
  ]

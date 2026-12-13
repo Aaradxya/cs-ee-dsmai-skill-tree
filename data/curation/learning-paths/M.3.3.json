@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "张量的表示（对偶基、度量、分量、指标升降、不同基之间的分量转换）；张量基本代数运算（张量并、e-点积、叉乘）；置换算子、对称／反对称张量；微分同胚、局部基、标架运动方程；度量张量；张量场的协变导数与梯度。",
-   "access": "第三方转载，授权未核。B 站免费观看，83 讲（约 16 小时），中文授课。上传者 Confidimus 非复旦大学官方账号；课程页附复旦精品课程讲稿连结，转载授权未核。字幕未核对。",
+   "covers": "Representation of tensors (dual basis, metric, components, raising/lowering indices, component transformations across bases); basic tensor algebraic operations (tensor product, e-dot product, cross product); permutation operators, symmetric/antisymmetric tensors; diffeomorphisms, local bases, frame equations of motion; metric tensor; covariant derivatives and gradients of tensor fields.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 83 lectures (approx. 16 hours), taught in Chinese. Uploader Confidimus is not an official Fudan University account; course page links Fudan quality course lecture notes, re-upload license unverified. Subtitles not verified.",
    "publisher": "复旦大学《张量分析》课程（B 站上传者：Confidimus）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Js41187bn/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 83 个分 P 标题；张量积（张量并）、缩并（点积／指标）、坐标换基与协变导数都有完整讲次。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①B 站视频简介给出的官方讲稿地址是复旦大学精品课程站 http://jpkc.fudan.edu.cn/s/353/t/778/p/1/c/10845/d/10847/list.htm，本次打开 DNS 解析失败（getaddrinfo 11001），旧域名已下线；②复旦大学航空航天系谢锡麟个人页 aero-mech.fudan.edu.cn/9e/16/c25828a171542/page.htm 可正常打开，写明他建设有“现代连续介质力学理论及实践”教学路径（含张量分析），获 2015 年度复旦大学精品课程立项、2017 年度上海市精品课程“现代张量分析及其在连续介质力学中的应用”（含“张量分析与微分几何基础”“连续介质力学基础”二门递进性课程），页内给出的两个课程站 http://fdjpkc.fudan.edu.cn/d201354/main.htm 与 /d201353/main.htm 也均 DNS 解析失败；③爱课程/中国大学MOOC 未见该课。结论：课程与讲稿确属复旦精品课程体系（校/市级精品课程），但官方线上讲稿站点已全部下线，线上可看的只有 B 站这份转载（上传者 Confidimus，3.4 千粉，非复旦官方账号），转载保留 reupload:true。",
+   "official_search": "Official channels checked: (1) The official lecture notes URL given in the Bilibili video description is Fudan University's Quality Course site http://jpkc.fudan.edu.cn/s/353/t/778/p/1/c/10845/d/10847/list.htm, which failed DNS resolution in this check (getaddrinfo 11001), indicating the old domain is offline; (2) Fudan University Department of Aeronautics and Astronautics faculty page for Xie Xilin (aero-mech.fudan.edu.cn/9e/16/c25828a171542/page.htm) opens normally and states he built the \"Modern Continuum Mechanics Theory and Practice\" teaching track (including tensor analysis), receiving a 2015 Fudan Quality Course grant and 2017 Shanghai Municipal Quality Course status for \"Modern Tensor Analysis and Its Applications in Continuum Mechanics\" (comprising two progressive courses: \"Tensor Analysis and Foundations of Differential Geometry\" and \"Foundations of Continuum Mechanics\"), though both course site links on that page (http://fdjpkc.fudan.edu.cn/d201354/main.htm and /d201353/main.htm) also fail DNS resolution; (3) not found on iCourses or iCourse163. Conclusion: the course and notes do belong to Fudan's Quality Course system (university/municipal level), but all official online note sites are offline, leaving only this Bilibili re-upload viewable online (uploader Confidimus, 3.4k followers, not an official Fudan account); the re-upload retains reupload:true.",
    "updated_by": [
     "review/pi-additions/M.3.3.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "§6.5 模的张量积；§7.5 张量代数；以及对称代数、外代数；从模论与泛性质定义张量积，补复旦课程较少讲的抽象多重线性代数。",
-   "access": "作者网站免费 PDF（CC BY 4.0），中文正文；需抽象代数（模论）基础。",
+   "covers": "§6.5 Tensor products of modules; §7.5 Tensor algebras; plus symmetric algebras and exterior algebras; defines tensor products from module theory and universal properties, supplementing abstract multilinear algebra rarely covered in the Fudan course.",
+   "access": "Free PDF (CC BY 4.0) on the author's website, Chinese body text; requires abstract algebra (module theory) background.",
    "publisher": "李文威（复旦大学／高等教育出版社，作者开放网络版）",
    "evidence": {
     "url": "https://wwli.asia/downloads/books/Al-jabr-1.pdf",
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "单秩分解、最优单秩近似、自洽迭代算法、Tucker 分解、最右 Tucker 低秩近似、HOSVD 算法；以 Python 张量网络为语境。",
-   "access": "B 站免费观看，单讲约 50 分钟，中文授课；作者本人频道（StringCNU）；字幕未核对。",
+   "covers": "Rank-1 decomposition, optimal rank-1 approximation, self-consistent iterative algorithm, Tucker decomposition, optimal Tucker low-rank approximation, and HOSVD algorithm; set in the context of Python tensor networks.",
+   "access": "Free to watch on Bilibili, single ~50-minute lecture, taught in Chinese; author's own channel (StringCNU); subtitles unchecked.",
    "publisher": "B 站账号“StringCNU”（个人教学频道，4203 粉；视频简介为该系列课程自述“该系列视频尝试在无需量子物理基础的情况下介绍张量网络与相关方法的python编程，预计内容包括：1.张量基础；2.量子态与操作；3.变分量子线路；4.矩阵乘积态；5.张量网络机器学习；6.张量重整化群方法”，页面版权位标“未经作者授权，禁止转载”，属作者本人发布，不是转载）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1N14y1P7pf/",
@@ -71,7 +71,7 @@
    "free": true,
    "role": "primary",
    "covers": "Multilinear functions and tensors；Tensor products；Basis representation；Change of basis；Contraction；Generalized dot product of tensors；Volume forms。",
-   "access": "作者网站免费在线正文，无需注册；英文。",
+   "access": "Free online body text on the author's website, no registration required; in English.",
    "publisher": "Amuthan A. Ramabathiran（IIT Bombay）",
    "evidence": {
     "url": "https://amuthan.github.io/tensors-intro/tensor_algebra/",
@@ -82,13 +82,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Tamara G. Kolda & Brett W. Bader, Tensor Decompositions and Applications（SIAM Review 51(3), 2009，作者免费 PDF）",
+   "title": "Tamara G. Kolda & Brett W. Bader, Tensor Decompositions and Applications (SIAM Review 51(3), 2009, authors' free PDF)",
    "url": "https://www.kolda.net/publication/TensorReview.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "高阶张量（N-way array）的 CP 分解、Tucker 分解、张量秩、最佳低秩近似、演算法与应用；把「张量分解」从多维数组操作提升到可计算的分解理论。",
-   "access": "作者网站免费 PDF；英文综述（SIAM Review 2009）。",
+   "covers": "CP decomposition, Tucker decomposition, tensor rank, best low-rank approximation, algorithms, and applications for higher-order tensors (N-way arrays); elevates \"tensor decomposition\" from multidimensional array operations to computable decomposition theory.",
+   "access": "Free PDF on the author's website; English survey (SIAM Review 2009).",
    "publisher": "Tamara G. Kolda（Sandia National Laboratories）& Brett W. Bader",
    "evidence": {
     "url": "https://www.kolda.net/publication/TensorReview.pdf",
@@ -99,7 +99,7 @@
  ],
  "topics": [
   {
-   "topic": "张量积",
+   "topic": "Tensor products",
    "stage": "core",
    "zh": [
     {
@@ -120,10 +120,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文复旦课程用「张量并」讲张量积的坐标形式，李文威 §6.5／§7.5 用模论泛性质给抽象定义；英文 Amuthan 的 Tensor products 一节对应。"
+   "note": "Fudan's Chinese course teaches the coordinate form of tensor products using \"tensor union/product\", and Li Wenwei §6.5/§7.5 gives the abstract definition via the universal property of modules; English Amuthan's Tensor products section corresponds."
   },
   {
-   "topic": "缩并",
+   "topic": "contraction",
    "stage": "core",
    "zh": [
     {
@@ -144,10 +144,10 @@
      "extent": "covered"
     }
    ],
-   "note": "缩并在中文课程以 e-点积／指标缩并讲，英文 Amuthan 有 Contraction 专节；李文威提供抽象代数版本。"
+   "note": "Contraction is taught in the Chinese course via ε-dot products / index contraction, and English Amuthan has a dedicated Contraction subsection; Li Wenwei provides the abstract-algebra version."
   },
   {
-   "topic": "坐标变换与张量分解",
+   "topic": "coordinate transformations & tensor decompositions",
    "stage": "core",
    "zh": [
     {
@@ -178,7 +178,7 @@
      "extent": "covered"
     }
    ],
-   "note": "此项组合两个概念：坐标变换（换基与分量转换）中文复旦与英文 Amuthan 都 covered；张量分解（CP/Tucker）中文只有单讲导论、李文威不讲，故中文只 partial，英文由 Kolda 综述 covered。张量分解在 granularity note 中已被建议移到 D4，本节不把它假报成中文完整覆盖。"
+   "note": "This item combines two concepts: coordinate transformations (change of basis and component transformation) are covered in both Chinese Fudan and English Amuthan; tensor decompositions (CP/Tucker) only have a single introductory lecture in Chinese and are omitted by Li Wenwei, so Chinese is only partial, while English is covered via Kolda's survey. Tensor decomposition has been recommended to move to D4 in the granularity note, so this section does not falsely report it as fully covered in Chinese."
   }
  ],
  "routes": {
@@ -270,7 +270,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "张量代数与多重线性代数",
- "description": "张量积、缩并、坐标变换与张量分解；AI中的多维数组不等同于全部张量理论。",
+ "description": "Tensor products; contraction; coordinate transformations & tensor decompositions; multidimensional arrays in AI are not equivalent to full tensor theory",
  "applied_additions": [
   "review/pi-additions/M.3.3.json"
  ]

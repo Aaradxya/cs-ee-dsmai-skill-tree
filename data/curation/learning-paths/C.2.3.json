@@ -10,8 +10,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "入门（镜像/容器/仓库）、进阶（Dockerfile、数据管理、网络、Buildx、Compose）、深入（底层实现：namespace/cgroups 等；容器编排基础、部署 Kubernetes、Etcd、容器与云计算）、实战（安全、监控日志、DevOps）。",
-   "access": "GitBook 免费在线阅读，无需注册；示例命令需本地 Docker 环境。",
+   "covers": "Introductory (images/containers/registries), Intermediate (Dockerfile, data management, networking, Buildx, Compose), Advanced (internals: namespaces/cgroups, etc.; container orchestration basics, deploying Kubernetes, Etcd, containers and cloud computing), and Practical (security, monitoring/logging, DevOps).",
+   "access": "Free to read online on GitBook, no registration required; example commands require a local Docker environment.",
    "publisher": "yeasy（开源项目作者群）",
    "evidence": {
     "url": "https://yeasy.gitbook.io/docker_practice",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "云计算概述、关键技术（重点是虚拟化原理与应用）、云服务体系、Google/Amazon/阿里云方案、OpenStack/Docker/Hadoop；覆盖 hypervisor/虚拟机与 IaaS 资源管理。",
-   "access": "课程页公开概述与大纲；视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Cloud computing overview, key technologies (focusing on virtualization principles and applications), cloud service models, Google/Amazon/Alibaba Cloud solutions, and OpenStack/Docker/Hadoop; covers hypervisors/VMs and IaaS resource management.",
+   "access": "Course page publicly shows overview and syllabus; videos require registration and enrollment, open by term, verified certificates are paid.",
    "publisher": "河海大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/HHU-1001755117",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "容器是被 namespace 隔离、被 cgroups/capabilities/seccomp 限制的进程；fork/exec 与 namespace/cgroup 配置、runc 与 OCI bundle、镜像构建与分发、containerd、Kubernetes Pod、Kata 等用真虚拟机实现的容器。",
-   "access": "博客长文免费；配套文章/实验分散在站点，部分实验需自备 Linux。英文。",
+   "covers": "Containers are processes isolated by namespaces and constrained by cgroups/capabilities/seccomp; fork/exec and namespace/cgroup configuration, runc and OCI bundles, image building and distribution, containerd, Kubernetes Pods, and VM-backed containers like Kata.",
+   "access": "Long-form blog posts are free; accompanying articles/labs are scattered across the site, and some labs require providing your own Linux environment. English.",
    "publisher": "Ivan Velichko",
    "evidence": {
     "url": "https://iximiuz.com/en/posts/container-learning-path/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "调度器：kube-scheduler 如何为一个 Pod 找出“可调度节点”，调度选择分“过滤（过滤掉不满足调度需求的节点，如 PodFitsResources 检查资源请求）+ 打分（用打分规则给候选节点排名，取最高者，同分随机）”两步，最后绑定给 kube-apiserver；Scheduling Policies（Predicates/Priorities）与 Scheduling Profiles（QueueSort/Filter/Score/Bind/Reserve/Permit 插件）；相邻章节含将 Pod 指派给节点（nodeSelector、节点亲和、Pod 亲和/反亲和、拓扑分布约束）与污点/容忍度。镜像：容器镜像、默认镜像拉取策略与 imagePullPolicy、私有仓库与 imagePullSecrets、镜像垃圾回收。",
-   "access": "kubernetes.io 官方中文文档免费阅读，无需注册；简体中文（由社区翻译并随版本更新）；每页有可执行的 YAML 示例与“接下来”延伸阅读。",
+   "covers": "Scheduler: how kube-scheduler finds a \"schedulable node\" for a Pod via a two-step selection of \"filtering (filtering out nodes that do not meet scheduling requirements, e.g. PodFitsResources checking resource requests) + scoring (ranking candidate nodes with scoring rules and picking the highest-scoring one, breaking ties randomly)\", followed by binding via kube-apiserver; Scheduling Policies (Predicates/Priorities) and Scheduling Profiles (QueueSort/Filter/Score/Bind/Reserve/Permit plugins); adjacent sections cover assigning Pods to nodes (nodeSelector, node affinity, Pod affinity/anti-affinity, topology spread constraints) and taints/tolerations. Images: container images, default image pull policies and imagePullPolicy, private registries and imagePullSecrets, and image garbage collection.",
+   "access": "Official kubernetes.io Chinese documentation free to read, no registration required; Simplified Chinese (community-translated and updated per release); each page includes executable YAML examples and \"What's next\" further reading.",
    "publisher": "Kubernetes（CNCF）官方文档，中文本地化版本",
    "reupload": false,
    "official_search": "",
@@ -76,13 +76,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "CS 161 Lecture 23: Virtual machines（Harvard CS 161, 2019，课程讲义）",
+   "title": "CS 161 Lecture 23: Virtual machines (Harvard CS 161, 2019, course lecture notes)",
    "url": "https://read.seas.harvard.edu/cs161/2019/lectures/lecture23/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "虚拟机与 hypervisor 的系统讲授：虚拟机的用途与隔离；Popek–Goldberg 三条要求（等价性/效率/资源控制）与敏感指令/特权指令/innocuous 指令的分类，Theorem 1（敏感指令皆特权才可构造 VMM）；经典 trap-and-emulate；x86 不能经典 trap-and-emulate 的原因与二进制翻译（VMware）方案；Intel VT-x / AMD-V 硬件辅助虚拟化；混合型 VMM 与 guest 内核对硬件的可见性差异。",
-   "access": "哈佛 CS 161 课程网站免费公开讲义（HTML 正文）；英文；属本科操作系统课的一讲，前后讲分别是进程与文件系统。",
+   "covers": "Systematic lecture on virtual machines and hypervisors: purposes and isolation of VMs; the three Popek–Goldberg requirements (equivalence/efficiency/resource control) and classification of sensitive/privileged/innocuous instructions, Theorem 1 (a VMM can be constructed iff all sensitive instructions are privileged); classic trap-and-emulate; why x86 cannot do classic trap-and-emulate and the binary translation (VMware) approach; Intel VT-x / AMD-V hardware-assisted virtualization; hybrid VMMs and differences in hardware visibility to guest kernels.",
+   "access": "Free public lecture notes (HTML main text) on the Harvard CS 161 course website; English; one lecture of an undergraduate OS course, preceded by processes and followed by file systems.",
    "publisher": "Harvard University CS 161 (Operating Systems)，讲师课程讲义",
    "reupload": false,
    "official_search": "",
@@ -96,13 +96,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Kubernetes Documentation: kube-scheduler（调度、抢占和驱逐）与 Images",
+   "title": "Kubernetes Documentation: kube-scheduler (scheduling, preemption, and eviction) and Images",
    "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "调度：kube-scheduler 的 filtering（含 PodFitsResources 等谓词）与 scoring（打分规则、同分随机）两阶段、binding、Scheduling Policies 与 Scheduling Profiles 插件（QueueSort/Filter/Score/Bind/Reserve/Permit、调度框架）。镜像：imagePullPolicy（Always/IfNotPresent/Never）、私有仓库与 imagePullSecrets、镜像垃圾回收。",
-   "access": "kubernetes.io 官方英文文档免费；英文；每页带 YAML 示例。",
+   "covers": "Scheduling: kube-scheduler's two phases—filtering (including predicates such as PodFitsResources) and scoring (scoring rules, random tie-breaking)—binding, Scheduling Policies, and Scheduling Profiles plugins (QueueSort/Filter/Score/Bind/Reserve/Permit, scheduling framework). Images: imagePullPolicy (Always/IfNotPresent/Never), private registries and imagePullSecrets, image garbage collection.",
+   "access": "Official kubernetes.io English documentation free; in English; each page includes YAML examples.",
    "publisher": "Kubernetes (CNCF) Documentation",
    "reupload": false,
    "official_search": "",
@@ -116,7 +116,7 @@
  ],
  "topics": [
   {
-   "topic": "虚拟机",
+   "topic": "Virtual machines",
    "stage": "core",
    "zh": [
     {
@@ -128,19 +128,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Kata containers：用轻量 VM 实现容器隔离；容器 vs VM",
+     "section": "Kata containers: container isolation via lightweight VMs; containers vs. VMs",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Lecture 23 全文：VMM 定义与三条要求、Popek–Goldberg 指令分类与 Theorem 1、trap-and-emulate、x86 二进制翻译、VT-x/AMD-V、混合型 VMM",
+     "section": "Lecture 23 (full lecture): VMM definition and three requirements, Popek–Goldberg instruction classification and Theorem 1, trap-and-emulate, x86 binary translation, VT-x/AMD-V, hybrid VMMs",
      "extent": "covered"
     }
    ],
-   "note": "中文有云计算课讲 hypervisor/虚拟机；英文路径只把 VM 作为 Kata 的隔离实现，不讲 hypervisor 架构。；原记录英文侧只把 VM 当作 Kata 的隔离实现，没有 hypervisor 原理。这一讲系统讲了 VMM 的可虚拟化条件、经典 trap-and-emulate 与硬件辅助虚拟化的由来，属课程正文教学，补上了英文的“虚拟机”知识点。"
+   "note": "Chinese has a cloud computing course teaching hypervisors/VMs; the English track only treated VMs as Kata's isolation mechanism without teaching hypervisor architecture; old English records only treated VMs as Kata's isolation mechanism without hypervisor principles. This lecture systematically covers VMM virtualizability conditions, classic trap-and-emulate, and the origin of hardware-assisted virtualization, providing course-body instruction that fills the English \"virtual machines\" knowledge point."
   },
   {
-   "topic": "容器隔离",
+   "topic": "container isolation",
    "stage": "core",
    "zh": [
     {
@@ -156,10 +156,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都把容器解释为受内核机制约束的进程。"
+   "note": "Both sides explain containers as processes constrained by kernel mechanisms."
   },
   {
-   "topic": "资源控制",
+   "topic": "resource control",
    "stage": "core",
    "zh": [
     {
@@ -171,14 +171,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "cgroups 限制 CPU/内存；OCI runtime 配置",
+     "section": "cgroups CPU/memory limits; OCI runtime configuration",
      "extent": "covered"
     }
    ],
-   "note": "中文书对 cgroups 的具体子系统讲得较简，需结合内核文档做实验。"
+   "note": "The Chinese book covers specific cgroups subsystems relatively briefly and needs to be paired with kernel documentation for hands-on labs."
   },
   {
-   "topic": "调度和镜像运行",
+   "topic": "scheduling & image execution",
    "stage": "core",
    "zh": [
     {
@@ -200,16 +200,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "镜像构建/分发、containerd、Kubernetes Pod（调度单元）",
+     "section": "Image building/distribution, containerd, Kubernetes Pod (scheduling unit)",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "kube-scheduler（filtering/scoring/binding、Scheduling Policies 与 Profiles 插件）与 Images（imagePullPolicy、私有仓库）",
+     "section": "kube-scheduler (filtering/scoring/binding, Scheduling Policies and Profiles plugins) and Images (imagePullPolicy, private registries)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲镜像与运行时，以及 Pod 作为调度单元；但都不讲 Kubernetes 调度器算法/资源分配策略。；原记录只有 yeasy 书讲“Pod 是调度单元”，缺调度器算法与镜像运行策略。这份官方中文文档正面讲了调度两阶段（过滤掉资源不足/亲和不满足的节点，再按打分规则排序并绑定）与可插拔调度框架，镜像章节则讲了镜像拉取策略与私有仓库运行方式，正好覆盖“调度和镜像运行”两个半边；镜像的构建与本地运行仍由已有的 zh1 承担。；镜像的构建、打标签、分发与 docker run 运行由 yeasy 书成章讲授，与 r7-zh1 的调度/拉取策略合起来构成完整的“调度和镜像运行”。；英文侧原来只有 Velichko 的容器学习路径讲到 Pod，不讲调度器算法与镜像运行策略；官方文档补上过滤/打分两阶段、调度框架插件与镜像拉取策略、私有仓库认证，镜像构建/分发部分仍由 en1 提供。"
+   "note": "Both sides teach images, runtimes, and Pods as scheduling units, but neither teaches Kubernetes scheduler algorithms / resource allocation policies.; Previously the record only had yeasy's book stating \"Pods are scheduling units,\" lacking scheduler algorithms and image execution policies. This official Chinese documentation directly explains the two scheduling phases (filtering out nodes lacking resources/affinity, then scoring/ranking and binding) and the pluggable scheduling framework, while the images chapter covers image pull policies and running from private registries, directly covering both halves of \"scheduling and image execution\"; building and locally running images are still handled by existing zh1.; Building, tagging, distributing, and docker-run execution of images are taught in dedicated chapters of yeasy's book, combining with r7-zh1's scheduling/pull policies to form complete coverage of \"scheduling and image execution.\"; Previously the English side only had Velichko's container learning path covering Pods without scheduler algorithms or image execution policies; official documentation adds the two-phase filtering/scoring pipeline, scheduling framework plugins, image pull policies, and private registry authentication, while image building/distribution remains provided by en1."
   }
  ],
  "routes": {
@@ -236,15 +236,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按学习路径从 namespace/cgroup 实验开始，经 runc/OCI、镜像、containerd 到 Kubernetes Pod 和 Kata。"
+     "read": "Follow the learning path starting from namespace/cgroup labs, through runc/OCI, images, and containerd, to Kubernetes Pods and Kata."
     },
     {
      "source": "r7-en1",
-     "read": "读 Harvard CS 161 第 23 讲，自己复述 Popek–Goldberg 三条要求与 Theorem 1，并解释为什么 1990 年代的 x86 不能经典 trap-and-emulate、VT-x/AMD-V 又解决了什么。"
+     "read": "Read Harvard CS 161 Lecture 23, restate the three Popek–Goldberg requirements and Theorem 1 in your own words, and explain why 1990s x86 could not support classic trap-and-emulate and what VT-x/AMD-V solved."
     },
     {
      "source": "r7-en2",
-     "read": "读 kube-scheduler 与 Images 两页，用 minikube/kind 起一个集群，观察不同 imagePullPolicy 与节点亲和/污点设置下 Pod 的调度与拉取结果。"
+     "read": "Read the kube-scheduler and Images pages, spin up a cluster with minikube/kind, and observe Pod scheduling and image-pull outcomes under different imagePullPolicy and node affinity/taint configurations."
     }
    ],
    "gaps": []
@@ -303,7 +303,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "虚拟化、容器与资源管理",
- "description": "虚拟机、容器隔离、资源控制、调度和镜像运行。",
+ "description": "Virtual machines; container isolation; resource control; scheduling & image execution",
  "applied_additions": [
   "review/pi-additions/C.2.3.json@f950459894"
  ]

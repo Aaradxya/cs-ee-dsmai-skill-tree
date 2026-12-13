@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "凸集、凸函数、凸优化问题、对偶理论、KKT 条件、无约束／等式约束／不等式约束优化、梯度与牛顿法、内点法以外的算法章节；课程说明明言「不会讲第 11 章内点法」。",
-   "access": "B 站免费观看，54 讲（约 36 小时），中文授课。上传者 Invokar 非中科大官方账号；课程说明给出中科大课程网址，并注明内点法不讲；字幕未核对。",
+   "covers": "Convex sets, convex functions, convex optimization problems, duality theory, KKT conditions, unconstrained/equality-constrained/inequality-constrained optimization, gradient and Newton methods, and algorithmic chapters other than interior-point methods; the course description explicitly states \"Chapter 11 Interior-Point Methods will not be covered.\"",
+   "access": "Free to watch on Bilibili, 54 lectures (approx. 36 hours), taught in Chinese. Uploader Invokar is not an official USTC account; course description gives the USTC course URL and notes that interior-point methods are not covered; subtitles unchecked.",
    "publisher": "中国科学技术大学 凌青；B 站上传者：Invokar",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Jt411p7jE/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "内点法（障碍函数／原对偶内点法）的原理与算法步骤；补中科大凸优化课不讲内点法的缺口。",
-   "access": "第三方转载，授权未核。B 站免费观看，单讲约 151 分钟，中文授课；上传者「天天机器学习」为个人账号；字幕未核对。",
+   "covers": "Principles and algorithmic steps of interior-point methods (barrier function / primal-dual interior-point methods); fills the gap left by the USTC convex optimization course not covering interior-point methods.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, single lecture approx. 151 minutes, taught in Chinese; uploader \"Tiantian Jiqi Xuexi\" is a personal account; subtitles not verified.",
    "publisher": "天天机器学习（B 站个人教学频道）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1ST4y1u7Sk/",
@@ -36,7 +36,7 @@
     "finding": "实际打开 B 站页，看到单讲标题与 151 分钟时长；可补内点法入门，但不是完整凸优化课。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）简介写明「这是上海交通大学数学学院研究生课程…2020 春季学期…采用 Boyd and Vandenberghe 的教材」，并给出授课教师许志钦的讲义地址 ins.sjtu.edu.cn/people/xuzhiqin/2020opti/2020优化/。实际打开该地址与 /2020opti/ 均为 404，教师主页 ins.sjtu.edu.cn/people/xuzhiqin/ 的「线上资料」只列深度学习现象课程，没有优化课入口；未找到官方录像或官方讲义，B 站为课堂录播的第三方转载（上传者「天天机器学习」）。",
+   "official_search": "Original video page description (fetched via yt-dlp) states \"This is a graduate course at SJTU School of Mathematical Sciences... Spring 2020... using Boyd and Vandenberghe's textbook,\" and provides instructor Xu Zhiqin's lecture notes URL ins.sjtu.edu.cn/people/xuzhiqin/2020opti/2020%E4%BC%98%E5%8C%96/. Opening both that URL and /2020opti/ returned 404, and the \"Online Materials\" section of the instructor's homepage ins.sjtu.edu.cn/people/xuzhiqin/ only lists a deep learning phenomena course with no optimization course link; no official recordings or notes were found, and the Bilibili version is a third-party re-upload of classroom recordings (uploader \"Tiantian Jiqi Xuexi\").",
    "updated_by": [
     "review/pi-additions/M.7.2.json"
    ]
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "近端梯度下降、ISTA 与 LASSO 问题的直观讲解；只作近端方法的入门，不是完整收敛分析。",
-   "access": "B 站免费观看，单讲约 6 分钟，中文授课；上传者「蘅芜仙菌」为个人账号；字幕未核对。",
+   "covers": "Intuitive explanation of proximal gradient descent, ISTA, and LASSO problems; serves only as an introduction to proximal methods, not a complete convergence analysis.",
+   "access": "Free to watch on Bilibili, single ~6-minute lecture, taught in Chinese; uploader \"Hengwu Xianjun\" is a personal account; subtitles unchecked.",
    "publisher": "蘅芜仙菌（B 站个人频道；简介自述「之前学习近端梯度算法看了很多资料…把自己的心得分享一下」，是本人原创讲解，非转载课程）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1AS4y1q76x/",
@@ -65,13 +65,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "EE364a: Convex Optimization I (Stephen Boyd, Stanford University) — 全套讲义、习题与 CVXPY 教程",
+   "title": "EE364a: Convex Optimization I (Stephen Boyd, Stanford University) — full set of lecture notes, problem sets, and CVXPY tutorials",
    "url": "https://web.stanford.edu/class/ee364a/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "凸集／凸函数／凸优化问题、凸分析基础、最小二乘与 LP/QP/SDP、最优性条件、对偶理论、内点法、应用；全套讲义 PDF 与 CVXPY 教程。",
-   "access": "课程主页免费给出全套讲义 PDF（'The full set of slides is available as one PDF file here'）、CVXPY 教程与应用专题；无需注册；英文。影片仅对注册学生开放，但讲义完整。",
+   "covers": "Convex sets/convex functions/convex optimization problems, foundations of convex analysis, least squares and LP/QP/SDP, optimality conditions, duality theory, interior-point methods, and applications; full set of lecture notes PDF and CVXPY tutorials.",
+   "access": "Course homepage provides the full set of lecture slide PDFs for free ('The full set of slides is available as one PDF file here'), along with CVXPY tutorials and application topics; no registration required; English. Videos are open only to enrolled students, but the lecture slides are complete.",
    "publisher": "Stephen Boyd（Stanford University）",
    "evidence": {
     "url": "https://web.stanford.edu/class/ee364a/",
@@ -82,13 +82,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "EE364b: Convex Optimization II (Stanford University) — 近端方法与分解算法",
+   "title": "EE364b: Convex Optimization II (Stanford University) — proximal methods and decomposition algorithms",
    "url": "https://web.stanford.edu/class/ee364b/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Subgradient、cutting-plane、ellipsoid、primal/dual decomposition、monotone operators and proximal methods、ADMM；补 EE364a 近端方法只部分涉及的缺口。",
-   "access": "课程主页公开课程描述与 materials 入口；讲义／作业可用；英文。",
+   "covers": "Subgradient, cutting-plane, ellipsoid, primal/dual decomposition, monotone operators and proximal methods, ADMM; fills the gap where EE364a only partially covers proximal methods.",
+   "access": "Course homepage publicly provides course description and materials portal; lecture notes/assignments available; English.",
    "publisher": "Stanford University（EE364b；原由 Stephen Boyd 开发）",
    "evidence": {
     "url": "https://web.stanford.edu/class/ee364b/",
@@ -99,7 +99,7 @@
  ],
  "topics": [
   {
-   "topic": "凸集/凸函数",
+   "topic": "Convex sets/functions",
    "stage": "core",
    "zh": [
     {
@@ -115,10 +115,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文凌青课程前段与英文 EE364a 的 convex sets/functions 章节对应。"
+   "note": "The early part of Ling Qing's Chinese course corresponds to the convex sets/functions chapters of English EE364a."
   },
   {
-   "topic": "对偶",
+   "topic": "duality",
    "stage": "core",
    "zh": [
     {
@@ -134,10 +134,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程前 5 章含对偶；英文 EE364a 有 duality 与 KKT 讲义。"
+   "note": "The first 5 chapters of the Chinese course include duality; English EE364a has duality and KKT lecture notes."
   },
   {
-   "topic": "KKT条件",
+   "topic": "KKT conditions",
    "stage": "core",
    "zh": [
     {
@@ -153,10 +153,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程说明「所有算法基本都是在解 KKT 条件」，KKT 是核心；英文 EE364a 有 optimality conditions。"
+   "note": "The Chinese course notes \"virtually all algorithms are solving the KKT conditions\", making KKT central; English EE364a covers optimality conditions."
   },
   {
-   "topic": "近端与内点方法",
+   "topic": "proximal & interior-point methods",
    "stage": "core",
    "zh": [
     {
@@ -187,7 +187,7 @@
      "extent": "covered"
     }
    ],
-   "note": "内点法：中文主课明确跳过，由 151 分钟单讲补；英文 EE364a 有。近端方法：中文只有 6 分钟直观短片，没有收敛分析，故中文此项 partial；英文 EE364b 有 proximal methods／ADMM。"
+   "note": "Interior-point methods: explicitly skipped by the Chinese main course and supplemented by a 151-minute standalone lecture; covered in English EE364a. Proximal methods: Chinese only has a 6-minute intuitive clip without convergence analysis, so Chinese is partial here; English EE364b covers proximal methods/ADMM."
   }
  ],
  "routes": {
@@ -286,7 +286,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "凸优化",
- "description": "凸集/凸函数、对偶、KKT条件、近端与内点方法。",
+ "description": "Convex sets/functions; duality; KKT conditions; proximal & interior-point methods",
  "applied_additions": [
   "review/pi-additions/M.7.2.json@904169c1e9"
  ]

@@ -2,11 +2,11 @@
  "id": "C.5.2",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS149 Parallel Computing（Fall 2025 课程主页：讲义、作业与 CUDA 项目）",
+  "title": "Stanford CS149 Parallel Computing (Fall 2025 course homepage: lecture notes, assignments, and CUDA projects)",
   "url": "https://gfxcourses.stanford.edu/cs149/fall25",
   "lang": "en",
   "free": true,
-  "covers": "主页公开完整日程、讲义页与作业说明。与 GPU 直接相关的部分：'GPU Architecture and CUDA Programming'（CUDA 编程抽象与其在现代 GPU 上的实现）、'Efficiently Evaluating DNNs on GPUs'、'Program Optimization 2: Locality and Communication'（提高算术强度、避免争用）、fine-grained synchronization 与内存一致性；作业 3 用 CUDA 写圆渲染器、作业 4 在加速器上做 fused Conv+MaxPool（算子融合）、作业 5 'Make the World's Fastest CUDA Kernels'，并要求用性能剖析与 roofline/带宽分析指导优化，正好覆盖核函数、访存、同步、算子融合、带宽与性能剖析。",
+  "covers": "Homepage publicly provides full schedule, lecture-note pages, and assignment specs. Directly GPU-related portions: 'GPU Architecture and CUDA Programming' (the CUDA programming abstraction and its implementation on modern GPUs), 'Efficiently Evaluating DNNs on GPUs', 'Program Optimization 2: Locality and Communication' (increasing arithmetic intensity, avoiding contention), fine-grained synchronization, and memory consistency; Assignment 3 writes a circle renderer in CUDA, Assignment 4 builds a fused Conv+MaxPool (operator fusion) on an accelerator, and Assignment 5 'Make the World's Fastest CUDA Kernels' requires profiling and roofline/bandwidth analysis to guide optimization—directly covering kernels, memory access, synchronization, operator fusion, bandwidth, and profiling.",
   "verified": true
  },
  "zh_alt": null,

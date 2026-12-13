@@ -2,11 +2,11 @@
  "id": "C.3.3",
  "resource": {
   "tier": "website",
-  "title": "CMU 18-452 / 18-750 Wireless Networks and Applications（Spring 2024，课程主页）",
+  "title": "CMU 18-452 / 18-750 Wireless Networks and Applications (Spring 2024, course homepage)",
   "url": "https://www.cs.cmu.edu/~prs/wirelessS24/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页公开课程描述、项目 handout 与幻灯片、日程与阅读清单。内容按官方描述依次是：无线网络的挑战、无线通信/physical layer 概览（对非射频背景学生友好）、无线 MAC 概念（CSMA、TDMA/FDMA、CDMA）、蜂窝概念与 LTE/5G 标准、WiFi 与蓝牙/个人域网等无线 MAC 协议、无线在互联网中的问题（TCP over wireless、移动性、安全），以及传感网、RFID、定位、频谱共享等应用，覆盖无线介质、移动性、蜂窝/局域/低功耗通信与设备网络。",
+  "covers": "Course homepage publicly provides the course description, project handouts and slides, schedule, and reading list. Per the official description, topics proceed through: challenges of wireless networks, overview of wireless communication / physical layer (accessible to non-RF backgrounds), wireless MAC concepts (CSMA, TDMA/FDMA, CDMA), cellular concepts and LTE/5G standards, wireless MAC protocols such as WiFi and Bluetooth/PAN, issues of wireless in the Internet (TCP over wireless, mobility, security), and applications like sensor networks, RFID, localization, and spectrum sharing, covering wireless media, mobility, cellular/local/low-power communications, and device networks.",
   "verified": true
  },
  "zh_alt": null,

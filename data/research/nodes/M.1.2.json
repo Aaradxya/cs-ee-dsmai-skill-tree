@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
   "lang": "en",
   "free": true,
-  "covers": "导数定义与求导法则、隐函数求导、线性近似、极值与相关变化率、中值定理，以及 Taylor 级数与局部近似；课程还含定积分与级数单元，范围略大于本节点。",
+  "covers": "Definition and differentiation rules for derivatives, implicit differentiation, linear approximation, extrema and related rates, Mean Value Theorem, plus Taylor series and local approximation; the course also includes definite integrals and series units, spanning slightly beyond this node.",
   "verified": true
  },
  "zh_alt": null,

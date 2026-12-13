@@ -1,7 +1,7 @@
 {
  "id": "A.3.2",
  "name": "图像处理与计算机视觉",
- "description": "滤波、变换、重建、识别、检测、分割、三维理解与视觉评估。",
+ "description": "Filtering; transforms; reconstruction; recognition; detection; segmentation; 3D understanding & visual evaluation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "中文讲授数字图像处理：图像存储格式、几何变换、图像增强、频域变换与滤波、复原等；覆盖滤波、变换与部分复原，不含识别/检测/分割/三维理解。",
-   "access": "第三方转载，授权未核。B站免费播放，63 个分P；上传者「深度大脑」为个人账号，课程来源与主讲人未在页面标明，未核对字幕。",
+   "covers": "Chinese lectures on digital image processing: image storage formats, geometric transformations, image enhancement, frequency-domain transforms and filtering, restoration, etc.; covers filtering, transforms, and partial restoration, without recognition/detection/segmentation/3D understanding.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, 63 parts; uploader \"Shendu Danao\" is a personal account, course source and lecturer are not specified on the page, subtitles not verified.",
    "publisher": "B站 UP 主「深度大脑」",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1tx41147Tx/",
@@ -38,7 +38,7 @@
     "finding": "视频接口返回 63 个分P，标题显示数字图像处理概述、图像存储格式、几何变换、图像增强与频域处理等。"
    },
    "reupload": true,
-   "official_search": "B 站 63 讲页面显示主讲人为温显斌、杨淑莹，二人为天津理工大学《数字图像处理》国家级一流本科课程团队（杨淑莹负责、温显斌与张桦授课）；在中国大学MOOC 检索“数字图像处理”只找到北京工业大学、武汉大学、郑州大学、北京交通大学、上海交大（医学影像）等版本，没有天津理工大学该课的免费课程页；天津理工大学课程资源平台未见公开录像。未能确认官方免费版，保留转载标记。",
+   "official_search": "The 63-lecture Bilibili page lists Xianbin Wen and Shuying Yang as instructors, who belong to Tianjin University of Technology's National First-Class Undergraduate Course team for Digital Image Processing (led by Shuying Yang, taught by Xianbin Wen and Hua Zhang); searching \"Digital Image Processing\" on iCourse163 only yielded versions from Beijing University of Technology, Wuhan University, Zhengzhou University, Beijing Jiaotong University, and Shanghai Jiao Tong University (medical imaging), with no free course page for Tianjin University of Technology; no public recordings were found on Tianjin University of Technology's course resource platform. An official free version could not be confirmed, so the re-upload tag is retained.",
    "updated_by": [
     "review/pi-additions/A.3.2.json"
    ]
@@ -51,8 +51,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "识别、检测、分割的中文系统课：图像预处理与特征提取（HOG、SIFT）、卷积神经网络基础（损失函数、正则化、梯度下降）、图像分类、目标检测、语义分割、场景理解与图像生成；授课目标明确写“掌握图像分类、目标检测、语义分割、场景理解和图像生成等的原理和经典算法”。",
-   "access": "中国大学MOOC 免费注册学习（认证证书另计）；中文；逐讲大纲在前端加载，未登录未核对到讲次标题。",
+   "covers": "Systematic Chinese course on recognition, detection, and segmentation: image preprocessing and feature extraction (HOG, SIFT), CNN fundamentals (loss functions, regularization, gradient descent), image classification, object detection, semantic segmentation, scene understanding, and image generation; course objectives explicitly state \"mastering the principles and classic algorithms of image classification, object detection, semantic segmentation, scene understanding, and image generation\".",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate priced separately); in Chinese; per-lecture syllabus loads on the frontend, so lecture titles were not verified without login.",
    "publisher": "东北大学 / 中国大学MOOC",
    "reupload": false,
    "evidence": {
@@ -70,8 +70,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "重建：三维重建原理与分层三维重建、5 点算法、稀疏三维重建（增量式与全局式 SfM、三角化、捆绑调整 BA）、稠密三维重建（多视图立体），以及从二维图像恢复三维场景的主体方法比较。",
-   "access": "中科院自动化所机器视觉课题组官网免费 PDF；中文；配套第1–4章与射影几何/摄像机模型附录。",
+   "covers": "Reconstruction: 3D reconstruction principles and stratified 3D reconstruction, 5-point algorithm, sparse 3D reconstruction (incremental and global SfM, triangulation, bundle adjustment BA), dense 3D reconstruction (multi-view stereo), and comparison of major methods for recovering 3D scenes from 2D images.",
+   "access": "Free PDF on the CASIA Machine Vision Research Group website; in Chinese; companion to Chapters 1-4 and the projective geometry/camera model appendix.",
    "publisher": "中国科学院大学 / 中科院自动化所模式识别国家重点实验室（胡占义）",
    "reupload": false,
    "evidence": {
@@ -89,8 +89,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "L3 曲面重建、L4 运动恢复结构、L5 多视图立体；L7 点云处理、L9 三维深度学习、L10–12 几何深度学习（三维分类、分割、检测）、L13 混合三维表示。",
-   "access": "GAMES-Webinar 官方账号免费观看（平台标注自制），幻灯片英文；GAMES 是面向国内学生的中文在线平台，授课语言按平台课程判定为中文，本轮未逐讲听核；字幕未核对。",
+   "covers": "L3 Surface Reconstruction, L4 Structure from Motion, L5 Multi-View Stereo; L7 Point Cloud Processing, L9 3D Deep Learning, L10–12 Geometric Deep Learning (3D classification, segmentation, detection), L13 Hybrid 3D Representations.",
+   "access": "Free to watch on the official GAMES-Webinar account (platform-labeled original), English slides; GAMES is a Chinese online platform targeting domestic students, so instruction language is classified as Chinese per platform courses, though not verified lecture-by-lecture in this round; subtitles unchecked.",
    "publisher": "GAMES 计算机图形学与混合现实在线平台；主讲黄其兴（UT Austin）",
    "reupload": false,
    "evidence": {
@@ -108,8 +108,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "目标检测评估指标：交并比 IoU、平均精度 AP（精确率-召回率曲线下面积）、mAP、F1，以及如何解读这些指标、如何据此改进模型。",
-   "access": "厂商官方中文文档，免费，无需注册。",
+   "covers": "Object detection evaluation metrics: Intersection over Union (IoU), Average Precision (AP, area under the precision-recall curve), mAP, F1, as well as how to interpret these metrics and use them to improve models.",
+   "access": "Official vendor documentation in Chinese, free, no registration required.",
    "publisher": "Ultralytics",
    "reupload": false,
    "evidence": {
@@ -122,7 +122,7 @@
  ],
  "topics": [
   {
-   "topic": "滤波",
+   "topic": "Filtering",
    "stage": "core",
    "zh": [
     {
@@ -134,14 +134,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Image Processing I–II（卷积、线性/非线性滤波、频域滤波）",
+     "section": "Image Processing I–II (convolution, linear/nonlinear filtering, frequency-domain filtering)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "变换",
+   "topic": "transforms",
    "stage": "core",
    "zh": [
     {
@@ -153,14 +153,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Image Processing II：傅里叶变换/卷积定理/采样与混叠",
+     "section": "Image Processing II: Fourier transform/convolution theorem/sampling and aliasing",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "重建",
+   "topic": "reconstruction",
    "stage": "core",
    "zh": [
     {
@@ -177,14 +177,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Reconstruction I（光度立体、离焦深度、结构光）；Reconstruction II（标定、极线、双目）；SfM",
+     "section": "Reconstruction I (photometric stereo, depth from defocus, structured light); Reconstruction II (calibration, epipolar geometry, stereo); SfM",
      "extent": "covered"
     }
    ],
-   "note": "中文只到图像复原，三维重建不在课程内。；这是中文里少见的成体系重建讲义：从分层重建原理、本质矩阵/5 点算法，到稀疏与稠密重建的完整流程都有推导和比较，直接覆盖“重建”。；r7-zh3 提供与讲义配套的中文视频路径，从相机模型到极几何、双目、SfM 与 SLAM 逐集推进，适合作为 r7-zh2 讲义的看图辅助；两者合起来构成“重建”的中文学习材料（视频为转载，仅作备选）。"
+   "note": "Chinese only reached image restoration, with 3D reconstruction outside the course; these are rare systematic reconstruction lecture notes in Chinese: from stratified reconstruction principles and essential matrix / 5-point algorithm to full sparse and dense reconstruction pipelines with derivations and comparisons, directly covering \"reconstruction\"; r7-zh3 provides a Chinese video path paired with the notes, progressing episode by episode from camera models to epipolar geometry, stereo, SfM, and SLAM, suitable as visual accompaniment to the r7-zh2 notes; together they form the Chinese study materials for \"reconstruction\" (videos are re-uploads and serve only as backup)."
   },
   {
-   "topic": "识别",
+   "topic": "recognition",
    "stage": "core",
    "zh": [
     {
@@ -205,10 +205,10 @@
      "extent": "covered"
     }
    ],
-   "note": "r7-zh1 从手工特征与浅层模型讲到 CNN，再落到图像分类的原理与经典算法，构成中文的“识别”教学主线；现有 DIP 课只讲图像处理，不涉及识别。"
+   "note": "r7-zh1 progresses from handcrafted features and shallow models to CNNs, and then to the principles and classic algorithms of image classification, forming the Chinese instructional backbone for \"recognition\"; the existing DIP course only covers image processing and does not touch recognition."
   },
   {
-   "topic": "检测",
+   "topic": "detection",
    "stage": "core",
    "zh": [
     {
@@ -225,14 +225,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Features（Canny/Hough/SIFT）与 face detection；深度学习检测属 CS231n 交界",
+     "section": "Features (Canny/Hough/SIFT) and face detection; deep-learning detection sits at the CS231n boundary",
      "extent": "covered"
     }
    ],
-   "note": "课程授课目标明确包含目标检测，并把检测放在 CNN 基础之后讲，中文侧第一次有成课级的检测教学内容。"
+   "note": "Course objectives explicitly include object detection and teach detection right after CNN basics—the first time Chinese has course-level object-detection instruction."
   },
   {
-   "topic": "分割",
+   "topic": "segmentation",
    "stage": "core",
    "zh": [
     {
@@ -249,14 +249,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Segmentation（k-means、mean-shift、图割）",
+     "section": "Segmentation (k-means, mean-shift, graph cuts)",
      "extent": "covered"
     }
    ],
-   "note": "r7-zh1 讲语义分割的深度学习算法，现有 DIP 课讲阈值分割与轮廓提取的传统方法，两者互补，覆盖“分割”这一知识点。"
+   "note": "r7-zh1 teaches deep learning algorithms for semantic segmentation, while the existing DIP course teaches traditional thresholding and contour extraction methods; the two complement each other to cover the \"segmentation\" topic."
   },
   {
-   "topic": "三维理解与视觉评估",
+   "topic": "3D understanding & visual evaluation",
    "stage": "core",
    "zh": [
     {
@@ -283,11 +283,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Reconstruction I–II、SfM、optical flow；评估分散在检测/分割讲次",
+     "section": "Reconstruction I–II, SfM, optical flow; evaluation is scattered across detection/segmentation lectures",
      "extent": "covered"
     }
    ],
-   "note": "组合项：三维理解与视觉评估都由 FPCV 的几何/重建与检测分割讲次覆盖；中文都没有。；三维几何理解（从多视图恢复相机位姿与三维结构）由第4章覆盖，但“视觉评估”（mAP/IoU/PSNR-SSIM 等任务评估）在中文课程与讲义里都没有成体系讲次，故整项只能记 partial，见 unresolved。；三维理解由 GAMES203 的点云与三维深度学习讲次承担；视觉评估由 Ultralytics 中文文档讲 IoU/AP/mAP 承担，国科大讲义第 4 章补三维重建的几何基础。；评估指标部分。"
+   "note": "Combined item: both 3D understanding and visual evaluation are covered by FPCV's geometry/reconstruction and detection/segmentation lectures, while Chinese had neither; 3D geometric understanding (recovering camera poses and 3D structure from multiple views) is covered by Ch. 4, whereas \"visual evaluation\" (task metrics like mAP/IoU/PSNR-SSIM) has no systematic lectures in Chinese courses or notes, so the overall item is marked partial (see unresolved); 3D understanding is handled by GAMES203's point-cloud and 3D deep learning lectures, visual evaluation (IoU/AP/mAP) by Ultralytics Chinese docs, and UCAS lecture notes Ch. 4 add the geometric foundations of 3D reconstruction; evaluation metrics part."
   }
  ],
  "routes": {

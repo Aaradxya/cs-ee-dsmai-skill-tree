@@ -2,12 +2,12 @@
  "id": "H.2.6",
  "resource": {
   "tier": "material",
-  "title": "Analysis and Design of Analog Integrated Circuits（讲义/讲座系列，cppsim.com）",
+  "title": "Analysis and Design of Analog Integrated Circuits (lecture notes / lecture series, cppsim.com)",
   "url": "https://www.cppsim.com/circuit_lectures.html",
   "lang": "en",
   "free": true,
-  "access": "免费公开的讲义与讲座页面（链接列出每讲主题，部分讲次附计算细节），无需注册",
-  "covers": "原文自述覆盖：单级与差分放大器、电流镜、运算放大器、采样器、开关电容网络、热噪声与 1/f 噪声、失调与失配及其抑制、ADC/DAC 等高层模块基础；讲座目录含二端口模型与频率响应、CMOS 大信号/小信号建模、单级放大器。未覆盖简介里的带隙基准与偏置电路（该页关键词检索不到 bandgap），也没有系统讲运放补偿的稳定性分析细节。",
+  "access": "Free public lecture notes and lecture page (links list each lecture's topic, some with calculation details), no registration required.",
+  "covers": "Self-reported coverage in the original text: single-stage and differential amplifiers, current mirrors, operational amplifiers, samplers, switched-capacitor networks, thermal and 1/f noise, offset and mismatch and their suppression, and high-level block fundamentals such as ADCs/DACs; the lecture outline covers two-port models and frequency response, CMOS large-signal/small-signal modeling, and single-stage amplifiers. Does not cover bandgap references and biasing circuits from the summary (no keyword hits for \"bandgap\" on the page), nor systematic details on stability analysis of op-amp compensation.",
   "publisher": "cppsim.com（CppSim 教程与课程讲义站点）",
   "subtitles": "",
   "verified": true

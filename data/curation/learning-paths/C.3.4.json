@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "SDN 概述与基本原理、南向接口协议（OpenFlow）、数据平面、控制平面、北向接口、SDN 应用开发；实验含 Mininet、OpenFlow 协议分析、Open vSwitch、OpenFlow 交换机、数据平面编程、POX/RYU 控制器编程。",
-   "access": "课程页公开视频内容与实验清单；视频需注册中国大学MOOC并选课，按学期开放，认证证书收费。",
+   "covers": "SDN overview and fundamentals, southbound interface protocol (OpenFlow), data plane, control plane, northbound interface, and SDN application development; labs include Mininet, OpenFlow protocol analysis, Open vSwitch, OpenFlow switches, data plane programming, and POX/RYU controller programming.",
+   "access": "Course page publicly shows video content and lab list; videos require registering on Chinese University MOOC and enrolling, open by term, verified certificates are paid.",
    "publisher": "温州大学（黄辉、施晓秋等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/WZU-1205809832",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Software-Defined Networks: A Systems Approach（Peterson, Cascone, O'Connor, Vachuska, Davie；免费在线书）",
+   "title": "Software-Defined Networks: A Systems Approach (Peterson, Cascone, O'Connor, Vachuska, Davie; free online book)",
    "url": "https://sdn.systemsapproach.org/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "Introduction、Use Cases、Basic Architecture（控制/数据平面与控制器接口）、Bare-Metal Switches 与 Switch OS（可编程解析/匹配动作）、Network OS 与 Leaf-Spine Fabric（配置与自动化）、Network Virtualization、Access Networks、Future of SDN，附 Hands-on Programming。",
-   "access": "免费在线全文，无需注册；英文。",
+   "covers": "Introduction, Use Cases, Basic Architecture (control/data planes and controller interfaces), Bare-Metal Switches and Switch OS (programmable parsing/match-action), Network OS and Leaf-Spine Fabric (configuration and automation), Network Virtualization, Access Networks, Future of SDN, with Hands-on Programming.",
+   "access": "Free online full text, no registration required; in English.",
    "publisher": "Larry Peterson, Carmelo Cascone, Brian O'Connor, Thomas Vachuska, Bruce Davie",
    "evidence": {
     "url": "https://sdn.systemsapproach.org/",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "网络配置的中文实操教学：以 YANG 模型为数据模型，按模型层级手工构造 NETCONF 的 <data> 报文，说明“先看 YANG 树 → 定位叶子节点 → 拼 XML 报文 → 用 NETCONF 下发”的配置流程（该账号为 NetDevOps 方向系列，本讲是系列第 02 讲）。",
-   "access": "B 站免费播放；中文；单 P 讲解；视频简介只有一句“如何根据 yang-model 编写 netconf 的 data 报文”，是否有配套讲义/字幕未核对。",
+   "covers": "Hands-on Chinese tutorial on network configuration: using YANG models as the data model, manually constructing the NETCONF <data> payload following the model hierarchy, illustrating the configuration workflow of \"read the YANG tree first -> locate leaf nodes -> assemble XML payload -> push via NETCONF\" (this account runs a NetDevOps series, and this is Lecture 02).",
+   "access": "Free playback on Bilibili; in Chinese; single-part explanation; video description has only one sentence on how to write NETCONF data messages based on a yang-model; availability of companion handouts/subtitles unchecked.",
    "publisher": "B 站 UP 主「NetDevOps加油站」（自制，账号方向为网络自动化/NetDevOps）",
    "reupload": false,
    "official_search": "",
@@ -64,8 +64,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "NETCONF 的结构化说明：NETCONF 是为网管与网络设备之间通信提供的配置协议（对远端设备的配置下发、修改、删除），基于 XML 与 RPC 机制，客户端/服务器角色；为什么需要 NETCONF（CLI 脚本无法模型化/回滚/校验）；NETCONF 是如何工作的、协议框架、能力集（capabilities）、支持的操作与数据集（运行/候选/启动配置数据集）。",
-   "access": "华为官网免费阅读（可导出 PDF），简体中文；属厂商知识库条目，不含实验步骤。",
+   "covers": "Structured explanation of NETCONF: NETCONF is a configuration protocol for communication between network management and network devices (pushing, modifying, and deleting configurations on remote devices), based on XML and RPC mechanisms with client/server roles; why NETCONF is needed (CLI scripts lack modeling/rollback/validation); how NETCONF works, protocol framework, capabilities, supported operations, and datastores (running/candidate/startup configuration datastores).",
+   "access": "Free to read on Huawei's official website (exportable to PDF), Simplified Chinese; vendor knowledge-base entry, does not include lab steps.",
    "publisher": "华为技术有限公司（info.support.huawei.com IP 知识百科）",
    "reupload": false,
    "official_search": "",
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "控制/数据平面",
+   "topic": "Control/data plane",
    "stage": "core",
    "zh": [
     {
@@ -91,14 +91,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Basic Architecture；Control Plane/Data Plane 接口",
+     "section": "Basic Architecture; Control Plane/Data Plane interface",
      "extent": "covered"
     }
    ],
-   "note": "两侧都从控制/数据平面分离讲起。"
+   "note": "Both sides start from control/data plane separation."
   },
   {
-   "topic": "网络配置",
+   "topic": "network configuration",
    "stage": "core",
    "zh": [
     {
@@ -120,14 +120,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Network OS 与 Leaf-Spine Fabric：fabric 配置、自动化",
+     "section": "Network OS and Leaf-Spine Fabric: fabric configuration and automation",
      "extent": "covered"
     }
    ],
-   "note": "中文课程偏 OpenFlow/控制器编程，网络配置自动化只到北向 API；英文书有 fabric 配置与自动化章节。；原记录里中文 SDN 课只到北向接口/控制器编程，没有设备侧配置自动化。这段中文视频正面讲了模型驱动配置的落地动作：读 YANG 模型 → 构造 XML data 报文 → 通过 NETCONF 下发，正是“网络配置”里 NETCONF/YANG 这条主线的教学内容。；补协议层概念：为什么用 NETCONF 取代 CLI 脚本（模型化、可校验、可回滚）、客户端/服务器与 RPC 框架、能力集如何协商、运行/候选/启动数据集的区别。与 r7-zh1 的报文实操合起来构成“协议 + 实操”的中文网络配置教学；控制器侧的配置下发仍由已有 zh1（温州大学 SDN 的北向接口与控制器编程）承担。"
+   "note": "The Chinese course leaned toward OpenFlow/controller programming, with network-configuration automation stopping at northbound APIs; the English textbook has chapters on fabric configuration and automation; old Chinese SDN courses only reached northbound APIs / controller programming without device-side configuration automation. This Chinese video directly teaches the concrete actions of model-driven configuration: reading a YANG model -> constructing an XML data payload -> pushing via NETCONF—precisely the NETCONF/YANG main thread under \"network configuration\"; supplements protocol-layer concepts: why NETCONF replaces CLI scripts (model-driven, validatable, rollback-capable), the client/server and RPC framework, capability negotiation, and distinctions among running/candidate/startup datastores. Combined with r7-zh1's payload hands-on demo, this forms \"protocol + hands-on\" Chinese instruction on network configuration, while controller-side configuration push remains covered by existing zh1 (Wenzhou University SDN's northbound APIs and controller programming)."
   },
   {
-   "topic": "可编程转发与自动化",
+   "topic": "programmable forwarding & automation",
    "stage": "core",
    "zh": [
     {
@@ -139,11 +139,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Bare-Metal Switches/Switch OS（P4 式解析/匹配动作）；Hands-on Programming",
+     "section": "Bare-Metal Switches/Switch OS (P4-style parse/match-action); Hands-on Programming",
      "extent": "covered"
     }
    ],
-   "note": "中文用 OpenFlow/OVS 做可编程转发；英文另讲 P4 式可编程流水线。"
+   "note": "Chinese uses OpenFlow/OVS for programmable forwarding; English additionally covers P4-style programmable pipelines."
   }
  ],
  "routes": {
@@ -170,7 +170,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Introduction→Use Cases→Basic Architecture→Bare-Metal Switches→Network OS/Fabric→Network Virtualization 读，并做 Hands-on Programming。"
+     "read": "Read Introduction → Use Cases → Basic Architecture → Bare-Metal Switches → Network OS/Fabric → Network Virtualization, and complete the Hands-on Programming exercises."
     }
    ],
    "gaps": []
@@ -231,7 +231,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "SDN与可编程网络",
- "description": "控制/数据平面、网络配置、可编程转发与自动化。",
+ "description": "Control/data plane; network configuration; programmable forwarding & automation",
  "applied_additions": [
   "review/pi-additions/C.3.4.json@78986d0965"
  ]

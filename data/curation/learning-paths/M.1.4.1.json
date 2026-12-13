@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 10 章 向量 (1)–(2)、第 11 章 向量值函数 (1)–(2)、第 12 章 偏导数 (1)–(5)、第 13 章 偏导数的应用 (1)–(2)：偏导数、全微分与切平面、链式法则、方向导数与梯度、极值与二阶判别。",
-   "access": "免费观看与下载 64 讲 MP4，附讲义及参考答案；繁体中文授课。影片字幕未核对。",
+   "covers": "Ch. 10 Vectors (1)–(2), Ch. 11 Vector-Valued Functions (1)–(2), Ch. 12 Partial Derivatives (1)–(5), Ch. 13 Applications of Partial Derivatives (1)–(2): partial derivatives, total differentials and tangent planes, chain rule, directional derivatives and gradients, extrema and second-derivative tests.",
+   "access": "Free to watch and download 64 MP4 lectures, with lecture notes and reference solutions; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：朱桦）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/100S111",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§30 高维的微分学；§31 映射的微分（雅可比矩阵与链式法则）；§32 微分同胚与光滑子流形；§33 子流形的坐标表示、反函数定理；§34 隐函数定理与子流形判定；§35 子流形的原像定理、切空间；§37 Hesse 矩阵与极值点、凸函数；§45–§46 换元积分。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§30 Multivariable differential calculus; §31 Differentials of maps (Jacobian matrix and chain rule); §32 Diffeomorphisms and smooth submanifolds; §33 Coordinate representations of submanifolds, inverse function theorem; §34 Implicit function theorem and submanifold criteria; §35 Preimage theorem for submanifolds, tangent spaces; §37 Hessian matrix and extrema, convex functions; §45–§46 Change of variables in integration.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Unit 2 Part A: Functions of Two Variables, Tangent Approximation and Optimization（偏导数、切平面与线性近似、极值与二阶判别）；Part B: Chain Rule, Gradient and Directional Derivatives（链式法则、梯度、方向导数）；Part C: Lagrange Multipliers and Constrained Differentials（拉格朗日乘子与约束微分）。",
-   "access": "OCW 免费，无需注册；每讲有录影、讲稿、例题与解答，单元有习题与考试。影片字幕未逐一核对（OCW 多数讲次提供英文字幕，本节未逐讲下载核对）。",
+   "covers": "Unit 2 Part A: Functions of Two Variables, Tangent Approximation and Optimization (partial derivatives, tangent planes and linear approximation, extrema and second-derivative test); Part B: Chain Rule, Gradient and Directional Derivatives; Part C: Lagrange Multipliers and Constrained Differentials.",
+   "access": "Free on OCW, no registration required; each lecture has recordings, notes, worked examples, and solutions, and units have problem sets and exams. Video subtitles not checked individually (OCW provides English subtitles for most lectures, not downloaded per lecture in this section).",
    "publisher": "MIT OpenCourseWare（Prof. Denis Auroux 等）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
@@ -56,13 +56,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Jiří Lebl, Basic Analysis II: Introduction to Real Analysis, Volume II（免费 OER）",
+   "title": "Jiří Lebl, Basic Analysis II: Introduction to Real Analysis, Volume II (free OER)",
    "url": "https://www.jirka.org/ra/",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "§8.3 The derivative（向量值映射的导数、雅可比矩阵、链式法则）；§8.5 Inverse and implicit function theorems（反函数定理与隐函数定理）；§8.6 Higher order derivatives（高阶导数、二阶偏导与 Hessian 矩阵）。",
-   "access": "作者网站免费 PDF（Volume II），CC BY-NC-SA 4.0；英文正文。",
+   "covers": "§8.3 The derivative (derivatives of vector-valued maps, Jacobian matrix, chain rule); §8.5 Inverse and implicit function theorems; §8.6 Higher order derivatives (second partial derivatives and the Hessian matrix).",
+   "access": "Free PDF (Volume II) on the author's website, CC BY-NC-SA 4.0; English body text.",
    "publisher": "Jiří Lebl（Oklahoma State University）",
    "evidence": {
     "url": "https://www.jirka.org/ra/realanal2.pdf",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "二变数函数的临界点、二阶导数判别（local maximum / local minimum / saddle point）、绝对极值与边界。用判别式 D 表达二阶条件，等价於二阶偏导矩阵的行列式。",
-   "access": "OpenStax 免费在线全文，无需注册；英文正文与习题。",
+   "covers": "Critical points of functions of two variables, second-derivative test (local maximum / local minimum / saddle point), absolute extrema and boundaries. Expresses second-order conditions using the discriminant D, equivalent to the determinant of the Hessian matrix.",
+   "access": "Free online full text on OpenStax, no registration required; English text and exercises.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems",
@@ -90,7 +90,7 @@
  ],
  "topics": [
   {
-   "topic": "偏导数",
+   "topic": "Partial derivatives",
    "stage": "core",
    "zh": [
     {
@@ -111,10 +111,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文影片先讲偏导数计算与几何意义，于品 §30 给高维微分的严格定义。"
+   "note": "Chinese videos first teach partial-derivative computation and geometric meaning, and Yu Pin §30 gives the rigorous definition of higher-dimensional differentiation."
   },
   {
-   "topic": "全微分",
+   "topic": "total differentials",
    "stage": "core",
    "zh": [
     {
@@ -136,14 +136,14 @@
     },
     {
      "source": "en2",
-     "section": "§8.3 The derivative（可微性与线性近似）",
+     "section": "§8.3 The derivative (differentiability and linear approximation)",
      "extent": "covered"
     }
    ],
-   "note": "全微分按「函数在一点的最佳线性近似」理解；中文于品 §30–§31 与英文 Lebl §8.3 都给出严格定义。"
+   "note": "Total differential is understood as \"the best linear approximation of a function at a point\"; both Chinese Yu Pin §30–§31 and English Lebl §8.3 give rigorous definitions."
   },
   {
-   "topic": "方向导数",
+   "topic": "directional derivatives",
    "stage": "core",
    "zh": [
     {
@@ -164,10 +164,10 @@
      "extent": "covered"
     }
    ],
-   "note": "方向导数与梯度在同一 Part B 讲授；中文第 12–13 章按偏导数与应用单元讲。"
+   "note": "Directional derivatives and gradients are taught in the same Part B; Chinese Ch. 12–13 cover them in the partial derivatives and applications unit."
   },
   {
-   "topic": "隐函数与逆函数定理",
+   "topic": "implicit & inverse function theorems",
    "stage": "core",
    "zh": [
     {
@@ -189,14 +189,14 @@
     },
     {
      "source": "en1",
-     "section": "Unit 2 Part C: Constrained Differentials（隐函数微分）",
+     "section": "Unit 2 Part C: Constrained Differentials (implicit differentiation)",
      "extent": "partial"
     }
    ],
-   "note": "中文主影片只教隐函数求导，定理本身由于品 §33–§34 补；英文 18.02 只做 constrained differentials，定理由 Lebl §8.5 补（含 Inverse function theorem 的陈述与证明）。"
+   "note": "The main Chinese video only teaches implicit differentiation, with the theorem itself supplemented by Yu Pin §33–§34; English 18.02 only covers constrained differentials, with the theorem supplemented by Lebl §8.5 (including statement and proof of the Inverse Function Theorem)."
   },
   {
-   "topic": "标量场梯度",
+   "topic": "scalar field gradients",
    "stage": "core",
    "zh": [
     {
@@ -217,10 +217,10 @@
      "extent": "covered"
     }
    ],
-   "note": "标量场梯度按 ∇f 与方向导数最大值理解；英文 18.02 Part B 直接讲梯度与方向导数。"
+   "note": "Scalar-field gradient is understood via ∇f and maximum directional derivative; English 18.02 Part B directly teaches gradients and directional derivatives."
   },
   {
-   "topic": "向量映射导数（雅可比矩阵）",
+   "topic": "derivatives of vector maps (Jacobian matrices)",
    "stage": "core",
    "zh": [
     {
@@ -237,14 +237,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "§8.3 The derivative（向量值映射的导数与雅可比矩阵）",
+     "section": "§8.3 The derivative (derivatives of vector-valued maps and Jacobian matrices)",
      "extent": "covered"
     }
    ],
-   "note": "中文影片第 11 章只讲向量值函数的导数与曲线，未把雅可比矩阵作为一般映射的导数；于品 §31 补上。英文由 Lebl §8.3 明确以矩阵表示导数。"
+   "note": "Chinese video Ch. 11 only covers derivatives of vector-valued functions and curves without treating the Jacobian matrix as the derivative of a general map, which Yu Pin §31 fills in. English Lebl §8.3 explicitly represents the derivative as a matrix."
   },
   {
-   "topic": "链式法则与坐标变换",
+   "topic": "chain rule & coordinate transformations",
    "stage": "core",
    "zh": [
     {
@@ -266,14 +266,14 @@
     },
     {
      "source": "en2",
-     "section": "§8.3 The derivative（链式法则）",
+     "section": "§8.3 The derivative (chain rule)",
      "extent": "covered"
     }
    ],
-   "note": "「坐标变换」在此按微分层面的链式法则与雅可比矩阵理解；积分换元（雅可比行列式）留给 M.1.4.4，不重复算入本节。"
+   "note": "\"Change of coordinates\" is understood here at the differential level via the chain rule and Jacobian matrix; change of variables in integration (Jacobian determinant) is left to M.1.4.4 and not double-counted in this section."
   },
   {
-   "topic": "二阶偏导矩阵（海森矩阵）",
+   "topic": "second-order derivative matrices (Hessian)",
    "stage": "core",
    "zh": [
     {
@@ -295,14 +295,14 @@
     },
     {
      "source": "en3",
-     "section": "4.7 Maxima/Minima Problems（二阶偏导判别式）",
+     "section": "4.7 Maxima/Minima Problems (second partial derivative test)",
      "extent": "covered"
     }
    ],
-   "note": "于品 §37 直接用 Hesse 矩阵讲极值；英文 Lebl §8.6 讲高阶导数与二阶偏导矩阵，OpenStax 4.7 用判别式 D 表达同一个二阶条件，未使用 Hessian 这个名字。"
+   "note": "Yu Pin §37 directly uses the Hessian matrix for extrema; English Lebl §8.6 covers higher-order derivatives and the matrix of second partials, while OpenStax 4.7 expresses the same second-derivative test using discriminant D without using the name Hessian."
   },
   {
-   "topic": "二阶近似与极值判别",
+   "topic": "second-order approximation & extremum tests",
    "stage": "core",
    "zh": [
     {
@@ -319,7 +319,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Unit 2 Part A: Optimization（二阶判别）",
+     "section": "Unit 2 Part A: Optimization (second-derivative test)",
      "extent": "covered"
     },
     {
@@ -328,7 +328,7 @@
      "extent": "covered"
     }
    ],
-   "note": "二阶近似与极值判别合并映射：先写出二阶 Taylor 近似，再用 Hessian／判别式判定局部极大、极小或鞍点。"
+   "note": "Second-order approximation and extremum tests are mapped together: first writing the second-order Taylor approximation, then using the Hessian / discriminant to classify local maxima, minima, or saddle points."
   }
  ],
  "routes": {
@@ -398,6 +398,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "多元微分学",
- "description": "偏导数、全微分、方向导数、隐函数与逆函数定理、标量场梯度、向量映射导数（雅可比矩阵）、链式法则与坐标变换、二阶偏导矩阵（海森矩阵）、二阶近似与极值判别；连接二阶优化。",
+ "description": "Partial derivatives; total differentials; directional derivatives; implicit & inverse function theorems; scalar field gradients; derivatives of vector maps (Jacobian matrices); chain rule & coordinate transformations; second-order derivative matrices (Hessian); second-order approximation & extremum tests; bridges to second-order optimization",
  "applied_additions": []
 }

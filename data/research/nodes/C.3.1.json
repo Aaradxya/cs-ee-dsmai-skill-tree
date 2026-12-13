@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/",
   "lang": "en",
   "free": true,
-  "covers": "本科层次（OCW 标注 Level: Undergraduate）的数字通信课，按 bits / signals / packets 三层组织：比特层讲信源编码与压缩、信道编码与差错控制；信号层讲采样与频率域表示、调制与噪声；分组层讲链路共享与可靠传输。站点公开讲义幻灯、讲课视频、开放教材（Open Textbook）、9 次习题与考试，覆盖采样、调制、编码、复用与误码这些基础内容。",
+  "covers": "Undergraduate-level (OCW Level: Undergraduate) digital communications course organized into three layers—bits / signals / packets: the bit layer covers source coding and compression, channel coding and error control; the signal layer covers sampling and frequency-domain representations, modulation and noise; the packet layer covers link sharing and reliable transmission. The site publishes lecture slides, lecture videos, an Open Textbook, 9 problem sets, and exams, covering fundamentals including sampling, modulation, coding, multiplexing, and bit errors.",
   "verified": true
  },
  "zh_alt": null,
@@ -88,8 +88,8 @@
      "quote": "MATH 20B … Integral calculus of one variable and its applications … Infinite series."
     }
    ],
-   "reason": "UCSD ECE 45（Fourier 级数/变换、卷积、瞬态、Laplace、滤波——即 C.3.1 的信号与链路基础）必修先修 ECE 35；ECE 35 官方先修是 MATH 18、MATH 20A–B、PHYS 2A；MATH 20B 官方描述就是「Integral calculus of one variable and its applications … Infinite series」。",
-   "limits": "MIT 6.02 的先修 18.03 在 MIT 目录里写「Prereq: None. Coreq: Calculus II (GIR)」，不构成到 18.01 的先修链，所以原 extra_prereqs 的链不成立；这里改用 UCSD ECE 45 → ECE 35 → MATH 20B（两跳，均为官方目录原文）。ECE 45 不在节点现有课程里，是按同一内容（信号与通信基础）引入的真实课程。"
+   "reason": "UCSD ECE 45 (Fourier series/transforms, convolution, transients, Laplace, filtering—i.e., C.3.1 signal and link fundamentals) requires ECE 35 as a mandatory prerequisite; ECE 35's official prerequisites are MATH 18, MATH 20A–B, and PHYS 2A; MATH 20B's official description is \"Integral calculus of one variable and its applications ... Infinite series.\"",
+   "limits": "MIT 6.02's prerequisite 18.03 states \"Prereq: None. Coreq: Calculus II (GIR)\" in the MIT catalog and does not form a prerequisite chain to 18.01, so the original extra_prereqs chain does not hold; instead, UCSD ECE 45 → ECE 35 → MATH 20B (two hops, both verbatim from the official catalog) is used. ECE 45 is not among the node's existing courses and is introduced as an authentic course covering the same content (signals and communications fundamentals)."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

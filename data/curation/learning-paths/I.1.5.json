@@ -2,7 +2,7 @@
  "id": "I.1.5",
  "checkedAt": "2026-11-22",
  "name": "工程经济学",
- "description": "资金时间价值、等值计算、现值与年值分析、内部收益率、成本估算、折旧与税、盈亏平衡与敏感性分析、不确定性下的方案比选。",
+ "description": "Time value of money; equivalence calculations; present & annual worth analysis; internal rate of return; cost estimation; depreciation & taxes; breakeven & sensitivity analysis; alternative selection under uncertainty",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐章列出：第一章 工程经济学概论；第二章 现金流量与资金时间价值（2.3 资金的时间价值概念及计算、2.4 一次支付与多次支付复利计息、2.5 等额系列复利计息、2.6-2.7 计息周期与收付期不等时的等值应用、2.8 利用复利计息表计算）；第三章 投资、成本、收入与利润（3.2 项目投资构成、3.3 建设期利息及流动资金、3.4 生产成本及期间费用构成、3.5 平均折旧法、3.6 加速折旧法、3.7 营业收入、增值税金及利润）；第四章 工程项目经济评价方法（4.5 净现值、4.6 内部收益率、4.7 净年值/净终值/净现值率、4.10-4.15 方案类型与独立/互斥/混合方案评价）；第五章 工程项目风险与不确定性分析（5.3-5.5 盈亏平衡分析、5.6-5.8 敏感性分析、5.9 风险分析）。",
-   "access": "国家高等教育智慧教育平台（教育部平台，高教社运维）免费查看课程页与完整课程大纲；学习入口指向爱课程/中国大学MOOC，需注册登录；课程为 2024 年春季学期（18 周，已结课），页面标注“3 万+ 人选课”。中文。",
+   "covers": "Course syllabus listed chapter by chapter: Chapter 1 Introduction to Engineering Economics; Chapter 2 Cash Flows and Time Value of Money (2.3 Concept and Calculation of Time Value of Money, 2.4 Single-Payment and Multiple-Payment Compound Interest, 2.5 Equal-Series Compound Interest, 2.6-2.7 Equivalence Applications When Compounding and Payment Periods Differ, 2.8 Calculations Using Compound Interest Tables); Chapter 3 Investment, Cost, Revenue, and Profit (3.2 Composition of Project Investment, 3.3 Construction-Period Interest and Working Capital, 3.4 Composition of Production Costs and Period Expenses, 3.5 Straight-Line Depreciation, 3.6 Accelerated Depreciation, 3.7 Operating Revenue, VAT, and Profit); Chapter 4 Economic Evaluation Methods for Engineering Projects (4.5 Net Present Value, 4.6 Internal Rate of Return, 4.7 Annual Worth / Future Worth / Net Present Value Ratio, 4.10-4.15 Project Types and Evaluation of Independent/Mutually Exclusive/Mixed Alternatives); Chapter 5 Risk and Uncertainty Analysis for Engineering Projects (5.3-5.5 Break-Even Analysis, 5.6-5.8 Sensitivity Analysis, 5.9 Risk Analysis).",
+   "access": "Free to view the course page and full course syllabus on the National Smart Education Platform for Higher Education (MOE platform, operated by Higher Education Press); study portal points to iCourse/Chinese University MOOC, registration and login required; course was Spring 2024 term (18 weeks, concluded), page labeled \"30k+ enrolled\". Chinese.",
    "publisher": "华侨大学（祁神军、黄奕辉、秦旋等）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Lecture Notes 目录：L4 Project costs and revenues; Stakeholder perspectives、L5 Time value of money; Equivalence relationships、L6 Discount rates, minimally acceptable rate of return (MARR), rate of return on investment (IRR)、L7 Benefit cost analysis; Comparing alternatives; Financial and economic analysis、L8 Financing、L15 Introduction to uncertainty, stakeholder analysis and Mitchell framework、L16 Dealing with uncertainty、L17 Dealing with uncertainty: Decision trees、L18 Dealing with uncertainty: Real options。Syllabus 强调 net present value analysis、life-cycle costing、benefit-cost analysis 与 uncertainty。",
-   "access": "MIT OpenCourseWare 免费开放：Syllabus、Calendar、Readings、Lecture Notes、Assignments、Exams、Projects，无需注册；英文。指定教材 Martland《Toward More Sustainable Infrastructure: Project Evaluation for Planners and Engineers》（Wiley 2011）需自购，但讲义与作业免费。",
+   "covers": "Lecture Notes table of contents: L4 Project costs and revenues; Stakeholder perspectives, L5 Time value of money; Equivalence relationships, L6 Discount rates, minimally acceptable rate of return (MARR), rate of return on investment (IRR), L7 Benefit cost analysis; Comparing alternatives; Financial and economic analysis, L8 Financing, L15 Introduction to uncertainty, stakeholder analysis and Mitchell framework, L16 Dealing with uncertainty, L17 Dealing with uncertainty: Decision trees, L18 Dealing with uncertainty: Real options. The syllabus emphasizes net present value analysis, life-cycle costing, benefit-cost analysis, and uncertainty.",
+   "access": "Free and open on MIT OpenCourseWare: Syllabus, Calendar, Readings, Lecture Notes, Assignments, Exams, and Projects, no registration required; in English. Assigned textbook Martland, Toward More Sustainable Infrastructure: Project Evaluation for Planners and Engineers (Wiley 2011) requires purchase, but lecture notes and assignments are free.",
    "publisher": "MIT OpenCourseWare（Prof. Joseph Sussman、Carl D. Martland，土木与环境工程系）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Fundamentals of Engineering Economics（Chan S. Park, 3rd ed., Pearson；出版社公开的 Table of Contents PDF）",
+   "title": "Fundamentals of Engineering Economics (Chan S. Park, 3rd ed., Pearson; publisher public Table of Contents PDF)",
    "url": "https://www.pearson.de/media/muster/toc/toc_9780273774150.pdf",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录：Ch.2 Time Value of Money（2.1 Interest、2.1.1 The Time Value of Money、2.2 Economic Equivalence、2.3 Interest Formulas、2.4 Uneven-Payment Series）、Ch.5 Present-Worth Analysis（5.3 Present-Worth Analysis、5.3.1 Net-Present-Worth Criterion、5.4 Methods to Compare Mutually Exclusive Alternatives）、Ch.6 Annual Equivalence Analysis（6.1 Annual-Equivalent Worth Criterion、6.3 Comparing Mutually Exclusive Projects）、Ch.7 Rate-of-Return Analysis（7.1 Rate of Return、7.3 Internal-Rate-of-Return Criterion、7.4 Incremental Analysis）、Ch.9 Accounting for Depreciation and Income Taxes（9.1 Accounting Depreciation、9.2 Book Depreciation Methods、9.3 Tax Depreciation Methods、9.4 Corporate Taxes）、Ch.10 Project Cash-Flow Analysis（10.1 Understanding Project Cost Elements）、Ch.11 Handling Project Uncertainty（11.2.1 Sensitivity Analysis、11.2.2 Sensitivity Analysis for Mutually Exclusive Alternatives、11.2.3 Break-Even Analysis）。",
-   "access": "付费教材：Pearson 只公开目录 PDF（免费），正文需购买；本轮只核到目录，正文未读，价格未核。英文。",
+   "covers": "Table of Contents: Ch.2 Time Value of Money (2.1 Interest, 2.1.1 The Time Value of Money, 2.2 Economic Equivalence, 2.3 Interest Formulas, 2.4 Uneven-Payment Series), Ch.5 Present-Worth Analysis (5.3 Present-Worth Analysis, 5.3.1 Net-Present-Worth Criterion, 5.4 Methods to Compare Mutually Exclusive Alternatives), Ch.6 Annual Equivalence Analysis (6.1 Annual-Equivalent Worth Criterion, 6.3 Comparing Mutually Exclusive Projects), Ch.7 Rate-of-Return Analysis (7.1 Rate of Return, 7.3 Internal-Rate-of-Return Criterion, 7.4 Incremental Analysis), Ch.9 Accounting for Depreciation and Income Taxes (9.1 Accounting Depreciation, 9.2 Book Depreciation Methods, 9.3 Tax Depreciation Methods, 9.4 Corporate Taxes), Ch.10 Project Cash-Flow Analysis (10.1 Understanding Project Cost Elements), Ch.11 Handling Project Uncertainty (11.2.1 Sensitivity Analysis, 11.2.2 Sensitivity Analysis for Mutually Exclusive Alternatives, 11.2.3 Break-Even Analysis).",
+   "access": "Paid textbook: Pearson only publicly provides the TOC PDF (free), body text requires purchase; only TOC verified in this round, body text unread, price unchecked. In English.",
    "publisher": "Chan S. Park（Auburn University），Pearson",
    "reupload": false,
    "evidence": {
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "资金时间价值",
+   "topic": "Time value of money",
    "stage": "core",
    "zh": [
     {
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "topic": "等值计算",
+   "topic": "equivalence calculations",
    "stage": "core",
    "zh": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "topic": "现值与年值分析",
+   "topic": "present & annual worth analysis",
    "stage": "core",
    "zh": [
     {
@@ -119,7 +119,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "L7 Benefit cost analysis; Comparing alternatives; Financial and economic analysis（净现值口径的方案比较）",
+     "section": "L7 Benefit cost analysis; Comparing alternatives; Financial and economic analysis (alternative comparison on a net present value basis)",
      "extent": "covered"
     },
     {
@@ -130,7 +130,7 @@
    ]
   },
   {
-   "topic": "内部收益率",
+   "topic": "internal rate of return",
    "stage": "core",
    "zh": [
     {
@@ -153,7 +153,7 @@
    ]
   },
   {
-   "topic": "成本估算",
+   "topic": "cost estimation",
    "stage": "core",
    "zh": [
     {
@@ -170,13 +170,13 @@
     },
     {
      "source": "en2",
-     "section": "Ch.10.1 Understanding Project Cost Elements（10.1.1-10.1.3 成本分类）",
+     "section": "Ch. 10.1 Understanding Project Cost Elements (10.1.1–10.1.3 cost classification)",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "折旧与税",
+   "topic": "depreciation & taxes",
    "stage": "core",
    "zh": [
     {
@@ -193,13 +193,13 @@
     },
     {
      "source": "en1",
-     "section": "讲义中没有折旧与税的专门讲次（L4 只讲项目成本与收入）",
+     "section": "No dedicated lecture on depreciation and taxes in the notes (L4 covers only project costs and revenues)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "盈亏平衡与敏感性分析",
+   "topic": "breakeven & sensitivity analysis",
    "stage": "core",
    "zh": [
     {
@@ -216,13 +216,13 @@
     },
     {
      "source": "en1",
-     "section": "L16 Dealing with uncertainty（只作一般性不确定性讨论，无盈亏平衡/敏感性专节）",
+     "section": "L16 Dealing with uncertainty (general discussion of uncertainty only; no dedicated breakeven/sensitivity section)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "不确定性下的方案比选",
+   "topic": "alternative selection under uncertainty",
    "stage": "core",
    "zh": [
     {
@@ -261,11 +261,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先按 1.011 的讲次走：L4（项目成本与收入）→ L5（资金时间价值与等值）→ L6（折现率、MARR、IRR）→ L7（效益成本与方案比选）→ L15-L18（不确定性与比选：决策树、实物期权），配合 Lecture Notes 与 Assignments。"
+     "read": "Follow the 1.011 lecture sequence first: L4 (project costs and revenues) → L5 (time value of money and equivalence) → L6 (discount rate, MARR, IRR) → L7 (benefit-cost and comparing alternatives) → L15–L18 (uncertainty and comparison: decision trees, real options), paired with Lecture Notes and Assignments."
     },
     {
      "source": "en2",
-     "read": "再用 Park 这本书补 1.011 没讲的三块（只核到目录，正文需自购）：Ch.9 折旧与所得税、Ch.11.2 敏感性分析与盈亏平衡、Ch.6 年值分析；另外可用 Ch.2 复利公式与 Ch.5/Ch.7 做习题强化。"
+     "read": "Next use Park's book to cover the three areas omitted in 1.011 (only TOC verified; full text requires purchase): Ch. 9 depreciation and income taxes, Ch. 11.2 sensitivity analysis and breakeven, Ch. 6 annual worth analysis; you can also use Ch. 2 compound interest formulas and Ch. 5/Ch. 7 for extra problem practice."
     }
    ],
    "gaps": []

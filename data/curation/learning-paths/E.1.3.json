@@ -2,7 +2,7 @@
  "id": "E.1.3",
  "checkedAt": "2026-11-22",
  "name": "射频与高频电路",
- "description": "谐振回路与阻抗变换、小信号调谐放大器、高频功率放大器、正弦波振荡器、混频器、调幅与检波、调频与鉴频、锁相环与频率合成、射频收发机结构。",
+ "description": "Resonant circuits & impedance transformation; small-signal tuned amplifiers; high-frequency power amplifiers; sinusoidal oscillators; mixers; AM & detection; FM & discrimination; phase-locked loops & frequency synthesis; RF transceiver architectures",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐节列出：高频基础电路（2.1 串并联谐振回路、2.2 阻抗变换电路）；高频小信号放大器（3.1 单调谐回路谐振放大器、3.2 放大电路的噪声）；高频功率放大器（4.1 丙类高频功率放大器工作原理、4.2 集电极余弦电流脉冲分解、4.3 功率和效率、4.4 动态特性、4.5 负载特性）；正弦波振荡器（5.1 反馈型 LC 振荡器原理、5.2 互感耦合振荡器、5.3 LC 三点式、5.4 电容三点式分析与计算、5.5 高稳定度电容三点式）；振幅调制与解调电路（6.1 调幅与解调概述、6.2 调幅波基本理论、6.3 低电平调幅、6.4 高电平调幅、6.5 单边带信号产生、6.6 包络检波器、6.7 同步检波器）；角度调制与解调电路（7.1 调角波的性质、7.2 频率调制电路、7.3 相位调制电路、7.4 调角信号的解调、7.5 鉴频器）；变频电路（8.1 概述、8.2 混频电路、8.3 变频电路的失真与干扰）；反馈控制电路与频率合成（9.1 自动增益控制、9.2 自动频率控制、9.3 自动相位控制（锁相环）、9.4 锁相环的应用）；软件无线电（10.1）；Multisim 仿真实验（11.2-11.6 对应各章）。9 项里 8 项有专门讲次；射频收发机结构只在绪论 1.3“无线通信系统的组成”里带过，由 zh2 补。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（22 周，2026/02/28-2026/07/30 已结课）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Course syllabus listed section by section: Basic High-Frequency Circuits (2.1 Series and Parallel Resonant Circuits, 2.2 Impedance Transformation Circuits); High-Frequency Small-Signal Amplifiers (3.1 Single-Tuned Resonant Amplifiers, 3.2 Noise in Amplifier Circuits); High-Frequency Power Amplifiers (4.1 Operating Principles of Class-C HF Power Amplifiers, 4.2 Fourier Decomposition of Collector Cosine Current Pulses, 4.3 Power and Efficiency, 4.4 Dynamic Characteristics, 4.5 Load Characteristics); Sinusoidal Oscillators (5.1 Principles of Feedback LC Oscillators, 5.2 Mutual-Inductance Coupled Oscillators, 5.3 Three-Point LC Oscillators, 5.4 Analysis and Calculation of Colpitts Oscillators, 5.5 High-Stability Colpitts Oscillators); Amplitude Modulation and Demodulation Circuits (6.1 Overview of AM and Demodulation, 6.2 Basic Theory of AM Waves, 6.3 Low-Level AM, 6.4 High-Level AM, 6.5 SSB Signal Generation, 6.6 Envelope Detectors, 6.7 Synchronous Detectors); Angle Modulation and Demodulation Circuits (7.1 Properties of Angle-Modulated Waves, 7.2 Frequency Modulation Circuits, 7.3 Phase Modulation Circuits, 7.4 Demodulation of Angle-Modulated Signals, 7.5 Frequency Discriminators); Frequency Conversion Circuits (8.1 Overview, 8.2 Mixer Circuits, 8.3 Distortion and Interference in Frequency Converters); Feedback Control Circuits and Frequency Synthesis (9.1 Automatic Gain Control, 9.2 Automatic Frequency Control, 9.3 Automatic Phase Control (PLL), 9.4 Applications of PLLs); Software-Defined Radio (10.1); Multisim Simulation Labs (11.2-11.6 corresponding to each chapter). Eight of the nine items have dedicated lectures; RF transceiver architecture is only briefly mentioned in Introduction 1.3 \"Composition of Wireless Communication Systems\" and is supplemented by zh2.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (22 weeks, 2026/02/28-2026/07/30, concluded). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "北华大学（张玉欣、宋勇、吴洁）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程大纲按五个项目列出：项目一 跨入高频电子技术之门——1.1.1 无线通信系统、1.1.2 调制和解调、1.2.1 发射机组成、1.2.2 接收机组成；项目二 认识信号放大器（2.1 高频小信号放大器概述与性能指标、2.2 单管单调谐放大器、2.4 集成中频放大器与陶瓷/声表面波滤波器、2.5-2.10 丙类谐振功放与宽带功放）；项目三 正弦波振荡器（3.1 反馈振荡原理与起振/平衡条件、3.2 三点式振荡电路、3.3 石英晶体振荡器、3.4 RC 桥式振荡器）；项目四 认识频率变换电路（4.1 频谱与频率变换、4.2 普通调幅、4.4 双边带调幅、4.6 单边带调幅、4.7 检波器包括同步检波与包络检波及其惰性失真、负峰切割失真、4.9 调频、4.10 鉴频方法与鉴频电路、4.12 变频电路与变频干扰）；项目五 认识反馈控制电路（5.1.1 锁相环路基本工作原理、5.1.2 锁相环路基本特性、5.1.3 锁相环路技术的应用、5.2.1 频率合成器技术指标、5.2.2 锁相环频率合成器常用技术方案、5.2.3 直接数字频率合成器）。本技能只取项目一 1.2.1/1.2.2（覆盖“射频收发机结构”）与项目五 5.1/5.2（把“锁相环与频率合成”讲到方案级），其余与 zh1 重复，可作对照。注意课程层次是高职，1.2.1/1.2.2 停在发射机、接收机的组成（框图）层面，不讲超外差/零中频等架构推导。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（9 周，2024/03/03-2024/05/05 已结课，1 万+ 人选课）。职业教育电子信息类课程（面向高职电子信息专业群，第三学期专业基础核心课）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Course syllabus structured around five projects: Project 1 Entering High-Frequency Electronic Technology—1.1.1 Wireless Communication Systems, 1.1.2 Modulation and Demodulation, 1.2.1 Transmitter Composition, 1.2.2 Receiver Composition; Project 2 Understanding Signal Amplifiers (2.1 Overview and Performance Metrics of HF Small-Signal Amplifiers, 2.2 Single-Transistor Single-Tuned Amplifiers, 2.4 Integrated IF Amplifiers and Ceramic/SAW Filters, 2.5-2.10 Class-C Resonant Power Amplifiers and Broadband Power Amplifiers); Project 3 Sinusoidal Oscillators (3.1 Feedback Oscillation Principles and Start-up/Balance Conditions, 3.2 Three-Point Oscillator Circuits, 3.3 Quartz Crystal Oscillators, 3.4 RC Bridge Oscillators); Project 4 Understanding Frequency Conversion Circuits (4.1 Spectrum and Frequency Conversion, 4.2 Standard AM, 4.4 Double-Sideband AM, 4.6 Single-Sideband AM, 4.7 Detectors including synchronous detection and envelope detection with diagonal clipping and negative peak clipping distortion, 4.9 FM, 4.10 Frequency Discrimination Methods and Circuits, 4.12 Frequency Mixing Circuits and Mixing Interference); Project 5 Understanding Feedback Control Circuits (5.1.1 Basic Operating Principles of PLLs, 5.1.2 Basic Characteristics of PLLs, 5.1.3 Applications of PLL Technology, 5.2.1 Technical Metrics of Frequency Synthesizers, 5.2.2 Common Technical Schemes for PLL Frequency Synthesizers, 5.2.3 Direct Digital Frequency Synthesizers). For this skill, only Project 1 (1.2.1/1.2.2, covering \"RF transceiver architectures\") and Project 5 (5.1/5.2, covering \"PLLs and frequency synthesis\" at the scheme level) are drawn from here; the rest overlaps with zh1 and serves as cross-reference. Note that this is a vocational-college-level course: 1.2.1/1.2.2 stay at the block-diagram composition level of transmitters and receivers without architectural derivations like superheterodyne or zero-IF.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (9 weeks, 2024/03/03-2024/05/05, concluded, 10k+ enrolled). Vocational-education electronic information course (for higher-vocational electronic information program clusters, third-semester core foundational course). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "四川信息职业技术学院（刘雪亭、程远东、杨波、吴志毅、李华、马颖、潘锋、朱清溢、贾正松）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "讲义讲次：L4 Generalized Reflection Coefficient, Smith Chart, Passives（无源元件与阻抗变换）；L5 High Speed Broadband Amplifiers；L6 Enhancement of Broadband Amplifiers, Narrowband Amplifiers（窄带/调谐放大器）；L7 Noise Modeling in Amplifiers、L8 Noise Figure, Impact of Amplifier Nonlinearities、L9 Low Noise Amplifiers；L10 Mixers；L11 Voltage Controlled Oscillators、L12 Noise in Voltage Controlled Oscillators；L15 Integer-N Frequency Synthesizers、L16 Noise in Integer-N Frequency Synthesizers、L17 Advanced Frequency Synthesizers、L18 Design and Simulation of Synthesizers；L19 Basics of Wireless Communication、L20 Performance Measures of Wireless Communication；L21 MSK Modulation and Clock and Data Recovery Circuits；L24 Guest Lecture by Analog Devices: RF Power Amplifiers。不含调幅检波与调频鉴频（由 en3 补）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；提供 19 讲 Lecture Notes PDF、6 次习题、考试与两个设计项目。英文。该课在 OCW 上没有讲课录像，只有讲义。",
+   "covers": "Lecture list: L4 Generalized Reflection Coefficient, Smith Chart, Passives (passive components and impedance transformation); L5 High Speed Broadband Amplifiers; L6 Enhancement of Broadband Amplifiers, Narrowband Amplifiers (narrowband/tuned amplifiers); L7 Noise Modeling in Amplifiers, L8 Noise Figure, Impact of Amplifier Nonlinearities, L9 Low Noise Amplifiers; L10 Mixers; L11 Voltage Controlled Oscillators, L12 Noise in Voltage Controlled Oscillators; L15 Integer-N Frequency Synthesizers, L16 Noise in Integer-N Frequency Synthesizers, L17 Advanced Frequency Synthesizers, L18 Design and Simulation of Synthesizers; L19 Basics of Wireless Communication, L20 Performance Measures of Wireless Communication; L21 MSK Modulation and Clock and Data Recovery Circuits; L24 Guest Lecture by Analog Devices: RF Power Amplifiers. Does not include AM detection or FM discrimination (supplemented by en3).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; provides 19 Lecture Notes PDFs, 6 problem sets, exams, and two design projects. In English. No lecture recordings on OCW for this course, only lecture notes.",
    "publisher": "MIT OpenCourseWare（课程教师 Michael Perrott，MIT EECS；L24 为 Analog Devices 客座讲）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "RF Microelectronics (2nd ed., Behzad Razavi, Pearson 2012) — 出版社官方样章 PDF（含完整目录）",
+   "title": "RF Microelectronics (2nd ed., Behzad Razavi, Pearson 2012) — publisher official sample chapter PDF (with full table of contents)",
    "url": "https://ptgmedia.pearsoncmg.com/images/9780137134731/samplepages/0137134738.pdf",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "目录：Ch.2 Basic Concepts in RF Design（2.5 Passive Impedance Transformation）；Ch.3 Communication Concepts（3.2 Analog Modulation——3.2.1 Amplitude Modulation、3.2.2 Phase and Frequency Modulation）；Ch.4 Transceiver Architectures（4.1 General Considerations、4.2 Receiver Architectures、4.3 Transmitter Architectures）；Ch.5 Low-Noise Amplifiers（5.1-5.3）；Ch.6 Mixers（6.1-6.4）；Ch.8 Oscillators（8.1 Performance Parameters、8.2 Basic Principles、8.4 Three-Point Oscillators、8.5 VCO、8.7 Phase Noise）；Ch.9 Phase-Locked Loops（9.1 Basic Concepts、9.2 Type-I PLLs、9.3 Type-II PLLs、9.5 Phase Noise in PLLs）；Ch.10 Integer-N Frequency Synthesizers（10.1-10.6）；Ch.11 Fractional-N Synthesizers；Ch.12 Power Amplifiers（12.1-12.6，含 12.2 功放分类、12.3 高效功放、12.5 大信号匹配）。",
-   "access": "付费教材：Pearson 只公开样章与目录 PDF（免费），正文需购买；价格未核，正文未读。英文。",
+   "covers": "Table of Contents: Ch.2 Basic Concepts in RF Design (2.5 Passive Impedance Transformation); Ch.3 Communication Concepts (3.2 Analog Modulation—3.2.1 Amplitude Modulation, 3.2.2 Phase and Frequency Modulation); Ch.4 Transceiver Architectures (4.1 General Considerations, 4.2 Receiver Architectures, 4.3 Transmitter Architectures); Ch.5 Low-Noise Amplifiers (5.1-5.3); Ch.6 Mixers (6.1-6.4); Ch.8 Oscillators (8.1 Performance Parameters, 8.2 Basic Principles, 8.4 Three-Point Oscillators, 8.5 VCO, 8.7 Phase Noise); Ch.9 Phase-Locked Loops (9.1 Basic Concepts, 9.2 Type-I PLLs, 9.3 Type-II PLLs, 9.5 Phase Noise in PLLs); Ch.10 Integer-N Frequency Synthesizers (10.1-10.6); Ch.11 Fractional-N Synthesizers; Ch.12 Power Amplifiers (12.1-12.6, including 12.2 PA classification, 12.3 high-efficiency PAs, 12.5 large-signal matching).",
+   "access": "Paid textbook: Pearson only publicly provides sample chapters and TOC PDFs (free), body text requires purchase; price unchecked, body text unread. In English.",
    "publisher": "Behzad Razavi（University of California, Los Angeles），Pearson",
    "reupload": false,
    "evidence": {
@@ -79,13 +79,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Introduction to Communication Systems (Upamanyu Madhow, UC Santa Barbara, 2014 作者主页免费 PDF)",
+   "title": "Introduction to Communication Systems (Upamanyu Madhow, UC Santa Barbara, 2014 free PDF on author's homepage)",
    "url": "https://wcsl.ece.ucsb.edu/sites/default/files/f/intro_comm_systems_madhow_jan2014b_0.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第3章 Communication Concepts（模拟通信）：3.2 Amplitude Modulation（3.2.1 DSB-SC、3.2.2 Conventional AM——含包络检波，3.2.3 SSB、3.2.4 VSB）、3.2.6 Concept synthesis for AM；3.3 Angle Modulation、3.3.1 Limiter-Discriminator Demodulation、3.3.2 FM Spectrum；3.4 The Superheterodyne Receiver；3.5 The Phase Locked Loop（3.5.1 PLL Applications、3.5.2 Mathematical Model、3.5.3 PLL Analysis）；3.6 Some Analog Communication Systems（FM radio）。用于补“调幅与检波”“调频与鉴频”以及超外差接收机结构。",
-   "access": "作者（UC Santa Barbara 教授 Upamanyu Madhow）在课程网站公开的完整教材 PDF，免费下载，无需注册；这是作者自印的草稿版教材。英文。",
+   "covers": "Ch. 3 Communication Concepts (analog communications): 3.2 Amplitude Modulation (3.2.1 DSB-SC, 3.2.2 Conventional AM—including envelope detection, 3.2.3 SSB, 3.2.4 VSB), 3.2.6 Concept synthesis for AM; 3.3 Angle Modulation, 3.3.1 Limiter-Discriminator Demodulation, 3.3.2 FM Spectrum; 3.4 The Superheterodyne Receiver; 3.5 The Phase Locked Loop (3.5.1 PLL Applications, 3.5.2 Mathematical Model, 3.5.3 PLL Analysis); 3.6 Some Analog Communication Systems (FM radio). Used to supplement 'amplitude modulation and detection', 'frequency modulation and discrimination', and superheterodyne receiver architecture.",
+   "access": "Complete textbook PDF publicly available on the course website of the author (UC Santa Barbara Prof. Upamanyu Madhow), free to download, no registration required; self-published draft edition. In English.",
    "publisher": "Upamanyu Madhow（University of California, Santa Barbara），作者主页公开的教材草稿",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "谐振回路与阻抗变换",
+   "topic": "Resonant circuits & impedance transformation",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "topic": "小信号调谐放大器",
+   "topic": "small-signal tuned amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -143,7 +143,7 @@
    ]
   },
   {
-   "topic": "高频功率放大器",
+   "topic": "high-frequency power amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "topic": "正弦波振荡器",
+   "topic": "sinusoidal oscillators",
    "stage": "core",
    "zh": [
     {
@@ -189,7 +189,7 @@
    ]
   },
   {
-   "topic": "混频器",
+   "topic": "mixers",
    "stage": "core",
    "zh": [
     {
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "topic": "调幅与检波",
+   "topic": "AM & detection",
    "stage": "core",
    "zh": [
     {
@@ -224,18 +224,18 @@
    "en": [
     {
      "source": "en3",
-     "section": "Ch.3: 3.2 Amplitude Modulation（3.2.2 Conventional AM 与 Figure 3.8 Envelope detector demodulation of AM、Figure 3.9 包络检波波形）、3.2.6 Concept synthesis for AM",
+     "section": "Ch. 3: 3.2 Amplitude Modulation (3.2.2 Conventional AM with Figure 3.8 Envelope detector demodulation of AM, Figure 3.9 envelope detector waveforms), 3.2.6 Concept synthesis for AM",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Ch.3: 3.2.1 Amplitude Modulation（只讲调制，解调在 6.976/本书第4章收发机语境下带过）",
+     "section": "Ch. 3: 3.2.1 Amplitude Modulation (covers modulation only; demodulation is touched on in 6.976 / Ch. 4 transceiver context)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "调频与鉴频",
+   "topic": "FM & discrimination",
    "stage": "core",
    "zh": [
     {
@@ -252,13 +252,13 @@
     },
     {
      "source": "en2",
-     "section": "Ch.3: 3.2.2 Phase and Frequency Modulation（只讲调制原理，无鉴频电路）",
+     "section": "Ch. 3: 3.2.2 Phase and Frequency Modulation (modulation principles only, no discriminator circuit)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "锁相环与频率合成",
+   "topic": "phase-locked loops & frequency synthesis",
    "stage": "core",
    "zh": [
     {
@@ -286,7 +286,7 @@
    ]
   },
   {
-   "topic": "射频收发机结构",
+   "topic": "RF transceiver architectures",
    "stage": "core",
    "zh": [
     {
@@ -313,7 +313,7 @@
     },
     {
      "source": "en1",
-     "section": "L19 Basics of Wireless Communication、L20 Performance Measures of Wireless Communication（收发机概述层面）",
+     "section": "L19 Basics of Wireless Communication, L20 Performance Measures of Wireless Communication (transceiver overview level)",
      "extent": "partial"
     }
    ]
@@ -339,11 +339,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先用 MIT 6.976 讲义把射频单元电路过一遍：L4（反射系数、Smith 圆图、无源元件）→ L5-L6（宽带与窄带/调谐放大器）→ L7-L9（噪声、噪声系数、LNA）→ L10 混频器 → L11-L12 压控振荡器与相位噪声 → L15-L18 频率合成器 → L19-L21 无线通信基础与调制 → L24 RF 功放客座讲。"
+     "read": "First use MIT 6.976 lecture notes to go through RF unit circuits: L4 (reflection coefficient, Smith chart, passive components) → L5–L6 (broadband and narrowband/tuned amplifiers) → L7–L9 (noise, noise figure, LNA) → L10 mixers → L11–L12 VCOs and phase noise → L15–L18 frequency synthesizers → L19–L21 wireless communications fundamentals and modulation → L24 guest lecture on RF power amplifiers."
     },
     {
      "source": "en3",
-     "read": "最后用 Madhow 第3章补 6.976 与 Razavi 都没细讲的模拟调制解调：3.2 幅度调制（3.2.2 Conventional AM 与包络检波）→ 3.3 角度调制与 3.3.1 限幅-鉴频器解调 → 3.4 超外差接收机 → 3.5 锁相环模型与分析。"
+     "read": "Finally use Madhow Ch. 3 to cover analog modulation/demodulation omitted by both 6.976 and Razavi: 3.2 amplitude modulation (3.2.2 Conventional AM and envelope detection) → 3.3 angle modulation and 3.3.1 limiter-discriminator demodulation → 3.4 superheterodyne receivers → 3.5 phase-locked loop modeling and analysis."
     }
    ],
    "gaps": []

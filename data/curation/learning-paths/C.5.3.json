@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "并行计算机系统结构、OpenMP/MPI/CUDA 编程与优化、共享/分布式/异构平台上的性能优化；可作为数值程序并行的编程基础。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。课程不是数值分析课。",
+   "covers": "Parallel computer architecture, OpenMP/MPI/CUDA programming and optimization, and performance optimization on shared/distributed/heterogeneous platforms; serves as a programming foundation for parallelizing numerical programs.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid. The course is not a numerical analysis course.",
    "publisher": "北京理工大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1470418179",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Lab 4「AMSS-NCKU 数值相对论程序优化」是完整优化流程：流程简介 → 性能分析（从 Profiling 开始、CPU Profile、Kunpeng 920B 上用 perf 分析 CPU 优化路径）→ ABE 计算 kernel 优化 → 通信优化 → 正确性验证 → 性能评分；另有 Lab 4.5 INT8 张量核、Lab 5 端到端推理优化。",
-   "access": "实验文档免费；需课程集群或自备算力。",
+   "covers": "Lab 4 \"AMSS-NCKU Numerical Relativity Program Optimization\" is a full optimization workflow: workflow overview → performance analysis (starting from Profiling, CPU Profile, analyzing CPU optimization paths on Kunpeng 920B with perf) → ABE compute kernel optimization → communication optimization → correctness verification → performance scoring; also includes Lab 4.5 INT8 tensor cores and Lab 5 end-to-end inference optimization.",
+   "access": "Lab documentation is free; requires a course cluster or self-provided compute.",
    "publisher": "浙江大学超算队",
    "evidence": {
     "url": "https://hpc101.zjusct.io/lab/Lab4-AMSS-NCKU/",
@@ -42,13 +42,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "High Performance Scientific Computing（Randall J. LeVeque, UW AMath 483/583，免费讲义）",
+   "title": "High Performance Scientific Computing (Randall J. LeVeque, UW AMath 483/583, free lecture notes)",
    "url": "https://faculty.washington.edu/rjl/uwhpsc-coursera/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Python/numpy、Fortran 90/95、编译与调试、性能与计时、OpenMP 与 MPI 并行、BLAS/线性代数软件、Poisson 问题的数值方法与迭代求解、随机数；含代码与作业。",
-   "access": "Sphinx 讲义与代码免费公开；英文。",
+   "covers": "Python/numpy, Fortran 90/95, compilation and debugging, performance and timing, OpenMP and MPI parallelism, BLAS/linear algebra software, numerical methods and iterative solvers for the Poisson problem, and random numbers; includes code and assignments.",
+   "access": "Sphinx lecture notes and code publicly free; in English.",
    "publisher": "Randall J. LeVeque, University of Washington",
    "evidence": {
     "url": "https://faculty.washington.edu/rjl/uwhpsc-coursera/",
@@ -64,11 +64,11 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "29 讲完整课程：1–2 并行计算概述、3–4 并行计算机系统及结构模型、5–6 当代并行计算机系统介绍、7–8 并行计算性能评测、9–10 并行算法的设计基础、11 并行算法的一般设计策略、12–13 并行算法的基本设计技术、14 基本通信操作、15 并行算法的一般设计过程、16–18 稠密矩阵运算、19 线性方程组的求解、20 快速傅里叶变换、21–23 并行程序设计基础、24–26 共享存储系统并行编程、27–29 分布存储系统并行编程。主教材为陈国良《并行计算——结构·算法·编程》（高等教育出版社，ISBN 7-04-013307-5）。",
-   "access": "第三方转载，授权未核。B 站免费播放，中文讲授（国家级精品课录像）；上传者为个人账号「五味666」，标注“转载”，视频简介给出官方课程页并列出主教材；是否有字幕未核对。",
+   "covers": "29-lecture complete course: 1–2 Overview of Parallel Computing, 3–4 Parallel Computer Systems and Architectural Models, 5–6 Introduction to Contemporary Parallel Computer Systems, 7–8 Performance Evaluation of Parallel Computing, 9–10 Foundations of Parallel Algorithm Design, 11 General Design Strategies for Parallel Algorithms, 12–13 Basic Design Techniques for Parallel Algorithms, 14 Basic Communication Operations, 15 General Design Process of Parallel Algorithms, 16–18 Dense Matrix Operations, 19 Solving Systems of Linear Equations, 20 Fast Fourier Transform, 21–23 Foundations of Parallel Programming, 24–26 Parallel Programming for Shared-Memory Systems, 27–29 Parallel Programming for Distributed-Memory Systems. Primary textbook is Guoliang Chen's Parallel Computing: Architecture, Algorithms, and Programming (Higher Education Press, ISBN 7-04-013307-5).",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, taught in Chinese (National Quality Course recordings); uploader is personal account \"WuWei666\", marked \"re-upload\", and video description provides the official course page and primary textbook; subtitle availability not verified.",
    "publisher": "中国科学技术大学 陈国良院士（国家级精品资源共享课）；B 站上传者「五味666」（转载）",
    "reupload": true,
-   "official_search": "官方版在爱课程网（国家级精品资源共享课）：https://www.icourses.cn/sCourse/course_3058.html 。本轮打开被重定向到 shareCourseDetail?courseId=3058，页面由前端渲染、返回 0 字符，未读到官方章节目录与开课状态；学校侧未找到其他免费官方录像，故按规则保留 B 站转载并标注 reupload，official_search 记下官方入口以便主代理复核。",
+   "official_search": "The official version is on iCourses (National Quality Resource-Sharing Course): https://www.icourses.cn/sCourse/course_3058.html. When opened in this round, it redirected to shareCourseDetail?courseId=3058 and returned 0 characters due to client-side rendering, so the official chapter directory and offering status could not be read; no other free official recordings were found on the university side, so per policy the Bilibili re-upload is retained and marked reupload, with official_search recording the official entry for verification by the main agent.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1U7411N78e/",
     "location": "分 P 列表：“7-教学录像-并行计算性能评测（I）”“8-教学录像-并行计算性能评测（II）”“14-教学录像-基本通信操作”“16/17/18-教学录像-稠密矩阵运算（I/II/III）”“19-教学录像-线性方程组的求解”“20-教学录像-快速傅里叶变换”“24–26 共享存储系统并行编程”“27–29 分布存储系统并行编程”；简介给出 icourses 课程页与教材 ISBN",
@@ -79,13 +79,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Understanding Package Performance（EPCC, University of Edinburgh；第 4 节 Analysing performance）",
+   "title": "Understanding Package Performance (EPCC, University of Edinburgh; Section 4 Analysing performance)",
    "url": "https://epcced.github.io/understanding-package-performance/04-analysis/index.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "并行性能分析整节：性能指标与基准数据采集、speedup 与 parallel efficiency 的定义与用法、强扩展（strong scaling，固定问题规模，受 Amdahl 定律限制）与弱扩展（weak scaling，问题规模随核数增长，受 Gustafson 定律限制）的区别与如何解读实测扩展曲线，以及标度实验的实践建议。",
-   "access": "GitHub Pages 免费阅读，英文；EPCC（爱丁堡大学）面向 HPC 用户的课程材料，含示例与练习。",
+   "covers": "Complete section on parallel performance analysis: performance metrics and baseline data collection, definitions and usage of speedup and parallel efficiency, distinction between strong scaling (fixed problem size, bounded by Amdahl's law) and weak scaling (problem size grows with core count, bounded by Gustafson's law) and how to interpret measured scaling curves, plus practical advice for scaling experiments.",
+   "access": "Free to read on GitHub Pages, in English; EPCC (University of Edinburgh) course materials for HPC users, including examples and exercises.",
    "publisher": "EPCC, University of Edinburgh（免费在线课程材料）",
    "reupload": false,
    "official_search": "",
@@ -99,13 +99,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "UC Berkeley CS267 Applications of Parallel Computers（Demmel, Spring 2016；讲义 PDF/PPT 全公开）",
+   "title": "UC Berkeley CS267 Applications of Parallel Computers (Demmel, Spring 2016; lecture notes PDF/PPT all public)",
    "url": "https://people.eecs.berkeley.edu/~demmel/cs267_Spr16/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "并行数值求解器与通信优化：Lecture 4–5 Sources of Parallelism and Locality in Simulation（数值工作负载）、Lecture 12–13 Dense Linear Algebra、Lecture 14 Graph Partitioning、Lecture 15 Automatic Performance Tuning and Sparse-Matrix-Vector-Multiplication、Lecture 20 FFT、Lecture 22 Scientific Software Ecosystems（PETSc/Trilinos 一类求解器生态）、Lecture 25 N-Body 层次方法，以及“Communication Lower Bounds and Optimal Algorithms”讲次（通信下界与通信避免算法）。",
-   "access": "课程主页免费公开全部讲义（ppt/pdf）与作业；英文；另有录播/远程听课安排（未逐条核对录像）。",
+   "covers": "Parallel numerical solvers and communication optimization: Lectures 4–5 Sources of Parallelism and Locality in Simulation (numerical workloads), Lectures 12–13 Dense Linear Algebra, Lecture 14 Graph Partitioning, Lecture 15 Automatic Performance Tuning and Sparse-Matrix-Vector-Multiplication, Lecture 20 FFT, Lecture 22 Scientific Software Ecosystems (solver ecosystems such as PETSc/Trilinos), Lecture 25 N-Body hierarchical methods, plus the lecture \"Communication Lower Bounds and Optimal Algorithms\" (communication lower bounds and communication-avoiding algorithms).",
+   "access": "Course homepage publicly provides all lecture notes (ppt/pdf) and assignments for free; English; separate arrangements exist for recordings/remote auditing (recordings not verified item by item).",
    "publisher": "UC Berkeley（James Demmel 等）",
    "reupload": false,
    "official_search": "",
@@ -124,8 +124,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "1.2.3 计算机的功耗（开关、短路、漏电功耗，性能功耗比，高性能计算机兆瓦级功耗，动态与静态功耗优化）；第 12 章并行系统性能评价指标（可扩展性定义、加速比、Amdahl 定律作为固定负载加速模型）。",
-   "access": "作者与出版社同意开放的在线全文，免费。",
+   "covers": "1.2.3 Computer Power Consumption (switching, short-circuit, and leakage power; performance-per-watt; megawatt-scale power of HPC systems; dynamic and static power optimization); Chapter 12 Performance Evaluation Metrics for Parallel Systems (definition of scalability, speedup, Amdahl's Law as a fixed-workload speedup model).",
+   "access": "Online full text made open with author and publisher consent, free.",
    "publisher": "胡伟武等（机械工业出版社出版，作者开源在线版）",
    "reupload": false,
    "evidence": {
@@ -157,7 +157,7 @@
  ],
  "topics": [
   {
-   "topic": "数值工作负载",
+   "topic": "Numerical workloads",
    "stage": "core",
    "zh": [
     {
@@ -169,14 +169,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Applications：Poisson problem、iterative methods；BLAS/线性代数",
+     "section": "Applications: Poisson problem, iterative methods; BLAS/linear algebra",
      "extent": "covered"
     }
    ],
-   "note": "中文以真实科学程序优化补数值负载；英文有 Poisson 迭代与 BLAS。"
+   "note": "Chinese supplements numerical workloads with optimization of real scientific programs; English includes Poisson iteration and BLAS."
   },
   {
-   "topic": "并行求解器",
+   "topic": "parallel solvers",
    "stage": "core",
    "zh": [
     {
@@ -193,14 +193,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Iterative methods for Poisson；OpenMP/MPI 并行版本",
+     "section": "Iterative methods for Poisson; OpenMP/MPI parallel versions",
      "extent": "covered"
     }
    ],
-   "note": "中文有并行编程基础但无求解器案例；英文有 Jacobi/Poisson 迭代的并行实现。；原记录中文只有 MPI/OpenMP 编程基础，没有数值求解器。这套国家级精品课用三讲讲稠密矩阵运算、一讲讲线性方程组求解、一讲讲 FFT，且前面已讲过并行算法设计与基本通信操作，属于成体系的并行数值算法教学；已有 zh2 的 AMSS-NCKU 数值相对论程序优化可作真实程序的落地练习。"
+   "note": "Chinese had parallel programming basics without solver case studies; English has parallel implementations of Jacobi/Poisson iteration; old Chinese records only had MPI/OpenMP programming basics without numerical solvers. This national-quality course devotes three lectures to dense matrix operations, one to solving linear systems, and one to FFT, after earlier lectures on parallel algorithm design and basic communication primitives—constituting systematic instruction on parallel numerical algorithms; existing zh2's AMSS-NCKU numerical relativity optimization serves as a hands-on exercise on a real program."
   },
   {
-   "topic": "可扩展性",
+   "topic": "scalability",
    "stage": "core",
    "zh": [
     {
@@ -222,19 +222,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "MPI/并行章节中的计时与扩展讨论，未单列 scalability 章",
+     "section": "Timing and scaling discussions within MPI/parallelism chapters; no standalone scalability chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Analysing performance → Strong and weak scaling、speedup/parallel efficiency、Amdahl 与 Gustafson 定律",
+     "section": "Analysing performance → Strong and weak scaling, speedup/parallel efficiency, Amdahl's and Gustafson's laws",
      "extent": "covered"
     }
    ],
-   "note": "两侧都没有系统的强/弱扩展性与 Amdahl/Gustafson 分析章节。；两讲标题是“并行计算性能评测”，按主教材（陈国良《并行计算——结构·算法·编程》）该章含加速比、效率与可扩展性分析，但本轮只能核到讲次标题、没能读到正文，无法确认是否讲强扩展/弱扩展与 Amdahl、Gustafson；中文里强/弱扩展目前只有博客级材料，故记 partial。；英文侧原来只有 LeVeque 讲义里的“性能与计时”，没有扩展性模型。EPCC 这一节把强扩展/弱扩展、加速比与并行效率、两条定律的适用条件讲清，并要求用实测扩展曲线判断属于哪种情况，正好补上。；胡伟武教材第 12 章专门定义并行系统可扩展性并用 Amdahl 定律讲固定负载加速；中科大陈国良《并行计算》第 7–8 讲作视频补充。"
+   "note": "Neither side has a systematic chapter on strong/weak scaling and Amdahl/Gustafson analysis.; Two lectures are titled \"Parallel Computing Performance Evaluation\"; according to the main textbook (Chen Guoliang's Parallel Computing: Architecture, Algorithms, Programming), that chapter covers speedup, efficiency, and scalability analysis, but in this round only lecture titles were verifiable without reading the body text, so it cannot be confirmed whether strong/weak scaling and Amdahl/Gustafson are taught; on the Chinese side, strong/weak scaling currently only has blog-level materials, so it is marked partial.; Previously the English side only had \"Performance and Timing\" in LeVeque's notes with no scalability models. This EPCC section clearly explains strong/weak scaling, speedup and parallel efficiency, and the applicability conditions of both laws, requiring measured scaling curves to determine which case applies—directly filling the gap.; Hu Weiwu's textbook Ch. 12 specifically defines parallel system scalability and uses Amdahl's law to explain fixed-workload speedup; USTC Chen Guoliang's Parallel Computing Lectures 7–8 serve as video supplements."
   },
   {
-   "topic": "通信优化与能耗",
+   "topic": "communication optimization & energy efficiency",
    "stage": "core",
    "zh": [
     {
@@ -256,12 +256,12 @@
    "en": [
     {
      "source": "en1",
-     "section": "MPI 通信与性能优化；能耗未涉及",
+     "section": "MPI communication and performance optimization; energy consumption is not covered",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "CS267 的 Communication Lower Bounds and Optimal Algorithms 讲次（配 Dense Linear Algebra、SpMV、FFT、Scientific Software Ecosystems 等求解器讲次）",
+     "section": "CS267 lecture Communication Lower Bounds and Optimal Algorithms (paired with solver lectures such as Dense Linear Algebra, SpMV, FFT, Scientific Software Ecosystems)",
      "extent": "partial"
     },
     {
@@ -270,7 +270,7 @@
      "extent": "covered"
     }
    ],
-   "note": "通信优化在 MPI 章有实践；能耗两侧都没有教学，不能报 covered。；通信优化一半有可核实的中文教学：Lab 4 在优化流程里单列“通信优化”小节，讲在数值相对论程序里怎么减少/隐藏通信并验证收益；另有 r7-zh1 第 14 讲“基本通信操作”给通信原语基础。能耗一半中文没有任何课程/教材材料，故整体 partial。；通信优化一半覆盖：CS267 有专门的通信下界与通信避免/最优算法讲次，并在稠密线性代数、SpMV、FFT 等讲次里落实；能耗一半没有讲次，本轮检索也没找到英文的 HPC 能耗课程讲义，故整体 partial。；通信优化一半由浙大 HPC101 实验 4“通信优化”讲（MPI 通信与性能分析），能耗一半由胡伟武教材 1.2.3 讲功耗来源与性能功耗比；划分依据本身也写明能耗在原课程里只部分涉及。；Communication optimisation comes from CS267's communication lower bounds and avoiding-communication lecture; the energy half comes from the NVIDIA article on energy-to-solution."
+   "note": "Communication optimization had practice in the MPI chapter, whereas neither side taught energy consumption, so covered cannot be reported; the communication-optimization half has verifiable Chinese instruction: Lab 4 includes a dedicated \"Communication Optimization\" subsection inside the optimization workflow showing how to reduce/hide communication in numerical relativity codes and verify gains, plus r7-zh1 Lecture 14 \"Basic Communication Operations\" for communication primitives, while Chinese has no course/textbook materials on energy consumption, so overall partial; the communication-optimization half is covered: CS267 has dedicated lectures on communication lower bounds and communication-avoiding/optimal algorithms applied in dense linear algebra, SpMV, and FFT lectures, while the energy half has no lecture and this round's search found no English HPC energy course notes, so overall partial; the communication-optimization half is taught by ZJU HPC101 Lab 4 \"Communication Optimization\" (MPI communication and performance analysis), and the energy half by Hu Weiwu's textbook 1.2.3 on power sources and performance-per-watt—noting explicitly in the scoping rationale that energy was only partially touched on in the original course; Communication optimisation comes from CS267's communication lower bounds and avoiding-communication lecture; the energy half comes from the NVIDIA article on energy-to-solution."
   }
  ],
  "routes": {
@@ -301,15 +301,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Python/numpy→Fortran→性能与计时→OpenMP→MPI→Poisson 迭代求解学习，完成作业与代码实验。"
+     "read": "Study Python/numpy → Fortran → performance and timing → OpenMP → MPI → iterative Poisson solvers, completing assignments and coding labs."
     },
     {
      "source": "r7-en1",
-     "read": "读 Analysing performance 一节，用同一程序在 1/2/4/8/16 核上分别测固定规模与随核数放大的规模，画出强/弱扩展曲线，并用 Amdahl 与 Gustafson 解释两条曲线的形状。"
+     "read": "Read the Analysing performance section, measure the same program on 1/2/4/8/16 cores for both fixed problem size and problem size scaled with core count, plot strong/weak scaling curves, and explain their shapes using Amdahl's and Gustafson's laws."
     },
     {
      "source": "r7-en2",
-     "read": "看 CS267 的 Dense Linear Algebra、SpMV、FFT 与 Scientific Software Ecosystems 讲义，理解并行求解器如何组织；再读 Communication Lower Bounds and Optimal Algorithms，解释为什么某些算法必须重排循环才能减少通信。"
+     "read": "Watch CS267 lectures on Dense Linear Algebra, SpMV, FFT, and Scientific Software Ecosystems to understand how parallel solvers are organized; then read Communication Lower Bounds and Optimal Algorithms to explain why certain algorithms must reorder loops to reduce communication."
     },
     {
      "source": "main-en-energy",
@@ -417,7 +417,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "高性能科学计算",
- "description": "数值工作负载、并行求解器、可扩展性、通信优化与能耗。",
+ "description": "Numerical workloads; parallel solvers; scalability; communication optimization & energy efficiency",
  "applied_additions": [
   "review/pi-additions/C.5.3.json@2e5bf40a74",
   "review/main-additions/C.5.3.json@05323a1d92"

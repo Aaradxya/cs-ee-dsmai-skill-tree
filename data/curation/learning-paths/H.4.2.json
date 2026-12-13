@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "物体在空间运动的描述、机械手臂正/逆运动学、Jacobian、机械手臂轨迹规划与实例；共 7 讲。",
-   "access": "NTU OCW 免费影片；中文授课。Coursera 版自 2025 年 8 月起只免费预览第一单元，完整需付费，故以 OCW 为准。",
+   "covers": "Description of rigid-body spatial motion, forward/inverse kinematics of robotic manipulators, Jacobians, and manipulator trajectory planning with examples; 7 lectures total.",
+   "access": "Free videos on NTU OCW; taught in Chinese. As of August 2025, the Coursera version only previews Unit 1 for free and requires payment for full access, so OCW is used as the primary reference.",
    "publisher": "国立台湾大学（林沛群）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/mooc0031",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "alternative",
-   "covers": "机构组成、坐标变换、位姿运动学、速度建模、动力学建模、驱动系统、位姿轨迹控制、力控制、智能控制；11 章，含 MATLAB 仿真。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；课程说明视频/课件是提纲性的，需配合教材。",
+   "covers": "Mechanism composition, coordinate transformations, pose kinematics, velocity modeling, dynamic modeling, actuation systems, pose trajectory control, force control, and intelligent control; 11 chapters, including MATLAB simulations.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; the course notes that videos/slides are outline-style and should be paired with a textbook.",
    "publisher": "东北大学机器人科学与工程学院",
    "evidence": {
     "url": "https://www.icourse163.org/course/NEU-1003431001",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Stanford CS223A Introduction to Robotics（SEE 公开 16 讲视频 + 讲义 + 作业）",
+   "title": "Stanford CS223A Introduction to Robotics (SEE public 16 lecture videos + lecture notes + assignments)",
    "url": "https://see.stanford.edu/Course/CS223A",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Kinematics 1–2、Jacobian、Robots and Vision、Trajectory Planning、Dynamics、Control；6 次作业。",
-   "access": "SEE 免费公开视频、handouts 与作业；英文，字幕未核对。",
+   "covers": "Kinematics 1–2, Jacobian, Robots and Vision, Trajectory Planning, Dynamics, Control; 6 assignments.",
+   "access": "Publicly free videos, handouts, and assignments on SEE; in English, subtitles unchecked.",
    "publisher": "Stanford University（Oussama Khatib）",
    "evidence": {
     "url": "https://see.stanford.edu/Course/CS223A",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "SLAM 问题定义、占据栅格/特征地图、Kalman/EKF/信息滤波/粒子滤波、图优化与最小二乘、回环检测/数据关联；含讲义 PDF 与 MP4。",
-   "access": "课程站免费公开讲义与视频；英文，字幕未核对。",
+   "covers": "SLAM problem formulation, occupancy grid/feature maps, Kalman/EKF/information/particle filters, graph optimization and least squares, loop closure/data association; includes lecture note PDFs and MP4 videos.",
+   "access": "Course site publicly provides lecture notes and videos for free; English, subtitles not verified.",
    "publisher": "University of Freiburg（Cyrill Stachniss）",
    "evidence": {
     "url": "http://ais.informatik.uni-freiburg.de/teaching/ws22/mapping",
@@ -78,8 +78,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "定位与建图全流程：第 2 讲经典视觉 SLAM 框架（视觉里程计/后端优化/回环检测/建图）与 SLAM 的数学表述；第 7–8 讲视觉里程计 1–2（特征点法、直接法、光流）；第 9–10 讲后端（状态估计的概率解释、滑动窗口滤波与优化）；后续回环检测与建图章节。",
-   "access": "电子工业出版社正式商品页，纸质书定价 ¥108.0（第 2 版，2019-07，408 页，ISBN 9787121369421）；全文需购买，未购买，目录公开可核。",
+   "covers": "End-to-end localization and mapping pipeline: Lecture 2 classic visual SLAM framework (visual odometry / backend optimization / loop closure / mapping) and mathematical formulation of SLAM; Lectures 7–8 visual odometry 1–2 (feature-based methods, direct methods, optical flow); Lectures 9–10 backend (probabilistic interpretation of state estimation, sliding-window filtering and optimization); followed by chapters on loop closure and mapping.",
+   "access": "Official product page on Publishing House of Electronics Industry, print book priced at ¥108.0 (2nd ed., 2019-07, 408 pages, ISBN 9787121369421); full text requires purchase (not purchased), TOC publicly verifiable.",
    "publisher": "高翔 等，电子工业出版社",
    "reupload": false,
    "evidence": {
@@ -97,8 +97,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多传感器感知融合的估计基础：卡尔曼滤波的一维/多维推导与数值示例、扩展与无迹卡尔曼；教程正文强调“将预测与测量加权融合、对不确定度较低的一方赋更大权重”，即以卡尔曼增益做多源信息融合（该站付费书另含传感器融合专题）。",
-   "access": "作者官方站点免费中文版；中文讲解，无需注册。",
+   "covers": "Estimation foundations for multi-sensor perception fusion: 1D/multidimensional derivations and numerical examples of the Kalman filter, plus extended and unscented Kalman filters; the tutorial text emphasizes \"fusing predictions and measurements via weighted averaging, assigning higher weight to whichever has lower uncertainty\"—i.e., multi-source information fusion via Kalman gain (paid books on the same site contain dedicated chapters on sensor fusion).",
+   "access": "Free Chinese edition on the author's official site; Chinese explanation, no registration required.",
    "publisher": "kalmanfilter.net（Alex Becker）官方中文版",
    "reupload": false,
    "evidence": {
@@ -116,11 +116,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "ch1~2 初识 SLAM、ch3 三维空间刚体运动、ch4 李群与李代数、ch5 相机与图像、ch6 非线性优化、ch7_1/ch7_2 视觉里程计 1（特征点法）、ch8 视觉里程计 2（直接法/光流）、ch10 后端 2（位姿图）。",
-   "access": "第三方转载，授权未核；B 站公开可播，中文授课，页面未提供字幕，字幕未核；9 讲只到 ch10，不含 ch9、ch11 回环检测、ch12 建图、ch13 实践。",
+   "covers": "ch1–2 Introduction to SLAM, ch3 3D rigid-body motion, ch4 Lie groups and Lie algebras, ch5 cameras and images, ch6 nonlinear optimization, ch7_1/ch7_2 visual odometry 1 (feature-based methods), ch8 visual odometry 2 (direct methods/optical flow), ch10 back-end 2 (pose graph).",
+   "access": "Third-party re-upload; license unverified; publicly playable on Bilibili, taught in Chinese, page provides no subtitles (subtitles not verified); 9 lectures go only up to ch10, excluding ch9, ch11 loop closure, ch12 mapping, and ch13 practice.",
    "publisher": "高翔（原课）；B 站转载 UP 主 攻城狮之家",
    "reupload": true,
-   "official_search": "https://raw.githubusercontent.com/gaoxiang12/slambook2/master/README.md；README 正文链接列表与说明：京东书籍链接、豆瓣、第一版代码、英文版代码、百度云备份；没有免费录像链接；作者 GitHub README 只列书（京东/豆瓣）与配套代码，未列任何免费视频；B 站这套 9 讲是第三方转载，故按转载规则标注 reupload:true、授权未核，并把它限定为 ch7/8/10 的理论补充。",
+   "official_search": "https://raw.githubusercontent.com/gaoxiang12/slambook2/master/README.md; README link list and notes: JD book link, Douban, 1st-edition code, English-edition code, Baidu Netdisk backup; no free video links. The author's GitHub README only lists the book (JD/Douban) and companion code without any free videos; this 9-lecture set on Bilibili is a third-party re-upload, so per the re-upload policy it is marked reupload:true (Third-party re-upload; license unverified) and restricted to serving as a theoretical supplement for ch7/8/10.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV16t411g7FR",
     "location": "页面「视频选集（1/9）」：视觉SLAM十四讲ch1~2（01:37:39）、ch3（02:03:37）、ch4（01:34:01）、ch5（01:15:56）、ch6（01:33:16）、ch7_1（01:31:24）、ch7_2（01:08:49）、ch8（01:16:34）、ch10（01:31:32）；UP 主 攻城狮之家",
@@ -136,8 +136,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "理论部分 01–13：SLAM 简介、C++/CMake、齐次坐标、刚体旋转、针孔相机、对极约束、单应、基础矩阵/三角化、PnP、g2o 图优化；ORB-SLAM2 部分 01–20：ORB 特征、特征均匀化、匹配、词袋、地图点/关键帧/图结构、单目/双目初始化、跟踪线程、局部建图线程（新关键帧/剔除/地图点融合/关键帧剔除）、闭环检测、闭环候选验证、Sim(3)、闭环矫正与全局 BA、局部 BA、Sim3/本质图/全局优化；ORB-SLAM3 部分含多地图系统、地图融合。",
-   "access": "B 站「计算机视觉life」机构号公开合集，视频可直接播放；中文授课；页面未提供字幕轨，字幕未核；是作者课程的配套讲解，不是只给书目录。",
+   "covers": "Theory 01–13: SLAM intro, C++/CMake, homogeneous coordinates, rigid-body rotations, pinhole camera, epipolar constraint, homography, fundamental matrix/triangulation, PnP, g2o graph optimization; ORB-SLAM2 01–20: ORB features, feature uniformity, matching, bag-of-words, map points/keyframes/graph structures, monocular/stereo initialization, tracking thread, local mapping thread (new keyframes/culling/map point fusion/keyframe culling), loop detection, loop candidate verification, Sim(3), loop correction and global BA, local BA, Sim3/essential graph/global optimization; ORB-SLAM3 covers multi-map systems and map merging.",
+   "access": "Public playlist by the \"Jisuanji Shijue life\" (Computer Vision life) organizational account on Bilibili, directly playable; taught in Chinese; no subtitle track provided on the page, subtitles unchecked; companion lectures for the author's course, not just a book table of contents.",
    "publisher": "计算机视觉life（《视觉惯性 SLAM：理论与源码解析》作者团队）B 站机构号",
    "reupload": false,
    "evidence": {
@@ -150,7 +150,7 @@
  ],
  "topics": [
   {
-   "topic": "运动学/动力学",
+   "topic": "Kinematics/dynamics",
    "stage": "core",
    "zh": [
     {
@@ -171,10 +171,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文运动学由台大课讲，动力学由东北大学课补；英文一门课覆盖。"
+   "note": "In Chinese, kinematics is taught by the NTU course and dynamics is supplemented by the Northeastern University course; English covers both in one course."
   },
   {
-   "topic": "定位建图",
+   "topic": "localization & mapping",
    "stage": "core",
    "zh": [
     {
@@ -201,14 +201,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "SLAM 定义、EKF SLAM、graph-based SLAM、data association",
+     "section": "SLAM definition, EKF SLAM, graph-based SLAM, data association",
      "extent": "covered"
     }
    ],
-   "note": "英文由 Freiburg Robot Mapping 补 SLAM；中文仍无 SLAM 课程。；旧中文只有台大与东北大学的运动学/控制课，完全不含 SLAM；《视觉 SLAM 十四讲》第 2 讲给出完整框架，再用视觉里程计、后端优化、回环检测、建图四部分展开，补上中文“定位建图”。；「定位建图」至少要有四段：前端位姿估计、后端优化、回环检测、建图。video-zh-cvlife 的理论 01–13 给相机模型、对极几何、PnP、图优化；ORB-SLAM2 部分把跟踪线程、局部建图线程（新关键帧/地图点融合/关键帧剔除）、闭环检测与验证、Sim(3)、闭环矫正与全局 BA 逐段讲开；ORB-SLAM3 再补多地图与地图融合。video-zh-gao 的 ch7/8/10 只补 VO 与位姿图后端的理论视角，不能单独覆盖回环/建图，所以本项以 cvlife 为主线、高翔 9 讲为对照；已有免费 zh1（台大机器人学）负责运动学，r7-zh2（KalmanFilter 中文教程）负责滤波融合，合起来覆盖定位建图的入门全链。"
+   "note": "English fills in SLAM via Freiburg Robot Mapping; Chinese still lacked a SLAM course; old Chinese only had NTU and NEU robotics kinematics/control courses with no SLAM at all; Lecture 2 of 14 Lectures on Visual SLAM gives the full framework, followed by visual odometry, back-end optimization, loop closure, and mapping, filling in Chinese \"localization and mapping\"; \"localization and mapping\" needs at least four parts: front-end pose estimation, back-end optimization, loop closure, and mapping. video-zh-cvlife's Theory 01–13 cover camera models, epipolar geometry, PnP, and graph optimization; the ORB-SLAM2 part breaks down tracking thread, local mapping thread (new keyframes / map-point fusion / keyframe culling), loop detection & verification, Sim(3), loop correction, and global BA; ORB-SLAM3 adds multi-map and map merging. video-zh-gao's ch7/8/10 only add theoretical perspectives on VO and pose-graph back-ends and cannot cover loop closure/mapping alone, so this item uses cvlife as the main track with Gao Xiang's 9 lectures as reference; existing free zh1 (NTU Robotics) covers kinematics, and r7-zh2 (KalmanFilter Chinese tutorial) covers filtering/fusion—together covering the introductory chain of localization and mapping."
   },
   {
-   "topic": "轨迹规划",
+   "topic": "trajectory planning",
    "stage": "core",
    "zh": [
     {
@@ -225,14 +225,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Trajectory Planning 讲次",
+     "section": "Trajectory Planning lectures",
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲关节空间/笛卡尔空间轨迹。"
+   "note": "Both sides teach joint-space and Cartesian-space trajectories."
   },
   {
-   "topic": "感知融合与机器人控制",
+   "topic": "sensor fusion & robot control",
    "stage": "core",
    "zh": [
     {
@@ -259,21 +259,21 @@
    "en": [
     {
      "source": "en1",
-     "section": "Control 讲次；Robots and Vision 只作感知入门",
+     "section": "Control lectures; Robots and Vision provides only an introduction to perception",
      "extent": "partial"
     },
     {
      "source": "en2",
-     "section": "Robot Mapping：EKF SLAM、信息滤波、粒子滤波、数据关联（多传感器/多观测的概率融合）",
+     "section": "Robot Mapping: EKF SLAM, information filter, particle filter, data association (probabilistic fusion across multiple sensors/observations)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "CS223A Control 讲次：关节空间控制、PD/计算力矩控制",
+     "section": "CS223A Control lecture: joint-space control, PD/computed-torque control",
      "extent": "covered"
     }
    ],
-   "note": "控制两侧都有；多传感器感知融合没有系统教学。；机器人控制一侧由东北大学课程承担：从位姿轨迹控制到力控制与智能控制，并配 MATLAB 仿真。；感知融合一侧旧中文缺失；KalmanFilter.NET 中文教程用数值例子讲预测与测量的加权融合，即多源信息融合的核心机制，与东北大学的控制内容合起来覆盖该知识点（入门深度）。；英文侧旧记录只有 CS223A 的 Control 一讲；Robot Mapping 讲 EKF/粒子滤波与数据关联，正是多传感器概率融合的核心方法。；控制一侧由 CS223A 的 Control 讲次承担，与 Robot Mapping 的融合方法合起来覆盖“感知融合与机器人控制”。"
+   "note": "Both sides cover control; neither had systematic instruction on multi-sensor perception fusion; robot control is handled by Northeastern University's course (from pose-trajectory control to force control and intelligent control, with MATLAB simulations); the perception-fusion side was missing in old Chinese records, and the KalmanFilter.NET Chinese tutorial uses numerical examples to teach weighted fusion of prediction and measurement—the core mechanism of multi-source fusion—which combines with NEU's control content to cover this item (at introductory depth); old English records only had CS223A's Control lecture, while Robot Mapping covers EKF/particle filters and data association, the core methods of probabilistic multi-sensor fusion; control is covered by CS223A's Control lecture, combining with Robot Mapping's fusion methods to cover \"perception fusion and robot control\"."
   }
  ],
  "routes": {
@@ -308,11 +308,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 16 讲学运动学→Jacobian→视觉→轨迹规划→动力学→控制，完成 6 次作业。"
+     "read": "Follow the 16 lectures to study kinematics → Jacobian → vision → trajectory planning → dynamics → control, completing all 6 assignments."
     },
     {
      "source": "en2",
-     "read": "用 Robot Mapping 的 SLAM/EKF/图优化讲义补定位建图。"
+     "read": "Use Robot Mapping lecture notes on SLAM/EKF/graph optimization to cover localization and mapping."
     }
    ],
    "gaps": []
@@ -411,7 +411,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "机器人建模、规划与控制",
- "description": "运动学/动力学、定位建图、轨迹规划、感知融合与机器人控制。",
+ "description": "Kinematics/dynamics; localization & mapping; trajectory planning; sensor fusion & robot control",
  "applied_additions": [
   "review/pi-additions/H.4.2.json@a0eaec856f",
   "review/video-engineering-additions/H.4.2.json@4f8d06459e"

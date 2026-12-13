@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "传感器与测量系统基本特性（静态/动态/不失真）、测量误差分析、标定、电阻/电容/电感/压电/霍尔/热电/光电/超声波传感器、信号调理、测量数据处理、智能传感器、多传感器融合、抗干扰与可靠性。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；页面公开 12 单元大纲。",
+   "covers": "Basic characteristics of sensors and measurement systems (static/dynamic/distortionless), measurement error analysis, calibration, resistive/capacitive/inductive/piezoelectric/Hall/thermoelectric/photoelectric/ultrasonic sensors, signal conditioning, measurement data processing, smart sensors, multi-sensor fusion, interference immunity, and reliability.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; page publicly shows a 12-unit syllabus.",
    "publisher": "中国大学MOOC 课程团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/detail.htm?cid=1451620164",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "ADC 单/多通道采集、DMA 数据转运、I2C/SPI 读写传感器（MPU6050/OLED）、USART、PWM 驱动舵机/直流电机；提供采集与执行器接口的裸机实现。",
-   "access": "B 站免费，标题标“中文字幕”；配套资料免费下载。",
+   "covers": "Single/multi-channel ADC acquisition, DMA data transfer, I2C/SPI sensor R/W (MPU6050/OLED), USART, PWM driving servos/DC motors; provides bare-metal implementations of acquisition and actuator interfaces.",
+   "access": "Free on Bilibili, title indicates \"Chinese subtitles\"; companion materials free to download.",
    "publisher": "江协科技",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1th411z7sn",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "仪器与虚拟仪器、测量误差与不确定度、噪声、信号调理（放大/滤波/差分）、数据采集与 ADC/DAC 接口、配套实验室实验。",
-   "access": "MIT OCW 免费公开讲义、实验与习题；英文，字幕未核对。",
+   "covers": "Instruments and virtual instruments, measurement error and uncertainty, noise, signal conditioning (amplification, filtering, differential), data acquisition and ADC/DAC interfaces, and accompanying lab experiments.",
+   "access": "MIT OCW publicly provides lecture notes, labs, and exercises free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS / Nuclear Science and Engineering",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/",
@@ -56,13 +56,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Embedded Systems - Shape The World（UT Austin，免费在线教材）",
+   "title": "Embedded Systems - Shape The World (UT Austin, free online textbook)",
    "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "ADC 数据采集、DAC/声音、PWM、LCD、中断、UART；提供采集与执行器接口的裸机实现。",
-   "access": "免费电子教材；英文；实验需 Cortex-M 板卡。",
+   "covers": "ADC data acquisition, DAC/audio, PWM, LCD, interrupts, UART; provides bare-metal implementations of acquisition and actuator interfaces.",
+   "access": "Free digital textbook; in English; labs require a Cortex-M board.",
    "publisher": "Jonathan Valvano & Ramesh Yerraballi, UT Austin",
    "evidence": {
     "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/",
@@ -73,13 +73,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Introduction to Microcontrollers and Embedded Systems（Auburn University MECH 4240/50 课程讲义，David Beale）",
+   "title": "Introduction to Microcontrollers and Embedded Systems (Auburn University MECH 4240/50 lecture notes, David Beale)",
    "url": "https://www.eng.auburn.edu/~dbeale/MECH4240-50/Introduction%20to%20Microcontrollers%20and%20Embedded%20Systems.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "总线：UART（第 87 页起）、SPI（95 页起）、I2C（102 页起）、CAN Bus（108 页起）、OneWire（110 页起）的信号与时序；执行器与软硬件接口：微控制器与传感器/执行器的接口电路、滤波与控制、Load Cells（122 页）、Electric Motors 步进电机与直流电机（125–133 页）、Thermocouples（134 页）。",
-   "access": "Auburn 大学课程站免费 PDF（英文，约 140 页）；无注册。",
+   "covers": "Buses: signals and timing for UART (from p. 87), SPI (from p. 95), I2C (from p. 102), CAN Bus (from p. 108), and OneWire (from p. 110); actuators and hardware-software interfacing: interfacing circuits between microcontrollers and sensors/actuators, filtering and control, Load Cells (p. 122), Electric Motors—stepper and DC motors (pp. 125–133), and Thermocouples (p. 134).",
+   "access": "Free PDF on an Auburn University course site (English, approx. 140 pages); no registration required.",
    "publisher": "Auburn University（MECH 4240/50 课程，David Beale）",
    "reupload": false,
    "evidence": {
@@ -92,7 +92,7 @@
  ],
  "topics": [
   {
-   "topic": "测量",
+   "topic": "Measurement",
    "stage": "core",
    "zh": [
     {
@@ -108,10 +108,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从测量系统与静态/动态特性讲起。"
+   "note": "Both sides start from measurement systems and static/dynamic characteristics."
   },
   {
-   "topic": "校准",
+   "topic": "calibration",
    "stage": "core",
    "zh": [
     {
@@ -123,14 +123,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "测量误差/不确定度与实验校准",
+     "section": "Measurement error/uncertainty and experimental calibration",
      "extent": "covered"
     }
    ],
-   "note": "中文有标定专节；英文通过实验做校准。"
+   "note": "Chinese has a dedicated section on calibration; English teaches calibration through labs."
   },
   {
-   "topic": "误差",
+   "topic": "error analysis",
    "stage": "core",
    "zh": [
     {
@@ -146,10 +146,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲误差来源与不确定度。"
+   "note": "Both sides teach error sources and uncertainty."
   },
   {
-   "topic": "总线",
+   "topic": "buses",
    "stage": "core",
    "zh": [
     {
@@ -161,19 +161,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "UART；无 I2C/SPI 章",
+     "section": "UART; no I2C/SPI chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "SPI Signals（95 页起）、I2C Signals（102 页起）、CAN Bus（108 页起）、UART/OneWire 对照",
+     "section": "SPI Signals (from p. 95), I2C Signals (from p. 102), CAN Bus (from p. 108), UART/OneWire comparison",
      "extent": "covered"
     }
    ],
-   "note": "中文有 I2C/SPI 动手；英文教材只有 UART，I2C/SPI 总线缺。；旧英文材料只有 UART，没有 I2C/SPI/CAN；这份课程讲义按总线逐类讲信号线、时序与典型接法，把数字总线补全。"
+   "note": "Chinese has hands-on I2C/SPI; the English textbook only had UART and lacked I2C/SPI buses; old English materials only covered UART without I2C/SPI/CAN; these course lecture notes explain signal lines, timing, and typical wiring bus by bus, completing digital buses."
   },
   {
-   "topic": "采集",
+   "topic": "data acquisition",
    "stage": "core",
    "zh": [
     {
@@ -185,14 +185,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Data acquisition 与 ADC/DAC 接口；6.071J lab",
+     "section": "Data acquisition and ADC/DAC interfacing; 6.071J lab",
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖采样/量化/ADC 接口。"
+   "note": "Both sides cover sampling / quantization / ADC interfacing."
   },
   {
-   "topic": "执行器和软硬件接口",
+   "topic": "actuators & hardware-software interfaces",
    "stage": "core",
    "zh": [
     {
@@ -204,16 +204,16 @@
    "en": [
     {
      "source": "en2",
-     "section": "PWM/DAC 输出与硬件接口；执行器理论未讲",
+     "section": "PWM/DAC output and hardware interfacing; actuator theory is not covered",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Electric Motors（步进电机 125 页、直流电机 131 页）、Load Cells、Thermocouples，以及“circuits for interfacing microcontrollers with sensors and actuators”的接口电路与滤波章节",
+     "section": "Electric Motors (stepper motors p. 125, DC motors p. 131), Load Cells, Thermocouples, and interface circuits and filtering chapters in \"circuits for interfacing microcontrollers with sensors and actuators\"",
      "extent": "covered"
     }
    ],
-   "note": "中文有电机 PWM 实验；两侧都没有执行器选型/驱动电路/闭环接口的系统教学。；旧英文只用 PWM/DAC 输出举例，没有执行器本身的类型与驱动；该讲义讲步进/直流电机的驱动方式与接口电路，并把传感器接口、滤波与控制放在同一门课里，覆盖“执行器和软硬件接口”。"
+   "note": "Chinese has motor PWM labs; neither side had systematic instruction on actuator selection, drive circuits, or closed-loop interfaces; old English only used PWM/DAC output as examples without actuator types or drivers themselves; these lecture notes teach drive methods and interface circuits for stepper/DC motors and place sensor interfacing, filtering, and control in the same course, covering \"actuators and hardware-software interfaces\"."
   }
  ],
  "routes": {
@@ -236,11 +236,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按测量/误差/噪声→信号调理→数据采集/ADC 学习，完成 lab。"
+     "read": "Study measurement/errors/noise → signal conditioning → data acquisition/ADC, completing the labs."
     },
     {
      "source": "en2",
-     "read": "补 DAC/PWM/ADC 的裸机实现与串口。"
+     "read": "Cover bare-metal implementation of DAC/PWM/ADC and serial UART."
     },
     {
      "source": "r7-en1",
@@ -281,7 +281,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "传感器与接口",
- "description": "测量、校准、误差、总线、采集、执行器和软硬件接口。",
+ "description": "Measurement; calibration; error analysis; buses; data acquisition; actuators & hardware-software interfaces",
  "applied_additions": [
   "review/pi-additions/H.3.3.json@dd65b7dc76"
  ]

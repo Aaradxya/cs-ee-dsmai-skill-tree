@@ -2,12 +2,12 @@
  "id": "M.6.6",
  "resource": {
   "tier": "website",
-  "title": "Introduction to Queueing Theory for Computer Scientists — A Mini Course（Prof. Raj Jain, Washington University in St. Louis；含讲义幻灯片与讲座录音）",
+  "title": "Introduction to Queueing Theory for Computer Scientists — A Mini Course (Prof. Raj Jain, Washington University in St. Louis; includes lecture slides and audio recordings)",
   "url": "https://www.cse.wustl.edu/~jain/queue/index.html",
   "lang": "en",
   "free": true,
-  "access": "免费公开：课程主页列出每次课的主题，点标题即可下载幻灯片、听讲座录音；另有 Homework、Quiz、教材勘误链接。无需注册，也无视频托管平台依赖。",
-  "covers": "Kendall 记号、到达/服务分布、随机过程与生灭过程、M/M/1、M/M/m、M/M/m/B、开放/闭合排队网络与乘积形式解、操作定律（利用率、流量、Little、响应时间、瓶颈）、Mean Value Analysis 的步骤与假设，目录均有对应条目。为计算机系统性能估算入门小课，不覆盖一般 G/G/1、重尾与高级调度理论。"
+  "access": "Free and public: course homepage lists each session's topic, with click-to-download slides and lecture audio recordings; also includes Homework, Quiz, and textbook errata links. No registration required and no dependency on video-hosting platforms.",
+  "covers": "Kendall notation, arrival/service distributions, stochastic processes and birth-death processes, M/M/1, M/M/m, M/M/m/B, open/closed queueing networks and product-form solutions, operational laws (utilization, throughput, Little's Law, response time, bottlenecks), and steps and assumptions of Mean Value Analysis — all with corresponding entries in the TOC. An introductory mini-course on computer system performance estimation; does not cover general G/G/1, heavy tails, or advanced scheduling theory."
  },
  "zh_alt": {
   "tier": "video",
@@ -15,8 +15,8 @@
   "url": "https://www.bilibili.com/video/BV1u94y1f76x/",
   "lang": "zh",
   "free": true,
-  "access": "B 站免费课程录像，中文授课；字幕未核对。UP 主 yishuaichen 自述为该课程录像；北交大官网可核对同名教师陈一帅及其讲授这门课，尚未取得学校官网到该 B 站账号的直接链接，发布者身份据此保留限定。链接从 M/M/1 一讲进入，按合集顺序学习。",
-  "covers": "合集包含泊松/马尔可夫过程、Kendall 记号、M/M/1、多服务台与损失系统、Little 定律、电话网性能与 Python 仿真。中文目录未见 Jackson 网络和闭合网络 MVA，不把单队列平均值计算等同于 MVA；这两部分读英文小课。"
+  "access": "Free course recordings on Bilibili, taught in Chinese; subtitles unchecked. Uploader yishuaichen states it is a recording of this course; BJTU's official site confirms an instructor of the same name, Chen Yishuai, teaching this course, though no direct link from the university site to this Bilibili account has been obtained, so publisher identity remains qualified. Link enters at the M/M/1 lecture; follow the playlist in order.",
+  "covers": "The playlist covers Poisson/Markov processes, Kendall notation, M/M/1, multi-server and loss systems, Little's law, telephone network performance, and Python simulation. Neither Jackson networks nor closed-network MVA appears in the Chinese outline, and single-queue mean-value calculations are not equated with MVA; those two parts should be read in the English mini-course."
  },
  "courses": [
   {

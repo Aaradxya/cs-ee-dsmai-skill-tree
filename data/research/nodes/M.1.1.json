@@ -6,7 +6,7 @@
   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/LimitsIntro.aspx",
   "lang": "en",
   "free": true,
-  "covers": "数列/函数极限的直观定义、单侧极限、无穷极限与无穷远处极限、极限运算法则、连续性、介值定理、ε-δ 精确定义；紧致区间上的最值定理（EVT）在本章未单列，只在连续性/应用章节涉及。",
+  "covers": "Intuitive definitions of limits of sequences/functions, one-sided limits, infinite limits and limits at infinity, limit laws, continuity, the Intermediate Value Theorem, and the precise ε-δ definition; the Extreme Value Theorem (EVT) on compact intervals is not listed separately in this chapter and is only touched upon in the continuity/applications chapters.",
   "verified": true
  },
  "zh_alt": null,

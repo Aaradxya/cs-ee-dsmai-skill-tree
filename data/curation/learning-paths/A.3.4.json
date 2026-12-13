@@ -1,7 +1,7 @@
 {
  "id": "A.3.4",
  "name": "推荐系统",
- "description": "召回/排序、协同过滤、上下文、反馈偏差、多目标与在线实验。",
+ "description": "Retrieval/ranking; collaborative filtering; context; feedback bias; multi-objective optimization & online experiments",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "中文推荐系统章：召回率/命中率等排序评估、矩阵分解、AutoRec、NeuralCF、序列感知推荐、因子分解机、深度因子分解机、神经协同过滤与特征丰富模型；以 MovieLens 数据实操。",
-   "access": "免费在线阅读与 notebook。",
+   "covers": "Chinese recommender systems chapter: ranking evaluation such as recall/hit rate, matrix factorization, AutoRec, NeuralCF, sequence-aware recommendation, factorization machines, deep factorization machines, neural collaborative filtering, and feature-rich models; hands-on practice with MovieLens data.",
+   "access": "Free online reading and notebooks.",
    "publisher": "d2l.ai 中文版",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/chapter_recommender-systems/index.html",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "开源中文教程（在线阅读版）：协同过滤、向量召回、序列召回、特征交叉、多目标建模（3.4.1 基础结构演进、3.4.2 任务依赖建模含 ESMM/ESM2 与样本选择偏差、3.4.3 多目标损失融合）、多场景建模、重排多样性、生成式推荐与生产级系统（10.3 离线流水线、10.4 在线流程）。",
-   "access": "免费在线阅读（datawhalechina.github.io/fun-rec）与 GitHub 源码，无注册；中文。",
+   "covers": "Open-source Chinese tutorial (online reading version): collaborative filtering, vector retrieval, sequential retrieval, feature crossing, multi-objective modeling (3.4.1 evolution of base architectures, 3.4.2 task dependency modeling including ESMM/ESM2 and sample selection bias, 3.4.3 multi-objective loss fusion), multi-scenario modeling, reranking diversity, generative recommendation, and production-grade systems (10.3 offline pipelines, 10.4 online workflows).",
+   "access": "Free online reading (datawhalechina.github.io/fun-rec) and GitHub source code, no registration required; in Chinese.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://github.com/datawhalechina/fun-rec",
@@ -67,7 +67,7 @@
    "free": false,
    "role": "supplement",
    "covers": "Online experiments and evaluation design: Module 2 Basic Prediction and Recommendation Metrics; Module 3 Beyond Basic Evaluation（Additional Item and List-Based Metrics、Experimental Protocols、Unary Data Evaluation、Temporal Evaluation）; Module 4 Online Evaluation（Introduction to Online Evaluation and User Studies、Usage Logs and Analysis、A/B Studies (Field Experiments)、User-Centered Evaluation）; Module 5 Evaluation Design.",
-   "access": "Coursera 需注册；可旁听（audit）部分材料，证书与作业需付费，具体价格未核对（页面显示 Join for Free）。英文授课。",
+   "access": "Coursera registration required; partial materials free to audit, certificates and assignments require payment, exact price unchecked (page displays \"Join for Free\"). Taught in English.",
    "publisher": "University of Minnesota / Coursera（instructor: Michael D. Ekstrand）",
    "reupload": false,
    "evidence": {
@@ -85,8 +85,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多目标的建模基础（多任务学习）：多个任务共享结构、任务间关系与迁移、多任务模型的设计与训练；课程说明写明讲 multiple tasks 的设定、如何利用任务结构更高效地学习，并配四次作业与课程项目。",
-   "access": "课程站点公开 syllabus 与讲义/作业（免费）；讲座在 Canvas/Panopto 录制，是否公开可播未逐条核对；英文。",
+   "covers": "Modeling foundations for multiple objectives (multi-task learning): shared structure across multiple tasks, inter-task relationships and transfer, and design and training of multi-task models; the course description states it covers multi-task setups and how to leverage task structure for more efficient learning, accompanied by four assignments and a course project.",
+   "access": "Course site publicly provides syllabus and lecture notes/assignments (free); lectures are recorded on Canvas/Panopto, not verified one by one whether publicly playable; English.",
    "publisher": "Stanford University（Chelsea Finn）",
    "reupload": false,
    "evidence": {
@@ -104,8 +104,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "反馈偏差：5.2 隐式反馈与排序模型、5.2.1 实例重加权（处理只观测到正反馈造成的样本偏差）、5.4 推荐系统评估；第10章 个性化的后果：10.1 多样性度量、10.2 信息茧房/多样性与极端化（反馈回路的后果）、10.6.3 校准、10.7 公平性、10.8 推荐中的性别偏差案例。",
-   "access": "作者在课程网站免费提供 draft PDF（与 CSE258 教材配套）；英文；无需注册。",
+   "covers": "Feedback bias: 5.2 Implicit Feedback and Ranking Models, 5.2.1 Instance Reweighting (handling sample bias from observing only positive feedback), 5.4 Recommender System Evaluation; Ch. 10 Consequences of Personalization: 10.1 Diversity Metrics, 10.2 Filter Bubbles / Diversity and Polarization (consequences of feedback loops), 10.6.3 Calibration, 10.7 Fairness, 10.8 Gender Bias Case Study in Recommendation.",
+   "access": "Author provides free draft PDF on the course website (accompanying the CSE258 textbook); in English; no registration required.",
    "publisher": "Julian McAuley / UC San Diego（Cambridge University Press 出版，draft 免费）",
    "reupload": false,
    "evidence": {
@@ -123,8 +123,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "概要 03 AB 测试（分层实验、同层互斥不同层正交、Holdout、推全与反转实验）；排序 01 多目标排序模型、02 MMoE、03 预估分数融合；另有召回、交叉结构、用户行为序列、多样性、冷启动各讲。",
-   "access": "作者课程仓库免费提供讲义 PDF、幻灯片和每讲的 B 站与 YouTube 链接；B 站账号 ShusenWang 标注自制；中文授课，字幕未核对。",
+   "covers": "Overview 03 A/B testing (layered experiments, mutually exclusive within a layer and orthogonal across layers, Holdout, full rollout and reversal experiments); Ranking 01 multi-objective ranking models, 02 MMoE, 03 predicted score fusion; plus dedicated lectures on retrieval/candidate generation, feature-crossing architectures, user behavior sequences, diversity, and cold start.",
+   "access": "Author's course repository freely provides lecture note PDFs, slides, and Bilibili/YouTube links per lecture; Bilibili account ShusenWang is labeled original; taught in Chinese, subtitles unchecked.",
    "publisher": "王树森（作者本人账号与 GitHub 仓库）",
    "reupload": false,
    "evidence": {
@@ -137,7 +137,7 @@
  ],
  "topics": [
   {
-   "topic": "召回/排序",
+   "topic": "Retrieval/ranking",
    "stage": "core",
    "zh": [
     {
@@ -161,7 +161,7 @@
    "note": ""
   },
   {
-   "topic": "协同过滤",
+   "topic": "collaborative filtering",
    "stage": "core",
    "zh": [
     {
@@ -180,7 +180,7 @@
    "note": ""
   },
   {
-   "topic": "上下文",
+   "topic": "context",
    "stage": "core",
    "zh": [
     {
@@ -199,7 +199,7 @@
    "note": ""
   },
   {
-   "topic": "反馈偏差",
+   "topic": "feedback bias",
    "stage": "core",
    "zh": [
     {
@@ -216,7 +216,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "不在课程讲次内",
+     "section": "Not included in course lectures",
      "extent": "partial"
     },
     {
@@ -225,10 +225,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有曝光/位置偏差、倾向得分等反馈偏差专题。；fun-rec 3.4.2 明确把“曝光→点击→转化”链路带来的样本选择偏差作为问题提出，并给出 ESMM/ESM2 用全空间建模消除偏差的做法，属于推荐系统语境下对反馈偏差的教学；原先记的“未系统覆盖”可以更新。；PML 用 5.2.1 讲“只观测到正反馈”如何造成偏差以及实例重加权的处理，用第10章讲反馈回路造成的信息茧房、多样性与校准问题；CSE258 原课不讲这些，故由同一作者的免费教材补齐。"
+   "note": "Neither side has a dedicated topic on exposure/position bias, propensity scores, or feedback bias.; fun-rec 3.4.2 explicitly frames sample selection bias induced by the \"impression → click → conversion\" chain as a core problem and presents ESMM/ESM2 using entire-space modeling to eliminate bias, constituting instruction on feedback bias in a recommender-systems context; the prior note of \"not systematically covered\" can be updated.; PML uses 5.2.1 to explain how \"observing only positive feedback\" causes bias and how instance reweighting addresses it, and uses Ch. 10 to cover filter bubbles, diversity, and calibration caused by feedback loops; the original CSE258 course does not cover these, so the same author's free textbook fills the gap."
   },
   {
-   "topic": "多目标与在线实验",
+   "topic": "multi-objective optimization & online experiments",
    "stage": "core",
    "zh": [
     {
@@ -250,7 +250,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "未覆盖多目标与在线 A/B",
+     "section": "Does not cover multi-objective optimization or online A/B testing",
      "extent": "partial"
     },
     {
@@ -260,11 +260,11 @@
     },
     {
      "source": "r7-en2",
-     "section": "CS330 multi-task learning：多任务共享结构、任务关系与知识迁移",
+     "section": "CS330 multi-task learning: multi-task shared structure, task relationships, and knowledge transfer",
      "extent": "covered"
     }
    ],
-   "note": "两边都只有离线评估；多目标与在线实验缺课。；多目标侧已有系统章节（共享底层到多任务塔、任务依赖、损失融合），但在线实验（A/B 分流、实验设计、显着性）在 fun-rec 里只有 10.4 在线推理流程，没有实验方法；中文侧只找到 Udacity A/B 课程的中文字幕转载，故这一项只能记 partial。；Coursera 这门评估课把在线实验作为独立模块：实验设计、日志分析、A/B 现场实验与以用户为中心的评估各有视频单元，补上 CSE258 没有的在线实验部分。；推荐系统的多目标排序本质上是多任务学习（MMoE/PLE 一类共享底层结构），CS330 系统讲多任务学习的建模与训练，作为“多目标”的英文算法基础与 Coursera 的在线实验合起来覆盖这个合并知识点（CS330 本身不是推荐系统课，见 explanation 的限定）。；多目标由三讲排序课讲模型结构与分数融合，在线实验由 AB 测试一讲讲分层实验与 Holdout；fun-rec 3.4 作文字补充。"
+   "note": "Both sides only have offline evaluation; multi-objective optimization and online experimentation lack courses.; On the multi-objective side, systematic chapters already exist (shared bottom to multi-task towers, task dependencies, loss fusion), while on online experimentation (A/B splitting, experiment design, significance), fun-rec only has 10.4 online inference flow without experimental methodology; on the Chinese side, only a Chinese-subtitled re-upload of the Udacity A/B course was found, so this item can only be marked partial.; This Coursera evaluation course treats online experimentation as a standalone module: experiment design, log analysis, A/B field experiments, and user-centric evaluation each have video units, filling in the online experimentation part missing from CSE258.; Multi-objective ranking in recommender systems is essentially multi-task learning (shared-bottom architectures like MMoE/PLE); CS330 systematically teaches modeling and training for multi-task learning, serving as the English algorithmic foundation for \"multi-objective\" and combining with Coursera's online experimentation to cover this merged topic (CS330 itself is not a recommender systems course, see the qualification in explanation).; For multi-objective, three ranking lectures cover model architectures and score fusion; for online experimentation, an A/B testing lecture covers stratified experiments and holdouts; fun-rec 3.4 serves as a textual supplement."
   }
  ],
  "routes": {

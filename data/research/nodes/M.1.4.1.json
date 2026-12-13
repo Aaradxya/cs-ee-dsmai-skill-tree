@@ -6,7 +6,7 @@
   "url": "https://openstax.org/books/calculus-volume-3/pages/4-introduction",
   "lang": "en",
   "free": true,
-  "covers": "第 4 章：多元函数与极限（4.1–4.2）、偏导数（4.3）、切平面与全微分（4.4）、链式法则与隐函数求导（4.5）、方向导数与梯度（4.6）；逆函数定理属于高等微积分内容，本章未涉及。",
+  "covers": "Ch. 4: multivariate functions and limits (4.1–4.2), partial derivatives (4.3), tangent planes and total differentials (4.4), chain rule and implicit differentiation (4.5), directional derivatives and gradients (4.6); the inverse function theorem belongs to advanced calculus and is not covered in this chapter.",
   "verified": true
  },
  "zh_alt": null,

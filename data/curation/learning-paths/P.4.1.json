@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Cooperative Software Development（Amy J. Ko, University of Washington，免费在线教材，14 章）",
+   "title": "Cooperative Software Development (Amy J. Ko, University of Washington, free online textbook, 14 chapters)",
    "url": "https://faculty.washington.edu/ajko/books/cooperative-software-development/",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对 14 章：1 History、2 Organizations、3 Communication、4 Productivity、5 Quality、6 Requirements、7 Architecture、8 Specifications、9 Process、10 Comprehension、11 Verification、12 Monitoring、13 Evolution、14 Debugging。覆盖生命周期（History/Process/Evolution）、工程原则（Productivity/Quality）与团队协作（Organizations/Communication）；书聚焦软件工程的社会与组织面，具体敏捷框架（Scrum/Kanban）不在可核的目录里。",
-   "access": "免费在线阅读（HTML，1st edition），无需注册；无视频。",
+   "covers": "Verified 14 chapters in TOC: 1 History, 2 Organizations, 3 Communication, 4 Productivity, 5 Quality, 6 Requirements, 7 Architecture, 8 Specifications, 9 Process, 10 Comprehension, 11 Verification, 12 Monitoring, 13 Evolution, 14 Debugging. Covers lifecycle (History/Process/Evolution), engineering principles (Productivity/Quality), and team collaboration (Organizations/Communication); the book focuses on the social and organizational aspects of software engineering, and specific agile frameworks (Scrum/Kanban) do not appear in the verifiable TOC.",
+   "access": "Free online reading (HTML, 1st edition), no registration required; no videos.",
    "publisher": "Amy J. Ko（University of Washington）",
    "evidence": {
     "url": "https://faculty.washington.edu/ajko/books/cooperative-software-development/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "The Scrum Guide（Sutherland & Schwaber，官方免费网页版）",
+   "title": "The Scrum Guide (Sutherland & Schwaber, official free web edition)",
    "url": "https://scrumguides.org/scrum-guide.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "Scrum 的官方定义：Scrum Definition、Theory（透明/检视/适应）、Values、Scrum Team、Events（Sprint、Planning、Daily、Review、Retrospective）、Artifacts 与承诺。补“迭代/敏捷”的具体方法。",
-   "access": "免费网页版（另有 PDF 与多语言版本），无需注册。",
+   "covers": "Official definition of Scrum: Scrum Definition, Theory (transparency/inspection/adaptation), Values, Scrum Team, Events (Sprint, Planning, Daily, Review, Retrospective), and Artifacts with commitments. Supplies concrete methodology for 'iterative/agile' development.",
+   "access": "Free web edition (plus PDF and multilingual versions), no registration required.",
    "publisher": "Jeff Sutherland、Ken Schwaber（Scrum Guides 官方站）",
    "evidence": {
     "url": "https://scrumguides.org/scrum-guide.html",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": null,
    "role": "alternative",
-   "covers": "课程概述原文：这是一门导论性课程，“全面介绍软件工程所涉及的各方面知识，包括软件过程、软件需求、结构化分析和设计方法、面向对象分析和设计方法、敏捷开发方法、软件测试、软件项目管理、软件开发工具和环境”；含小型软件项目实践。本节点用其“软件过程/敏捷开发方法/项目管理”部分；页面没有分讲大纲。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Course overview verbatim: this is an introductory course \"comprehensively introducing all aspects of knowledge involved in software engineering, including software processes, software requirements, structured analysis and design methods, object-oriented analysis and design methods, agile development methods, software testing, software project management, and software development tools and environments\", accompanied by a small software project practicum. This node uses its \"software processes / agile development methods / project management\" portions; the page has no lecture-by-lecture syllabus.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "北京大学 / 中国大学MOOC（高等教育出版社）",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "课程页引述的教材目录：第 1 章 软件工程概述、第 2 章 软件过程、第 3 章 软件需求工程、第 4 章 结构化开发方法、第 5 章 面向对象开发方法、第 6 章 编码实现、第 7 章 软件测试、第 8 章 软件集成/交付与部署、第 9 章 软件开发工具和环境、第 10 章 软件维护和演化、第 11 章 软件项目管理；现代部分第 12 章 敏捷开发方法、第 13 章 群体化开发方法-开源和众包、第 14 章 DevOps 方法；前沿部分第 15–19 章。本节点用第 1、2、11、12、13、14 章（概述/过程/项目管理/敏捷/群体化/DevOps）。",
-   "access": "教材需购买（北京大学出版社，2024；课程页未标价，未购买）；章节表引自课程页“参考资料”段，未打开书页正文。",
+   "covers": "Textbook table of contents cited on the course page: Ch 1 Overview of Software Engineering, Ch 2 Software Processes, Ch 3 Software Requirements Engineering, Ch 4 Structured Development Methods, Ch 5 Object-Oriented Development Methods, Ch 6 Coding Implementation, Ch 7 Software Testing, Ch 8 Software Integration, Delivery, and Deployment, Ch 9 Software Development Tools and Environments, Ch 10 Software Maintenance and Evolution, Ch 11 Software Project Management; Modern part Ch 12 Agile Development Methods, Ch 13 Crowd-Based Development Methods - Open Source and Crowdsourcing, Ch 14 DevOps Methods; Frontier part Ch 15-19. This node uses Chapters 1, 2, 11, 12, 13, and 14 (overview/processes/project management/agile/crowd-based/DevOps).",
+   "access": "Textbook requires purchase (Peking University Press, 2024; price not listed on course page, not purchased); chapter list cited from the course page's \"References\" section without opening the book's body pages.",
    "publisher": "北京大学出版社（“101 计划”软件工程课程主教材）",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -78,8 +78,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "第二章 软件过程（2.1 软件过程、2.2 软件测试）；第九章 软件生命周期模型（9.1 软件生命周期模型）；第十章 软件项目管理（10.1 基本概念、10.2 知识体系、10.3 范围管理、10.4 组织结构、10.5 时间管理、10.6 成本管理）；另有需求、面向对象、维护等章。",
-   "access": "中国大学MOOC 页面只有课程概述与授课大纲，本轮未确认注册入口、当前学期是否开放及免费状态，free 置 null，条件待核；大纲可用于核对讲次。",
+   "covers": "Chapter 2 Software Processes (2.1 Software Processes, 2.2 Software Testing); Chapter 9 Software Lifecycle Models (9.1 Software Lifecycle Models); Chapter 10 Software Project Management (10.1 Basic Concepts, 10.2 Body of Knowledge, 10.3 Scope Management, 10.4 Organizational Structure, 10.5 Time Management, 10.6 Cost Management); plus chapters on requirements, object-orientation, maintenance, etc.",
+   "access": "Chinese University MOOC page only shows course overview and syllabus; registration entry, current term availability, and free status were not confirmed in this round, so free is set to null with conditions pending verification; syllabus can be used to verify lecture topics.",
    "publisher": "东北大学《软件工程》课程团队（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -97,8 +97,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "1.4.1 基本原理：推迟实现、逐步求精、分解与抽象、信息隐蔽、质量保证；1.4.2 Boehm 软件工程 7 条基本原则：分阶段开发、阶段评审、严格产品控制、先进程序设计技术、明确责任、开发人员少而精、不断改进开发过程。",
-   "access": "阿里云开发者社区公开书摘全文，无需注册；中文；是教材节选，不是视频课程。",
+   "covers": "1.4.1 Fundamental Principles: deferring implementation, stepwise refinement, decomposition and abstraction, information hiding, quality assurance; 1.4.2 Boehm's 7 Basic Principles of Software Engineering: phased development, phase reviews, strict product control, modern programming techniques, clear accountability, small/elite dev teams, continuous process improvement.",
+   "access": "Full text of a book excerpt publicly available on Alibaba Cloud Developer Community, no registration required; Chinese; textbook excerpt, not a video course.",
    "publisher": "窦万峰《软件工程方法与实践》；华章出版社书摘，阿里云开发者社区发布",
    "reupload": false,
    "evidence": {
@@ -116,8 +116,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "如何找可做的 issue（good first issue/help wanted）、先读贡献指南与沟通渠道、fork 仓库、克隆、建主题分支、提交信息写法、推送、发 pull request、回应维护者评审与修改、礼貌跟进；维护者/贡献者角色与协作规范。",
-   "access": "GitHub 官方文档简体中文，免费；网页教程，不是视频课程。",
+   "covers": "How to find approachable issues (good first issue / help wanted), reading contributing guidelines and communication channels first, forking the repo, cloning, creating a topic branch, writing commit messages, pushing, opening a pull request, responding to maintainer reviews and making revisions, and polite follow-up; maintainer/contributor roles and collaboration norms.",
+   "access": "Official GitHub documentation in Simplified Chinese, free; web tutorial, not a video course.",
    "publisher": "GitHub, Inc.（官方文档）",
    "reupload": false,
    "evidence": {
@@ -135,8 +135,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "软件生命周期过程；瀑布型过程模型及其风险/缺点；迭代型过程模型（迭代#1–#3、可在细化所有需求前启动开发）；特殊过程模型。",
-   "access": "上海交大课程站公开 PDF，无需注册；中文；课程讲义，不是视频。",
+   "covers": "Software lifecycle processes; waterfall process model and its risks/drawbacks; iterative process model (Iterations #1–#3, enabling development to start before all requirements are fully refined); specialized process models.",
+   "access": "Public PDF on an SJTU course site, no registration required; in Chinese; lecture notes, not video.",
    "publisher": "上海交通大学 沈备军（软件过程与管理课程）",
    "reupload": false,
    "evidence": {
@@ -154,8 +154,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "统一软件过程 RUP（风险驱动、基于 UML/构件、迭代递增）；敏捷过程 Agile Process（XP、Scrum、MSF）；选择和实施软件过程；评估软件过程。",
-   "access": "上海交大课程站公开 PDF，无需注册；中文；课程讲义，不是视频。",
+   "covers": "Rational Unified Process RUP (risk-driven, UML/component-based, iterative and incremental); Agile Process (XP, Scrum, MSF); selecting and implementing software processes; assessing software processes.",
+   "access": "Public PDF on an SJTU course site, no registration required; in Chinese; lecture notes, not video.",
    "publisher": "上海交通大学 沈备军（软件过程与管理课程）",
    "reupload": false,
    "evidence": {
@@ -173,8 +173,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "软件项目中人的特征；激励机制；团队建设；团队结构；沟通管理（对应 PMBOK 人力资源管理/沟通管理）；如何让小组成员合作、达到 1+1>2。",
-   "access": "上海交大课程站公开 PDF，无需注册；中文；课程讲义，不是视频。",
+   "covers": "Human characteristics in software projects; motivation mechanisms; team building; team structure; communication management (corresponding to PMBOK human resource management / communication management); how to enable team members to collaborate and achieve 1+1>2 synergy.",
+   "access": "Public PDF on an SJTU course site, no registration required; in Chinese; lecture notes, not video.",
    "publisher": "上海交通大学 沈备军（软件过程与管理课程）",
    "reupload": false,
    "evidence": {
@@ -187,7 +187,7 @@
  ],
  "topics": [
   {
-   "topic": "生命周期",
+   "topic": "Lifecycle",
    "stage": "core",
    "zh": [
     {
@@ -213,10 +213,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧靠教材章节（章节表可核，正文未打开）；英文侧是免费正文。；SJTU 第1讲把「软件生命周期过程」与瀑布/迭代模型讲开，并明确瀑布难以适应快速变化需求、迭代可在细化所有需求前启动；第2讲再用 RUP 说明迭代递增怎么落地。北大/东北大学 MOOC 的对应讲次可作扩展，但 free 已置 null，条件待核；免费正文由这两份公开 PPT 承担。"
+   "note": "Chinese relies on textbook chapters (chapter list verifiable, body text unopened); English has free body text; SJTU Lecture 1 introduces \"software lifecycle processes\" and waterfall/iterative models, explicitly noting that waterfall struggles with rapidly changing requirements while iterative development can start before all requirements are refined; Lecture 2 then uses RUP to show how iterative-incremental development is put into practice. Corresponding lectures from PKU/NEU MOOCs can serve as extensions, though free is set to null with conditions pending verification; free body text is carried by these two public slide decks."
   },
   {
-   "topic": "迭代/敏捷",
+   "topic": "iterative/agile processes",
    "stage": "core",
    "zh": [
     {
@@ -238,19 +238,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "Scrum Definition、Events（Sprint/Planning/Review/Retrospective）与 Artifacts",
+     "section": "Scrum Definition, Events (Sprint/Planning/Review/Retrospective), and Artifacts",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Chapter 9 Process（目录可核，具体敏捷框架未核）",
+     "section": "Chapter 9 Process (verified in TOC; specific agile frameworks unverified)",
      "extent": "partial"
     }
    ],
-   "note": "英文侧 Amy Ko 书的 Process 章没有出现 Scrum/Kanban 字样（落地页检索），故用 Scrum Guide 补具体框架。；SJTU 第2讲把 RUP 的迭代递增与敏捷 XP/Scrum/MSF 放在同一讲，并单列「选择和实施软件过程」，正好覆盖「迭代/敏捷」及怎么选；北大第8周的敏捷概述/XP/Scrum 可作扩展，但 free 已置 null，条件待核。已有 en2（Scrum Guide）可补 Scrum 角色/事件细节。"
+   "note": "The Process chapter of Amy Ko's English book does not mention Scrum/Kanban (verified via landing-page search), so the Scrum Guide fills in concrete frameworks; SJTU Lecture 2 puts RUP's iterative-incremental model alongside agile XP/Scrum/MSF in the same lecture and includes a dedicated \"Selecting and Implementing a Software Process\" section, cleanly covering \"iterative/agile\" and how to choose; PKU Week 8 on agile overview/XP/Scrum can serve as an extension, though free is set to null with conditions pending verification. Existing en2 (Scrum Guide) adds details on Scrum roles/events."
   },
   {
-   "topic": "工程原则",
+   "topic": "engineering principles",
    "stage": "core",
    "zh": [
     {
@@ -271,10 +271,10 @@
      "extent": "covered"
     }
    ],
-   "note": "这一项最容易被写成口号，这篇教材节选把每条原则都给了理由和做法：推迟实现是把逻辑设计与物理设计分开、逐步求精是对复杂问题分层细化、分解与抽象是分而治之、信息隐蔽是让信息局部化、质量保证强调预防与全过程；Boehm 7 条再补分阶段开发、阶段评审、产品控制、明确责任、人员少而精、过程改进。它覆盖了「原则是什么 + 为什么 + 怎么落到过程」；已有 en1 的 Cooperative Software Development 可从组织/沟通角度补充，但中文侧这一篇已够入门。"
+   "note": "This item is the easiest to reduce to slogans, yet this textbook excerpt provides rationale and practices for every principle: deferring implementation separates logical from physical design, stepwise refinement decomposes complex problems hierarchically, decomposition and abstraction divide and conquer, information hiding localizes information, and quality assurance emphasizes prevention and full-lifecycle coverage; Boehm's 7 principles add phased development, phase reviews, product control, clear accountability, small elite teams, and process improvement. It covers \"what the principles are + why + how to apply them to processes\"; existing en1's Cooperative Software Development can supplement from an organizational/communication angle, though this single Chinese excerpt suffices for an introduction."
   },
   {
-   "topic": "协作与方法选择",
+   "topic": "collaboration & method selection",
    "stage": "core",
    "zh": [
     {
@@ -300,7 +300,7 @@
      "extent": "covered"
     }
    ],
-   "note": "“方法选择”（何时用瀑布/迭代/开源模式）在两语言里都由过程章与敏捷材料间接支撑，没有单独比较章节。；「协作」用 SJTU 第9讲补团队结构/沟通管理，用 GitHub 文档补一次真实协作流程（issue→fork→分支→commit→PR→回应评审）；「方法选择」用 SJTU 第2讲的「选择和实施软件过程」与 RUP/敏捷（XP/Scrum/MSF）对照。北大/东北大学 MOOC 仍可作扩展，但 free 已置 null、条件待核，不再作为免费覆盖的前提。"
+   "note": "\"Methodology selection\" (when to use waterfall/iterative/open-source models) is indirectly supported in both languages by process chapters and agile materials, with no dedicated comparison chapter.; \"Collaboration\" uses SJTU Lecture 9 for team structure/communication management and GitHub Docs for an actual collaboration workflow (issue → fork → branch → commit → PR → addressing reviews); \"Methodology selection\" uses SJTU Lecture 2's \"Selecting and Implementing Software Processes\" alongside comparisons of RUP/Agile (XP/Scrum/MSF). The PKU/NEU MOOCs remain useful extensions, but with free set to null and terms pending verification, they are no longer relied upon as prerequisites for free coverage."
   }
  ],
  "routes": {
@@ -339,7 +339,7 @@
     },
     {
      "source": "en2",
-     "read": "读 Scrum Guide 的事件与工件定义，把迭代式过程落到具体实践"
+     "read": "Read the event and artifact definitions in the Scrum Guide to ground iterative processes in concrete practices."
     }
    ],
    "gaps": []
@@ -420,7 +420,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "软件工程基础与开发方法",
- "description": "生命周期、迭代/敏捷、工程原则、协作与方法选择。",
+ "description": "Lifecycle; iterative/agile processes; engineering principles; collaboration & method selection",
  "applied_additions": [
   "review/video-engineering-additions/P.4.1.json@c19130ddf7",
   "review/video-final-additions/P.4.1.json@52e336a991"

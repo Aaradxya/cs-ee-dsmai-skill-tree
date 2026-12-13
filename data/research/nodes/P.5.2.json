@@ -2,11 +2,11 @@
  "id": "P.5.2",
  "resource": {
   "tier": "website",
-  "title": "Android Developers — Android Basics with Compose（Google 官方免费自学课程，Unit 1–8）",
+  "title": "Android Developers — Android Basics with Compose (Google official free self-paced course, Units 1–8)",
   "url": "https://developer.android.com/courses/android-basics-compose/course",
   "lang": "en",
   "free": true,
-  "covers": "Unit 1 第一个 App、Unit 2 界面构建、Unit 3 列表与 Material Design、Unit 4 导航与应用架构（生命週期、状态提升）、Unit 5 连接互联网、Unit 6 数据持久化、Unit 7 WorkManager（后台任务/离线同步）、Unit 8 Views 与 Compose，覆盖平台生命周期、界面状态、设备能力与数据持久化/离线同步。",
+  "covers": "Unit 1 Your first Android app, Unit 2 Building app UI, Unit 3 Display lists and use Material Design, Unit 4 Navigation and app architecture (lifecycle, state hoisting), Unit 5 Connect to the internet, Unit 6 Data persistence, Unit 7 WorkManager (background tasks/offline sync), Unit 8 Views and Compose; covers platform lifecycle, UI state, device capabilities, and data persistence/offline sync.",
   "verified": true
  },
  "zh_alt": null,

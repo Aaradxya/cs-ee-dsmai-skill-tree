@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "按课程概述列出的单元：引言、策略式表述博弈、扩展式表述博弈、重复博弈、非对称信息博弈、机制设计、改变博弈；覆盖均衡、逆向归纳、重复与不完全信息、机制设计入门。",
-   "access": "中国大学 MOOC 课程页公开课程概述、预备知识与参考书；视频需注册登录，认证证书收费；页面未公开逐章大纲文本，字幕未核对。",
+   "covers": "Units listed in the course overview: Introduction, Strategic-Form Games, Extensive-Form Games, Repeated Games, Games with Asymmetric Information, Mechanism Design, and Changing the Game; covers equilibria, backward induction, repeated and incomplete-information games, and introduction to mechanism design.",
+   "access": "Chinese University MOOC course page publicly shows course overview, prerequisites, and reference books; videos require registration and login, verified certificate is paid; chapter-by-chapter syllabus text is not public on the page, subtitles unchecked.",
    "publisher": "哈尔滨工业大学／中国大学 MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/HIT-1207106820?tid=1467128692",
@@ -22,13 +22,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "ECON 159 Game Theory（Ben Polak, Open Yale Courses）— 24 讲视频 + transcript + 习题",
+   "title": "ECON 159 Game Theory (Ben Polak, Open Yale Courses) — 24 lecture videos + transcripts + problem sets",
    "url": "https://oyc.yale.edu/economics/econ-159",
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "dominance、backward induction（L14–17）、Nash equilibrium 与演化稳定（L11–12）、imperfect information 与子博弈完美（L18）、repeated games（L21–22）、asymmetric information/signaling（L23）、auctions 与 winner's curse（L24）；机制设计只到拍卖与赢家诅咒。",
-   "access": "Open Yale Courses 免费提供 24 讲视频；每讲页面附完整 transcript 文本与音频（mp3）；课程页公开大纲、参考书与评分；视频字幕未核对（正文可用 transcript）。",
+   "covers": "dominance, backward induction (L14–17), Nash equilibrium and evolutionary stability (L11–12), imperfect information and subgame perfection (L18), repeated games (L21–22), asymmetric information/signaling (L23), auctions and winner's curse (L24); mechanism design only goes up to auctions and the winner's curse.",
+   "access": "24 lecture videos free on Open Yale Courses; each lecture page includes a full text transcript and audio (mp3); course page publishes syllabus, readings, and grading; video subtitles unchecked (transcripts available for text).",
    "publisher": "Open Yale Courses（Ben Polak, Yale University）",
    "evidence": {
     "url": "https://oyc.yale.edu/economics/econ-159",
@@ -39,13 +39,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Matthew Jackson, Mechanism Theory（Stanford，作者公开 PDF）",
+   "title": "Matthew Jackson, Mechanism Theory (Stanford, public PDF by author)",
    "url": "https://web.stanford.edu/~jacksonm/mechtheo.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "占优策略、揭示原理、Vickrey/Groves 拍卖与机制设计入门；补 ECON 159 只到拍卖／赢家诅咒、没有 VCG／显示原理的缺口。",
-   "access": "Stanford 作者页公开 PDF；英文。",
+   "covers": "Dominant strategies, revelation principle, Vickrey/Groves auctions, and introduction to mechanism design; fills the gap left by ECON 159 stopping at auctions / winner's curse without covering VCG / revelation principle.",
+   "access": "Public PDF on a Stanford author page; in English.",
    "publisher": "Matthew O. Jackson（Stanford University）",
    "evidence": {
     "url": "https://web.stanford.edu/~jacksonm/mechtheo.pdf",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "均衡",
+   "topic": "Equilibria",
    "stage": "core",
    "zh": [
     {
@@ -72,10 +72,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 HIT 课程的策略式／扩展式表述单元讲均衡；英文 Yale L11–L12 讲 Nash 均衡与占优。"
+   "note": "The strategic-form / extensive-form representation unit of the Chinese HIT course teaches equilibria; English Yale L11–L12 teach Nash equilibrium and dominance."
   },
   {
-   "topic": "机制设计入门",
+   "topic": "introductory mechanism design",
    "stage": "core",
    "zh": [
     {
@@ -87,7 +87,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "L24 auctions 与 winner's curse（只到拍卖入门）",
+     "section": "L24 auctions and winner's curse (introductory auction theory only)",
      "extent": "partial"
     },
     {
@@ -96,10 +96,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 HIT 有机制设计单元；英文 Yale 只到拍卖，故补 Jackson 的机制设计讲义，让 VCG／显示原理有来源。"
+   "note": "Chinese HIT has a mechanism design unit; English Yale stops at auctions, so Jackson's mechanism design lecture notes are added to provide a source for VCG / revelation principle."
   },
   {
-   "topic": "博弈中的效用与逆向归纳",
+   "topic": "utility & backward induction in games",
    "stage": "core",
    "zh": [
     {
@@ -115,10 +115,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文在扩展式博弈单元讲逆向归纳与效用；英文 Yale L14–L17 专讲 backward induction。"
+   "note": "Chinese teaches backward induction and utility in the extensive-form games unit; English Yale L14–L17 is dedicated to backward induction."
   },
   {
-   "topic": "重复与不完全信息博弈",
+   "topic": "repeated & incomplete-information games",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文重复博弈与非对称信息两个单元；英文 Yale L18、L21–L23 对应。"
+   "note": "Chinese has two units on repeated games and asymmetric information; English Yale L18 and L21–L23 correspond."
   }
  ],
  "routes": {
@@ -205,6 +205,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "博弈论",
- "description": "均衡、机制设计入门、博弈中的效用与逆向归纳、重复与不完全信息博弈。",
+ "description": "Equilibria; introductory mechanism design; utility & backward induction in games; repeated & incomplete-information games",
  "applied_additions": []
 }

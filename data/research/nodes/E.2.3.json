@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Open Textbook、讲义幻灯片、完整讲座视频、习题与考试",
-  "covers": "Syllabus 原文逐条点名：'Additive Gaussian noise and the relationship between noise variance and bit errors, linear-time invariant channel models, frequency-domain (Fourier) analysis, spectral content of signals and filtering, modulation and demodulation'（信道与噪声、基带/频带传输、误码率）；'binary representation, compression (source coding), and error correction (channel coding)…Huffman coding…linear block codes and convolutional codes (Viterbi decoding)'（信道编码初步、信源编码）；其余为网络层（TDMA、路由、可靠传输），超出本技能。未覆盖：模拟调制（AM/FM）不在其主题清单内，奈奎斯特准则/码间干扰与同步也未点名（未核对逐讲）",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Open Textbook, lecture slides, full lecture videos, problem sets, and exams.",
+  "covers": "Syllabus quotes explicitly itemize: 'Additive Gaussian noise and the relationship between noise variance and bit errors, linear-time invariant channel models, frequency-domain (Fourier) analysis, spectral content of signals and filtering, modulation and demodulation' (channels and noise, baseband/passband transmission, bit error rate); 'binary representation, compression (source coding), and error correction (channel coding)…Huffman coding…linear block codes and convolutional codes (Viterbi decoding)' (introductory channel coding, source coding); the remainder covers networking layers (TDMA, routing, reliable transport), which are outside this skill. Not covered: analog modulation (AM/FM) is absent from its topic list, and the Nyquist criterion / intersymbol interference and synchronization are not explicitly named (individual lectures not checked).",
   "publisher": "MIT OpenCourseWare（Instructors: Prof. Hari Balakrishnan, Prof. George Verghese）",
   "subtitles": "未核对",
   "verified": true

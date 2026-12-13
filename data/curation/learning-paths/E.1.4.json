@@ -2,7 +2,7 @@
  "id": "E.1.4",
  "checkedAt": "2026-11-22",
  "name": "光电子与光纤通信",
- "description": "光波导与光纤模式、色散与损耗、半导体激光器与LED、光电探测器、光调制器、光放大器、光纤通信系统与波分复用。",
+ "description": "Optical waveguides & fiber modes; dispersion & attenuation; semiconductor lasers & LEDs; photodetectors; optical modulators; optical amplifiers; fiber-optic communication systems & WDM",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第二章光纤通信系统逐讲列出：2.1.1 光纤通信概述；2.2.1 光纤传输特性-导光原理-几何光学、2.2.2 导光原理-波动方程、2.2.3 光纤损耗、2.2.4 光纤色散、2.2.5 单模光纤、2.2.6 光纤产品；2.3.1 光源和光发射机-激光产生的物理基础、2.3.2 LD、2.3.3 LED、2.3.4 光发射机；2.4.1 光检测器、2.4.2 光接收机；2.5.1 光器件与波分复用系统-光放大器、2.5.2 无源光器件、2.5.3 波分复用系统、2.5.4 WDM 系统单元部件、2.5.5 光交换技术；2.6.1 光纤传输系统-光纤通信系统设计、2.6.2-2.6.4 SDH。简介 7 项里 6 项有直接讲次（光波导与光纤模式、色散与损耗、半导体激光器与LED、光电探测器、光放大器、光纤通信系统与波分复用）；光调制器不在本课，由 zh2 补。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（13 周，2026/05/06-2026/07/31 已结课）。课程简介写明预备知识为电路与信号、电磁场与电磁波、通信原理。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Chapter 2 Optical Fiber Communication Systems listed lecture by lecture: 2.1.1 Overview of Optical Fiber Communication; 2.2.1 Optical Fiber Transmission Characteristics - Light Guiding Principles - Geometric Optics, 2.2.2 Light Guiding Principles - Wave Equations, 2.2.3 Fiber Attenuation, 2.2.4 Fiber Dispersion, 2.2.5 Single-Mode Fibers, 2.2.6 Fiber Products; 2.3.1 Light Sources and Optical Transmitters - Physical Basis of Laser Generation, 2.3.2 LD, 2.3.3 LED, 2.3.4 Optical Transmitters; 2.4.1 Photodetectors, 2.4.2 Optical Receivers; 2.5.1 Optical Devices and WDM Systems - Optical Amplifiers, 2.5.2 Passive Optical Devices, 2.5.3 WDM Systems, 2.5.4 WDM System Subunits, 2.5.5 Optical Switching Technology; 2.6.1 Optical Fiber Transmission Systems - System Design, 2.6.2-2.6.4 SDH. Of the 7 syllabus items, 6 have direct lectures (optical waveguides and fiber modes, dispersion and attenuation, semiconductor lasers and LEDs, photodetectors, optical amplifiers, optical fiber communication systems and WDM); optical modulators are not in this course and are supplemented by zh2.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (13 weeks, 2026/05/06-2026/07/31, concluded). Course description states prerequisites are Circuits and Signals, Electromagnetic Fields and Waves, and Principles of Communications. Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "南京理工大学（郭山红、张书瑞）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取前五周：第一周 光调制技术（光调制综述、晶体光学基础、光在晶体中的传播）、第二周 电光调制、第三周 声光调制与磁光调制（选学）——对应“光调制器”；第四周 光电探测技术（光电探测及其发展历程、光电探测器性能参数、光电探测方式、外光电效应、内光电效应、光热效应）、第五周 光电探测器——补强“光电探测器”。其余（光电显示、光通信无源器件、光盘与光存储）不作为本技能必读。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为中国大学MOOC，需注册登录（19 周，2026/09/13-2027/01/18 开课中，2 万+ 人选课，平台标“一流课程”）。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Only takes the first five weeks: Week 1 Optical Modulation Technology (overview of optical modulation, crystal optics fundamentals, propagation of light in crystals), Week 2 Electro-Optic Modulation, Week 3 Acousto-Optic and Magneto-Optic Modulation (elective)—corresponding to \"Optical Modulators\"; Week 4 Photodetection Technology (photodetection and its development history, photodetector performance parameters, photodetection modes, external photoelectric effect, internal photoelectric effect, photothermal effect), Week 5 Photodetectors—strengthening \"Photodetectors\". The rest (optoelectronic displays, passive optical communication components, optical discs and optical storage) is not required reading for this skill.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is Chinese University MOOC, which requires registration and login (19 weeks, 2026/09/13-2027/01/18, in progress, 20k+ enrolled, labeled \"First-Class Course\" by platform). Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "西安交通大学（朱京平）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "ECE 5330 Semiconductor Optoelectronics（Cornell University, Prof. Farhan Rana；课程公开讲义 handout1-12）",
+   "title": "ECE 5330 Semiconductor Optoelectronics (Cornell University, Prof. Farhan Rana; public course lecture notes handout1-12)",
    "url": "https://courses.cit.cornell.edu/ece533/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程讲义按章：Ch.1 Review of Basic Semiconductor Physics；Ch.2 Semiconductor Heterostructures；Ch.3 Optical Transitions in Bulk Semiconductors；Ch.5 Photodetectors and Solar Cells（含 3.1 Photodetectors）；Ch.7 Semiconductor Light Emitting Diodes and Solid State Lighting（7.1 Introduction、7.2 Modeling Radiative and Non-Radiative Recombination Rates in LEDs）；Ch.8 Integrated Optical Waveguides（7.1 Dielectric Slab Waveguides 等）；Ch.9 Semiconductor Optical Amplifiers（9.1 Basic Structure of SOAs）；Ch.10 Optical Transitions in Semiconductor Quantum Wells；Ch.11 Basics of Semiconductor Lasers（11.1 Introduction）；Ch.12 Laser Cavities and Microcavities: Vertical Cavity Surface Emitting…。课程简介另列 electro-absorption light modulators、semiconductor optical devices in optical communication systems。覆盖：光波导（Ch.8）、半导体激光器与LED（Ch.7、Ch.11、Ch.12）、光电探测器（Ch.5）、光放大器（Ch.9）。光纤中的色散/损耗与光纤通信系统不在本课（由 en2、en3 补）。",
-   "access": "课程网站（courses.cit.cornell.edu）公开各章 handout PDF，免费下载，无需注册；讲义站点目录页返回 403，但 handout1-12 逐个可直接打开。英文。",
+   "covers": "Course lecture notes by chapter: Ch.1 Review of Basic Semiconductor Physics; Ch.2 Semiconductor Heterostructures; Ch.3 Optical Transitions in Bulk Semiconductors; Ch.5 Photodetectors and Solar Cells (including 3.1 Photodetectors); Ch.7 Semiconductor Light Emitting Diodes and Solid State Lighting (7.1 Introduction, 7.2 Modeling Radiative and Non-Radiative Recombination Rates in LEDs); Ch.8 Integrated Optical Waveguides (7.1 Dielectric Slab Waveguides, etc.); Ch.9 Semiconductor Optical Amplifiers (9.1 Basic Structure of SOAs); Ch.10 Optical Transitions in Semiconductor Quantum Wells; Ch.11 Basics of Semiconductor Lasers (11.1 Introduction); Ch.12 Laser Cavities and Microcavities: Vertical Cavity Surface Emitting... Course description also lists electro-absorption light modulators and semiconductor optical devices in optical communication systems. Covers: optical waveguides (Ch.8), semiconductor lasers and LEDs (Ch.7, Ch.11, Ch.12), photodetectors (Ch.5), optical amplifiers (Ch.9). Dispersion/attenuation in optical fibers and optical fiber communication systems are not in this course (supplemented by en2 and en3).",
+   "access": "Course website (courses.cit.cornell.edu) publicly provides chapter handout PDFs for free download without registration; directory listing page returns 403, but handout1-12 open directly one by one. English.",
    "publisher": "Farhan Rana（Cornell University, School of Electrical and Computer Engineering）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Electromagnetics and Applications, Chapter 12: Optical Communications（MIT 6.013 开放教材第 12 章，David H. Staelin）",
+   "title": "Electromagnetics and Applications, Chapter 12: Optical Communications (MIT 6.013 open textbook Chapter 12, David H. Staelin)",
    "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/mit6_013_s09_coursetextbook.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第12章 Optical Communications：12.1 Introduction to optical communication links（12.1.1 Introduction to optical communications and photonics、12.1.3 Link equations、12.1.4 Examples of optical communications systems）；12.2 Optical waveguides（12.2.1 Dielectric slab waveguides、12.2.2 Optical fibers）；12.3 Lasers（12.3.1 Physical principles of stimulated emission and laser amplification、12.3.2 Laser oscillators）；12.4 Optical detectors, multiplexers, interferometers, and switches（12.4.1 Phototubes、12.4.2 Photodiodes、12.4.3 Frequency-multiplexing devices and filters、12.4.4 Interferometers、12.4.5 Optical switches）。用于：光纤与平板波导的模式（12.2）、探测器件（12.4.1/12.4.2）、链路方程与光通信系统（12.1）、复用/波分器件（12.4.3）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；开放教材 PDF 直接下载。英文。",
+   "covers": "Ch. 12 Optical Communications: 12.1 Introduction to optical communication links (12.1.1 Introduction to optical communications and photonics, 12.1.3 Link equations, 12.1.4 Examples of optical communications systems); 12.2 Optical waveguides (12.2.1 Dielectric slab waveguides, 12.2.2 Optical fibers); 12.3 Lasers (12.3.1 Physical principles of stimulated emission and laser amplification, 12.3.2 Laser oscillators); 12.4 Optical detectors, multiplexers, interferometers, and switches (12.4.1 Phototubes, 12.4.2 Photodiodes, 12.4.3 Frequency-multiplexing devices and filters, 12.4.4 Interferometers, 12.4.5 Optical switches). Used for: modes in optical fibers and slab waveguides (12.2), photodetectors (12.4.1/12.4.2), link equations and optical communication systems (12.1), and multiplexing/WDM devices (12.4.3).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; open textbook PDF directly downloadable. In English.",
    "publisher": "MIT OpenCourseWare（教材作者 David H. Staelin，MIT 电子工程系）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲义讲次（LEC 2-12 合为一份 PDF）：Maxwell’s Equations of Isotropic Media (Review)、Electromagnetic Waves and Interfaces I/II、Mirrors, Interferometers and Thin-Film Structures、Gaussian Beams、Ray Optics and Optical Systems、Optical Resonators、Integrated Optics: Waveguides、Integrated Optics: Coupled Mode Theory、Optical Fibers、Anisotropic Media: Crystal Optics；LEC 20-22：Interaction of Light and Matter、Rabi-Oscillations、Density Matrix/Energy and Phase Relaxation、Rate Equations, Dispersion, Absorption and Gain；LEC 23-26：Optical Amplifiers and Lasers、Homogenous and Inhomogenous Broadening、Q-Switching and Mode Locking、Electro- and Acousto-Optic Modulation。用于：光纤与光波导（2-12 的 Optical Fibers 与 Integrated Optics: Waveguides）、色散/吸收与增益（20-22）、光放大器（23-26）、电光与声光调制（23-26）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；讲义 PDF 直接下载，另有 Readings 与 Exams。英文。",
+   "covers": "Lecture list (LEC 2-12 combined into one PDF): Maxwell’s Equations of Isotropic Media (Review), Electromagnetic Waves and Interfaces I/II, Mirrors, Interferometers and Thin-Film Structures, Gaussian Beams, Ray Optics and Optical Systems, Optical Resonators, Integrated Optics: Waveguides, Integrated Optics: Coupled Mode Theory, Optical Fibers, Anisotropic Media: Crystal Optics; LEC 20-22: Interaction of Light and Matter, Rabi-Oscillations, Density Matrix/Energy and Phase Relaxation, Rate Equations, Dispersion, Absorption and Gain; LEC 23-26: Optical Amplifiers and Lasers, Homogenous and Inhomogenous Broadening, Q-Switching and Mode Locking, Electro- and Acousto-Optic Modulation. Used for: optical fibers and optical waveguides (Optical Fibers and Integrated Optics: Waveguides in 2-12), dispersion/absorption and gain (20-22), optical amplifiers (23-26), electro-optic and acousto-optic modulation (23-26).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; lecture note PDFs directly downloadable, plus Readings and Exams. In English.",
    "publisher": "MIT OpenCourseWare（课程教师 Prof. Franz Kärtner，MIT EECS）",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "光波导与光纤模式",
+   "topic": "Optical waveguides & fiber modes",
    "stage": "core",
    "zh": [
     {
@@ -109,7 +109,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.8 Integrated Optical Waveguides（7.1 Dielectric Slab Waveguides 等）",
+     "section": "Ch. 8 Integrated Optical Waveguides (7.1 Dielectric Slab Waveguides, etc.)",
      "extent": "covered"
     },
     {
@@ -119,13 +119,13 @@
     },
     {
      "source": "en3",
-     "section": "LEC 2-12 中的 Integrated Optics: Waveguides 与 Optical Fibers 讲次",
+     "section": "Integrated Optics: Waveguides and Optical Fibers lectures in LEC 2–12",
      "extent": "covered"
     }
    ]
   },
   {
-   "topic": "色散与损耗",
+   "topic": "dispersion & attenuation",
    "stage": "core",
    "zh": [
     {
@@ -137,18 +137,18 @@
    "en": [
     {
      "source": "en3",
-     "section": "LEC 20-22 Rate Equations, Dispersion, Absorption and Gain；LEC 2-12 中的 Optical Fibers 讲次",
+     "section": "LEC 20–22 Rate Equations, Dispersion, Absorption and Gain; Optical Fibers lecture in LEC 2–12",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Ch.3 Optical Transitions in Bulk Semiconductors（吸收机制，作色散的物理背景）",
+     "section": "Ch. 3 Optical Transitions in Bulk Semiconductors (absorption mechanisms as physical background for dispersion)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "半导体激光器与LED",
+   "topic": "semiconductor lasers & LEDs",
    "stage": "core",
    "zh": [
     {
@@ -171,7 +171,7 @@
    ]
   },
   {
-   "topic": "光电探测器",
+   "topic": "photodetectors",
    "stage": "core",
    "zh": [
     {
@@ -199,7 +199,7 @@
    ]
   },
   {
-   "topic": "光调制器",
+   "topic": "optical modulators",
    "stage": "core",
    "zh": [
     {
@@ -211,18 +211,18 @@
    "en": [
     {
      "source": "en3",
-     "section": "LEC 23-26 中的 Electro- and Acousto-Optic Modulation；LEC 2-12 中的 Anisotropic Media: Crystal Optics and Polarization（电光效应的晶体光学基础）",
+     "section": "Electro- and Acousto-Optic Modulation in LEC 23–26; Anisotropic Media: Crystal Optics and Polarization in LEC 2–12 (crystal-optics foundation of the electro-optic effect)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "课程简介列的 electro-absorption light modulators（讲义章次未逐份核对）",
+     "section": "Course description lists electro-absorption light modulators (lecture note chapters not individually verified)",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "光放大器",
+   "topic": "optical amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "topic": "光纤通信系统与波分复用",
+   "topic": "fiber-optic communication systems & WDM",
    "stage": "core",
    "zh": [
     {
@@ -283,15 +283,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先按 Cornell ECE5330 讲义顺序读器件物理：Ch.1 半导体物理回顾 → Ch.3 体材料中的光跃迁（吸收/增益的来源）→ Ch.7 半导体 LED（7.1-7.2 辐射与非辐射复合速率）→ Ch.11 半导体激光器基础 → Ch.12 激光腔与 VCSEL → Ch.5 光电探测器 → Ch.8 集成光波导 → Ch.9 半导体光放大器。"
+     "read": "Follow the Cornell ECE5330 lecture notes in order for device physics: Ch. 1 semiconductor physics review → Ch. 3 optical transitions in bulk materials (origins of absorption/gain) → Ch. 7 semiconductor LEDs (7.1–7.2 radiative and non-radiative recombination rates) → Ch. 11 semiconductor laser basics → Ch. 12 laser cavities and VCSELs → Ch. 5 photodetectors → Ch. 8 integrated optical waveguides → Ch. 9 semiconductor optical amplifiers."
     },
     {
      "source": "en2",
-     "read": "再用 MIT 6.013 第12章补系统层面：12.2 介质平板波导与光纤（模式）→ 12.1 光通信链路（12.1.3 链路方程，算一次功率预算）→ 12.4.2 光电二极管 → 12.4.3 频率复用器件与滤波器（WDM）。"
+     "read": "Next use MIT 6.013 Ch. 12 to cover system-level aspects: 12.2 dielectric slab waveguides and optical fibers (modes) → 12.1 optical communication links (12.1.3 link equation, calculate a power budget) → 12.4.2 photodiodes → 12.4.3 frequency-multiplexing devices and filters (WDM)."
     },
     {
      "source": "en3",
-     "read": "最后用 MIT 6.974 讲义补三块：LEC 2-12 的 Optical Fibers/Integrated Optics（光纤与波导）→ LEC 20-22 色散、吸收与增益 → LEC 23-26 光放大器与激光器、电光与声光调制（调制器）。"
+     "read": "Finally use MIT 6.974 lecture notes to cover three blocks: Optical Fibers/Integrated Optics from LEC 2–12 → LEC 20–22 dispersion, absorption, and gain → LEC 23–26 optical amplifiers and lasers, electro-optic and acousto-optic modulation (modulators)."
     }
    ],
    "gaps": []

@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "64 学时整门课：冯·诺依曼整机与各功能部件、定点/浮点数据表示、算术逻辑运算部件、存储器层次、指令系统与寻址方式、单周期/多周期/流水线数据通路及其控制（硬布线与微程序）、Logisim 虚拟仿真实验。",
-   "access": "课程页公开课程概述、授课目标与参考资料；视频和章节测验需注册中国大学MOOC并选课，按开课学期开放，认证证书收费。未验证当前学期是否可免费旁听全部视频。",
+   "covers": "64-hour full course: von Neumann machine and functional components, fixed/floating-point data representation, arithmetic logic unit, memory hierarchy, instruction set and addressing modes, single-cycle/multi-cycle/pipelined datapaths and control (hardwired and microprogrammed), and Logisim virtual simulation labs.",
+   "access": "Course page publicly shows course overview, teaching objectives, and references; videos and chapter quizzes require registering on Chinese University MOOC and enrolling, open by offering term, verified certificates are paid. Not verified whether all videos in the current term can be audited for free.",
    "publisher": "华中科技大学计算机学院课程团队（谭志虎等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/HUST-1003159001",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "模块 1 信息表示；模块 4–6 组合逻辑、时序逻辑、有限状态机（控制器）；模块 9–13 指令集设计、汇编、过程与栈、Beta 处理器数据通路；模块 14–18 cache/存储层次、流水线、虚拟内存、设备与中断；每模块含讲义、主题视频与习题，另有 7 个 lab。",
-   "access": "MIT OCW 免费公开，无需注册；讲义 PDF、视频与习题可直接下载，视频为英文授课（字幕未核对）。",
+   "covers": "Module 1 information representation; Modules 4–6 combinational logic, sequential logic, finite state machines (controllers); Modules 9–13 ISA design, assembly, procedures and the stack, Beta processor datapath; Modules 14–18 cache/memory hierarchy, pipelining, virtual memory, devices and interrupts; each module includes lecture notes, topic videos, and exercises, plus 7 labs.",
+   "access": "Free and open on MIT OCW, no registration required; lecture note PDFs, videos, and exercises are directly downloadable; videos are taught in English (subtitles unchecked).",
    "publisher": "MIT Department of Electrical Engineering and Computer Science / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": null,
    "role": "alternative",
-   "covers": "64 学时、18 周：总体框架、数据的表示和运算、运算器、存储器、指令系统、中央处理器（数据通路与控制器）、总线与输入输出；配套纪禄平《计算机组成原理》第 6 版与课件。",
-   "access": "页面公开课程性质、目标、教材与学时安排；完整视频需注册/选课，认证证书收费。",
+   "covers": "64 lecture hours, 18 weeks: overall framework, data representation and arithmetic, ALU, memory, instruction set, CPU (datapath and control unit), bus and I/O; accompanied by Luping Ji's Principles of Computer Organization (6th ed.) and courseware.",
+   "access": "Page publicly shows course nature, objectives, textbook, and credit-hour schedule; full videos require registration/enrollment, verified certificates are paid.",
    "publisher": "电子科技大学（纪禄平课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/UESTC-1001543002",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "数据表示",
+   "topic": "Data representation",
    "stage": "core",
    "zh": [
     {
@@ -68,14 +68,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 1 Basics of Information（二进制编码、信息表示）",
+     "section": "Module 1 Basics of Information (binary encoding, information representation)",
      "extent": "covered"
     }
    ],
-   "note": "两门课都把数据表示放在整机之前作为处理对象。"
+   "note": "Both courses place data representation before the full machine as the object of processing."
   },
   {
-   "topic": "运算器",
+   "topic": "ALUs",
    "stage": "core",
    "zh": [
     {
@@ -87,14 +87,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 4 Combinational Logic（加法器等组合构件）＋ Module 9 Designing an Instruction Set（算术指令与数据通路）",
+     "section": "Module 4 Combinational Logic (combinational building blocks such as adders) + Module 9 Designing an Instruction Set (arithmetic instructions and datapath)",
      "extent": "covered"
     }
    ],
-   "note": "6.004 不单列“ALU”章，运算部件在组合逻辑与指令集/数据通路模块中实现。"
+   "note": "6.004 does not have a standalone \"ALU\" chapter; arithmetic units are implemented across the combinational logic and ISA/datapath modules."
   },
   {
-   "topic": "数据通路",
+   "topic": "datapaths",
    "stage": "core",
    "zh": [
     {
@@ -106,14 +106,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 13 Building the Beta（Beta 处理器数据通路）",
+     "section": "Module 13 Building the Beta (Beta processor datapath)",
      "extent": "covered"
     }
    ],
-   "note": "中文课含多周期，6.004 以单周期 Beta 为主、流水线在模块 15–16。"
+   "note": "The Chinese course includes multicycle datapaths; 6.004 centers on single-cycle Beta with pipelining in Modules 15–16."
   },
   {
-   "topic": "控制器",
+   "topic": "control units",
    "stage": "core",
    "zh": [
     {
@@ -125,14 +125,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 6 Finite State Machines（控制器）＋ Module 13 Building the Beta（控制逻辑）",
+     "section": "Module 6 Finite State Machines (controllers) + Module 13 Building the Beta (control logic)",
      "extent": "covered"
     }
    ],
-   "note": "6.004 用 FSM 讲控制，不涉及微程序；微程序由中文课补足。"
+   "note": "6.004 teaches control using FSMs and does not cover microprogramming; microprogramming is supplemented by the Chinese course."
   },
   {
-   "topic": "存储和I/O组织",
+   "topic": "memory & I/O organization",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课的 I/O 以总线与接口组织为主；中断/设备细节由 6.004 模块 18 补。"
+   "note": "The Chinese course organizes I/O mainly around buses and interfaces; interrupt/device details are supplemented by 6.004 Module 18."
   }
  ],
  "routes": {
@@ -167,7 +167,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按模块 1→4→5→6→9→10→13→14–18 学，配合每模块 worksheet 和 lab；模块 13 的 Beta 数据通路与模块 14–18 的 cache/设备是整机组成的主线。"
+     "read": "Study Modules 1 → 4 → 5 → 6 → 9 → 10 → 13 → 14–18, paired with each module's worksheet and lab; the Beta datapath in Module 13 and caches/devices in Modules 14–18 form the backbone of whole-machine organization."
     }
    ],
    "gaps": []
@@ -188,6 +188,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "计算机组成原理",
- "description": "数据表示、运算器、数据通路、控制器、存储和I/O组织。",
+ "description": "Data representation; ALUs; datapaths; control units; memory & I/O organization",
  "applied_additions": []
 }

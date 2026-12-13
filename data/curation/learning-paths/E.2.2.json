@@ -2,7 +2,7 @@
  "id": "E.2.2",
  "checkedAt": "2026-11-22",
  "name": "统计信号处理",
- "description": "随机信号的相关与功率谱、线性系统对随机信号的响应、参数估计与克拉美-罗界、最大似然与最小二乘估计、维纳滤波、卡尔曼滤波、假设检验与信号检测、匹配滤波。",
+ "description": "Correlation & power spectra of random signals; LTI response to random signals; parameter estimation & Cramér–Rao bound; maximum likelihood & least-squares estimation; Wiener filtering; Kalman filtering; hypothesis testing & signal detection; matched filtering",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐节列出：第1章 随机过程（基本概念及统计特性、连续时间随机过程的微分与积分、平稳随机过程及其遍历性、联合平稳、正态随机过程、马尔可夫链、泊松分布）；第2章 平稳随机过程的谱分析（第1节 随机过程的谱分析、第2节 联合平稳随机过程的互功率谱密度、第3节 离散时间随机过程的功率谱密度、第4节 噪声）；第3章 随机信号通过线性系统分析（第1节 线性系统基本理论、第2节 随机信号通过连续时间系统的分析、第3节 随机信号通过离散时间系统的分析、第4节 3dB带宽/等效噪声带宽/白噪声通过理想线性系统、第5–7节 希尔伯特变换与解析过程、窄带随机过程）；第4章 随机信号通过非线性系统的分析；第5章 离散随机信号特征的估计（基本概念、一维/二维数字特征估计、功率谱密度估计、概率密度函数估计）。覆盖简介的“随机信号的相关与功率谱”“线性系统对随机信号的响应”；第5章只到“数字特征/功率谱/概率密度”的估计，不含克拉美-罗界与最大似然/最小二乘的经典估计理论。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为爱课程（中国大学MOOC），需注册登录。课程 18 周，2026/08/31–2026/12/31 开课中，3 万+ 人选课，页面标“一流课程 / 获得国家精品在线开放课程认定”。中文授课；平台不显示字幕信息，字幕未核对。",
+   "covers": "Course syllabus listed section by section: Chapter 1 Stochastic Processes (basic concepts and statistical properties, differentiation and integration of continuous-time stochastic processes, stationary stochastic processes and ergodicity, joint stationarity, Gaussian stochastic processes, Markov chains, Poisson distribution); Chapter 2 Spectral Analysis of Stationary Stochastic Processes (Sec 1 Spectral Analysis of Stochastic Processes, Sec 2 Cross-Power Spectral Density of Jointly Stationary Stochastic Processes, Sec 3 Power Spectral Density of Discrete-Time Stochastic Processes, Sec 4 Noise); Chapter 3 Analysis of Stochastic Signals Through Linear Systems (Sec 1 Basic Linear System Theory, Sec 2 Analysis of Stochastic Signals Through Continuous-Time Systems, Sec 3 Analysis of Stochastic Signals Through Discrete-Time Systems, Sec 4 3dB Bandwidth / Equivalent Noise Bandwidth / White Noise Through Ideal Linear Systems, Sec 5-7 Hilbert Transform and Analytic Processes, Narrowband Stochastic Processes); Chapter 4 Analysis of Stochastic Signals Through Nonlinear Systems; Chapter 5 Estimation of Characteristics of Discrete Stochastic Signals (basic concepts, 1D/2D numerical characteristic estimation, PSD estimation, PDF estimation). Covers \"correlation and power spectrum of stochastic signals\" and \"response of linear systems to stochastic signals\" from the overview; Chapter 5 only reaches estimation of \"numerical characteristics / PSD / PDF\", without classical estimation theory such as the Cramér–Rao bound or maximum likelihood / least squares.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is iCourse (Chinese University MOOC), registration and login required. 18 weeks, running 2026/08/31–2026/12/31, 30k+ enrolled, page labeled \"First-Class Course / Recognized as National Quality Online Open Course\". Taught in Chinese; platform does not display subtitle info, subtitles not verified.",
    "publisher": "西安电子科技大学（李兵兵）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取第2–3章的随机信号与匹配滤波部分：2.6 能量信号的相关函数、2.7 能量谱密度、2.8 功率信号的相关函数、2.9 功率谱密度、2.11 线性时不变系统；3.1 随机过程、3.2 随机过程的功率谱密度、3.5 平稳过程通过线性系统；3.14 匹配滤波器。课程其余章节属 E.2.3（通信原理）主线，不作为本技能必读。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学堂在线，需注册登录。5 万+ 人选课，页面标“一流课程”（国家级一流线下/线上课程）。中文授课；字幕未核对。",
+   "covers": "Only takes the random signals and matched filtering sections of Chs. 2–3: 2.6 correlation functions of energy signals, 2.7 energy spectral density, 2.8 correlation functions of power signals, 2.9 power spectral density, 2.11 linear time-invariant systems; 3.1 random processes, 3.2 power spectral density of random processes, 3.5 stationary processes passing through linear systems; 3.14 matched filters. Remaining chapters belong to the E.2.3 (Communication Principles) main track and are not required reading for this skill.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is XuetangX, registration and login required. 50k+ enrolled, page labeled \"First-Class Course\" (National First-Class Offline/Online Course). Taught in Chinese; subtitles not verified.",
    "publisher": "北京邮电大学（杨鸿文、桑林、林家儒、郭一珺、牛凯、张志龙）；平台：国家高等教育智慧教育平台 / 学堂在线",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "只作“卡尔曼滤波”的中文材料：单页总览（卡尔曼滤波的核心思想与基本方程）与免费的分步在线教程（数值示例建立直觉、逐步推导卡尔曼滤波方程）；站内另售的书籍含扩展/无迹卡尔曼与传感器融合，属付费，未计覆盖。",
-   "access": "网站免费阅读中文正文，无需注册；付费书籍（含 EKF/UKF、传感器融合）需另行购买。中文（简体）页面；无字幕问题（图文教程）。",
+   "covers": "Chinese material solely for \"Kalman Filtering\": a single-page overview (core idea and basic equations of the Kalman filter) and a free step-by-step online tutorial (numerical examples to build intuition and step-by-step derivation of Kalman filter equations); separately sold books on the site covering extended/unscented Kalman filters and sensor fusion are paid and not counted toward coverage.",
+   "access": "Website is free to read Chinese main text without registration; paid books (covering EKF/UKF, sensor fusion) must be purchased separately. Simplified Chinese page; no subtitle issues (illustrated text tutorial).",
    "publisher": "KalmanFilter.NET（Alex Becker 等作者维护的教程站，中文版由站方提供）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述逐条列出：信号的统计检测理论（各种判决准则、匹配滤波器的设计和性质、确知信号和随机参量信号接收机的设计和性能）、参数估计理论（估计量的性质、贝叶斯估计方法、最大似然估计方法、线性最小均方估计方法及最小二乘估计方法）。因平台“课程大纲”栏为空，只能按概述记，故相关知识点一律记 partial：概述点名了判决准则、匹配滤波、估计量性质、最大似然与最小二乘，但没有讲次/章节名可核。",
-   "access": "中国大学MOOC 免费学习（需注册登录；电子版认证证书付费申请）。页面标“国家级一流本科课程”。课程大纲栏为空，章节未公开。中文授课；字幕未核对。",
+   "covers": "Course overview lists item by item: statistical signal detection theory (various decision criteria, design and properties of matched filters, design and performance of receivers for known signals and signals with random parameters) and parameter estimation theory (properties of estimators, Bayesian estimation, maximum likelihood estimation, linear minimum mean-square error estimation, and least squares estimation). Because the platform's \"Syllabus\" field is empty, coverage can only be recorded from the overview, so relevant knowledge points are all marked partial: the overview names decision criteria, matched filtering, estimator properties, maximum likelihood, and least squares, but no lecture/chapter titles are available to verify.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; digital verified certificate requires paid application). Page labeled \"National First-Class Undergraduate Course\". Course syllabus section is empty, chapters not public. Taught in Chinese; subtitles unchecked.",
    "publisher": "西北工业大学（中国大学MOOC 课程页标注的开课学校）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "按 Calendar 逐讲（L=讲课，R=复习课）：L3–L5 贝叶斯/二元/M 元假设检验与 ROC；L6–L8 贝叶斯估计、最小二乘、MAP、向量空间；L9 非随机参数估计与 CRB；L10 最大似然估计；L12–L14 随机过程、二阶描述、功率谱密度；L15–L16 白化与成形滤波、K-L 展开、频域表示；L17–L19 白噪声与有色噪声中的检测与估计；L21 维纳滤波；L22–L24 新息与状态模型、卡尔曼滤波；R12 离散时间维纳滤波（预测与平滑）、R13 状态空间模型与卡尔曼滤波。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；课程页提供 Syllabus、Calendar、Readings、Recitations、Assignments，其中 Recitations 页 R1–R14 每讲都有 PDF 讲义可下载（如 R4 Binary Hypothesis Tests: ROC; Geometry of M-ary Hypothesis Tests、R6 Nonrandom Parameter Estimation、R8 Examples of Stochastic Processes; Second Order Statistics、R10 Binary Detection in White Gaussian Noise、R12 Discrete-Time Wiener Filtering; Prediction and Smoothing、R13 State Space Models and Kalman Filtering），另有 11 份习题（PS 1–11）与两次测验/期末。OCW 没有公开讲课录像或完整讲义（/pages/lecture-notes/ 返回 404），所以正文深度由复习课讲义 + 教材（Kay）承担。英文。",
+   "covers": "Lecture-by-lecture per Calendar (L=Lecture, R=Recitation): L3–L5 Bayesian/binary/M-ary hypothesis testing and ROC; L6–L8 Bayesian estimation, least squares, MAP, vector spaces; L9 non-random parameter estimation and CRB; L10 maximum likelihood estimation; L12–L14 random processes, second-order descriptions, power spectral density; L15–L16 whitening and shaping filters, K-L expansion, frequency-domain representations; L17–L19 detection and estimation in white and colored noise; L21 Wiener filtering; L22–L24 innovations and state models, Kalman filtering; R12 discrete-time Wiener filtering (prediction and smoothing); R13 state-space models and Kalman filtering.",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; course page provides Syllabus, Calendar, Readings, Recitations, and Assignments, with Recitations R1-R14 each having downloadable PDF notes (e.g., R4 Binary Hypothesis Tests: ROC; Geometry of M-ary Hypothesis Tests, R6 Nonrandom Parameter Estimation, R8 Examples of Stochastic Processes; Second Order Statistics, R10 Binary Detection in White Gaussian Noise, R12 Discrete-Time Wiener Filtering; Prediction and Smoothing, R13 State Space Models and Kalman Filtering), plus 11 problem sets (PS 1-11) and two quizzes/finals. OCW lacks public lecture videos or full lecture notes (/pages/lecture-notes/ returns 404), so main-text depth is carried by recitation notes + textbook (Kay). In English.",
    "publisher": "MIT OpenCourseWare（Instructors: Prof. Gregory Wornell, Prof. Alan S. Willsky）",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Fundamentals of Statistical Signal Processing, Vol. I Estimation Theory / Vol. II Detection Theory（Steven M. Kay，Prentice Hall；作者主页公开全书目录）",
+   "title": "Fundamentals of Statistical Signal Processing, Vol. I Estimation Theory / Vol. II Detection Theory (Steven M. Kay, Prentice Hall; full table of contents public on author's homepage)",
    "url": "https://www.ele.uri.edu/faculty/kay/New%20web/Table%20of%20Contents.htm",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "作者主页目录（卷 I）：2 Minimum Variance Unbiased Estimation、3 Cramer-Rao Lower Bound、4 Linear Models、6 Best Linear Unbiased Estimators、7 Maximum Likelihood Estimation、8 Least Squares、9 Method of Moments、11 General Bayesian Estimators、12 Linear Bayesian Estimators、13 Kalman Filters；（卷 II）3 Statistical Decision Theory I、4 Deterministic Signals、5 Random Signals、6 Statistical Decision Theory II、7 Deterministic Signals with Unknown Parameters。用于“匹配滤波”（卷 II 第 4 章确定性信号检测）与 CRB/ML/最小二乘/卡尔曼的教材级依据。",
-   "access": "作者主页只免费提供目录与前言；正文需购买纸质书（Prentice Hall，卷 I ISBN 0-13-345711-7，卷 II ISBN 0-13-504135-X）。正版中文译本《统计信号处理基础——估计与检测理论》（罗鹏飞等译，电子工业出版社）可作中文对照。英文正文，目录未读正文。",
+   "covers": "Author homepage TOC (Vol. I): 2 Minimum Variance Unbiased Estimation, 3 Cramer-Rao Lower Bound, 4 Linear Models, 6 Best Linear Unbiased Estimators, 7 Maximum Likelihood Estimation, 8 Least Squares, 9 Method of Moments, 11 General Bayesian Estimators, 12 Linear Bayesian Estimators, 13 Kalman Filters; (Vol. II): 3 Statistical Decision Theory I, 4 Deterministic Signals, 5 Random Signals, 6 Statistical Decision Theory II, 7 Deterministic Signals with Unknown Parameters. Serves as the textbook authority for 'matched filtering' (Vol. II Ch. 4 deterministic signal detection) and CRB/ML/least squares/Kalman filtering.",
+   "access": "Author's homepage only provides TOC and preface for free; body text requires purchasing the print book (Prentice Hall, Vol. I ISBN 0-13-345711-7, Vol. II ISBN 0-13-504135-X). Official Chinese translation Fundamentals of Statistical Signal Processing: Estimation and Detection Theory (trans. Luo Pengfei et al., PHEI) can serve as a Chinese reference. English body text; TOC verified, body text unread.",
    "publisher": "Steven M. Kay（University of Rhode Island）作者主页；Prentice Hall 出版",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "随机信号的相关与功率谱",
+   "topic": "Correlation & power spectra of random signals",
    "stage": "core",
    "zh": [
     {
@@ -132,14 +132,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "L12 Stochastic Processes、L13 Second-Order Descriptions、L14 PSD’s（配套 R8 Examples of Stochastic Processes; Second Order Statistics）",
+     "section": "L12 Stochastic Processes, L13 Second-Order Descriptions, L14 PSD’s (paired with R8 Examples of Stochastic Processes; Second Order Statistics)",
      "extent": "covered"
     }
    ],
-   "note": "中文用西电第2章整章讲谱分析，北邮第2–3章的相关函数与功率谱作第二处；英文在 6.432 的 L12–L14。"
+   "note": "Chinese uses the entire Xidian Ch. 2 to teach spectral analysis, with BUPT Ch. 2–3 on correlation functions and power spectra as a second source; English covers it in 6.432 L12–L14."
   },
   {
-   "topic": "线性系统对随机信号的响应",
+   "topic": "LTI response to random signals",
    "stage": "core",
    "zh": [
     {
@@ -160,10 +160,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有专门一章（西电第3章，连连续/离散时间两条路径与等效噪声带宽都讲）；英文 6.432 用“白化与成形滤波 + 频域表示”来讲随机过程经线性系统的变换，口径偏滤波设计。"
+   "note": "Chinese has a dedicated chapter (Xidian Ch. 3, covering both continuous- and discrete-time paths as well as equivalent noise bandwidth); English 6.432 teaches transformation of stochastic processes through linear systems via \"whitening and shaping filters + frequency-domain representation\", framed around filter design."
   },
   {
-   "topic": "参数估计与克拉美-罗界",
+   "topic": "parameter estimation & Cramér–Rao bound",
    "stage": "core",
    "zh": [
     {
@@ -175,19 +175,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "L9 Nonrandom Parameter Estimation CRB、R6 Nonrandom Parameter Estimation；L2 Covariance Matrices 中的估计量性质",
+     "section": "L9 Nonrandom Parameter Estimation CRB, R6 Nonrandom Parameter Estimation; estimator properties in L2 Covariance Matrices",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "卷 I 第 3 章 Cramer-Rao Lower Bound、第 2 章 Minimum Variance Unbiased Estimation",
+     "section": "Vol. I, Chapter 3 Cramer-Rao Lower Bound, Chapter 2 Minimum Variance Unbiased Estimation",
      "extent": "covered"
     }
    ],
-   "note": "中文只在西工大《信号检测与估值》的课程概述里点到“估计量的性质”，平台课程大纲栏为空，读不到讲次，故记 partial；中文缺口由英文 6.432 的 L9 与 Kay 卷 I 第 3 章补。"
+   "note": "Chinese only mentions \"properties of estimators\" in the course overview of NPU's Signal Detection and Estimation; the platform's syllabus field is empty and lectures cannot be read, so it is recorded as partial, with the Chinese gap filled by English 6.432 L9 and Kay Vol. I Ch. 3."
   },
   {
-   "topic": "最大似然与最小二乘估计",
+   "topic": "maximum likelihood & least-squares estimation",
    "stage": "core",
    "zh": [
     {
@@ -204,27 +204,27 @@
     },
     {
      "source": "en2",
-     "section": "卷 I 第 7 章 Maximum Likelihood Estimation、第 8 章 Least Squares",
+     "section": "Vol. I, Chapter 7 Maximum Likelihood Estimation, Chapter 8 Least Squares",
      "extent": "covered"
     }
    ],
-   "note": "中文同样只有概述级证据；英文 6.432 的 L6–L10 与 Kay 卷 I 第 7–8 章都成体系。"
+   "note": "Chinese likewise only has overview-level evidence; English 6.432 L6–L10 and Kay Vol. I Ch. 7–8 are both systematic."
   },
   {
-   "topic": "维纳滤波",
+   "topic": "Wiener filtering",
    "stage": "core",
    "zh": [],
    "en": [
     {
      "source": "en1",
-     "section": "L21 Wiener Filtering、R12 Discrete–Time Wiener Filtering; Prediction and Smoothing；L22 Innovations, State Models（维纳滤波到状态模型的过渡）",
+     "section": "L21 Wiener Filtering, R12 Discrete–Time Wiener Filtering; Prediction and Smoothing; L22 Innovations, State Models (transition from Wiener filtering to state models)",
      "extent": "covered"
     }
    ],
-   "note": "中文三种材料都没有维纳滤波：西电《随机信号分析》大纲第2–5章无此节，北邮《通信原理》没有，西工大《信号检测与估值》概述也未点名；B 站只有零散单集与图像复原演示，没有大学课程，故按缺口记并写跨语言补读。"
+   "note": "None of the three Chinese materials cover Wiener filtering: Xidian's Random Signal Analysis syllabus Ch. 2–5 has no such section, BUPT's Principles of Communication lacks it, and NPU's Signal Detection and Estimation overview does not name it either; Bilibili only has scattered single episodes and image-restoration demos without a university course, so it is recorded as a gap with cross-language supplementary reading."
   },
   {
-   "topic": "卡尔曼滤波",
+   "topic": "Kalman filtering",
    "stage": "core",
    "zh": [
     {
@@ -241,14 +241,14 @@
     },
     {
      "source": "en2",
-     "section": "卷 I 第 13 章 Kalman Filters",
+     "section": "Vol. I, Chapter 13 Kalman Filters",
      "extent": "covered"
     }
    ],
-   "note": "中文用 KalmanFilter.NET 中文教程（免费图文，从示例推到方程）；西电《随机信号分析》与北邮《通信原理》都不讲卡尔曼，中文没有 MOOC 级课程（见 searches）。"
+   "note": "Chinese uses the KalmanFilter.NET Chinese tutorial (free text and figures, deriving from examples to equations); neither Xidian's Stochastic Signal Analysis nor BUPT's Principles of Communications teaches Kalman filtering, and Chinese has no MOOC-level course (see searches)."
   },
   {
-   "topic": "假设检验与信号检测",
+   "topic": "hypothesis testing & signal detection",
    "stage": "core",
    "zh": [
     {
@@ -265,14 +265,14 @@
     },
     {
      "source": "en2",
-     "section": "卷 II 第 3 章 Statistical Decision Theory I、第 5 章 Random Signals、第 6 章 Statistical Decision Theory II",
+     "section": "Vol. II, Chapter 3 Statistical Decision Theory I, Chapter 5 Random Signals, Chapter 6 Statistical Decision Theory II",
      "extent": "covered"
     }
    ],
-   "note": "中文本该由西工大《信号检测与估值》承担，但该课在平台上没有公开大纲，只能记 partial；缺口用英文 6.432 的 L3–L5/L17 与 Kay 检测卷补。"
+   "note": "Chinese was supposed to be covered by NPU's Signal Detection and Estimation, but the course lacks a public syllabus on the platform, so it is marked partial; the gap is filled by English 6.432 L3–L5/L17 and Kay's Detection volume."
   },
   {
-   "topic": "匹配滤波",
+   "topic": "matched filtering",
    "stage": "core",
    "zh": [
     {
@@ -289,7 +289,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "卷 II 第 4 章 Deterministic Signals（匹配滤波器与广义匹配滤波器）",
+     "section": "Vol. II, Chapter 4 Deterministic Signals (matched filters and generalized matched filters)",
      "extent": "covered"
     },
     {
@@ -298,7 +298,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文靠北邮《通信原理》3.14 一讲（讲次名可核），西工大概述里也有但没有章节；英文以 Kay 检测卷第 4 章为准。"
+   "note": "Chinese relies on BUPT's Principles of Communications lecture 3.14 (lecture title verifiable), and NPU's overview mentions it too without chapters; English takes Kay's Detection volume Ch. 4 as the baseline."
   }
  ],
  "routes": {
@@ -327,10 +327,10 @@
     }
    ],
    "gaps": [
-    "参数估计与克拉美-罗界",
-    "最大似然与最小二乘估计",
-    "维纳滤波",
-    "假设检验与信号检测"
+    "parameter estimation & Cramér–Rao bound",
+    "maximum likelihood & least-squares estimation",
+    "Wiener filtering",
+    "hypothesis testing & signal detection"
    ]
   },
   "en": {
@@ -428,30 +428,30 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "参数估计与克拉美-罗界",
+   "topic": "parameter estimation & Cramér–Rao bound",
    "source": "en1",
-   "reason": "中文没有可核章节的材料：平台无统计信号处理/信号检测类 MOOC（检索接口关键词全为 0），西工大《信号检测与估值》在平台上课程大纲栏为空，北理工课件 PDF 只有 5 章概览，中文付费书（Kay 中译本）只查到 JS 渲染的 OPAC 条目无法读到目次。英文 6.432 的 L9 与 Kay 卷 I 第 3 章成体系。",
+   "reason": "No Chinese materials with verifiable chapters were found: the platform has no statistical signal processing/signal detection MOOCs (all search API keywords returned 0), NPU's Signal Detection and Estimation has an empty syllabus tab on the platform, the BIT slide PDF only provides a 5-chapter overview, and for the paid Chinese book (Chinese translation of Kay) only a JS-rendered OPAC entry was found without a readable table of contents. English 6.432 L9 and Kay Vol. I Ch. 3 form a systematic treatment.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "最大似然与最小二乘估计",
+   "topic": "maximum likelihood & least-squares estimation",
    "source": "en1",
-   "reason": "同上：中文只有西工大课程概述一句“最大似然估计方法、线性最小均方估计方法及最小二乘估计方法”，无讲次可核；英文 6.432 的 L6–L10 与 Kay 卷 I 第 7–8 章直接讲。",
+   "reason": "Same as above: on the Chinese side, only a single sentence in NPU's course overview mentions \"maximum likelihood estimation, linear minimum mean square error estimation, and least squares estimation,\" with no verifiable lectures; English 6.432 L6–L10 and Kay Vol. I Ch. 7–8 cover them directly.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "维纳滤波",
+   "topic": "Wiener filtering",
    "source": "en1",
-   "reason": "三种中文材料都没有维纳滤波：西电《随机信号分析》第2–5章无此节、北邮《通信原理》无、西工大概述未点名；B 站只有零散单集与图像复原演示，无大学课程。英文 6.432 的 L21 与复习课 R12 专门讲维纳滤波（含预测与平滑）。",
+   "reason": "None of the three Chinese sources cover Wiener filtering: Xidian's Stochastic Signal Analysis (Ch. 2–5) lacks this section, BUPT's Principles of Communications does not cover it, and NPU's overview does not name it; Bilibili only has scattered standalone episodes and image-restoration demos, with no university course. By contrast, English 6.432 Lecture 21 and Recitation R12 specifically cover Wiener filtering (including prediction and smoothing).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "假设检验与信号检测",
+   "topic": "hypothesis testing & signal detection",
    "source": "en1",
-   "reason": "中文最贴的课（西工大《信号检测与估值》，国家一流本科课程）在平台没有公开大纲，只能记 partial；其余中文材料不涉及判决准则。英文 6.432 的 L3–L5/L17 与 Kay 检测卷第 3/5/6 章可完整替代。",
+   "reason": "The closest Chinese course (NPU's Signal Detection and Estimation, a National First-Class Undergraduate Course) has no public syllabus on the platform and can only be marked partial; other Chinese materials do not cover decision criteria. English 6.432 L3–L5/L17 and Kay's Detection volume Ch. 3/5/6 serve as a complete replacement.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

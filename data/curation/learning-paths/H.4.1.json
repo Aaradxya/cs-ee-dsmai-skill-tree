@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "控制系统建模、时域/根轨迹/频域分析、稳定性与稳态误差、PID 与超前-滞后校正、状态空间模型、能控能观、极点配置/状态反馈。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Control system modeling, time-domain / root-locus / frequency-domain analysis, stability and steady-state error, PID and lead-lag compensation, state-space models, controllability and observability, and pole placement / state feedback.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "中国矿业大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/CUMT-1469865180",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "卡尔曼滤波直观解释与推导、数值示例、扩展卡尔曼滤波（EKF）、无迹卡尔曼滤波（UKF）、传感器融合与实现。",
-   "access": "中文网页教程免费；进阶书收费。",
+   "covers": "Intuitive explanation and derivation of the Kalman filter, numerical examples, extended Kalman filter (EKF), unscented Kalman filter (UKF), sensor fusion, and implementation.",
+   "access": "Chinese web tutorial free; advanced book is paid.",
    "publisher": "KalmanFilter.NET（Alex Becker）",
    "evidence": {
     "url": "https://kalmanfilter.net/CN/default_cn.aspx",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "反馈系统性质、时域/频域性能、稳定性与稳定裕度、根轨迹、Nyquist、频域设计与补偿；讲义/习题/考试公开。",
-   "access": "MIT OCW 免费；英文，字幕未核对。",
+   "covers": "Feedback system properties, time-domain/frequency-domain performance, stability and stability margins, root locus, Nyquist, and frequency-domain design and compensation; lecture notes/problem sets/exams are public.",
+   "access": "Free on MIT OCW; in English, subtitles unchecked.",
    "publisher": "MIT EECS",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "多变量反馈综合、性能/鲁棒性权衡、Q 参数化、线性二次优化（LQR）、H-infinity、模型简化。",
-   "access": "MIT OCW 免费；英文。",
+   "covers": "Multivariable feedback synthesis, performance/robustness tradeoffs, Q-parameterization, linear quadratic optimization (LQR), H-infinity, and model reduction.",
+   "access": "Free on MIT OCW; in English.",
    "publisher": "MIT EECS",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-245-multivariable-control-systems-spring-2004/",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "确定/随机系统最优控制、数值搜索、模型预测控制（MPC）、动态规划、变分法、Pontryagin 最大值原理；含例子与作业。",
-   "access": "MIT OCW 免费；英文。",
+   "covers": "Optimal control of deterministic/stochastic systems, numerical search, model predictive control (MPC), dynamic programming, calculus of variations, and Pontryagin's maximum principle; includes examples and homework.",
+   "access": "Free on MIT OCW; in English.",
    "publisher": "MIT AeroAstro（Jonathan How）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/",
@@ -90,13 +90,13 @@
   {
    "key": "en4",
    "lang": "en",
-   "title": "Kalman and Bayesian Filters in Python（Roger Labbe，免费在线书）",
+   "title": "Kalman and Bayesian Filters in Python (Roger Labbe, free online book)",
    "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "卡尔曼滤波、扩展/无迹卡尔曼、粒子滤波，Jupyter Notebook 讲解与练习（含解答）。",
-   "access": "GitHub 免费开源书；英文。",
+   "covers": "Kalman filter, extended/unscented Kalman filters, and particle filters, with Jupyter Notebook explanations and exercises (including solutions).",
+   "access": "Free open-source book on GitHub; in English.",
    "publisher": "Roger Labbe",
    "evidence": {
     "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python",
@@ -112,8 +112,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "模型预测控制（MPC）的定位与原理：作为约束优化控制，回顾预测控制理论与工业应用的发展（模型算法控制、动态矩阵控制、广义预测控制），分析现有理论与技术的局限，指出大系统/快速系统/非线性系统预测控制的研究方向。",
-   "access": "自动化学报官网免费 HTML 摘要与参考文献，PDF 全文可下载；中文。",
+   "covers": "Positioning and principles of Model Predictive Control (MPC): as constrained optimal control, reviews the theoretical and industrial development of predictive control (Model Algorithmic Control, Dynamic Matrix Control, Generalized Predictive Control), analyzes limitations of existing theory and techniques, and identifies research directions for predictive control in large-scale, fast, and nonlinear systems.",
+   "access": "Free HTML abstract and references on the Acta Automatica Sinica official website, full-text PDF downloadable; Chinese.",
    "publisher": "中国自动化学会／自动化学报（上海交通大学 席裕庚等）",
    "reupload": false,
    "evidence": {
@@ -131,8 +131,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "预测控制三大要素与算法结构：以有限阶跃/脉冲响应为预测模型、每个控制周期“滚动推移”在线有限时域优化（滚动优化）、利用测量信息做反馈校正；广义预测控制（GPC）的递推/直接/组合算法、稳定性与鲁棒性分析结论。",
-   "access": "信息与控制期刊官网免费 PDF 预览；中文。",
+   "covers": "Three core elements and algorithmic structure of predictive control: using finite step/impulse response as prediction models, online finite-horizon optimization with \"receding horizon\" updates at each control cycle (receding-horizon optimization), and feedback correction using measurements; recursive/direct/combined algorithms for Generalized Predictive Control (GPC), along with stability and robustness analysis results.",
+   "access": "Free PDF preview on the official Information and Control journal website; in Chinese.",
    "publisher": "信息与控制（大连海事大学 胡耀华、贾欣乐）",
    "reupload": false,
    "evidence": {
@@ -150,8 +150,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "MPC 的最优化控制基本概念（第 1 讲）与数学建模推导（第 2 讲：代价函数、把状态预测代入后消去中间状态、化成标准二次型/二次规划）。",
-   "access": "作者本人账号免费观看（平台标注自制），中文讲解；字幕未核对。",
+   "covers": "Core optimal control concepts of MPC (Lecture 1) and mathematical modeling derivations (Lecture 2: cost function, substituting state predictions to eliminate intermediate states, and reformulating into standard quadratic form / quadratic programming).",
+   "access": "Free to watch on the author's own account (platform-labeled original), explained in Chinese; subtitles unchecked.",
    "publisher": "DR_CAN（王天威，作者本人账号）",
    "reupload": false,
    "evidence": {
@@ -164,7 +164,7 @@
  ],
  "topics": [
   {
-   "topic": "反馈",
+   "topic": "Feedback",
    "stage": "core",
    "zh": [
     {
@@ -180,10 +180,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从反馈与稳定性讲起。"
+   "note": "Both sides start from feedback and stability."
   },
   {
-   "topic": "稳定性",
+   "topic": "stability",
    "stage": "core",
    "zh": [
     {
@@ -199,10 +199,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖稳定裕度与判据。"
+   "note": "Both sides cover stability margins and stability criteria."
   },
   {
-   "topic": "状态空间",
+   "topic": "state space",
    "stage": "core",
    "zh": [
     {
@@ -214,19 +214,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "多变量状态空间综合、LQR；6.302 不覆盖",
+     "section": "Multivariable state-space synthesis, LQR; not covered in 6.302",
      "extent": "covered"
     },
     {
      "source": "en3",
-     "section": "动态规划/最优控制的状态空间表述",
+     "section": "State-space formulation of dynamic programming / optimal control",
      "extent": "covered"
     }
    ],
-   "note": "中文有状态空间与极点配置；英文 6.245/16.323 补 LQR/最优控制。"
+   "note": "Chinese covers state space and pole placement; English 6.245/16.323 supplements LQR/optimal control."
   },
   {
-   "topic": "可控/可观",
+   "topic": "controllability/observability",
    "stage": "core",
    "zh": [
     {
@@ -238,14 +238,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "多变量系统的可控/可观与状态反馈设计",
+     "section": "Controllability/observability and state-feedback design for multivariable systems",
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲能控/能观。"
+   "note": "Both sides teach controllability and observability."
   },
   {
-   "topic": "Kalman滤波与模型预测控制",
+   "topic": "Kalman filtering & model predictive control",
    "stage": "core",
    "zh": [
     {
@@ -286,7 +286,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 Kalman 有免费教程但 MPC 缺失；英文 Kalman 书 + 16.323 的 MPC 覆盖两项。；Kalman 一侧由已有的中文教程承担：从一维示例推到多维 KF，再扩到 EKF/UKF，深度足够入门。；旧记录里中文 MPC 完全没有材料（旧结论说“未找到中文课程或公开正文”）；这篇中文综述给出 MPC 的定义、为什么要约束优化、工业应用与局限，补上概念层。；在概念之上补算法结构：MPC 每一步做什么（用模型预测、滚动求解有限时域优化、用测量做反馈校正），以及 GPC 的几种实现路线；这样中文侧“Kalman + MPC”都有可读材料，深度到入门（不含 QP 求解器实现与工程整定）。；原记录的 MPC 中文只有两篇期刊综述（讲算法脉络，不讲怎么列出和求解优化问题）；DR_CAN 系列从代价函数一步步推到二次规划，补上可操作的教学。Kalman 部分仍由 KalmanFilter.NET 中文教程承担。"
+   "note": "Chinese has a free tutorial for Kalman filtering but lacks MPC; on the English side, the Kalman book + 16.323's MPC cover both items.; The Kalman half is handled by the existing Chinese tutorial: deriving from 1D examples to multidimensional KF and extending to EKF/UKF, deep enough for an introduction.; Previously Chinese MPC had zero materials (the prior conclusion stated \"no Chinese course or public body text found\"); this Chinese survey provides the definition of MPC, why constrained optimization is needed, industrial applications, and limitations, filling in the conceptual layer.; Building on the concepts, this adds algorithmic structure: what MPC does at each step (predicting with a model, solving finite-horizon optimization in a receding horizon, and applying measurement feedback correction) as well as several implementation paths for GPC; thus the Chinese side now has readable material for both \"Kalman + MPC\" up to an introductory depth (excluding QP solver implementation and engineering tuning).; Previously Chinese MPC only had two journal surveys (covering algorithmic lineage without showing how to formulate and solve the optimization problem); the DR_CAN series derives step by step from the cost function to quadratic programming, adding actionable instruction. The Kalman portion continues to be handled by the KalmanFilter.NET Chinese tutorial."
   }
  ],
  "routes": {
@@ -321,19 +321,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先学反馈/稳定性/频域设计。"
+     "read": "Learn feedback, stability, and frequency-domain design first."
     },
     {
      "source": "en2",
-     "read": "再学状态空间、LQR 与多变量综合。"
+     "read": "Next learn state-space methods, LQR, and multivariable synthesis."
     },
     {
      "source": "en4",
-     "read": "补 Kalman/EKF/UKF 状态估计。"
+     "read": "Cover Kalman/EKF/UKF state estimation."
     },
     {
      "source": "en3",
-     "read": "最后学 MPC/动态规划/最优控制。"
+     "read": "Finally learn MPC, dynamic programming, and optimal control."
     }
    ],
    "gaps": []
@@ -414,7 +414,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "控制理论与状态估计",
- "description": "反馈、稳定性、状态空间、可控/可观、Kalman滤波与模型预测控制。",
+ "description": "Feedback; stability; state space; controllability/observability; Kalman filtering & model predictive control",
  "applied_additions": [
   "review/pi-additions/H.4.1.json@c1026cc678",
   "review/main-additions/H.4.1.json@5be7119ac3"

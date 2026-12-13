@@ -1,19 +1,19 @@
 {
  "id": "I.1.1",
  "name": "信息系统基础",
- "description": "系统构成、组织角色、数据/流程/决策与企业应用。",
+ "description": "System components; organizational roles; data/processes/decisions & enterprise applications",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "BUS206: Management Information Systems（Saylor University 免费自学课程）",
+   "title": "BUS206: Management Information Systems (Saylor University free self-paced course)",
    "url": "https://learn.saylor.org/course/info.php?id=41",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "官方课程简介：components of business information systems，重点是 data transmission、management information software、businesses manage data；把技术放在企业业务与组织管理语境里讲。",
-   "access": "课程信息页与内容可查看；学习进度、测验与证书可能需注册/付费。英文。",
+   "covers": "Official course description: components of business information systems, focusing on data transmission, management information software, and how businesses manage data; frames technology within enterprise business and organizational management contexts.",
+   "access": "Course info page and content are viewable; progress tracking, quizzes, and certificates may require registration/payment. English.",
    "publisher": "Saylor University",
    "evidence": {
     "url": "https://learn.saylor.org/course/info.php?id=41",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "第一部分 基本概念（MIS 概述、研制途径、面向对象与 UML）；第二部分 系统建设（规划、分析、设计、实施）；第三部分 系统管理（开发管理、运行管理）；第四部分 典型应用（企业管理信息化）；以一个案例贯穿，强调业务流程同时兼顾技术实现。",
-   "access": "中国大学MOOC 免费注册学习；页面标注“认证学习”，证书付费；视频按学期开放，字幕未核对。",
+   "covers": "Part 1 Basic Concepts (MIS overview, development approaches, object-orientation and UML); Part 2 System Construction (planning, analysis, design, implementation); Part 3 System Management (development management, operations management); Part 4 Typical Applications (enterprise management informatization); uses a single running case study emphasizing business processes while balancing technical implementation.",
+   "access": "Free to study on Chinese University MOOC upon registration; page labeled \"Certified Learning\", certificate paid; videos open by term, subtitles unchecked.",
    "publisher": "中南财经政法大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZNUEDU-1002531022",
@@ -41,13 +41,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Information Systems for Business and Beyond (2019), Chapter 9: The People in Information Systems（David T. Bourgeois 等，开放教材，免费在线）",
+   "title": "Information Systems for Business and Beyond (2019), Chapter 9: The People in Information Systems (David T. Bourgeois et al., open textbook, free online)",
    "url": "https://opentextbook.site/informationsystems2019/chapter/chapter-9-the-people-in-information-systems-information-systems-introduction/",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "章首学习目标即“describe each of the different roles that people play in the design, development, and use of information systems”“understand the different career paths…”“explain the importance of where the information-systems function is placed in an organization”；正文按“系统的创造者（systems analyst、software engineer、systems engineer、network engineer 等）—运行与支持者（computer operator、database administrator、help desk/support analyst、trainer）—使用者—信息系统管理（Managing Information Systems）”分组逐一讲各角色的职责与技能，并讨论 IT 职能在组织中的位置。",
-   "access": "免费在线阅读，开放教材（CC 许可，可整本下载），无需注册；英文。",
+   "covers": "Chapter learning objectives explicitly state 'describe each of the different roles that people play in the design, development, and use of information systems', 'understand the different career paths…', and 'explain the importance of where the information-systems function is placed in an organization'; the body groups roles into 'Creators of Systems (systems analyst, software engineer, systems engineer, network engineer, etc.)—Operations and Support (computer operator, database administrator, help desk/support analyst, trainer)—Users—Managing Information Systems', detailing responsibilities and skills for each role and discussing where the IT function sits within an organization.",
+   "access": "Free online reading, open textbook (CC-licensed, full book downloadable), no registration required; in English.",
    "publisher": "David T. Bourgeois, Ph.D.（Biola University）等，Open Textbook Library / opentextbook.site",
    "reupload": false,
    "official_search": "",
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "系统构成",
+   "topic": "System components",
    "stage": "core",
    "zh": [
     {
@@ -80,7 +80,7 @@
    "note": ""
   },
   {
-   "topic": "组织角色",
+   "topic": "organizational roles",
    "stage": "core",
    "zh": [
     {
@@ -92,19 +92,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "课程简介只泛提 organizations 与 data management，无角色专章",
+     "section": "Course description only broadly mentions organizations and data management; no dedicated chapter on roles",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Chapter 9: The People in Information Systems（创造者/运行支持者/管理者各角色与 IT 职能的组织位置）",
+     "section": "Chapter 9: The People in Information Systems (creator/operations-support/manager roles and organizational placement of the IT function)",
      "extent": "covered"
     }
    ],
-   "note": "中文以业务分析员/CIO 为培养目标并讲开发/运行管理，角色更清楚；英文是商科导论，角色内容散在管理语境里。；英文缺口是“组织角色”：业务分析员、CIO 等角色的职责与能力模型。r7-en1 第 9 章以“人在信息系统中的角色”为题，先列学习目标（描述设计/开发/使用信息系统的各类角色、职业路径、IT 职能放在组织何处为何重要），再按创造者（systems analyst、software/system/network engineer）、运行与支持（operator、DBA、help desk、trainer）、管理者分组讲职责与技能，并讨论 IT 职能的组织位置。BUS206（en1）只是商科导论式提及组织，这一章才是角色的系统讲解。"
+   "note": "Chinese targets training business analysts / CIOs and teaches development/operations management with clearer role definitions; English is a business intro where role content is scattered in management contexts.; The English gap was \"organizational roles\": responsibilities and capability models for roles such as business analysts and CIOs. r7-en1 Ch. 9, titled \"The People in Information Systems,\" first lists learning objectives (describing various roles that design/develop/use information systems, career paths, where the IT function sits in an organization and why it matters), then teaches responsibilities and skills grouped by creators (systems analyst, software/system/network engineer), operations & support (operator, DBA, help desk, trainer), and managers, and discusses organizational placement of the IT function. BUS206 (en1) only mentions organizations as a business intro; this chapter is the systematic treatment of roles."
   },
   {
-   "topic": "数据/流程/决策与企业应用",
+   "topic": "data/processes/decisions & enterprise applications",
    "stage": "core",
    "zh": [
     {
@@ -139,11 +139,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "从 components of business information systems 入手，按 data transmission、MIS software、data management 三块做笔记，并配一个企业的流程案例。"
+     "read": "Start with components of business information systems, take notes across data transmission, MIS software, and data management, and pair with an enterprise process case study."
     },
     {
      "source": "r7-en1",
-     "read": "读第 9 章：先按“创造者—运行与支持—使用者—管理者”四组做一张角色表（角色名、主要职责、需要的技能、与系统生命周期的哪一阶段对应），再回答章首三个目标里的第三个：IT 职能放在组织哪个层级/部门会带来什么后果，并举一个你熟悉的组织例子。"
+     "read": "Read Ch. 9: first build a role table across the four groups \"creators—operations and support—users—managers\" (role name, main responsibilities, required skills, and corresponding phase of the system lifecycle), then answer the third of the three chapter-opening objectives—what consequences arise from where the IT function sits in the organizational hierarchy/department—and give an example from an organization you know."
     }
    ],
    "gaps": []

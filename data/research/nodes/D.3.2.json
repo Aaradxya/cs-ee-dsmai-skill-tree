@@ -2,11 +2,11 @@
  "id": "D.3.2",
  "resource": {
   "tier": "website",
-  "title": "Mining of Massive Datasets（Stanford CS246 教材，作者站点提供全书 PDF + 讲义 slides + 配套视频）",
+  "title": "Mining of Massive Datasets (Stanford CS246 textbook, authors' site provides full-book PDF + lecture slides + companion videos)",
   "url": "http://www.mmds.org/",
   "lang": "en",
   "free": true,
-  "covers": "站点核实：全书可按章免费下载 PDF，另配 CS246 用的 lecture slides 与视频；作者说明『designed at the undergraduate computer science level with no formal prerequisites』。第 3 版目录含 Ch1 Data Mining、Ch5 Link Analysis、Ch6 Frequent Itemsets（关联规则/频繁项集）、Ch7 Clustering、Ch9 Recommendation Systems、Ch10 Mining Social-Network Graphs、Ch11 Dimensionality Reduction，覆盖关联与聚类两大类模式挖掘和相似性/图上的发现过程；异常检测（anomaly detection）与『避免假发现』不是这本书的章节。",
+  "covers": "Verified on site: the entire book is freely downloadable as PDFs by chapter, accompanied by lecture slides and videos used for CS246; the authors note it is 'designed at the undergraduate computer science level with no formal prerequisites'. The 3rd edition TOC includes Ch1 Data Mining, Ch5 Link Analysis, Ch6 Frequent Itemsets (association rules/frequent itemsets), Ch7 Clustering, Ch9 Recommendation Systems, Ch10 Mining Social-Network Graphs, and Ch11 Dimensionality Reduction, covering both association and clustering pattern mining as well as discovery over similarity and graphs; anomaly detection and 'avoiding spurious discoveries' are not chapters in this book.",
   "verified": true
  },
  "zh_alt": null,
@@ -48,8 +48,8 @@
      "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary)."
     }
    ],
-   "reason": "Stanford CS 246 官方页在标题 Prerequisites 下写「Students are expected to have the following background」，逐项列出编程、概率论、证明、线性代数、算法分析。这是课程自己列的先修（expected background），不是「建议选修」；但措辞同时放宽（equivalent、sufficient but not necessary、much more than necessary），所以只应要求各技能的入门层，不能据此索要整门课的全部内容。",
-   "limits": "课程代码 CS109 或 Stat116（或等价）；要求的基础知识 = 基本概率论（条件概率、分布、期望），用于 MinHash/LSH 碰撞分析、采样与聚类评估。节点数据把 CS 246 记成 recommended kind，与 A.3.4 里同一门课记 required 不一致；这里按原文标题 Prerequisites + expected background 判为必须，只到入门层。"
+   "reason": "Under the Prerequisites heading, Stanford CS 246's official page states \"Students are expected to have the following background\" and lists programming, probability, proofs, linear algebra, and algorithm analysis. These are prerequisites listed by the course itself (expected background), not \"recommended electives\"; however, the phrasing also relaxes strictness (\"equivalent,\" \"sufficient but not necessary,\" \"much more than necessary\"), so only the introductory level of each skill should be required rather than the full content of each entire course.",
+   "limits": "Course code CS109 or Stat116 (or equivalent); required foundational knowledge = basic probability (conditional probability, distributions, expectation), used for MinHash/LSH collision analysis, sampling, and clustering evaluation. Node data records CS 246 as recommended kind, inconsistent with A.3.4 recording the same course as required; here it is classified as required based on the original heading Prerequisites + expected background, only up to the introductory level."
   },
   {
    "id": "M.3.1",
@@ -60,8 +60,8 @@
      "quote": "Familiarity with basic linear algebra (e.g., any of Math 51, Math 103, Math 113, CS 205, or EE 263 would be much more than necessary)."
     }
    ],
-   "reason": "Stanford CS 246 官方页在标题 Prerequisites 下写「Students are expected to have the following background」，逐项列出编程、概率论、证明、线性代数、算法分析。这是课程自己列的先修（expected background），不是「建议选修」；但措辞同时放宽（equivalent、sufficient but not necessary、much more than necessary），所以只应要求各技能的入门层，不能据此索要整门课的全部内容。",
-   "limits": "课程代码 Math 51/103/113、CS 205、EE 263 任一（原文说这些 would be much more than necessary）；要求的基础知识 = 矩阵/向量运算与特征分解，用于 SVD 降维、PageRank、矩阵分解。据此不要把「整门线性代数」当成硬门槛的全部内容：入门层只需 M.3.1 的矩阵与特征值部分。"
+   "reason": "Under the Prerequisites heading, Stanford CS 246's official page states \"Students are expected to have the following background\" and lists programming, probability, proofs, linear algebra, and algorithm analysis. These are prerequisites listed by the course itself (expected background), not \"recommended electives\"; however, the phrasing also relaxes strictness (\"equivalent,\" \"sufficient but not necessary,\" \"much more than necessary\"), so only the introductory level of each skill should be required rather than the full content of each entire course.",
+   "limits": "Any of course codes Math 51/103/113, CS 205, or EE 263 (the original text notes these \"would be much more than necessary\"); required foundational knowledge = matrix/vector operations and eigendecomposition, used for SVD dimensionality reduction, PageRank, and matrix factorization. Accordingly, \"all of linear algebra\" should not be treated as a hard gate: at the introductory level, only the matrices and eigenvalues portion of M.3.1 is needed."
   },
   {
    "id": "F.1.2",
@@ -72,8 +72,8 @@
      "quote": "Familiarity with algorithmic analysis (e.g., CS 161 would be much more than necessary)."
     }
    ],
-   "reason": "Stanford CS 246 官方页在标题 Prerequisites 下写「Students are expected to have the following background」，逐项列出编程、概率论、证明、线性代数、算法分析。这是课程自己列的先修（expected background），不是「建议选修」；但措辞同时放宽（equivalent、sufficient but not necessary、much more than necessary），所以只应要求各技能的入门层，不能据此索要整门课的全部内容。",
-   "limits": "课程代码 CS 161（原文说 would be much more than necessary）；要求的基础知识 = 会读写渐近复杂度，用于频繁项集挖掘、LSH、聚类算法的代价分析。同理只要求 F.1.2 的渐近分析入门层，不等同整门算法设计。"
+   "reason": "Under the Prerequisites heading, Stanford CS 246's official page states \"Students are expected to have the following background\" and lists programming, probability, proofs, linear algebra, and algorithm analysis. These are prerequisites listed by the course itself (expected background), not \"recommended electives\"; however, the phrasing also relaxes strictness (\"equivalent,\" \"sufficient but not necessary,\" \"much more than necessary\"), so only the introductory level of each skill should be required rather than the full content of each entire course.",
+   "limits": "Course code CS 161 (the original text notes it \"would be much more than necessary\"); required foundational knowledge = ability to read and write asymptotic complexity, used for cost analysis of frequent itemset mining, LSH, and clustering algorithms. Likewise, only the asymptotic analysis introductory level of F.1.2 is required, not an entire algorithm design course."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

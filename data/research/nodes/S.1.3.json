@@ -6,7 +6,7 @@
   "url": "https://cs355.stanford.edu/",
   "lang": "en",
   "free": true,
-  "covers": "课程简介明确覆盖 “basic proof techniques, zero knowledge, multiparty computation, elliptic-curve cryptography, cryptanalysis, privacy, and post-quantum cryptography”；schedule 逐讲列出：OWF/PRG/PRF、承诺方案、椭圆曲线与配对、交互式证明与零知识、Sigma 协议、Fiat-Shamir 与非交互化、多项式承诺、IOP、OT 与混淆电路、秘密分享、PIR、LWE 与 Regev 加密、全同态加密（FHE），以及对抗性密码分析与后量子方向——与本节点的可证明安全、零知识、MPC、同态加密、后量子五个主题一一对应。",
+  "covers": "Course description explicitly covers \"basic proof techniques, zero knowledge, multiparty computation, elliptic-curve cryptography, cryptanalysis, privacy, and post-quantum cryptography\"; schedule lists lecture by lecture: OWF/PRG/PRF, commitment schemes, elliptic curves and pairings, interactive proofs and zero knowledge, Sigma protocols, Fiat-Shamir and non-interaction, polynomial commitments, IOPs, OT and garbled circuits, secret sharing, PIR, LWE and Regev encryption, fully homomorphic encryption (FHE), plus adversarial cryptanalysis and post-quantum directions—matching the five themes of this node one-to-one: provable security, zero knowledge, MPC, homomorphic encryption, and post-quantum cryptography.",
   "verified": true
  },
  "zh_alt": null,

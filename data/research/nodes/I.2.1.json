@@ -2,11 +2,11 @@
  "id": "I.2.1",
  "resource": {
   "tier": "website",
-  "title": "6.805 / STS.085 Ethics and the Law on the Electronic Frontier（MIT OpenCourseWare，本科课，含阅读书目、讲义、作业与项目）",
+  "title": "6.805 / STS.085 Ethics and the Law on the Electronic Frontier (MIT OpenCourseWare, undergraduate course with reading list, lecture notes, assignments, and projects)",
   "url": "https://ocw.mit.edu/courses/6-805-ethics-and-the-law-on-the-electronic-frontier-fall-2005/",
   "lang": "en",
   "free": true,
-  "covers": "日程（Calendar）按单元组织：Unit A 'Regulating the Decentralized Internet'（互联网与宪法、过滤与用户控制）、Unit B 'Regulating Government Use of Surveillance Technology'（第四修正案与电子监控、国际问题、Crypto Wars、9/11 后的画像与数据挖掘）等；配合 Brin《The Transparent Society》与 O'Harrow《No Place to Hide》两本必读书，讨论隐私、监控、言论与知识产权类政策、责任与公共利益，正是节点的隐私/知识产权/偏见/责任与社会影响议题（不涉及具体地区法规条文的时效性内容）。",
+  "covers": "The Calendar is organized into units: Unit A 'Regulating the Decentralized Internet' (the Internet and the Constitution, filtering and user control), Unit B 'Regulating Government Use of Surveillance Technology' (Fourth Amendment and electronic surveillance, international issues, Crypto Wars, post-9/11 profiling and data mining), etc.; paired with two required books, Brin's The Transparent Society and O'Harrow's No Place to Hide, discussing privacy, surveillance, speech and IP-related policies, accountability, and public interest—directly addressing the node's privacy/IP/bias/accountability and societal impact topics (without time-sensitive provisions of specific regional statutes).",
   "verified": true
  },
  "zh_alt": null,

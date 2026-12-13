@@ -2,11 +2,11 @@
  "id": "C.4.1",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.5840 (6.824) Distributed Systems（课程主页，讲义/论文清单/lab）",
+  "title": "MIT 6.5840 (6.824) Distributed Systems (course homepage, lecture notes / paper list / labs)",
   "url": "https://pdos.csail.mit.edu/6.824/",
   "lang": "en",
   "free": true,
-  "covers": "MIT 研究生分布式系统课，主页公开日程、阅读论文清单、5 个 lab（MapReduce、Raft、kvraft、分片 KV 等）、往年试题与讲义。主题按官方描述为 fault tolerance、replication 与 consistency，课程以分布式系统案例研究为主，正好覆盖时钟/顺序、复制、一致性、共识、容错与分布式调试（lab 里大量 race/断点式排错）。",
+  "covers": "MIT graduate distributed systems course; the homepage provides the schedule, reading list, 5 labs (MapReduce, Raft, kvraft, sharded KV, etc.), past exams, and lecture notes. Officially described as focusing on fault tolerance, replication, and consistency via distributed system case studies, directly covering clocks/ordering, replication, consistency, consensus, fault tolerance, and distributed debugging (heavy race/breakpoint debugging in labs).",
   "verified": true
  },
  "zh_alt": null,

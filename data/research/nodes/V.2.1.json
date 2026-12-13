@@ -2,11 +2,11 @@
  "id": "V.2.1",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.831 User Interface Design and Implementation（MIT OpenCourseWare，讲义 + 作业 + 项目 + in-class activities 全公开）",
+  "title": "MIT 6.831 User Interface Design and Implementation (MIT OpenCourseWare, lecture notes + assignments + projects + in-class activities all public)",
   "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
   "lang": "en",
   "free": true,
-  "covers": "OCW 页面列出的讲义专题正好对上节点：Usability、Learnability、Visibility、Efficiency、Errors and User Control（这就是可用性与人因原理那一组）、User-centered Design、Task Analysis（任务分析）、Generating Designs，外加 UI 软件架构；配套 assignment 要求做启发式评估与可用性测试。感知/注意/心智模型散落在 usability 与 learnability 两讲里讲，没有单独的心理学家式章节。",
+  "covers": "Lecture-note topics listed on the OCW page align directly with the node: Usability, Learnability, Visibility, Efficiency, Errors and User Control (the usability and human factors group), User-centered Design, Task Analysis, and Generating Designs, plus UI software architecture; accompanying assignments require heuristic evaluation and usability testing. Perception, attention, and mental models are woven into the usability and learnability lectures rather than appearing as standalone psychology chapters.",
   "verified": true
  },
  "zh_alt": null,

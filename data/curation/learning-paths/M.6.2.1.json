@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "从二项模型与 Beta 分布进入先验、似然、後验、点／区间估计与模型选择；层级模型、MCMC 推导及诊断只作简述。",
-   "access": "大学教师课程站公开中文 PDF，免费；对应录像可从统计课程主页进入；层级模型与 MCMC 这里只简述。",
+   "covers": "Introduces priors, likelihoods, posteriors, point/interval estimation, and model selection starting from the binomial model and Beta distribution; hierarchical models, MCMC derivations, and diagnostics are only briefly summarized.",
+   "access": "Chinese PDF publicly posted on a university instructor's course site, free; corresponding recordings are accessible from the statistics course homepage; hierarchical models and MCMC are only briefly summarized here.",
    "publisher": "续本达（清华大学工程物理系）",
    "evidence": {
     "url": "https://hep.tsinghua.edu.cn/~orv/teaching/statistics/po.pdf",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第 2 讲 Metropolis–Hastings；第 3–5 讲 Markov 链与耦合；第 14 讲 Langevin 采样；可补贝叶斯後验的 MCMC 计算。",
-   "access": "教师课程站逐讲中文 PDF 公开，免费；无需注册；字幕不适用（PDF）。",
+   "covers": "Lecture 2 Metropolis–Hastings; Lectures 3–5 Markov chains and coupling; Lecture 14 Langevin sampling; supplements MCMC computation of Bayesian posteriors.",
+   "access": "Lecture-by-lecture Chinese PDFs publicly posted on the instructor's course site, free; no registration required; subtitles N/A (PDF).",
    "publisher": "张驰豪（上海交通大学）",
    "evidence": {
     "url": "https://chihaozhang.com/teaching/SP2025/",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "chapter1–chapter6 共 19 讲的贝叶斯统计课录屏；章节标题只到 chapter，未能逐章核对具体主题。",
-   "access": "第三方转载，授权未核。B 站免费观看，19 讲（约 34 小时），中文授课。上传者梦寻_自述是山东大学威海校区课程录屏、非教师本人；转载授权未核。字幕未核对。",
+   "covers": "Recorded lectures for a Bayesian statistics course spanning chapter1–chapter6 (19 lectures total); section headings only go down to the chapter level, so specific subtopics could not be verified chapter-by-chapter.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 19 lectures (approx. 34 hours), taught in Chinese. Uploader Mengxun_ states it is a screen recording of a Shandong University Weihai campus course and not the instructor; re-upload license unverified. Subtitles not verified.",
    "publisher": "山东大学威海校区贝叶斯统计课程；B 站上传者：梦寻_",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1AW4y1B74t/",
@@ -53,7 +53,7 @@
     "finding": "实际打开 B 站页并读取 19 个分 P；只有 chapter 编号，没有小节标题，无法确认层级模型或 MCMC 的具体讲次，只能作完整课程的旁证。"
    },
    "reupload": true,
-   "official_search": "原视频页写明「山东大学威海校区贝叶斯统计课录屏」，上传者梦寻_ 自述「不是老师」「网课状态会一直录」「PPT 见 P10」；用 tavily 搜山东大学/威海校区与中国大学 MOOC 的贝叶斯统计课程，未出现该课的官方公开录像或课程站，判为修课学生自行录制的转载。已用 yt-dlp 读取全部 19 个分 P 标题：均为 chapter1–chapter6 的 chapterN-x 形式，没有讲题名，仍无法据此核对哪一讲讲层级模型。",
+   "official_search": "The original video page states \"Screen recording of Shandong University Weihai Campus Bayesian Statistics course,\" and uploader \"Mengxun_\" explicitly writes \"not the instructor,\" \"will keep recording online classes,\" and \"PPT in P10\"; Tavily searches for Shandong University / Weihai Campus Bayesian Statistics courses on iCourse163 yielded no official public recordings or course site, so it is classified as a student-recorded re-upload. All 19 part titles were fetched via yt-dlp: all follow the chapterN-x format across chapter1–chapter6 with no lecture topic names, so it is still impossible to verify which lecture covers hierarchical models.",
    "updated_by": [
     "review/pi-additions/M.6.2.1.json"
    ]
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "1 贝叶斯基础（Bayes 法则、更新、频率派与贝叶斯派对比）；2 共轭先验（二项-贝塔、伽马-泊松、正态-正态）、可信区间与预测推断；3 损失函数与贝叶斯决策、Bayes 因子；4 多参数模型与 MCMC；5 Bayes 因子检验；6 贝叶斯回归；7 模型选择（BIC、BMA）；8 MCMC 随机搜索。",
-   "access": "免费在线书（bookdown），英文；无需注册。",
+   "covers": "1 Bayesian Foundations (Bayes' rule, updating, frequentist vs. Bayesian comparison); 2 Conjugate Priors (Binomial-Beta, Gamma-Poisson, Normal-Normal), credible intervals, and predictive inference; 3 Loss Functions and Bayesian Decision Theory, Bayes factors; 4 Multi-parameter Models and MCMC; 5 Bayes Factor Testing; 6 Bayesian Regression; 7 Model Selection (BIC, BMA); 8 MCMC Stochastic Search.",
+   "access": "Free online book (bookdown), in English; no registration required.",
    "publisher": "Merlise Clyde 等（Duke University，StatsWithR）",
    "evidence": {
     "url": "https://statswithr.github.io/book/",
@@ -78,13 +78,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Gelman et al., Bayesian Data Analysis (3rd ed.) — 作者免费 PDF",
+   "title": "Gelman et al., Bayesian Data Analysis (3rd ed.) — authors' free PDF",
    "url": "https://www.stat.columbia.edu/~gelman/book/BDA3.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "贝叶斯基础、单参数／多参数模型、层级模型（hierarchical models）、MCMC、模型检查与比较；补 StatsWithR 没有完整层级模型章节的缺口。",
-   "access": "作者网站免费 PDF（非商业用途），英文；第三版 2025-02-20 修正。",
+   "covers": "Bayesian fundamentals, single-parameter and multi-parameter models, hierarchical models, MCMC, and model checking and comparison; fills the gap where StatsWithR lacks a complete chapter on hierarchical models.",
+   "access": "Free PDF (non-commercial use) on the author's website, in English; 3rd edition revised 2025-02-20.",
    "publisher": "Andrew Gelman 等（Columbia University）",
    "evidence": {
     "url": "https://www.stat.columbia.edu/~gelman/book/BDA3.pdf",
@@ -95,7 +95,7 @@
  ],
  "topics": [
   {
-   "topic": "先验/似然/后验",
+   "topic": "Prior/likelihood/posterior",
    "stage": "core",
    "zh": [
     {
@@ -116,10 +116,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文续本达讲义明确讲先验／似然／後验与共轭更新；山东大学录屏章节太粗，只作 partial 旁证。英文 StatsWithR 第 1–2 章对应。"
+   "note": "Chinese Xu Benda's lecture notes explicitly cover prior/likelihood/posterior and conjugate updating; Shandong University's recorded lectures have overly coarse chapters and serve only as partial corroboration. English StatsWithR Ch. 1–2 corresponds."
   },
   {
-   "topic": "层级模型",
+   "topic": "hierarchical models",
    "stage": "extension",
    "zh": [
     {
@@ -141,14 +141,14 @@
     },
     {
      "source": "en1",
-     "section": "多参数模型与 BMA（只到部分层级概念）",
+     "section": "Multiparameter models and BMA (up to partial hierarchical concepts)",
      "extent": "partial"
     }
    ],
-   "note": "依 boundary：「一般层级／多层模型属於进阶范围，当前主材料不完整覆盖，不作为入门点亮门槛」，故标 extension。中文只有简述／章节不明的录屏，英文 BDA3 有完整层级模型章。"
+   "note": "Marked extension per boundary: \"general hierarchical/multilevel models belong to the advanced scope, are not completely covered by current main materials, and are not an entry unlock threshold\". Chinese only has a brief summary / screen recording with unclear chapters, while English BDA3 has a complete hierarchical-models chapter."
   },
   {
-   "topic": "后验计算与模型比较",
+   "topic": "posterior computation & model comparison",
    "stage": "core",
    "zh": [
     {
@@ -169,7 +169,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文後验计算由续本达的模型选择＋张驰豪的 MCMC 讲义合起来覆盖；英文 StatsWithR 第 4–8 章有 MCMC 与 Bayes 因子／BIC／BMA。"
+   "note": "Chinese posterior computation is jointly covered by Xu Benda's model selection + Zhang Chihao's MCMC lecture notes; English StatsWithR Ch. 4–8 covers MCMC and Bayes factors/BIC/BMA."
   }
  ],
  "routes": {
@@ -288,7 +288,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "贝叶斯统计",
- "description": "先验/似然/后验、层级模型、后验计算与模型比较。",
+ "description": "Prior/likelihood/posterior; hierarchical models; posterior computation & model comparison",
  "applied_additions": [
   "review/pi-additions/M.6.2.1.json@acd3ff2509"
  ]

@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 9 章 无限级数 (1)–(6)：数项级数、收敛判别、交错级数、绝对收敛、幂级数与 Taylor／Maclaurin 展开。",
-   "access": "免费观看与下载 64 讲 MP4，附讲义及参考答案；繁体中文授课。影片字幕未核对。",
+   "covers": "Ch. 9 Infinite Series (1)–(6): numerical series, convergence tests, alternating series, absolute convergence, power series, and Taylor/Maclaurin expansions.",
+   "access": "Free to watch and download 64 MP4 lectures, with lecture notes and reference solutions; taught in Traditional Chinese. Video subtitles unchecked.",
    "publisher": "国立台湾大学开放式课程（授课教师：朱桦）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/100S111",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "正项级数、Root Test 与 Ratio Test、重排／Dirichlet Test／Cauchy Product、幂级数（Power Series）、Abel 定理与幂级数唯一定理、函数列、均匀收敛及相关定理、Weierstrass 逼近定理、Arzelà–Ascoli 定理。",
-   "access": "免费观看与下载 64 讲 MP4；繁体中文授课。影片字幕未核对（课程站无字幕清单）。",
+   "covers": "Positive-term series, Root Test and Ratio Test, rearrangements / Dirichlet Test / Cauchy Product, Power Series, Abel's Theorem and power series uniqueness theorem, sequences of functions, uniform convergence and related theorems, Weierstrass Approximation Theorem, and Arzelà–Ascoli Theorem.",
+   "access": "Free to watch and download 64 MP4 lectures; taught in Traditional Chinese. Video subtitles unchecked (no subtitle list on course site).",
    "publisher": "国立台湾大学开放式课程（授课教师：陈金次）",
    "evidence": {
     "url": "https://ocw.aca.ntu.edu.tw/courses/101S130",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§5 收敛判别法；§7 乘积级数与 Riemann ζ 函数；§11 紧性与开覆盖、一致连续性与函数列收敛；§12 利用级数收敛构造连续函数、距离空间完备化。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§5 Convergence tests; §7 Infinite products and the Riemann ζ function; §11 Compactness and open covers, uniform continuity, and convergence of function sequences; §12 Constructing continuous functions via series convergence, completion of metric spaces.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 5 章：5.1 数列、5.2 级数、5.3 收敛判别（divergence/integral/comparison/ratio/root）、5.4 交错级数、5.5 绝对收敛与条件收敛、5.6 比率与根值判别；第 6 章：6.1 幂级数与函数、6.2 幂级数性质、6.3 Taylor／Maclaurin 级数、6.4 使用 Taylor 级数。",
-   "access": "OpenStax 免费在线全文（CC BY），无需注册；英文正文与习题。",
+   "covers": "Ch. 5: 5.1 sequences, 5.2 series, 5.3 convergence tests (divergence/integral/comparison/ratio/root), 5.4 alternating series, 5.5 absolute and conditional convergence, 5.6 ratio and root tests; Ch. 6: 6.1 power series and functions, 6.2 properties of power series, 6.3 Taylor/Maclaurin series, 6.4 working with Taylor series.",
+   "access": "Free online full text on OpenStax (CC BY), no registration required; English text and exercises.",
    "publisher": "OpenStax（Rice University）",
    "evidence": {
     "url": "https://openstax.org/books/calculus-volume-2/pages/5-introduction",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "数列与级数收敛、函数项级数、一致收敛、极限交换（interchange of limit operations）；官方描述明确包含 sequences and series of functions、uniformity。",
-   "access": "OCW 免费，无需注册；讲义 PDF/TEX、习题与考试。影片字幕未逐一核对。",
+   "covers": "Convergence of sequences and series, series of functions, uniform convergence, and interchange of limit operations; the official description explicitly includes sequences and series of functions and uniformity.",
+   "access": "Free on OCW, no registration required; lecture note PDF/TEX, problem sets, and exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
@@ -90,7 +90,7 @@
  ],
  "topics": [
   {
-   "topic": "数项级数",
+   "topic": "Numerical series",
    "stage": "core",
    "zh": [
     {
@@ -111,10 +111,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文微积分第 9 章给计算型级数课，高微补 Root/Ratio、重排与 Dirichlet 判别；英文 OpenStax 5.1–5.6 逐节对应。"
+   "note": "Chinese Calculus Ch. 9 gives a computational series course, and advanced calculus supplements Root/Ratio, rearrangement, and Dirichlet tests; English OpenStax 5.1–5.6 corresponds section by section."
   },
   {
-   "topic": "函数项级数",
+   "topic": "function series",
    "stage": "core",
    "zh": [
     {
@@ -135,10 +135,10 @@
      "extent": "covered"
     }
    ],
-   "note": "函数项级数的核心是函数列／函数级数的收敛方式；中文高微与于品 §11–§12 都独立讲，英文由 18.100A 补。OpenStax 第 5 章只讲数项级数，不能单独充这项。"
+   "note": "The core of series of functions is modes of convergence for sequences/series of functions; Chinese advanced calculus and Yu Pin §11–§12 both teach it independently, and English supplements via 18.100A. OpenStax Ch. 5 only covers numerical series and cannot cover this item alone."
   },
   {
-   "topic": "幂级数",
+   "topic": "power series",
    "stage": "core",
    "zh": [
     {
@@ -159,10 +159,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文微积分第 9 章讲幂级数与 Taylor 展开，高微补收敛半径与 Abel 定理；英文 OpenStax 6.1–6.2 对应。"
+   "note": "Chinese Calculus Ch. 9 covers power series and Taylor expansions, and advanced calculus supplements radius of convergence and Abel's theorem; English OpenStax 6.1–6.2 corresponds."
   },
   {
-   "topic": "一致收敛与逐项运算",
+   "topic": "uniform convergence & termwise operations",
    "stage": "core",
    "zh": [
     {
@@ -183,7 +183,7 @@
      "extent": "covered"
     }
    ],
-   "note": "「逐项运算」按一致收敛下可逐项求极限／积分／微分理解；中文高微与于品 §11–§12、英文 18.100A 都讲，OpenStax 微积分不含。"
+   "note": "\"Term-by-term operations\" are understood as term-by-term limits/integration/differentiation under uniform convergence; covered in Chinese Advanced Calculus, Yu Pin §11–§12, and English 18.100A, but not included in OpenStax Calculus."
   }
  ],
  "routes": {
@@ -248,6 +248,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "无穷级数",
- "description": "数项级数、函数项级数、幂级数、一致收敛与逐项运算。",
+ "description": "Numerical series; function series; power series; uniform convergence & termwise operations",
  "applied_additions": []
 }

@@ -2,11 +2,11 @@
  "id": "P.4.6",
  "resource": {
   "tier": "website",
-  "title": "Software Engineering at Google（免费在线版：第 1 章 Programming over Time、第 15 章 Deprecation、第 17 章 Code Search、第 22 章 Large-Scale Changes）",
+  "title": "Software Engineering at Google (free online edition: Chapter 1 Programming over Time, Chapter 15 Deprecation, Chapter 17 Code Search, Chapter 22 Large-Scale Changes)",
   "url": "https://abseil.io/resources/swe-book/html/toc.html",
   "lang": "en",
   "free": true,
-  "covers": "第 1 章讲“软件工程 = 编程对时间积分”、可持续性与长期变更成本（技术债的根源）；第 15 章 Deprecation 讲系统老化、弃用策略、兼容期与迁移；第 17 章 Code Search 讲在大代码库中定位与阅读陌生代码；第 22 章 Large-Scale Changes 讲大规模重构/迁移的流程与工具。覆盖可维护性、兼容性、迁移、代码理解与技术债。",
+  "covers": "Ch. 1 explains 'software engineering = programming integrated over time', sustainability, and long-term cost of change (root causes of technical debt); Ch. 15 Deprecation covers system aging, deprecation strategies, compatibility windows, and migration; Ch. 17 Code Search covers locating and reading unfamiliar code in large codebases; Ch. 22 Large-Scale Changes covers workflows and tooling for large-scale refactoring/migration. Covers maintainability, compatibility, migration, code comprehension, and technical debt.",
   "verified": true
  },
  "zh_alt": null,

@@ -2,7 +2,7 @@
  "id": "H.4.6",
  "checkedAt": "2026-11-22",
  "name": "过程控制",
- "description": "过程建模与阶跃响应辨识、PID控制与参数整定、串级控制、前馈与比值控制、时滞补偿、多回路控制与解耦、DCS与控制系统结构、控制阀与过程检测仪表。",
+ "description": "Process modeling & step-response identification; PID control & tuning; cascade control; feedforward & ratio control; dead-time compensation; multiloop control & decoupling; DCS & control system architectures; control valves & process instrumentation",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "九章逐节大纲可读：第1章 绪论（1.1 组成/特点/任务、1.2 分类/指标/现状）；第2章 被控过程的数学模型（2.1 作用与要求、2.2 机理法建模、2.3–2.4 试验法建立被控过程数学模型）；第3章 过程参数检测仪表及变送器（3.1 测量误差与仪表基本技术指标、3.2 温度检测及变送、3.3 压力、3.4 流量、3.5 物位）；第4章 执行器（4.1 执行器概述与气动调节阀结构与类型、4.2 调节阀结构特性和流量特性、4.3 调节阀的选择、4.4 电/气转换器与电动调节阀）；第5章 控制器（5.1 比例积分微分 PID 控制、5.2 DDZ-III 控制器、5.3 数字控制器、5.4 KMM 可编程调节器）；第6章 单回路控制系统设计（6.1 被控参数与控制参数选择、6.2 检测变送环节/调节阀/调节器的选择、6.3 调节器参数整定）；第7章 复杂控制系统设计（7.1 串级控制系统分析、7.2 串级系统设计及调节器参数整定、7.3 前馈控制系统、7.4 大滞后过程控制系统、7.5 非线性增益补偿）；第8章 实现特殊需求的过程控制系统（8.1 比值控制系统、8.2 均匀与分程、8.3 选择性、8.4 多变量系统的耦合及相对增益、8.5 解耦控制系统设计）；第9章 应用实例（船舶燃油粘度控制系统）。覆盖建模与试验法辨识、PID 与整定、串级、前馈与比值、时滞（大滞后）、多回路与解耦（8.4/8.5）、控制阀与检测仪表七项；没有 DCS 专章（第5章只到数字控制器与 KMM 可编程调节器）。",
-   "access": "国家高等教育智慧教育平台课程页免费看简介与逐章大纲；课程在爱课程（中国大学MOOC）开课（2022/10/30–2024/05/22，页面显示已结课），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。课程页另提供各章 PPT、双容水箱实验与知识点总结视频，并写明有 2019 年高教社同步教材。",
+   "covers": "Nine-chapter section-by-section syllabus available: Ch. 1 Introduction (1.1 composition/features/tasks, 1.2 classification/metrics/status); Ch. 2 Mathematical Models of Controlled Processes (2.1 role and requirements, 2.2 first-principles modeling, 2.3–2.4 experimental process modeling); Ch. 3 Process Parameter Measurement Instruments and Transmitters (3.1 measurement error and basic instrument specs, 3.2 temperature measurement/transmission, 3.3 pressure, 3.4 flow, 3.5 level); Ch. 4 Actuators (4.1 actuator overview and pneumatic control valve construction/types, 4.2 structural and flow characteristics of control valves, 4.3 valve sizing/selection, 4.4 I/P transducers and electric control valves); Ch. 5 Controllers (5.1 PID control, 5.2 DDZ-III controller, 5.3 digital controllers, 5.4 KMM programmable controllers); Ch. 6 Single-Loop Control System Design (6.1 selection of controlled and manipulated variables, 6.2 selection of transmitters/valves/controllers, 6.3 controller tuning); Ch. 7 Complex Control System Design (7.1 cascade control analysis, 7.2 cascade design and tuning, 7.3 feedforward control, 7.4 large time-delay process control, 7.5 nonlinear gain compensation); Ch. 8 Special-Purpose Process Control Systems (8.1 ratio control, 8.2 averaging and split-range, 8.3 selective control, 8.4 multivariable coupling and relative gain, 8.5 decoupling control design); Ch. 9 Case Study (marine fuel oil viscosity control system). Covers seven topics—modeling and experimental identification, PID and tuning, cascade, feedforward and ratio, time delay (large dead time), multi-loop and decoupling (8.4/8.5), and control valves and instrumentation; lacks a dedicated DCS chapter (Ch. 5 stops at digital controllers and KMM programmable controllers).",
+   "access": "Free to view the description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page; hosted on iCourse (Chinese University MOOC) (2022/10/30–2024/05/22, page shows concluded), watching videos requires registration, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified. Course page also provides chapter PPTs, dual-tank water level experiments, and knowledge-point summary videos, and notes a 2019 Higher Education Press companion textbook.",
    "publisher": "哈尔滨工程大学（开课高校）；主讲 彭秀艳、梁洪、韩云涛、高峰",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "补 DCS 与控制系统结构、并把整定与复杂控制再讲一遍：第一章 绪论（1.1 过程控制的特点、1.3 系统分类及其性能指标）；第二章 检测仪表（温度、压力、流量、物位、成分检测及仪表）；第三章 控制仪表（3.1 基本控制规律及特点、3.2 模拟式控制器、3.3 数字式控制器、3.4 可编程序控制器）；第四章 执行器及安全栅（4.1 气动调节阀/其他调节阀、4.2 安全栅）；第五章 被控过程的数学模型（5.1–5.2 建模作用与方法、5.3 机理法建模之单容/多容过程）；第六章 简单控制系统的设计和参数整定（6.3–6.4 被控变量与控制变量选择、6.7 比例/积分/微分控制与调节规律选择、6.8 参数工程整定：稳定边界法、衰减曲线法、响应曲线法、经验法）；第七章 复杂控制系统（7.1 串级、7.2 前馈、7.3 大滞后过程控制——史密斯预估补偿控制器、7.4 比值）；第八章 先进控制技术（自适应、预测、专家、模糊、神经网络等）；第九章 计算机控制系统（9.1 概述、9.2 直接数字控制系统 DDC、9.3 集散控制系统 DCS、9.4 现场总线技术与现场总线控制系统）。DCS 与控制系统结构由第九章承担；课程简介还提到均匀、分程、选择、解耦，但逐节目录只到串级/前馈/大滞后/比值，解耦的成节教学仍在 zh1。",
-   "access": "智慧教育平台课程页免费看简介与逐章大纲；课程在智慧树开课（2026/07/21–2027/01/20，27 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Supplements DCS and control system architectures, and revisits tuning and complex control: Chapter 1 Introduction (1.1 Characteristics of Process Control, 1.3 System Classification and Performance Indices); Chapter 2 Measuring Instruments (temperature, pressure, flow, level, and composition measurement and instruments); Chapter 3 Control Instruments (3.1 Basic Control Laws and Characteristics, 3.2 Analog Controllers, 3.3 Digital Controllers, 3.4 Programmable Logic Controllers); Chapter 4 Actuators and Safety Barriers (4.1 Pneumatic Control Valves/Other Control Valves, 4.2 Safety Barriers); Chapter 5 Mathematical Models of Controlled Processes (5.1-5.2 Role and Methods of Modeling, 5.3 Mechanistic Modeling of Single-Capacity/Multi-Capacity Processes); Chapter 6 Design and Parameter Tuning of Simple Control Systems (6.3-6.4 Selection of Controlled and Manipulated Variables, 6.7 P/I/D Control and Control Law Selection, 6.8 Engineering Parameter Tuning: ultimate sensitivity method, decay curve method, response curve method, empirical method); Chapter 7 Complex Control Systems (7.1 Cascade, 7.2 Feedforward, 7.3 Long Dead-Time Process Control - Smith Predictor Compensator, 7.4 Ratio); Chapter 8 Advanced Control Techniques (adaptive, predictive, expert, fuzzy, neural network control, etc.); Chapter 9 Computer Control Systems (9.1 Overview, 9.2 Direct Digital Control DDC, 9.3 Distributed Control Systems DCS, 9.4 Fieldbus Technology and Fieldbus Control Systems). Chapter 9 covers DCS and control system architectures; the course overview also mentions averaging, split-range, selective, and decoupling control, but the section-by-section syllabus only goes up to cascade/feedforward/dead-time/ratio, so dedicated sections on decoupling remain in zh1.",
+   "access": "Free to view description and chapter-by-chapter syllabus on the Smart Education Platform course page; hosted on Zhihuishu (2026/07/21–2027/01/20, 27 weeks, in progress), watching videos requires registration, whether fees apply not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "青岛大学（开课高校）；主讲 刘华波、张震、徐世许、吴贺荣",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Process Dynamics and Control, 4th Edition（Dale E. Seborg, Thomas F. Edgar, Duncan A. Mellichamp, Francis J. Doyle III；Wiley 2016，出版社目录 PDF）",
+   "title": "Process Dynamics and Control, 4th Edition (Dale E. Seborg, Thomas F. Edgar, Duncan A. Mellichamp, Francis J. Doyle III; Wiley 2016, publisher table of contents PDF)",
    "url": "https://www.wiley.com/en-ie/Process+Dynamics+and+Control%2C+4th+Edition-p-9781119285953",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "出版社 Contents PDF 逐章逐节可读：2 Theoretical Models of Chemical Processes；4 Transfer Function Models；7 Development of Empirical Models from Process Data（7.2 Fitting First- and Second-Order Models Using Step Tests、7.5 Identifying Discrete-Time Models from Experimental Data）；8 Feedback Controllers（8.2 Basic Control Modes、8.3 Features of PID Controllers、8.4 Digital Versions of PID Controllers）；9 Control System Instrumentation（9.1 Sensors, Transmitters, and Transducers、9.2 Final Control Elements、9.3 Accuracy in Instrumentation）；12 PID Controller Design, Tuning, and Troubleshooting（12.2 Model-Based Design Methods、12.3 Controller Tuning Relations、12.5 On-Line Controller Tuning、12.7 Troubleshooting Control Loops）；13 Control Strategies at the Process Unit Level；15 Feedforward and Ratio Control（15.1–15.7）；16 Enhanced Single-Loop Control Strategies（16.1 Cascade Control、16.2 Time-Delay Compensation、16.4 Selective Control/Override）；18 Multiloop and Multivariable Control（18.1 Process Interactions、18.2 Pairing of Controlled and Manipulated Variables、18.4 Tuning of Multiloop PID Control Systems、18.5 Decoupling and Multivariable Control Strategies）；Appendix A.1 Distributed Digital Control Systems。覆盖简介全部八项，DCS 在附录 A.1（正文里没有 DCS 专章）。",
-   "access": "Wiley 在售纸本/电子书（价格本轮未核）；Contents PDF 由 Wiley 公开，只核到目录，正文未读。",
+   "covers": "Publisher Contents PDF readable chapter-by-chapter and section-by-section: 2 Theoretical Models of Chemical Processes; 4 Transfer Function Models; 7 Development of Empirical Models from Process Data (7.2 Fitting First- and Second-Order Models Using Step Tests, 7.5 Identifying Discrete-Time Models from Experimental Data); 8 Feedback Controllers (8.2 Basic Control Modes, 8.3 Features of PID Controllers, 8.4 Digital Versions of PID Controllers); 9 Control System Instrumentation (9.1 Sensors, Transmitters, and Transducers, 9.2 Final Control Elements, 9.3 Accuracy in Instrumentation); 12 PID Controller Design, Tuning, and Troubleshooting (12.2 Model-Based Design Methods, 12.3 Controller Tuning Relations, 12.5 On-Line Controller Tuning, 12.7 Troubleshooting Control Loops); 13 Control Strategies at the Process Unit Level; 15 Feedforward and Ratio Control (15.1–15.7); 16 Enhanced Single-Loop Control Strategies (16.1 Cascade Control, 16.2 Time-Delay Compensation, 16.4 Selective Control/Override); 18 Multiloop and Multivariable Control (18.1 Process Interactions, 18.2 Pairing of Controlled and Manipulated Variables, 18.4 Tuning of Multiloop PID Control Systems, 18.5 Decoupling and Multivariable Control Strategies); Appendix A.1 Distributed Digital Control Systems. Covers all eight items in the summary; DCS is in Appendix A.1 (no dedicated DCS chapter in the main text).",
+   "access": "Print/e-book for sale by Wiley (price unchecked in this round); Contents PDF publicly provided by Wiley; only TOC verified, body text unread.",
    "publisher": "Wiley（Seborg/Edgar/Mellichamp/Doyle）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "Syllabus 的 Course Objectives 原文：“How to represent dynamic systems by equations and by transfer functions in block diagrams；How to tune a single-loop controller for better response；How to enhance feedback control with cascade, feedforward, and model-based structures；An overview of sensors, valves, transducers, controllers - both hardware and performance considerations”；讲次里有 Cascade and Feed Forward Control Schemes（两讲）。补建模（微分方程/传递函数）、单回路整定、串级与前馈、传感器与阀门硬件概览；不覆盖比值控制、解耦与多回路、DCS（site 无这些讲次）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Lecture Notes、Assignments（2006 春季，英文字幕未核对，材料以讲义为主）。",
+   "covers": "Syllabus Course Objectives: 'How to represent dynamic systems by equations and by transfer functions in block diagrams; How to tune a single-loop controller for better response; How to enhance feedback control with cascade, feedforward, and model-based structures; An overview of sensors, valves, transducers, controllers - both hardware and performance considerations'; lecture list includes Cascade and Feed Forward Control Schemes (two lectures). Covers modeling (differential equations/transfer functions), single-loop tuning, cascade and feedforward, and an overview of sensor and valve hardware; does not cover ratio control, decoupling and multi-loop control, or DCS (no such lectures on the site).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Lecture Notes, and Assignments (Spring 2006, English subtitles unchecked, primarily lecture-note based).",
    "publisher": "MIT OpenCourseWare（MIT Chemical Engineering）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "过程建模与阶跃响应辨识",
+   "topic": "Process modeling & step-response identification",
    "stage": "core",
    "zh": [
     {
@@ -105,10 +105,10 @@
      "extent": "partial"
     }
    ],
-   "note": "中文按“机理法（单容/多容）+ 试验法”两条线讲，阶跃响应辨识落在试验法（响应曲线法）里；英文教材把它单独成章（7.2 用阶跃测试拟合一阶/二阶模型）。"
+   "note": "Chinese teaches two lines: \"mechanistic modeling (single/multi-capacity) + experimental modeling\", placing step-response identification under experimental modeling (response-curve method); the English textbook makes it a standalone chapter (7.2 fitting first/second-order models via step testing)."
   },
   {
-   "topic": "PID控制与参数整定",
+   "topic": "PID control & tuning",
    "stage": "core",
    "zh": [
     {
@@ -134,10 +134,10 @@
      "extent": "partial"
     }
    ],
-   "note": "中文的工程整定四法（稳定边界法、衰减曲线法、响应曲线法、经验法）与英文教材的 tuning relations/在线整定是一一对应的两条表述。"
+   "note": "Chinese engineering tuning's four methods (ultimate sensitivity, decay curve, response curve, empirical) correspond one-to-one with tuning relations / online tuning in the English textbook."
   },
   {
-   "topic": "串级控制",
+   "topic": "cascade control",
    "stage": "core",
    "zh": [
     {
@@ -159,14 +159,14 @@
     },
     {
      "source": "en2",
-     "section": "Lecture：Cascade and Feed Forward Control Schemes（两讲）",
+     "section": "Lecture: Cascade and Feed Forward Control Schemes (two lectures)",
      "extent": "covered"
     }
    ],
-   "note": "中文把串级拆成“为何用—构成—特点—设计整定”四步；英文在 16.1 与 MIT 的两讲里。"
+   "note": "Chinese splits cascade control into four steps: \"why use it—structure—characteristics—design and tuning\"; English covers it in 16.1 and two MIT lectures."
   },
   {
-   "topic": "前馈与比值控制",
+   "topic": "feedforward & ratio control",
    "stage": "core",
    "zh": [
     {
@@ -192,10 +192,10 @@
      "extent": "covered"
     }
    ],
-   "note": "比值控制两侧都与前馈放在一起讲（比值本质是前馈的一种应用）。"
+   "note": "Both sides teach ratio control alongside feedforward control (ratio control is essentially an application of feedforward)."
   },
   {
-   "topic": "时滞补偿",
+   "topic": "dead-time compensation",
    "stage": "core",
    "zh": [
     {
@@ -216,10 +216,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文那门青岛大学的课把史密斯预估补偿控制器单列一小节，是中文侧最具体的时滞补偿讲法。"
+   "note": "That Qingdao University Chinese course devotes a dedicated subsection to the Smith predictor compensator, making it the most concrete Chinese treatment of dead-time compensation."
   },
   {
-   "topic": "多回路控制与解耦",
+   "topic": "multiloop control & decoupling",
    "stage": "core",
    "zh": [
     {
@@ -240,10 +240,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文的相对增益与解耦设计在哈工程那门第 8 章成节；青岛大学那门只在简介提到解耦、节目录里没有。英文教材整章讲多回路（含变量配对与解耦策略）。"
+   "note": "Chinese relative gain and decoupling design form a section in HEU's Ch. 8; Qingdao University only mentions decoupling in its overview and not in the section TOC. The English textbook devotes an entire chapter to multiloop control (including variable pairing and decoupling strategies)."
   },
   {
-   "topic": "DCS与控制系统结构",
+   "topic": "DCS & control system architectures",
    "stage": "core",
    "zh": [
     {
@@ -260,14 +260,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Appendix A.1 Distributed Digital Control Systems（另 13 Control Strategies at the Process Unit Level 讲分级控制结构）",
+     "section": "Appendix A.1 Distributed Digital Control Systems (and 13 Control Strategies at the Process Unit Level covers hierarchical control structures)",
      "extent": "covered"
     }
    ],
-   "note": "中文 DCS 由青岛大学那门第九章承担（DDC → DCS → 现场总线控制系统）；英文教材把 DCS 放附录 A.1，正文没有专章。"
+   "note": "Chinese DCS is handled by Ch. 9 of the Qingdao University course (DDC → DCS → fieldbus control systems); the English textbook puts DCS in Appendix A.1 with no dedicated chapter in the main text."
   },
   {
-   "topic": "控制阀与过程检测仪表",
+   "topic": "control valves & process instrumentation",
    "stage": "core",
    "zh": [
     {
@@ -293,7 +293,7 @@
      "extent": "partial"
     }
    ],
-   "note": "中文两门课都把检测仪表与执行器（气动调节阀、流量特性、选型）分章讲；英文第 9 章把传感器/变送器与最终控制元件放在同一章。"
+   "note": "Both Chinese courses teach measurement instrumentation and actuators (pneumatic control valves, flow characteristics, sizing/selection) in separate chapters; English Ch. 9 places sensors/transmitters and final control elements in the same chapter."
   }
  ],
  "routes": {
@@ -316,11 +316,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按教材顺序：Ch.2 理论模型与 Ch.4 传递函数模型打底 → Ch.7 由过程数据建经验模型（7.2 用阶跃测试拟合一阶/二阶模型）→ Ch.8 反馈控制器（PID 各模式与数字化）→ Ch.9 控制系统仪表（9.1 传感器/变送器、9.2 最终控制元件）→ Ch.11–12 闭环稳定性、PID 设计与整定（12.2 基于模型的设计、12.3 整定关系、12.5 在线整定）→ Ch.13 过程单元级控制策略（变量自由度选择）→ Ch.15 前馈与比值 → Ch.16 增强型单回路（16.1 串级、16.2 时滞补偿、16.4 选择性/超驰）→ Ch.18 多回路与多变量（18.1 回路耦合、18.2 变量配对、18.4 多回路整定、18.5 解耦）→ 附录 A.1 集散数字控制系统。"
+     "read": "Follow textbook order: build foundations with Ch. 2 theoretical models and Ch. 4 transfer function models → Ch. 7 empirical modeling from process data (7.2 fitting first/second-order models from step tests) → Ch. 8 feedback controllers (PID modes and digitization) → Ch. 9 control system instrumentation (9.1 sensors/transmitters, 9.2 final control elements) → Ch. 11–12 closed-loop stability, PID design and tuning (12.2 model-based design, 12.3 tuning relations, 12.5 online tuning) → Ch. 13 process-unit-level control strategies (degrees-of-freedom selection) → Ch. 15 feedforward and ratio control → Ch. 16 enhanced single-loop control (16.1 cascade, 16.2 dead-time compensation, 16.4 selective/override) → Ch. 18 multiloop and multivariable control (18.1 loop interaction, 18.2 variable pairing, 18.4 multiloop tuning, 18.5 decoupling) → Appendix A.1 distributed digital control systems."
     },
     {
      "source": "en2",
-     "read": "用 MIT 10.450 的讲义把建模与整定落到工程口径：Syllabus 的目标清单（框图/传递函数、单回路整定、串级/前馈/基于模型的结构、传感器与阀门硬件）作为复习提纲，重点看 Cascade and Feed Forward Control Schemes 两讲的讲义与作业。"
+     "read": "Use MIT 10.450 lecture notes to ground modeling and tuning in engineering practice: use the Syllabus learning objectives (block diagrams/transfer functions, single-loop tuning, cascade/feedforward/model-based structures, sensor and valve hardware) as a review outline, focusing on the lecture notes and homework for the two lectures on Cascade and Feed Forward Control Schemes."
     }
    ],
    "gaps": []

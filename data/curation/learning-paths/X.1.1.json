@@ -1,7 +1,7 @@
 {
  "id": "X.1.1",
  "name": "嵌入式与边缘AI",
- "description": "资源受限设备上的推理、感知、压缩和硬件协同；边缘部署的学习/推理、端边云协同、时延/功耗与隐私权衡。",
+ "description": "Inference on resource-constrained devices; sensing; compression & hardware co-design; on-edge learning/inference; device-edge-cloud collaboration; latency/power & privacy trade-offs",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文文档：端侧推理（C++/Java 接口、模型转换）、端侧训练、训练后量化、在 MCU 等小型系统上推理、通过 Delegate 接入专用芯片、静态库裁剪与基准测试。属于工具链文档，不含压缩算法理论与端边云调度。",
-   "access": "免费阅读；实际部署需目标硬件与 MindSpore Lite 工具链。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）（角色复核：按实际内容，本条为分步教程/产品文档，原记 primary。）",
+   "covers": "Chinese documentation: on-device inference (C++/Java APIs, model conversion), on-device training, post-training quantization, inference on small systems like MCUs, accessing specialized accelerators via Delegates, static library stripping, and benchmarking. Toolchain documentation without compression theory or device-edge-cloud scheduling.",
+   "access": "Free to read; actual deployment requires target hardware and the MindSpore Lite toolchain. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.) (Role review: based on actual content, this entry is a step-by-step tutorial/product doc, originally marked primary.)",
    "publisher": "昇思 MindSpore 社区",
    "evidence": {
     "url": "https://www.mindspore.cn/lite/docs/zh-CN/master/index.html",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "目标检测模型、分类及框回归损失、训练与预测代码和练习。",
-   "access": "作者官方中文在线教材全文已打开；代码可按框架选择，不需视频。训练硬件由学习者提供。",
+   "covers": "Object detection models, classification and bounding-box regression losses, training and prediction code, and exercises.",
+   "access": "Author's official Chinese online textbook full text opened; code selectable by framework, no videos needed. Training hardware must be provided by the learner.",
    "publisher": "张阿斯顿、李沐、扎卡里·立顿、亚历山大·斯莫拉 / D2L",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/chapter_computer-vision/ssd.html",
@@ -82,8 +82,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "模型轻量化、切割、云边与边边架构、动态资源及能耗/时延/隐私取舍。",
-   "access": "作者齐建鹏公开17页中文论文全文已打开；作为主线外的专题讲解，不当整课。",
+   "covers": "Model compression/lightweighting, model partitioning, cloud-edge and edge-edge architectures, dynamic resource management, and energy/latency/privacy trade-offs.",
+   "access": "17-page Chinese paper publicly released by author Qi Jianpeng opened in full; used as a topic-focused explanation outside the main track, not as a full course.",
    "publisher": "王睿、齐建鹏、陈亮、杨龙；计算机研究与发展",
    "evidence": {
     "url": "https://qijianpeng.github.io/assets/pdf/edgeintelligence2023jfyz.pdf",
@@ -100,8 +100,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "结构化剪枝、ADMM压缩与模型分割联合设计，动态设备资源约束下的算法及实验。",
-   "access": "浙江大学学报官方中文HTML全文已打开；方法实例补充，读公式和实验而非只读摘要。",
+   "covers": "Joint design of structured pruning, ADMM compression, and model partitioning; algorithms and experiments under dynamic device resource constraints.",
+   "access": "Official Chinese HTML full text in Journal of Zhejiang University opened; method-example supplement, read formulas and experiments rather than just the abstract.",
    "publisher": "王虹力、郭斌等 / 浙江大学学报（工学版）",
    "evidence": {
     "url": "https://www.zjujournals.com/eng/article/2021/1008-973X/202104004.shtml",
@@ -136,8 +136,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程概述与授课目标：①介绍机器视觉相关目标检测常用算法原理（迁移学习再训练预训练模型）；②重点讲业界实战型深度学习预训练模型加速平台的安装与使用（OpenVINO、头歌），做模型优化与推理；③通过案例与综合实训把机器视觉用到智能交通灯控制、儿童睡姿检测、智能冰箱、智能售药机等典型边缘计算场景；④授课目标要求用 OpenVINO（含 AIxBoard 板子）实现目标检测、语义分割等预训练模型在边缘计算领域的应用；案例代码来自 openvinotoolkit/openvino_notebooks。",
-   "access": "中国大学MOOC 免费注册学习，视频按学期开放；中文讲授；课程大纲区未列逐讲标题（只有课程概述/授课目标/预备知识），字幕未核对；实训依赖 OpenVINO 与头歌平台（免费）。",
+   "covers": "Course overview and objectives: (1) introduce principles of common machine-vision object detection algorithms (retraining pretrained models via transfer learning); (2) focus on installing and using industry-ready deep learning pretrained-model acceleration platforms (OpenVINO, EduCoder) for model optimization and inference; (3) apply machine vision via case studies and comprehensive labs to typical edge-computing scenarios such as smart traffic light control, infant sleep posture detection, smart refrigerators, and smart medicine vending machines; (4) course objectives require implementing edge-computing applications of pretrained models like object detection and semantic segmentation using OpenVINO (including AIxBoard); sample code comes from openvinotoolkit/openvino_notebooks.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos open by term; taught in Chinese; syllabus block omits per-lecture titles (only course overview/objectives/prerequisites), subtitles unchecked; hands-on labs rely on OpenVINO and the EduCoder platform (free).",
    "publisher": "复旦大学（中国大学MOOC 官方课程）",
    "reupload": false,
    "evidence": {
@@ -150,7 +150,7 @@
  ],
  "topics": [
   {
-   "topic": "资源受限设备上的推理",
+   "topic": "Inference on resource-constrained devices",
    "stage": "core",
    "zh": [
     {
@@ -171,10 +171,10 @@
      "extent": "covered"
     }
    ],
-   "note": "把「在受限设备上把模型跑起来」当成课程目标：先用加速平台做模型优化与推理，再落到 AIxBoard 这类边缘板子上，属课程级的部署教学，不再只有产品文档。"
+   "note": "Makes \"running models on constrained devices\" the course objective: first optimizing and running inference with acceleration platforms, then deploying to edge boards like AIxBoard—course-level deployment instruction rather than just product docs."
   },
   {
-   "topic": "感知",
+   "topic": "sensing",
    "stage": "core",
    "zh": [
     {
@@ -196,7 +196,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "TinyML 案例涉及视觉/语音感知，但非独立感知课程",
+     "section": "TinyML case studies involve vision/speech perception, though it is not a standalone perception course",
      "extent": "partial"
     },
     {
@@ -205,10 +205,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都把感知当作应用背景，没有感知算法教学。；原zh1教端侧工具；新增检测模型、损失与预测代码，先学感知再将模型接到原端侧推理流程。；原en1压缩部署配新增目标检测算法训练，形成感知模型到受限设备的路线。；目标检测/语义分割是边缘感知的核心任务，课程既讲算法原理又给可跑案例，补上此前只有教材章节（SSD）而没有边缘侧实训的空白。"
+   "note": "Both sides treat perception as application background without teaching perception algorithms.; Original zh1 teaches edge-side tools; newly added detection models, losses, and prediction code let learners study perception first before connecting models to the original edge inference workflow.; Original en1 compression and deployment pairs with newly added object detection training, forming a pipeline from perception models to constrained devices.; Object detection and semantic segmentation are core tasks of edge perception; the course teaches both algorithmic principles and runnable cases, filling the gap where previously there was only a textbook chapter (SSD) without edge-side hands-on training."
   },
   {
-   "topic": "压缩和硬件协同",
+   "topic": "compression & hardware co-design",
    "stage": "core",
    "zh": [
     {
@@ -230,14 +230,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Pruning/sparsity、quantization、NAS、hardware-aware 设计",
+     "section": "Pruning/sparsity, quantization, NAS, hardware-aware design",
      "extent": "covered"
     }
    ],
-   "note": "中文只到工具层量化与 delegate，没有剪枝/NAS/硬件协同设计。；原zh1量化与Delegate，加新文结构化剪枝、资源约束联合切割及实验；再用fix-zh-collaborative比较压缩方法，覆盖算法与硬件约束协同，非仅接口调用。；课程以模型优化 + 异构硬件（含专用加速板）为主线做部署，正是「压缩与硬件协同」在工程课里的落法；量化/剪枝的理论深度不如 MIT 6.5940，但中文侧有了可跟做的课程。"
+   "note": "Chinese only reached tool-level quantization and delegates, without pruning/NAS/hardware co-design; original zh1 quantization and Delegate plus the new article on structured pruning, resource-constrained joint partitioning, and labs, together with fix-zh-collaborative comparing compression methods, cover algorithm–hardware constraint co-design rather than mere API calls; the course makes model optimization + heterogeneous hardware (including dedicated accelerator boards) its main deployment thread, which is how \"compression and hardware co-design\" is implemented in an engineering course; theoretical depth on quantization/pruning is lower than MIT 6.5940, but Chinese now has a follow-along course."
   },
   {
-   "topic": "边缘部署的学习/推理",
+   "topic": "on-edge learning/inference",
    "stage": "core",
    "zh": [
     {
@@ -256,7 +256,7 @@
    "note": ""
   },
   {
-   "topic": "端边云协同",
+   "topic": "device-edge-cloud collaboration",
    "stage": "core",
    "zh": [
     {
@@ -273,7 +273,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "未覆盖（课程聚焦单设备效率）",
+     "section": "Not covered (course focuses on single-device efficiency)",
      "extent": "partial"
     },
     {
@@ -282,10 +282,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有端边云协同调度；原 granularity 也注明此项证据弱、建议收窄。；接原zh1设备部署，以模型切割与架构比较补云边端之间任务分配，并用fix-zh-adaptive看动态调整实例。；原en1负责单设备；新增四种协作架构与分割调度补上跨设备部署。"
+   "note": "Neither side has device–edge–cloud collaborative scheduling; the original granularity note also noted weak evidence and recommended narrowing.; Following original zh1's device deployment, model partitioning and architecture comparisons fill in task allocation across cloud, edge, and device, and fix-zh-adaptive provides a dynamic adaptation example.; Original en1 handles single-device deployment; newly added four collaborative architectures and partitioning/scheduling fill in cross-device deployment."
   },
   {
-   "topic": "时延/功耗与隐私权衡",
+   "topic": "latency/power & privacy trade-offs",
    "stage": "core",
    "zh": [
     {
@@ -302,7 +302,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "效率指标与部署 lab 间接涉及，无系统权衡分析",
+     "section": "Efficiency metrics and deployment labs touch on this indirectly; no systematic trade-off analysis",
      "extent": "partial"
     },
     {
@@ -311,7 +311,7 @@
      "extent": "covered"
     }
    ],
-   "note": "原zh1基准时延，加本文计算、通信、能耗与隐私的联合比较，并用fix-zh-adaptive的带宽/电量变化案例理解选择，不把本地部署自动当隐私保证。；原en1效率实验加新文架构与优化比较，解释卸载位置影响通信、计算和隐私，补系统取舍。"
+   "note": "Original zh1 benchmarks latency; add this paper's joint comparison of compute, communication, energy, and privacy, and use fix-zh-adaptive's bandwidth/battery-variation case to understand selection without automatically equating local deployment with a privacy guarantee; original en1 efficiency labs plus the new paper's architecture and optimization comparison explain how offloading placement affects communication, compute, and privacy, filling in system tradeoffs."
   }
  ],
  "routes": {

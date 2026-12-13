@@ -6,7 +6,7 @@
   "url": "https://www.cs.utexas.edu/~bornholt/courses/cs345h-24sp/",
   "lang": "en",
   "free": true,
-  "covers": "课表已逐讲核对：函数式编程与 ADT、用解释器定义语义（Semantics via Interpreters）、迁移系统（Transition Systems）、IMP 语言与操作语义、公理语义与 Hoare 逻辑（含 Dafny 实践）、λ 演算、简单类型 λ 演算与 type safety、线性类型与 Rust、多态与 System F、积类型与和类型，全部用 Coq 写机器检查的证明（每讲有 Lecture.v 代码）。覆盖节点的操作/公理语义、类型安全、多态与（和/积）类型构造；指称语义、子类型与依赖类型不是这条主线上的内容。",
+  "covers": "Schedule verified lecture by lecture: functional programming and ADTs, Semantics via Interpreters, Transition Systems, the IMP language and operational semantics, axiomatic semantics and Hoare logic (with Dafny practice), λ-calculus, simply typed λ-calculus and type safety, linear types and Rust, polymorphism and System F, product types and sum types—all with machine-checked proofs written in Coq (every lecture has Lecture.v code). Covers the node's operational/axiomatic semantics, type safety, polymorphism, and (sum/product) type constructors; denotational semantics, subtyping, and dependent types are not on this main track.",
   "verified": true
  },
  "zh_alt": null,

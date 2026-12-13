@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "The Site Reliability Workbook（Google 官方，全文免费在线）",
+   "title": "The Site Reliability Workbook (official Google edition, free full text online)",
    "url": "https://sre.google/workbook/table-of-contents/",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "目录核对：第 1 章 How SRE Relates to DevOps、第 2 章 Implementing SLOs、第 3 章 SLO Engineering Case Studies、第 4 章 Monitoring、第 5 章 Alerting on SLOs、第 6 章 Eliminating Toil、第 7 章 Simplicity、第 8 章 On-Call、第 9 章 Incident Response、第 10 章 Postmortem Culture、第 11 章 Managing Load 等。覆盖可观测性、SLO、故障恢复与容量；CI/CD 流水线、制品/依赖锁定、构建溯源与 SBOM 不在本书。",
-   "access": "Google 官方站点免费在线全文（可逐章阅读/下 PDF），无需注册；纸质版付费。",
+   "covers": "TOC verified: Ch. 1 How SRE Relates to DevOps, Ch. 2 Implementing SLOs, Ch. 3 SLO Engineering Case Studies, Ch. 4 Monitoring, Ch. 5 Alerting on SLOs, Ch. 6 Eliminating Toil, Ch. 7 Simplicity, Ch. 8 On-Call, Ch. 9 Incident Response, Ch. 10 Postmortem Culture, Ch. 11 Managing Load, etc. Covers observability, SLOs, incident recovery, and capacity; CI/CD pipelines, artifact/dependency locking, build provenance, and SBOMs are not in this book.",
+   "access": "Full text free online on Google's official site (readable chapter-by-chapter or downloadable as PDF), no registration required; print edition is paid.",
    "publisher": "Google（Betsy Beyer 等编，O'Reilly）",
    "evidence": {
     "url": "https://sre.google/workbook/table-of-contents/",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Software Engineering at Google 第 18 章 Build Systems and Build Philosophy、第 21 章 Dependency Management（免费在线）",
+   "title": "Software Engineering at Google Chapter 18 Build Systems and Build Philosophy, Chapter 21 Dependency Management (free online)",
    "url": "https://abseil.io/resources/swe-book/html/ch18.html",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第 18 章讲构建系统的依赖图、增量与可重现构建；第 21 章讲依赖管理（版本、传递依赖、冲突）。配合 SLSA 规范（https://slsa.dev/spec/v1.2/）覆盖供应链的构建溯源与出处证明。",
-   "access": "免费在线 HTML，无需注册。",
+   "covers": "Ch. 18 covers build system dependency graphs, incremental and reproducible builds; Ch. 21 covers dependency management (versions, transitive dependencies, conflicts). Paired with the SLSA specification (https://slsa.dev/spec/v1.2/) to cover supply-chain build provenance and attestation.",
+   "access": "Free online HTML, no registration required.",
    "publisher": "Google（O'Reilly）",
    "evidence": {
     "url": "https://abseil.io/resources/swe-book/html/ch18.html",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文概念页：什么是 DevOps、什么是基础结构即代码（IaC）、DevOps 中的安全性（DevSecOps）、Git 版本控制、持续集成/持续交付、单元测试左移、监视、功能标志渐进式试验、通过版本控制的服务更新消除停机、CI/CD 治理等。覆盖 CI/CD、配置（IaC）与部分可观测性；SLO/错误预算、on-call、事件响应与复盘没有实操内容，供应链只有 DevSecOps 概念页。",
-   "access": "免费阅读，无需注册；个别交互式学习模块需微软账号（未核实）。页面为中文正文。",
+   "covers": "Chinese concept pages: What is DevOps, What is Infrastructure as Code (IaC), Security in DevOps (DevSecOps), Git version control, continuous integration/continuous delivery, shifting unit testing left, monitoring, progressive experimentation with feature flags, zero-downtime service updates via version control, CI/CD governance, etc. Covers CI/CD, configuration (IaC), and partial observability; lacks hands-on content for SLOs/error budgets, on-call, incident response, and postmortems, and covers supply chain only via a DevSecOps concept page.",
+   "access": "Free to read, no registration required; a few interactive learning modules require a Microsoft account (unverified). Chinese body text.",
    "publisher": "Microsoft（Azure DevOps 文档）",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/devops/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文操作文档：依赖关系图、依赖项审查、SBOM 导出、制品证明（attestation）等供应链安全主题。补“制品与依赖锁定、构建溯源与软件物料清单”的实操路径；部分入口标题仍为英文，功能可用性依赖套餐。",
-   "access": "免费阅读，无需注册；启用某些功能需仓库权限与套餐支持（未逐一核实）。",
+   "covers": "Chinese operational documentation: dependency graph, dependency review, SBOM export, artifact attestations, and related supply-chain security topics. Provides a practical path for 'artifact and dependency pinning, build provenance, and software bills of materials'; some entry titles remain in English, and feature availability depends on plan tier.",
+   "access": "Free to read, no registration required; enabling certain features requires repository permissions and plan support (not verified one by one).",
    "publisher": "GitHub（官方文档中文版）",
    "evidence": {
     "url": "https://docs.github.com/zh/code-security/how-tos/secure-your-supply-chain",
@@ -78,8 +78,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲什么是可观测性（从外部输出推断系统内部状态），以及三类信号的分工与做法：链路（Trace，含 Span 与上下文传播）、Metrics（指标）、日志（Logs）；并说明为什么单靠日志不够、如何用三者联合定位问题。",
-   "access": "免费阅读，无需注册；简体中文（OpenTelemetry 官方文档中文版）。",
+   "covers": "Explains what observability is (inferring a system's internal state from its external outputs), the roles and practices of the three signal types: traces (including spans and context propagation), metrics, and logs, and why logs alone are insufficient and how all three work together to pinpoint issues.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official OpenTelemetry documentation).",
    "publisher": "OpenTelemetry（CNCF 项目）官方文档中文站",
    "reupload": false,
    "evidence": {
@@ -97,8 +97,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "定义服务监控的三个核心概念：服务等级指标 SLI（用于测量性能）、服务等级目标 SLO（说明预期性能）、错误预算（从 1 − SLO 起算，未达标就下降），并说明如何用 SLO 隐含的错误预算降低服务风险、设计 SLO 时需要考虑的窗口与指标选择，以及配套的“消耗率提醒（burn rate alert）”“基于 SLO 的提醒”做法。",
-   "access": "免费阅读，无需注册；简体中文（Google Cloud 官方文档中文版）。",
+   "covers": "Defines the three core concepts of service monitoring: Service Level Indicator (SLI, used to measure performance), Service Level Objective (SLO, specifying expected performance), and error budget (starting from 1 − SLO and decreasing when targets are missed), and explains how to use the error budget implied by an SLO to reduce service risk, window and metric selection considerations when designing SLOs, and accompanying \"burn rate alert\" and \"SLO-based alerting\" practices.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Google Cloud documentation).",
    "publisher": "Google Cloud Documentation（Observability / Cloud Monitoring）",
    "reupload": false,
    "evidence": {
@@ -116,8 +116,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "逐种讲发布策略及适用条件：蓝绿发布（两套环境切换）、红黑发布（不可变基础设施，Netflix 做法）、灰度/金丝雀发布（先小比例流量验证再全量，含准备工件、从 LB 摘除、升级、自动化测试、放回 LB、验证通过再推全量的步骤）、滚动发布；并给出各自的资源占用、回滚速度与风险对比。",
-   "access": "免费阅读，无需注册；简体中文（厂商官方博客）。",
+   "covers": "Covers release strategies and their applicability one by one: blue-green deployment (switching between two environments), red-black deployment (immutable infrastructure, Netflix practice), canary deployment (validating with a small traffic percentage before full rollout, including steps: preparing artifacts, draining from LB, upgrading, automated testing, returning to LB, and rolling out fully after verification), and rolling deployment; compares their resource usage, rollback speed, and risk.",
+   "access": "Free to read, no registration required; Simplified Chinese (official vendor blog).",
    "publisher": "KodeRover / Zadig 官方博客（国内 CI/CD 工具厂商）",
    "reupload": false,
    "evidence": {
@@ -135,8 +135,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "按故障生命周期讲：故障前做稳定性建设、演练与 OnCall 准备；故障中做应急响应、止损与恢复业务（含流量恢复节奏、预扩容预热、逃生通道设计）；故障后做复盘改进并进入 PDCA；用 MTTR/MTTF 度量，并把 MTTR 拆成识别、定位、干预恢复、验证各阶段来压缩；另讲常见故障原因（单机故障、负载变化、配置变更、资源耗尽等）与灾备建设。",
-   "access": "免费阅读，无需注册；简体中文（InfoQ 中文站演讲实录）。",
+   "covers": "Covers the incident lifecycle: pre-incident reliability engineering, drills, and OnCall readiness; during-incident emergency response, mitigation, and service recovery (including traffic recovery pacing, pre-scaling/warm-up, and escape-hatch design); post-incident post-mortems and feeding improvements into PDCA; measuring with MTTR/MTTF and breaking MTTR down into detection, localization, mitigation/recovery, and verification stages to compress it; also covers common failure causes (single-host failure, load shifts, config changes, resource exhaustion, etc.) and disaster-recovery architecture.",
+   "access": "Free to read, no registration required; Simplified Chinese (talk transcript on InfoQ China).",
    "publisher": "InfoQ 中文站（QCon 全球软件开发大会演讲整理，演讲人为美图高级运维经理石鹏）",
    "reupload": false,
    "evidence": {
@@ -154,8 +154,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "讲容量怎么做：由运营给出的入口峰值流量推算各层（Web/服务/缓存/持久层）每个节点的峰值流量，按“活动峰值流量×余量系数”得出所需集群容量，产出给运维的扩容计划表；再讲容量评估——用线上或线下压测评估单机容量，含压测策略制定、压测环境选择、压测工具与场景/数据设计。",
-   "access": "免费阅读，无需注册；简体中文（美团技术团队官方博客）。",
+   "covers": "Explains how capacity planning is done: deriving peak traffic per node across each tier (web/service/cache/persistence) from business-provided entry peak traffic, calculating required cluster capacity as \"event peak traffic × headroom factor\", and producing scaling plans for ops; then covers capacity evaluation—evaluating single-machine capacity via online or offline load testing, including load-testing strategy, environment selection, tools, and scenario/data design.",
+   "access": "Free to read, no registration required; Simplified Chinese (official Meituan Tech Team blog).",
    "publisher": "美团技术团队（tech.meituan.com）",
    "reupload": false,
    "evidence": {
@@ -173,8 +173,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲构建溯源：用工件证明（artifact attestation）为构建产物签发可验证的来源信息（哪个仓库、哪次工作流、哪个提交构建的），如何在 Actions 里生成与查看证明、如何强制工件声明、如何脱机验证证明；同栏目另有“锁定工作流依赖项”，讲把 Actions 依赖固定到具体版本/摘要以防供应链替换。",
-   "access": "免费阅读，无需注册；简体中文（GitHub 官方文档中文版）。",
+   "covers": "Covers build provenance: issuing verifiable origin metadata for build artifacts via artifact attestations (which repository, workflow, and commit produced the build), how to generate and view attestations in Actions, how to enforce artifact policies, and how to verify attestations offline; another article in the same section covers \"pinning workflow dependencies\", explaining how to pin Actions dependencies to specific versions/digests to prevent supply-chain substitution.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official GitHub documentation).",
    "publisher": "GitHub Docs（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -192,8 +192,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲如何把仓库的依赖项导出为 SBOM（软件物料清单）：依赖项关系图采集到的依赖、导出 SPDX 格式清单、在发布时附带 SBOM 以说明制品由哪些组件构成。",
-   "access": "免费阅读，无需注册；简体中文（GitHub 官方文档中文版）。",
+   "covers": "Explains how to export a repository's dependencies as an SBOM (Software Bill of Materials): dependencies collected from the dependency graph, exporting an SPDX-format manifest, and attaching the SBOM to releases to document which components make up an artifact.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official GitHub documentation).",
    "publisher": "GitHub Docs（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -211,8 +211,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲发布制品为什么要“不可变”：版本一旦发布，其标签与工件不可被替换或篡改，防止供应链攻击者用同名制品替换已发布内容；说明不可变发布的机制与启用后的行为变化。",
-   "access": "免费阅读，无需注册；简体中文（GitHub 官方文档中文版）。",
+   "covers": "Explains why release artifacts should be \"immutable\": once a version is released, its tag and artifacts cannot be replaced or tampered with, preventing supply-chain attackers from swapping published contents with same-named artifacts; describes the mechanism of immutable releases and behavioral changes once enabled.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official GitHub documentation).",
    "publisher": "GitHub Docs（官方文档中文版）",
    "reupload": false,
    "evidence": {
@@ -225,13 +225,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Continuous Integration（Martin Fowler 长文，含十条实践）",
+   "title": "Continuous Integration (Martin Fowler long-form article, including ten practices)",
    "url": "https://martinfowler.com/articles/continuousIntegration.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "以“Practices of Continuous Integration”为主线逐条讲：把所有东西放进受版本控制的主干、自动化构建、让构建自测、每人每天向主干推提交、每次推送都触发构建、构建坏了立刻修、保持构建快、在与生产相同的克隆环境里测试、让所有人看得见构建状态、自动化部署；并讲集成风格与常见反模式。",
-   "access": "免费阅读，无需注册；英文。作者本人站点长文（非简介页）。",
+   "covers": "Walks item-by-item through 'Practices of Continuous Integration': maintain a single source repository under version control, automate the build, make the build self-testing, everyone commits to mainline every day, every commit triggers a build, fix broken builds immediately, keep the build fast, test in a clone of the production environment, make build status visible to everyone, and automate deployment; also covers integration styles and common anti-patterns.",
+   "access": "Free to read, no registration required; in English. Long-form article on the author's own site (not an overview page).",
    "publisher": "martinfowler.com（Martin Fowler）",
    "reupload": false,
    "evidence": {
@@ -249,8 +249,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "给出持续交付的定义与判定标准：软件在整个生命周期内保持可部署、团队把“保持可部署”排在加新功能之前、任何人改动后都能快速得到关于“是否可上生产”的自动化反馈、任何版本都能按需一键部署到任何环境。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Gives the definition and criteria for Continuous Delivery: software remains deployable throughout its entire lifecycle, the team prioritizes \"keeping software deployable\" over adding new features, anyone gets fast automated feedback on \"production readiness\" after any change, and any version can be deployed on demand to any environment with one click.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "martinfowler.com（Martin Fowler bliki）",
    "reupload": false,
    "evidence": {
@@ -268,8 +268,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲配置管理的基本原则：配置是部署之间会变的东西（数据库句柄、外部服务凭据、每环境主机名等），必须与环境代码严格分离、存进环境变量；把配置写成代码里的常量是违反十二要素的；并给出判定标准（代码库随时可以开源而不泄露凭据）。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Explains core principles of configuration management: configuration consists of everything likely to vary between deploys (database handles, external service credentials, per-deploy hostnames, etc.), must be strictly separated from application code and stored in environment variables; hardcoding config as constants in code violates Twelve-Factor; gives a litmus test (whether the codebase could be open-sourced at any moment without leaking credentials).",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "12factor.net（The Twelve-Factor App 官方站）",
    "reupload": false,
    "evidence": {
@@ -294,19 +294,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 1 章 SRE 与 DevOps 的关系（流水线本身不在本书）",
+     "section": "Chapter 1 Relationship between SRE and DevOps (pipelines themselves are not in this book)",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Practices of Continuous Integration（十条实践）；另 r7-en2 给持续交付的判定标准",
+     "section": "Practices of Continuous Integration (ten practices); r7-en2 separately gives criteria for Continuous Delivery",
      "extent": "covered"
     }
    ],
-   "note": "英文侧主书不讲流水线实现，需配合第 18 章构建系统与外部 CI 文档；中文侧有 CI/CD 概念与做法页。；上一轮曾判定“英文 SRE Workbook 不讲 CI/CD 流水线，故英文侧无覆盖”。本轮改用 Fowler 的两篇：CI 长文逐条给出流水线该有的十条实践（自动构建、构建自测、每次推送触发、构建要快、与生产同构环境测试、自动化部署等），bliki 的 CD 页给出“随时可发布”的判定标准——这正好补上 CI/CD 的实现与判据，而不只是“SRE 与 DevOps 的关系”。"
+   "note": "The main English book does not teach pipeline implementation and needed Ch. 18 build systems plus external CI docs, while Chinese has concept and practice pages on CI/CD; a previous round judged \"English SRE Workbook does not cover CI/CD pipelines, so English has no coverage\". This round substitutes two Fowler articles: the long CI article spells out ten essential pipeline practices one by one (automated build, self-testing build, trigger on every push, fast build, test in a production clone, automated deployment, etc.), and the bliki CD page gives the criterion of \"deployable at any time\"—directly filling in CI/CD implementation and criteria rather than merely \"the relationship between SRE and DevOps\"."
   },
   {
-   "topic": "配置",
+   "topic": "configuration",
    "stage": "core",
    "zh": [
     {
@@ -318,19 +318,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 11 章 Managing Load 与第 15 章配置相关章节（配置实践）",
+     "section": "Chapter 11 Managing Load and Chapter 15 configuration-related sections (configuration practices)",
      "extent": "partial"
     },
     {
      "source": "r7-en3",
-     "section": "III. Config：配置与代码分离、存进环境变量、判定标准",
+     "section": "III. Config: separating configuration from code, storing in environment variables, pass criteria",
      "extent": "covered"
     }
    ],
-   "note": "英文侧配置管理只在 SRE 语境出现，没有 IaC 工具教学。；旧记录英文侧的“配置”只挂在 SRE Workbook 的零散章节上。十二要素的 Config 一节把配置管理的第一原则讲成可判定的规则（什么算配置、为什么不能写进代码、如何用环境变量、用什么标准自检），补上该点；IaC 工具层的实践则依赖已有的 en2（构建与依赖管理）。"
+   "note": "English configuration management appeared only in an SRE context without IaC tool instruction; old English records attached \"configuration\" only to scattered chapters of SRE Workbook. The Config section of Twelve-Factor App turns the first principle of configuration management into decidable rules (what counts as config, why it must stay out of code, how to use environment variables, and what criteria to self-check), filling this point; IaC tool-level practice relies on existing en2 (build and dependency management)."
   },
   {
-   "topic": "可观测性",
+   "topic": "observability",
    "stage": "core",
    "zh": [
     {
@@ -347,14 +347,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 4 章 Monitoring、第 5 章 Alerting on SLOs",
+     "section": "Chapter 4 Monitoring, Chapter 5 Alerting on SLOs",
      "extent": "covered"
     }
    ],
-   "note": "中文只有“什么是监视”概念页，没有指标/日志/追踪的系统实践。；旧记录中文侧只有 MS Learn 的“监视”概念页。OpenTelemetry 官方中文文档把可观测性拆成 trace/metrics/logs 三类信号并讲各自的用途与配合方式，是成体系的中文教学材料（官方文档），补上该点。"
+   "note": "Chinese only had a \"What is monitoring\" concept page without systematic practice in metrics/logs/traces; old Chinese records only had MS Learn's \"Monitoring\" concept page. OpenTelemetry's official Chinese docs split observability into three signals—traces, metrics, and logs—and explain their respective uses and interplay, providing systematic Chinese instructional material (official docs) to fill this point."
   },
   {
-   "topic": "SLO",
+   "topic": "SLOs",
    "stage": "core",
    "zh": [
     {
@@ -366,14 +366,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 2 章 Implementing SLOs、第 3 章 SLO Engineering Case Studies",
+     "section": "Chapter 2 Implementing SLOs, Chapter 3 SLO Engineering Case Studies",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有 SLO/错误预算内容。；SLO 这一条中文侧此前完全空缺（原记录只有英文 SRE Workbook 第 2–3 章）。这份 Google Cloud 中文文档给出 SLI/SLO/错误预算的定义、SLO 设计考虑点与消耗率告警做法，覆盖该点。"
+   "note": "Chinese lacked SLO/error-budget content; SLO was previously completely missing on the Chinese side (old records only had English SRE Workbook Ch. 2–3). This Chinese Google Cloud documentation gives definitions of SLI/SLO/error budget, SLO design considerations, and burn-rate alerting practices, covering this item."
   },
   {
-   "topic": "发布策略",
+   "topic": "release strategies",
    "stage": "core",
    "zh": [
     {
@@ -390,14 +390,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 16 章金丝雀发布（Canarying Releases）",
+     "section": "Chapter 16 Canarying Releases",
      "extent": "covered"
     }
    ],
-   "note": "中文有功能标志与零停机更新概念，没有金丝雀/灰度发布的系统方法。；旧记录中文侧只有“功能标志做渐进式试验”的概念句。这篇文章把四种发布策略的定义、执行步骤（灰度发布六步：准备工件→摘除 LB→升级→自动化测试→放回 LB→通过则全量）与资源/回滚代价对比讲清，补上该点。"
+   "note": "Chinese had feature-flag and zero-downtime update concepts without systematic canary/blue-green deployment methods; old Chinese records only had a conceptual sentence on \"feature flags for progressive experimentation\". This article clearly explains definitions, execution steps (six steps for gray/canary release: prepare artifact -> remove from LB -> upgrade -> automated test -> return to LB -> full rollout if passed), and resource/rollback cost comparisons for four release strategies, filling this point."
   },
   {
-   "topic": "故障恢复与容量",
+   "topic": "incident recovery & capacity",
    "stage": "core",
    "zh": [
     {
@@ -414,14 +414,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 8 章 On-Call、第 9 章 Incident Response、第 10 章 Postmortem Culture、第 11 章 Managing Load",
+     "section": "Chapter 8 On-Call, Chapter 9 Incident Response, Chapter 10 Postmortem Culture, Chapter 11 Managing Load",
      "extent": "covered"
     }
    ],
-   "note": "故障恢复这一半由 r7-zh4 覆盖（应急响应、止损、恢复节奏与预扩容、复盘改进、MTTR 拆解）；容量这一半由 r7-zh5 覆盖（由峰值流量推算节点容量、余量系数、扩容计划表、压测评估单机容量）。两半合起来覆盖该点。"
+   "note": "The failure-recovery half is covered by r7-zh4 (incident response, damage control, recovery pacing & pre-scaling, post-mortem improvement, MTTR breakdown); the capacity half is covered by r7-zh5 (deriving node capacity from peak traffic, headroom factors, scaling plans, load-testing single-node capacity)—together both halves cover this point."
   },
   {
-   "topic": "制品与依赖锁定",
+   "topic": "artifact & dependency locking",
    "stage": "core",
    "zh": [
     {
@@ -438,14 +438,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 21 章 Dependency Management（版本与传递依赖）",
+     "section": "Chapter 21 Dependency Management (versions and transitive dependencies)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧是平台操作文档（如何启用功能），不是版本锁定策略的教学。；旧记录中文侧只有 GitHub“依赖关系图/依赖项审查”这类入口链接。现在两半齐了：制品侧由“不可变版本”讲发布产物不可替换的机制与理由；依赖侧由 r7-zh6 同栏的“锁定工作流依赖项”讲把依赖固定到具体版本/摘要。"
+   "note": "Chinese had platform operational docs (how to enable features) rather than instruction on version-pinning strategies; old Chinese records only had entry links like GitHub \"Dependency graph / Dependency review\". Now both halves are in place: on the artifact side, \"Immutable releases\" explains the mechanism and rationale for non-replaceable release artifacts; on the dependency side, \"Pinning workflow dependencies\" in the same column of r7-zh6 explains pinning dependencies to exact versions/digests."
   },
   {
-   "topic": "构建溯源与软件物料清单",
+   "topic": "build provenance & SBOMs",
    "stage": "core",
    "zh": [
     {
@@ -462,11 +462,11 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 18 章 Build Systems（可重现构建）＋SLSA 规范（Provenance）",
+     "section": "Chapter 18 Build Systems (reproducible builds) + SLSA specification (Provenance)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有 GitHub 功能文档，缺“构建溯源”原理与 SLSA 等级的中文正文。；溯源这一半由 r7-zh6 覆盖（证明某产物由哪个仓库/工作流/提交构建，可脱机验证）；物料清单这一半由 r7-zh7 覆盖（把依赖导出为 SPDX SBOM 并随发布附带）。旧记录中文侧只到“SBOM 导出、制品证明”的标题级。"
+   "note": "Chinese only had GitHub feature docs, lacking Chinese body text on \"build provenance\" principles and SLSA levels; the provenance half is covered by r7-zh6 (proving which repo/workflow/commit built an artifact, verifiable offline), and the bill-of-materials half is covered by r7-zh7 (exporting dependencies as an SPDX SBOM attached to releases). Old Chinese records only reached the heading level of \"SBOM export, artifact attestation\"."
   }
  ],
  "routes": {
@@ -521,23 +521,23 @@
    "steps": [
     {
      "source": "en1",
-     "read": "第 1 章→2–3 章 SLO→4–5 章监控与告警→6–7 章 toil 与简化→8–10 章 on-call/事件/复盘→11 章容量→16 章金丝雀发布"
+     "read": "Ch. 1 → Ch. 2–3 SLOs → Ch. 4–5 Monitoring and Alerting → Ch. 6–7 Toil and Simplification → Ch. 8–10 On-Call/Incidents/Postmortems → Ch. 11 Capacity → Ch. 16 Canarying"
     },
     {
      "source": "en2",
-     "read": "第 18 章构建系统与第 21 章依赖管理，配合 SLSA 规范读 Provenance"
+     "read": "Ch. 18 Build Systems and Ch. 21 Dependency Management, paired with the SLSA specification on Provenance"
     },
     {
      "source": "r7-en1",
-     "read": "对着十条 CI 实践给自己仓库逐条打分（构建是否自测、是否每次推送触发、构建时长、是否在与生产同构环境测试、是否自动化部署），列出三条最该补的"
+     "read": "Score your own repository item by item against the ten CI practices (whether builds are self-testing, whether every push triggers a build, build duration, whether tests run in a production-clone environment, whether deployment is automated), and list the top three items most in need of improvement."
     },
     {
      "source": "r7-en2",
-     "read": "用 CD 的四条判定标准检查自己的发布流程：是否随时可部署、是否一键部署到任意环境、是否有自动化“可上生产”反馈"
+     "read": "Check your release pipeline against the four CD criteria: whether it is always deployable, whether it deploys with one click to any environment, and whether automated \"production-readiness\" feedback exists."
     },
     {
      "source": "r7-en3",
-     "read": "按 III. Config 做一次配置审计：把写死在代码里的环境相关值与凭据移到环境变量，并用“代码库随时可开源”这条自检"
+     "read": "Perform a configuration audit following III. Config: move environment-specific values and credentials hardcoded in source code into environment variables, and self-check against the rule \"could the codebase be open-sourced at any moment\"."
     }
    ],
    "gaps": []
@@ -648,7 +648,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "DevOps、持续交付与SRE",
- "description": "CI/CD、配置、可观测性、SLO、发布策略、故障恢复与容量；制品与依赖锁定、构建溯源与软件物料清单。",
+ "description": "CI/CD; configuration; observability; SLOs; release strategies; incident recovery & capacity; artifact & dependency locking; build provenance & SBOMs",
  "applied_additions": [
   "review/pi-additions/P.5.3.json"
  ]

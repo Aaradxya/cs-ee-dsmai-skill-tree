@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/",
   "lang": "en",
   "free": true,
-  "covers": "以测量（measurement and signals）为主线的动手课：仪器与「虚拟仪器」、测量的误差与不确定度、噪声、信号调理（放大、滤波、差分）、数据采集与 ADC/DAC 接口、以及配套的实验室实验；讲义、实验、习题全公开。传感器件本身的物理与选型、以及执行器驱动不是它的重点。",
+  "covers": "Hands-on course centered on measurement and signals: instruments and 'virtual instruments', measurement error and uncertainty, noise, signal conditioning (amplification, filtering, differential signaling), data acquisition and ADC/DAC interfaces, and accompanying laboratory experiments; lecture notes, labs, and exercises are all public. Physics/selection of sensor devices themselves and actuator driving are not its focus.",
   "verified": true
  },
  "zh_alt": null,

@@ -1,7 +1,7 @@
 {
  "id": "A.4.2",
  "name": "可信AI、可解释性与公平性",
- "description": "鲁棒性、校准、解释、公平、隐私和社会影响的测量与分析。",
+ "description": "Robustness; calibration; interpretability; fairness; measurement & analysis of privacy and societal impact",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "中文讲座：从不均衡数据进入可信学习，并含同专题的噪声数据与对抗场景讲次；覆盖鲁棒性的一部分，不含校准、公平、隐私与社会影响的测量。",
-   "access": "VALSE_Webinar 官方账号发布，免费；讲座而非学期课，未核对字幕。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）",
+   "covers": "Chinese lectures: entering trustworthy learning via imbalanced data, with same-series lectures on noisy data and adversarial settings; covers part of robustness, without measuring calibration, fairness, privacy, or societal impact.",
+   "access": "Published by the official VALSE_Webinar account, free; webinar rather than a semester course, subtitles unchecked. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.)",
    "publisher": "VALSE（中国计算机学会计算机视觉专委会）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV12E4mzfEpb/",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文成课内容：人工智能伦理与安全概述、伦理原则、价值观、隐私保护、公平性、伦理道德、安全问题概述、对抗样本攻击与防御、数据投毒和后门攻击与防御、模型窃取攻击与防御；课程概述写明“全面且系统地呈现了人工智能伦理与安全的多维度问题”，并结合行业案例。",
-   "access": "中国大学MOOC 免费注册学习（认证证书另计）；中文；逐讲大纲前端加载，未登录未核对讲次标题。",
+   "covers": "Complete Chinese course content: overview of AI ethics and security, ethical principles, values, privacy protection, fairness, moral ethics, overview of security issues, adversarial example attacks and defenses, data poisoning and backdoor attacks/defenses, model stealing attacks and defenses; the course overview states it 'comprehensively and systematically presents the multidimensional issues of AI ethics and security' alongside industry case studies.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate priced separately); in Chinese; per-lecture syllabus loads on the frontend, so lecture titles were not verified without login.",
    "publisher": "浙江大学 / 中国大学MOOC",
    "reupload": false,
    "evidence": {
@@ -82,8 +82,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "解释：人工智能可解释性与显着性分析的导论、算法综述（CAM 等）、经典论文精读（LIME/SHAP 一类方法）、代码实战与前沿讲座；合集共 9 集，第一讲讲什么是可解释机器学习、为什么学、应用场景与研究思路。",
-   "access": "B 站免费播放（9 集合集）；中文；课程主页与代码在 GitHub（TommyZihao/zihao_course/XAI），UP 主本人账号发布。",
+   "covers": "Explainability: introduction to AI explainability and saliency analysis, algorithm survey (CAM, etc.), close reading of classic papers (LIME/SHAP-style methods), hands-on coding, and frontier lectures; 9 episodes in total, with Lecture 1 explaining what interpretable machine learning is, why study it, application scenarios, and research directions.",
+   "access": "Free playback on Bilibili (9-episode playlist); in Chinese; course homepage and code on GitHub (TommyZihao/zihao_course/XAI), published by the creator's own account.",
    "publisher": "同济子豪兄（张子豪，同济大学）",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "校准曲线（可靠性图）、各类分类器的典型偏差、Platt sigmoid 校准与保序回归、CalibratedClassifierCV 的交叉验证用法与注意事项，配示例图。",
-   "access": "社区翻译的 scikit-learn 0.22.1 官方文档中文版，免费；版本较旧，接口以英文官方文档为准。",
+   "covers": "Calibration curves (reliability diagrams), typical biases of different classifiers, Platt sigmoid calibration and isotonic regression, and cross-validation usage and caveats of CalibratedClassifierCV, illustrated with plots.",
+   "access": "Community-translated Chinese version of scikit-learn 0.22.1 official documentation, free; version is dated, refer to the official English docs for current APIs.",
    "publisher": "scikit-learn 官方文档的中文社区译本",
    "reupload": false,
    "evidence": {
@@ -120,8 +120,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "深度网络输出概率的过度自信问题、温度缩放与其他分类校准方法、回归校准。",
-   "access": "厂商技术文章，免费。",
+   "covers": "Overconfidence in deep network output probabilities, temperature scaling and other classification calibration methods, and regression calibration.",
+   "access": "Vendor technical article, free.",
    "publisher": "网易伏羲",
    "reupload": false,
    "evidence": {
@@ -134,7 +134,7 @@
  ],
  "topics": [
   {
-   "topic": "鲁棒性",
+   "topic": "Robustness",
    "stage": "core",
    "zh": [
     {
@@ -155,10 +155,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到不均衡/噪声/对抗的讲座级介绍，没有鲁棒训练与形式化验证。；VALSE 教程只覆盖不均衡/噪声/对抗三个方向且偏综述，r7-zh1 用“安全问题概述→对抗样本攻击与防御”的课程单元把对抗鲁棒性的攻防讲成一条线，中文侧的“鲁棒性”因此可以记为覆盖。"
+   "note": "Chinese only had seminar-level overviews of imbalance/noise/adversarial examples without robust training or formal verification; the VALSE tutorial only covered imbalance/noise/adversarial directions at a survey level, whereas r7-zh1 connects adversarial robustness attack and defense into a coherent line via the unit \"Security Overview -> Adversarial Example Attacks and Defenses\", allowing Chinese \"robustness\" to be marked covered."
   },
   {
-   "topic": "校准",
+   "topic": "calibration",
    "stage": "core",
    "zh": [
     {
@@ -189,10 +189,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有零散博客讲温度缩放与可靠性图，没有成体系的课程单元；故这一项按 partial 记，见 unresolved。；经典分类器的校准由 scikit-learn 中文文档讲，深度网络的温度缩放由伏羲文章补充。；深度网络部分。"
+   "note": "Chinese only had scattered blog posts on temperature scaling and reliability diagrams without a systematic course unit, so this item is recorded as partial (see unresolved); calibration of classical classifiers is covered by scikit-learn's Chinese documentation, and temperature scaling for deep networks is supplemented by Fuxi's article; deep network part."
   },
   {
-   "topic": "解释",
+   "topic": "interpretability",
    "stage": "core",
    "zh": [
     {
@@ -218,10 +218,10 @@
      "extent": "covered"
     }
    ],
-   "note": "现有 VALSE 教程没有 SHAP/LIME/反事实，r7-zh2 是中文里少见的成系列可解释性课程，从概念、经典方法到代码实战都有分集，覆盖“解释”。"
+   "note": "Existing VALSE tutorials lacked SHAP/LIME/counterfactuals; r7-zh2 is a rare multi-episode Chinese interpretability course covering concepts, classical methods, and hands-on code, covering \"explainability\"."
   },
   {
-   "topic": "公平",
+   "topic": "fairness",
    "stage": "core",
    "zh": [
     {
@@ -238,14 +238,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "Biases and Fairness I–V（parity、equal opportunity、counterfactual fairness、预处理/后处理）",
+     "section": "Biases and Fairness I–V (parity, equal opportunity, counterfactual fairness, pre-processing/post-processing)",
      "extent": "covered"
     }
    ],
-   "note": "r7-zh1 把公平性作为独立讲授内容，并与伦理原则、价值观放在一起讨论，补上中文侧原本缺失的公平性教学。"
+   "note": "r7-zh1 treats fairness as a standalone lecture topic alongside ethical principles and values, filling in the previously missing fairness instruction on the Chinese side."
   },
   {
-   "topic": "隐私和社会影响的测量与分析",
+   "topic": "measurement & analysis of privacy and societal impact",
    "stage": "core",
    "zh": [
     {
@@ -262,11 +262,11 @@
    "en": [
     {
      "source": "en2",
-     "section": "Privacy（差分隐私、联邦学习）；社会影响在公平讲次讨论",
+     "section": "Privacy (differential privacy, federated learning); societal impact is discussed in the fairness lectures",
      "extent": "covered"
     }
    ],
-   "note": "组合项：隐私与社会影响的测量以 CS335 的隐私/公平讲次为主，英文完整。；课程把隐私保护单列，并用伦理原则、伦理道德与案例讨论社会影响，覆盖“隐私和社会影响的测量与分析”的中文教学；测量细节（如差分隐私预算）需配合英文材料，但知识点本身有课可依。"
+   "note": "Combined item: measurement of privacy and social impacts centers on CS335's privacy/fairness lectures, complete in English; the course devotes a standalone unit to privacy protection and uses ethical principles, moral frameworks, and case studies to discuss social impact, covering Chinese instruction for \"measurement and analysis of privacy and social impacts\"—measurement details (such as differential-privacy budgets) need English companions, though the knowledge point itself has a solid course basis."
   }
  ],
  "routes": {

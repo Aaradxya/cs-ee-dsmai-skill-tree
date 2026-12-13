@@ -2,11 +2,11 @@
  "id": "A.3.5",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS236: Deep Generative Models（课程站，slides 公开）",
+  "title": "Stanford CS236: Deep Generative Models (course site, slides public)",
   "url": "https://deepgenerativemodels.github.io/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页 + 详细 syllabus 上按周放出的 slides：Introduction → Background + Autoregressive Models → Maximum Likelihood Learning + VAE → VAE + Normalizing Flows → GANs → Energy Based Models → Score Based Models → Evaluation of Generative Models → Score Based Diffusion Models → Discrete Latent Variable Models → Diffusion Models for Discrete Data。对应节点的自回归模型、潜变量模型（VAE/离散潜变量）、对抗模型（GAN）、扩散/score-based 模型，以及生成模型的可靠评估（专门的 Evaluation of Generative Models 一讲）。配套笔记站 https://deepgenerativemodels.github.io/notes/ （自述 'a concise introductory course on deep generative models'）也已核实可读。",
+  "covers": "Course homepage + weekly slides posted on the detailed syllabus: Introduction -> Background + Autoregressive Models -> Maximum Likelihood Learning + VAE -> VAE + Normalizing Flows -> GANs -> Energy Based Models -> Score Based Models -> Evaluation of Generative Models -> Score Based Diffusion Models -> Discrete Latent Variable Models -> Diffusion Models for Discrete Data. Corresponds to the node's autoregressive models, latent variable models (VAE/discrete latent variables), adversarial models (GAN), diffusion/score-based models, and reliable evaluation of generative models (a dedicated lecture on Evaluation of Generative Models). The accompanying notes site https://deepgenerativemodels.github.io/notes/ (self-described as 'a concise introductory course on deep generative models') has also been verified readable.",
   "verified": true
  },
  "zh_alt": null,
@@ -15,7 +15,7 @@
    "school": "Stanford University",
    "course": "CS236 Deep Generative Models",
    "url": "https://deepgenerativemodels.github.io/syllabus.html",
-   "prereq_text": "Syllabus 的复习栏列 Probability and Linear Algebra、PyTorch、CNNs/RNNs/Transformers；明确先修说明在同站首页 FAQ，见下条。",
+   "prereq_text": "The syllabus review section lists Probability and Linear Algebra, PyTorch, and CNNs/RNNs/Transformers; explicit prerequisite statement is in the course homepage FAQ (see below).",
    "prereq_kind": "unspecified",
    "mapped_ids": [
     "M.6.1",
@@ -79,8 +79,8 @@
      "quote": "Lecture 4: Neural Networks and Backpropagation … Lecture 13: Generative Models 1 — Variational Autoencoders, Generative Adversarial Network, Autoregressive Models ／ Lecture 14: Generative Models 2 — Diffusion models"
     }
    ],
-   "reason": "Stanford cs231n（Spring 2026）课表：Lecture 4 Neural Networks and Backpropagation 讲 MLP/反向传播（A.2.3），到 Lecture 13 Generative Models 1（VAE、GAN、自回归）与 Lecture 14 Generative Models 2（diffusion）才讲生成式模型（A.3.5 入门层）。VAE/GAN/扩散都是深度网络的训练方法，反向传播与正则化属入门层必需。",
-   "limits": "Stanford CS236（节点资源课程）没有 Prerequisites 段落，只在 Sections 栏复习 PyTorch 与 CNNs/RNNs/Transformers（属假定已学的 expected background，而且更像 A.2.3.1）；MIT 6.S191 只要求微积分与线性代数。所以课程证据取 cs231n 的同课顺序，而不是 CS236 的复习栏。"
+   "reason": "Stanford cs231n (Spring 2026) schedule: Lecture 4 Neural Networks and Backpropagation covers MLPs/backpropagation (A.2.3), while generative models (A.3.5 introductory level) are not taught until Lecture 13 Generative Models 1 (VAEs, GANs, autoregressive) and Lecture 14 Generative Models 2 (diffusion). VAEs, GANs, and diffusion are all training methods for deep networks, so backpropagation and regularization are essential at the introductory level.",
+   "limits": "Stanford CS236 (a node resource course) has no Prerequisites section and only reviews PyTorch and CNNs/RNNs/Transformers in its Sections column (assumed expected background, and closer to A.2.3.1); MIT 6.S191 only requires calculus and linear algebra. Therefore, the within-course ordering of cs231n is used as course evidence rather than CS236's review column."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

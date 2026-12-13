@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "多核/SIMD/多线程并行形式、latency 与 bandwidth、GPU 架构与 CUDA、数据并行与调度、DNN 在 GPU 上的执行、硬件专用化与 DNN 加速器设计、面向专用硬件的编程系统、数据中心级 AI 服务、cache 与内存一致性。",
-   "access": "课程主页与讲义免费公开；英文授课，录像/字幕状态未逐一核对。",
+   "covers": "Forms of multicore/SIMD/multithreaded parallelism, latency and bandwidth, GPU architecture and CUDA, data parallelism and scheduling, DNN execution on GPUs, hardware specialization and DNN accelerator design, programming systems for specialized hardware, datacenter-scale AI serving, and caches and memory coherence.",
+   "access": "Course homepage and lecture notes are publicly free; taught in English, recording/subtitle status not verified one by one.",
    "publisher": "Stanford University（Kayvon Fatahalian, Kunle Olukotun）",
    "evidence": {
     "url": "https://gfxcourses.stanford.edu/cs149/fall25",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "并行计算机系统结构、并行程序设计关键问题、Pthreads/OpenMP/MPI/CUDA，共享内存、分布式内存与 CPU+GPU 异构平台上的并行编程与优化；含国产处理器与超算系统案例。",
-   "access": "课程页公开概述与参考书；视频需注册中国大学MOOC并选课，认证证书收费。",
+   "covers": "Parallel computer architecture, key issues in parallel program design, Pthreads/OpenMP/MPI/CUDA, and parallel programming and optimization on shared-memory, distributed-memory, and CPU+GPU heterogeneous platforms; includes domestic processor and supercomputer case studies.",
+   "access": "Course page publicly shows overview and reference books; videos require registering on Chinese University MOOC and enrolling, open by term, verified certificates are paid.",
    "publisher": "北京理工大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1470418179",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Lab 2 MoE 向量化、Lab 3 GDN prefill 前向优化、Lab 3.5 昇腾算子开发与优化、Lab 4.5 INT8 张量核模拟 FP64 GEMM、Lab 5 端到端推理优化；以国产加速器与张量核实践补专用加速器。",
-   "access": "免费公开实验文档与集群使用说明；需要 Linux 与算力环境，部分实验依赖课程集群账号。",
+   "covers": "Lab 2 MoE vectorization, Lab 3 GDN prefill forward optimization, Lab 3.5 Ascend operator development and optimization, Lab 4.5 INT8 tensor-core emulation of FP64 GEMM, Lab 5 end-to-end inference optimization; supplements dedicated accelerators with domestic accelerator and tensor-core hands-on labs.",
+   "access": "Free public lab docs and cluster usage instructions; requires Linux and compute resources, with some labs depending on a course cluster account.",
    "publisher": "浙江大学超算队（ZJUSCT）",
    "evidence": {
     "url": "https://hpc101.zjusct.io/",
@@ -61,8 +61,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第一章概述（驱动范例）→ 第二章神经网络基础 → 第三章深度学习 → 第四/五章编程框架（计算图机制、本地单设备/本地多设备/分布式执行、计算图分配与优化含算子融合）→ 第六章深度学习处理器原理（6.1 概述、6.2 目标算法分析：数据局部性、数据与计算的关系即带宽需求、6.3 DLP 结构：指令集/流水线/运算部件/访存部件/算法映射、6.4 优化设计：标量 MAC 运算部件/稀疏化/低位宽、6.5 性能评价：TOPS 与访存带宽、6.6 加速器对比：DLP/FPGA/GPU）→ 第七章深度学习处理器架构（7.1 单核 DLP 控制/运算/存储模块、7.2 多核 DLP：外部存储控制器、外设通信、片上互联、GBC 全局栅障同步与四个 DLP-C、7.3 并行内积运算器/矩阵运算子单元实验）→ 第八章智能编程语言 → 第九章综合实验。",
-   "access": "国科大教务系统公开课程大纲（课程编码 B0912022Y，含逐章学时与章节实验）；视频在 B 站「智能计算系统AICS」账号（mid 494117284，大纲页“其它说明”里给出的在线公开课网站即该 B 站空间），免费播放、中文讲授；配套教材《智能计算系统》（机械工业出版社，需购买）。第 2 版另有《智能计算系统——从深度学习到大模型》第六章视频 BV17T421S73V。",
+   "covers": "Chapter 1 Overview (driving paradigm) -> Chapter 2 Neural Network Basics -> Chapter 3 Deep Learning -> Chapters 4/5 Programming Frameworks (computation graph mechanism, local single-device / local multi-device / distributed execution, computation graph partitioning and optimization including operator fusion) -> Chapter 6 Principles of Deep Learning Processors (6.1 Overview, 6.2 Target Algorithm Analysis: data locality, data-to-computation ratio i.e. bandwidth demand, 6.3 DLP Architecture: instruction set/pipeline/compute units/memory access units/algorithm mapping, 6.4 Optimization Design: scalar MAC units/sparsity/low bit-width, 6.5 Performance Evaluation: TOPS and memory bandwidth, 6.6 Accelerator Comparison: DLP/FPGA/GPU) -> Chapter 7 Deep Learning Processor Architecture (7.1 Single-core DLP control/compute/memory modules, 7.2 Multi-core DLP: external memory controller, peripheral communication, on-chip interconnect, GBC global barrier synchronization and four DLP-Cs, 7.3 Parallel inner-product unit / matrix compute subunit labs) -> Chapter 8 Intelligent Programming Languages -> Chapter 9 Comprehensive Lab.",
+   "access": "Public course syllabus on the UCAS academic affairs system (course code B0912022Y, with chapter-by-chapter hours and labs); videos are on Bilibili account \"Intelligent Computing Systems AICS\" (mid 494117284; the online open course site listed in the syllabus page's \"Other Notes\" is that Bilibili space), free to play and taught in Chinese; accompanying textbook Intelligent Computing Systems (China Machine Press, requires purchase). The 2nd edition also has Chapter 6 videos of Intelligent Computing Systems: From Deep Learning to Large Models (BV17T421S73V).",
    "publisher": "中国科学院计算技术研究所智能处理器研究中心 / 陈云霁、李威等（国科大岗位教授课）",
    "reupload": false,
    "official_search": "",
@@ -81,8 +81,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 10 章：10.1.1 指令级并行、10.1.2 数据级并行性、10.1.3 任务级并行性；10.2 并行编程模型（单任务数据并行、多任务共享存储、消息传递）；10.3.1 数据并行 SIMD 编程（SISD 与 SIMD 执行控制流对照图、向量化写法）。第 11 章：11.1 多核/众核与同构/异构分类、11.2 多核处理器访存结构、11.2.1 通用多核片上 Cache 结构、11.2.2 存储一致性模型、11.3 互连结构、11.4 同步机制、11.5.4 NVIDIA GPU（Fermi：SM、Warp 32 线程一组执行、L1/共享存储/L2/全局存储四级、单精度峰值 1.536 TFLOPS、访存带宽 177.4 GB/s，配套习题要求比较各层带宽/延迟/是否共享），11.5.3 IBM Cell（异构协处理器）。",
-   "access": "GitBook 在线免费全文，无需注册；简体中文；含习题。",
+   "covers": "Ch. 10: 10.1.1 instruction-level parallelism, 10.1.2 data-level parallelism, 10.1.3 task-level parallelism; 10.2 parallel programming models (single-task data parallel, multi-task shared memory, message passing); 10.3.1 data-parallel SIMD programming (control-flow comparison diagram of SISD vs. SIMD execution, vectorization idioms). Ch. 11: 11.1 multi-core/many-core and homogeneous/heterogeneous taxonomy, 11.2 multi-core processor memory-access architecture, 11.2.1 general-purpose multi-core on-chip cache organization, 11.2.2 memory consistency models, 11.3 interconnect topologies, 11.4 synchronization mechanisms, 11.5.4 NVIDIA GPU (Fermi: SMs, 32-thread Warps, 4-level memory hierarchy of L1/shared memory/L2/global memory, 1.536 TFLOPS peak single-precision, 177.4 GB/s memory bandwidth, with companion exercises comparing bandwidth/latency/sharing across levels), 11.5.3 IBM Cell (heterogeneous coprocessor).",
+   "access": "Full text free online on GitBook, no registration required; Simplified Chinese; includes exercises.",
    "publisher": "胡伟武（中国科学院计算技术研究所/龙芯）等，机械工业出版社原书，作者授权在线版",
    "reupload": false,
    "official_search": "",
@@ -113,14 +113,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Parallelism basics（SIMD/多线程）＋ GPU Architecture and CUDA Programming",
+     "section": "Parallelism basics (SIMD / multithreading) + GPU Architecture and CUDA Programming",
      "extent": "covered"
     }
    ],
-   "note": "中文课在 CUDA 部分实践 SIMT，但没有明确的 SIMD/SIMT 架构讲次；英文课有专讲。；中文侧先讲清 SIMD 的数据级并行与向量化写法（SISD 与 SIMD 控制流对照），再用 Fermi 讲 GPU 把上千个 CUDA 线程按 32 个一组（Warp）组织成 SIMD 式执行——这正是 SIMT 的机制（教材没用 SIMT 这个词，但把 warp 执行模型讲清了）。再配 r7-zh1 第六章 6.3 的 DLP 运算部件（并行内积运算器、矩阵运算子单元）与已有 zh1 的 CUDA 编程实践，SIMD 与 GPU 式并行两条线都有中文教学。"
+   "note": "Chinese courses practiced SIMT in the CUDA section without explicit lectures on SIMD/SIMT architecture; the English course has a dedicated lecture; Chinese first clarifies SIMD data-level parallelism and vectorized coding (contrasting SISD vs. SIMD control flow), then uses Fermi to explain how GPUs organize thousands of CUDA threads into groups of 32 (warps) for SIMD-style execution—precisely the SIMT mechanism (without using the word SIMT, it clearly explains the warp execution model). Paired with r7-zh1 Ch. 6 6.3 on DLP compute units (parallel inner-product units, matrix compute subunits) and existing zh1's CUDA programming labs, Chinese has instruction for both SIMD and GPU-style parallelism."
   },
   {
-   "topic": "存储层次",
+   "topic": "memory hierarchy",
    "stage": "core",
    "zh": [
     {
@@ -142,14 +142,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "latency/bandwidth、GPU memory hierarchy、cache 与一致性相关讲次",
+     "section": "latency/bandwidth, GPU memory hierarchy, cache and coherence lectures",
      "extent": "covered"
     }
    ],
-   "note": "中文课程页只泛称系统结构，未核到 GPU 存储层次专章；英文课明确讲带宽/延迟与 GPU 存储。；教材逐层讲多核/GPU 的访存结构：片上私有与共享 Cache、L1/共享存储/L2/全局存储的容量、共享范围与带宽差异，并布置“比较各层带宽、延迟、是否共享”的习题，属于成体系的存储层次教学，不再是课程页里的泛称。；从加速器设计角度补一层：为什么专用处理器要靠数据复用和片上缓冲降低带宽需求，以及 DLP 里访存部件/存储模块/外部存储控制器各承担什么，和 r7-zh2 的通用多核 Cache 层次互为对照。"
+   "note": "The Chinese course page only gave a generic mention of system architecture without verifying a dedicated GPU memory-hierarchy chapter; the English course explicitly teaches bandwidth/latency and GPU memory; the textbook teaches the memory structure of manycore/GPUs layer by layer: on-chip private vs. shared caches, and capacity, sharing scope, and bandwidth differences across L1/shared memory/L2/global memory, with exercises comparing bandwidth, latency, and sharing across layers—constituting systematic memory-hierarchy instruction rather than a generic syllabus mention; adds a layer from the accelerator-design angle: why dedicated processors rely on data reuse and on-chip buffers to reduce bandwidth demand, and what the memory-access unit, memory modules, and external memory controller each handle in a DLP—complementing r7-zh2's general-purpose manycore cache hierarchy."
   },
   {
-   "topic": "吞吐计算",
+   "topic": "throughput computing",
    "stage": "core",
    "zh": [
     {
@@ -176,14 +176,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Program optimization、roofline/带宽分析、GPU 执行效率",
+     "section": "Program optimization, roofline/bandwidth analysis, GPU execution efficiency",
      "extent": "covered"
     }
    ],
-   "note": "中文以实验中的吞吐优化为主，缺少系统的 roofline/吞吐模型讲授。；以 TOPS 与访存带宽两个指标评价加速器吞吐，并要求分析算法计算量/访存量与带宽的关系，正是吞吐计算（面向吞吐而非单指令延迟）的中文讲授；配合已有 zh1 的 CPU+GPU 异构优化与 zh2 的推理端到端优化实验，吞吐模型与实践都有。；补通用体系结构侧的吞吐视角：用峰值算力与访存带宽两个数字说明众核/GPU 靠并行堆吞吐，与加速器的 TOPS 评价口径一致。"
+   "note": "Chinese mainly focuses on throughput optimization in labs, lacking systematic instruction on the roofline/throughput model; evaluating accelerator throughput via TOPS and memory bandwidth—and analyzing algorithm arithmetic intensity vs. bandwidth—provides Chinese instruction on throughput computing (throughput-oriented rather than single-instruction latency), and paired with existing zh1's CPU+GPU heterogeneous optimization and zh2's end-to-end inference optimization lab, both throughput modeling and practice are covered; adds the general-purpose architecture throughput perspective, using peak compute and memory bandwidth to explain how manycore/GPUs achieve throughput through parallelism, consistent with the TOPS evaluation metric for accelerators."
   },
   {
-   "topic": "专用加速器和异构调度",
+   "topic": "domain-specific accelerators & heterogeneous scheduling",
    "stage": "core",
    "zh": [
     {
@@ -204,7 +204,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有国产加速器算子实验，没有加速器架构设计与异构调度算法的课程层材料。；这是中文里唯一成体系的“专用加速器架构 + 异构调度”课程：先讲深度学习处理器为什么要专用（目标算法分析）、内部结构如何组织（DLP 指令集、运算/访存部件、算法映射）、怎么优化（稀疏化、低位宽），再讲多核 DLP 的片上互联与 GBC 同步，最后落到编程框架侧的计算图分配与多设备/分布式执行（即异构设备上的任务划分与调度）。原有 zh2 的昇腾算子实验仍作动手补充。"
+   "note": "Chinese only had domestic-accelerator operator labs without course-level material on accelerator architecture design and heterogeneous scheduling algorithms; this is the only systematic \"dedicated accelerator architecture + heterogeneous scheduling\" course in Chinese: starting with why deep-learning processors need specialization (target algorithm analysis), internal organization (DLP ISA, compute/memory units, algorithm mapping), and optimizations (sparsity, low bit-width), then covering multi-core DLP on-chip interconnect and GBC synchronization, and finally landing on framework-side computation-graph partitioning and multi-device/distributed execution (task partitioning and scheduling across heterogeneous devices). Existing zh2's Ascend operator lab remains a hands-on supplement."
   }
  ],
  "routes": {
@@ -235,7 +235,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按日程学并行形式→GPU/CUDA→带宽与延迟→专用硬件/DNN 加速器→数据中心 AI 服务，配合作业做性能分析。"
+     "read": "Follow the schedule to learn forms of parallelism → GPU/CUDA → bandwidth and latency → specialized hardware/DNN accelerators → data center AI serving, paired with assignments for performance analysis."
     }
    ],
    "gaps": []
@@ -312,7 +312,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "GPU、加速器与异构系统",
- "description": "SIMD/SIMT、存储层次、吞吐计算、专用加速器和异构调度。",
+ "description": "SIMD/SIMT; memory hierarchy; throughput computing; domain-specific accelerators & heterogeneous scheduling",
  "applied_additions": [
   "review/pi-additions/C.1.4.json@a109e8aa18"
  ]

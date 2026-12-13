@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Course Notes（讲义）、作业、考试与 Instructor Insights",
-  "covers": "按大纲原文覆盖变压器、机电换能器、旋转与直线电机、集总参数机电耦合、直流/感应/同步三大机类的特性（能量密度、效率）与系统特性（调压、稳定性、可控性、响应），并有风力双馈感应电机、牵引感应电机等案例；即简介的磁路与变压器、直流电机、感应电机、同步电机、电力拖动稳态特性。不覆盖：永磁与步进等微特电机的系统讲解、变频调速与矢量控制（属电力电子/驱动课）。课程自述按 MIT 研究生层级讲授（'at the level of MIT graduate students'），对 D2 入门偏深，可作为深入参考",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; provides Course Notes, assignments, exams, and Instructor Insights.",
+  "covers": "Per the original syllabus, covers transformers, electromechanical transducers, rotating and linear machines, lumped-parameter electromechanical coupling, characteristics (energy density, efficiency) and system characteristics (voltage regulation, stability, controllability, response) of the three main machine classes (DC/induction/synchronous), plus case studies like doubly-fed induction wind generators and traction induction motors—matching the summary's magnetic circuits & transformers, DC machines, induction machines, synchronous machines, and steady-state electric drive characteristics. Does not cover systematic treatment of permanent-magnet and stepper micro-machines, variable-frequency speed control, or vector control (which belong to power electronics/drives courses). The course states it is taught \"at the level of MIT graduate students\", which is somewhat deep for D2 introductory level and can serve as an advanced reference.",
   "publisher": "",
   "subtitles": "",
   "verified": true

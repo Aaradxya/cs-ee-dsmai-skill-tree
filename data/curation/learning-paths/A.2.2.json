@@ -1,7 +1,7 @@
 {
  "id": "A.2.2",
  "name": "学习理论与泛化",
- "description": "经验风险、PAC/VC、稳定性、偏差方差与分布外泛化。",
+ "description": "Empirical risk; PAC/VC bounds; stability; bias-variance & out-of-distribution generalization",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "对西瓜书第12章计算学习理论（PAC 学习、VC 维、泛化界、稳定性等）的公式推导补充；必须配合周志华《机器学习》原书。",
-   "access": "开源免费（CC BY-NC-SA 4.0）；README 明确以西瓜书为前置知识，不能独立成课。",
+   "covers": "Supplementary formula derivations for Ch. 12 Computational Learning Theory (PAC learning, VC dimension, generalization bounds, stability, etc.) of the \"Watermelon Book\"; must be paired with Zhi-Hua Zhou's original \"Machine Learning\" textbook.",
+   "access": "Open-source and free (CC BY-NC-SA 4.0); README explicitly states the \"Watermelon Book\" (Zhou Zhihua's Machine Learning) as a prerequisite and it cannot stand alone as a course.",
    "publisher": "Datawhale 社区",
    "evidence": {
     "url": "https://raw.githubusercontent.com/datawhalechina/pumpkin-book/master/README.md",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "作者官方书页：第12章 计算学习理论（PAC、VC 维、泛化界、稳定性）、第14章 概率图模型（HMM、MRF、CRF）；南瓜书是它的配套推导。",
-   "access": "付费纸书（ISBN 978-7-302-206853-6，425 页），作者页提供目录与样章，未标价、未购买、无免费全文。",
+   "covers": "Official author book page: Ch. 12 Computational Learning Theory (PAC, VC dimension, generalization bounds, stability) and Ch. 14 Probabilistic Graphical Models (HMM, MRF, CRF); the Pumpkin Book provides its companion derivations.",
+   "access": "Paid print book (ISBN 978-7-302-206853-6, 425 pages); author's page provides TOC and sample chapters; price unlisted, unpurchased, no free full text.",
    "publisher": "清华大学出版社 / 周志华",
    "evidence": {
     "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "算法稳定性及泛化界，替换/删除样本的定义和分析。",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "covers": "Algorithmic stability and generalization bounds; definitions and analysis of sample replacement/deletion.",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "南京大学 LAMDA / 王魏",
    "evidence": {
     "url": "https://www.lamda.nju.edu.cn/mlt2023/Slides/chapter_5.pdf",
@@ -82,7 +82,7 @@
    "free": true,
    "role": "supplement",
    "covers": "Algorithmic stability and generalization bounds.",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "MIT / Lorenzo Rosasco, Tomaso Poggio",
    "evidence": {
     "url": "https://www.mit.edu/~9.520/spring10/Classes/class06_stability.pdf",
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "分布外泛化的假设、失效情况、偏移检测与纠正入门。",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "covers": "Introduction to out-of-distribution generalization assumptions, failure cases, and shift detection and correction.",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "D2L 作者团队",
    "evidence": {
     "url": "https://zh.d2l.ai/chapter_multilayer-perceptrons/environment.html",
@@ -118,7 +118,7 @@
    "free": true,
    "role": "supplement",
    "covers": "Distribution-shift generalization assumptions, correction and limitations.",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "D2L authors",
    "evidence": {
     "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
@@ -135,8 +135,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "官方页面明确Language: Mandarin teaching with English slides，提供泛化理论YouTube分讲、VC维及风险/误差讲次和作业；不是把英文课件当中文正文。",
-   "access": "官方标注中文授课、英文课件；课程页有公开视频入口与习题，未逐集播放或核字幕，2020现场screencast可能另有登录条件。使用页面公开的suggested watching。",
+   "covers": "The official page explicitly states \"Language: Mandarin teaching with English slides\", providing YouTube lectures on generalization theory, VC dimension, and risk/error lectures and assignments; it does not treat English slides as Chinese body text.",
+   "access": "Officially labeled as taught in Chinese with English courseware; course page has public video links and exercises, not played episode by episode and subtitles not checked; 2020 live screencasts may have separate login requirements. Uses the publicly listed suggested watching on the page.",
    "publisher": "台湾大学 林轩田",
    "reupload": false,
    "evidence": {
@@ -149,7 +149,7 @@
  ],
  "topics": [
   {
-   "topic": "经验风险",
+   "topic": "Empirical risk",
    "stage": "core",
    "zh": [
     {
@@ -175,10 +175,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有公式推导，缺独立讲授。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese only had formula derivations without standalone instruction; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "PAC/VC",
+   "topic": "PAC/VC bounds",
    "stage": "core",
    "zh": [
     {
@@ -204,10 +204,10 @@
      "extent": "covered"
     }
    ],
-   "note": "本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "This round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "稳定性",
+   "topic": "stability",
    "stage": "core",
    "zh": [
     {
@@ -229,7 +229,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "不在课程讲次内",
+     "section": "Not included in course lectures",
      "extent": "partial"
     },
     {
@@ -238,10 +238,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两边都没有算法稳定性（uniform stability 等）的课程级讲授。；接现有zh2第12章PAC/VC，转向依赖学习算法的稳定性分析，比较假设空间界和样本扰动界；公开中文讲义可独立补足该工具。；After existing Caltech generalization lectures, derive an algorithm-dependent stability bound from empirical and expected risk."
+   "note": "Neither side has course-level lectures on algorithmic stability (uniform stability, etc.).; Building on existing zh2 Ch. 12 PAC/VC theory, this shifts to learning-algorithm-dependent stability analysis, comparing hypothesis-space bounds and sample-perturbation bounds; public Chinese lecture notes independently fill in this tool.; After existing Caltech generalization lectures, derive an algorithm-dependent stability bound from empirical and expected risk."
   },
   {
-   "topic": "偏差方差与分布外泛化",
+   "topic": "bias-variance & out-of-distribution generalization",
    "stage": "core",
    "zh": [
     {
@@ -258,7 +258,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Bias-Variance Tradeoff；无 OOD 讲次",
+     "section": "Bias-Variance Tradeoff; no OOD lecture",
      "extent": "partial"
     },
     {
@@ -267,7 +267,7 @@
      "extent": "covered"
     }
    ],
-   "note": "偏差方差两边都有；分布外泛化两边都没有课程级材料。；现有zh2第2章偏差方差分解与第12章理论为基础，再读本章偏移类型、可识别假设和加权风险并做练习；不把同分布VC界直接用于任意新分布。；Combine the existing Caltech Bias-Variance lecture with D2L's explicit target/source distribution assumptions, shift correction and limitations; work the detector/correction exercises."
+   "note": "Both sides cover bias-variance; neither side had course-level materials on out-of-distribution generalization; building on existing zh2 Ch. 2 bias-variance decomposition and Ch. 12 theory, read this chapter on shift types, identifiability assumptions, and weighted risk and work the exercises—without directly applying i.i.d. VC bounds to arbitrary new distributions; Combine the existing Caltech Bias-Variance lecture with D2L's explicit target/source distribution assumptions, shift correction and limitations; work the detector/correction exercises."
   }
  ],
  "routes": {

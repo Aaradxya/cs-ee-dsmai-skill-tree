@@ -2,11 +2,11 @@
  "id": "P.1.4",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.102 Software Construction（Spring 2025 课程网站，全部 readings 公开）",
+  "title": "MIT 6.102 Software Construction (Spring 2025 course website, all readings public)",
   "url": "https://web.mit.edu/6.102/www/sp25/",
   "lang": "en",
   "free": true,
-  "covers": "19 个 readings 覆盖本节点的工程化抽象与并发：01 Static Checking、02 Testing、03 Code Review、04–05 Specifications、06 Abstract Data Types、07 Abstraction Functions & Rep Invariants、08 Interfaces & Subtyping、09 Functional Programming、10 Equality、11 Recursive Data Types、12 Grammars & Parsing、13 Debugging、14 Concurrency、15 Promises（异步）、16 Mutual Exclusion、17 Callbacks & GUIs、18 Message-Passing & Networking、19 Little Languages；配 Git 1–3 与 PS0–PS4 作业（含 PS4 Memory Scramble 并发题）。泛型由课程使用的 TypeScript 泛型贯穿；RAII/析构这类资源管理内容本课不系统讲（见 notes）。",
+  "covers": "19 readings covering engineering abstraction and concurrency for this node: 01 Static Checking, 02 Testing, 03 Code Review, 04–05 Specifications, 06 Abstract Data Types, 07 Abstraction Functions & Rep Invariants, 08 Interfaces & Subtyping, 09 Functional Programming, 10 Equality, 11 Recursive Data Types, 12 Grammars & Parsing, 13 Debugging, 14 Concurrency, 15 Promises (asynchrony), 16 Mutual Exclusion, 17 Callbacks & GUIs, 18 Message-Passing & Networking, 19 Little Languages; paired with Git 1–3 and PS0–PS4 assignments (including PS4 Memory Scramble concurrency problem). Generics run throughout via the TypeScript generics used in the course; resource management topics like RAII/destructors are not systematically taught in this course (see notes).",
   "verified": true
  },
  "zh_alt": null,

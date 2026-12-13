@@ -2,7 +2,7 @@
  "id": "E.1.7",
  "checkedAt": "2026-11-22",
  "name": "雷达原理",
- "description": "雷达方程、目标截面积与杂波、脉冲雷达与连续波雷达、距离与多普勒测量、脉冲压缩、匹配滤波与检测、动目标显示与脉冲多普勒、相控阵与合成孔径雷达概述。",
+ "description": "Radar equation; radar cross section & clutter; pulsed & CW radar; range & Doppler measurement; pulse compression; matched filtering & detection; MTI & pulse-Doppler; phased-array & SAR overview",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲三模块逐条列出：模块一 雷达的设备组成（雷达的基本组成、发射机种类和工作原理、脉冲调制器、接收机简介、接收机的噪声系数、接收机的灵敏度、动态范围、典型显示画面）；模块二 雷达的探测理论（雷达回波中的可用信息、雷达的工作频率及应用、雷达战技指标、基本雷达方程、二次雷达方程、雷达散射截面积、最小可检测信号、脉冲积累、直视距离、雷达的探测盲区及其解决办法）；模块三 雷达的测量方法（脉冲法测距原理、距离分辨力、脉冲压缩、雷达测距范围、人工距离跟踪、自动距离跟踪、数字式自动距离跟踪、天线方向图和测角性能、相位法测角、振幅法测角、天线波束扫描方法、相位扫描法、相控阵雷达、三坐标雷达数据率、多波束三坐标雷达、多普勒效应、盲速和频闪、杂波相消、脉冲多普勒雷达、旁瓣对消、旁瓣消隐、干扰方程、有效干扰空间），另有“期末考试”与“部分新体制雷达资料”。不覆盖：连续波/FMCW 雷达（只有脉冲法测距与脉冲压缩）、杂波本身的统计特性与杂波建模（只有“杂波相消”）、匹配滤波（只在脉冲压缩的实现里隐含，没有单列）、合成孔径雷达（只在结尾“部分新体制雷达资料”里带过）。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学堂在线。25 周（2026/07/23-2027/01/12，开课中），3 万+ 人选课，页面标注“一流课程”。中文授课；字幕未核对（平台不显示字幕信息）。",
+   "covers": "Three modules of the course syllabus listed item by item: Module 1 Radar Equipment Composition (basic composition of radar, transmitter types and operating principles, pulse modulators, receiver introduction, receiver noise figure, receiver sensitivity, dynamic range, typical display screens); Module 2 Radar Detection Theory (usable information in radar echoes, radar operating frequencies and applications, radar tactical and technical specifications, basic radar equation, secondary radar equation, radar cross section, minimum detectable signal, pulse integration, line-of-sight range, radar blind zones and solutions); Module 3 Radar Measurement Methods (pulse ranging principles, range resolution, pulse compression, radar range coverage, manual range tracking, automatic range tracking, digital automatic range tracking, antenna radiation patterns and angle measurement performance, phase-comparison angle measurement, amplitude-comparison angle measurement, antenna beam scanning methods, phase scanning, phased array radar, 3D radar data rate, multibeam 3D radar, Doppler effect, blind speed and stroboscopic effect, clutter cancellation, pulse Doppler radar, sidelobe cancellation, sidelobe blanking, jamming equation, effective jamming space), plus \"Final Exam\" and \"Materials on Some New-System Radars\". Not covered: CW/FMCW radar (only pulse ranging and pulse compression), statistical properties and modeling of clutter itself (only \"clutter cancellation\"), matched filtering (only implicit in pulse compression implementation, not listed separately), synthetic aperture radar (only briefly mentioned in the closing \"Materials on Some New-System Radars\").",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is XuetangX. 25 weeks (2026/07/23-2027/01/12, in progress), 30k+ enrolled, page labeled \"First-Class Course\". Taught in Chinese; subtitles not verified (platform does not display subtitle info).",
    "publisher": "国家高等教育智慧教育平台 / 学堂在线；课程团队 冯存前、郭艺夺、胡晓伟、宫健、刘小龙、耿林、彭鹏、黄大荣（平台“开课高校”一栏为“-”，课程简介自述为雷达工程专业课程、2021 年评为陕西省一流线下本科课程、2015 年视频公开课《揭开雷达的面纱》获批国家精品视频公开课）",
    "reupload": false,
    "evidence": {
@@ -25,13 +25,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Radar: Introduction to Radar Systems（MIT Lincoln Laboratory 网络公开课，10 讲，约 11 小时）",
+   "title": "Radar: Introduction to Radar Systems (MIT Lincoln Laboratory open online course, 10 lectures, ~11 hours)",
    "url": "https://www.ll.mit.edu/outreach/web-based-course-radar-introduction-radar-systems",
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "讲次表：Lecture 1 Introduction；Lecture 2 Radar Equation；Lecture 3 Propagation Effects；Lecture 4 Target Radar Cross Section；Lecture 5 Detection of Signals in Noise and Pulse Compression；Lecture 6 Radar Antennas；Lecture 7 Radar Clutter and Chaff；Lecture 8 Signal Processing - MTI and Pulse Doppler Techniques；Lecture 9 Tracking and Parameter Estimation；Lecture 10 Transmitters and Receivers。覆盖雷达方程、RCS、杂波与箔条、噪声中检测与脉冲压缩、MTI 与脉冲多普勒、跟踪与参数估计（距离/多普勒）。不覆盖：连续波/FMCW 雷达专题、相控阵与合成孔径雷达专题（10 讲里没有这两讲）。",
-   "access": "MIT 林肯实验室 outreach 站点免费在线观看，无需注册；每讲分 2-3 段给出时长，并可“View/Download Lecture N Viewgraphs (pdf)”下载讲稿。英文；字幕未核对（页面未标注字幕）。",
+   "covers": "Lecture list: Lecture 1 Introduction; Lecture 2 Radar Equation; Lecture 3 Propagation Effects; Lecture 4 Target Radar Cross Section; Lecture 5 Detection of Signals in Noise and Pulse Compression; Lecture 6 Radar Antennas; Lecture 7 Radar Clutter and Chaff; Lecture 8 Signal Processing - MTI and Pulse Doppler Techniques; Lecture 9 Tracking and Parameter Estimation; Lecture 10 Transmitters and Receivers. Covers the radar equation, RCS, clutter and chaff, detection in noise and pulse compression, MTI and pulse Doppler, and tracking and parameter estimation (range/Doppler). Does not cover: CW/FMCW radar topics, phased arrays, or SAR topics (none of those appear in the 10 lectures).",
+   "access": "Free online viewing on the MIT Lincoln Laboratory outreach site, no registration required; each lecture is divided into 2-3 segments with durations and \"View/Download Lecture N Viewgraphs (pdf)\" links. In English; subtitles unchecked (none labeled on the page).",
    "publisher": "MIT Lincoln Laboratory（Outreach 在线 STEM 课程；讲授者 Robert M. O'Donnell，前林肯实验室研究员）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Radar Handbook, Third Edition（Merrill I. Skolnik 主编，McGraw-Hill）— 出版社官方章节表",
+   "title": "Radar Handbook, Third Edition (edited by Merrill I. Skolnik, McGraw-Hill) — publisher official chapter list",
    "url": "https://www.mheducation.com/highered/mhp/product/radar-handbook-third-edition.html",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "出版社页“Table of Contents”列到章：Chapter 1 An Introduction and Overview of Radar；2 MTI Radar；3 Airborne MTI；4 Pulse Doppler Radar；5 Multifunctional Radar Systems for Fighter Aircraft；6 Radar Receivers；7 Automatic Detection, Tracking, and Sensor Integration；8 Pulse Compression（页面原文把 8、9 两章挤成 “Chapter 8 Pulse Compression Adrenals>Chapter 9 Tracking Radar”）；9 Tracking Radar；10 The Radar Transmitter；11 Solid-State Transmitters；12 Reflector Antennas；13 Phased Array Radar Antennas；14 Radar Cross Section；15 Sea Clutter；16 Ground Echo；17 Synthetic Aperture Radar；18 Space-Based Remote Sensing Radars；19 气象雷达（页面抓成 “MetMeteorologicaldar”）；20 HF Over-the-Horizon Radar；21 Ground Penetrating Radar；22 Civil Marine Radar；23 Bistatic Radar；24 Electronic Counter-Countermeasures；25 Radar Digital Signal Processing；26 The Propagation Factor Fpf in the Radar Equation。",
-   "access": "付费教材（McGraw-Hill，第 3 版）：出版社页只公开章节表与简介，正文需购买或订阅；价格未核，正文未读。英文。目录只到章一层，没有节。",
+   "covers": "Publisher page \"Table of Contents\" listed by chapter: Chapter 1 An Introduction and Overview of Radar; 2 MTI Radar; 3 Airborne MTI; 4 Pulse Doppler Radar; 5 Multifunctional Radar Systems for Fighter Aircraft; 6 Radar Receivers; 7 Automatic Detection, Tracking, and Sensor Integration; 8 Pulse Compression (the page text merges Chapters 8 and 9 into \"Chapter 8 Pulse Compression Adrenals>Chapter 9 Tracking Radar\"); 9 Tracking Radar; 10 The Radar Transmitter; 11 Solid-State Transmitters; 12 Reflector Antennas; 13 Phased Array Radar Antennas; 14 Radar Cross Section; 15 Sea Clutter; 16 Ground Echo; 17 Synthetic Aperture Radar; 18 Space-Based Remote Sensing Radars; 19 Meteorological Radar (scraped on the page as \"MetMeteorologicaldar\"); 20 HF Over-the-Horizon Radar; 21 Ground Penetrating Radar; 22 Civil Marine Radar; 23 Bistatic Radar; 24 Electronic Counter-Countermeasures; 25 Radar Digital Signal Processing; 26 The Propagation Factor Fpf in the Radar Equation.",
+   "access": "Paid textbook (McGraw-Hill, 3rd ed.): publisher page only publicly displays chapter list and overview; body text requires purchase or subscription; price unchecked, body text unread. In English. TOC is at chapter level only, without sections.",
    "publisher": "Merrill I. Skolnik（主编，30 位作者）；McGraw-Hill Education",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Radartutorial（Christian Wolff 维护的免费雷达教程站，英文版）",
+   "title": "Radartutorial (free radar tutorial site maintained by Christian Wolff, English edition)",
    "url": "https://www.radartutorial.eu/index.en.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "站点分 22 个部分，逐章可查：01.basics（rb13 The Radar Equation、rb14 The radar equation in practice、rb18 Range Resolution、rb56 Radar Cross-Section (RCS)、rb51 Probability of Detection、rb52 False Alarm Rate, Probability of False Alarms、rb07 Distance-determination、rb71 Blind Zone）；02.basics（rp06 Pulsed Radar、rp07 Continuous Wave Radar (CW-Radar)、rp08 Frequency Modulated Continuous Wave Radar (FMCW-Radar)、rp09 FMiCW Radar、rp10 MFCW and S-MFCW radar）；06.antennas（an29 Phased Array Antenna、an31 Phase Shifter、an33 Digital Beamforming）；09.receivers；10.processing（sp50 Matched Filter/Matched Receiver、sp51 Pulse Integration、sp56 Ambiguity-Function、sp15 Fast Fourier Transformation）；11.coherent（co04 Clutter、co05 The Concept of Coherence、co06 Doppler-Effect、co13 Blind Speeds）；20.airborne（ab05 Doppler Beam Sharpening、ab06 Side Looking Airborne Radar (SLAR)、ab07 Synthethic Aperture Radar (SAR)、ab08 SAR-Modes）。",
-   "access": "网站免费浏览，无需注册；作者自述“no commercial goals…created entirely for educational purposes”，面向雷达操作与维护人员的培训，部分章节提供打印版 PDF；英文（另有中、德、法、俄等 17 种语言版本）。",
+   "covers": "The site is divided into 22 parts, browsable chapter by chapter: 01.basics (rb13 The Radar Equation, rb14 The radar equation in practice, rb18 Range Resolution, rb56 Radar Cross-Section (RCS), rb51 Probability of Detection, rb52 False Alarm Rate, Probability of False Alarms, rb07 Distance-determination, rb71 Blind Zone); 02.basics (rp06 Pulsed Radar, rp07 Continuous Wave Radar (CW-Radar), rp08 Frequency Modulated Continuous Wave Radar (FMCW-Radar), rp09 FMiCW Radar, rp10 MFCW and S-MFCW radar); 06.antennas (an29 Phased Array Antenna, an31 Phase Shifter, an33 Digital Beamforming); 09.receivers; 10.processing (sp50 Matched Filter/Matched Receiver, sp51 Pulse Integration, sp56 Ambiguity-Function, sp15 Fast Fourier Transformation); 11.coherent (co04 Clutter, co05 The Concept of Coherence, co06 Doppler-Effect, co13 Blind Speeds); 20.airborne (ab05 Doppler Beam Sharpening, ab06 Side Looking Airborne Radar (SLAR), ab07 Synthethic Aperture Radar (SAR), ab08 SAR-Modes).",
+   "access": "Website is free to browse without registration; author states \"no commercial goals…created entirely for educational purposes\", aimed at training radar operators and maintenance personnel, with printable PDFs provided for some chapters; English (plus 17 other language versions including Chinese, German, French, Russian, etc.).",
    "publisher": "Christian Wolff（radartutorial.eu，作者自建的非商业教学站）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "雷达方程",
+   "topic": "Radar equation",
    "stage": "core",
    "zh": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "topic": "目标截面积与杂波",
+   "topic": "radar cross section & clutter",
    "stage": "core",
    "zh": [
     {
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "topic": "脉冲雷达与连续波雷达",
+   "topic": "pulsed & CW radar",
    "stage": "core",
    "zh": [
     {
@@ -152,13 +152,13 @@
     },
     {
      "source": "en1",
-     "section": "Lecture 5 Detection of Signals in Noise and Pulse Compression（波形设计部分）；Lecture 1 Introduction",
+     "section": "Lecture 5 Detection of Signals in Noise and Pulse Compression (waveform design section); Lecture 1 Introduction",
      "extent": "partial"
     }
    ]
   },
   {
-   "topic": "距离与多普勒测量",
+   "topic": "range & Doppler measurement",
    "stage": "core",
    "zh": [
     {
@@ -181,7 +181,7 @@
    ]
   },
   {
-   "topic": "脉冲压缩",
+   "topic": "pulse compression",
    "stage": "core",
    "zh": [
     {
@@ -204,7 +204,7 @@
    ]
   },
   {
-   "topic": "匹配滤波与检测",
+   "topic": "matched filtering & detection",
    "stage": "core",
    "zh": [
     {
@@ -232,7 +232,7 @@
    ]
   },
   {
-   "topic": "动目标显示与脉冲多普勒",
+   "topic": "MTI & pulse-Doppler",
    "stage": "core",
    "zh": [
     {
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "topic": "相控阵与合成孔径雷达概述",
+   "topic": "phased-array & SAR overview",
    "stage": "core",
    "zh": [
     {
@@ -282,7 +282,7 @@
     },
     {
      "source": "en1",
-     "section": "Lecture 6 Radar Antennas（只讲天线，不讲相控阵与 SAR）",
+     "section": "Lecture 6 Radar Antennas (covers antennas only; no phased arrays or SAR)",
      "extent": "partial"
     }
    ]
@@ -298,10 +298,10 @@
     }
    ],
    "gaps": [
-    "目标截面积与杂波",
-    "脉冲雷达与连续波雷达",
-    "匹配滤波与检测",
-    "相控阵与合成孔径雷达概述"
+    "radar cross section & clutter",
+    "pulsed & CW radar",
+    "matched filtering & detection",
+    "phased-array & SAR overview"
    ]
   },
   "en": {
@@ -309,11 +309,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先用 MIT 林肯实验室 10 讲建立整机与信号处理概念：Lecture 1 Introduction → Lecture 2 Radar Equation → Lecture 3 Propagation Effects → Lecture 4 Target Radar Cross Section → Lecture 5 Detection of Signals in Noise and Pulse Compression → Lecture 6 Radar Antennas → Lecture 7 Radar Clutter and Chaff → Lecture 8 Signal Processing - MTI and Pulse Doppler Techniques → Lecture 9 Tracking and Parameter Estimation → Lecture 10 Transmitters and Receivers。每讲讲稿（Viewgraphs PDF）可下载，边看边做雷达方程与检测概率的算例。"
+     "read": "First use the 10-lecture MIT Lincoln Laboratory series to build system-level and signal processing concepts: Lecture 1 Introduction → Lecture 2 Radar Equation → Lecture 3 Propagation Effects → Lecture 4 Target Radar Cross Section → Lecture 5 Detection of Signals in Noise and Pulse Compression → Lecture 6 Radar Antennas → Lecture 7 Radar Clutter and Chaff → Lecture 8 Signal Processing - MTI and Pulse Doppler Techniques → Lecture 9 Tracking and Parameter Estimation → Lecture 10 Transmitters and Receivers. Downloadable Viewgraphs PDFs are available for each lecture; work through radar equation and detection probability examples while watching."
     },
     {
      "source": "en3",
-     "read": "用 Radartutorial 补 10 讲没有的三块：① 02.basics 的 rp06 Pulsed Radar→rp07 Continuous Wave Radar (CW-Radar)→rp08 FMCW-Radar（连续波与调频连续波，中英文课程都缺）；② 10.processing 的 sp50 Matched Filter/Matched Receiver→sp51 Pulse Integration 与 01.basics 的 rb51 Probability of Detection、rb52 False Alarm Rate（匹配滤波与检测）；③ 06.antennas 的 an29 Phased Array Antenna、an31 Phase Shifter、an33 Digital Beamforming 与 20.airborne 的 ab05 Doppler Beam Sharpening→ab06 SLAR→ab07 Synthethic Aperture Radar (SAR)→ab08 SAR-Modes（相控阵与 SAR 概述）。另用 01.basics 的 rb13/rb14 雷达方程、rb18 距离分辨力、11.coherent 的 co04 Clutter、co06 Doppler-Effect、co13 Blind Speeds 作为对照。"
+     "read": "Use Radartutorial to cover three areas missing from the 10-lecture series: (1) 02.basics rp06 Pulsed Radar → rp07 Continuous Wave Radar (CW-Radar) → rp08 FMCW-Radar (continuous-wave and FMCW radar, missing in both Chinese and English courses); (2) 10.processing sp50 Matched Filter/Matched Receiver → sp51 Pulse Integration and 01.basics rb51 Probability of Detection, rb52 False Alarm Rate (matched filtering and detection); (3) 06.antennas an29 Phased Array Antenna, an31 Phase Shifter, an33 Digital Beamforming and 20.airborne ab05 Doppler Beam Sharpening → ab06 SLAR → ab07 Synthethic Aperture Radar (SAR) → ab08 SAR-Modes (phased array and SAR overview). Also use 01.basics rb13/rb14 radar equation, rb18 range resolution, and 11.coherent co04 Clutter, co06 Doppler-Effect, co13 Blind Speeds as cross-references."
     }
    ],
    "gaps": []
@@ -373,30 +373,30 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "目标截面积与杂波",
+   "topic": "radar cross section & clutter",
    "source": "en1",
-   "reason": "中文《雷达原理》只有“雷达散射截面积”一讲与“杂波相消”一讲，没有杂波的统计特性、杂波建模与海/地杂波差异；中文搜索（文字/视频/付费）没有找到讲杂波建模的公开课，气象雷达课只讲降水回波。MIT 林肯实验室 L7 Radar Clutter and Chaff 与 L4 Target Radar Cross Section 补这一块。",
+   "reason": "The Chinese course Principles of Radar has only one lecture on \"radar cross section\" and one on \"clutter cancellation,\" without clutter statistics, clutter modeling, or sea/ground clutter differences; Chinese searches (text/video/paid) found no open course covering clutter modeling (weather radar courses only cover precipitation echoes). MIT Lincoln Laboratory L7 Radar Clutter and Chaff and L4 Target Radar Cross Section fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "脉冲雷达与连续波雷达",
+   "topic": "pulsed & CW radar",
    "source": "en3",
-   "reason": "中文《雷达原理》的测量方法模块只讲脉冲法测距与脉冲压缩，全课没有连续波/FMCW 雷达的讲次；中文站内也没有以 FMCW 雷达为章节的公开课（命中的是毫米波雷达工程类培训视频，非大学/官方课程）。Radartutorial 的 rp06 Pulsed Radar、rp07 CW-Radar、rp08 FMCW-Radar 三页正好补上连续波这一类。",
+   "reason": "The measurement methods module in the Chinese course Principles of Radar only covers pulse ranging and pulse compression, with no lectures on CW/FMCW radar anywhere in the course; no open Chinese course on the platform has a chapter on FMCW radar (search hits were millimeter-wave radar engineering training videos, not university or official courses). Radartutorial's three pages—rp06 Pulsed Radar, rp07 CW-Radar, and rp08 FMCW-Radar—directly supply the continuous-wave category.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "匹配滤波与检测",
+   "topic": "matched filtering & detection",
    "source": "en1",
-   "reason": "中文《雷达原理》里匹配滤波没有单列讲次，只以“脉冲压缩”的实现出现，检测部分也只有“最小可检测信号”“脉冲积累”；中文没有以匹配滤波/最佳接收为雷达语境的公开课（通信原理课讲匹配滤波但不是雷达语境，未采用）。MIT 林肯实验室 L5 Detection of Signals in Noise and Pulse Compression 把匹配滤波与噪声中检测讲在一起。",
+   "reason": "In the Chinese course Principles of Radar, matched filtering has no standalone lecture and only appears as an implementation of \"pulse compression,\" while the detection section covers only \"minimum detectable signal\" and \"pulse integration\"; there is no open Chinese course treating matched filtering / optimal reception in a radar context (Principles of Communications courses cover matched filtering, but not in a radar context, so they were excluded). MIT Lincoln Laboratory L5 Detection of Signals in Noise and Pulse Compression teaches matched filtering together with detection of signals in noise.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "相控阵与合成孔径雷达概述",
+   "topic": "phased-array & SAR overview",
    "source": "en3",
-   "reason": "中文课把相控阵讲全（相位扫描法、相控阵雷达、波束扫描方法），但合成孔径雷达只在课程末尾“部分新体制雷达资料”里，不是正式讲次；中文搜索两轮（文字+视频渠道）都没有找到 SAR 成像的中文 MOOC。Radartutorial 的 an29 Phased Array Antenna 与 ab05-ab08（多普勒波束锐化、SLAR、SAR、SAR-Modes）补 SAR 概述。",
+   "reason": "The Chinese course thoroughly covers phased arrays (phase scanning, phased array radar, beam scanning methods), but synthetic aperture radar only appears at the end under \"selected materials on new-system radars\" rather than as a formal lecture; two rounds of Chinese searches (text + video channels) found no Chinese MOOC on SAR imaging. Radartutorial's an29 Phased Array Antenna and ab05–ab08 (Doppler beam sharpening, SLAR, SAR, SAR-Modes) supplement the SAR overview.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

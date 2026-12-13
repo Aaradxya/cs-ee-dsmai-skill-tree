@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "线性电阻电路分析（KVL/KCL、节点/网孔）、动态电路时域分析（RC/RL 一阶电路）、正弦激励下稳态分析与频率响应、运放与简单滤波。",
-   "access": "第三方转载，授权未核。YouTube 免费；上传者为“小鹿课堂”，非清华官方频道；标题为第 0–45 讲/全 90 讲，需在频道内找后续讲次；中文讲解，字幕未核对。",
+   "covers": "Linear resistive circuit analysis (KVL/KCL, nodal/mesh analysis), time-domain analysis of dynamic circuits (first-order RC/RL circuits), steady-state analysis and frequency response under sinusoidal excitation, op-amps and simple filters.",
+   "access": "Third-party re-upload; license unverified. Free on YouTube; uploader is \"Xiaolu Ketang\", not an official Tsinghua channel; titled Lectures 0–45 of 90 total, subsequent lectures must be located in the channel; Chinese narration, subtitles not verified.",
    "publisher": "清华大学 于歆杰（视频由第三方上传）",
    "evidence": {
     "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=8IaOzUhCoTo&format=json",
@@ -19,7 +19,7 @@
     "finding": "oEmbed 确认标题、讲次范围与上传频道；页面正文为 JS 未渲染，未核到逐讲目录。"
    },
    "reupload": true,
-   "official_search": "查学堂在线（site:xuetangx.com 电路原理）找到官方慕课 THU08061000294，并核到清华大学新闻网报道该课 2013 年在学堂在线与 edX 上线；官方版免费，故本 YouTube 合集降为 alternative，覆盖记在 r7-zh1 名下。",
+   "official_search": "Searched XuetangX (site:xuetangx.com Principles of Circuits) and found the official MOOC THU08061000294, and verified via Tsinghua University News reports that the course launched on XuetangX and edX in 2013; the official version is free, so this YouTube compilation is downgraded to alternative and coverage is assigned to r7-zh1.",
    "updated_by": [
     "review/pi-additions/H.1.1.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "半导体基础、放大电路基础与多级放大、集成运放、频率响应、反馈、信号运算与处理（含滤波）、波形产生与信号转换（ADC/DAC）、功率放大、直流稳压电源。",
-   "access": "第三方转载，授权未核。B 站免费；上传者为课程搬运，非清华官方账号；中文讲解，字幕未核对。",
+   "covers": "Semiconductor fundamentals, basic and multi-stage amplifiers, integrated op-amps, frequency response, feedback, signal arithmetic and processing (including filtering), waveform generation and signal conversion (ADC/DAC), power amplification, and DC regulated power supplies.",
+   "access": "Third-party re-upload; license unverified. Free on Bilibili; uploader is a course re-uploader, not an official Tsinghua account; Chinese narration, subtitles not verified.",
    "publisher": "清华大学 华成英（视频由第三方上传）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Vp411f71S",
@@ -41,7 +41,7 @@
     "finding": "页面简介逐项列出半导体基础、放大电路、集成运放、频率响应、反馈、信号运算与处理、信号转换、功率放大与稳压电源，共 189P。"
    },
    "reupload": true,
-   "official_search": "查学堂在线（site:xuetangx.com 模拟电子技术基础 华成英）找到官方慕课基础部分 THU08071000349 与应用部分 THU08071000350，课程简介与 B 站合集简介逐字一致；官方版免费，故本合集降为 alternative，覆盖记在 r7-zh2 名下。",
+   "official_search": "Searched XuetangX (site:xuetangx.com Fundamentals of Analog Electronic Technology Hua Chengying) and found the official MOOC Basics part THU08071000349 and Applications part THU08071000350, whose course descriptions match the Bilibili compilation description verbatim; the official version is free, so this compilation is downgraded to alternative and coverage is assigned to r7-zh2.",
    "updated_by": [
     "review/pi-additions/H.1.1.json"
    ]
@@ -54,8 +54,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "集总电路抽象、KVL/KCL 与电阻网络、受控源、运算放大器、RC/RL 一阶动态与能量存储、频率响应与简单滤波、MOS 开关与数字抽象；实验含 ADC/DAC 接口。",
-   "access": "MIT OCW 免费公开讲义、实验与视频；英文，字幕未核对。",
+   "covers": "Lumped circuit abstraction, KVL/KCL and resistive networks, dependent sources, operational amplifiers, first-order RC/RL dynamics and energy storage, frequency response and simple filtering, MOS switches and digital abstraction; labs include ADC/DAC interfacing.",
+   "access": "MIT OCW publicly provides lecture notes, labs, and videos free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
@@ -71,11 +71,11 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "线性电阻电路分析（KVL/KCL、节点/网孔）、非线性电阻电路分析、动态电路的时域分析（一阶 RC/RL）、正弦激励下动态电路的稳态分析与频率响应。",
-   "access": "学堂在线免费注册学习，中文授课；是否有收费证书未核对；逐讲目录为 JS 渲染，未核对字幕。",
+   "covers": "Linear resistive circuit analysis (KVL/KCL, nodal/mesh analysis), nonlinear resistive circuit analysis, time-domain analysis of dynamic circuits (first-order RC/RL), steady-state analysis and frequency response of dynamic circuits under sinusoidal excitation.",
+   "access": "Free registration and study on XuetangX, taught in Chinese; whether paid certificates exist not verified; lecture-by-lecture directory is JS-rendered, subtitles not verified.",
    "publisher": "清华大学 于歆杰 / 学堂在线（清华官方慕课平台）",
    "reupload": false,
-   "official_search": "由旧来源 zh1（YouTube 第三方合集）追查官方版：查学堂在线站内（site:xuetangx.com）与清华大学新闻网，确认官方慕课为 THU08061000294；edX 同名课程页面未打开。",
+   "official_search": "Traced the official version from old source zh1 (YouTube third-party compilation): searched within XuetangX (site:xuetangx.com) and Tsinghua University News, confirming the official MOOC is THU08061000294; the edX course page of the same name did not open.",
    "evidence": {
     "url": "https://www.xuetangx.com/course/THU08061000294",
     "location": "页面标题与课程简介（meta description 及课程内容段落：线性电阻电路分析、非线性电阻电路分析、动态电路的时域分析、正弦激励下动态电路的稳态分析）",
@@ -91,11 +91,11 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "半导体器件基础、基本与多级放大电路、集成运算放大电路、放大电路的频率响应、反馈、信号的运算和处理（含有源滤波）、波形的产生和信号的转换（含 D/A 与 A/D 转换）、功率放大、直流电源。",
-   "access": "学堂在线免费注册学习，中文授课；证书是否收费未核对；逐讲目录 JS 渲染未取到，讲次按同一门课的分 P 标题核对。",
+   "covers": "Semiconductor device fundamentals, basic and multi-stage amplifier circuits, integrated operational amplifiers, frequency response of amplifier circuits, feedback, signal arithmetic and processing (including active filters), waveform generation and signal conversion (including D/A and A/D conversion), power amplification, and DC power supplies.",
+   "access": "Free registration and study on XuetangX, taught in Chinese; whether certificates are paid not verified; lecture-by-lecture directory is JS-rendered and could not be fetched, so lecture count was verified against part titles of the same course.",
    "publisher": "清华大学 华成英 / 学堂在线（清华官方慕课平台）",
    "reupload": false,
-   "official_search": "由旧来源 zh2（B 站第三方合集）追查官方版：查学堂在线站内（site:xuetangx.com 模拟电子技术基础 华成英），确认官方慕课拆为基础部分 THU08071000349 与应用部分 THU08071000350，两页课程简介与 B 站合集简介逐字一致。",
+   "official_search": "Traced the official version from old source zh2 (Bilibili third-party compilation): searched within XuetangX (site:xuetangx.com Fundamentals of Analog Electronic Technology Hua Chengying), confirming the official MOOC is split into Basics THU08071000349 and Applications THU08071000350, with both pages' course descriptions matching the Bilibili compilation description verbatim.",
    "evidence": {
     "url": "https://www.xuetangx.com/course/THU08071000350",
     "location": "页面标题“模拟电子技术基础(应用部分) - 清华大学 - 学堂在线”；讲次标题取自同一门课的 B 站合集 BV1Vp411f71S 分 P：课时16–62（放大的概念、基本共射放大、h 参数等效、多级放大、集成运放）、课时67–76（频率响应）、课时77–87（反馈）、课时109–112（有源滤波器）、课时133–134（信号转换电路）",
@@ -111,8 +111,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "运放电路的噪声来源与量化：输入电压噪声、输入电流噪声、噪声增益、用滤波/带宽限制降低输出噪声，是 ADC 前端误差预算的入门部分。",
-   "access": "B 站免费；上传者为“德州仪器”官方账号（copyright=1 自制）；中文讲解，字幕未核对；单集直播回放，无分 P。",
+   "covers": "Noise sources and quantification in op-amp circuits: input voltage noise, input current noise, noise gain, and reducing output noise via filtering/bandwidth limiting; serves as the introductory part of an ADC front-end error budget.",
+   "access": "Free on Bilibili; uploaded by the official \"Texas Instruments\" account (copyright=1 original); explained in Chinese, subtitles unchecked; single livestream replay, no multi-part chapters.",
    "publisher": "德州仪器（TI）官方 B 站账号",
    "reupload": false,
    "evidence": {
@@ -130,8 +130,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "放大器：两端口小信号模型、共源/共射单级放大器（电阻负载与电流源负载）、共栅/共基与共漏/共集放大器、增益频响、Miller 近似与开路时间常数、多级放大器级联；对应教材 8.1–8.9、10.1–10.6 章。",
-   "access": "MIT OCW 免费公开讲稿 PDF；英文，字幕（录像）未核对。",
+   "covers": "Amplifiers: two-port small-signal models, common-source/common-emitter single-stage amplifiers (resistive load and current-source load), common-gate/common-base and common-drain/common-collector amplifiers, gain frequency response, Miller approximation and open-circuit time constants, and multi-stage cascaded amplifiers; corresponds to Chapters 8.1–8.9 and 10.1–10.6 of the textbook.",
+   "access": "MIT OCW publicly provides lecture note PDFs free of charge; in English, subtitles (recordings) unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "reupload": false,
    "evidence": {
@@ -144,13 +144,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "TI Precision Labs — Op amps（Noise 模块 9 讲 + “Design a front-end to drive a differential ADC”）",
+   "title": "TI Precision Labs — Op amps (9 lectures in Noise module + \"Design a front-end to drive a differential ADC\")",
    "url": "https://www.ti.com/video/series/precision-labs/ti-precision-labs-op-amps.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "噪声与 ADC 接口：spectral density、RMS noise 计算、total noise、噪声 SPICE 仿真与模型核对、系统噪声测量、1/f 闪烁噪声、noise lab，以及用运放设计驱动差分 ADC 的前端（噪声/带宽折中）。",
-   "access": "TI 官网免费视频 + 讲义 PDF + 测验，英文；需邮箱注册下载部分材料（未核对是否强制）。",
+   "covers": "Noise and ADC interfacing: spectral density, RMS noise calculation, total noise, SPICE noise simulation and model verification, system noise measurement, 1/f flicker noise, noise lab, and designing an op-amp front-end to drive a differential ADC (noise/bandwidth tradeoffs).",
+   "access": "Free videos + lecture note PDFs + quizzes on the TI official website, in English; email registration required to download some materials (not verified whether mandatory).",
    "publisher": "Texas Instruments",
    "reupload": false,
    "evidence": {
@@ -163,7 +163,7 @@
  ],
  "topics": [
   {
-   "topic": "电路定律",
+   "topic": "Circuit laws",
    "stage": "core",
    "zh": [
     {
@@ -180,14 +180,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lumped circuit abstraction；KVL/KCL 与 resistor networks",
+     "section": "Lumped circuit abstraction; KVL/KCL and resistor networks",
      "extent": "covered"
     }
    ],
-   "note": "中文视频为第三方合集，讲次范围需自行补齐。；清华官方慕课就是原转载的同一门于歆杰《电路原理》，课程简介明确含线性电阻电路分析；覆盖改记在官方版名下，转载只用于核对讲次范围（第0–45讲/全90讲）。"
+   "note": "Chinese video is a third-party compilation, and the lecture range must be filled in by the learner; Tsinghua's official MOOC is the exact same Principles of Electric Circuits course by Yu Xinjie as the re-upload, and the course synopsis explicitly includes linear resistive circuit analysis; coverage is reassigned to the official version, with the re-upload used only to verify the lecture range (Lectures 0–45 of 90 total)."
   },
   {
-   "topic": "RC/RL",
+   "topic": "RC/RL circuits",
    "stage": "core",
    "zh": [
     {
@@ -208,10 +208,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲一阶动态与时间常数。；官方课程简介列出“动态电路的时域分析”，与旧记录里转载合集的 RC/RL 讲次对应同一门课。"
+   "note": "Both sides teach first-order dynamics and time constants.; The official course description lists \"time-domain analysis of dynamic circuits,\" corresponding to the same course as the RC/RL lectures in the old re-uploaded compilation."
   },
   {
-   "topic": "放大器",
+   "topic": "amplifiers",
    "stage": "core",
    "zh": [
     {
@@ -228,19 +228,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "受控源与放大器模型；MOS 放大基础",
+     "section": "Controlled sources and amplifier models; MOS amplification basics",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "MIT 6.012 Lecture 19–24：单级放大器（共源/共射、共栅/共基、共漏/共集）、频响与 Miller 近似、多级放大器",
+     "section": "MIT 6.012 Lecture 19–24: single-stage amplifiers (CS/CE, CG/CB, CD/CC), frequency response and Miller approximation, multi-stage amplifiers",
      "extent": "covered"
     }
    ],
-   "note": "中文模电系统讲 BJT/MOS 放大；6.002 只到受控源/ MOS 开关层，放大器深度较浅。；官方模电课（基础部分）从放大概念讲到多级放大与动态参数分析，分 P 标题逐条可核，覆盖 BJT/MOS 小信号放大器这一知识点。；6.002 只到受控源与 MOS 开关层，放大器深度不够；6.012 的 19–24 讲正是晶体管单级/多级放大器的小信号分析与频响，补上英文侧的“放大器”。"
+   "note": "Chinese analog electronics systematically teaches BJT/MOS amplification; 6.002 stops at controlled sources / MOS switches with shallow amplifier depth; the official analog electronics course (foundations part) progresses from amplification concepts to multistage amplifiers and dynamic parameter analysis, with episode titles verifiable item by item, covering BJT/MOS small-signal amplifiers; 6.002 stops at controlled sources and MOS switches with insufficient amplifier depth, whereas 6.012 Lectures 19–24 specifically cover small-signal analysis and frequency response of single- and multistage transistor amplifiers, filling in \"amplifiers\" on the English side."
   },
   {
-   "topic": "运放",
+   "topic": "op-amps",
    "stage": "core",
    "zh": [
     {
@@ -261,10 +261,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都有运放章节。；官方模电课有完整集成运放单元（结构、指标、等效电路），覆盖“运放”知识点；覆盖记在官方版名下。"
+   "note": "Both sides have chapters on operational amplifiers.; The official analog electronics course has a complete integrated op-amp unit (structure, metrics, equivalent circuit), covering the \"op-amp\" topic; coverage is assigned to the official version."
   },
   {
-   "topic": "滤波",
+   "topic": "filtering",
    "stage": "core",
    "zh": [
     {
@@ -295,10 +295,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文从无源/有源两侧覆盖。；电路原理课给出频率响应与一阶滤波的概念基础。；模电课的有源滤波单元给出实际滤波器电路与设计，与电路原理的频率响应合起来覆盖“滤波”。"
+   "note": "Chinese covers both passive and active sides.; The principles of circuits course provides the conceptual foundation of frequency response and first-order filtering.; The active-filter unit of the analog electronics course provides practical filter circuits and design, combining with frequency response from principles of circuits to cover \"filtering.\""
   },
   {
-   "topic": "噪声与ADC/DAC接口",
+   "topic": "noise & ADC/DAC interfaces",
    "stage": "core",
    "zh": [
     {
@@ -320,21 +320,21 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lab 的 ADC/DAC 接口；噪声只作误差提及",
+     "section": "ADC/DAC interface in Labs; noise is mentioned only as an error source",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Noise 模块 9 讲（谱密度、RMS/总噪声计算、仿真与测量、1/f 噪声、噪声实验）+ 差分 ADC 前端设计",
+     "section": "Noise module, 9 lectures (spectral density, RMS/total noise calculation, simulation and measurement, 1/f noise, noise lab) + differential ADC front-end design",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "6.002 lab：音频播放器实验中的 ADC/DAC 接口",
+     "section": "6.002 lab: ADC/DAC interface in the audio player lab",
      "extent": "covered"
     }
    ],
-   "note": "ADC/DAC 接口两侧都有；噪声预算/低噪声设计没有系统教学。；模电课“信号的转换”单元讲 D/A、A/D 转换器原理与接口指标，承担 ADC/DAC 接口部分。；华成英课不设噪声章节，中文噪声教学由 TI 官方账号这一集补上：噪声源、噪声增益与带宽/滤波对输出噪声的影响，正好是简介所说“噪声只作接口与误差入门”的深度；与课时133–134 的 ADC/DAC 转换合起来覆盖整个知识点。；TI 高精度实验室的噪声模块把噪声量化、仿真与测量讲成一套，并用“驱动差分 ADC 的前端”把噪声预算接到 ADC 接口上。；6.002 的实验给出 DAC/ADC 在系统中的实际接法，与 r7-en2 的噪声/ADC 前端分析合起来覆盖“噪声与 ADC/DAC 接口”，后者负责噪声，前者负责转换器接口。"
+   "note": "ADC/DAC interfacing is covered on both sides; there is no systematic instruction on noise budgeting / low-noise design.; The \"signal conversion\" unit of the analog electronics course covers D/A and A/D converter principles and interface metrics, handling the ADC/DAC interface portion.; Hua Chengying's course has no noise chapter, so Chinese noise instruction is supplemented by this episode from TI's official account: noise sources, noise gain, and the effect of bandwidth/filtering on output noise, matching the \"introductory interface and error-level noise\" depth noted in the summary and combining with lectures 133–134 on ADC/DAC conversion to cover the entire topic.; The noise module of TI Precision Labs presents noise quantization, simulation, and measurement as a coherent suite, and connects noise budgeting to the ADC interface via \"driving a differential ADC front end.\"; 6.002's labs show practical DAC/ADC connections in a system, which together with r7-en2's noise/ADC front-end analysis cover \"noise and ADC/DAC interfacing,\" with the latter handling noise and the former handling converter interfacing."
   }
  ],
  "routes": {
@@ -369,7 +369,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按课程讲义学电路抽象/KVL/KCL→受控源/运放→RC/RL→频率响应，完成 lab 的音频系统与 ADC/DAC 接口。"
+     "read": "Follow the course lecture notes to learn circuit abstraction/KVL/KCL → dependent sources/op-amps → RC/RL → frequency response, completing the audio system and ADC/DAC interface in the labs."
     },
     {
      "source": "r7-en1",
@@ -476,7 +476,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "电路与模拟电子基础",
- "description": "电路定律、RC/RL、放大器、运放、滤波、噪声与ADC/DAC接口。",
+ "description": "Circuit laws; RC/RL circuits; amplifiers; op-amps; filtering; noise & ADC/DAC interfaces",
  "applied_additions": [
   "review/pi-additions/H.1.1.json@8ee6f32178"
  ]

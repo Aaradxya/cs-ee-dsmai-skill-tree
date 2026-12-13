@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "拓扑空间与连续映射 (I)(II)、粘贴、轨道空间与齐性空间、连通性 (I)、紧性、基本群 (I)(II)、群论导引、van Kampen 定理、覆盖空间 (I)(II)。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。讲义已停止更新，但章节完整。",
+   "covers": "Topological spaces and continuous maps (I)(II), gluing, orbit spaces and homogeneous spaces, connectedness (I), compactness, fundamental group (I)(II), introduction to group theory, van Kampen's theorem, and covering spaces (I)(II).",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos. Lecture notes are no longer updated, but chapters are complete.",
    "publisher": "方恪身（香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%8B%93%E6%89%91%E5%AD%A6/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "单纯同调论、同调群同伦不变性、奇异同调论、CW 复形的同调、上同调理论；补方恪身讲义没有的同调代数。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文。",
+   "covers": "Simplicial homology theory, homotopy invariance of homology groups, singular homology theory, homology of CW complexes, and cohomology theory; fills in the homological algebra missing from Fang Keshen's lecture notes.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text.",
    "publisher": "香蕉空间（课程讲义；原作者从前有一只呜喵授权）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E4%BB%A3%E6%95%B0%E6%8B%93%E6%89%91%E5%9F%BA%E7%A1%80/",
@@ -45,7 +45,7 @@
    "free": true,
    "role": "primary",
    "covers": "Topological spaces and closed sets；continuous functions and arbitrary products；metric topologies；quotient topology；connected spaces；compact spaces；countability and separation axioms；Urysohn lemma/metrization；Tietze theorem；Tychonoff theorem/Stone–Čech compactification；Baire spaces；dimension theory；embedding in Euclidean space。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Readings、Assignments。无影片；影片字幕不适用。",
+   "access": "Free on OCW, no registration required; Lecture Notes, Readings, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. James Munkres）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/calendar/",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Singular homology、CW complexes、homological algebra、cohomology、Poincaré duality；提供同调初步的严格课程。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments。无影片；影片字幕不适用。",
+   "covers": "Singular homology, CW complexes, homological algebra, cohomology, Poincaré duality; provides a rigorous introductory course on homology.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Haynes Miller）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/",
@@ -73,13 +73,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Allen Hatcher, Algebraic Topology（作者免费 PDF，Cambridge University Press）",
+   "title": "Allen Hatcher, Algebraic Topology (author's free PDF, Cambridge University Press)",
    "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
    "covers": "Chapter 0 Some Underlying Geometric Notions；Chapter 1 The Fundamental Group（covering spaces、van Kampen）；Chapter 2 Homology；Chapter 3 Cohomology；Chapter 4 Homotopy Theory。",
-   "access": "作者网站免费 PDF；英文正文。",
+   "access": "Free PDF on the author's website; English body text.",
    "publisher": "Allen Hatcher（Cornell University；Cambridge University Press）",
    "evidence": {
     "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
@@ -90,7 +90,7 @@
  ],
  "topics": [
   {
-   "topic": "拓扑空间",
+   "topic": "Topological spaces",
    "stage": "core",
    "zh": [
     {
@@ -106,10 +106,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文方恪身第 1–4 章讲拓扑空间、连续映射、粘贴与商空间；英文 18.901 Week 3／6 对应。"
+   "note": "Chinese Fang Keshen Ch. 1–4 covers topological spaces, continuous maps, pasting, and quotient spaces; English 18.901 Week 3/6 corresponds."
   },
   {
-   "topic": "连续性",
+   "topic": "continuity",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "连续映射在中文第 1–2 章与英文 Week 4 都有专门讲次。"
+   "note": "Continuous maps have dedicated lectures in both Chinese Ch. 1–2 and English Week 4."
   },
   {
-   "topic": "紧致性",
+   "topic": "compactness",
    "stage": "core",
    "zh": [
     {
@@ -144,10 +144,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 6 章专讲紧性；英文 18.901 Week 7–8 讲紧性与更多紧性结果。"
+   "note": "Chinese Ch. 6 is dedicated to compactness; English 18.901 Week 7–8 covers compactness and further compactness results."
   },
   {
-   "topic": "连通性",
+   "topic": "connectedness",
    "stage": "core",
    "zh": [
     {
@@ -163,10 +163,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文第 5 章与英文 Week 7 的 connected spaces 对应。"
+   "note": "Chinese Ch. 5 corresponds to English Week 7 on connected spaces."
   },
   {
-   "topic": "基本群与同调初步",
+   "topic": "fundamental group & introductory homology",
    "stage": "extension",
    "zh": [
     {
@@ -192,7 +192,7 @@
      "extent": "covered"
     }
    ],
-   "note": "依 granularity boundary：「点集拓扑是入门主线，基本群与同调只作後续方向」，故标 extension。中文方恪身有基本群／覆盖空间，代数拓扑基础有同调；英文 Hatcher 第 1–2 章与 18.905 覆盖。"
+   "note": "Marked extension per granularity boundary: \"point-set topology is the introductory main track, while fundamental groups and homology serve only as follow-up directions\". Chinese Fang Keshen covers fundamental groups / covering spaces and Algebraic Topology Basics covers homology; English Hatcher Ch. 1–2 and 18.905 cover them."
   }
  ],
  "routes": {
@@ -269,6 +269,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "拓扑学",
- "description": "拓扑空间、连续性、紧致性、连通性、基本群与同调初步。",
+ "description": "Topological spaces; continuity; compactness; connectedness; fundamental group & introductory homology",
  "applied_additions": []
 }

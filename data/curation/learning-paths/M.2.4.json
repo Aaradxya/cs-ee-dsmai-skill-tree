@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "1.1 最优化问题、1.2 最优控制问题、1.3 数学准备；2.1 变分法概述与泛函概念、变分、泛函变分计算与极值、无约束／有约束泛函极值；2.2 固定端点与可变端点最优控制；3.1 连续系统极小值原理；3.2 离散系统欧拉方程与极小值原理；4 动态规划与最优性原理；5 线性二次型；6 数值方法；7 矩阵对策。",
-   "access": "第三方转载，授权未核。B 站免费观看，59 讲（约 7.6 小时），中文授课。课程页说明来自学堂在线（next.xuetangx.com），但 B 站页与说明未标授课教师／学校；上传者「君临的二丫」非官方账号，转载授权未核。字幕未核对。",
+   "covers": "1.1 Optimization Problems, 1.2 Optimal Control Problems, 1.3 Mathematical Preliminaries; 2.1 Overview of Calculus of Variations and Functionals, variations, variational calculus and extrema, unconstrained/constrained functional extrema; 2.2 Fixed-Endpoint and Free-Endpoint Optimal Control; 3.1 Continuous-Time Minimum Principle; 3.2 Discrete-Time Euler Equations and Minimum Principle; 4 Dynamic Programming and Principle of Optimality; 5 Linear Quadratic Regulators; 6 Numerical Methods; 7 Matrix Games.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 59 lectures (approx. 7.6 hours), taught in Chinese. Course page description states source is XuetangX (next.xuetangx.com), but Bilibili page and description do not specify instructor/university; uploader \"Junlin de Erya\" is an unofficial account, re-upload license unverified. Subtitles not verified.",
    "publisher": "学堂在线《最优控制理论》课程（B 站上传者：君临的二丫；教师／学校未在页面标明）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1oz4y1R7QD/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 59 个分 P 标题；泛函极值、Euler 方程／变分、最优控制与极小值原理都有完整讲次。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①B 站原页简介只写“https://next.xuetangx.com/”，未标课程名/校名/教师，上传者“君临的二丫”非官方账号，分 P 标题是学堂在线下载格式“[1.1.1]--1.1.1最优化问题”；②学堂在线检索（限定 xuetangx.com）到两门相近课程——西北工业大学《最优控制理论》https://www.xuetangx.com/course/nwpu0854001677（检索摘要：变分法基础、应用变分法求解最优控制问题、极小值原理、最小时间控制、燃料最优控制、时间-燃料最优控制、动态规划法、线性二次型最优控制）与北京建筑大学《最优控制》https://www.xuetangx.com/course/buceaP08542024040201（摘要：变分法及其在最优控制中的应用、连续/离散系统极小值原理、时间最优/燃料最优/时间-燃料）；两页只能读到页面标题，正文由 JS 渲染（0 字符），无法核对逐讲目录，也无法判定 B 站这 59 讲究竟对应哪一门；③爱课程网未检索本课。结论：官方版很可能就在学堂在线（同一课程体系），但对应关系未核实，故不新增官方来源，转载保留 reupload:true。",
+   "official_search": "Official channels checked: (1) The original Bilibili page description only states \"https://next.xuetangx.com/\" without listing course name, school, or instructor; uploader \"Junlin de Erya\" is not an official account, and the part titles follow XuetangX's download naming format \"[1.1.1]--1.1.1 Optimization Problems\"; (2) searching XuetangX (site-restricted to xuetangx.com) found two similar courses—NPU's Optimal Control Theory https://www.xuetangx.com/course/nwpu0854001677 (search snippet: fundamentals of calculus of variations, solving optimal control problems via calculus of variations, minimum principle, minimum-time control, fuel-optimal control, time-fuel optimal control, dynamic programming, linear-quadratic optimal control) and BUCEA's Optimal Control https://www.xuetangx.com/course/buceaP08542024040201 (snippet: calculus of variations and its application in optimal control, continuous/discrete minimum principle, time-optimal/fuel-optimal/time-fuel); only page titles could be read from both pages because the bodies are JS-rendered (0 characters), so lecture-by-lecture directories could not be checked and which of the two the 59 Bilibili lectures correspond to could not be determined; (3) iCourses was not searched for this course. Conclusion: the official version is likely on XuetangX (within the same course system), but the exact correspondence is unverified, so no new official source is added and the re-upload retains reupload:true.",
    "updated_by": [
     "review/pi-additions/M.2.4.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "第一讲 Lebesgue 测度与积分；第二讲 度量空间、赋范空间、Banach 空间；第三讲 有界算子与泛函；第四讲 Hilbert 空间；第五讲 广义函数与 Sobolev 空间；第六讲 变分法（课程页标「本讲课程ppt」）。",
-   "access": "课程介绍与完整授课大纲公开；影片学习需注册登录，按开课学期开放；证书另收费。第六讲以大纲与 PPT 为主，未必有完整影片。字幕未核对。",
+   "covers": "Lecture 1 Lebesgue Measure and Integration; Lecture 2 Metric Spaces, Normed Spaces, and Banach Spaces; Lecture 3 Bounded Operators and Functionals; Lecture 4 Hilbert Spaces; Lecture 5 Generalized Functions and Sobolev Spaces; Lecture 6 Calculus of Variations (marked \"Lecture PPT\" on the course page).",
+   "access": "Course introduction and full teaching syllabus are public; watching videos requires registration and login, open by term; certificates cost extra. Lecture 6 relies mainly on syllabus and PPTs and may not have full videos. Subtitles not verified.",
    "publisher": "中国大学 MOOC（课程团队；页面未列学校名称）",
    "evidence": {
     "url": "https://www.icourse163.org/course/detail.htm?cid=1450180176",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "变分法（Lecture 5：一阶变分、Euler–Lagrange 方程）及其在最优控制中的应用（Lecture 6）、动态规划与 HJB 方程、Pontryagin 最小值原理、LQR/LQG、数值最优控制；附全套讲义与习题。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Assignments、Exams、Programming Assignments。影片字幕未逐一核对（此课以讲义为主）。",
+   "covers": "Calculus of variations (Lecture 5: first variation, Euler–Lagrange equation) and its application to optimal control (Lecture 6), dynamic programming and HJB equation, Pontryagin's minimum principle, LQR/LQG, and numerical optimal control; accompanied by full lecture notes and problem sets.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Assignments, Exams, Programming Assignments. Video subtitles not checked individually (course relies primarily on lecture notes).",
    "publisher": "MIT OpenCourseWare（Prof. Jonathan P. How）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/",
@@ -61,7 +61,7 @@
  ],
  "topics": [
   {
-   "topic": "泛函极值",
+   "topic": "Extrema of functionals",
    "stage": "core",
    "zh": [
     {
@@ -82,10 +82,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文主课 2.1 用七个讲次讲泛函与极值，MOOC 第六讲只有大纲／PPT，故只标 partial；英文 16.323 Lecture 5 对应。"
+   "note": "Chinese main course 2.1 uses seven lectures to cover functionals and extrema, while MOOC Lecture 6 only has a syllabus/PPT, so it is marked only partial; English 16.323 Lecture 5 corresponds."
   },
   {
-   "topic": "Euler–Lagrange方程",
+   "topic": "Euler–Lagrange equations",
    "stage": "core",
    "zh": [
     {
@@ -101,10 +101,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程把 Euler–Lagrange 方程放在泛函极值的推导中，没有用「Euler–Lagrange」作章名；section 以实际讲次定位，不虚构标题。"
+   "note": "The Chinese course places the Euler–Lagrange equation inside the derivation of functional extrema without using \"Euler–Lagrange\" as a chapter title; the section reference points to the actual lecture without fabricating a title."
   },
   {
-   "topic": "变分原理与最优性条件",
+   "topic": "variational principles & optimality conditions",
    "stage": "core",
    "zh": [
     {
@@ -120,7 +120,7 @@
      "extent": "covered"
     }
    ],
-   "note": "变分原理与最优性条件按「变分法 → 最优控制问题 → 极小值原理／HJB」理解；中文 2.2、3.1、4 与英文 Lecture 6、DP/HJB、Pontryagin 对应。"
+   "note": "Variational principles and optimality conditions are understood as \"calculus of variations -> optimal control problems -> minimum principle / HJB\"; Chinese 2.2, 3.1, and 4 correspond to English Lecture 6, DP/HJB, and Pontryagin."
   }
  ],
  "routes": {
@@ -210,7 +210,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "变分法与最优控制数学",
- "description": "泛函极值、Euler–Lagrange方程、变分原理与最优性条件。",
+ "description": "Extrema of functionals; Euler–Lagrange equations; variational principles & optimality conditions",
  "applied_additions": [
   "review/pi-additions/M.2.4.json"
  ]

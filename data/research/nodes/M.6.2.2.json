@@ -6,7 +6,7 @@
   "url": "https://www.statlearning.com/",
   "lang": "en",
   "free": true,
-  "covers": "作者官网提供两版全文免费 PDF（R 版与 Python 版），每章末尾带 R/Python lab。站点自述章节主题依次为：什么是统计学习、回归（线性回归与推断）、分类（logistic 回归、LDA 等广义线性分类）、重抽样（交叉验证/bootstrap）、线性模型选择与正则化（子集选择、岭回归、lasso、降维）、超越线性（多项式、样条、GAM）、树方法、SVM、深度学习、生存分析、无监督学习、多重检验。对应节点的线性/广义线性模型与正则化两条最齐；残差诊断与不确定性的处理散在各章的推断段与 lab 里，不如专门的回归诊断教材系统。",
+  "covers": "Official author site provides free full-text PDFs in both R and Python editions, with R/Python labs at the end of every chapter. Site-listed chapter topics: what is statistical learning, regression (linear regression and inference), classification (logistic regression, LDA, and generalized linear classifiers), resampling (cross-validation/bootstrap), linear model selection and regularization (subset selection, ridge regression, lasso, dimension reduction), moving beyond linearity (polynomials, splines, GAM), tree-based methods, SVM, deep learning, survival analysis, unsupervised learning, and multiple testing. Matches the node's linear/generalized linear models and regularization tracks most closely; residual diagnostics and uncertainty handling are scattered across inference sections and labs rather than treated as systematically as in dedicated regression diagnostics texts.",
   "verified": true
  },
  "zh_alt": null,

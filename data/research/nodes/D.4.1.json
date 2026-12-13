@@ -2,11 +2,11 @@
  "id": "D.4.1",
  "resource": {
   "tier": "website",
-  "title": "Knowledge Graphs（Hogan, Blomqvist, Cochez 等 18 位作者，Springer 2021，免费 HTML 全书 kgbook.org）",
+  "title": "Knowledge Graphs (Hogan, Blomqvist, Cochez et al., 18 authors, Springer 2021, free HTML full book at kgbook.org)",
   "url": "https://kgbook.org/",
   "lang": "en",
   "free": true,
-  "covers": "目录逐条核对，且书里声明『we do not assume that readers have specific expertise on knowledge graphs』：Ch2 Data Graphs（directed edge-labelled graphs、property graphs、graph stores；2.2 Querying 的 basic/complex/navigational graph patterns 与查询接口）、Ch3 Schema/Identity/Context（semantic schema、validating schema 即语义约束、persistent identifiers、external identity links、reification/context）、Ch4 Deductive Knowledge（Ontologies：interpretations、entailment；Reasoning：Rules、Description Logics）、Ch5 Inductive Knowledge（graph analytics、embeddings、GNN、symbolic learning）、Ch6 Creation and Enrichment（NER/entity linking/relation extraction、表格与结构化源映射、3.2 的 identity links 与 6.4.3 的跨图谱映射即知识融合）、Ch7 Quality Assessment、Ch8 Refinement、Ch9 Publication。实体关系、本体、规则、语义约束、知识融合、图谱查询六项全覆盖。",
+  "covers": "Verified item by item against the TOC, and the book states 'we do not assume that readers have specific expertise on knowledge graphs': Ch2 Data Graphs (directed edge-labelled graphs, property graphs, graph stores; 2.2 Querying with basic/complex/navigational graph patterns and query interfaces), Ch3 Schema/Identity/Context (semantic schema, validating schema i.e. semantic constraints, persistent identifiers, external identity links, reification/context), Ch4 Deductive Knowledge (Ontologies: interpretations, entailment; Reasoning: Rules, Description Logics), Ch5 Inductive Knowledge (graph analytics, embeddings, GNN, symbolic learning), Ch6 Creation and Enrichment (NER/entity linking/relation extraction, mapping from tables and structured sources, with identity links in 3.2 and cross-graph mapping in 6.4.3 covering knowledge fusion), Ch7 Quality Assessment, Ch8 Refinement, Ch9 Publication. All six topics—entities/relations, ontologies, rules, semantic constraints, knowledge fusion, and graph querying—are fully covered.",
   "verified": true
  },
  "zh_alt": null,

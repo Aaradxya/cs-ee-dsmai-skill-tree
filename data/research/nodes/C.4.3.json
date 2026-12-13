@@ -2,11 +2,11 @@
  "id": "C.4.3",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.852J / 18.437J Distributed Algorithms（MIT OpenCourseWare，Nancy Lynch，含完整讲义）",
+  "title": "MIT 6.852J / 18.437J Distributed Algorithms (MIT OpenCourseWare, Nancy Lynch, includes complete lecture notes)",
   "url": "https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/",
   "lang": "en",
   "free": true,
-  "covers": "以形式模型讲分布式算法的研究生课，OCW 公开完整讲义（Lecture Notes）、阅读清单、习题与考试。内容为同步/异步网络与共享内存模型、故障模型、互斥与资源分配、leader election、生成树、一致性（consensus）与 Byzantine agreement、原子广播与事务、下界与通信复杂度证明，正是“故障模型、线性化/一致性、共识可解性、可用性与通信复杂度”的范围。",
+  "covers": "Graduate course teaching distributed algorithms through formal models; OCW publishes full Lecture Notes, reading list, problem sets, and exams. Covers synchronous/asynchronous network and shared-memory models, fault models, mutual exclusion and resource allocation, leader election, spanning trees, consensus and Byzantine agreement, atomic broadcast and transactions, and lower-bound / communication complexity proofs—matching the scope of 'fault models, linearizability/consistency, consensus solvability, availability, and communication complexity'.",
   "verified": true
  },
  "zh_alt": null,

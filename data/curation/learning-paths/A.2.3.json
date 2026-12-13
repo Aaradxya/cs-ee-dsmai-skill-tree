@@ -1,7 +1,7 @@
 {
  "id": "A.2.3",
  "name": "深度学习",
- "description": "神经网络、反向传播、训练、正则化和深层表示。",
+ "description": "Neural networks; backpropagation; training; regularization & deep representations",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "3 线性回归（从零实现/简洁实现）、4 多层感知机（4.4 模型选择/欠拟合过拟合、4.5 权重衰减、4.6 暂退法、4.7 前向/反向传播与计算图、4.8 数值稳定性与初始化、4.9 环境和分布偏移）、5 深度学习计算（层/块、参数管理、自定义层、GPU）、6 卷积神经网络、7 现代 CNN、11 优化算法。正文和可运行 notebook 全部中文。",
-   "access": "免费在线阅读，附 PyTorch/MXNet 可运行 notebook；另有全套中文视频课。",
+   "covers": "3 Linear Regression (from scratch / concise implementation), 4 Multilayer Perceptrons (4.4 model selection/underfitting & overfitting, 4.5 weight decay, 4.6 dropout, 4.7 forward/backward propagation and computational graphs, 4.8 numerical stability and initialization, 4.9 environment and distribution shift), 5 Deep Learning Computation (layers/blocks, parameter management, custom layers, GPUs), 6 Convolutional Neural Networks, 7 Modern CNNs, 11 Optimization Algorithms. Main text and runnable notebooks are entirely in Chinese.",
+   "access": "Free online reading, with runnable PyTorch/MXNet notebooks; also includes a complete Chinese video course.",
    "publisher": "d2l.ai 中文版（作者团队）",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/",
@@ -41,7 +41,7 @@
  ],
  "topics": [
   {
-   "topic": "神经网络",
+   "topic": "Neural networks",
    "stage": "core",
    "zh": [
     {
@@ -60,7 +60,7 @@
    "note": ""
   },
   {
-   "topic": "反向传播",
+   "topic": "backpropagation",
    "stage": "core",
    "zh": [
     {
@@ -79,7 +79,7 @@
    "note": ""
   },
   {
-   "topic": "训练",
+   "topic": "training",
    "stage": "core",
    "zh": [
     {
@@ -98,7 +98,7 @@
    "note": ""
   },
   {
-   "topic": "正则化和深层表示",
+   "topic": "regularization & deep representations",
    "stage": "core",
    "zh": [
     {
@@ -114,7 +114,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：正则化与深层网络的表示能力/可训练性都被覆盖。"
+   "note": "Combined item: both regularization and representational capacity / trainability of deep networks are covered."
   }
  ],
  "routes": {

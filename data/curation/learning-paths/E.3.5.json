@@ -2,7 +2,7 @@
  "id": "E.3.5",
  "checkedAt": "2026-11-22",
  "name": "电力系统继电保护",
- "description": "继电保护的基本要求、互感器与保护装置、电流保护、距离保护、输电线路纵联保护、变压器保护、发电机与母线保护、自动重合闸、微机保护原理。",
+ "description": "Requirements of protective relaying; instrument transformers & relays; overcurrent protection; distance protection; pilot protection of transmission lines; transformer protection; generator & busbar protection; automatic reclosing; digital/microprocessor protection principles",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "八章逐节大纲可读：1 概述（1.1 电力系统的正常运行状态、不正常运行状态和故障状态；1.2 继电保护的作用、基本原理及其组成；1.3 对继电保护的基本要求）；2 电网的电流保护（2.1 单侧电源网络相间短路、2.2 双侧电源方向性电流保护、2.3 中性点直接接地系统零序电流及方向保护、2.4 中性点非直接接地系统单相接地保护、2.5 三段式整定计算示例）；3 输电线路的距离保护（3.1–3.12，含阻抗元件特性、整定计算、过渡电阻、振荡闭锁、故障选相）；4 输电线路纵联保护（4.1–4.6，含两侧信息交换、纵联电流差动、方向比较式、相位差动、配置原则）；5 输电线路自动重合闸（5.1–5.4，三相一次、单相、综合重合闸）；6 电力变压器保护（6.1–6.7，纵差动、励磁涌流及鉴别、相间与接地后备、零序电流差动、配置原则）；7 发电机保护（7.1–7.7，定子绕组短路/单相接地、负序电流、失磁、失步、励磁回路）；8 母线保护（8.1–8.4，母线差动、特殊问题、断路器失灵保护）。覆盖简介的基本要求、电流保护、距离保护、纵联保护、变压器保护、发电机与母线保护、自动重合闸，共 7 项；不覆盖互感器（CT/VT）二次回路与微机保护原理（八章中没有这两个专题）。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览简介与逐章大纲，无需注册；课程在学堂在线开课（2026/09/01–2027/01/12，19 周，开课中），看视频需在开课平台注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。课程以“十四五”规划教材《电力系统继电保护》为蓝本。",
+   "covers": "Eight-chapter section-by-section syllabus available: 1 Overview (1.1 normal, abnormal, and fault states of power systems; 1.2 role, basic principles, and components of protective relaying; 1.3 fundamental requirements for protective relaying); 2 Line Current Protection (2.1 phase-to-phase short circuits on radial single-source networks, 2.2 directional overcurrent protection on dual-source networks, 2.3 zero-sequence current and directional protection in solidly grounded systems, 2.4 single-phase-to-ground protection in ungrounded/non-solidly grounded systems, 2.5 three-zone coordination calculation example); 3 Distance Protection of Transmission Lines (3.1–3.12, including impedance element characteristics, setting calculations, fault resistance, power-swing blocking, faulted-phase selection); 4 Pilot Protection of Transmission Lines (4.1–4.6, including two-terminal signaling, pilot current differential, directional comparison, phase comparison, configuration principles); 5 Automatic Reclosing of Transmission Lines (5.1–5.4, three-phase single-shot, single-phase, adaptive/comprehensive reclosing); 6 Power Transformer Protection (6.1–6.7, differential protection, magnetizing inrush and discrimination, phase and ground backup, zero-sequence differential, configuration principles); 7 Generator Protection (7.1–7.7, stator winding short circuits / single-phase ground faults, negative-sequence current, loss of excitation, out-of-step, field circuit); 8 Busbar Protection (8.1–8.4, bus differential, special issues, breaker failure protection). Covers 7 topics from the overview—fundamental requirements, current protection, distance protection, pilot protection, transformer protection, generator and busbar protection, and automatic reclosing; does not cover instrument transformer (CT/VT) secondary circuits or microprocessor-based relaying principles (neither topic appears in the eight chapters).",
+   "access": "Free to browse the description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page without registration; hosted on XuetangX (2026/09/01–2027/01/12, 19 weeks, in progress), watching videos requires registration on the host platform, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified. Based on the \"14th Five-Year Plan\" textbook Power System Relay Protection.",
    "publisher": "三峡大学（开课高校）；主讲 翁汉琍、李振兴、黄景光、王秋杰 等",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "补 zh1 的缺口：第 2 章 基础知识 第二讲“互感器、控制回路与微机保护”讲 CT/VT 与保护装置的二次回路、微机保护的构成；同讲也是全课唯一讲微机保护的讲次。其余章节与 zh1 重合（1 绪论：设计准则与保护范围；3 配电线路保护：I/II/III 段、接线方式与反时限、方向电流、小接地电流系统零序；4 输电线路零序电流保护；5 距离保护；6 纵联保护与整定专题；7 变压器保护；8 发电机保护；9 母线保护；10 自动重合闸（选讲）），可作对照与整定案例补充。",
-   "access": "中国大学MOOC 免费学习（需注册登录；电子认证证书付费）；课程页在智慧教育平台可免费看简介与章节名，视频在开课平台。中文字幕未核对。课程自述配智能变电站保护装置调试与虚拟仿真实验。",
+   "covers": "Fills the gap in zh1: Chapter 2 Fundamentals Lecture 2 \"Instrument Transformers, Control Circuits, and Microprocessor-Based Protection\" covers CT/VT, secondary circuits of protection devices, and the architecture of microprocessor-based protection; this is also the only lecture in the entire course on microprocessor protection. Other chapters overlap with zh1 (1 Introduction: design criteria and protection zones; 3 Distribution Line Protection: Zone I/II/III, wiring schemes and inverse-time characteristics, directional overcurrent, zero-sequence in ungrounded/Petersen-coil systems; 4 Zero-Sequence Current Protection for Transmission Lines; 5 Distance Protection; 6 Pilot Protection and Setting Coordination Topics; 7 Transformer Protection; 8 Generator Protection; 9 Busbar Protection; 10 Auto-Reclosing (optional)), and can serve as cross-reference and setting calculation case supplements.",
+   "access": "Free to study on Chinese University MOOC (registration and login required; digital verified certificate paid); course intro and chapter names viewable free on the Smart Education platform, videos on the hosting platform. Chinese subtitles unchecked. Course notes state it includes smart substation protection device commissioning and virtual simulation experiments.",
    "publisher": "南京工程学院（开课高校）；主讲 韩笑、宋丽群、顾艳、蒋志平",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "四个模块的讲义正文可读：Module-I 10Hrs（Principle and need for protective schemes、Nature and causes of faults、Zones of protection、Primary and back-up protection、Basic principle of operation、Components of Protection System；正文写“Every protective system … must satisfy four basic requirements: 1. Reliability 2. Selectivity 3. Fastness of operation 4. Discrimination”，另讲 sequence components 与故障计算，第 159 页讲 CT/PT 的接法与用途）；Module-II 10Hrs（Relay classification、电磁型继电器、Over Current relays、Directional relays、Distance relays、Differential relays；Feeder Protection: Over current, Distance and Pilot Protection；Static relays）；Module-III 10Hrs（Apparatus Protection: Transformer Protection、Generator Protection、Motor Protection、Bus bar protection schemes；Numerical relays: Block Diagram of Numerical Relay、Signal Sampling & Processing、Numerical Over-current protection、Numerical Transformer differential Protection、Numerical distance Protection）；Module-IV 10Hrs（Switchgears: Auto reclosing、Theory of circuit interruption、Restriking voltage、Current chopping；Circuit breakers）。覆盖基本要求、互感器与保护装置、电流保护、距离保护、纵联保护、变压器保护、发电机与母线保护、微机保护原理（Numerical relays 一节）共 8 项；自动重合闸只在 Module-IV 目录里列了标题，正文只有一句“Rapid reclosing of circuit breakers can clear the fault”，属 partial。",
-   "access": "学院官网公开 PDF，免费下载，无需登录；英文。文首有免责声明“does not claim any originality … merely a collection by the committee members for their respective teaching assignments”，即院内教学用讲义汇编，不是正式出版教材。",
+   "covers": "Lecture notes readable for all four modules: Module-I 10Hrs (Principle and need for protective schemes, Nature and causes of faults, Zones of protection, Primary and back-up protection, Basic principle of operation, Components of Protection System; text states \"Every protective system … must satisfy four basic requirements: 1. Reliability 2. Selectivity 3. Fastness of operation 4. Discrimination\", also covers sequence components and fault calculations, with p. 159 covering CT/PT connections and uses); Module-II 10Hrs (Relay classification, electromagnetic relays, Over Current relays, Directional relays, Distance relays, Differential relays; Feeder Protection: Over current, Distance and Pilot Protection; Static relays); Module-III 10Hrs (Apparatus Protection: Transformer Protection, Generator Protection, Motor Protection, Bus bar protection schemes; Numerical relays: Block Diagram of Numerical Relay, Signal Sampling & Processing, Numerical Over-current protection, Numerical Transformer differential Protection, Numerical distance Protection); Module-IV 10Hrs (Switchgears: Auto reclosing, Theory of circuit interruption, Restriking voltage, Current chopping; Circuit breakers). Covers 8 items: basic requirements, instrument transformers and protection apparatus, overcurrent protection, distance protection, pilot protection, transformer protection, generator and busbar protection, and microprocessor protection principles (Numerical relays section); auto-reclosing only appears as a heading in the Module-IV TOC with a single sentence in the body (\"Rapid reclosing of circuit breakers can clear the fault\"), so it is partial.",
+   "access": "Public PDF on the institute's official website, free download without login; English. Opens with a disclaimer stating \"does not claim any originality … merely a collection by the committee members for their respective teaching assignments\", i.e., an internal teaching-notes compilation rather than a formally published textbook.",
    "publisher": "Government College of Engineering, Kalahandi（Odisha），Department of Electrical Engineering；编者 Dr. Soudamini Behera",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Protective Relaying: Principles and Applications, Fourth Edition（J. Lewis Blackburn, Thomas J. Domin；Routledge/CRC Press 产品页目录）",
+   "title": "Protective Relaying: Principles and Applications, Fourth Edition (J. Lewis Blackburn, Thomas J. Domin; Routledge/CRC Press product page table of contents)",
    "url": "https://www.routledge.com/Protective-Relaying-Principles-and-Applications-Fourth-Edition/Blackburn-Domin/p/book/9781439888117",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "出版社 Table of Contents 逐章列出：Introduction and General Philosophies；Fundamental Units: Per Unit and Percent Values；Phasors and Polarity；Symmetrical Components: A Review；Relay Input Sources；Protection Fundamentals and Basic Design Principles；System-Grounding Principles；Generator Protection/Intertie Protection for Distributed Generation；Transformer, Reactor, and Shunt Capacitor Protection；Bus Protection；Motor Protection；Line Protection；Pilot Protection；Stability, Reclosing, Load Shedding, and Trip Circuit Design；Microprocessor Applications and Substation Automation。补 en1 缺的自动重合闸（第 14 章 Stability, Reclosing, Load Shedding, and Trip Circuit Design），并把互感器输入（Relay Input Sources）、发电机/变压器/母线/线路/纵联保护、微机保护与变电站自动化给到成章处理。",
-   "access": "Routledge（CRC Press）在售，需购买纸本或电子版（价格本轮未核）；只核到章级目录，正文未读。",
+   "covers": "Publisher Table of Contents listed chapter-by-chapter: Introduction and General Philosophies; Fundamental Units: Per Unit and Percent Values; Phasors and Polarity; Symmetrical Components: A Review; Relay Input Sources; Protection Fundamentals and Basic Design Principles; System-Grounding Principles; Generator Protection/Intertie Protection for Distributed Generation; Transformer, Reactor, and Shunt Capacitor Protection; Bus Protection; Motor Protection; Line Protection; Pilot Protection; Stability, Reclosing, Load Shedding, and Trip Circuit Design; Microprocessor Applications and Substation Automation. Fills the auto-reclosing gap missing from en1 (Chapter 14 Stability, Reclosing, Load Shedding, and Trip Circuit Design), and provides full-chapter treatment of instrument transformer inputs (Relay Input Sources), generator/transformer/bus/line/pilot protection, and microprocessor protection with substation automation.",
+   "access": "For sale by Routledge (CRC Press), print or e-book purchase required (price unchecked in this round); only chapter-level TOC verified, body text unread.",
    "publisher": "Routledge / CRC Press",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "继电保护的基本要求",
+   "topic": "Requirements of protective relaying",
    "stage": "core",
    "zh": [
     {
@@ -96,7 +96,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module-I：Basic principle of operation、Zones of protection、Primary and back-up protection；正文“four basic requirements: Reliability, Selectivity, Fastness of operation, Discrimination”",
+     "section": "Module-I: Basic principle of operation, Zones of protection, Primary and back-up protection; main text lists \"four basic requirements: Reliability, Selectivity, Fastness of operation, Discrimination\"",
      "extent": "covered"
     },
     {
@@ -105,10 +105,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按“可靠性/选择性/速动性/灵敏性”四性讲（华电等课另拆成 1.3.1–1.3.4）；英文讲义用 Reliability/Selectivity/Fastness/Discrimination 四词。"
+   "note": "Chinese teaches the four properties: \"reliability/selectivity/speed/sensitivity\" (NCEPU and other courses split them into 1.3.1–1.3.4); English notes use Reliability/Selectivity/Fastness/Discrimination."
   },
   {
-   "topic": "互感器与保护装置",
+   "topic": "instrument transformers & relays",
    "stage": "core",
    "zh": [
     {
@@ -125,7 +125,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module-I：Components of Protection System；第 159 页 CT（1000/5 A）与 PT（66,000/110 V）的接法、用途与优点",
+     "section": "Module-I: Components of Protection System; p. 159 wiring, applications, and advantages of CT (1000/5 A) and PT (66,000/110 V)",
      "extent": "covered"
     },
     {
@@ -134,10 +134,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文主流继保课把互感器并进“基础知识”一讲；英文讲义把它写在保护系统的组成元件里，教材另有 Relay Input Sources 专章。"
+   "note": "Mainstream Chinese protective-relaying courses fold instrument transformers into a \"fundamentals\" lecture; English lecture notes place them under components of protection systems, and the textbook has a dedicated Relay Input Sources chapter."
   },
   {
-   "topic": "电流保护",
+   "topic": "overcurrent protection",
    "stage": "core",
    "zh": [
     {
@@ -163,10 +163,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把三段式整定、方向元件 90° 接线、零序保护拆成多节；英文讲义把过流/方向/零序压在 Module-II 的 Feeder Protection 里。"
+   "note": "Chinese breaks three-zone setting, 90° directional element wiring, and zero-sequence protection into multiple sections; English notes compress overcurrent/directional/zero-sequence into Module-II Feeder Protection."
   },
   {
-   "topic": "距离保护",
+   "topic": "distance protection",
    "stage": "core",
    "zh": [
     {
@@ -178,7 +178,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module-II：Distance relays（含 arc resistance、power swings、line length 与 source impedance 的影响、MHO relay with blinders）",
+     "section": "Module-II: Distance relays (including arc resistance, power swings, effects of line length and source impedance, MHO relay with blinders)",
      "extent": "covered"
     },
     {
@@ -187,10 +187,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都把过渡电阻与系统振荡当作距离保护的两个主要影响因素。"
+   "note": "Both sides treat fault resistance and power swings as the two main factors affecting distance protection."
   },
   {
-   "topic": "输电线路纵联保护",
+   "topic": "pilot protection of transmission lines",
    "stage": "core",
    "zh": [
     {
@@ -202,7 +202,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module-II：Feeder Protection: Pilot Protection；Module-III 之外另有“Pilot Relaying Schemes”相关正文（高频通道/载波）",
+     "section": "Module-II: Feeder Protection: Pilot Protection; additional main text on \"Pilot Relaying Schemes\" outside Module-III (high-frequency channel / carrier)",
      "extent": "covered"
     },
     {
@@ -211,10 +211,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文分电流差动、方向比较、相位差动三类；英文讲义按 pilot wire 与 carrier current 两种通道讲。"
+   "note": "Chinese categorizes into current differential, directional comparison, and phase differential; English lecture notes organize by two channels: pilot wire and carrier current."
   },
   {
-   "topic": "变压器保护",
+   "topic": "transformer protection",
    "stage": "core",
    "zh": [
     {
@@ -235,10 +235,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中英都以纵差动 + 励磁涌流鉴别 + 后备保护为主线。"
+   "note": "Both Chinese and English center on longitudinal differential + magnetizing-inrush discrimination + backup protection."
   },
   {
-   "topic": "发电机与母线保护",
+   "topic": "generator & busbar protection",
    "stage": "core",
    "zh": [
     {
@@ -259,10 +259,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把发电机与母线分成第 7、8 两章；英文讲义压在同一模块里，教材两章分开。"
+   "note": "Chinese separates generator and busbar protection into Ch. 7 and Ch. 8; English notes compress them into one module, while the textbook separates them into two chapters."
   },
   {
-   "topic": "自动重合闸",
+   "topic": "automatic reclosing",
    "stage": "core",
    "zh": [
     {
@@ -284,14 +284,14 @@
     },
     {
      "source": "en1",
-     "section": "Module-IV 目录列“Auto reclosing”，正文只有一句“Rapid reclosing of circuit breakers can clear the fault in case of lines”",
+     "section": "Module-IV table of contents lists \"Auto reclosing\", while the main text contains only one sentence: \"Rapid reclosing of circuit breakers can clear the fault in case of lines\"",
      "extent": "partial"
     }
    ],
-   "note": "英文免费讲义只有标题与一句话，重合闸靠教材第 14 章（正文未读）。"
+   "note": "Free English notes only have a heading and one sentence, so auto-reclosing relies on textbook Ch. 14 (body text unread)."
   },
   {
-   "topic": "微机保护原理",
+   "topic": "digital/microprocessor protection principles",
    "stage": "core",
    "zh": [
     {
@@ -312,7 +312,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文没有微机保护专章：三峡大学、兰州交通大学、中国计量大学的逐章大纲都没有，华北电力大学只在末尾挂“拓展知识-微机保护／微机保护概述”。英文讲义的 Numerical relays 一节与教材第 15 章是成体系的处理。"
+   "note": "Chinese has no dedicated chapter on microprocessor-based protection: none of the chapter-by-chapter syllabi of CTGU, Lanzhou Jiaotong, or CJLU have it, and NCEPU only appends \"Extended Knowledge—Microprocessor Protection / Overview\" at the end. The Numerical relays section in English notes and textbook Ch. 15 give a systematic treatment."
   }
  ],
  "routes": {
@@ -329,7 +329,7 @@
     }
    ],
    "gaps": [
-    "微机保护原理"
+    "digital/microprocessor protection principles"
    ]
   },
   "en": {
@@ -337,11 +337,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 GCE Kalahandi 讲义四模块走：Module-I（保护的作用、故障类型、保护区、主保护与后备、四个基本要求、保护系统组成、CT/PT，配 sequence components 与故障计算）→ Module-II（继电器分类、过流与方向继电器、距离继电器、差动继电器；馈线保护过流/距离/纵联；静态继电器）→ Module-III（变压器、发电机、电动机、母线保护；Numerical relays 的框图、采样与数值算法）→ Module-IV（只读重合闸相关的概念性内容，正文不足，靠教材第 14 章）。"
+     "read": "Follow the four modules of the GCE Kalahandi lecture notes: Module-I (role of protection, fault types, protection zones, primary vs. backup protection, four basic requirements, protection system components, CT/PT, paired with sequence components and fault calculations) → Module-II (relay classification, overcurrent and directional relays, distance relays, differential relays; feeder overcurrent/distance/pilot protection; static relays) → Module-III (transformer, generator, motor, and busbar protection; block diagram, sampling, and numerical algorithms of numerical relays) → Module-IV (read only the conceptual content on reclosing; the main text is insufficient—rely on Ch. 14 of the textbook)."
     },
     {
      "source": "en2",
-     "read": "用 Blackburn & Domin 补成章内容：第 14 章 Stability, Reclosing, Load Shedding, and Trip Circuit Design（自动重合闸与跳闸回路设计）、第 5 章 Relay Input Sources（互感器输入与接线）、第 15 章 Microprocessor Applications and Substation Automation（微机保护与变电站自动化）；线路/纵联/变压器/发电机/母线各章按需查证。"
+     "read": "Use Blackburn & Domin to fill in full-chapter material: Ch. 14 Stability, Reclosing, Load Shedding, and Trip Circuit Design, Ch. 5 Relay Input Sources (instrument transformer inputs and wiring), and Ch. 15 Microprocessor Applications and Substation Automation; consult line/pilot/transformer/generator/busbar chapters as needed."
     }
    ],
    "gaps": []
@@ -400,9 +400,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "微机保护原理",
+   "topic": "digital/microprocessor protection principles",
    "source": "en1",
-   "reason": "中文侧四门主流继保课（三峡大学、兰州交通大学、中国计量大学、华北电力大学）的逐章大纲都没有微机保护章，南京工程学院只有一讲“互感器、控制回路与微机保护”概览，B 站没有以微机保护为主题的高校课程，中文出版社目录本轮打不开。英文讲义 Module-III 的 Numerical relays 一节成体系讲了数值继电器框图、信号采样与处理、数值过流/变压器差动/距离保护，正好补这一项。",
+   "reason": "None of the chapter-by-chapter syllabi of the four mainstream Chinese protective relaying courses (China Three Gorges University, Lanzhou Jiaotong University, China Jiliang University, North China Electric Power University) include a chapter on microprocessor-based (numerical) relaying; Nanjing Institute of Technology has only one overview lecture on \"instrument transformers, control circuits, and microprocessor protection,\" Bilibili has no university course focused on microprocessor protection, and Chinese publisher TOCs could not be opened in this round. The Numerical relays section in Module-III of the English lecture notes systematically covers numerical relay block diagrams, signal sampling and processing, and numerical overcurrent / transformer differential / distance protection, directly filling this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

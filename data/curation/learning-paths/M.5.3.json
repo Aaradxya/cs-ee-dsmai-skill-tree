@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "形式化与悖论、命题逻辑、命题演算形式系统 PC、谓词逻辑与 FC、自然推理系统 ND、集合论、归纳定义、自然数、归纳原理、数学归纳法、关系、关系运算、等价关系与划分、序关系与特殊元素、函数、图论、代数结构、形式语言与图灵机。",
-   "access": "第三方转载，授权未核。B 站免费观看，106 讲，中文授课；课程说明注明转自 Coursera。上传者 Fylla 非北京大学官方账号；转载授权未核。字幕未核对。",
+   "covers": "Formalization and paradoxes, propositional logic, formal propositional calculus system PC, predicate logic and FC, natural deduction system ND, set theory, inductive definitions, natural numbers, induction principle, mathematical induction, relations, relational operations, equivalence relations and partitions, order relations and special elements, functions, graph theory, algebraic structures, formal languages, and Turing machines.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 106 lectures, taught in Chinese; course description notes it was re-uploaded from Coursera. Uploader Fylla is not an official Peking University account; re-upload license unverified. Subtitles not verified.",
    "publisher": "北京大学 陈斌（Coursera 课程）；B 站上传者：Fylla",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1cW411B7iG/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 106 个分 P 标题；形式证明、归纳、等价关系、偏序都有明确讲次，但没有单独标题为「不变式」或「递推方程」的章节。"
    },
    "reupload": true,
-   "official_search": "查了中国大学 MOOC（icourse163.org/course/PKU-1002525004，北京大学陈斌，国家精品在线开放课程）与 Coursera 原版（coursera.org/learn/dmathgen，13 模块 106 讲）：官方版存在且免费可学；B 站 106 个分 P 标题与 Coursera 视频清单逐条对应，判为官方课录像的第三方转载。",
+   "official_search": "Checked iCourse163 (icourse163.org/course/PKU-1002525004, Peking University, Chen Bin, National Quality Online Open Course) and the original Coursera version (coursera.org/learn/dmathgen, 13 modules, 106 lectures): the official version exists and is free to study; the 106 part titles on Bilibili match the Coursera video list item by item, so it is classified as a third-party re-upload of the official course recordings.",
    "updated_by": [
     "review/pi-additions/M.5.3.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "递推方程的建立与求解、生成函数方法；补陈斌课程没有单列的递推方程章节。",
-   "access": "B 站免费观看，单讲 87 分钟，中文授课。上传者「可爱小火炉」为个人教学频道；字幕未核对。",
+   "covers": "Formulation and solution of recurrence equations, generating function methods; fills the gap where Chen Bin's course lacks a dedicated chapter on recurrence equations.",
+   "access": "Free to watch on Bilibili, single 87-minute lecture, taught in Chinese. Uploader \"Ke'ai Xiaohuolu\" is a personal teaching channel; subtitles unchecked.",
    "publisher": "可爱小火炉（B 站个人教学频道）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1QT4y1f7VU/",
@@ -49,8 +49,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "循环不变量的定义、初始化／保持／终止三段式证明与例子；补「不变式」的中文教学。",
-   "access": "第三方转载，授权未核。B 站免费观看，单讲约 16 分钟，中文授课。上传者 shhevvjyf 为个人账号；字幕未核对。",
+   "covers": "Definition of loop invariants, three-step proof (initialization / maintenance / termination) with examples; supplements Chinese instruction on \"invariants\".",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, single lecture approx. 16 minutes, taught in Chinese. Uploader shhevvjyf is a personal account; subtitles not verified.",
    "publisher": "shhevvjyf（B 站个人账号）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1LN411p7K3/",
@@ -58,7 +58,7 @@
     "finding": "实际打开 B 站页，看到单讲标题与时长；可作不变式证明的入门示例，但不是完整课程。"
    },
    "reupload": true,
-   "official_search": "查了原视频页（UP 主 shhevvjyf，无简介、无课程名）与 tavily 搜索「循环不变量」相关课程，只得到百科词条、知乎文章与无关的 C 语言课，未定位到该片段所属的学校/平台官方课程，无官方版可替换。",
+   "official_search": "Checked the original video page (uploader shhevvjyf, no description, no course name) and Tavily search for courses related to \"loop invariant,\" returning only encyclopedia entries, Zhihu articles, and unrelated C courses; failed to locate the official university/platform course this clip belongs to, with no official version available to replace it.",
    "updated_by": [
     "review/pi-additions/M.5.3.json"
    ]
@@ -71,8 +71,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "直接证明、反证与逆否证明、良序原理、归纳法与强归纳法（含递归定义）、状态机与不变式、等价关系与偏序、求和与递推式求解、数论与同余、图论基础、计数与离散概率；配套教材免费 PDF、完整视频讲座、习题与解答。",
-   "access": "OCW 免费，无须注册；教材 PDF、Lecture Videos、Problem Sets 与解答。影片字幕未逐一核对。",
+   "covers": "Direct proof, proof by contradiction and contrapositive, Well-Ordering Principle, induction and strong induction (including recursive definitions), state machines and invariants, equivalence relations and partial orders, summations and solving recurrences, number theory and congruences, graph theory fundamentals, counting and discrete probability; companion textbook free PDF, complete video lectures, problem sets and solutions.",
+   "access": "Free on OCW, no registration required; textbook PDF, Lecture Videos, Problem Sets with solutions. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
@@ -88,8 +88,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "数理逻辑（命题逻辑、形式系统 PC、谓词逻辑、自然推理系统 ND）、集合论（集合代数、38–41 归纳定义与数学归纳法、关系、49–54 等价关系与划分、序关系与特殊元素、函数）、图论（图的基本概念、特殊图）、代数结构、形式语言与自动机。",
-   "access": "中国大学 MOOC 免费注册学习（认证证书另收费）；中文授课，视频为课程自带录屏；字幕未核对。课程按学期滚动开课，非开课期只能看到课程介绍页。",
+   "covers": "Mathematical logic (propositional logic, formal system PC, predicate logic, natural deduction system ND), set theory (set algebra, 38–41 inductive definitions and mathematical induction, relations, 49–54 equivalence relations and partitions, order relations and special elements, functions), graph theory (basic graph concepts, special graphs), algebraic structures, and formal languages and automata.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate costs extra); taught in Chinese, videos are course screen recordings; subtitles unchecked. Course runs on a rolling semester schedule; outside active terms only the intro page is visible.",
    "publisher": "北京大学 陈斌（课程页标注授课学校「北京大学」、授课老师「陈斌」、获国家精品在线开放课程认定）",
    "reupload": false,
    "evidence": {
@@ -107,8 +107,8 @@
    "tier": "website",
    "free": false,
    "role": "reference",
-   "covers": "13 个模块的完整视频清单（01–106 讲）：数理逻辑基本概念、命题逻辑及形式系统、谓词逻辑、集合论、集合代数（38 归纳定义、39 自然数的定义、40 归纳原理、41 数学归纳法）、关系、特殊关系及函数（49–54 等价关系、划分、序关系）、图论、代数结构、形式语言与自动机。",
-   "access": "需 Coursera 账号；证书与 Coursera Plus 付费，免费旁听受限（是否可完整旁听未核对）。中文授课。",
+   "covers": "Complete video list across 13 modules (Lectures 01–106): basic concepts of mathematical logic, propositional logic and formal systems, predicate logic, set theory, set algebra (38 inductive definitions, 39 definition of natural numbers, 40 induction principle, 41 mathematical induction), relations, special relations and functions (49–54 equivalence relations, partitions, order relations), graph theory, algebraic structures, formal languages and automata.",
+   "access": "Requires a Coursera account; certificates and Coursera Plus are paid, free auditing is restricted (whether full audit is available not verified). Taught in Chinese.",
    "publisher": "Peking University（Coursera 课程页标注 Instructor: 陈斌）",
    "reupload": false,
    "evidence": {
@@ -121,7 +121,7 @@
  ],
  "topics": [
   {
-   "topic": "归纳",
+   "topic": "Induction",
    "stage": "core",
    "zh": [
     {
@@ -142,10 +142,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文陈斌 38–41 从归纳定义到数学归纳法完整讲；英文 6.042J 的 induction／strong induction 对应。；官方课用 4 讲从归纳定义讲到数学归纳法，正是简介里「归纳」一项的完整教学；讲次编号已用 Coursera 官方视频清单与 B 站转载分 P 双向核对。"
+   "note": "Chinese Chen Bin 38–41 teach thoroughly from inductive definitions to mathematical induction; English 6.042J's induction/strong induction corresponds; the official course uses 4 lectures from inductive definitions to mathematical induction—precisely complete instruction on \"induction\" in the description—with lecture numbers cross-verified between Coursera's official video list and Bilibili re-upload episode splits."
   },
   {
-   "topic": "反证",
+   "topic": "proof by contradiction",
    "stage": "core",
    "zh": [
     {
@@ -166,10 +166,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程没有把「反证法」单列一节，但在形式系统、PC 定理证明与自然推理系统中讲证明规则；section 指向那些讲次，没有虚构标题。；官方课没有单列「反证法」标题，但在形式系统与自然推理系统里系统讲证明规则与定理证明，反证作为推理规则在其中使用；沿用上一轮已核对的讲次映射，只把来源换成官方版。"
+   "note": "The Chinese course did not give \"proof by contradiction\" a standalone section, but teaches proof rules inside formal systems, PC theorem proving, and natural deduction systems; the section reference points to those lectures without fabricating a title; the official course does not list a standalone \"Proof by Contradiction\" title, but systematically teaches proof rules and theorem proving in formal systems and natural deduction where contradiction is used as an inference rule; the verified lecture mapping from the previous round is kept, updating only the source to the official edition."
   },
   {
-   "topic": "不变式",
+   "topic": "invariants",
    "stage": "core",
    "zh": [
     {
@@ -190,10 +190,10 @@
      "extent": "covered"
     }
    ],
-   "note": "不变式的中文主课没有专门章节，故补 15 分钟单讲作入门；英文 6.042J 有 state machines and invariants 完整单元。"
+   "note": "The main Chinese course lacks a dedicated chapter on invariants, so a 15-minute single lecture is added as an introduction; English 6.042J has a complete unit on state machines and invariants."
   },
   {
-   "topic": "等价关系",
+   "topic": "equivalence relations",
    "stage": "core",
    "zh": [
     {
@@ -214,10 +214,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 49–52 讲等价关系、划分与划分运算；英文 6.042J 的 equivalence relations 单元对应。；官方课 Module 6 有 4 讲专门讲等价关系与划分及其运算，构成完整教学。"
+   "note": "Chinese Lectures 49–52 cover equivalence relations, partitions, and operations on partitions; English 6.042J's equivalence relations unit corresponds.; Module 6 of the official course has 4 lectures specifically on equivalence relations, partitions, and their operations, forming complete instruction."
   },
   {
-   "topic": "偏序",
+   "topic": "partial orders",
    "stage": "core",
    "zh": [
     {
@@ -238,10 +238,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 53–54 讲偏序与特殊元素；英文 6.042J 的 partial orders／well-orderings 对应。；官方课两讲讲序关系与极大/极小/上界/下界等特殊元素，覆盖简介里的「偏序」。"
+   "note": "Chinese Lectures 53–54 cover partial orders and special elements; English 6.042J's partial orders / well-orderings correspond.; Two lectures of the official course cover order relations and special elements such as maximal/minimal and upper/lower bounds, covering \"partial orders\" in the summary."
   },
   {
-   "topic": "递推与结构化证明",
+   "topic": "recurrences & structured proofs",
    "stage": "core",
    "zh": [
     {
@@ -267,7 +267,7 @@
      "extent": "covered"
     }
    ],
-   "note": "递推与结构化证明合并映射：中文陈斌 38–41 给归纳定义与结构化证明，火炉课堂补递推方程；英文 6.042J 的 sums/recurrences 与 structural induction 对应。；官方课负责归纳定义与结构化（归纳）证明；递推方程的建立与求解仍由火炉课堂单讲（zh2）补，两份材料合起来覆盖该知识点。"
+   "note": "Recurrences and structural proofs are mapped together: Chinese Chen Bin 38–41 cover inductive definitions and structural proofs while Huolu Classroom supplements recurrence equations; English 6.042J's sums/recurrences and structural induction correspond; the official course handles inductive definitions and structural (inductive) proofs, while setting up and solving recurrences continues to be supplemented by Huolu Classroom's single lecture (zh2)—together both materials cover this knowledge point."
   }
  ],
  "routes": {
@@ -380,7 +380,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "证明方法与离散结构",
- "description": "归纳、反证、不变式、等价关系、偏序、递推与结构化证明。",
+ "description": "Induction; proof by contradiction; invariants; equivalence relations; partial orders; recurrences & structured proofs",
  "applied_additions": [
   "review/pi-additions/M.5.3.json@34a2211afe"
  ]

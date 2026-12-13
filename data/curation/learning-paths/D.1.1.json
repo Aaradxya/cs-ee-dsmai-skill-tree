@@ -44,15 +44,15 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "第3–5讲 关系模型之基本概念/关系代数/关系演算；第6–7讲 SQL 概述与复杂查询、视图；第8讲 SQL 与数据库完整性和安全性；第9–10讲 嵌入式 SQL；第11–12讲 数据建模（ER 思想、工程化方法与案例）；第13讲 数据库设计过程；第14–16讲 函数依赖、关系模式规范形式与模式分解。覆盖实体关系、关系模型与关系代数、约束、规范化、SQL 查询和数据建模全过程。",
-   "access": "第三方转载，授权未核。B站免费播放，23 个分 P 共约 31.7 小时；上传者「农夫CC」是课程录像的搬运账号，不是哈工大官方账号，课程主体为哈工大计算机学院战德臣教授。页面无字幕轨信息，未核对人工字幕；与官方 MOOC 的对应关系见 zh2。",
+   "covers": "Lecs 3–5 basic concepts of the relational model / relational algebra / relational calculus; Lecs 6–7 SQL overview, complex queries, and views; Lec 8 SQL with database integrity and security; Lecs 9–10 embedded SQL; Lecs 11–12 data modeling (ER concepts, engineering methods, and case studies); Lec 13 database design process; Lecs 14–16 functional dependencies, normal forms of relational schemas, and schema decomposition. Covers entity-relationship modeling, relational model and relational algebra, constraints, normalization, SQL querying, and the full data modeling workflow.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, 23 parts totaling approx. 31.7 hours; uploader \"Nongfu CC\" is a course-recording re-upload account rather than an official HIT account, and the main lecturer is Prof. Dechen Zhan of HIT School of Computer Science. Page has no subtitle track info and human subtitles were not verified; correspondence with the official MOOC is noted in zh2.",
    "publisher": "哈尔滨工业大学 战德臣 主讲（B站 UP 主「农夫CC」搬运）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1HY4y1b72A/",
     "location": "分 P 列表第 1–16 讲",
     "finding": "B站视频接口返回 23 个分 P，标题依次为初步认识数据库系统、关系模型、关系代数、关系演算、SQL 语言、完整性安全性、嵌入式 SQL、数据建模、数据库设计、函数依赖与范式；上传者为个人账号。"
    },
-   "official_search": "（本轮补查）B 站 23 讲转载已找到官方版：①国家高等教育智慧教育平台《数据库系统（上）：模型与语言》course/679420d0225d72705e9d6aa5（第1–10讲，官方页有逐节标题，与转载第1–10讲一致）；②同平台《数据库系统（中）：建模与设计》course/69811b6e95df98bb27c3c012（系列课总第11–16讲，即转载第11–16讲）；③现有 zh2 的中国大学MOOC 课程页（HIT-1001516002）也确认本课是「四部分三门课」系列的上篇，但其大纲靠前端加载、正文只到「预备知识」。覆盖改记在 r7-zh1/r7-zh2 名下，zh1 只作分 P 标题核对用的转载（保留 reupload=true）。",
+   "official_search": "(Supplemented in this round) Official versions found for the 23-lecture Bilibili re-upload: (1) National Higher Education Smart Education Platform Database Systems (Part I): Models and Languages course/679420d0225d72705e9d6aa5 (Lectures 1–10; official page has section-by-section titles matching Lectures 1–10 of the re-upload); (2) Database Systems (Part II): Modeling and Design on the same platform course/69811b6e95df98bb27c3c012 (overall Lectures 11–16 of the series, matching Lectures 11–16 of the re-upload); (3) existing zh2's iCourse163 page (HIT-1001516002) also confirms this course is Part I of a \"4-part, 3-course\" series, though its syllabus loads client-side and body text stops at \"Prerequisites.\" Coverage is reassigned to r7-zh1/r7-zh2, with zh1 kept solely as a re-upload for verifying part titles (retaining reupload=true).",
    "updated_by": [
     "review/pi-additions/D.1.1.json"
    ],
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "官方课程概述写明本系列分四部分、按三门课开放；本课（上）包含「基本知识与关系模型」和「数据库语言及其应用」，即关系模型、SQL 与完整性；「数据建模与数据库设计」（ER、规范化）在第二门《数据库系统（中）—建模与设计》中，第三门《数据库系统（下）—管理与技术》接内核。与 zh1 的第 1–16 讲是同一套课。",
-   "access": "中国大学MOOC 免费注册学习，视频按开课学期开放，认证证书另计；课程大纲折叠在页面中，本次打开只读到课程概述与参考教材，未登录核对视频。",
+   "covers": "The official course overview states that this series is divided into four parts and offered across three courses; this course (Part 1) contains \"Fundamentals and the Relational Model\" and \"Database Languages and Their Applications\"—i.e., the relational model, SQL, and integrity; \"Data Modeling and Database Design\" (ER, normalization) is in the second course \"Database Systems (Part 2)—Modeling and Design\", and the third course \"Database Systems (Part 3)—Management and Technology\" continues to internals. Lectures 1–16 of zh1 are the exact same course.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos open by active term, verified certificate priced separately; syllabus is collapsed on the page, so only the course overview and reference textbooks were read in this check; videos unverified without login.",
    "publisher": "哈尔滨工业大学 / 中国大学MOOC（高教社·网易）",
    "evidence": {
     "url": "https://www.icourse163.org/course/HIT-1001516002",
@@ -83,8 +83,8 @@
    "tier": "book",
    "free": false,
    "role": "reference",
-   "covers": "国内数据库课程的标准教材：关系模型与关系代数、SQL、数据库安全性与完整性、关系数据理论（函数依赖与范式）、数据库设计、存储管理、查询处理与优化、恢复与并发。用于补齐中文纸面推导与习题。",
-   "access": "付费纸书，定价 59.00 元（ISBN 9787040591255，2023-03，500 页）；出版社商城页面可查目录与购买，未购买、无免费电子全文。",
+   "covers": "Standard textbook for Chinese database courses: relational model and relational algebra, SQL, database security and integrity, relational data theory (functional dependencies and normal forms), database design, storage management, query processing and optimization, and recovery and concurrency. Used to supplement Chinese paper derivations and exercises.",
+   "access": "Paid print book, list price RMB 59.00 (ISBN 9787040591255, 2023-03, 500 pages); publisher store page offers TOC lookup and purchase; unpurchased, no free digital full text.",
    "publisher": "高等教育出版社",
    "evidence": {
     "url": "https://mall.hep.com.cn/index.php/product-40316.html",
@@ -100,8 +100,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第1–3、5–7章：概念模型、关系代数、SQL、完整性、规范化与数据库设计。",
-   "access": "免费大学作者PDF，无登录；已打开第2、3、6、7章，分别135、272、180、75页。班级页为2020，链接PDF为2017版；不是付费书镜像。",
+   "covers": "Chs. 1–3, 5–7: conceptual models, relational algebra, SQL, integrity, normalization, and database design.",
+   "access": "Free university author PDF, no login required; Ch. 2, 3, 6, and 7 opened (135, 272, 180, and 75 pages respectively). Class page is 2020 while linked PDFs are the 2017 edition; not a pirated mirror of a paid book.",
    "publisher": "厦门大学数据库实验室／林子雨",
    "evidence": {
     "url": "https://dblab.xmu.edu.cn/post/database2020/",
@@ -118,8 +118,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第1讲 初步认识数据库系统；第2讲 数据库系统的结构抽象与演变；第3讲 关系模型之基本概念；第4讲 关系模型之关系代数；第5讲 关系模型之关系演算（501–504、509–512）；第6讲 SQL语言之概述（601–609）；第7讲 SQL语言之复杂查询与视图（701–711）；第8讲 SQL语言与数据库完整性和安全性（801–815，含完整性约束规则、断言、触发器、自主/强制安全性）；第9–10讲 嵌入式SQL（901–911、A01–A10）。",
-   "access": "国家高等教育智慧教育平台（教育部主办、高教社运维）免费查看课程页与完整大纲；页面标注开课平台为「爱课程（中国大学MOOC）」、20 周、开课中，实际看视频需在爱课程/中国大学MOOC 免费注册；中文讲授；页面只给视频标题与时长，未见字幕轨说明（未核对字幕）。",
+   "covers": "Lec 1 first introduction to database systems; Lec 2 structural abstraction and evolution of database systems; Lec 3 basic concepts of the relational model; Lec 4 relational algebra; Lec 5 relational calculus (501–504, 509–512); Lec 6 SQL overview (601–609); Lec 7 complex SQL queries and views (701–711); Lec 8 SQL and database integrity and security (801–815, including integrity constraint rules, assertions, triggers, discretionary/mandatory security); Lecs 9–10 embedded SQL (901–911, A01–A10).",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education (sponsored by the Ministry of Education, operated by Higher Education Press); page indicates the host platform is \"iCourse (Chinese University MOOC)\", 20 weeks, in progress, and actually watching videos requires free registration on iCourse/Chinese University MOOC; taught in Chinese; page gives only video titles and durations with no subtitle track info (subtitles not verified).",
    "publisher": "哈尔滨工业大学 / 国家高等教育智慧教育平台（开课平台：爱课程·中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第1讲（总第11讲）数据建模：型的概念、E-R 模型、联系与基数、Chen 方法与 Crow's Foot 方法及物资管理系统建模案例；第2讲（总第12讲）数据建模工程化方法 IDEF1X（独立/从属实体、标定/非标定联系、分类联系）与四个建模案例；第3讲（总第13讲）数据库设计过程（需求分析、概念/逻辑/物理数据库设计）；第4讲（总第14讲）函数依赖及其 Armstrong 公理、属性闭包、最小覆盖；第5讲（总第15讲）1NF/2NF/3NF/BCNF、多值依赖；第6讲（总第16讲）模式分解的无损连接与保持依赖检验、分解成 BCNF/3NF 的算法、第5范式。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲；开课平台为爱课程（中国大学MOOC），看视频需在该平台免费注册；中文讲授；未见字幕说明（未核对）。",
+   "covers": "Lec 1 (overall Lec 11) data modeling: concept of schema/type, E-R model, relationships and cardinality, Chen's notation and Crow's Foot notation with a materials management system modeling case; Lec 2 (overall Lec 12) engineering data modeling method IDEF1X (independent/dependent entities, identifying/non-identifying relationships, categorization relationships) with four modeling cases; Lec 3 (overall Lec 13) database design process (requirements analysis, conceptual/logical/physical database design); Lec 4 (overall Lec 14) functional dependencies and Armstrong's axioms, attribute closure, minimal cover; Lec 5 (overall Lec 15) 1NF/2NF/3NF/BCNF, multivalued dependencies; Lec 6 (overall Lec 16) lossless-join and dependency-preservation tests for schema decomposition, algorithms for decomposing into BCNF/3NF, 5NF.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education; hosted on iCourse (Chinese University MOOC), watching videos requires free registration on that platform; taught in Chinese; no subtitle note found (not verified).",
    "publisher": "哈尔滨工业大学 / 国家高等教育智慧教育平台（开课平台：爱课程·中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -151,7 +151,7 @@
  ],
  "topics": [
   {
-   "topic": "实体关系",
+   "topic": "Entity-relationship modeling",
    "stage": "core",
    "zh": [
     {
@@ -177,10 +177,10 @@
      "extent": "covered"
     }
    ],
-   "note": "弱实体、基数与 ER 图转关系模式在 zh1 第11–13讲合起来讲。；原zh1主线是个人搬运录像，补作者讲义：概念模型、ER设计和关系映射合起来覆盖实体联系及建模。；从概念到两种建模记号再到案例，覆盖实体关系建模本身；这是官方系列课的中篇，不在 r7-zh1 里。"
+   "note": "Weak entities, cardinality, and mapping ER diagrams to relational schemas are taught together in zh1 Lectures 11–13; original zh1's main track was a personal re-upload, so author lecture notes are added: conceptual modeling, ER design, and relational mapping together cover entity-relationship modeling; from concepts to two modeling notations and case studies, this covers entity-relationship modeling itself and is the middle part of the official course series not included in r7-zh1."
   },
   {
-   "topic": "关系代数",
+   "topic": "relational algebra",
    "stage": "core",
    "zh": [
     {
@@ -206,10 +206,10 @@
      "extent": "covered"
     }
    ],
-   "note": "en1 的目录没有独立关系代数章，英文这一项由 en2 补；en2 自述 notes 尚不完备，但该章正文完整。；配合原zh1第4讲，讲义的集合运算、专门关系运算与查询表达式实例提供完整中文纸面学习。；官方课把关系代数、元组/域演算与三者比较分成两讲逐节讲，转载第4–5讲标题与之相同，覆盖记在官方版名下。"
+   "note": "en1's table of contents has no standalone relational algebra chapter, so on the English side this item is supplemented by en2; en2 notes its lecture notes are still incomplete, but that chapter's body text is complete.; Pairing with Lecture 4 of original zh1, the handout's set operations, specialized relational operations, and query expression examples provide complete written Chinese study material.; The official course splits relational algebra, tuple/domain calculus, and their comparison into two lectures taught section by section; Lectures 4–5 of the re-upload have identical titles, and coverage is assigned to the official version."
   },
   {
-   "topic": "约束",
+   "topic": "constraints",
    "stage": "core",
    "zh": [
     {
@@ -235,10 +235,10 @@
      "extent": "covered"
     }
    ],
-   "note": "主键/外键、实体完整性与参照完整性；zh1 同时讲安全性，安全理论不在本节点范围。；配合原zh1第8讲，以完整性定义、SQL声明、实体/参照/用户约束和触发器覆盖概念与实现。；实体/参照/用户定义完整性、断言与触发器都有独立小节和示例，是完整的约束教学。"
+   "note": "Primary/foreign keys, entity integrity, and referential integrity; zh1 also teaches security, which is outside this node's scope; combined with original zh1 Lecture 8, integrity definitions, SQL declarations, entity/referential/user-defined constraints, and triggers cover concepts and implementation; entity/referential/user-defined integrity, assertions, and triggers each have dedicated subsections and examples, providing complete constraint instruction."
   },
   {
-   "topic": "规范化",
+   "topic": "normalization",
    "stage": "core",
    "zh": [
     {
@@ -264,10 +264,10 @@
      "extent": "covered"
     }
    ],
-   "note": "配合原zh1第14–16讲，公开讲义补充函数依赖、候选码、范式与分解推导。；函数依赖推导、范式判定与模式分解算法三讲连讲，含检验算法，比只讲定义的章节完整。"
+   "note": "Paired with original zh1 Lectures 14–16, public lecture notes supplement functional dependencies, candidate keys, normal forms, and decomposition derivations; three consecutive lectures cover FD inference, normal-form determination, and schema-decomposition algorithms including verification algorithms—more complete than chapters that only state definitions."
   },
   {
-   "topic": "查询与数据建模",
+   "topic": "querying & data modeling",
    "stage": "core",
    "zh": [
     {
@@ -298,7 +298,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：查询由 SQL 讲次覆盖，数据建模由 ER→逻辑→物理的设计过程覆盖。；查询用第3章实例及实验，建模用第7章需求、ER、逻辑和物理设计；配合原录像覆盖组合项两部分。；SQL 查询部分官方课逐节覆盖到子查询、空值与外连接、视图，并配 SQL Server 上机；数据建模部分见下一条 r7-zh2。；设计过程四个阶段各有小节与检查问题，补上 r7-zh1 不含的数据库设计流程。"
+   "note": "Combined item: querying is covered by SQL lectures, and data modeling is covered by the ER -> logical -> physical design process; querying uses Ch. 3 examples and labs, while modeling uses Ch. 7 requirements, ER, logical, and physical design—paired with existing videos to cover both parts of the combined item; the official course's SQL querying sections systematically cover subqueries, NULLs and outer joins, and views with SQL Server hands-on labs, while data modeling is in the next entry r7-zh2; all four design phases have subsections and check questions, filling in the database design workflow omitted by r7-zh1."
   }
  ],
  "routes": {
@@ -439,7 +439,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "数据建模、关系模型与SQL",
- "description": "实体关系、关系代数、约束、规范化、查询与数据建模。",
+ "description": "Entity-relationship modeling; relational algebra; constraints; normalization; querying & data modeling",
  "applied_additions": [
   "review/data-app-additions/D.1.1.json@349c658c13",
   "review/pi-additions/D.1.1.json@59e482af66"

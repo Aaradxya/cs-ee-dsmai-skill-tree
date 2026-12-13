@@ -2,12 +2,12 @@
  "id": "D.2.2",
  "resource": {
   "tier": "website",
-  "title": "Data Engineering Zoomcamp（DataTalks.Club 免费课程：逐模块视频 + 代码 + 作业 + 期末项目）",
+  "title": "Data Engineering Zoomcamp (DataTalks.Club free course: per-module videos + code + homework + capstone project)",
   "url": "https://datatalksclub.github.io/docs/courses/data-engineering-zoomcamp/curriculum/",
   "lang": "en",
   "free": true,
-  "access": "免费：课程文档、各模块视频（YouTube 播放列表，课程站链接）、GitHub 代码与作业、期末项目说明全部公开；按周自学，官方给的节奏约每周 10–15 小时。证书按课程站 Certification 页的条件（做项目 + 互评）申请，页面未写收费，故 free 记 true。注意：个别模块的工具随年度更换（2023 用 Mage，2025 起用 Kestra），旧视频里的工具可能与当前代码不一致，cohorts/2026 目录是当前版本。",
-  "covers": "按模块逐个对上简介：M1 Containerization & IaC（本地/GCP 环境，Docker + Postgres + Terraform）＝管线运行环境；M2 Workflow Orchestration（Kestra 编排「schedule, retry, backfill」的管线，数据落到 GCS 与 BigQuery）＋ dlt 摄取 workshop＝采集、转换与调度；M3 Data Warehouse（BigQuery，partitioning / clustering 做性能与成本优化）＝存储布局与仓；M4 Analytics Engineering（dbt staging/intermediate/mart 分层、测试与文档）＝转换建模与数据验证；M5 Batch Processing（Spark/PySpark + Dataproc）＝分布式批处理；M6 Streaming（Kafka、Kafka + Flink 流处理、schema registry 与序列化）＝消息队列与流处理；期末项目要求自建端到端管线。未覆盖：湖仓表格式（Iceberg/Delta/Hudi/Paimon）与开放数据湖表管理完全不涉及；事件时间/水位线/状态与端到端 exactly-once 语义只在 M6 的 Flink 部分带过，没有背压（backpressure）专题；课程页没有把『幂等』写入与重跑去重单列成一个主题（只在 orchestration 的 schedule/retry/backfill 语境里出现）。"
+  "access": "Free: course docs, module videos (YouTube playlist linked from course site), GitHub code and assignments, and final project specs are all public; self-paced weekly schedule, official pace ~10-15 hours/week. Certificate is issued per the course site's Certification page criteria (project + peer review) with no fee stated, so free is marked true. Note: tools in some modules change by cohort (Mage in 2023, Kestra from 2025), so older videos may differ from current code; cohorts/2026 is the current version.",
+  "covers": "Matched module-by-module against the summary: M1 Containerization & IaC (local/GCP setup, Docker + Postgres + Terraform) = pipeline runtime environment; M2 Workflow Orchestration (Kestra orchestrating \"schedule, retry, backfill\" pipelines landing data in GCS and BigQuery) + dlt ingestion workshop = ingestion, transformation, and scheduling; M3 Data Warehouse (BigQuery, partitioning/clustering for performance and cost optimization) = storage layout and warehousing; M4 Analytics Engineering (dbt staging/intermediate/mart layering, tests, and docs) = transformation modeling and data validation; M5 Batch Processing (Spark/PySpark + Dataproc) = distributed batch processing; M6 Streaming (Kafka, Kafka + Flink stream processing, schema registry, and serialization) = message queues and stream processing; the capstone project requires building an end-to-end pipeline. Not covered: lakehouse table formats (Iceberg/Delta/Hudi/Paimon) and open data-lake table management are not covered at all; event time/watermarks/state and end-to-end exactly-once semantics are only touched on in M6's Flink part, with no dedicated backpressure topic; the course page does not dedicate a standalone topic to \"idempotent\" writes and rerun deduplication (appearing only in the context of orchestration schedule/retry/backfill)."
  },
  "zh_alt": {
   "tier": "material",
@@ -15,8 +15,8 @@
   "url": "https://dblab.xmu.edu.cn/post/bigdata3/",
   "lang": "zh",
   "free": true,
-  "access": "教材官网写明「免费提供了全部配套资源的在线浏览和下载」，并提供讲义 PPT、学习指南、备课指南、上机习题、技术资料与授课视频（另见其『大数据课程公共服务平台』页）；纸质教材本身需购买，但配套讲义与实验资源免费。页面 2026-11-01 打开核对过（第 3 版，2020 年）。",
-  "covers": "按章覆盖简介的两块半：第 3 章 HDFS、第 4 章 HBase、第 5 章 NoSQL、第 6 章云数据库＝分布式存储与存储布局；第 7 章 MapReduce、第 8 章 Hadoop 再探讨、第 10 章 Spark（并配 Spark 入门教程）＝分布式批处理；第 9 章 Hive 数据仓库＝仓与 SQL 转换；第 11 章流计算与 Storm、第 12 章 Flink＝流处理框架；第 13 章图计算、第 14 章数据可视化。未覆盖：数据管线的编排与调度（幂等、重跑、回填）、消息队列（Kafka）及其语义、事件时间/水位线/状态/背压/端到端保证这些流处理语义细节、湖仓一体与表格式（Iceberg/Delta/Paimon），以及分区/文件格式层面的存储布局取舍。"
+  "access": "Textbook official website states it \"provides free online browsing and downloading of all companion resources\", offering lecture PPTs, study guides, teaching prep guides, lab exercises, technical materials, and lecture videos (see also its \"Big Data Course Public Service Platform\" page); the print textbook requires purchase, while companion notes and lab resources are free. Page opened and verified on 2026-11-01 (3rd ed., 2020).",
+  "covers": "Chapter-by-chapter coverage of two and a half sections of the summary: Ch. 3 HDFS, Ch. 4 HBase, Ch. 5 NoSQL, Ch. 6 Cloud Databases = distributed storage and storage layout; Ch. 7 MapReduce, Ch. 8 Hadoop Revisited, Ch. 10 Spark (with an intro Spark tutorial) = distributed batch processing; Ch. 9 Hive Data Warehouse = warehousing and SQL transformations; Ch. 11 Stream Computing & Storm, Ch. 12 Flink = stream processing frameworks; Ch. 13 Graph Computing, Ch. 14 Data Visualization. Not covered: data pipeline orchestration and scheduling (idempotency, reruns, backfills), message queues (Kafka) and their semantics, stream-processing semantic details (event time/watermarks/state/backpressure/end-to-end guarantees), lakehouse architectures and table formats (Iceberg/Delta/Paimon), and storage-layout tradeoffs at the partitioning/file-format level."
  },
  "courses": [
   {
@@ -47,7 +47,7 @@
    "school": "KTH Royal Institute of Technology",
    "course": "ID2221 Data Intensive Computing Platforms",
    "url": "https://id2221kth.github.io/schedule/",
-   "prereq_text": "（课程主页与 schedule 页均未列出先修要求；KTH 官方课程目录 kth.se/student/kurser/kurs/ID2221 拉取时 TLS 证书校验失败，未能核实是否存在先修说明）",
+   "prereq_text": "(Neither the course homepage nor the schedule page lists prerequisites; fetching KTH official catalog kth.se/student/kurser/kurs/ID2221 failed TLS verification, so prerequisite text there could not be verified.)",
    "prereq_kind": "unspecified",
    "mapped_ids": []
   },

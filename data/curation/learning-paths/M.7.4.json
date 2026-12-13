@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "随机近似（Stochastic Approximation）的 ODE 分析方法与收敛性概率基础；Robbins–Monro 算法与 Kiefer–Wolfowitz 算法的收敛性分析；Nemirovski–Juditsky–Lan–Shapiro 的随机凸优化稳健随机近似；约束随机凸优化的线性化邻近乘子随机近似。",
-   "access": "B 站免费观看，6 讲（约 17 小时），中文授课；由江苏省运筹学会官方账号上传，课程说明为主办单位联合举办、张立卫主讲；字幕未核对。",
+   "covers": "ODE analysis method and probabilistic foundations of convergence for Stochastic Approximation; convergence analysis of Robbins–Monro and Kiefer–Wolfowitz algorithms; Nemirovski–Juditsky–Lan–Shapiro robust stochastic approximation for stochastic convex optimization; linearized proximal multiplier stochastic approximation for constrained stochastic convex optimization.",
+   "access": "Free to watch on Bilibili, 6 lectures (approx. 17 hours), taught in Chinese; uploaded by the official account of the Operations Research Society of Jiangsu Province; description notes it was jointly organized by hosts and taught by Zhang Liwei; subtitles unchecked.",
    "publisher": "江苏省运筹学会／中国运筹学会数学规划分会／南京大学工程管理学院；主讲：张立卫（大连理工大学）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Td4y1V7uE/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "优化与深度学习、凸性、梯度下降、随机梯度下降、小批量随机梯度、动量法、AdaGrad、RMSProp、Adam 等训练优化器；补随机梯度的中文直观材料。",
-   "access": "免费在线阅读（中文），附可运行代码；偏深度学习训练，不是随机优化理论课。",
+   "covers": "Optimization and deep learning, convexity, gradient descent, stochastic gradient descent, minibatch SGD, momentum, AdaGrad, RMSProp, Adam, and other training optimizers; provides intuitive Chinese-language material on stochastic gradient methods.",
+   "access": "Free online reading (Chinese), with runnable code; focuses on deep learning training rather than a stochastic optimization theory course.",
    "publisher": "阿斯顿·张等（Dive into Deep Learning 中文版）",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/chapter_optimization/index.html",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "方差缩减法的概念与例子；只作入门，没有 SVRG／SAGA 的完整收敛分析。",
-   "access": "第三方转载，授权未核。B 站免费观看，单讲约 33 分钟，中文授课；上传者「北美统计人费小雪」非官方；字幕未核对。",
+   "covers": "Concepts and examples of variance reduction methods; introductory level only, without complete convergence analysis of SVRG/SAGA.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, single lecture approx. 33 minutes, taught in Chinese; uploader \"Beimei Tongjiren Fei Xiaoxue\" is unofficial; subtitles not verified.",
    "publisher": "北美统计人费小雪（B 站个人账号；讲者 Michel Bierlaire, EPFL）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1iw411P7mz/",
@@ -53,7 +53,7 @@
     "finding": "实际打开 B 站页，看到单讲标题与时长；只有入门介绍，没有 SVRG/SAGA 算法细节。"
    },
    "reupload": true,
-   "official_search": "原视频页（yt-dlp 读到）简介写明「YouTube /【方差缩减法 Variance reduction methods】——米歇尔·比尔莱尔（Michel Bierlaire，EPFL 教授）/ @徐芝兰」，即中文翻译/配音版搬运自 YouTube 上 Bierlaire 的英文讲座；未找到原作者或 EPFL 的官方中文版，也没有配套中文讲义。上传者「北美统计人费小雪」为个人账号。",
+   "official_search": "Original video page description (fetched via yt-dlp) states \"YouTube / [Variance reduction methods] -- Michel Bierlaire (EPFL Professor) / @XuZhilan,\" meaning it is a Chinese-translated/dubbed re-upload from Bierlaire's English lecture on YouTube; no official Chinese version from the original author or EPFL was found, nor any accompanying Chinese lecture notes. Uploader \"Beimei Tongjiren Feixiaoxue\" is a personal account.",
    "updated_by": [
     "review/pi-additions/M.7.4.json"
    ]
@@ -61,13 +61,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "ELE522: Large-Scale Optimization for Data Science (Yuxin Chen, Princeton University) — 公开讲义",
+   "title": "ELE522: Large-Scale Optimization for Data Science (Yuxin Chen, Princeton University) — public lecture notes",
    "url": "https://yuxinchen2020.github.io/ele522_optimization/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程主页与 Lectures 页公开全部讲义 PDF：'Stochastic gradient methods'（收敛率）、'Variance reduction for stochastic optimization'（SVRG/SAGA 分析）、subgradient/proximal/ADMM、saddle-escaping 等。",
-   "access": "Princeton 课程主页与 Lectures 页公开讲义 PDF；免费；英文。",
+   "covers": "Course homepage and Lectures page publicly provide all lecture note PDFs: 'Stochastic gradient methods' (convergence rates), 'Variance reduction for stochastic optimization' (SVRG/SAGA analysis), subgradient/proximal/ADMM, saddle-escaping, etc.",
+   "access": "Princeton course homepage and Lectures page publicly provide lecture note PDFs; free; in English.",
    "publisher": "Yuxin Chen（Princeton University）",
    "evidence": {
     "url": "https://yuxinchen2020.github.io/ele522_optimization/",
@@ -83,8 +83,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "3.1 Motivation（用带噪观测求 h(θ)=0 的根）；3.2 Robbins–Monro algorithm（递推式、步长条件、二次均值收敛证明、与固定点迭代的关系）。",
-   "access": "作者主页免费 PDF（课程讲义，讲师 Francis Bach，笔记 Yichen Liu/Rui Li），英文；单一讲次，不是整门随机优化课。",
+   "covers": "3.1 Motivation (finding roots of h(θ)=0 using noisy observations); 3.2 Robbins–Monro algorithm (recurrence relation, step-size conditions, proof of mean-square convergence, relation to fixed-point iteration).",
+   "access": "Free PDF on the author's homepage (lecture notes; instructor Francis Bach, scribed by Yichen Liu / Rui Li), in English; single lecture, not a full stochastic optimization course.",
    "publisher": "Francis Bach（INRIA / ENS），Orsay 硕士课程 Statistical machine learning and convex optimization",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Topics in Stochastic Programming — Alexander Shapiro（Georgia Tech，作者主页免费 PDF）",
+   "title": "Topics in Stochastic Programming — Alexander Shapiro (Georgia Tech, free PDF on author's homepage)",
    "url": "https://sites.gatech.edu/alexander-shapiro/files/2021/03/core.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 1 章 Introduction；第 2 章 Two Stage Problems（一般形式、min/expectation 可交换性、决策规则、SAA 方法、minimax 分析、一致风险度量与风险厌恶优化、期望约束、矩问题、模糊机会约束）；第 3 章 Multistage Problems（风险中性形式、多阶段线性规划）等。含收敛性与样本复杂度分析。",
-   "access": "作者 Georgia Tech 主页免费 PDF（约 100 页讲义式专着草稿），英文；无需注册。",
+   "covers": "Ch. 1 Introduction; Ch. 2 Two Stage Problems (general formulation, interchangeability of min and expectation, decision rules, SAA method, minimax analysis, coherent risk measures and risk-averse optimization, expectation constraints, moment problems, ambiguous chance constraints); Ch. 3 Multistage Problems (risk-neutral formulation, multistage linear programming), etc. Includes convergence and sample complexity analysis.",
+   "access": "Free PDF on the author's Georgia Tech homepage (approx. 100-page lecture-note monograph draft), in English; no registration required.",
    "publisher": "Alexander Shapiro（Georgia Institute of Technology, School of Industrial & Systems Engineering）",
    "reupload": false,
    "evidence": {
@@ -121,8 +121,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "1.5.3 与 4.4 随机优化问题（期望形式的目标、用足够多样本得到有限和形式的近似目标及应用举例）；8.7 随机优化算法：随机梯度下降、收敛性分析、8.7.4 方差减小技术。",
-   "access": "作者课程主页公开的教材 PDF，免费下载；纸质版由高等教育出版社出版。",
+   "covers": "1.5.3 & 4.4 Stochastic Optimization Problems (expectation-form objectives, finite-sum approximations via sufficiently many samples, and application examples); 8.7 Stochastic Optimization Algorithms: stochastic gradient descent, convergence analysis, 8.7.4 variance reduction techniques.",
+   "access": "Textbook PDF publicly available on the author's course homepage, free to download; print edition published by Higher Education Press.",
    "publisher": "北京大学文再文课题组（作者主页）",
    "reupload": false,
    "evidence": {
@@ -140,8 +140,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "随机梯度下降、一般凸与强凸情形的收敛性分析、方差减小技术（SAG、SAGA、SVRG）。",
-   "access": "作者主页免费课件 PDF，中文。",
+   "covers": "Stochastic gradient descent, convergence analysis for general convex and strongly convex cases, and variance reduction techniques (SAG, SAGA, SVRG).",
+   "access": "Free slide PDFs on the author's homepage, in Chinese.",
    "publisher": "北京大学文再文",
    "reupload": false,
    "evidence": {
@@ -159,8 +159,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第6章补随机规划模型与求解；收敛分析配文再文公开课件第25讲第3节，组成独立中文路线。",
-   "access": "正版中文纸书；出版社公开目录已核对，完整正文需购买。本轮未购买或通读正文。",
+   "covers": "Ch. 6 supplements stochastic programming models and solution methods; convergence analysis is paired with Lec 25 Section 3 of Zaiwen Wen's public slides to form an independent Chinese-language track.",
+   "access": "Licensed Chinese print book; publisher's public table of contents verified, complete text requires purchase. Not purchased or read end-to-end in this round.",
    "publisher": "出版社官方图书页面",
    "evidence": {
     "url": "https://wz.dutp.cn/index/product/detail.html?id=3887",
@@ -177,8 +177,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "第 1 讲（约 67 分钟）：信息不完整时先决策、后观察、再修正；随机规划/鲁棒优化/预测优化的区别。第 2 讲（约 52 分钟）：两阶段随机规划的时间结构、场景结构、共享第一阶段变量与各场景独立第二阶段，Benders/L-shaped 分解。第 3 讲（约 57 分钟）：概率层+工程层+计算层，蒙特卡洛抽样→SAA→场景缩减→确定性等价模型→L-shaped 求解，机会约束与数据驱动。",
-   "access": "B 站免费观看；中文课堂录像（封面为中文课堂与中文幻灯片「未来不确定？随机规划求解」），讲解语言未逐字核听，字幕未核；上传者为「Wooden_ZHANG」（运筹优化与数据科学），非大学官方账号。",
+   "covers": "Lecture 1 (~67 min): deciding first under incomplete information, observing later, and taking recourse; differences between stochastic programming, robust optimization, and predict-then-optimize. Lecture 2 (~52 min): temporal structure and scenario structure of two-stage stochastic programming, shared first-stage variables and independent second-stage per scenario, Benders/L-shaped decomposition. Lecture 3 (~57 min): probability layer + engineering layer + computational layer, Monte Carlo sampling → SAA → scenario reduction → deterministic equivalent model → L-shaped solving, chance constraints, and data-driven approaches.",
+   "access": "Free to watch on Bilibili; Chinese classroom recording (cover shows Chinese classroom and Chinese slide titled \"Future Uncertain? Stochastic Programming Solutions\"), spoken language not verified word-for-word, subtitles unchecked; uploader \"Wooden_ZHANG\" (operations research optimization and data science), not an official university account.",
    "publisher": "Wooden_ZHANG（B 站个人教学账号）",
    "reupload": false,
    "official_search": "",
@@ -197,8 +197,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "随机规划与 SAA 的基本思想（用样本均值估计期望目标函数）、两阶段随机规划的背景、全局 Lipschitz 条件下用 Gärtner–Ellis 大偏差定理建立最优值的指数收敛性、极小极大随机规划的类似收敛结果；含定理陈述与证明步骤。",
-   "access": "河南科学开放获取 PDF，免费；中文正文；无视频/字幕问题。",
+   "covers": "Basic idea of stochastic programming and SAA (estimating expected objective functions with sample averages), background on two-stage stochastic programming, establishing exponential convergence of optimal values under global Lipschitz conditions using the Gärtner–Ellis large deviation theorem, and analogous convergence results for minimax stochastic programming; includes theorem statements and proof steps.",
+   "access": "Open-access PDF in Henan Science, free; Chinese main text; no video/subtitle issues.",
    "publisher": "刘晋纹、韩有攀（西安工程大学理学院）；《河南科学》2021 年第 39 卷第 6 期",
    "reupload": false,
    "official_search": "",
@@ -217,11 +217,11 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "27 讲完整课程录像（分 P「01. 随机规划基础课程 - 第01讲」至「第27讲」，无小节标题）：按随机规划导论组织，可配合上述三讲与 SAA 收敛材料做系统学习。",
-   "access": "第三方转载，授权未核。B 站免费观看；上传者「兴趣使然的现代人」为知识策展账号，属第三方搬运；中文课堂录像（封面为中文黑板授课「随机规划：理论与应用」），讲解语言未逐字核听，字幕未核；未识别授课教师与官方课程页，授权未核。",
+   "covers": "27 complete lecture recordings (parts \"01. Foundations of Stochastic Programming - Lecture 01\" through \"Lecture 27\", no section titles): structured as an introduction to stochastic programming, usable alongside the three lectures above and SAA convergence materials for systematic study.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili; uploader \"Xingqu Shiran de Xiandairen\" is a knowledge-curation account performing third-party re-uploads; Chinese classroom recording (cover shows Chinese blackboard lecture \"Stochastic Programming: Theory and Applications\"), spoken language not verified word-for-word by listening, subtitles not verified; instructor and official course page not identified, license unverified.",
    "publisher": "原课未署名；B 站上传：兴趣使然的现代人（第三方）",
    "reupload": true,
-   "official_search": "已用 B 站搜索与 Tavily 查「2016 随机规划 导论 课程 27讲」「随机规划基础课程」；未找到可访问的官方课程页或授课教师署名，故按第三方转载登记，不作为唯一覆盖证据。",
+   "official_search": "Used Bilibili search and Tavily to search for \"2016 Stochastic Programming Introduction Course 27 lectures\" and \"Foundations of Stochastic Programming course\"; no accessible official course page or instructor attribution was found, so it is registered as a third-party re-upload and not used as sole coverage evidence.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1ift8zaEAt/",
     "location": "视频选集：01–27「随机规划基础课程 - 第XX讲」，每讲约 1.5 小时；封面为中文黑板授课「随机规划：理论与应用」",
@@ -232,7 +232,7 @@
  ],
  "topics": [
   {
-   "topic": "随机梯度",
+   "topic": "Stochastic gradient",
    "stage": "core",
    "zh": [
     {
@@ -244,14 +244,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Stochastic gradient methods（收敛率）",
+     "section": "Stochastic gradient methods (convergence rates)",
      "extent": "covered"
     }
    ],
-   "note": "中文 D2L 给 SGD／小批量 SGD 的直观与代码；英文 ELE522 给收敛率分析。中文没有把 D2L 当成理论课。"
+   "note": "Chinese D2L gives intuition and code for SGD / minibatch SGD; English ELE522 gives convergence-rate analysis. Chinese does not treat D2L as a theory course."
   },
   {
-   "topic": "随机逼近",
+   "topic": "stochastic approximation",
    "stage": "core",
    "zh": [
     {
@@ -263,19 +263,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "课程讲义没有 Robbins–Monro 随机逼近的经典处理",
+     "section": "Course lecture notes lack the classical treatment of Robbins–Monro stochastic approximation",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Lecture 3：3.1 Motivation；3.2 Robbins-Monro algorithm（步长条件与二次均值收敛）",
+     "section": "Lecture 3: 3.1 Motivation; 3.2 Robbins-Monro algorithm (step-size conditions and mean-square convergence)",
      "extent": "covered"
     }
    ],
-   "note": "中文南京大学暑期班由张立卫主讲，完整讲 Robbins–Monro／Kiefer–Wolfowitz 与 ODE 分析；英文 ELE522 的讲义列表没有这一主题，故英文 partial。；这一讲从「只能用带噪样本求根」出发导出 Robbins–Monro 递推，给出步长条件与收敛证明，正是简介里「随机逼近」的经典内容；虽然只是一讲，但有完整推导，符合「官方文档补一个具体知识点」。"
+   "note": "The Chinese NJU summer school taught by Zhang Liwei thoroughly covers Robbins–Monro / Kiefer–Wolfowitz and ODE analysis; the English ELE522 lecture list lacks this topic, so English is partial; this lecture starts from \"root-finding using only noisy samples\" to derive the Robbins–Monro recursion and gives step-size conditions and a convergence proof, which is the classic content of \"stochastic approximation\" in the description; although only one lecture, it contains complete derivations and meets the criterion of \"official/lecture docs filling in one specific knowledge point\"."
   },
   {
-   "topic": "方差缩减",
+   "topic": "variance reduction",
    "stage": "core",
    "zh": [
     {
@@ -301,10 +301,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有 33 分钟入门单讲，没有 SVRG／SAGA 的算法与收敛分析；英文 ELE522 有完整讲义。；北大文再文的课件与免费教材 8.7.4 专讲方差减小技术；pi 判定中文没有成体系材料并改读英文，此条推翻其跨语言补充。；教材对应小节。"
+   "note": "Chinese only had a 33-minute introductory lecture without SVRG/SAGA algorithms and convergence analysis; English ELE522 has complete lecture notes; PKU Wen Zaiwen's slides and free textbook Section 8.7.4 are dedicated to variance-reduction techniques; pi had judged there were no systematic Chinese materials and routed to English, and this entry overturns that cross-language supplement; corresponding textbook subsection."
   },
   {
-   "topic": "随机规划与收敛分析",
+   "topic": "stochastic programming & convergence analysis",
    "stage": "core",
    "zh": [
     {
@@ -336,7 +336,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "随机梯度／方差缩减的收敛分析；没有 scenario/SAA 随机规划",
+     "section": "Convergence analysis of stochastic gradient / variance reduction; no scenario/SAA stochastic programming",
      "extent": "partial"
     },
     {
@@ -345,7 +345,7 @@
      "extent": "covered"
     }
    ],
-   "note": "此项组合「随机规划」与「收敛分析」：收敛分析中英文都有（zh1、en1），但 scenario／sample average approximation 的随机规划两边都没有；故两边都 partial，不假报 covered。；两阶段/多阶段随机规划的建模、SAA 近似及其收敛与 minimax 误差分析都在正文里，作者是该领域标准教材的作者，覆盖「随机规划与收敛分析」两半。；中文能学到期望形式的随机优化模型、用样本近似目标函数以及随机梯度法的收敛分析；两阶段补偿模型等经典随机规划内容中文仍没有找到，这一半保留英文 Shapiro 讲义的跨语言补充。；补上「收敛分析」这一半的中文课程级材料：此前中文只有 d2l 的优化算法章节（讲算法与直觉，不含收敛定理）与刘浩洋等教材的章节索引，这一讲把 SGD 在凸 / 强凸可微两种假设下的收敛结论与证明框架直接写在中文课件里。但「随机规划」那一半（两阶段、追索函数、机会约束、样本平均近似 SAA 及其收敛）本轮仍未找到可打开的中文教学，故整条只记 partial，不据此关闭缺口。；现有免费文再文课件给随机梯度的凸/强凸收敛分析，新教材补不同于SGD的随机规划模型与算法；两者共同覆盖组合知识项。；现有中文 zh1 是张立卫的随机近似/随机凸优化课程，讲 ODE 收敛分析与 Robbins–Monro，但没有 scenario/SAA 随机规划模型；付费的庞丽萍、肖现涛《最优化方法》第 6 章才把随机规划模型、两阶段/多阶段与算法串起来。Wooden_ZHANG 三讲把「先决策后观察再修正」、两阶段场景结构、Benders/L-shaped、SAA 与机会约束讲成一条建模到求解的线；刘晋纹、韩有攀的开放获取论文再给 SAA 最优值的指数收敛定理与证明。两者与 zh1 的随机近似收敛分析组合后，随机规划模型、SAA 算法与收敛分析都有免费中文材料，付费书只留作备选。"
+   "note": "This item combines \"stochastic programming\" and \"convergence analysis\": both Chinese and English have convergence analysis (zh1, en1), while both lacked stochastic programming with scenarios / sample average approximation, so both were partial without overclaiming covered; formulation, SAA approximation, and convergence/minimax error analysis of two-stage/multi-stage stochastic programming are all in the body text by the author of a standard textbook in the field, covering both halves of \"stochastic programming and convergence analysis\"; in Chinese, learners can study expectation-form stochastic optimization models, sample approximations of objectives, and convergence analysis of stochastic gradient methods, while classical stochastic programming such as two-stage recourse models was still missing in Chinese, so that half retained the cross-language supplement of Shapiro's English notes; fills in Chinese course-level material for the \"convergence analysis\" half: previously Chinese only had d2l's optimization-algorithm chapters (algorithms and intuition without convergence theorems) and chapter indices of Liu Haoyang et al.'s textbook, whereas this lecture puts convergence conclusions and proof frameworks for SGD under both convex and strongly convex smooth assumptions directly in Chinese slides. However, the \"stochastic programming\" half (two-stage, recourse functions, chance constraints, SAA and its convergence) still had no accessible Chinese instruction this round, so the entry remains partial without closing the gap; existing free Wen Zaiwen slides provide convex/strongly convex convergence analysis for SGD, while the new textbook adds stochastic programming models and algorithms distinct from SGD—together covering the combined item; existing Chinese zh1 is Zhang Liwei's stochastic approximation / stochastic convex optimization course covering ODE convergence analysis and Robbins–Monro without scenario/SAA stochastic programming models, whereas paid Pang Liping & Xiao Xiantao's Optimization Methods Ch. 6 connected stochastic programming models, two-stage/multi-stage formulations, and algorithms. Wooden_ZHANG's three lectures turn \"decide first, observe, then recourse\", two-stage scenario structures, Benders/L-shaped, SAA, and chance constraints into a thread from modeling to solving, and Liu Jinwen & Han Youpan's open-access paper gives the exponential convergence theorem and proof for SAA optimal values. Together with zh1's stochastic-approximation convergence analysis, stochastic programming models, SAA algorithms, and convergence analysis all have free Chinese materials, leaving the paid book as an optional backup."
   }
  ],
  "routes": {
@@ -608,7 +608,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "随机优化",
- "description": "随机梯度、随机逼近、方差缩减、随机规划与收敛分析。",
+ "description": "Stochastic gradient; stochastic approximation; variance reduction; stochastic programming & convergence analysis",
  "applied_additions": [
   "review/pi-additions/M.7.4.json@d71e735a91",
   "review/main-additions/M.7.4.json@cac521897d",

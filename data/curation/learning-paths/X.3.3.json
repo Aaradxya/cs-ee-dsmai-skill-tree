@@ -1,7 +1,7 @@
 {
  "id": "X.3.3",
  "name": "科学机器学习与可微仿真",
- "description": "物理约束学习、神经算子、反问题、可微求解与科学验证。",
+ "description": "Physics-informed learning; neural operators; inverse problems; differentiable solvers & scientific validation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "中文文档：MindSpore Flow（PINN、FNO 等科学计算模型与案例）、Earth、Chemistry 等组件；可用于跑通 PINN/FNO 求解 PDE 的示例，但不讲反问题、伴随方法与可微求解的系统理论。",
-   "access": "免费阅读；运行示例需安装 MindSpore 与 MindSpore Science。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）（角色复核：按实际内容，本条为分步教程/产品文档，原记 primary。）",
+   "covers": "Chinese documentation: MindSpore Flow (scientific computing models and examples such as PINN and FNO), Earth, Chemistry, and other components; useful for running PINN/FNO PDE-solving demos, though it does not cover inverse problems, adjoint methods, or systematic theory of differentiable solvers.",
+   "access": "Free to read; running examples requires installing MindSpore and MindSpore Science. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.) (Role review: based on actual content, this entry is a step-by-step tutorial/product doc, originally marked primary.)",
    "publisher": "昇思 MindSpore 社区",
    "evidence": {
     "url": "https://www.mindspore.cn/mindscience/docs/zh-CN/master/index.html",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "中文系统综述：先讲偏微分方程智能求解的发展历程，再「从反演未知偏微分方程与求解已知偏微分方程两个角度展开」，其中反演部分讲恢复方程与参数反演；求解部分按损失函数构建方式分三类——数据驱动、物理约束（PINN 式，把控制方程加进损失）、物理驱动（纯物理约束、不用标签数据），并横向比较全连接/卷积/循环等网络结构，最后给应用场景与展望（参考文献 102 篇）。",
-   "access": "《力学学报》官网免费阅读摘要与 HTML 全文（本轮读的是摘要与英文摘要）；中文；属同行评议综述，无配套代码与作业。",
+   "covers": "Systematic Chinese survey: begins with the development history of AI-based PDE solving, then 'unfolds from two angles: inverting unknown PDEs and solving known PDEs', where inversion covers equation recovery and parameter inversion; solving methods are grouped into three categories by loss construction—data-driven, physics-constrained (PINN-style, adding governing equations to the loss), and physics-driven (pure physics constraints without labeled data)—followed by a horizontal comparison of fully connected/convolutional/recurrent architectures, and concluding with application scenarios and outlook (102 references).",
+   "access": "Abstract and HTML full text free to read on the official Chinese Journal of Theoretical and Applied Mechanics website (abstract and English abstract read in this round); in Chinese; peer-reviewed survey with no companion code or assignments.",
    "publisher": "《力学学报》（中国力学学会/中国科学院力学研究所主办）",
    "reupload": false,
    "evidence": {
@@ -60,13 +60,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "NeuralOperator: Neural Operators in PyTorch（官方文档 v2.0.0，含 Fourier Neural Operator 官方实现与 Quickstart 教程）",
+   "title": "NeuralOperator: Neural Operators in PyTorch (official documentation v2.0.0, with official Fourier Neural Operator implementation and Quickstart tutorial)",
    "url": "https://neuraloperator.github.io/dev/index.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "神经算子的定义与动机（学习函数空间之间的映射、分辨率无关）、库内包含的算子结构（Fourier Neural Operator 官方实现等）、以及完整 Quickstart 工作流：加载数据 → 构建 neural operator → 训练 → 保存模型，另有 Examples 与安装说明。",
-   "access": "官方文档免费、无注册；英文；含可运行代码示例。",
+   "covers": "Definition and motivation of neural operators (learning mappings between function spaces, resolution invariance), operator architectures included in the library (official Fourier Neural Operator implementation, etc.), and the full Quickstart workflow: load data → build neural operator → train → save model, plus Examples and installation instructions.",
+   "access": "Official documentation is free, no registration required; English; includes runnable code examples.",
    "publisher": "NeuralOperator 项目（PyTorch Ecosystem，FNO 作者团队的官方实现库）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "成体系的中文主线，按「物理约束 → 可微物理 → 反演 → 不确定性」的整合紧密度递增排列：2 概述、3 监督学习、4 物理损失、5 PINN 优化 Burgers 方程、6 物理损失的讨论；**7 可微分物理介绍（把数值求解器的每个算子做成可微、用反向传播让梯度在模拟器与网络之间流动、雅可比矩阵）、8 用 DP 梯度优化 Burgers、9 讨论、10 可微分流体模拟、11 把 DP 整合进神经网络、12 用深度学习减少数值误差**；13 利用神经网络求解逆问题、14 讨论；15–16 强化学习入门与用 RL 控制 Burgers；17 尺度不变量和反演、18 比较不同优化器、19 尺度不变物理训练、20 用尺度不变更新学习反演热传导、21 半逆梯度、22 耦合振子、23 讨论；24 后验推断简介、25 用贝叶斯神经网络的 RANS 翼型流动；26 其他主题、27 模型简化和时间序列、28 GAN、29 非结构化网格与无网格方法、30 展望。",
-   "access": "第三方转载，授权未核。第三方中文译本，译者与授权未核；译文有机器翻译痕迹。原书公开，可对照英文原文；本链接不是TUM官方中文版本。正文和示例可免费阅读。",
+   "covers": "A systematic Chinese main track ordered by increasing tightness of integration (\"physics constraints → differentiable physics → inverse problems → uncertainty\"): 2 Overview, 3 Supervised Learning, 4 Physics Loss, 5 Optimizing Burgers' Equation with PINNs, 6 Discussion on Physics Loss; **7 Introduction to Differentiable Physics (making every operator of a numerical solver differentiable, using backpropagation to let gradients flow between simulator and network, Jacobian matrices), 8 Optimizing Burgers with DP Gradients, 9 Discussion, 10 Differentiable Fluid Simulation, 11 Integrating DP into Neural Networks, 12 Reducing Numerical Errors with Deep Learning**; 13 Solving Inverse Problems with Neural Networks, 14 Discussion; 15–16 Intro to Reinforcement Learning and Controlling Burgers with RL; 17 Scale Invariants and Inversion, 18 Comparing Optimizers, 19 Scale-Invariant Physics Training, 20 Learning Inverse Heat Conduction with Scale-Invariant Updates, 21 Half-Inverse Gradients, 22 Coupled Oscillators, 23 Discussion; 24 Introduction to Posterior Inference, 25 RANS Airfoil Flow with Bayesian Neural Networks; 26 Other Topics, 27 Model Reduction and Time Series, 28 GANs, 29 Unstructured Meshes and Meshfree Methods, 30 Outlook.",
+   "access": "Third-party re-upload; license unverified. Third-party Chinese translation, translator and license unverified; translation shows traces of machine translation. Original book is public and can be cross-referenced against the English original; this link is not an official TUM Chinese version. Main text and examples are free to read.",
    "publisher": "原书 Physics-Based Deep Learning（TUM 基于物理的仿真小组，Nils Thuerey 等）；中文译本托管于 topcfd.cn 的《基于物理的深度学习》电子书栏目",
    "reupload": true,
    "evidence": {
@@ -94,7 +94,7 @@
     "finding": "实际打开首页读到完整 32 章目录与全书说明，确认它是覆盖「物理损失/PINN（4–6）→ 可微分物理（7–12）→ 反问题与反演（13、17–22）→ 不确定性（24–25）」的成体系教材，且明确以 notebook 为教学载体，符合该语言「主教材」的条件。随后另开第 7 章正文核对（见下条 evidence）。"
    },
    "added_by": "review/final-additions/X.3.3.json",
-   "official_search": "已查TUM原书 physicsbaseddeeplearning.org（官方英文）与MindSpore/PaddleScience官方中文教程；未核到官方授权中译本，第三方中译仅作可微物理补充。",
+   "official_search": "Checked the original TUM book physicsbaseddeeplearning.org (official English) and official Chinese tutorials from MindSpore/PaddleScience; no officially authorized Chinese translation was verified, so the third-party Chinese translation serves only as a supplement for differentiable physics.",
    "updated_by": [
     "review/publication-additions/X.3.3.json"
    ]
@@ -107,8 +107,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "神经算子的「原理 + 跑通」最小闭环：概述先点明经典网络只在有限维空间映射、只能学到与特定离散化相关的解，而 FNO 学习无限维函数空间映射、可直接学「任意函数参数 → 解」的映射因而泛化更强（并给出原论文 FNO for Parametric PDEs 的出处）；再给一维 Burgers 方程（含粘性项 ν）与 u0 ↦ u(·,t) 的映射设定；然后逐步：关键接口导入 → 创建数据集 → 构建模型（mindscience.models 的 FNO1D）→ 优化器（warmup + 余弦退火）→ 模型训练（train.py 脚本 / 中英文 Jupyter 逐行跑训练与验证）→ 结果展示（t∈(0,3] 的数值解与各时刻切片）；最后是接口说明表（FNO1D、RelativeRMSELoss 相对 MSE 误差、UnsteadyFlowWithLoss 非稳态流损失）。",
-   "access": "免费中文网页，无需注册；中文；代码可运行需安装 MindSpore 与 MindSpore Science（Ascend/GPU/CPU 环境）。有中文版与英文版 Jupyter Notebook。",
+   "covers": "Minimal closed loop of 'principles + end-to-end execution' for neural operators: the overview first notes that classical networks map only between finite-dimensional spaces and learn solutions tied to a specific discretization, whereas FNO learns mappings between infinite-dimensional function spaces and directly learns 'arbitrary function parameters → solution' for stronger generalization (citing the original paper FNO for Parametric PDEs); then formulates the 1D Burgers equation (with viscosity ν) and the mapping u0 ↦ u(·,t); followed step by step by: importing key APIs → creating the dataset → building the model (FNO1D from mindscience.models) → optimizer (warmup + cosine annealing) → model training (train.py script / Chinese and English Jupyter notebooks running training and validation line by line) → results visualization (numerical solution for t∈(0,3] and time slices); and finally an API reference table (FNO1D, RelativeRMSELoss, UnsteadyFlowWithLoss).",
+   "access": "Free Chinese webpage, no registration required; in Chinese; runnable code requires installing MindSpore and MindSpore Science (Ascend/GPU/CPU environment). Includes both Chinese and English Jupyter Notebooks.",
    "publisher": "昇思 MindSpore 社区（MindSpore Science 官方文档）",
    "reupload": false,
    "evidence": {
@@ -129,8 +129,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "比单案例更完整的神经算子讲解：1 背景简介（PDE 反复求解的代价、经典网络只能学与特定离散化相关的解 → 神经算子学与网格无关的无限维算子，FNO 直接在傅里叶空间参数化积分核，论文在 Burgers/Darcy/Navier-Stokes 上验证，首次做到零样本超分辨、比传统求解器快三个数量级）；2 模型原理（积分算子限制为卷积、在傅里叶域用线性变换实例化、与离散化无关地共享网络参数；训练/推理流程：X[w,h] → Y[w,h] 与真值算 LpLoss 或 H1 损失）；3 TFNO 训练 Darcy-flow（数据集：1000 条 16×16 训练、另给 32×32 测试；SupervisedConstraint 构建、模型、学习率与优化器、评估器、训练评估、模型导出与推理）；4 UNO 同流程；5 SFNO 训练球面浅水方程（SWE）；6 结果展示（TFNO/UNO 的预测 vs 真值、SFNO 的预测 vs 真值）。",
-   "access": "免费中文网页（Read the Docs），无需注册；中文；代码在 PaddleScience 仓库（examples/neuraloperator），需装 PaddlePaddle 与 PaddleScience。原文数据集描述写作「1000 条 16x16 分辨率大小的训练数据；50 条 32x32 和 50 条 32x32 分辨率大小的测试数据」，两个测试分辨率重复，疑为笔误，本轮未核到仓库配置里的真实分辨率。",
+   "covers": "More complete coverage of neural operators than a single case study: 1 Background (cost of repeated PDE solves; classical networks only learn discretization-specific solutions → neural operators learn discretization-invariant infinite-dimensional operators; FNO parameterizes the integral kernel directly in Fourier space, validated in the paper on Burgers/Darcy/Navier-Stokes, achieving zero-shot super-resolution and three orders of magnitude speedup over traditional solvers); 2 Model principles (restricting the integral operator to convolution, instantiating it via linear transformations in the Fourier domain, sharing network parameters independently of discretization; train/inference pipeline: X[w,h] → Y[w,h] evaluated with LpLoss or H1 loss against ground truth); 3 TFNO training on Darcy-flow (dataset: 1,000 samples at 16×16 for training, 32×32 for testing; SupervisedConstraint setup, model, learning rate and optimizer, evaluator, training/evaluation, model export and inference); 4 UNO with the same workflow; 5 SFNO training on spherical shallow water equations (SWE); 6 Results display (TFNO/UNO predictions vs. ground truth, SFNO predictions vs. ground truth).",
+   "access": "Free Chinese webpage (Read the Docs), no registration required; in Chinese; code in the PaddleScience repository (examples/neuraloperator), requires installing PaddlePaddle and PaddleScience. Dataset description reads \"1000 training samples at 16x16 resolution; 50 test samples at 32x32 and 50 test samples at 32x32 resolution\"—the repeated test resolution appears to be a typo, and actual repo config resolution was unchecked in this round.",
    "publisher": "飞桨 PaddleScience 官方文档（PaddlePaddle / 百度）",
    "reupload": false,
    "evidence": {
@@ -148,11 +148,11 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "课程级的中文可听材料，讲次按算子学习成体系排列：1 课程介绍、2–3 深度学习简介、4 偏微分方程在科学中的重要性、5 基于物理信息的神经网络介绍、6–7 PINN 限制和扩展 1–2、8–9 PINN 理论 1–2、**10–11 算子学习介绍 1–2、12 卷积神经算子（CNO）、13 傅里叶神经算子（FNO）、14 谱神经算子与 DeepONet、15 时间依赖神经算子、16 大规模神经算子、17 注意力作为神经算子、18 窗口注意力与缩放定律**、19–20 混合工作流 1–2、**21 神经微分方程**、22 扩散模型导论、23 JAX、**24 符号回归与模型发现**、25–26 AI 在化学和生物学中的应用。",
-   "access": "第三方转载，授权未核。B站免费播放，中文配音（标题与简介写明「中文配音」；未说明是人工配音还是合成配音，本轮未播放核对音轨与术语准确性）；上传者账号 Fentwer，页面标注「自制」（copyright=1），但实际是把 ETH Zürich 的英文课程配成中文，属二次加工；字幕情况未核对。",
+   "covers": "Course-level listenable Chinese material with lectures systematically arranged around operator learning: 1 Course Introduction, 2-3 Introduction to Deep Learning, 4 Importance of PDEs in Science, 5 Introduction to Physics-Informed Neural Networks, 6-7 PINN Limitations and Extensions 1-2, 8-9 PINN Theory 1-2, **10-11 Introduction to Operator Learning 1-2, 12 Convolutional Neural Operators (CNO), 13 Fourier Neural Operators (FNO), 14 Spectral Neural Operators and DeepONet, 15 Time-Dependent Neural Operators, 16 Large-Scale Neural Operators, 17 Attention as a Neural Operator, 18 Window Attention and Scaling Laws**, 19-20 Hybrid Workflows 1-2, **21 Neural Differential Equations**, 22 Introduction to Diffusion Models, 23 JAX, **24 Symbolic Regression and Model Discovery**, 25-26 AI Applications in Chemistry and Biology.",
+   "access": "Third-party re-upload; license unverified. Free playback on Bilibili, Chinese dub (title and description specify \"Chinese dub\"; does not state whether human-dubbed or synthetic, audio track and terminology accuracy not verified by playback in this round); uploader account Fentwer has the page marked \"self-made\" (copyright=1), but it is actually an ETH Zürich English course dubbed into Chinese, making it a derivative work; subtitle status not verified.",
    "publisher": "B站个人账号 Fentwer（自制投稿）；课程原始出处为 ETH Zürich「AI in the Sciences and Engineering」（讲师 Siddhartha Mishra、Ben Moseley，见 camlab.ethz.ch 课程页与 camlab-ethz/AI_Science_Engineering 官方项目页）",
    "reupload": true,
-   "official_search": "查到并打开官方英文版：ETH Zürich CAMLab 的课程页（camlab.ethz.ch/teaching/ai-in-the-sciences-and-engineering-2024.html，正文由 JS 渲染只读到页脚）与官方项目页 https://github.com/camlab-ethz/AI_Science_Engineering（readme 写明 Lecturers: Prof. Dr. Siddhartha Mishra, Dr. Ben Moseley，并给出官方 YouTube 播放列表链接）。官方只有英文录像，没有官方中文版或官方中文字幕；B站版是第三方中文配音加工，因此保留转载标记。",
+   "official_search": "Found and opened the official English version: ETH Zürich CAMLab's course page (camlab.ethz.ch/teaching/ai-in-the-sciences-and-engineering-2024.html, body JS-rendered so only footer was readable) and official project page https://github.com/camlab-ethz/AI_Science_Engineering (README states Lecturers: Prof. Dr. Siddhartha Mishra, Dr. Ben Moseley, and provides the official YouTube playlist link). Officially there are only English recordings, with no official Chinese version or official Chinese subtitles; the Bilibili version is a third-party Chinese-dubbed adaptation, so the re-upload tag is retained.",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1gJHYeREEj/",
     "location": "视频元信息与 28 个分 P 标题：10. 算子学习介绍1（Introduction to Operator Learning Part 1）、11. 算子学习介绍2、12.卷积神经算子（Convolutional Neural Operators）、13. 傅里叶神经算子（Fourier Neural Operators）、14. 谱神经算子和深度算子网络(Spectral Neural Operators and Deep Operator Networks)、15.时间依赖神经算子、16.大规模神经算子、17.注意力作为神经算子、21.神经微分方程(Neural Differential Equations)、24.符号回归与模型发现（Symbolic Regression and Model Discovery）",
@@ -168,8 +168,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把「科学验证」写成可执行的验收协议：复现论文指标时要「结合论文中提到的典型 demo，进行关键指标复现，即能够基于飞桨复现论文中的指标，如图表、数据等，其收敛趋势、数值等应基本一致（与作者提供指标的相对误差在 ±10% 以内即可）」；3 验收标准给出交付产物（代码 + 预训练参数 + AIStudio/官网文档）与两类判据——定性分析（模型收敛曲线、最终效果图示与论文保持一致）、定量分析（|复现指标−源代码指标|/源代码指标 ≤ 10%）；并规定复现文档必须包含模型简介、问题定义、问题求解（逐步讲解训练评估与可视化的编写过程）、完整代码、结果展示图，且开头写明论文题目/地址/参考代码链接。",
-   "access": "免费中文网页（Read the Docs），无需注册；中文。内容面向向 PaddleScience 提交复现 PR 的人，但其中「怎么算验证通过」的判据可迁移到任何 SciML 复现实验。",
+   "covers": "Codifies \"scientific verification\" into an executable acceptance protocol: when reproducing paper metrics, one must \"reproduce key metrics—such as plots and data—using PaddlePaddle based on typical demos mentioned in the paper, such that convergence trends and numerical values are largely consistent (relative error within ±10% of the author-provided metrics)\"; Section 3 Acceptance Criteria specifies deliverables (code + pretrained weights + AIStudio/official docs) and two criterion types—qualitative analysis (model convergence curves and final visual results consistent with the paper) and quantitative analysis (|reproduced metric − source-code metric| / source-code metric ≤ 10%); and mandates that the reproduction doc include model overview, problem definition, problem solution (step-by-step walkthrough of writing training, evaluation, and visualization), complete code, and result plots, stating the paper title, URL, and reference code link at the top.",
+   "access": "Free Chinese webpage (Read the Docs), no registration required; in Chinese. Targets contributors submitting reproduction PRs to PaddleScience, though its \"what counts as verified\" criteria transfer to any SciML reproduction experiment.",
    "publisher": "飞桨 PaddleScience 官方文档（PaddlePaddle / 百度）",
    "reupload": false,
    "evidence": {
@@ -201,7 +201,7 @@
  ],
  "topics": [
   {
-   "topic": "物理约束学习",
+   "topic": "Physics-informed learning",
    "stage": "core",
    "zh": [
     {
@@ -220,7 +220,7 @@
    "note": ""
   },
   {
-   "topic": "神经算子",
+   "topic": "neural operators",
    "stage": "core",
    "zh": [
     {
@@ -247,24 +247,24 @@
    "en": [
     {
      "source": "en1",
-     "section": "神经算子只在部分章节/案例中出现，非独立章",
+     "section": "Neural operators appear only in selected chapters/case studies, not a standalone chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "首页概念说明（函数空间映射、分辨率无关）＋ Quickstart（数据→建模→训练→保存）＋ Examples",
+     "section": "Homepage conceptual overview (function-space mapping, resolution independence) + Quickstart (data → modeling → training → saving) + Examples",
      "extent": "covered"
     },
     {
      "source": "final-en1",
-     "section": "readme「Topics」中的 Neural operators（FNO / CNO / DeepONet + theoretical foundations）与「Tutorials」04–06（PINNs for Inverse Problems、Operator Learning FNO、Operator Learning CNO）＋ 新教程 Time Dependent CNO",
+     "section": "Neural operators (FNO / CNO / DeepONet + theoretical foundations) in readme \"Topics\" and \"Tutorials\" 04–06 (PINNs for Inverse Problems, Operator Learning FNO, Operator Learning CNO) + new tutorial Time Dependent CNO",
      "extent": "covered"
     }
    ],
-   "note": "两边都只有案例级 FNO，没有神经算子（DeepONet/FNO 理论）的系统章节。；英文侧原本只有论文，这本官方文档把神经算子的概念与一次完整训练流程写成分步教程，可补这一具体知识点；仍属产品文档，不是课程，主资源仍是 en1（SciML 书）。；此前中文只有 FNO 案例片段，被记成 partial。这一页是官方中文的「原理 + 跑通」最小闭环：先把「经典网络只在有限维空间映射、只能学与特定离散化相关的解」与「FNO 学无限维函数空间映射」讲清楚，再用一维 Burgers 把 FNO1D 的建模、数据集、优化器、训练/验证 notebook、相对 MSE 误差与结果展示走完——足以支撑这一知识点的入门教学。；补上「为什么与分辨率无关」的原理与更强的实验面：正文说明积分算子被限制为卷积、在傅里叶域用线性变换实例化，因此共享同一套参数而与输入输出的离散化无关；再以 TFNO/UNO 在 Darcy flow（16×16 训练、更高分辨率测试，即零样本超分辨的设定）和 SFNO 在球面浅水方程上给全套代码与预测/真值对照。与 final-zh2 合起来，中文侧既有最小闭环也有原理与多算子对比。；补「课程级」这一档：这是唯一找到的中文可听、按算子学习系统排课的材料（CNO → FNO → SNO/DeepONet → 时间依赖/大规模/注意力神经算子），能把 DeepONet 与谱算子一并讲到，而 final-zh2/final-zh3 只覆盖 FNO 一族。它是 ETH 课程的中文配音加工版（见该来源 reupload/official_search），故只作补充，不作主资源。；英文侧原本只靠 NeuralOperator 库文档（产品文档）补这一点。补上 ETH Zürich 的整门课后，神经算子有了课程级材料：既有 FNO/CNO/DeepONet 的「理论要点」条目，也有三份可直接跑的 notebook（FNO、CNO 各一份），并延伸到时间依赖 CNO。"
+   "note": "Both sides only have case-study-level FNO and lack a systematic chapter on neural operators (DeepONet/FNO theory).; Previously the English side only had papers; this official documentation turns neural operator concepts and a full training run into a step-by-step tutorial that supplements this specific topic—still product documentation rather than a course, with en1 (SciML book) remaining the primary resource.; Previously Chinese only had FNO case snippets and was marked partial. This page is an official Chinese \"principles + runnable\" minimal closed loop: it first clearly contrasts \"classical networks only map in finite-dimensional spaces and learn solutions tied to a specific discretization\" vs. \"FNO learns mappings between infinite-dimensional function spaces,\" then walks through 1D Burgers with FNO1D modeling, datasets, optimizer, training/validation notebook, relative MSE error, and result visualization—sufficient to support introductory instruction on this topic.; Adds the principle of \"why it is resolution-independent\" and stronger experimental breadth: the text explains that the integral operator is restricted to convolution and instantiated as linear transforms in the Fourier domain, thus sharing the same parameters regardless of input/output discretization; it then provides full code and prediction/ground-truth comparisons for TFNO/UNO on Darcy flow (trained on 16×16, tested at higher resolutions, i.e., zero-shot super-resolution) and SFNO on spherical shallow-water equations. Combined with final-zh2, the Chinese side has both a minimal closed loop and principles plus multi-operator comparisons.; Fills the \"course-level\" tier: this is the only audio Chinese material found that systematically sequences operator learning (CNO → FNO → SNO/DeepONet → time-dependent/large-scale/attention neural operators), covering both DeepONet and spectral operators whereas final-zh2/final-zh3 only cover the FNO family. It is a Chinese-dubbed adaptation of an ETH course (see reupload/official_search for that source), so it serves only as a supplement rather than a primary resource.; Previously the English side relied only on NeuralOperator library docs (product documentation) to supplement this point. Adding the full ETH Zürich course gives neural operators course-level material, with both \"theoretical essentials\" entries for FNO/CNO/DeepONet and three directly runnable notebooks (including FNO and CNO), extending to time-dependent CNO."
   },
   {
-   "topic": "反问题",
+   "topic": "inverse problems",
    "stage": "core",
    "zh": [
     {
@@ -285,10 +285,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文综述把「从数据反演方程或参数」作为与正问题并列的一条主线，讲了用途与三类方法的取舍，能把反问题在科学机器学习里的位置与常见做法讲清；比此前中文只有零散论文摘要要系统。"
+   "note": "The Chinese survey treats \"inverting equations or parameters from data\" as a main thread alongside forward problems, explaining uses and tradeoffs among three method classes so learners clearly grasp the role and common approaches of inverse problems in SciML—much more systematic than scattered paper abstracts previously available in Chinese."
   },
   {
-   "topic": "可微求解与科学验证",
+   "topic": "differentiable solvers & scientific validation",
    "stage": "core",
    "zh": [
     {
@@ -310,21 +310,21 @@
    "en": [
     {
      "source": "en1",
-     "section": "Differentiable programming/adjoints；科学验证依赖具体领域，课程只给方法",
+     "section": "Differentiable programming/adjoints; domain-specific scientific validation depends on the field, so the course provides only methodology",
      "extent": "partial"
     },
     {
      "source": "en1",
-     "section": "SciML 书 08 Forward AD、10 Reverse AD、11 δP（differentiable programming）、19 Uncertainty Programming；15 Physics Informed Learning",
+     "section": "SciML book: 08 Forward AD, 10 Reverse AD, 11 δP (differentiable programming), 19 Uncertainty Programming; 15 Physics Informed Learning",
      "extent": "covered"
     },
     {
      "source": "final-en1",
-     "section": "readme「Topics」中的 Differentiable scientific algorithms, neural differential equations, and the benefits of hybrid workflows；「AI for symbolic regression and equation discovery」；Tutorial 10 Coding Autodiff、Tutorial 11 Introduction to JAX, NDEs and diffusion models",
+     "section": "Differentiable scientific algorithms, neural differential equations, and the benefits of hybrid workflows in readme \"Topics\"; \"AI for symbolic regression and equation discovery\"; Tutorial 10 Coding Autodiff, Tutorial 11 Introduction to JAX, NDEs and diffusion models",
      "extent": "covered"
     }
    ],
-   "note": "组合项：可微求解英文完整；科学验证两边都只到方法层，缺可复现实验与实验数据对比。；SciML 课程笔记用三章讲前向/反向自动微分与可微编程（δP），是把求解器做成可微的正式教学；不确定性编程与物理约束学习两章承担「结果可信度/与物理一致性」那半，故「可微求解与科学验证」在英文侧有课程级材料。；补「可微求解」这一半：第 7 章讲清可微物理的目标——给现有数值求解器每个算子提供对输入的梯度 ∂P_i/∂u，使反向传播能把梯度从模拟器传进网络；第 8/10/11 章把它落到 Burgers 优化、可微流体模拟与「DP + NN」的耦合训练，第 12 章讨论用学习减少数值误差。此前中文这块只有产品文档里一句「可微分求解器」，现在有章级正文 + 可执行 notebook。；补「科学验证」这一半：给了验证到底算不算通过的可操作判据——收敛曲线与最终效果图要定性一致，定量指标与论文/参考代码的相对误差须 ≤10%，并规定复现文档必须写清问题定义、逐步求解（训练评估与可视化）与完整代码。配合 final-zh1 的 notebook 与 final-zh2/final-zh3 的预测-真值对照，中文侧能把「可微求解」和「怎么验证它是对的」连成一条线。；给英文侧的可微求解再加一层课程级支撑：把「可微科学算法 / 神经微分方程 / 混合工作流」作为独立主题，并用 Coding Autodiff 与 JAX+NDEs 两份 notebook 落地；symbolic regression 与 equation discovery 则对应「用观测数据验证/发现方程」那半。与 en1 的 δP/伴随法章节互补，不改原有覆盖判断，只增强。"
+   "note": "Combined item: differentiable solving is complete in English, while scientific validation on both sides stops at the method layer, lacking reproducible experiments and comparison against experimental data; SciML course notes devote three chapters to forward/reverse autodiff and differentiable programming (δP) as formal instruction on making solvers differentiable, while uncertainty programming and physics-constrained learning cover the \"result credibility / physical consistency\" half, giving English course-level material for \"differentiable solving and scientific validation\"; fills the \"differentiable solving\" half: Ch. 7 clarifies the goal of differentiable physics—providing gradients ∂P_i/∂u wrt inputs for every operator of an existing numerical solver so backprop passes gradients from the simulator into networks—Ch. 8/10/11 ground it in Burgers optimization, differentiable fluid simulation, and coupled \"DP + NN\" training, and Ch. 12 discusses using learning to reduce numerical error. Previously Chinese only had a single phrase \"differentiable solver\" in product docs; now there is chapter-level body text + runnable notebooks; fills the \"scientific validation\" half: giving actionable pass/fail criteria for validation—convergence curves and final plots must match qualitatively, quantitative metrics must have ≤10% relative error against papers/reference code, and reproduction docs must specify problem definition, step-by-step solving (training, evaluation, visualization), and complete code. Paired with final-zh1's notebooks and final-zh2/final-zh3's prediction-vs-ground-truth comparisons, Chinese connects \"differentiable solving\" and \"how to validate it is correct\" into one line; adds another layer of course-level support for differentiable solving in English: treating \"Differentiable Scientific Algorithms / Neural Differential Equations / Hybrid Workflows\" as a standalone topic grounded in two notebooks (Coding Autodiff and JAX+NDEs), while symbolic regression and equation discovery correspond to \"validating/discovering equations from observational data\"—complementing en1's δP/adjoint chapters and strengthening rather than altering the existing coverage judgment."
   }
  ],
  "routes": {
@@ -371,7 +371,7 @@
     },
     {
      "source": "r7-en1",
-     "read": "按 Quickstart 训练一个 FNO（如一维达西流），把分辨率改一次验证「resolution invariant」，再记录训练损失与推理误差随时间的变化。"
+     "read": "Train an FNO (e.g., 1D Darcy flow) following the Quickstart, change the resolution once to verify \"resolution invariance\", and log training loss and inference error over time."
     },
     {
      "source": "final-en1",

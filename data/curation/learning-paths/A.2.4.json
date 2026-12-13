@@ -1,7 +1,7 @@
 {
  "id": "A.2.4",
  "name": "强化学习",
- "description": "MDP、价值/策略、时序差分、策略梯度、探索与离线学习；与控制和运筹交叉。",
+ "description": "MDPs; value/policy methods; temporal-difference learning; policy gradients; exploration & offline RL; intersects with control & operations research",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "中文正文按基础篇（多臂老虎机、MDP、动态规划、时序差分、Dyna-Q）、进阶篇（价值函数近似、DQN、策略梯度、Actor-Critic、DDPG、PPO、SAC）、前沿篇（模仿学习、离线强化学习、多智能体强化学习等）组织，每章配可在线运行的 Jupyter Notebook；官网写明配套视频课在伯禹平台免费开放。",
-   "access": "在线正文、notebook 与视频课免费；纸书在京东/当当另售（不作为必需）。",
+   "covers": "Chinese body text organized into Foundations (multi-armed bandits, MDP, dynamic programming, temporal difference, Dyna-Q), Advanced (value function approximation, DQN, policy gradient, Actor-Critic, DDPG, PPO, SAC), and Frontiers (imitation learning, offline RL, multi-agent RL, etc.), with runnable online Jupyter Notebooks for every chapter; the official site notes companion video lectures are free on the Boyu platform.",
+   "access": "Online text, notebooks, and video lessons are free; print book sold separately on JD.com/Dangdang (not required).",
    "publisher": "上海交通大学 张伟楠等 / 伯禹学习平台",
    "evidence": {
     "url": "https://hrl.boyuai.com/",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "探索与离线学习：Lecture 17/18 Offline RL Part 1–2（离线 RL 的定义、on-policy/off-policy/offline 的区别、分布偏移与保守价值估计）、Lecture 19 Exploration（exploration-exploitation 的两种定义、如何发现需要长序列才得奖励的策略）、Lecture 23 Advanced Exploration；配套 Discussion Section 9 (Offline RL) 与 Homework 5: Offline RL。",
-   "access": "课程站点公开全部 slides 与作业（免费）；2026 春季课程录像需按站点链接（Fall 2023 recordings 公开）。仅核对 slides，视频是否公开可播未逐条核对。",
+   "covers": "Exploration and offline learning: Lectures 17/18 Offline RL Part 1–2 (definition of offline RL, differences among on-policy/off-policy/offline, distribution shift and conservative value estimation), Lecture 19 Exploration (two definitions of exploration-exploitation, how to discover policies requiring long sequences before reward), Lecture 23 Advanced Exploration; paired with Discussion Section 9 (Offline RL) and Homework 5: Offline RL.",
+   "access": "Course site publicly provides all slides and assignments (free); Spring 2026 lecture recordings follow site links (Fall 2023 recordings are public). Only slides were verified; whether videos are publicly playable was not verified item by item.",
    "publisher": "UC Berkeley RAIL Lab / Sergey Levine",
    "reupload": false,
    "evidence": {
@@ -60,7 +60,7 @@
  ],
  "topics": [
   {
-   "topic": "MDP",
+   "topic": "MDPs",
    "stage": "core",
    "zh": [
     {
@@ -79,7 +79,7 @@
    "note": ""
   },
   {
-   "topic": "价值/策略",
+   "topic": "value/policy methods",
    "stage": "core",
    "zh": [
     {
@@ -98,7 +98,7 @@
    "note": ""
   },
   {
-   "topic": "时序差分",
+   "topic": "temporal-difference learning",
    "stage": "core",
    "zh": [
     {
@@ -117,7 +117,7 @@
    "note": ""
   },
   {
-   "topic": "策略梯度",
+   "topic": "policy gradients",
    "stage": "core",
    "zh": [
     {
@@ -136,7 +136,7 @@
    "note": ""
   },
   {
-   "topic": "探索与离线学习",
+   "topic": "exploration & offline RL",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Lecture 9: exploration vs exploitation；offline RL 只零星提及",
+     "section": "Lecture 9: exploration vs exploitation; offline RL is only mentioned sporadically",
      "extent": "partial"
     },
     {
@@ -157,7 +157,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：探索英文完整，离线 RL 只有中文教材的前沿篇成章；英文侧 partial。；Silver 课程只在 Lec 9 讲 ε-greedy/乐观初始化这类探索，没有离线 RL；r7-en1 用两讲离线 RL（分布偏移、保守价值估计、为什么不能直接离线 Q-learning）加作业，再用两讲探索（定义、乐观/后验采样类方法、长序列探索）补齐，所以这个合并知识点在英文侧完整。"
+   "note": "Combined item: exploration is complete in English, while offline RL only had a full chapter in the frontiers section of a Chinese textbook, making English partial; Silver's course only covered exploration like ε-greedy/optimistic initialization in Lec 9 without offline RL; r7-en1 fills this with two lectures on offline RL (distribution shift, conservative value estimation, why naive offline Q-learning fails) plus homework, and two lectures on exploration (definitions, optimism/posterior-sampling methods, deep/long-horizon exploration), making this merged knowledge point complete in English."
   }
  ],
  "routes": {

@@ -2,11 +2,11 @@
  "id": "S.5.1",
  "resource": {
   "tier": "website",
-  "title": "15-316 Software Foundations of Security & Privacy（CMU，Matt Fredrikson；课程主页 + 讲义 PDF + 作业）",
+  "title": "15-316 Software Foundations of Security & Privacy (CMU, Matt Fredrikson; course homepage + lecture notes PDF + assignments)",
   "url": "https://15316-cmu.github.io/2026/",
   "lang": "en",
   "free": true,
-  "covers": "策略模型（safety & liveness、information flow 信息流、capabilities）、reference monitors（引用监控器/可信基的经典构造）、security type systems（用类型系统静态保证非干扰）、隔离与可信基的实现手段（software fault isolation、control-flow integrity、hardware protection）、trusted computing（authorization logic、PKI、硬件与软件支持）、侧信道漏洞与防御；逻辑与语言基础正好补齐形式验证那一段：formal proof、soundness/completeness、program semantics、specification and verification of program behavior、software model checking。",
+  "covers": "Policy models (safety & liveness, information flow, capabilities), reference monitors (classic constructions of reference monitors / trusted computing bases), security type systems (statically guaranteeing non-interference via type systems), isolation and TCB implementation techniques (software fault isolation, control-flow integrity, hardware protection), trusted computing (authorization logic, PKI, hardware and software support), side-channel vulnerabilities and defenses; Logic and Language Foundations directly completes the formal verification segment: formal proof, soundness/completeness, program semantics, specification and verification of program behavior, software model checking.",
   "verified": true
  },
  "zh_alt": null,

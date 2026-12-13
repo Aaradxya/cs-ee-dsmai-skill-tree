@@ -6,7 +6,7 @@
   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/SeriesIntro.aspx",
   "lang": "en",
   "free": true,
-  "covers": "数项级数、收敛/发散判别（积分、比较、交错、比值、根值）、绝对收敛、幂级数与函数、Taylor 级数、二项级数；一致收敛未涉及（属分析课程）。",
+  "covers": "Infinite series of numbers, convergence/divergence tests (integral, comparison, alternating, ratio, root), absolute convergence, power series and functions, Taylor series, and binomial series; uniform convergence is not covered (belongs to an analysis course).",
   "verified": true
  },
  "zh_alt": null,

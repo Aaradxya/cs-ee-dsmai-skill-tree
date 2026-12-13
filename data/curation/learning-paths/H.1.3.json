@@ -10,8 +10,8 @@
    "tier": "website",
    "free": null,
    "role": "primary",
-   "covers": "连续/离散信号与系统、时域/频域/复频域分析、傅里叶与拉普拉斯变换、频谱/频率响应、因果性与稳定性；按 16 周课程组织。",
-   "access": "视频需注册选课，按学期开放，认证证书收费；页面未列逐章大纲。",
+   "covers": "Continuous/discrete signals and systems, time-domain/frequency-domain/complex-frequency-domain analysis, Fourier and Laplace transforms, spectrum/frequency response, causality and stability; organized as a 16-week course.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid; page does not list a chapter-by-chapter syllabus.",
    "publisher": "东南大学（孟桥等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/SEU-204001",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "离散信号与系统、时域/频域抽样定理、DFT/FFT、IIR 与 FIR 数字滤波器设计、数字滤波器实现、多速率与小波简介。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Discrete-time signals and systems, time/frequency-domain sampling theorems, DFT/FFT, IIR and FIR digital filter design, digital filter implementation, and an introduction to multirate processing and wavelets.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "北京交通大学（陈后金等）",
    "evidence": {
     "url": "https://www.icourse163.org/course/NJTU-1001950001",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "连续/离散信号表示、LTI 系统（微分/差分方程、框图、卷积、冲激/阶跃响应）、傅里叶级数与变换、Laplace/z 变换、系统函数与零极点、采样与重建、频率响应与滤波。",
-   "access": "MIT OCW 免费公开讲义、视频与习题；英文，字幕未核对。",
+   "covers": "Continuous/discrete signal representation, LTI systems (differential/difference equations, block diagrams, convolution, impulse/step response), Fourier series and transforms, Laplace/z-transforms, system functions and poles/zeros, sampling and reconstruction, frequency response and filtering.",
+   "access": "MIT OCW publicly provides lecture notes, videos, and exercises free of charge; in English, subtitles unchecked.",
    "publisher": "MIT EECS / MIT OpenCourseWare",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "连续与离散信号",
+   "topic": "Continuous & discrete signals",
    "stage": "core",
    "zh": [
     {
@@ -72,10 +72,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课覆盖连续与离散两类信号。"
+   "note": "The Chinese course covers both continuous-time and discrete-time signals."
   },
   {
-   "topic": "LTI",
+   "topic": "LTI systems",
    "stage": "core",
    "zh": [
     {
@@ -91,10 +91,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都以 LTI 为主线。"
+   "note": "Both sides take LTI as the main thread."
   },
   {
-   "topic": "采样",
+   "topic": "sampling",
    "stage": "core",
    "zh": [
     {
@@ -110,10 +110,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文由数字信号处理课补抽样定理；信号与系统页未列采样。"
+   "note": "Chinese supplements the sampling theorem via the Digital Signal Processing course; the Signals and Systems page did not list sampling."
   },
   {
-   "topic": "卷积",
+   "topic": "convolution",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程页未逐章写卷积，但时域响应分析即卷积；如需严格可对照教材。"
+   "note": "The Chinese course page does not list convolution chapter by chapter, though time-domain response analysis is convolution; learners seeking formal rigor can cross-reference the textbook."
   },
   {
-   "topic": "频域",
+   "topic": "frequency domain",
    "stage": "core",
    "zh": [
     {
@@ -148,10 +148,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都覆盖傅里叶表示与频率响应。"
+   "note": "Both sides cover Fourier representations and frequency response."
   },
   {
-   "topic": "数字滤波基本模型",
+   "topic": "basic digital filtering models",
    "stage": "core",
    "zh": [
     {
@@ -163,11 +163,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Frequency response and filtering；系统函数/零极点",
+     "section": "Frequency response and filtering; system functions and poles/zeros",
      "extent": "covered"
     }
    ],
-   "note": "中文 DSP 课从差分方程与滤波器结构讲；设计细节属本节点延伸。"
+   "note": "The Chinese DSP course teaches from difference equations and filter structures; design details belong to extensions of this node."
   }
  ],
  "routes": {
@@ -190,7 +190,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按信号表示→LTI/卷积→傅里叶→Laplace/Z→采样→频率响应学习，配合习题与 MATLAB/Python 实验。"
+     "read": "Study signal representation → LTI/convolution → Fourier → Laplace/Z → sampling → frequency response, paired with problem sets and MATLAB/Python labs."
     }
    ],
    "gaps": []
@@ -211,6 +211,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "信号与系统",
- "description": "连续与离散信号、LTI、采样、卷积、频域、数字滤波基本模型。",
+ "description": "Continuous & discrete signals; LTI systems; sampling; convolution; frequency domain; basic digital filtering models",
  "applied_additions": []
 }

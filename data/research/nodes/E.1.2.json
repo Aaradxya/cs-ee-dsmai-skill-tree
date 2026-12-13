@@ -6,8 +6,8 @@
   "url": "https://www.lib.ncsu.edu/projects/microwave-and-rf-design-open-textbook",
   "lang": "en",
   "free": true,
-  "access": "NC State University Libraries 开放获取：'The open access textbooks are freely available from the NC State University Libraries'，PDF 免费下载（按卷开放，另有 UNC Press 低价按需印刷版）。单卷摘要本《Fundamentals of Microwave and RF Design》在 Open Textbook Library 以 CC BY-NC 提供 PDF",
-  "covers": "按 NCSU 页面原文为 'a series of five volumes'，按卷分讲传输线（含史密斯圆图与阻抗匹配）、微波网络（S 参数）、微波模块与放大器/振荡器，是现代 systems-first 的微波工程教材；Open Textbook Library 书评指出该系列的摘要本 Fundamentals 缺功率分配/合成器与滤波器（书评原文：'at least the power combiner, splitter, filter should be added'），这些在分卷中，具体分卷章节未逐本核对；天线部分只作为一部分出现，天线参数/线天线/阵列/链路预算的覆盖程度未核对",
+  "access": "Open access via NC State University Libraries: 'The open access textbooks are freely available from the NC State University Libraries', free PDF download (open by volume, with low-cost print-on-demand edition from UNC Press). Single-volume digest Fundamentals of Microwave and RF Design is available as a PDF under CC BY-NC in the Open Textbook Library.",
+  "covers": "Described verbatim on the NCSU page as \"a series of five volumes\", covering transmission lines (including Smith charts and impedance matching), microwave networks (S-parameters), and microwave modules and amplifiers/oscillators across volumes—a modern systems-first microwave engineering textbook; an Open Textbook Library review notes that the abridged Fundamentals volume lacks power splitters/combiners and filters (verbatim review: \"at least the power combiner, splitter, filter should be added\"), which appear in the individual volumes though specific volume chapters were not checked book-by-book; antennas appear only as one part, and coverage depth of antenna parameters/wire antennas/arrays/link budgets was not verified.",
   "publisher": "",
   "subtitles": "",
   "verified": true
@@ -30,7 +30,7 @@
    "school": "University of Colorado Boulder",
    "course": "ECEN 5104 Passive Microwave Circuits",
    "url": "https://catalog.colorado.edu/courses-a-z/ecen/",
-   "prereq_text": "Building on fundamentals taught in a class such as ECEN 3410 (Electromagnetic Waves) ...（该课程页没有 Requisites 先修栏，先修仅出现在简介首句）",
+   "prereq_text": "Building on fundamentals taught in a class such as ECEN 3410 (Electromagnetic Waves) ... (Course page has no Requisites field; prerequisites appear only in the opening sentence of the description.)",
    "prereq_kind": "unspecified",
    "mapped_ids": [
     "E.1.1"

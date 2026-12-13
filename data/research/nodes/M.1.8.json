@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "复变函数与解析性、Cauchy 定理与 Cauchy 积分公式、调和函数、Taylor 与 Laurent 级数、留数定理及用留数算实积分、保角变换（Topic 10）、应用（二维流体、Laplace/Fourier 变换）。附完整讲义与习题。",
+  "covers": "Complex functions and analyticity, Cauchy's theorem and Cauchy's integral formula, harmonic functions, Taylor and Laurent series, residue theorem and evaluating real integrals via residues, conformal mapping (Topic 10), and applications (2D fluid flow, Laplace/Fourier transforms). Includes full lecture notes and problem sets.",
   "verified": true
  },
  "zh_alt": null,
@@ -75,8 +75,8 @@
      "quote": "[3] 18.01 Calculus — … Definite integral; fundamental theorem of calculus. … Infinite series: geometric, p-harmonic, simple comparison tests, power series for some elementary functions."
     }
    ],
-   "reason": "MIT 课程目录先修链：[1] 18.04 Complex Variables 的 Prereq 是 Calculus II (GIR) 与 (18.03 或 18.032)；[2] Calculus II 即 18.02，其 Prereq: Calculus I (GIR)；[3] Calculus I 即 18.01，官方描述含「Infinite series: geometric, p-harmonic, simple comparison tests, power series for some elementary functions」。复分析入门层的 Taylor/Laurent 展开直接建立在幂级数与收敛判别上（18.04 自己的课程描述就写着 singularities, Taylor and Laurent series）。18.03 不参与本链：它的目录原文是「Prereq: None. Coreq: Calculus II (GIR)」。",
-   "limits": "两跳链，每环都是 MIT 课程目录写明的必修先修。链只支撑 M.1.5 的入门层（数项级数、幂级数、收敛判别）；M.1.5 里的一致收敛/逐项运算属 M.1.6 实分析，不在本链证据内。原 extra_prereqs 写「MIT 18.04 先修 18.02 与 18.03，二者以含无穷级数的一元微积分 18.01 为先修」，对 18.03 不成立（18.03 无先修、只有 Coreq），本条目已改掉。"
+   "reason": "MIT catalog prerequisite chain: [1] 18.04 Complex Variables has prerequisites Calculus II (GIR) and (18.03 or 18.032); [2] Calculus II is 18.02, whose prerequisite is Calculus I (GIR); [3] Calculus I is 18.01, whose official description includes \"Infinite series: geometric, p-harmonic, simple comparison tests, power series for some elementary functions.\" Taylor/Laurent expansions at the introductory level of complex analysis build directly on power series and convergence tests (18.04's own description mentions singularities, Taylor and Laurent series). 18.03 does not participate in this chain: its catalog text states \"Prereq: None. Coreq: Calculus II (GIR).\"",
+   "limits": "Two-hop chain, with every link explicitly listed as a mandatory prerequisite in the MIT course catalog. The chain only supports the introductory level of M.1.5 (numerical series, power series, convergence tests); uniform convergence and term-by-term operations in M.1.5 belong to real analysis M.1.6 and are outside this chain's evidence. The original extra_prereqs stated \"MIT 18.04 requires 18.02 and 18.03, both of which require single-variable calculus 18.01 including infinite series,\" which does not hold for 18.03 (18.03 has no prereq, only a coreq), and this entry corrects that."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

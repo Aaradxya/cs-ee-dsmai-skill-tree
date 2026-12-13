@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "§1 域扩张与经典几何问题；§2 群、环和模的定义（群同态、正规子群与商群、环、模、对称群）；§3 群作用、半直积、有限生成交换群分类；§4 环与模（理想、整除相关的环、多项式环、PID 上的有限生成模）；§5 域的扩张（代数扩张、代数闭包、分裂域、正规／可分扩张、Galois 理论、可解群、mod p 理论）。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§1 Field extensions and classical geometric problems; §2 Definitions of groups, rings, and modules (group homomorphisms, normal subgroups and quotient groups, rings, modules, symmetric groups); §3 Group actions, semidirect products, classification of finitely generated abelian groups; §4 Rings and modules (ideals, divisibility-related rings, polynomial rings, finitely generated modules over a PID); §5 Field extensions (algebraic extensions, algebraic closure, splitting fields, normal/separable extensions, Galois theory, solvable groups, mod p theory).",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "于品（清华大学／香蕉空间；原清华大学 2024 秋季抽象代数讲义）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "基本概念、特徵标理论；作为「高阶可进入表示论」的入门读物。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文。",
+   "covers": "Basic concepts and character theory; serves as an introductory reading for \"transitioning to representation theory at an advanced level\".",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text.",
    "publisher": "戚天成（复旦大学；香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E6%9C%89%E9%99%90%E7%BE%A4%E7%9A%84%E7%BB%8F%E5%85%B8%E8%A1%A8%E7%A4%BA%E7%90%86%E8%AE%BA/",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Groups、subgroups、cosets、cyclic groups、permutation groups、isomorphisms、homomorphisms and kernels、quotient groups、isomorphism theorems、Sylow theorems；Rings、ring homomorphisms and ideals、field of fractions、prime/maximal ideals、Euclidean domains、polynomial rings、primality test、group actions。附讲义、习题与考试。",
-   "access": "OCW 免费，无须注册；Lecture Notes（PDF）、Assignments、Exams。无影片；影片字幕不适用。",
+   "covers": "Groups, subgroups, cosets, cyclic groups, permutation groups, isomorphisms, homomorphisms and kernels, quotient groups, isomorphism theorems, Sylow theorems; Rings, ring homomorphisms and ideals, field of fractions, prime/maximal ideals, Euclidean domains, polynomial rings, primality test, group actions. Includes lecture notes, problem sets, and exams.",
+   "access": "Free on OCW, no registration required; Lecture Notes (PDF), Assignments, Exams. No videos; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. James McKernan）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-703-modern-algebra-spring-2013/pages/calendar/",
@@ -62,7 +62,7 @@
    "free": true,
    "role": "supplement",
    "covers": "Group representations（unitary representations、characters）；rings/ideals/quotient rings；fields：field extensions、algebraic elements、adjoining elements、finite fields、primitive elements；Galois theory：splitting fields、Galois group、fixed fields、main theorem。",
-   "access": "OCW 免费，无须注册；Calendar、Readings、Assignments。此课没有公开 lecture notes，阅读依 Artin 教材；影片字幕不适用。",
+   "access": "Free on OCW, no registration required; Calendar, Readings, Assignments. No public lecture notes for this course; readings follow Artin's textbook; video subtitles N/A.",
    "publisher": "MIT OpenCourseWare（Prof. Michael Artin）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/pages/calendar/",
@@ -73,13 +73,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "J. S. Milne, Fields and Galois Theory（作者免费 PDF，v5.10, 2022）",
+   "title": "J. S. Milne, Fields and Galois Theory (author's free PDF, v5.10, 2022)",
    "url": "https://www.jmilne.org/math/CourseNotes/FT.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "Field extensions、algebraic extensions、splitting fields、Galois theory of finite and infinite extensions、transcendental extensions；提供 18.702 没公开讲义的免费文字版。",
-   "access": "作者网站免费 PDF；英文正文。",
+   "covers": "Field extensions, algebraic extensions, splitting fields, Galois theory of finite and infinite extensions, transcendental extensions; provides a free text version where 18.702 has no public lecture notes.",
+   "access": "Free PDF on the author's website; English body text.",
    "publisher": "J. S. Milne",
    "evidence": {
     "url": "https://www.jmilne.org/math/CourseNotes/FT.pdf",
@@ -90,7 +90,7 @@
  ],
  "topics": [
   {
-   "topic": "群",
+   "topic": "Groups",
    "stage": "core",
    "zh": [
     {
@@ -106,10 +106,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文于品 §2–§3 从群定义到群作用与商群；英文 18.703 L1–L13 完整讲群论。"
+   "note": "Chinese Yu Pin §2–§3 progress from the definition of a group to group actions and quotient groups; English 18.703 L1–L13 thoroughly cover group theory."
   },
   {
-   "topic": "环",
+   "topic": "rings",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文于品第 4 章讲环、理想、多项式环与 PID；英文 18.703 L14–L22 对应，还包含 Euclidean domains 与 primality test。"
+   "note": "Chinese Yu Pin Ch. 4 covers rings, ideals, polynomial rings, and PIDs; English 18.703 L14–L22 correspond and also include Euclidean domains and primality tests."
   },
   {
-   "topic": "域",
+   "topic": "fields",
    "stage": "core",
    "zh": [
     {
@@ -149,10 +149,10 @@
      "extent": "covered"
     }
    ],
-   "note": "18.703 本身只到 polynomial rings，没有独立域论；英文域论由 18.702 Calendar 的 field extensions／Galois 与 Milne 的免费讲义补。中文于品 §1／§5 完整讲域扩张与 Galois。"
+   "note": "18.703 itself stops at polynomial rings and has no standalone field theory; English field theory is supplemented by field extensions / Galois from the 18.702 Calendar and Milne's free lecture notes. On the Chinese side, Yu Pin §1/§5 thoroughly covers field extensions and Galois theory."
   },
   {
-   "topic": "同态",
+   "topic": "homomorphisms",
    "stage": "core",
    "zh": [
     {
@@ -168,10 +168,10 @@
      "extent": "covered"
     }
    ],
-   "note": "群同态与环同态在中文于品 §2.2／§4.1、英文 18.703 L8／L16 都有专门讲次。"
+   "note": "Group homomorphisms and ring homomorphisms have dedicated lectures in both Chinese Yu Pin §2.2/§4.1 and English 18.703 L8/L16."
   },
   {
-   "topic": "商结构与有限域",
+   "topic": "quotient structures & finite fields",
    "stage": "core",
    "zh": [
     {
@@ -192,7 +192,7 @@
      "extent": "covered"
     }
    ],
-   "note": "商群／商环在中文于品 §2.3／§4.2 与英文 18.703 L9–L10／L18；有限域由于品 §5.9 与英文 18.702 L29 对应，18.703 本身没有 finite fields。"
+   "note": "Quotient groups / quotient rings are in Chinese Yu Pin §2.3/§4.2 and English 18.703 L9–L10/L18; finite fields correspond via Yu Pin §5.9 and English 18.702 L29, as 18.703 itself omits finite fields."
   }
  ],
  "routes": {
@@ -271,6 +271,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "代数结构与抽象代数",
- "description": "群、环、域、同态、商结构与有限域；高阶可进入表示论。",
+ "description": "Groups; rings; fields; homomorphisms; quotient structures & finite fields; advanced study leads to representation theory",
  "applied_additions": []
 }

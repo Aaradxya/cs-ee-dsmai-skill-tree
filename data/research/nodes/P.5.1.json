@@ -2,11 +2,11 @@
  "id": "P.5.1",
  "resource": {
   "tier": "website",
-  "title": "MDN Web Docs — Learn web development（Mozilla 官方 Web 开发学习路径）",
+  "title": "MDN Web Docs — Learn web development (Mozilla official web development learning path)",
   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
   "lang": "en",
   "free": true,
-  "covers": "结构化模块化教程：HTML、CSS、JavaScript 核心模块，Extensions 下的 Server-side website programming（服务端/后端入门），加上站内的 HTTP、Web API（Fetch、Service Worker 等）、可访问性、性能与安全专题，覆盖前后端、浏览器 API、HTTP 应用与服务端开发。",
+  "covers": "Structured modular tutorials: HTML, CSS, and JavaScript core modules, Server-side website programming under Extensions (server-side/backend introduction), plus site topics on HTTP, Web APIs (Fetch, Service Workers, etc.), accessibility, performance, and security, covering frontend/backend, browser APIs, HTTP applications, and server-side development.",
   "verified": true
  },
  "zh_alt": {

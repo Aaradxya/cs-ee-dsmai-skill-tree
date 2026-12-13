@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/",
   "lang": "en",
   "free": true,
-  "covers": "以 Sipser《Introduction to the Theory of Computation》第 1、2、3 章为主线：有限自动机（DFA/NFA）、正则表达式、正则语言的泵引理与封闭性、上下文无关文法与下推自动机、CFL 的泵引理；后半学期接图灵机、可判定性、归约与递归定理，再进入 P/NP、空间复杂度与层次定理。有全套讲课视频、讲义、习题与考试（含解答）。正对应节点的正则/上下文无关语言、有限/下推自动机、文法与语言层级。",
+  "covers": "Follows Chapters 1, 2, and 3 of Sipser's 'Introduction to the Theory of Computation': finite automata (DFA/NFA), regular expressions, pumping lemma and closure properties of regular languages, context-free grammars and pushdown automata, pumping lemma for CFLs; second half proceeds to Turing machines, decidability, reductions, and the recursion theorem, then P/NP, space complexity, and hierarchy theorems. Full lecture videos, notes, exercises, and exams (with solutions) are available, directly covering regular/context-free languages, finite/pushdown automata, grammars, and language hierarchy.",
   "verified": true
  },
  "zh_alt": null,

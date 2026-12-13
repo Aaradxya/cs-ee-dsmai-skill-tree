@@ -1,7 +1,7 @@
 {
  "id": "X.2.1",
  "name": "生物信息与计算生物学",
- "description": "序列/组学、结构、统计推断和生物数据；外部前置为分子生物学。",
+ "description": "Sequences/omics; structure; statistical inference & biological data; external prerequisite is molecular biology",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程概述：生物数据库查询与搜索、核酸/蛋白质序列比较分析、分子进化与系统发生、蛋白质结构预测与分析、基因组学与蛋白质组学、序列算法、统计基础、数据挖掘、编程基础；以工具实操与实例讲解为主。",
-   "access": "中国大学MOOC 免费注册学习，视频按开课学期，认证证书另计；课程页只给概述与参考教材，未登录核对全部视频；预备知识为生物学/生物化学/分子生物学/计算机基础。",
+   "covers": "Course overview: biological database queries and searches, sequence comparison and analysis for nucleic acids/proteins, molecular evolution and phylogenetics, protein structure prediction and analysis, genomics and proteomics, sequence algorithms, statistical foundations, data mining, and programming fundamentals; focuses primarily on hands-on tool usage and worked examples.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos by active term, verified certificate priced separately; course page only provides overview and reference textbooks, full videos unverified without login; prerequisites are biology/biochemistry/molecular biology/computer basics.",
    "publisher": "山东大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/SDU-1001907001",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第十二章统计学习与推理：参数推断、贝叶斯推理、隐马尔可夫模型及MATLAB实例；配合数据库、转录组及RNA-seq实例。",
-   "access": "正版教材需购买或图书馆获取，未购买。作者站目录与配套PPT链接公开；第十二章4_12.pptx服务器返回PPTX，web无法解析内容，未据此声称全文免费。另有公开391页课程学习笔记，未据此推断包含全部统计章节。",
+   "covers": "Chapter 12 Statistical Learning and Inference: parameter inference, Bayesian inference, hidden Markov models, and MATLAB examples; paired with database, transcriptome, and RNA-seq examples.",
+   "access": "Licensed textbook requires purchase or library access, not purchased. Author's site has public TOC and companion PPT links; Chapter 12's 4_12.pptx server returns a PPTX file whose content web tools cannot parse, so full text is not claimed free based on this. There are also public 391-page course study notes, from which inclusion of all statistics chapters is not inferred.",
    "publisher": "科学出版社；浙江大学陈铭生物信息学课题组",
    "evidence": {
     "url": "https://bis.zju.edu.cn/binfo/textbook/",
@@ -64,8 +64,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "作者华中农业大学教学材料将超几何检验与Wilcoxon秩和检验放入生物数据问题，给出理论与应用例子；配原生物信息主课学习。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Huazhong Agricultural University teaching materials embed the hypergeometric test and Wilcoxon rank-sum test into biological data problems with theory and worked examples; designed to pair with the main bioinformatics course.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "Jingbo Xia / 华中农业大学；作者研究组网站",
    "reupload": false,
    "evidence": {
@@ -78,7 +78,7 @@
  ],
  "topics": [
   {
-   "topic": "序列/组学",
+   "topic": "Sequences/omics",
    "stage": "core",
    "zh": [
     {
@@ -97,7 +97,7 @@
    "note": ""
   },
   {
-   "topic": "结构",
+   "topic": "structure",
    "stage": "core",
    "zh": [
     {
@@ -113,10 +113,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文以蛋白质结构为主，RNA 二级结构没有单列。"
+   "note": "Chinese focuses mainly on protein structures; RNA secondary structure is not listed separately."
   },
   {
-   "topic": "统计推断和生物数据",
+   "topic": "statistical inference & biological data",
    "stage": "core",
    "zh": [
     {
@@ -142,7 +142,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有统计基础与数据挖掘，但没有 HMM/EM/贝叶斯网络的系统讲次；生物数据以工具实操为主。；原zh1负责数据库、序列及组学实操；新增教材第十二章补统计模型、参数估计、贝叶斯和HMM，结合第六章生物数据实例，组成从生物数据到模型推断与应用的中文路线。知识项未要求穷尽EM/Gibbs的所有算法，不把未单列某算法等同整项缺失。覆盖以可取得正版教材为条件。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese had statistics basics and data mining without systematic lectures on HMM/EM/Bayesian networks, with biological data handled mainly via hands-on tools; original zh1 handles databases, sequences, and omics hands-on practice, while Ch. 12 of the added textbook supplements statistical models, parameter estimation, Bayes, and HMMs, combined with Ch. 6 biological data examples to form a Chinese track from biological data to model inference and applications. The knowledge point does not require exhausting every EM/Gibbs algorithm, so omitting an individual algorithm does not equate to missing the whole item. Coverage is conditioned on access to the licensed textbook; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   }
  ],
  "routes": {

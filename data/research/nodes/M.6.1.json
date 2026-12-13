@@ -6,7 +6,7 @@
   "url": "https://www.probabilitycourse.com/",
   "lang": "en",
   "free": true,
-  "covers": "开放获取且经同行评议的在线教材网站，正文全部网页化，配短视频讲解、在线分布计算器与习题。站点自述覆盖：概率公理、条件概率与计数方法；单个与多个随机变量（离散/连续/混合）、矩母函数与特征函数、随机向量与不等式；极限定理与收敛；数理统计入门（贝叶斯与经典两路）。正好对应节点的概率空间、随机变量、分布、条件概率、期望与极限定理（测度化表述不在此书，属 D4）。",
+  "covers": "Open-access, peer-reviewed online textbook website with full web-based text, accompanied by short explainer videos, online distribution calculators, and exercises. Self-reported site coverage: probability axioms, conditional probability, and counting methods; single and multiple random variables (discrete/continuous/mixed), moment-generating and characteristic functions, random vectors and inequalities; limit theorems and convergence; introduction to mathematical statistics (both Bayesian and frequentist tracks). Matches the node's probability spaces, random variables, distributions, conditional probability, expectation, and limit theorems (measure-theoretic formulations are not in this book and belong to D4).",
   "verified": true
  },
  "zh_alt": null,

@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Computer Security（UC Berkeley CS 161 在线教材，Wagner / Weaver / Kao 等，CC BY-SA）",
+   "title": "Computer Security (UC Berkeley CS 161 online textbook, Wagner / Weaver / Kao et al., CC BY-SA)",
    "url": "https://textbook.cs161.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章 Security Principles 全节：1.1 Know your threat model、1.2 Human Factors、1.3 Security is economics、1.4 Detect if you can't prevent、1.5 Defense in depth、1.6 Least privilege、1.7 Separation of responsibility、1.8 Complete mediation、1.10 Fail-safe defaults、1.12 TCB、1.13 TOCTTOU；第 5 章 5.6 给机密性/完整性/真实性定义；第 14 章 Passwords 与第 19–20 章 Session/Cookie 讲认证与会话级授权。",
-   "access": "免费网页全文（CC BY-SA），无需注册；另有全书 PDF 版。英文，无字幕需求。",
+   "covers": "All sections of Ch. 1 Security Principles: 1.1 Know your threat model, 1.2 Human Factors, 1.3 Security is economics, 1.4 Detect if you can't prevent, 1.5 Defense in depth, 1.6 Least privilege, 1.7 Separation of responsibility, 1.8 Complete mediation, 1.10 Fail-safe defaults, 1.12 TCB, 1.13 TOCTTOU; Ch. 5 section 5.6 defines confidentiality/integrity/authenticity; Ch. 14 Passwords and Chs. 19–20 Session/Cookie cover authentication and session-level authorization.",
+   "access": "Free web full text (CC BY-SA), no registration required; full-book PDF edition also available. In English, no subtitles needed.",
    "publisher": "UC Berkeley CS 161（David Wagner, Nicholas Weaver, Peyrin Kao 等）",
    "evidence": {
     "url": "https://textbook.cs161.org/principles/principles.html",
@@ -22,13 +22,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "6.858 Computer Systems Security（MIT OpenCourseWare，Fall 2014，含讲义、录像、lab 与日程）",
+   "title": "6.858 Computer Systems Security (MIT OpenCourseWare, Fall 2014, with lecture notes, videos, labs, and calendar)",
    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "Lec 1 Introduction/Threat Models、Lec 2–3 控制流劫持与缓冲区溢出（攻击面如何形成）、Lec 6 Capabilities（授权机制）、Lec 17 User Authentication（认证）、Lec 23 Security Economics（风险与成本）；用来把 CS161 的原则放到真实系统与实验里。",
-   "access": "OCW 免费公开讲义 PDF、录像与作业，无需注册；英文授课，官方讲义可替代字幕。",
+   "covers": "Lec 1 Introduction/Threat Models, Lec 2–3 Control-flow hijacking and buffer overflows (how attack surfaces form), Lec 6 Capabilities (authorization mechanisms), Lec 17 User Authentication, Lec 23 Security Economics (risk and cost); serves to put CS161 principles into real systems and labs.",
+   "access": "Free lecture note PDFs, recordings, and assignments on OCW, no registration required; taught in English, official lecture notes can substitute for subtitles.",
    "publisher": "MIT / Prof. Nickolai Zeldovich",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/pages/calendar/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第1章 绪论（信息安全三要素机密性/完整性/可用性、威胁模型、风险管理、纵深防御、安全技术体系）；第2章 密码技术；第3章 身份认证（Kerberos v4/v5、PKI/X.509）；第4章 授权与访问控制（DAC、MAC、RBAC、ABAC/ABE、PMI）；第5–13章 信息隐藏、OS/数据库安全、网络与系统攻击、入侵检测与应急响应、数字取证、IPSec/TLS/SET、恶意代码、内容安全。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内 13 个中文 PDF（infoSec01–13）。这是学生整理上传的授课课件，不是学校官方发布页，版权归授课教师；课程本身为 USTC 3 学分 40 学时+40 学时实验（课件第1页写明）。教师主页 http://staff.ustc.edu.cn/~billzeng/ 可核对授课与教材。",
+   "covers": "Ch. 1 Introduction (CIA triad—confidentiality/integrity/availability, threat models, risk management, defense in depth, security technology architecture); Ch. 2 cryptographic techniques; Ch. 3 identity authentication (Kerberos v4/v5, PKI/X.509); Ch. 4 authorization and access control (DAC, MAC, RBAC, ABAC/ABE, PMI); Chs. 5–13 information hiding, OS/database security, network and system attacks, intrusion detection and incident response, digital forensics, IPSec/TLS/SET, malware, and content security.",
+   "access": "Third-party re-upload; license unverified. Free: 13 Chinese PDFs (infoSec01–13) in a GitHub repository. These are lecture slides compiled and uploaded by students rather than an official university release page, and copyright belongs to the course instructor; the course itself is a 3-credit USTC course with 40 lecture hours + 40 lab hours (stated on page 1 of slides). Instructor homepage http://staff.ustc.edu.cn/~billzeng/ allows verifying teaching and textbook.",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec01.pdf",
@@ -53,7 +53,7 @@
     "finding": "PDF 正文第1页写明“第1章 绪论 中国科学技术大学 曾凡平”，正文写“机密性、完整性、可用性也称为信息安全的三要素”，并列 threat model、风险管理、纵深防御、安全技术体系；infoSec05.pdf 目录为 4.1 授权和访问控制策略 4.2 自主访问控制 4.3 强制访问控制 4.4 RBAC 4.5 ABAC/ABE；infoSec04(1).pdf 为 Kerberos 与 PKI/X.509。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（有课程编号 011184、第1–16周与 12 章章节表 + 实验安排，但“资源地址”列无任何课件/录像链接，只有返回主页）；②教师主页教学栏（写明主讲“信息安全导论”，仅列教材《网络信息安全》机械工业出版社 2016，无课件下载）；③中国大学MOOC：检索中国科学技术大学课程与“信息安全导论 中国科学技术大学 曾凡平”均未出现该课（只有青岛大学同名课 https://www.icourse163.org/learn/QDU-1454026183 与信息工程大学《信息安全技术》等别校课）；④学堂在线：Tavily 检索无该课结果；⑤中国科学技术大学教务处“国家级精品课程/精品在线开放课程”页 https://www.teach.ustc.edu.cn/category/education/edu-course 列表只有 Linux操作系统分析、文献管理与信息分析、基础微积分I、化学实验安全知识、工程化编程实战，无信息安全导论。结论：官方只公开章节表、无官方课件或录像，学生上传的 13 讲 PDF 属第三方转载，保留并标 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (has course code 011184, Weeks 1–16, 12-chapter table + lab schedule, but the \"Resource URL\" column has no slide/video links, only \"Return to Homepage\"); (2) teaching section of instructor's homepage (states instructor teaches \"Introduction to Information Security,\" lists only textbook Network Information Security, China Machine Press, 2016, with no slide downloads); (3) iCourse163: searches for USTC courses and \"Introduction to Information Security USTC Zeng Fanping\" did not return this course (only Qingdao University's course https://www.icourse163.org/learn/QDU-1454026183 and Information Engineering University's Information Security Technology); (4) XuetangX: Tavily search returned no results for this course; (5) USTC Academic Affairs \"National Quality Courses / Quality Online Open Courses\" page https://www.teach.ustc.edu.cn/category/education/edu-course only lists Linux OS Analysis, Literature Management and Information Analysis, Basic Calculus I, Chemical Lab Safety, and Engineering Programming Practice, with no Introduction to Information Security. Conclusion: officially only the chapter table is public, with no official slides or recordings; the 13 student-uploaded PDF lectures are third-party re-uploads, so retain and mark reupload:true.",
    "updated_by": [
     "review/pi-additions/S.1.1.json"
    ]
@@ -66,8 +66,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "单元1 工程系统理论及系统工程基础、单元2 信息安全与对抗知识基础（这两单元为必修），其余为 WEB/密码/Android/Windows/缓冲区溢出/逆向 实践单元。补“从对抗与系统工程角度看攻击面”的视角，不替代原理教材。",
-   "access": "中国大学MOOC 免费注册学习；单元制考核“必修2单元+选修2单元+自选1单元”，认证证书可能收费；视频需登录并按开课学期提供。字幕未核对（B站/MOOC 字幕需登录才显示）。",
+   "covers": "Unit 1 Engineering Systems Theory and Systems Engineering Fundamentals, Unit 2 Information Security and Countermeasures Knowledge Fundamentals (both units are compulsory), while the remaining units are practical modules on Web/Cryptography/Android/Windows/Buffer Overflow/Reverse Engineering. Supplements the perspective of viewing attack surfaces from an adversarial and systems-engineering standpoint, without replacing foundational textbooks.",
+   "access": "Free to study on Chinese University MOOC upon registration; module-based assessment (2 required + 2 elective + 1 self-selected module), verified certificate may charge a fee; videos require login and are offered by active term. Subtitles unchecked (Bilibili/MOOC subtitles only appear after login).",
    "publisher": "北京理工大学 罗森林团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1206619844",
@@ -83,8 +83,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "STRIDE 六类威胁（欺骗、篡改、抵赖、信息泄露、拒绝服务、权限提升）与缓解措施表；只作威胁建模的检索表，不是原理课程。",
-   "access": "免费中文文档，无需注册；工具面向 Windows 与 Microsoft SDL。",
+   "covers": "Table of the six STRIDE threat categories (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) and their mitigations; serves solely as a reference lookup table for threat modeling rather than a theory course.",
+   "access": "Free Chinese documentation, no registration required; tools target Windows and Microsoft SDL.",
    "publisher": "Microsoft",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/security/develop/threat-modeling-tool-threats",
@@ -100,8 +100,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "全文七节：什么是最小特权原则（定义、PoLP/PoMP/PoLA 别名、适用于用户/服务/应用/API/后台进程）、最小特权原则如何运作（基于角色的访问、限时或即时 JIT 访问、特权括起 privilege bracketing、零信任）、为什么重要（缩小攻击面、限制横向移动）、最小特权原则的实践示例、如何实施（分步骤）、挑战与局限、相近原则与相关概念。",
-   "access": "免费网页，无需注册；简体中文（DataCamp 官方中文版教程，原文为英文教程的本地化版本）；无视频、无字幕。",
+   "covers": "Seven sections total: What is the Principle of Least Privilege (definition, aliases PoLP/PoMP/PoLA, applies to users/services/apps/APIs/background processes), How the Principle of Least Privilege works (role-based access, time-bound or just-in-time JIT access, privilege bracketing, Zero Trust), Why it matters (reducing attack surface, limiting lateral movement), Practical examples of least privilege, How to implement it (step-by-step), Challenges and limitations, and Related principles and concepts.",
+   "access": "Free webpage, no registration required; Simplified Chinese (official DataCamp Chinese tutorial, localized from the English tutorial); no videos or subtitles.",
    "publisher": "DataCamp（在线数据/技术教程平台官方站点）",
    "reupload": false,
    "evidence": {
@@ -119,8 +119,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "攻击面的分类（Gartner 的 EASM 外部攻击面管理、CAASM 网络资产攻击面管理、DRPS 数字风险保护服务）与做法链：资产梳理（含被动数据获取：全流量检测、应用交付平台日志；主动获取：Shodan/Censys/ZoomEye 等测绘引擎与 API）→ 高频脆弱性扫描与 VPT 漏洞优先级 → 暴露面收缩（网站群、应用交付平台白名单、服务器端口按管理/业务分类限制、API 资产与 API 网关、终端类系统单独安全域、分区分域 ACL）→ 攻击面混淆（蜜罐）。",
-   "access": "免费网页全文，无需注册；简体中文；作者为高校网络安全从业者（文章署名“中国教育网络”，2024-06-06 发布）。",
+   "covers": "Taxonomy of attack surfaces (Gartner's EASM External Attack Surface Management, CAASM Cyber Asset Attack Surface Management, DRPS Digital Risk Protection Services) and workflow chain: asset inventory (including passive data collection: full-traffic inspection, application delivery platform logs; active collection: cyberspace mapping engines and APIs like Shodan/Censys/ZoomEye) → high-frequency vulnerability scanning and VPT vulnerability prioritization → exposure reduction (website clusters, application delivery platform allowlists, restricting server ports by management/business classification, API assets and API gateways, isolated security zones for terminal-type systems, zoned/segmented ACLs) → attack surface deception (honeypots).",
+   "access": "Free web full text, no registration required; Simplified Chinese; authored by university cybersecurity practitioners (byline \"China Education Network\", published 2024-06-06).",
    "publisher": "中国教育和科研计算机网 CERNET / 《中国教育网络》",
    "reupload": false,
    "evidence": {
@@ -138,8 +138,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "风险管理方法链：风险背景（4.2 了解风险背景）、风险准则（4.3 风险偏好声明及风险承受能力标准制定）、风险评估（识别风险/分析风险/评价风险，按资产—威胁—漏洞—可能性—影响展开）、风险汇总与关联（6.2 执行风险关联、汇总和正规化）、风险处理（降低/转移/接受等处置选项与残余风险）、风险监察与报告（7.1–7.3 监察已识别风险和风险处理活动、监察风险环境、定期风险报告），附件给风险类别与 KPIs/KRIs 示例。",
-   "access": "免费 PDF 全文（香港特区政府数字政策办公室政府计算机保安事故协调中心 GOVCERT.HK 发布，简体中文版），无需注册；无视频。",
+   "covers": "Risk management methodology chain: risk context (4.2 understanding risk context), risk criteria (4.3 risk appetite statement and risk tolerance criteria formulation), risk assessment (risk identification/analysis/evaluation, structured along asset–threat–vulnerability–likelihood–impact), risk aggregation and correlation (6.2 performing risk correlation, aggregation, and normalization), risk treatment (mitigation/transfer/acceptance options and residual risk), risk monitoring and reporting (7.1–7.3 monitoring identified risks and treatment activities, monitoring risk environment, periodic risk reporting), plus appendices with risk categories and KPI/KRI examples.",
+   "access": "Free PDF full text (published by GovCERT.HK, Digital Policy Office, HKSAR Government, Simplified Chinese edition), no registration required; no videos.",
    "publisher": "中华人民共和国香港特别行政区政府 数字政策办公室（GOVCERT.HK）",
    "reupload": false,
    "evidence": {
@@ -152,7 +152,7 @@
  ],
  "topics": [
   {
-   "topic": "机密性/完整性/可用性",
+   "topic": "Confidentiality/integrity/availability",
    "stage": "core",
    "zh": [
     {
@@ -169,14 +169,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第5章 5.6 机密性/完整性/真实性定义",
+     "section": "Chapter 5, Section 5.6 Confidentiality/integrity/authenticity definitions",
      "extent": "covered"
     }
    ],
-   "note": "中文课件把 CIA 作为“信息安全三要素”并扩展到不可抵赖性与可控性；英文教材给形式化定义（5.6）。zh2 只在知识基础单元提及，未逐字核对讲次。"
+   "note": "Chinese slides treat CIA as the \"three elements of information security\" and extend them to non-repudiation and controllability; the English textbook gives formal definitions (5.6). zh2 only mentions it in the foundational-knowledge unit without verbatim lecture verification."
   },
   {
-   "topic": "认证授权",
+   "topic": "authentication & authorization",
    "stage": "core",
    "zh": [
     {
@@ -188,7 +188,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "第14章 Passwords；第19–20章 Same-Origin Policy、Cookies and Session Management",
+     "section": "Chapter 14 Passwords; Chapters 19–20 Same-Origin Policy, Cookies and Session Management",
      "extent": "partial"
     },
     {
@@ -197,10 +197,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课有独立的身份认证章与授权/访问控制章（含访问控制模型），覆盖更系统；英文教材的“授权”落在 Web 会话与同源策略，没有 DAC/MAC/RBAC 模型章，故记 partial。"
+   "note": "The Chinese course has dedicated chapters on authentication and authorization/access control (including access-control models), giving more systematic coverage; the English textbook places \"authorization\" in web sessions and same-origin policy without a DAC/MAC/RBAC models chapter, so it is marked partial."
   },
   {
-   "topic": "最小权限",
+   "topic": "least privilege",
    "stage": "core",
    "zh": [
     {
@@ -217,14 +217,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第1章 1.6 Least privilege（含例子与设计含义）",
+     "section": "Chapter 1: 1.6 Least privilege (with examples and design implications)",
      "extent": "covered"
     }
    ],
-   "note": "中文课件在多章零散提到最小权限/最小特权，但没有独立小节系统讲“为什么、如何落地、与 TCB 的关系”；英文 1.6 是独立小节。；该教程把最小权限讲成一条可操作的链：定义（只授予完成工作所必需的最少权限，适用于用户、服务、应用、API、后台进程）→ 为什么（缩小攻击面、限制横向移动、便于审计）→ 落地机制（RBAC 角色化授予、JIT 限时提权、特权括起、零信任）→ 实施步骤（清理不必要权限、权限审计、临时提权到期回收、移除硬编码凭据）→ 局限（权限漂移、运维成本）。这正是旧结论说中文缺的“为什么、如何落地”，配合 zh1 课件在多章对最小权限/最小特权的提及，中文路线可以覆盖该知识点。"
+   "note": "Chinese slides mentioned least privilege in scattered chapters without a dedicated subsection systematically teaching \"why, how to implement, and relation to TCB\"; English 1.6 is a dedicated subsection; this tutorial turns least privilege into an actionable chain: definition (granting only the minimum privileges needed to perform a job, across users, services, apps, APIs, and daemons) -> why (shrinking attack surface, limiting lateral movement, aiding auditing) -> enforcement mechanisms (RBAC role-based grants, JIT time-bound elevation, privilege bracketing, zero trust) -> implementation steps (pruning unnecessary permissions, permission audits, expiring temporary elevation, removing hardcoded credentials) -> limitations (privilege drift, ops overhead)—providing the missing \"why and how to implement\" and combining with zh1's mentions across slides to cover this item in Chinese."
   },
   {
-   "topic": "攻击面与风险管理",
+   "topic": "attack surfaces & risk management",
    "stage": "core",
    "zh": [
     {
@@ -251,16 +251,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "第1章 1.1 Know your threat model、1.3 Security is economics、1.4 Detect if you can't prevent",
+     "section": "Chapter 1: 1.1 Know your threat model, 1.3 Security is economics, 1.4 Detect if you can't prevent",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Lec 1 Introduction, Threat Models；Lec 2–3 控制流劫持/缓冲区溢出；Lec 23 Security Economics",
+     "section": "Lec 1 Introduction, Threat Models; Lec 2–3 control-flow hijacking/buffer overflow; Lec 23 Security Economics",
      "extent": "covered"
     }
    ],
-   "note": "中文有威胁模型/风险管理的概念与攻击技术章，但没有把“攻击面度量 + 风险处置（接受/转移/降低）”做成一条方法链；英文 1.1+1.3 直接把威胁建模与成本/风险权衡讲成可操作原则。；负责“攻击面”这一半：给出攻击面的分层定义（外部可见资产与脆弱性 / 内外部资产台账 / 数字痕迹），并把它做成方法链——先梳理资产（测绘引擎与 API、全流量、应用交付日志），再做高频脆弱性扫描并用 VPT 排优先级，最后按门户网站、信息系统、API、服务器、终端类系统逐类收缩暴露面，并用蜜罐做攻击面混淆。旧结论说中文只有扫描/DoS 与通用威胁，此材料补上了攻击面度量与收敛这一层。；负责“风险管理”这一半：官方指南把风险管理写成可执行流程——定风险背景与风险偏好/承受能力 → 识别、分析、评价风险（按资产、威胁、漏洞、可能性、影响五个要素）→ 风险关联汇总与正规化 → 风险处理与残余风险 → 监察与定期风险报告，并给风险类别、KPI/KRI 示例。与 r7-zh2 的攻击面部分合起来，构成旧结论所缺的“攻击面度量 + 风险处置决策”方法链。"
+   "note": "Chinese had threat-model/risk-management concepts and attack-technique chapters, but lacked an actionable method chain linking \"attack-surface measurement + risk treatment (accept/transfer/mitigate)\"; English 1.1+1.3 directly teaches threat modeling and cost/risk tradeoffs as actionable principles; covers the \"attack surface\" half: giving a layered definition of attack surface (externally visible assets and vulnerabilities / internal & external asset ledgers / digital footprints) and turning it into a method chain—first inventorying assets (mapping engines & APIs, full traffic, app delivery logs), then running high-frequency vulnerability scans prioritized via VPT, then shrinking exposure surface across portals, information systems, APIs, servers, and endpoints, plus using honeypots for attack-surface obfuscation. An earlier conclusion said Chinese only had scanning/DoS and general threats, and this material fills the attack-surface measurement and convergence layer; covers the \"risk management\" half: the official guide writes risk management as an executable workflow—set risk context and risk appetite/tolerance -> identify, analyze, and evaluate risks (across five factors: asset, threat, vulnerability, likelihood, impact) -> correlate, aggregate, and normalize risks -> risk treatment and residual risk -> monitoring and periodic risk reporting—with risk categories and KPI/KRI examples. Combined with r7-zh2's attack-surface half, this forms the missing method chain of \"attack-surface measurement + risk-treatment decisions\"."
   }
  ],
  "routes": {
@@ -295,15 +295,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "通读第1章 1.1–1.13，每个原则写一句“违反它的真实案例”；用 1.1 的四个假设给自己熟悉的系统写威胁模型。"
+     "read": "Read through Ch. 1 (1.1–1.13), writing one \"real-world case that violated it\" for each principle; use the four assumptions in 1.1 to write a threat model for a system you know."
     },
     {
      "source": "en1",
-     "read": "读第5章 5.6 拿到 CIA 的形式定义，再读第14章与第19–20章，把认证（口令/会话）与授权（同源策略、Cookie 作用域）分开表述。"
+     "read": "Read Ch. 5 Sec. 5.6 for formal definitions of CIA, then read Ch. 14 and Ch. 19–20 to separate authentication (passwords/sessions) from authorization (same-origin policy, Cookie scoping)."
     },
     {
      "source": "en2",
-     "read": "按日程先看 Lec 1 的威胁模型，再跟 Lec 2–3 理解攻击面如何由实现缺陷形成，Lec 6 学 capabilities 形式的授权，Lec 17 学认证，Lec 23 把风险换算成成本。"
+     "read": "Follow the schedule: first watch Lec 1 on threat models, then follow Lec 2–3 to see how attack surfaces arise from implementation bugs, Lec 6 for capability-based authorization, Lec 17 for authentication, and Lec 23 to translate risk into cost."
     }
    ],
    "gaps": []
@@ -404,7 +404,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "安全原理、威胁建模与风险",
- "description": "机密性/完整性/可用性、认证授权、最小权限、攻击面与风险管理。",
+ "description": "Confidentiality/integrity/availability; authentication & authorization; least privilege; attack surfaces & risk management",
  "applied_additions": [
   "review/pi-additions/S.1.1.json@f09b3ad3d1"
  ]

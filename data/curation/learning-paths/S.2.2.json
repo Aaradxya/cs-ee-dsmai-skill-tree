@@ -1,19 +1,19 @@
 {
  "id": "S.2.2",
  "name": "网络安全",
- "description": "协议攻击面、分段、防火墙、入侵检测、传输保护与网络监测；无线链路安全。",
+ "description": "Protocol attack surfaces; segmentation; firewalls; intrusion detection; transport protection & network monitoring; wireless link security",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "CS155 Computer and Network Security（Stanford，Spring 2026；syllabus 逐讲 slides 与 reading）",
+   "title": "CS155 Computer and Network Security (Stanford, Spring 2026; syllabus per-lecture slides and readings)",
    "url": "https://cs155.stanford.edu/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Part 3 Network Security and Privacy：L14 Internet Protocols、L15 BGP 安全/DNS 缓存投毒/DNSSEC-NSEC3 评测/distributed firewalls/Bro 实时入侵检测、L16 DoS 与 DDoS 放大攻击、IP traceback、L17 隐私与匿名；Part 2 L12 HTTPS 目标与陷阱、L11 密码学概览。",
-   "access": "课程主页、syllabus 与逐讲 slides 免费公开，无需注册；英文，视频不公开（讲义可替代）。",
+   "covers": "Part 3 Network Security and Privacy: L14 Internet Protocols, L15 BGP security / DNS cache poisoning / DNSSEC-NSEC3 evaluation / distributed firewalls / Bro real-time intrusion detection, L16 DoS and DDoS amplification attacks, IP traceback, L17 Privacy and anonymity; Part 2 L12 HTTPS goals and pitfalls, L11 Cryptography overview.",
+   "access": "Course homepage, syllabus, and lecture-by-lecture slides are publicly free without registration; English, videos are not public (lecture notes can substitute).",
    "publisher": "Stanford University",
    "evidence": {
     "url": "https://cs155.stanford.edu/syllabus.html",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Computer Security 教材 · Network Security 部分（UC Berkeley CS161，Wagner 等）",
+   "title": "Computer Security textbook · Network Security section (UC Berkeley CS161, Wagner et al.)",
    "url": "https://textbook.cs161.org/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第 26 章 ARP、27 DHCP、28 WPA（无线链路安全）、29 BGP、30 TCP/UDP、31 TLS、32 DNS、33 DNSSEC、34 DoS、35 Firewalls（网络分段与边界）、36 Intrusion Detection、37 Abusing Intrusion Detection。",
-   "access": "免费网页全文（CC BY-SA），无需注册；英文。",
+   "covers": "Ch. 26 ARP, 27 DHCP, 28 WPA (wireless link security), 29 BGP, 30 TCP/UDP, 31 TLS, 32 DNS, 33 DNSSEC, 34 DoS, 35 Firewalls (network segmentation and perimeters), 36 Intrusion Detection, 37 Abusing Intrusion Detection.",
+   "access": "Free web full text (CC BY-SA), no registration required; in English.",
    "publisher": "UC Berkeley CS 161",
    "evidence": {
     "url": "https://textbook.cs161.org/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "第二单元：子网划分与路由聚集、CIDR、VLAN、ARP、路由协议；第三单元：网络安全基本概念、安全威胁、密码学基础、完整性与数字签名、身份认证、安全电子邮件、SSL、IPsec 与 VPN、无线局域网安全、防火墙、入侵检测。",
-   "access": "中国大学MOOC 免费注册学习，页面标注“认证学习”（证书收费）；视频按开课学期提供，字幕未核对。",
+   "covers": "Unit 2: Subnetting and route aggregation, CIDR, VLANs, ARP, routing protocols; Unit 3: Basic concepts of network security, security threats, cryptography basics, integrity and digital signatures, authentication, secure email, SSL, IPsec and VPNs, wireless LAN security, firewalls, intrusion detection.",
+   "access": "Free to study on Chinese University MOOC upon registration, page labeled \"Certified Learning\" (certificate is paid); videos provided by active term, subtitles unchecked.",
    "publisher": "哈尔滨工业大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/HIT-154005",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第7章 网络攻击（踩点、扫描、缓冲区溢出、DoS、僵尸网络）；第8章 网络与系统安全防护（8.1 防火墙、8.2 入侵检测、8.3 蜜罐、8.4 应急响应）；第10章 IPSec/SSL-TLS/SET 与无线网络安全（WEP/802.11i/WPA）。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "Chapter 7 Network Attacks (footprinting, scanning, buffer overflow, DoS, botnets); Chapter 8 Network and System Security Defense (8.1 Firewalls, 8.2 Intrusion Detection, 8.3 Honeypots, 8.4 Incident Response); Chapter 10 IPSec/SSL-TLS/SET and Wireless Network Security (WEP/802.11i/WPA).",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec08.pdf",
@@ -72,7 +72,7 @@
     "finding": "PDF 目录逐节列出 7.3 缓冲区溢出攻击、7.4 拒绝服务、7.5 僵尸网络、8.1 防火墙技术、8.2 入侵检测技术、8.3 蜜罐、8.4 应急响应；infoSec11 另含 WEP/802.11/WPA 章节。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认：章节表列出“7 网络与系统攻击技术”“8 网络与系统安全防护技术”“10 Internet安全”与实验03/实验04，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：网络与系统攻击/防护三章只有学生上传 PDF，无官方课件或录像，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed: chapter table lists \"7 Network and System Attack Techniques,\" \"8 Network and System Security Defense Techniques,\" \"10 Internet Security,\" and Lab 03/Lab 04, but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for the three chapters on network/system attacks and defenses, only student-uploaded PDFs exist with no official slides or recordings; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.2.2.json"
    ]
@@ -85,8 +85,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第8章 TCP/IP 协议栈安全（第二节 链路层安全、第三节 网络层安全、第四节 传输层/应用层安全：按层给威胁与原理、本质原因与基本防御）；第9章 互联网路由安全（域内/域间路由如何工作、路由源劫持 route origin hijacking 等安全问题、防御 MANRS/BGPsec/FCBGP）；第10章 DNS 安全（缓存中毒攻击、基于 IPID 的远程缓存中毒、恶意 DNS 服务器回复伪造、拒绝服务；防御：查询源端口随机化、域名大小写随机化、DNSSEC 的签名与验证过程原理）；第11章 真实源地址验证 SAVA（体系结构、三大层次、五大关键技术）；课程实验含“DNS 缓存投毒的基础性实验”。",
-   "access": "免费 GitHub 仓库，PDF 直接下载，无需注册；简体中文；PPT 为团队自述“大幅精简”版，完整版需向课程团队申请；配套教材《网络空间安全原理与实践（第二版）》清华大学出版社（付费）。",
+   "covers": "Chapter 8 TCP/IP Protocol Stack Security (Section 2 Link Layer Security, Section 3 Network Layer Security, Section 4 Transport/Application Layer Security: threats and principles, root causes, and basic defenses by layer); Chapter 9 Internet Routing Security (how intra-domain/inter-domain routing works, security issues such as route origin hijacking, defenses MANRS/BGPsec/FCBGP); Chapter 10 DNS Security (cache poisoning attacks, IPID-based remote cache poisoning, malicious DNS server reply spoofing, denial of service; defenses: query source port randomization, domain name case randomization, DNSSEC signing and verification principles); Chapter 11 Source Address Validation Architecture SAVA (architecture, three layers, five key technologies); course labs include \"Basic Lab on DNS Cache Poisoning\".",
+   "access": "Free GitHub repository, direct PDF download, no registration required; Simplified Chinese; PPTs are described by the team as \"heavily abridged\", with full version requiring application to the course team; companion textbook Cyberspace Security: Principles and Practice (2nd ed.), Tsinghua University Press (paid).",
    "publisher": "清华大学“网络空间安全导论”课程团队（GitHub 组织 Cybersecurity-THU）",
    "reupload": false,
    "evidence": {
@@ -99,7 +99,7 @@
  ],
  "topics": [
   {
-   "topic": "协议攻击面",
+   "topic": "Protocol attack surfaces",
    "stage": "core",
    "zh": [
     {
@@ -126,19 +126,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "L14 Internet Protocols；L15 BGP 安全、DNS 缓存投毒、DNSSEC/NSEC3",
+     "section": "L14 Internet Protocols; L15 BGP security, DNS cache poisoning, DNSSEC/NSEC3",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "第26–33 章 ARP/DHCP/BGP/DNS/DNSSEC",
+     "section": "Chapters 26–33 ARP/DHCP/BGP/DNS/DNSSEC",
      "extent": "covered"
     }
    ],
-   "note": "中文讲扫描/DoS/僵尸网络这类主机与流量攻击，没有 BGP 前缀劫持、DNS 缓存投毒、DNSSEC 这类路由与名字协议的攻击面。；旧结论说中文只讲扫描/DoS 与通用威胁、没有 DNS 缓存投毒与 DNSSEC 评测；第10章正好把 DNS 协议的攻击面拆成三类（缓存中毒、伪造回复、拒绝服务），给出攻击成立条件（事务 ID/端口可猜、附加区注入等），再给出防御链（源端口随机化、域名大小写随机化 → DNSSEC 的签名/验证），并有配套投毒实验。这一条补的就是“协议层攻击面 + 对应防御”的完整链条。；负责“前缀劫持”这一半并给出分层视角：先讲域内/域间路由如何工作（前缀与 AS 的真实规模数据），再讲路由源劫持的成因与危害，最后给出 MANRS/BGPsec/FCBGP 三种防御路线；第8章按协议栈四层铺开威胁面，第11章用 SAVA 说明源地址伪造这一跨层攻击面如何被体系化治理。旧结论所指缺的“BGP 前缀劫持”在这里有独立成章的教学。"
+   "note": "Chinese taught host and traffic attacks like scanning/DoS/botnets without routing and naming-protocol attack surfaces like BGP prefix hijacking, DNS cache poisoning, and DNSSEC; an earlier conclusion said Chinese only taught scanning/DoS and general threats without DNS cache poisoning and DNSSEC evaluation; Ch. 10 breaks the DNS attack surface into three classes (cache poisoning, forged responses, DoS), gives preconditions for attacks (guessable transaction ID/port, additional-section injection, etc.), then gives the defense chain (source-port randomization, domain-name case randomization -> DNSSEC signing/verification) with a companion poisoning lab—completing the full chain of \"protocol-layer attack surface + corresponding defense\"; covers the \"prefix hijacking\" half with a layered perspective: first explaining how intra-/inter-domain routing works (real-world prefix and AS scale data), then causes and harms of route-origin hijacking, and finally three defense approaches (MANRS/BGPsec/FCBGP); Ch. 8 lays out threat surfaces across four protocol-stack layers, and Ch. 11 uses SAVA to show how source-address spoofing—a cross-layer attack surface—is systematically mitigated, providing standalone chapter-level instruction on the missing \"BGP prefix hijacking\"."
   },
   {
-   "topic": "分段",
+   "topic": "segmentation",
    "stage": "core",
    "zh": [
     {
@@ -155,7 +155,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "第35章 Firewalls（边界与分段）",
+     "section": "Chapter 35 Firewalls (perimeters and segmentation)",
      "extent": "covered"
     },
     {
@@ -164,10 +164,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文的 VLAN/子网划分来自计算机网络课，是分段的技术基础；安全侧的“按信任等级分段”策略在防火墙一节里。"
+   "note": "Chinese VLAN/subnetting comes from the computer-networks course as the technical foundation for segmentation; the security-side policy of \"segmenting by trust level\" is in the firewall section."
   },
   {
-   "topic": "防火墙",
+   "topic": "firewalls",
    "stage": "core",
    "zh": [
     {
@@ -184,7 +184,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "第35章 Firewalls",
+     "section": "Chapter 35 Firewalls",
      "extent": "covered"
     },
     {
@@ -196,7 +196,7 @@
    "note": ""
   },
   {
-   "topic": "入侵检测",
+   "topic": "intrusion detection",
    "stage": "core",
    "zh": [
     {
@@ -213,19 +213,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "第36–37 章 Intrusion Detection / Abusing Intrusion Detection",
+     "section": "Chapters 36–37 Intrusion Detection / Abusing Intrusion Detection",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "L15 Bro 实时入侵检测",
+     "section": "L15 Bro real-time intrusion detection",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "传输保护与网络监测",
+   "topic": "transport protection & network monitoring",
    "stage": "core",
    "zh": [
     {
@@ -242,7 +242,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "第31章 TLS；第36章 Intrusion Detection（监测）",
+     "section": "Chapter 31 TLS; Chapter 36 Intrusion Detection (monitoring)",
      "extent": "covered"
     },
     {
@@ -254,7 +254,7 @@
    "note": ""
   },
   {
-   "topic": "无线链路安全",
+   "topic": "wireless link security",
    "stage": "core",
    "zh": [
     {
@@ -271,11 +271,11 @@
    "en": [
     {
      "source": "en2",
-     "section": "第28章 WPA",
+     "section": "Chapter 28 WPA",
      "extent": "covered"
     }
    ],
-   "note": "中文两处都覆盖 802.11 与 WEP/WPA 的演进；英文 CS161 只有 WPA 一章，CS155 不含无线。"
+   "note": "Both Chinese sources cover 802.11 and the evolution of WEP/WPA; English CS161 only has one chapter on WPA, and CS155 does not include wireless."
   }
  ],
  "routes": {
@@ -306,11 +306,11 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先读第25–33 章把 ARP/DHCP/BGP/DNS/DNSSEC/TCP/TLS 的协议行为与攻击面对齐，再读 34–37 章 DoS、Firewalls、IDS。"
+     "read": "First read Ch. 25–33 to align protocol behaviors and attack surfaces for ARP/DHCP/BGP/DNS/DNSSEC/TCP/TLS, then read Ch. 34–37 on DoS, Firewalls, and IDS."
     },
     {
      "source": "en1",
-     "read": "按 syllabus Part 3 的 L14–L16 读 slides 与论文（DNSSEC/NSEC3、Distributed Firewalls、Bro、IP traceback），把协议攻击面与监测/防御串起来。"
+     "read": "Read slides and papers from syllabus Part 3 L14–L16 (DNSSEC/NSEC3, Distributed Firewalls, Bro, IP traceback) to connect protocol attack surfaces with monitoring and defense."
     }
    ],
    "gaps": []

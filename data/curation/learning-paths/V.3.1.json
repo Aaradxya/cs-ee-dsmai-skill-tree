@@ -1,19 +1,19 @@
 {
  "id": "V.3.1",
  "name": "数据可视化与交互设计",
- "description": "数据类型、视觉编码、图表选择、布局、交互与读图误差。",
+ "description": "Data types; visual encodings; chart selection; layout; interaction & graphical perception errors",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Fundamentals of Data Visualization（Claus O. Wilke, O'Reilly 2019；作者主页免费全文）",
+   "title": "Fundamentals of Data Visualization (Claus O. Wilke, O'Reilly 2019; free full text on author's homepage)",
    "url": "https://clauswilke.com/dataviz/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "Part I：2 Mapping data onto aesthetics（2.1 aesthetics and types of data、2.2 scales）、3 Coordinate systems and axes（含非线性轴）、4 Color scales、5 Directory of visualizations（amounts/distributions/proportions/x–y/geospatial/uncertainty）；后续章节含图表设计、感知与色盲、Ugly/bad/wrong figures（读图误差与误导）。交互不是本书重点。",
-   "access": "作者主页免费在线全文（HTML），无需注册；英文。",
+   "covers": "Part I: 2 Mapping data onto aesthetics (2.1 aesthetics and types of data, 2.2 scales), 3 Coordinate systems and axes (including nonlinear axes), 4 Color scales, 5 Directory of visualizations (amounts/distributions/proportions/x–y/geospatial/uncertainty); subsequent chapters cover chart design, perception and colorblindness, and Ugly/bad/wrong figures (chart reading errors and misleading plots). Interactivity is not a focus of this book.",
+   "access": "Free online full text (HTML) on the author's homepage, no registration required; in English.",
    "publisher": "Claus O. Wilke / O'Reilly",
    "evidence": {
     "url": "https://clauswilke.com/dataviz/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "CSE 412 Introduction to Data Visualization（UW，课程目录描述）",
+   "title": "CSE 412 Introduction to Data Visualization (UW, course catalog description)",
    "url": "https://courses.cs.washington.edu/courses/cse412/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "目录描述列 topics: data models、visual encoding methods、data preparation、exploratory analysis、uncertainty、cartography、interaction techniques、visual perception、evaluation methods；只提供课程定位，不提供公开讲义。",
-   "access": "UW 课程目录页免费可读；无公开讲义/视频。英文。",
+   "covers": "Catalog description lists topics: data models, visual encoding methods, data preparation, exploratory analysis, uncertainty, cartography, interaction techniques, visual perception, evaluation methods; provides course positioning only, without public lecture notes.",
+   "access": "UW course catalog page free to read; no public lecture notes/videos. In English.",
    "publisher": "University of Washington",
    "evidence": {
     "url": "https://courses.cs.washington.edu/courses/cse412/",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "基础篇（人、数据、可视化流程的理论与概念，含视觉编码与感知）；数据篇（时空、地理信息、高维非空间、层次与网络数据的可视化方法）；应用篇（可视化工具与实例）。15 章，偏原理与类型方法，交互与读图误差只在流程/评估处点到。",
-   "access": "中国大学MOOC 免费注册学习；认证证书为付费电子证书（需实名）；视频按学期开放，字幕未核对。",
+   "covers": "Foundations part (theories and concepts of people, data, and visualization pipelines, including visual encoding and perception); Data part (visualization methods for spatiotemporal, geospatial, high-dimensional non-spatial, hierarchical, and network data); Applications part (visualization tools and case studies). 15 chapters, leaning toward principles and data-type methods; interaction and chart-reading errors are only touched on in the pipeline/evaluation sections.",
+   "access": "Free to study on Chinese University MOOC upon registration; verified certificate is a paid digital certificate (real-name verification required); videos open by term, subtitles unchecked.",
    "publisher": "浙江大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/ZJU-1206452826",
@@ -63,8 +63,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第一部分·道（基础理论与设计原则）：Ch1 绪论（数据侦探案例、可视化历史、南丁格尔玫瑰图）、Ch2 数据基础（属性类型、组织方式、预处理、描述统计）、Ch3 可视化的心理学与设计基础（前注意加工、格式塔法则、视觉变量与映射规则）、Ch4 可视化的交互与动画基础（交互本质、界面范式、基本交互类型、刷选-链接、WIMP、动画编码）、Ch5 编程基础（HTML/CSS/JS、D3.js、Vega-Lite、Tableau）；第二部分·术（按数据类型）：Ch6 高维（雷达图/平行坐标/散点图矩阵、PCA/MDS/t-SNE）、Ch7 时序（折线、日历热力图、螺旋图、DTW）、Ch8 地理时空（地图投影、符号系统、等值区域图、OD 流、时空立方体）、Ch9 科学数据（标量场/流场、等值面、流线、体绘制）、Ch10 图数据（力导向布局、邻接矩阵、社区检测、边捆绑）、Ch11 层次数据（节点-链接树、矩形树图、旭日图、圆堆图）；第三部分 可视分析方法与领域应用（Ch12 可视分析方法论：流水线、六大分析模式、人在回路；Ch13 社交媒体；Ch14 金融科技；Ch15 数字人文；Ch16 科学模拟数据）；第四部分 Ch17 未来趋势。",
-   "access": "免费在线交互教材，无需注册；中文；每章配交互演示与测验；无纸质版。（另见 2026-11 打开时的站点为 simingchen.me/smart-textbook）",
+   "covers": "Part 1 - Principles (Foundational Theory and Design Principles): Ch1 Introduction (data detective case study, history of visualization, Nightingale rose chart), Ch2 Data Foundations (attribute types, organization, preprocessing, descriptive statistics), Ch3 Psychological and Design Foundations of Visualization (preattentive processing, Gestalt laws, visual variables and mapping rules), Ch4 Interaction and Animation Foundations for Visualization (essence of interaction, interface paradigms, basic interaction types, brushing-and-linking, WIMP, animation encoding), Ch5 Programming Foundations (HTML/CSS/JS, D3.js, Vega-Lite, Tableau); Part 2 - Techniques (by Data Type): Ch6 High-Dimensional Data (radar charts/parallel coordinates/scatter plot matrices, PCA/MDS/t-SNE), Ch7 Time-Series Data (line charts, calendar heatmaps, spiral plots, DTW), Ch8 Geospatial-Temporal Data (map projections, symbology, choropleth maps, OD flows, space-time cubes), Ch9 Scientific Data (scalar/flow fields, isosurfaces, streamlines, volume rendering), Ch10 Graph Data (force-directed layouts, adjacency matrices, community detection, edge bundling), Ch11 Hierarchical Data (node-link trees, treemaps, sunburst charts, circle packing); Part 3 Visual Analytics Methodology and Domain Applications (Ch12 Visual Analytics Methodology: pipeline, six analytical patterns, human-in-the-loop; Ch13 Social Media; Ch14 FinTech; Ch15 Digital Humanities; Ch16 Scientific Simulation Data); Part 4 Ch17 Future Trends.",
+   "access": "Free online interactive textbook, no registration required; in Chinese; each chapter includes interactive demos and quizzes; no print edition. (Note: site opened as simingchen.me/smart-textbook on 2026-11.)",
    "publisher": "simingchen（陈思明，复旦大学大数据学院/可视分析与智能决策实验室）",
    "reupload": false,
    "evidence": {
@@ -77,7 +77,7 @@
  ],
  "topics": [
   {
-   "topic": "数据类型",
+   "topic": "Data types",
    "stage": "core",
    "zh": [
     {
@@ -96,7 +96,7 @@
    "note": ""
   },
   {
-   "topic": "视觉编码",
+   "topic": "visual encodings",
    "stage": "core",
    "zh": [
     {
@@ -115,7 +115,7 @@
    "note": ""
   },
   {
-   "topic": "图表选择",
+   "topic": "chart selection",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
    "note": ""
   },
   {
-   "topic": "布局",
+   "topic": "layout",
    "stage": "core",
    "zh": [
     {
@@ -151,14 +151,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "3 Coordinate systems and axes；图设计美学相关章节",
+     "section": "3 Coordinate systems and axes; chapters on chart design aesthetics",
      "extent": "covered"
     }
    ],
-   "note": "中文没有坐标系/坐标轴/版面网格的系统讲解；英文第3章专门讲坐标系与轴。；「布局」在这里落成可学的算法与版式：力导向、树/矩形树图/旭日图/圆堆图、日历与螺旋布局，都是带示例的布局方法；坐标系与标度映射在 Ch2–Ch3。若把「布局」理解成纯版面网格/留白规范，这本教材相对薄，但那属于视觉设计而非可视化布局的主干。"
+   "note": "Chinese lacked systematic coverage of coordinate systems / axes / layout grids; English Ch. 3 specifically covers coordinate systems and axes; \"layout\" here becomes learnable algorithms and forms: force-directed layouts, trees/treemaps/sunbursts/circle packing, and calendar/spiral layouts, all with example-driven layout methods, while coordinate systems and scale mappings are in Ch2–Ch3. If \"layout\" is interpreted purely as page-grid/whitespace typography guidelines, this textbook is relatively light, though that belongs to visual design rather than the backbone of visualization layouts."
   },
   {
-   "topic": "交互与读图误差",
+   "topic": "interaction & graphical perception errors",
    "stage": "core",
    "zh": [
     {
@@ -175,16 +175,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ugly, bad, and wrong figures（读图误差与误导）",
+     "section": "Ugly, bad, and wrong figures (chart-reading errors and misleading visuals)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "interaction techniques、evaluation methods（仅目录描述）",
+     "section": "interaction techniques, evaluation methods (syllabus/outline description only)",
      "extent": "partial"
     }
    ],
-   "note": "两边的“交互”都很薄：英文书不讲交互技术，UW 只有目录描述；中文课把交互放在流程里。读图误差由 Wilke 的坏图诊断覆盖。；交互一侧有整章讲交互类型与刷选-链接等基本技术；读图误差一侧由第 3 章的视觉加工（前注意、格式塔、视觉变量与映射）解释人为什么会误读编码，两者合起来覆盖「交互与读图误差」；比此前「交互只放在流程里、误差只点到」强。"
+   "note": "Both sides are thin on \"interaction\": the English book does not teach interaction techniques and UW only has syllabus descriptions; the Chinese course places interaction inside workflows. Chart-reading errors are covered by Wilke's bad-chart diagnostics.; On the interaction side, there is a full chapter covering interaction types and basic techniques such as brushing and linking; on the chart-reading error side, Ch. 3 on visual processing (preattentive processing, Gestalt principles, visual variables, and mappings) explains why humans misread encodings. Together they cover \"interaction and chart-reading errors,\" much stronger than previously having \"interaction only inside workflows and errors only mentioned in passing.\""
   }
  ],
  "routes": {
@@ -207,11 +207,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "从开篇坏图诊断读起，建立“什么图是错的”直觉；再读第2–4章的数据→aesthetic 映射、坐标系与色标。"
+     "read": "Start with the opening bad-charts diagnostics to build intuition for \"what makes a chart wrong\", then read Ch. 2–4 on data-to-aesthetic mapping, coordinate systems, and color scales."
     },
     {
      "source": "en1",
-     "read": "按第5章目录为每类数据选图并画出来，用坏图章节自查误导。"
+     "read": "Follow the Ch. 5 directory to choose and plot a chart for each data type, then self-audit for misleading elements using the bad-charts chapter."
     }
    ],
    "gaps": []

@@ -2,11 +2,11 @@
  "id": "S.3.2",
  "resource": {
   "tier": "website",
-  "title": "Introduction to Software Security（UW-Madison，Barton P. Miller & Elisa R. Heymann；免费开放教材＋课程模块，单章可在线看）",
+  "title": "Introduction to Software Security (UW-Madison, Barton P. Miller & Elisa R. Heymann; free open textbook + course modules, individual chapters viewable online)",
   "url": "https://research.cs.wisc.edu/mist/SoftwareSecurityCourse/",
   "lang": "en",
   "free": true,
-  "covers": "Module 2 安全设计（Secure Design Principles、威胁建模 SDL / DREAD / PASTA）、Module 3 安全编码（指针与字符串、整数/浮点数值错误、目录穿越、异常、序列化、各类注入与 XSS/CSRF/会话/CORS/SSRF）、Module 4 防御技术（ASLR、内存安全检查、CFI）、Module 5 FPVA 第一原理漏洞评估（架构分析、资源识别、信任与权限分析、组件分析、结果发布 = 代码审查方法论）、Module 6 自动化评估工具（静态分析工具概念、依赖分析工具）、Module 7 动态技术（fuzz testing 原理、命令行/GUI 研究、AFL++）、Chapter 35 漏洞响应（修复与管理者视角）。",
+  "covers": "Module 2 Secure Design (Secure Design Principles, threat modeling SDL / DREAD / PASTA), Module 3 Secure Coding (pointers and strings, integer/floating-point numerical errors, directory traversal, exceptions, serialization, various injections, and XSS/CSRF/sessions/CORS/SSRF), Module 4 Defense Techniques (ASLR, memory safety checks, CFI), Module 5 FPVA First-Principles Vulnerability Assessment (architecture analysis, resource identification, trust and privilege analysis, component analysis, reporting = code review methodology), Module 6 Automated Assessment Tools (static analysis tool concepts, dependency analysis tools), Module 7 Dynamic Techniques (fuzz testing principles, CLI/GUI studies, AFL++), and Chapter 35 Vulnerability Response (remediation and management perspective).",
   "verified": true
  },
  "zh_alt": null,

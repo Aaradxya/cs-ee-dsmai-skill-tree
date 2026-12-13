@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放（讲义、课堂活动、实验、习题与解答，无需注册）",
-  "covers": "课程页提供的材料按 'Class Topics / Readings / Class Activities / Experiments / Problem Solving / Class Slides' 组织，覆盖静电（库仑、高斯、电势与电容）、电流与电阻、磁场与安培定律、电磁感应、麦克斯韦方程组与电磁波；超纲的矢势/相对论电动力学不在内。逐讲标题未逐条核对到每一项",
+  "access": "Free and open on MIT OpenCourseWare (lecture notes, in-class activities, labs, problem sets with solutions, no registration required).",
+  "covers": "Materials provided on the course page are organized into 'Class Topics / Readings / Class Activities / Experiments / Problem Solving / Class Slides', covering electrostatics (Coulomb, Gauss, electric potential and capacitance), current and resistance, magnetic fields and Ampère's law, electromagnetic induction, Maxwell's equations, and electromagnetic waves; advanced topics like vector potential and relativistic electrodynamics are excluded. Lecture-by-lecture titles were not verified against every individual item.",
   "publisher": "",
   "subtitles": "",
   "verified": true

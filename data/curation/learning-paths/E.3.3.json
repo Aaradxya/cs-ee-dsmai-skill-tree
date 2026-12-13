@@ -2,7 +2,7 @@
  "id": "E.3.3",
  "checkedAt": "2026-11-22",
  "name": "电力系统分析",
- "description": "电力系统组成与标幺值、输电线路参数与模型、潮流计算、对称与不对称故障分析、电力系统稳定性、频率与电压控制、经济调度、新能源并网概述。",
+ "description": "Power system components & per-unit system; transmission line parameters & models; power flow analysis; symmetrical & asymmetrical fault analysis; power system stability; frequency & voltage control; economic dispatch; renewable grid integration overview",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第一章 绪论（电力系统的基本概念、主接线、电压等级、中性点接地方式、交直流输电现状）；第二章 电力系统元件参数计算（同步发电机数学模型、电力线路结构/参数计算/等值电路、双绕组与三绕组变压器参数、2.8 标幺制、2.10 标幺值等值电路）；第三章 电力系统稳态分析（潮流计算基本原理与手算、导纳矩阵、高斯赛德法、牛顿拉夫逊法、PQ 分解法、直流法、环网潮流）；第四章 有功功率与频率调整（有功平衡、频率特性、调频方法、一次调频计算）；第五章 无功功率与电压调整（无功平衡、电压管理与调压方法、变压器分接头、无功补偿）；第六章 对称故障分析（三相短路、同步发电机突然三相短路、实用计算）；第七章 不对称故障分析（对称分量法、序网络、单相接地/两相/两相接地、正序等效定则）；第八章 电力系统稳定性分析（静态稳定小干扰分析、暂态稳定、提高稳定性的措施）；第九章 电力系统分析方法及应用（9.3 有功功率经济分配、9.4 最优潮流、9.5 无功功率经济分配、9.7 灵敏度分析）。覆盖简介的七项（组成与标幺值、线路参数与模型、潮流、对称与不对称故障、稳定性、频率与电压控制、经济调度）；新能源并网只出现在“电力行业专家讲座”栏目（12.6 新能源发电技术概述、12.19–12.21 清洁能源接入与消纳），不构成成章教学，故该项用 zh2 承担。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览课程章节与逐节目录，无需注册；视频在中国大学MOOC（爱课程）按学期开课，学习需注册登录，认证证书收费；页面列有仿真实验（PowerWorld、PSASP）与实习实践栏目；字幕未核对。",
+   "covers": "Chapter 1 Introduction (basic power system concepts, main electrical wiring, voltage levels, neutral grounding methods, current status of AC/DC transmission); Chapter 2 Parameter Calculation of Power System Components (synchronous generator mathematical models, transmission line structure/parameter calculation/equivalent circuits, two-winding and three-winding transformer parameters, 2.8 per-unit system, 2.10 per-unit equivalent circuits); Chapter 3 Steady-State Analysis of Power Systems (principles and hand calculation of power flow, admittance matrix, Gauss-Seidel method, Newton-Raphson method, PQ decoupled method, DC power flow, looped network power flow); Chapter 4 Active Power and Frequency Control (active power balance, frequency characteristics, frequency regulation methods, primary frequency regulation calculation); Chapter 5 Reactive Power and Voltage Control (reactive power balance, voltage management and regulation methods, transformer tap changers, reactive power compensation); Chapter 6 Symmetrical Fault Analysis (three-phase short circuit, sudden three-phase short circuit of synchronous generators, practical calculations); Chapter 7 Asymmetrical Fault Analysis (symmetrical components method, sequence networks, single-line-to-ground/line-to-line/double-line-to-ground faults, positive-sequence equivalence rule); Chapter 8 Power System Stability Analysis (small-disturbance steady-state stability, transient stability, measures to improve stability); Chapter 9 Power System Analysis Methods and Applications (9.3 economic dispatch of active power, 9.4 optimal power flow, 9.5 economic dispatch of reactive power, 9.7 sensitivity analysis). Covers the seven items in the syllabus summary (composition and per-unit system, line parameters and models, power flow, symmetrical and asymmetrical faults, stability, frequency and voltage control, economic dispatch); grid integration of renewable energy only appears in the \"Power Industry Expert Lectures\" section (12.6 Overview of Renewable Power Generation Technology, 12.19-12.21 Clean Energy Integration and Accommodation) rather than as a dedicated chapter, so that item is covered by zh2.",
+   "access": "Free to browse course chapters and section-by-section directory on the National Smart Education Platform for Higher Education course page without registration; videos run by term on Chinese University MOOC (iCourse), studying requires registration and login, and verified certificates are paid; page lists simulation experiments (PowerWorld, PSASP) and internship/practice sections; subtitles not verified.",
    "publisher": "吉林大学（国家高等教育智慧教育平台课程页标注的开课高校；主讲 孙淑琴、李刚、刘卫平、李再华、李一石等）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/68757d2716c43a09c0b72f7e",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "并网新能源发电的入门：课程简介原文“重点围绕目前主流的并网风力发电系统展开”；第四章 风力发电机（4.2 并网同步风力发电机、4.3 并网异步风力发电机、4.4 并网低速永磁直驱型风力发电机）；第五章 风力发电机组的控制及安全保护（控制技术、风力机控制、发电机控制、信号检测、执行机构、安全保护）；第七章 离网风力发电系统（离网应用、互补发电系统、储能装置）。承担“新能源并网概述”的并网侧内容；不含光伏并网与变流器控制细节（那部分在 E.3.6 的专题课里），也不讲电力系统潮流/稳定。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览逐节目录，无需注册；视频在中国大学MOOC 学习需注册登录，按学期开课；字幕未核对。",
+   "covers": "Introduction to grid-connected renewable power generation: the course description verbatim states it \"focuses on currently mainstream grid-connected wind power generation systems\"; Ch. 4 Wind Generators (4.2 Grid-Connected Synchronous Wind Generators, 4.3 Grid-Connected Asynchronous Wind Generators, 4.4 Grid-Connected Low-Speed Permanent-Magnet Direct-Drive Wind Generators); Ch. 5 Control and Safety Protection of Wind Turbine Systems (control technology, wind turbine control, generator control, signal detection, actuators, safety protection); Ch. 7 Off-Grid Wind Power Systems (off-grid applications, hybrid generation systems, energy storage devices). Covers the grid-connection side of \"Overview of Grid-Connected Renewables\"; does not cover PV grid integration or converter control details (those are in the dedicated E.3.6 course), nor power system power-flow/stability analysis.",
+   "access": "Free to browse the section-by-section directory on the National Smart Education Platform for Higher Education course page without registration; videos run by term on Chinese University MOOC, studying requires registration and login; subtitles not verified.",
    "publisher": "常州工学院（国家高等教育智慧教育平台课程页标注的开课高校；主讲 代兰花）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/65dbc20fbb5c5a8025391f7d",
@@ -41,13 +41,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Introduction to Electric Power Systems（MIT 6.061，Prof. James L. Kirtley Jr.，Spring 2011）—— MIT OpenCourseWare 课程讲义（可作开放教材）与讲座表",
+   "title": "Introduction to Electric Power Systems (MIT 6.061, Prof. James L. Kirtley Jr., Spring 2011) — MIT OpenCourseWare course lecture notes (usable as an open textbook) and lecture schedule",
    "url": "https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Calendar 逐讲：L1 Introduction to power systems、L2 Review of network theory: power、L5 Sinusoidal steady state: complex impedance; flow through lines、L6 Transmission lines: telegrapher’s equations、L7 Transmission lines in sinusoidal steady state, polyphase systems、L8 Polyphase circuits and transmission lines、L9 Transformers and per-unit systems、L10 Unbalanced circuits: symmetrical components、L11 Symmetrical components, transformers, faults, protection、L12 Phase control, HVDC、L13 Protection, load flow；课程讲义（Readings 页注明可作 open textbook）第 1 章网络理论、2 交流潮流、3 多相网络、4 对称分量、5 潮流计算导论。覆盖组成与标幺值、输电线路参数与模型、潮流计算、对称与不对称故障分析；不覆盖稳定性分析、频率与电压控制、经济调度、新能源并网。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；讲义按章 PDF 可下载（Readings 页说明“课程笔记也可作为本课的开放教材”，第 7 章不在 OCW 上），另有 11 次作业与 2 次测验；Wiley 纸本 Kirtley《Electric Power Principles》需购买。英文字幕未核对。",
+   "covers": "Calendar lecture by lecture: L1 Introduction to power systems, L2 Review of network theory: power, L5 Sinusoidal steady state: complex impedance; flow through lines, L6 Transmission lines: telegrapher’s equations, L7 Transmission lines in sinusoidal steady state, polyphase systems, L8 Polyphase circuits and transmission lines, L9 Transformers and per-unit systems, L10 Unbalanced circuits: symmetrical components, L11 Symmetrical components, transformers, faults, protection, L12 Phase control, HVDC, L13 Protection, load flow; course notes (Readings page notes they can serve as an open textbook) cover Ch. 1 Network Theory, 2 AC Power Flow, 3 Polyphase Networks, 4 Symmetrical Components, 5 Intro to Power Flow Computation. Covers components and per-unit systems, transmission line parameters and models, power flow calculation, and symmetrical/unsymmetrical fault analysis; excludes stability analysis, frequency/voltage control, economic dispatch, and renewable integration.",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; chapter-by-chapter lecture note PDFs downloadable (Readings page notes \"the course notes also serve as an open textbook for the course\"; Ch. 7 is not on OCW), plus 11 assignments and 2 quizzes; Wiley print edition of Kirtley's Electric Power Principles requires purchase. English subtitles unchecked.",
    "publisher": "MIT OpenCourseWare（Massachusetts Institute of Technology）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/pages/calendar/",
@@ -63,8 +63,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第 1 章 Introduction、2 Line Parameters、6 Performance of Transmission Lines、12 Graph Theory and Network Matrices、13 Short Circuit Analysis、14 Unbalanced Fault Analysis、18 Load Flow Analysis、17 Power System Stability、20 Load Frequency Control、21 Voltage and Reactive Power Control、19 Economic Operation of Power Systems。补 en1 缺的四项：稳定性（第 17 章）、频率与电压控制（第 20、21 章）、经济调度（第 19 章），并给潮流（18 + 12）、短路（13、14）、线路参数（2、6）提供成章推导。不覆盖新能源并网。",
-   "access": "Elsevier 官方书页需购买（纸本/电子版，价格未核）；正文未读，只核到出版社目录。面向高年级本科与研究生。",
+   "covers": "Ch. 1 Introduction, 2 Line Parameters, 6 Performance of Transmission Lines, 12 Graph Theory and Network Matrices, 13 Short Circuit Analysis, 14 Unbalanced Fault Analysis, 18 Load Flow Analysis, 17 Power System Stability, 20 Load Frequency Control, 21 Voltage and Reactive Power Control, 19 Economic Operation of Power Systems. Fills the four gaps in en1: stability (Ch. 17), frequency and voltage control (Chs. 20, 21), and economic dispatch (Ch. 19), while providing full-chapter derivations for power flow (18 + 12), short circuits (13, 14), and line parameters (2, 6). Excludes renewable energy grid integration.",
+   "access": "Official Elsevier book page requires purchase (print/e-book, price unchecked); body text unread, only publisher TOC verified. Aimed at upper-level undergraduates and graduate students.",
    "publisher": "Elsevier（Butterworth-Heinemann）",
    "evidence": {
     "url": "https://shop.elsevier.com/books/electrical-power-systems/murty/978-0-08-101124-9",
@@ -75,7 +75,7 @@
  ],
  "topics": [
   {
-   "topic": "电力系统组成与标幺值",
+   "topic": "Power system components & per-unit system",
    "stage": "core",
    "zh": [
     {
@@ -87,19 +87,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Calendar L1 Introduction to power systems、L9 Transformers and per-unit systems；Readings 章表第 1 章 Review of network theory、第 3 章 Polyphase networks",
+     "section": "Calendar L1 Introduction to power systems, L9 Transformers and per-unit systems; Readings Ch. 1 Review of network theory, Ch. 3 Polyphase networks",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "第 1 章 Introduction（系统组成）；标幺制未在章名出现，正文未读，故只作补充",
+     "section": "Chapter 1 Introduction (system components); per-unit system does not appear in chapter titles and main text was not read, so listed only as supplementary",
      "extent": "partial"
     }
    ],
    "note": ""
   },
   {
-   "topic": "输电线路参数与模型",
+   "topic": "transmission line parameters & models",
    "stage": "core",
    "zh": [
     {
@@ -116,14 +116,14 @@
     },
     {
      "source": "en2",
-     "section": "第 2 章 Line Parameters、第 6 章 Performance of Transmission Lines",
+     "section": "Chapter 2 Line Parameters, Chapter 6 Performance of Transmission Lines",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "潮流计算",
+   "topic": "power flow analysis",
    "stage": "core",
    "zh": [
     {
@@ -135,19 +135,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Calendar L13 Protection, load flow；Readings 章表第 5 章 Introduction to load flow",
+     "section": "Calendar L13 Protection, load flow; Readings Ch. 5 Introduction to load flow",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "第 18 章 Load Flow Analysis、第 12 章 Graph Theory and Network Matrices",
+     "section": "Chapter 18 Load Flow Analysis, Chapter 12 Graph Theory and Network Matrices",
      "extent": "covered"
     }
    ],
-   "note": "中文课把牛顿法、PQ 分解法、直流法、环网都单列小节；英文 6.061 只有一讲导论，算法细节在教材第 18 章。"
+   "note": "The Chinese course gives separate subsections to Newton-Raphson, fast decoupled (PQ), DC power flow, and loop networks; English 6.061 has only one introductory lecture, with algorithmic details in textbook Ch. 18."
   },
   {
-   "topic": "对称与不对称故障分析",
+   "topic": "symmetrical & asymmetrical fault analysis",
    "stage": "core",
    "zh": [
     {
@@ -159,19 +159,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Calendar L10 Unbalanced circuits: symmetrical components、L11 Symmetrical components, transformers, faults, protection；Readings 章表第 4 章 Introduction to symmetrical components",
+     "section": "Calendar L10 Unbalanced circuits: symmetrical components, L11 Symmetrical components, transformers, faults, protection; Readings Ch. 4 Introduction to symmetrical components",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "第 13 章 Short Circuit Analysis、第 14 章 Unbalanced Fault Analysis",
+     "section": "Chapter 13 Short Circuit Analysis, Chapter 14 Unbalanced Fault Analysis",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "电力系统稳定性",
+   "topic": "power system stability",
    "stage": "core",
    "zh": [
     {
@@ -183,14 +183,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 17 章 Power System Stability",
+     "section": "Chapter 17 Power System Stability",
      "extent": "covered"
     }
    ],
-   "note": "英文 6.061 没有稳定性讲次，这项只有教材 en2 的第 17 章，属付费内容。"
+   "note": "English 6.061 has no stability lecture, so this item relies only on Ch. 17 of textbook en2, which is paid content."
   },
   {
-   "topic": "频率与电压控制",
+   "topic": "frequency & voltage control",
    "stage": "core",
    "zh": [
     {
@@ -202,14 +202,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 20 章 Load Frequency Control、第 21 章 Voltage and Reactive Power Control",
+     "section": "Chapter 20 Load Frequency Control, Chapter 21 Voltage and Reactive Power Control",
      "extent": "covered"
     }
    ],
-   "note": "英文侧同样只有教材章节（en2 第 20、21 章），MIT 6.061 不讲调频调压。"
+   "note": "English likewise relies only on textbook chapters (en2 Ch. 20 and 21), as MIT 6.061 does not cover frequency/voltage regulation."
   },
   {
-   "topic": "经济调度",
+   "topic": "economic dispatch",
    "stage": "core",
    "zh": [
     {
@@ -221,14 +221,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 19 章 Economic Operation of Power Systems",
+     "section": "Chapter 19 Economic Operation of Power Systems",
      "extent": "covered"
     }
    ],
-   "note": "中文把经济分配放在“电力系统分析方法及应用”章，另有最优潮流的仿真实验；英文在教材第 19 章。"
+   "note": "Chinese places economic dispatch in the chapter \"Power System Analysis Methods and Applications\", plus an optimal power flow simulation lab; English covers it in textbook Ch. 19."
   },
   {
-   "topic": "新能源并网概述",
+   "topic": "renewable grid integration overview",
    "stage": "core",
    "zh": [
     {
@@ -238,7 +238,7 @@
     }
    ],
    "en": [],
-   "note": "中文侧以并网风力发电为主线覆盖并网形式、机组控制与储能；光伏并网与变流器细节不在本课，属 E.3.6 的范围。英文侧缺口：6.061 与 Murty 都没有这一项。"
+   "note": "Chinese centers on grid-connected wind power, covering grid-connection topologies, turbine control, and energy storage; PV grid connection and converter details are outside this course and fall under E.3.6. English gap: neither 6.061 nor Murty covers this item."
   }
  ],
  "routes": {
@@ -261,15 +261,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Calendar 顺序：L1–L2 系统与功率 → L5–L8 正弦稳态、电报方程、多相系统与输电线路 → L9 变压器与标幺制 → L10–L11 对称分量、故障与保护 → L13 保护与潮流，配 Readings 第 1–5 章 PDF 与 11 次作业。"
+     "read": "Follow the Calendar order: L1–L2 systems and power → L5–L8 sinusoidal steady state, telegrapher's equations, polyphase systems, and transmission lines → L9 transformers and per-unit systems → L10–L11 symmetrical components, faults, and protection → L13 protection and load flow, paired with Readings Ch. 1–5 PDFs and 11 problem sets."
     },
     {
      "source": "en2",
-     "read": "用教材补 6.061 缺的部分：第 2、6 章线路参数与输电线路运行 → 第 12、18 章网络矩阵与潮流 → 第 13、14 章短路与不对称故障 → 第 17 章稳定性 → 第 20、21 章负荷频率控制与电压无功控制 → 第 19 章经济运行。"
+     "read": "Use the textbook to fill in topics missing from 6.061: Ch. 2 & 6 line parameters and transmission line operation → Ch. 12 & 18 network matrices and power flow → Ch. 13 & 14 short-circuit and unsymmetrical faults → Ch. 17 stability → Ch. 20 & 21 load-frequency control and voltage/reactive power control → Ch. 19 economic dispatch."
     }
    ],
    "gaps": [
-    "新能源并网概述"
+    "renewable grid integration overview"
    ]
   }
  },
@@ -327,9 +327,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "en",
-   "topic": "新能源并网概述",
+   "topic": "renewable grid integration overview",
    "source": "zh2",
-   "reason": "MIT 6.061 的 23 讲与讲义 12 章没有新能源并网内容，Murty 教材 21 章目录里也没有；英文免费课里最多只核到课程名（NPTEL 的 Power Electronics and Distributed Generation 等），页面是前端渲染、无法核对逐周大纲，按规则不能当来源。中文的《风力发电技术》第四章 4.2–4.4 直接讲并网同步/异步/永磁直驱机组，第五章讲机组控制与安全保护，第七章讲互补发电与储能，足以覆盖“概述”。",
+   "reason": "Neither the 23 lectures nor the 12-chapter lecture notes of MIT 6.061 cover renewable-energy grid integration, nor does the 21-chapter TOC of Murty's textbook; among free English courses, at most course titles could be verified (such as NPTEL's Power Electronics and Distributed Generation), whose pages are client-side rendered and prevent checking week-by-week syllabi, so they cannot be used as sources under our rules. The Chinese textbook Wind Power Generation Technology (Ch. 4, Sections 4.2–4.4) directly covers grid-connected synchronous, asynchronous, and permanent-magnet direct-drive generators; Ch. 5 covers unit control and safety protection; and Ch. 7 covers hybrid generation and energy storage, which is sufficient to cover the \"overview\" scope.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

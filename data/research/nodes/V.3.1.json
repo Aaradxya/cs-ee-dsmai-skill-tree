@@ -2,11 +2,11 @@
  "id": "V.3.1",
  "resource": {
   "tier": "website",
-  "title": "Fundamentals of Data Visualization（Claus O. Wilke, O'Reilly 2019；作者主页免费全文在线）",
+  "title": "Fundamentals of Data Visualization (Claus O. Wilke, O'Reilly 2019; free full text online on author's homepage)",
   "url": "https://clauswilke.com/dataviz/",
   "lang": "en",
   "free": true,
-  "covers": "免费在线教材，目录已核对：从「Ugly, bad, and wrong figures」讲起，Part I 是 Mapping data onto aesthetics（aesthetics 与数据类型）、coordinate systems and axes（含非线性轴）、color scales（区分类别/表示数值/高亮）、directory of visualizations（amounts、distributions、proportions、x–y relationships、geospatial、uncertainty），再到 visualizing amounts / distributions / proportions / associations、图设计美学、感知与色盲、常见错误与误导性图表、叙事化呈现。对应节点里的数据类型、视觉编码、图表选择、布局与读图误差；交互技术（筛选、刷选、联动）不是本书重点。",
+  "covers": "Free online textbook with verified TOC: starts with 'Ugly, bad, and wrong figures'; Part I covers Mapping data onto aesthetics (aesthetics and data types), coordinate systems and axes (including nonlinear axes), color scales (categorical/sequential/highlighting), and directory of visualizations (amounts, distributions, proportions, x–y relationships, geospatial, uncertainty), followed by visualizing amounts/distributions/proportions/associations, figure aesthetics, perception and colorblindness, common pitfalls and misleading charts, and storytelling. Maps to data types, visual encoding, chart selection, layout, and chart-reading errors; interaction techniques (filtering, brushing, linking) are not a focus.",
   "verified": true
  },
  "zh_alt": null,

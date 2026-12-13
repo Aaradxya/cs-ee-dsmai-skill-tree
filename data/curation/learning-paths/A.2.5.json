@@ -1,7 +1,7 @@
 {
  "id": "A.2.5",
  "name": "联邦学习",
- "description": "多客户端协同训练与模型聚合、非独立同分布数据、通信效率与隐私约束。",
+ "description": "Multi-client collaborative training & model aggregation; non-IID data; communication efficiency & privacy constraints",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "联邦学习教程组：水平联邦（图像分类、PyTorch 后端、水平 XGBoost）、垂直联邦 XGB（SecureBoost）、拆分学习（银行营销、GNN）、混合联邦逻辑回归、预训练模型微调，以及拆分学习的通信压缩、流水线并行与 FeatureInferenceAttack/LabelInferenceAttack 隐私攻击示例；另有 PSI、SPU、TEEU 组件教程。",
-   "access": "免费在线阅读；运行例子需安装 SecretFlow 并准备多参与方环境。工具文档，不含非 IID 收敛分析。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）（角色复核：按实际内容，本条为分步教程/产品文档，原记 primary。）",
+   "covers": "Federated learning tutorial suite: horizontal FL (image classification, PyTorch backend, horizontal XGBoost), vertical FL XGB (SecureBoost), split learning (bank marketing, GNN), hybrid federated logistic regression, pretrained model fine-tuning, as well as split-learning communication compression, pipeline parallelism, and privacy attack examples (FeatureInferenceAttack/LabelInferenceAttack); plus tutorials for PSI, SPU, and TEEU components.",
+   "access": "Free online reading; running examples requires installing SecretFlow and setting up a multi-party environment. Tool documentation, excluding non-IID convergence analysis. (Originally a supplement, promoted to main track for this language as no more complete course-level material exists; see topics/routes for coverage and gaps.) (Role review: based on actual content, this entry is a step-by-step tutorial/product doc, originally marked primary.)",
    "publisher": "蚂蚁集团 / 隐语社区",
    "evidence": {
     "url": "https://secretflow.readthedocs.io/zh-cn/stable/tutorial/index.html",
@@ -46,8 +46,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文成体系的学习路径：第一阶段「联邦学习系统基础及进阶」——联邦学习基础理论（系统介绍、业界发展、分布式训练初步实现）与系统进阶（更严苛的隐私保护方法、FedOpt 与 FedMDGA）；第二阶段「联邦学习分类」——算法异构的松耦合联邦学习（LCFL）、模型异构联邦学习、联邦元学习（横向联邦个性化）；第三阶段「纵向联邦学习」——纵向联邦原理与最简单的纵向联邦实现；第四阶段「联邦学习应用」——业界应用与上手一个自己的联邦学习应用。",
-   "access": "免费，华为云账号登录后学习；中文；每门课标 1 课时，全路径合计 7 课时，属短课路径，深度不如教材。",
+   "covers": "Structured Chinese learning path: Stage 1 'Federated Learning System Basics and Advanced'—FL fundamentals (system intro, industry trends, initial distributed training implementation) and advanced systems (stricter privacy-preserving methods, FedOpt and FedMDGA); Stage 2 'Federated Learning Taxonomy'—algorithm-heterogeneous loosely coupled FL (LCFL), model-heterogeneous FL, federated meta-learning (horizontal FL personalization); Stage 3 'Vertical Federated Learning'—VFL principles and minimal VFL implementation; Stage 4 'Federated Learning Applications'—industry applications and building a custom FL application.",
+   "access": "Free to study after logging in with a Huawei Cloud account; in Chinese; each course is listed as 1 class hour, totaling 7 hours across the learning path—a short-course path lacking textbook depth.",
    "publisher": "华为云开发者学堂（华为云官方）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "非独立同分布数据：Non-IID 的四类表现（特征分布倾斜、标签分布倾斜、标签相同特征不同即概念飘移、特征相同标签不同、客户端数据量不平衡）、FedAvg 的 IID 与等量假设、以及针对 Non-IID 的 FedProx（邻近项约束本地更新）做法；并给出横向/纵向联邦与跨设备/跨孤岛的分类。",
-   "access": "实验室官网公开 PDF（免费）；中文；报告为北京理工大学实验室研究生组会材料，非正式课程。",
+   "covers": "Non-IID data: four types of Non-IID manifestations (feature distribution skew, label distribution skew, same label with different features i.e. concept shift, same features with different labels, and client data quantity imbalance), FedAvg's IID and equal-size assumptions, and FedProx (proximal term constraining local updates) for Non-IID settings; also gives the taxonomy of horizontal/vertical federation and cross-device/cross-silo.",
+   "access": "Public PDF on the lab's official website (free); Chinese; the report is graduate group-meeting material from a Beijing Institute of Technology lab, not a formal course.",
    "publisher": "北京理工大学信息系统及安全对抗实验中心（ISCLab）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "多客户端协同训练与模型聚合",
+   "topic": "Multi-client collaborative training & model aggregation",
    "stage": "core",
    "zh": [
     {
@@ -100,10 +100,10 @@
      "extent": "covered"
     }
    ],
-   "note": "need_primary 要求的中文成体系主资源由 r7-zh1 承担：它从联邦学习系统与分布式训练讲起，接着讲聚合算法进阶（FedOpt、FedMDGA）与纵向联邦，把 SecretFlow 教程里分散的聚合知识串成一条有先后次序的课程路径。"
+   "note": "The systematic Chinese primary resource required by need_primary is provided by r7-zh1: it starts with federated learning systems and distributed training, then covers advanced aggregation algorithms (FedOpt, FedMDGA) and vertical federated learning, weaving the scattered aggregation knowledge in the SecretFlow tutorial into an ordered course path."
   },
   {
-   "topic": "非独立同分布数据",
+   "topic": "non-IID data",
    "stage": "core",
    "zh": [
     {
@@ -124,10 +124,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有不同数据分布的案例（水平/垂直），没有非 IID 的理论分析。；现有 SecretFlow 教程只讲聚合与攻击面，不讲非 IID；r7-zh2 补上了 Non-IID 的表现形式（特征倾斜、标签倾斜、概念飘移、同特征异标签、数量不平衡）、为什么 FedAvg 的等权平均在非 IID 下退化，以及 FedProx 用邻近项限制本地漂移的对策，中文侧因此能讲清这个知识点（收敛率理论仍需英文教材，但不影响本知识点成立）。"
+   "note": "Chinese only had examples of different data partitions (horizontal/vertical) without theoretical analysis of non-IID data; existing SecretFlow tutorials only cover aggregation and attack surfaces without non-IID; r7-zh2 fills in manifestations of Non-IID (feature skew, label skew, concept drift, same-feature different-label, quantity imbalance), why FedAvg's equal-weight averaging degrades under non-IID, and FedProx's countermeasure of restricting local drift with a proximal term, enabling Chinese to clearly explain this knowledge point (convergence-rate theory still requires the English textbook, without affecting validity of this item)."
   },
   {
-   "topic": "通信效率与隐私约束",
+   "topic": "communication efficiency & privacy constraints",
    "stage": "core",
    "zh": [
     {
@@ -148,7 +148,7 @@
      "extent": "covered"
     }
    ],
-   "note": "r7-zh1 的系统进阶课专门讲更强的隐私保护方法，纵向联邦课又给出两方 ID 对齐下的特征分区训练流程，与现有 SecretFlow 教程的通信压缩、流水线并行与隐私攻击两节互补，中文侧覆盖通信与隐私两个约束。"
+   "note": "r7-zh1's advanced systems course specifically covers stronger privacy-preserving methods, and its vertical federated learning lecture provides the feature-partitioned training flow under two-party ID alignment; together with the existing SecretFlow tutorial's two sections on communication compression / pipeline parallelism and privacy attacks, the Chinese side covers both communication and privacy constraints."
   }
  ],
  "routes": {

@@ -2,11 +2,11 @@
  "id": "F.3.3",
  "resource": {
   "tier": "website",
-  "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing（Fall 2026 课程网站，逐讲 PDF 讲义 + 工具链 Why3）",
+  "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing (Fall 2026 course website, per-lecture PDF notes + Why3 toolchain)",
   "url": "https://www.cs.cmu.edu/~15414/",
   "lang": "en",
   "free": true,
-  "covers": "schedule 逐讲核对：Contracts（契约）、Data Structures、Arrays and Ghosts、Semantics（形式语义）、Semantics in Why3、Dynamic Logic（动态逻辑，即 Hoare 逻辑的推广）、Loops（循环不变式）、Arrays、Induction、Convergence，后半学期 Linear Temporal Logic、LTL Model Checking、Branching Time Properties、CTL Model Checking、Software and Bounded Model Checking，即节点里的契约、Hoare 逻辑、不变式、时序逻辑与状态空间（模型检查）全在；每讲有 pdf 讲义与 live code，作业用 Why3 写机器检查的验证代码。抽象解释不在本课（见 notes）。",
+  "covers": "Schedule checked lecture-by-lecture: Contracts, Data Structures, Arrays and Ghosts, Semantics (formal semantics), Semantics in Why3, Dynamic Logic (generalizing Hoare logic), Loops (loop invariants), Arrays, Induction, Convergence; second half covers Linear Temporal Logic, LTL Model Checking, Branching Time Properties, CTL Model Checking, Software and Bounded Model Checking—covering contracts, Hoare logic, invariants, temporal logic, and state-space exploration (model checking); each lecture has PDF notes and live code, and assignments use Why3 to write machine-checked verification code. Abstract interpretation is not in this course (see notes).",
   "verified": true
  },
  "zh_alt": null,
@@ -77,8 +77,8 @@
      "quote": "[3] You must have gotten a 5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent."
     }
    ],
-   "reason": "CMU 17-355 Program Analysis（本节点课程）先修 15-251 与（15-150 或 15-214）；15-150 官方页先修（15-151/21-127/21-128）与（15-112 或 15-122）；15-122 官方 syllabus 先修「5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent」。即 17-355 → 15-150 → 15-112 = P.1.1。",
-   "limits": "两跳链（15-150 → 15-112 这一环是必修先修）；走 15-214 那条分支同样落到 15-122 → 15-112。写 Hoare 逻辑、不变式、契约都要读程序、写小程序，入门层绕不开 P.1.1。"
+   "reason": "CMU 17-355 Program Analysis (this node's course) requires 15-251 and (15-150 or 15-214); the official 15-150 page requires (15-151/21-127/21-128) and (15-112 or 15-122); the official 15-122 syllabus requires \"5 on the AP Computer Science A exam or passed 15-112 (Fundamentals of Programming) or equivalent.\" Thus 17-355 → 15-150 → 15-112 = P.1.1.",
+   "limits": "Two-hop chain (the 15-150 → 15-112 link is a mandatory prerequisite); taking the 15-214 branch likewise leads to 15-122 → 15-112. Writing Hoare logic, invariants, and contracts requires reading programs and writing small programs, so P.1.1 cannot be bypassed at the introductory level."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

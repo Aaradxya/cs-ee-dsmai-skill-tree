@@ -2,11 +2,11 @@
  "id": "A.2.4",
  "resource": {
   "tier": "website",
-  "title": "UCL Course on Reinforcement Learning（David Silver，10 讲 slides + 视频 + Easy21 作业）",
+  "title": "UCL Course on Reinforcement Learning (David Silver, 10 lecture slides + videos + Easy21 assignment)",
   "url": "https://davidstarsilver.wordpress.com/teaching/",
   "lang": "en",
   "free": true,
-  "covers": "Silver 在 UCL 的强化学习课程站点（CC-BY-NC 4.0，slides 与录像全公开）。Lecture 1–2：RL 问题设定与马尔可夫决策过程（回报、值函数、Bellman 方程、最优策略）；3：Planning by Dynamic Programming（策略/值迭代）；4–5：Model-Free Prediction 与 Control（TD(0)、TD(λ)、SARSA、Q-learning、重要性采样）；6：Value Function Approximation（含 DQN）；7：Policy Gradient（REINFORCE、actor-critic）；8：Integrating Learning and Planning（Dyna、基于模拟的搜索、MCTS）；9：Exploration and Exploitation（ε-greedy、UCB、Thompson 采样）；10：经典游戏案例。离线 RL（batch/offline）与运筹/控制的交叉只是零星提及，属该资源之外。",
+  "covers": "David Silver's UCL Reinforcement Learning course site (CC-BY-NC 4.0, all slides and recordings public). Lecture 1–2: RL problem setup and Markov decision processes (returns, value functions, Bellman equations, optimal policies); 3: Planning by Dynamic Programming (policy/value iteration); 4–5: Model-Free Prediction and Control (TD(0), TD(λ), SARSA, Q-learning, importance sampling); 6: Value Function Approximation (including DQN); 7: Policy Gradient (REINFORCE, actor-critic); 8: Integrating Learning and Planning (Dyna, simulation-based search, MCTS); 9: Exploration and Exploitation (ε-greedy, UCB, Thompson sampling); 10: classic game case studies. Offline (batch) RL and intersections with operations research/control are only mentioned sporadically and fall outside this resource.",
   "verified": true
  },
  "zh_alt": null,

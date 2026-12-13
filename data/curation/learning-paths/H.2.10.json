@@ -2,7 +2,7 @@
  "id": "H.2.10",
  "checkedAt": "2026-11-22",
  "name": "MEMS与微传感器",
- "description": "微尺度效应与缩放规律、体硅与表面微加工、MEMS材料、静电与压阻与电容换能、微机械结构力学、加速度计与陀螺仪、压力与麦克风传感器、封装与读出电路。",
+ "description": "Microscale effects & scaling laws; bulk & surface micromachining; MEMS materials; electrostatic/piezoresistive/capacitive transduction; micromechanical structural mechanics; accelerometers & gyroscopes; pressure & microphone sensors; packaging & readout circuits",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "九章逐节大纲可读：第一章 概述（MEMS 定义/应用/发展）；第二章 微系统基本理论—基础力学与基本物理（第1小节 应力和应变、第2小节 弹性梁、第4小节 薄板与流体的基本概念、第6小节 静电力、第7小节 尺寸效应）；第三章 微系统制造技术 I—光刻与体微加工技术（MEMS 光刻、各向同性湿法刻蚀、各向异性湿法刻蚀、干法刻蚀、时分复用深刻蚀、稳态深刻蚀）；III—表面微加工技术（概述、几个问题、代工工艺、应用、厚结构层技术）；III—键合（直接键合、阳极键合与聚合物键合、金属键合）；IV—集成与封装（工艺集成、系统集成、单芯片与多芯片集成、三维集成、MEMS 封装）；第四章 微型传感器 I—敏感机理（压阻传感器、电容与压电传感器、谐振与遂穿传感器）；II—压力传感器（压力传感器、压阻式、电容式与谐振式、硅微麦克风）；III—惯性传感器（加速度传感器概述、压阻式与电容式、热传导式、微机械陀螺概述、典型微机械陀螺、模态解耦合）；第五章 微型执行器（静电执行器、热执行器、压电与磁执行器）；第六章 RF MEMS；第七章 光学 MEMS；第八章 微流体与芯片实验室；第九章 BioMEMS。覆盖微尺度效应与缩放规律、体硅与表面微加工、静电与压阻与电容换能、微机械结构力学、加速度计与陀螺仪、压力与麦克风传感器、封装（MEMS 封装/三维集成）与读出（敏感机理里的电容/压阻信号检测）七项；没有 MEMS 材料专章（材料只散见于薄膜沉积、压电材料、软光刻几处）。",
-   "access": "国家高等教育智慧教育平台课程页免费看简介与逐章大纲；课程在学堂在线开课（2026/07/23–2027/01/12，25 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。课程页写明有配套教材。",
+   "covers": "Nine-chapter section-by-section syllabus available: Ch. 1 Overview (MEMS definition/applications/evolution); Ch. 2 Microsystem Fundamentals—Basic Mechanics and Physics (Sec. 1 stress and strain, Sec. 2 elastic beams, Sec. 4 thin plates and fluid basics, Sec. 6 electrostatic force, Sec. 7 scaling/size effects); Ch. 3 Microsystem Fabrication I—Lithography and Bulk Micromachining (MEMS lithography, isotropic wet etching, anisotropic wet etching, dry etching, time-multiplexed DRIE, steady-state DRIE); III—Surface Micromachining (overview, key issues, foundry processes, applications, thick structural layers); III—Bonding (direct bonding, anodic and polymer bonding, metal bonding); IV—Integration and Packaging (process integration, system integration, monolithic and multi-chip integration, 3D integration, MEMS packaging); Ch. 4 Microsensors I—Sensing Mechanisms (piezoresistive, capacitive and piezoelectric, resonant and tunneling sensors); II—Pressure Sensors (pressure sensors, piezoresistive/capacitive/resonant types, silicon microphones); III—Inertial Sensors (accelerometer overview, piezoresistive and capacitive, thermal accelerometers, micromechanical gyroscopes overview, typical gyroscopes, mode decoupling); Ch. 5 Microactuators (electrostatic, thermal, piezoelectric and magnetic actuators); Ch. 6 RF MEMS; Ch. 7 Optical MEMS; Ch. 8 Microfluidics and Lab-on-a-Chip; Ch. 9 BioMEMS. Covers seven items—microscale effects and scaling laws, bulk and surface micromachining, electrostatic/piezoresistive/capacitive transduction, micromechanical structural mechanics, accelerometers and gyroscopes, pressure and microphone sensors, and packaging (MEMS packaging/3D integration) and readout (capacitive/piezoresistive signal detection in sensing mechanisms); lacks a dedicated MEMS materials chapter (materials appear only scattered across thin-film deposition, piezoelectric materials, and soft lithography).",
+   "access": "Free to view the description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page; hosted on XuetangX (2026/07/23–2027/01/12, 25 weeks, in progress), watching videos requires registration, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified. Course page specifies an accompanying textbook.",
    "publisher": "清华大学（开课高校）；主讲 王喆垚",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "按典型器件组织，八部分逐节可读：课程概论（什么是微机电系统、机电系统微型集成化的意义、微尺度效应、MEMS 发展历史）；MEMS 加工技术（MEMS 与半导体平面加工技术、光刻、薄膜沉积、刻蚀、掺杂、MEMS 器件的加工过程）；微压阻式压力传感器（工作原理、微尺度膜片及其特性、微尺度应变器及其特性、应变器电阻变化的电学测量、应变器在膜片上的布置、实例与封装问题）；硅微麦克风（工作原理、微尺度电容器及其特性、准静态模型及线性化、电容信号的检测方法、加工及封装、微压电式麦克风）；微惯性传感器（加速度计工作原理、微尺度的梁和弹簧、压阻式加速度计、差分电容检测方式、ADXL 系列、MEMS 陀螺、微惯性测量组合）；静电微执行器；压电微执行器（压电材料与压电效应、微系统中的压电薄膜、压电微镜、压电微泵）；微流控器件。补压阻/电容换能与读出电路的具体实现（电学测量、电容信号检测），以及压电材料的一点材料视角；没有 MEMS 材料专章。",
-   "access": "智慧教育平台课程页免费看简介与逐章大纲；课程在学堂在线开课（2026/07/23–2027/01/12，25 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Organized by representative devices, readable section-by-section across eight parts: Course Overview (what MEMS is, significance of micro-miniature integration of electromechanical systems, microscale effects, MEMS history); MEMS Fabrication Technology (MEMS and planar semiconductor fabrication, photolithography, thin-film deposition, etching, doping, MEMS device fabrication flow); Micro-Piezoresistive Pressure Sensors (operating principles, microscale diaphragms and their characteristics, microscale strain gauges and their characteristics, electrical measurement of resistance changes in strain gauges, placement of strain gauges on diaphragms, examples and packaging issues); Silicon Micro-Microphones (operating principles, microscale capacitors and their characteristics, quasi-static models and linearization, capacitance signal detection methods, fabrication and packaging, micro-piezoelectric microphones); Micro-Inertial Sensors (operating principles of accelerometers, microscale beams and springs, piezoresistive accelerometers, differential capacitive sensing, ADXL series, MEMS gyroscopes, micro-inertial measurement units); Electrostatic Microactuators; Piezoelectric Microactuators (piezoelectric materials and piezoelectric effect, piezoelectric thin films in microsystems, piezoelectric micromirrors, piezoelectric micropumps); Microfluidic Devices. Supplements concrete implementations of piezoresistive/capacitive transduction and readout circuits (electrical measurement, capacitive signal detection) plus a bit of materials perspective on piezoelectric materials; has no dedicated chapter on MEMS materials.",
+   "access": "Free to view description and chapter-by-chapter syllabus on the Smart Education Platform course page; hosted on XuetangX (2026/07/23–2027/01/12, 25 weeks, in progress), watching videos requires registration, whether fees apply not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "清华大学（深圳国际研究生院，开课高校）；主讲 董瑛",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "MEMS and Microsystems: Design, Manufacture, and Nanoscale Engineering, 2nd Edition（Tai-Ran Hsu；Wiley 2008，出版社目录 PDF）",
+   "title": "MEMS and Microsystems: Design, Manufacture, and Nanoscale Engineering, 2nd Edition (Tai-Ran Hsu; Wiley 2008, publisher table of contents PDF)",
    "url": "https://www.wiley.com/en-us/MEMS+and+Microsystems%3A+Design%2C+Manufacture%2C+and+Nanoscale+Engineering%2C+2nd+Edition-p-9780470083017",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "出版社 Contents PDF 逐章逐节可读：2 Working Principles of Microsystems（2.2 Microsensors—2.2.5 Pressure Sensors、2.3 Microactuation—2.3.3 Piezoelectric Effect、2.3.4 Electrostatic Forces、2.4.2 Miniature Microphones、2.5.1 Microaccelerometers、2.5.2 Microgyroscopes）；4 Engineering Mechanics for Microsystems Design（4.2 Static Bending of Thin Plates、4.3 Mechanical Vibration、4.3.3 Microaccelerometers、4.3.4 Design Theory of Accelerometers、4.6 Thin-Film Mechanics、4.7 Finite Element Stress Analysis）；6 Scaling Laws in Miniaturization（6.2 Scaling in Geometry、6.3 Rigid-Body Dynamics、6.4 Electrostatic Forces、6.7 Fluid Mechanics、6.8 Heat Transfer）；7 Materials for MEMS and Microsystems（7.2 Substrates and Wafers、7.4 Silicon as Substrate Material—7.4.3 Crystal Structure、7.4.4 Miller Indices、7.4.5 Mechanical Properties、7.5 Silicon Compounds、7.6 Silicon Piezoresistors、7.9 Piezoelectric Crystals、7.10 Polymers—7.10.5 SU-8）；8 Microsystems Fabrication Processes（光刻、离子注入、扩散、氧化、CVD、PVD、外延、刻蚀）；9 Overview of Micromanufacturing（9.2 Bulk Micromanufacturing—湿法/干法刻蚀与 etch stop、9.3 Surface Micromachining、9.4 LIGA）；10 Microsystems Design（10.2.6 Packaging、10.6 Design of Silicon Die of a Micropressure Sensor）；11 Assembly, Packaging, and Testing of Microsystems（11.10 Three Levels of Packaging、11.14 Surface Bonding—阳极键合/硅熔融键合、11.16 Sealing and Encapsulation、11.19 Signal Mapping and Transduction—Measurement of Resistance、Capacitance Measurements、11.20 Design Case on Pressure Sensor Packaging）。覆盖简介全部八项，其中 MEMS 材料是唯一有专章的中文侧缺口。",
-   "access": "Wiley 在售纸本/电子书（价格本轮未核）；Contents PDF 由 Wiley 媒体服务器公开，只核到目录，正文未读。",
+   "covers": "Publisher Contents PDF readable chapter-by-chapter and section-by-section: 2 Working Principles of Microsystems (2.2 Microsensors—2.2.5 Pressure Sensors, 2.3 Microactuation—2.3.3 Piezoelectric Effect, 2.3.4 Electrostatic Forces, 2.4.2 Miniature Microphones, 2.5.1 Microaccelerometers, 2.5.2 Microgyroscopes); 4 Engineering Mechanics for Microsystems Design (4.2 Static Bending of Thin Plates, 4.3 Mechanical Vibration, 4.3.3 Microaccelerometers, 4.3.4 Design Theory of Accelerometers, 4.6 Thin-Film Mechanics, 4.7 Finite Element Stress Analysis); 6 Scaling Laws in Miniaturization (6.2 Scaling in Geometry, 6.3 Rigid-Body Dynamics, 6.4 Electrostatic Forces, 6.7 Fluid Mechanics, 6.8 Heat Transfer); 7 Materials for MEMS and Microsystems (7.2 Substrates and Wafers, 7.4 Silicon as Substrate Material—7.4.3 Crystal Structure, 7.4.4 Miller Indices, 7.4.5 Mechanical Properties, 7.5 Silicon Compounds, 7.6 Silicon Piezoresistors, 7.9 Piezoelectric Crystals, 7.10 Polymers—7.10.5 SU-8); 8 Microsystems Fabrication Processes (photolithography, ion implantation, diffusion, oxidation, CVD, PVD, epitaxy, etching); 9 Overview of Micromanufacturing (9.2 Bulk Micromanufacturing—wet/dry etching and etch stop, 9.3 Surface Micromachining, 9.4 LIGA); 10 Microsystems Design (10.2.6 Packaging, 10.6 Design of Silicon Die of a Micropressure Sensor); 11 Assembly, Packaging, and Testing of Microsystems (11.10 Three Levels of Packaging, 11.14 Surface Bonding—anodic bonding / silicon fusion bonding, 11.16 Sealing and Encapsulation, 11.19 Signal Mapping and Transduction—Measurement of Resistance, Capacitance Measurements, 11.20 Design Case on Pressure Sensor Packaging). Covers all eight items in the summary, among which MEMS materials is the only gap on the Chinese side that has a dedicated chapter here.",
+   "access": "Print/e-book for sale by Wiley (price unchecked in this round); Contents PDF publicly available from the Wiley media server; only TOC verified, body text unread.",
    "publisher": "Wiley（Tai-Ran Hsu，San Jose State University）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "免费讲义与课程日历可读：Lecture Notes 第 8 讲 Lumped-element modeling、第 17 讲 Feedback、第 18 讲 Noise、第 24 讲 Capacitive accelerometer case study；Calendar 的 Lecture Outline 写 I. Introduction、III. “Definitions of mechanical, thermal, electrical, magnetic, optical, and chemical properties of materials”、IV. Lumped Modeling（3 讲，含 lumped modeling of systems and transducers）、IX. System Issues（Feedback and noise）、X. Case Studies and Special Topics（packaging、design tradeoffs、accelerometer 等案例）。补读出电路（反馈与噪声、电容式加速度计读出案例）与集中参数建模，是更好的工艺/器件教材之外的电路视角。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；提供 Syllabus、Calendar、Readings、Lecture Notes（PDF）、Assignments、Projects；英文，字幕未核对（讲义是 PDF）。",
+   "covers": "Free lecture notes and course calendar accessible: Lecture Notes include Lec 8 Lumped-element modeling, Lec 17 Feedback, Lec 18 Noise, Lec 24 Capacitive accelerometer case study; Calendar Lecture Outline lists I. Introduction, III. 'Definitions of mechanical, thermal, electrical, magnetic, optical, and chemical properties of materials', IV. Lumped Modeling (3 lectures, including lumped modeling of systems and transducers), IX. System Issues (Feedback and noise), X. Case Studies and Special Topics (packaging, design tradeoffs, accelerometer, etc.). Supplements readout circuitry (feedback and noise, capacitive accelerometer readout case study) and lumped-element modeling, offering a circuit-level perspective beyond pure fabrication/device textbooks.",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; provides Syllabus, Calendar, Readings, Lecture Notes (PDF), Assignments, and Projects; in English, subtitles unchecked (lecture notes are PDFs).",
    "publisher": "MIT OpenCourseWare（MIT EECS 与机械工程系）",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "微尺度效应与缩放规律",
+   "topic": "Microscale effects & scaling laws",
    "stage": "core",
    "zh": [
     {
@@ -105,10 +105,10 @@
      "extent": "partial"
     }
    ],
-   "note": "中文是一门课的一节（尺寸效应）；英文教材独立成章，把几何/刚体/静电/电磁/流体/传热六类缩放规律逐节推一遍。"
+   "note": "Chinese has one section inside a course (scaling effects); the English textbook devotes a standalone chapter deriving six scaling laws section by section (geometric/rigid-body/electrostatic/electromagnetic/fluid/heat transfer)."
   },
   {
-   "topic": "体硅与表面微加工",
+   "topic": "bulk & surface micromachining",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把体硅（湿法/干法/深刻蚀）与表面微加工分成两大节并另讲键合；英文第 9 章同样分 bulk/surface/LIGA 三节，第 8 章讲前置的平面工艺。"
+   "note": "Chinese splits bulk micromachining (wet/dry/DRIE) and surface micromachining into two major sections plus bonding; English Ch. 9 similarly splits into bulk/surface/LIGA, with Ch. 8 covering prerequisite planar processes."
   },
   {
-   "topic": "MEMS材料",
+   "topic": "MEMS materials",
    "stage": "core",
    "zh": [],
    "en": [
@@ -147,10 +147,10 @@
      "extent": "partial"
     }
    ],
-   "note": "中文两门清华课都没有材料专章：材料只出现在“薄膜沉积工艺”、压电材料/压电薄膜、软光刻（PDMS）几处；英文教材第 7 章从衬底、硅晶向与 Miller 指数、硅化合物、压阻、压电晶体到聚合物/SU-8 成章。"
+   "note": "Neither Tsinghua Chinese course has a dedicated materials chapter: materials only appear in \"thin-film deposition processes,\" piezoelectric materials/films, and soft lithography (PDMS); English textbook Ch. 7 forms a dedicated chapter from substrates, silicon crystal orientations and Miller indices, silicon compounds, piezoresistors, and piezoelectric crystals to polymers/SU-8."
   },
   {
-   "topic": "静电与压阻与电容换能",
+   "topic": "electrostatic/piezoresistive/capacitive transduction",
    "stage": "core",
    "zh": [
     {
@@ -171,10 +171,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把压阻/电容/压电/谐振/遂穿五种敏感机理并成一章讲；英文把它们分散在“微传感器工作原理”与“材料（压阻）”两章。"
+   "note": "Chinese combines five sensing mechanisms (piezoresistive/capacitive/piezoelectric/resonant/tunneling) into one chapter; English splits them across \"Microsensor Operating Principles\" and \"Materials (Piezoresistivity)\"."
   },
   {
-   "topic": "微机械结构力学",
+   "topic": "micromechanical structural mechanics",
    "stage": "core",
    "zh": [
     {
@@ -195,10 +195,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文给应力应变/梁/薄板并直接接到膜片与梁弹簧的器件特性；英文第 4 章更全（振动、阻尼、热应力、断裂、薄膜力学、有限元）。"
+   "note": "Chinese covers stress-strain/beams/thin plates and connects directly to device characteristics of diaphragms and beam springs; English Ch. 4 is more comprehensive (vibration, damping, thermal stress, fracture, thin-film mechanics, FEM)."
   },
   {
-   "topic": "加速度计与陀螺仪",
+   "topic": "accelerometers & gyroscopes",
    "stage": "core",
    "zh": [
     {
@@ -224,10 +224,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文两门课都把加速度计（压阻/电容/热传导）与陀螺（含模态解耦）分开讲；英文教材的器件章 + 力学章的设计理论 + MIT 的电容式加速度计案例可互补。"
+   "note": "Both Chinese courses teach accelerometers (piezoresistive/capacitive/thermal) and gyroscopes (including mode decoupling) separately; the English textbook's device chapters + mechanics chapter's design theory + MIT's capacitive accelerometer case study complement each other."
   },
   {
-   "topic": "压力与麦克风传感器",
+   "topic": "pressure & microphone sensors",
    "stage": "core",
    "zh": [
     {
@@ -248,10 +248,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两语言的路线一致：压力传感器（压阻/电容/谐振）→ 封装设计案例 → 硅微麦克风。"
+   "note": "Both languages follow the same path: pressure sensors (piezoresistive/capacitive/resonant) → packaging design case study → silicon microphones."
   },
   {
-   "topic": "封装与读出电路",
+   "topic": "packaging & readout circuits",
    "stage": "core",
    "zh": [
     {
@@ -277,7 +277,7 @@
      "extent": "covered"
     }
    ],
-   "note": "封装两侧都成章/成节；读出电路中文是分散在传感器章里的“电学测量/电容信号检测”，英文教材在 11.19（电阻与电容测量）与 MIT 的 feedback/noise 两讲里更系统。"
+   "note": "Both sides have dedicated chapters/sections on packaging; for readout circuits, Chinese scatters them under \"electrical measurement / capacitive signal detection\" in the sensors chapter, whereas the English textbook is more systematic in 11.19 (resistance and capacitance measurement) and MIT's two lectures on feedback/noise."
   }
  ],
  "routes": {
@@ -294,7 +294,7 @@
     }
    ],
    "gaps": [
-    "MEMS材料"
+    "MEMS materials"
    ]
   },
   "en": {
@@ -302,11 +302,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按教材顺序：2 Working Principles（2.2 微传感器含 2.2.5 压力传感器、2.3 微驱动含压电与静电、2.4.2 微型麦克风、2.5.1 加速度计与 2.5.2 陀螺）→ 4 Engineering Mechanics（薄板弯曲、振动、加速度计设计理论、薄膜力学、有限元）→ 6 Scaling Laws（几何/刚体/静电/电磁/电学/流体/传热七类缩放逐节推）→ 7 Materials（衬底与硅片、硅晶向与 Miller 指数、硅化合物、压阻、GaAs/石英、压电晶体、聚合物与 SU-8）→ 8–9 制造与微制造（光刻/CVD/PVD/刻蚀；bulk/surface/LIGA）→ 10 设计（10.6 压敏芯片设计）→ 11 装配与封装与测试（11.10 三级封装、11.14 键合、11.16 密封、11.19 电阻/电容测量与信号变换、11.20 压力传感器封装案例）。"
+     "read": "Follow textbook order: 2 Working Principles (2.2 microsensors including 2.2.5 pressure sensors, 2.3 microactuators including piezoelectric and electrostatic, 2.4.2 micromachined microphones, 2.5.1 accelerometers and 2.5.2 gyroscopes) → 4 Engineering Mechanics (thin-plate bending, vibration, accelerometer design theory, thin-film mechanics, finite elements) → 6 Scaling Laws (derive all seven scaling categories—geometric/rigid-body/electrostatic/electromagnetic/electrical/fluidic/heat transfer—section by section) → 7 Materials (substrates and silicon wafers, silicon crystal orientations and Miller indices, silicon compounds, piezoresistors, GaAs/quartz, piezoelectric crystals, polymers and SU-8) → 8–9 Fabrication and Microfabrication (lithography/CVD/PVD/etching; bulk/surface/LIGA) → 10 Design (10.6 pressure-sensing chip design) → 11 Assembly, Packaging, and Testing (11.10 three-level packaging, 11.14 bonding, 11.16 sealing, 11.19 resistance/capacitance measurement and signal conditioning, 11.20 pressure sensor packaging case study)."
     },
     {
      "source": "en2",
-     "read": "用 MIT OCW 6.777J 补电路与建模视角：第 8 讲 lumped-element modeling（把器件抽象成弹簧-质量-阻尼与电容网络）→ 第 17 讲 Feedback、第 18 讲 Noise（读出电路的反馈与噪声预算）→ 第 24 讲 Capacitive accelerometer 案例；课程日历里的材料性质定义与 packaging 案例可配合 en1 第 7、11 章。"
+     "read": "Use MIT OCW 6.777J to supplement circuit and modeling perspectives: Lecture 8 lumped-element modeling (abstracting devices into spring-mass-damper and capacitive networks) → Lecture 17 Feedback, Lecture 18 Noise (feedback and noise budgets in readout circuits) → Lecture 24 Capacitive accelerometer case study; material property definitions and packaging case studies in the course calendar can be paired with Ch. 7 and 11 of en1."
     }
    ],
    "gaps": []
@@ -365,9 +365,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "MEMS材料",
+   "topic": "MEMS materials",
    "source": "en1",
-   "reason": "中文两门清华 MEMS 课的逐节大纲都没有材料章：《MEMS与微系统》是概述—力学物理—制造技术—传感器—执行器—RF/光学/微流体/BioMEMS，《微机电系统技术及应用》是概论—加工技术—四类典型器件；材料只在“薄膜沉积工艺”“压电材料与压电薄膜”“软光刻”几处出现，够不上“MEMS 材料”这一知识点。B 站无相关高校课程，中文教材目录（出版社/OPAC/台湾仪科中心 PDF）本轮都打不开。英文教材第 7 章 Materials for MEMS and Microsystems 从衬底与硅片、硅晶向与 Miller 指数、硅化合物、压阻、GaAs/石英、压电晶体到聚合物与 SU-8 成章。",
+   "reason": "Neither Tsinghua MEMS Chinese course includes a materials chapter in its section-by-section syllabus: MEMS and Microsystems follows Overview—Mechanics & Physics—Fabrication Technology—Sensors—Actuators—RF/Optical/Microfluidic/BioMEMS, and Micro-Electro-Mechanical Systems Technology and Applications follows Introduction—Machining Technology—Four Typical Devices; materials appear only in a few spots such as \"thin-film deposition processes,\" \"piezoelectric materials and thin films,\" and \"soft lithography,\" which is insufficient for the \"MEMS materials\" topic. Bilibili has no relevant university courses, and Chinese textbook TOCs (publishers / OPAC / Taiwan Instrument Technology Research Center PDF) could not be opened in this round. Chapter 7 Materials for MEMS and Microsystems of the English textbook forms a complete chapter covering substrates and silicon wafers, silicon crystal orientation and Miller indices, silicon compounds, piezoresistors, GaAs/quartz, piezoelectric crystals, polymers, and SU-8.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

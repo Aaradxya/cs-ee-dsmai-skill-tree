@@ -2,7 +2,7 @@
  "id": "E.2.4",
  "checkedAt": "2026-11-22",
  "name": "无线与移动通信",
- "description": "无线信道与路径损耗、多径衰落与多普勒、分集技术、OFDM、MIMO、多址接入、蜂窝系统与频率复用、4G/5G物理层概述。",
+ "description": "Wireless channels & path loss; multipath fading & Doppler; diversity techniques; OFDM; MIMO; multiple access; cellular systems & frequency reuse; 4G/5G physical-layer overview",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲按章逐节列出 11 章：无线通信概论（1.1 系统与频谱、1.3 常用的无线通信系统）；无线电波传播机制（2.1 电波传播机制与直射传播、2.2 反射与透射、2.3 绕射与粗糙表面的散射、2.4 系统的噪声和干扰、2.5 系统的链路预算）；窄带无线信道（3.1 概述与大尺度衰落、3.2 两径模型、3.3 不含主导分量的小尺度衰落、3.4 含主导分量的小尺度模型、3.5 多普勒谱和衰落的时间依赖性）；宽带和方向性信道（4.1 多径时延扩展、4.2 多普勒扩展、4.3 WSSUS、4.4 方向性信道）；数字调制解调（5.1–5.3）；信道编码（6.1–6.6）；均衡（7.1–7.5）；分集（8.1 基本原理、8.2 微分集（空间、时间、频率、角度、极化）、8.3 宏分集、8.4 信号的合并、8.5 分集增益）；扩展频谱通信（9.1 跳频、9.2 直接序列扩频与码分多址、9.3 扩频序列、9.4 跳时脉冲无线电）；正交频分复用（10.1 系统模型、10.2 数字实现、10.3 抗多径、10.4 基本参数设计、10.5 正交频分多址和高效资源管理）；多天线技术（11.1 概述与信道容量、11.2 波束赋形、11.3 空时编码、11.4 大规模多天线）。覆盖简介 8 项中的 6 项（路径损耗、多径与多普勒、分集、OFDM、MIMO、多址接入）；大纲里没有“蜂窝系统/频率复用”与“4G/5G”的独立章节，这两项由 zh2 补。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为爱课程（中国大学MOOC），需注册登录。课程 14 周，2026/10/26–2027/01/31 开课中，3 万+ 人选课。中文授课；平台不显示字幕信息，字幕未核对。",
+   "covers": "Course syllabus lists 11 chapters section by section: Introduction to Wireless Communications (1.1 Systems and Spectrum, 1.3 Common Wireless Communication Systems); Radio Wave Propagation Mechanisms (2.1 Propagation Mechanisms and Line-of-Sight Propagation, 2.2 Reflection and Transmission, 2.3 Diffraction and Rough-Surface Scattering, 2.4 System Noise and Interference, 2.5 System Link Budget); Narrowband Wireless Channels (3.1 Overview and Large-Scale Fading, 3.2 Two-Ray Model, 3.3 Small-Scale Fading Without a Dominant Component, 3.4 Small-Scale Models With a Dominant Component, 3.5 Doppler Spectrum and Time Dependence of Fading); Wideband and Directional Channels (4.1 Multipath Delay Spread, 4.2 Doppler Spread, 4.3 WSSUS, 4.4 Directional Channels); Digital Modulation and Demodulation (5.1-5.3); Channel Coding (6.1-6.6); Equalization (7.1-7.5); Diversity (8.1 Basic Principles, 8.2 Microdiversity (spatial, temporal, frequency, angular, polarization), 8.3 Macrodiversity, 8.4 Signal Combining, 8.5 Diversity Gain); Spread Spectrum Communications (9.1 Frequency Hopping, 9.2 Direct-Sequence Spread Spectrum and CDMA, 9.3 Spreading Sequences, 9.4 Time-Hopping Impulse Radio); Orthogonal Frequency-Division Multiplexing (10.1 System Model, 10.2 Digital Implementation, 10.3 Multipath Mitigation, 10.4 Basic Parameter Design, 10.5 OFDMA and Efficient Resource Management); Multi-Antenna Technology (11.1 Overview and Channel Capacity, 11.2 Beamforming, 11.3 Space-Time Coding, 11.4 Massive MIMO). Covers 6 of the 8 items in the overview (path loss, multipath and Doppler, diversity, OFDM, MIMO, multiple access); the syllabus has no dedicated chapters on \"cellular systems/frequency reuse\" or \"4G/5G\", which are supplemented by zh2.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is iCourse (Chinese University MOOC), registration and login required. 14 weeks, running 2026/10/26–2027/01/31, 30k+ enrolled. Taught in Chinese; platform does not display subtitle info, subtitles not verified.",
    "publisher": "北京交通大学（熊磊、艾渤、林思雨、陈为、陈霞、徐少毅、孙宇璇）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只取补缺的几节：第一章 概述的 1.5 多址方式、1.6 分集技术及复用技术、1.10 第五代移动通信(5G)概述；第二章 移动通信网的 2.1 移动通信体制、2.3 移动通信环境下的干扰、2.4 蜂窝移动通信网络的频率规划、2.5 多信道共用技术；第四章 4.7 正交频分复用技术OFDM；第七章 7.10 LTE系统概述、7.11 LTE协议综述。课程其余部分（GSM/CDMA 系统细节、电波传播工程计算）不在本技能必读范围。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为爱课程（中国大学MOOC），需注册登录。17 周，2025/03/03–2025/06/27 已结课（页面显示“已结课”，往期回放是否开放需登录后确认），5000+ 人选课。中文授课；字幕未核对。",
+   "covers": "Only takes the sections that fill gaps: Ch. 1 Overview—1.5 Multiple Access Methods, 1.6 Diversity and Multiplexing Techniques, 1.10 Overview of 5G Mobile Communications; Ch. 2 Mobile Communication Networks—2.1 Mobile Communication Systems, 2.3 Interference in Mobile Communication Environments, 2.4 Frequency Planning for Cellular Mobile Networks, 2.5 Multi-Channel Sharing Techniques; Ch. 4—4.7 Orthogonal Frequency Division Multiplexing (OFDM); Ch. 7—7.10 LTE System Overview, 7.11 LTE Protocol Overview. The rest of the course (GSM/CDMA system details, engineering calculations of radio wave propagation) is outside the required reading for this skill.",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is iCourse (Chinese University MOOC), registration and login required. 17 weeks, 2025/03/03–2025/06/27, concluded (page shows \"Concluded\"; whether past replays are open requires login to confirm), 5000+ enrolled. Taught in Chinese; subtitles not verified.",
    "publisher": "杭州电子科技大学（曾嵘）；平台：国家高等教育智慧教育平台 / 爱课程（中国大学MOOC）",
    "reupload": false,
    "evidence": {
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Fundamentals of Wireless Communication（David Tse & Pramod Viswanath；作者主页免费提供全书各章 PDF）",
+   "title": "Fundamentals of Wireless Communication (David Tse & Pramod Viswanath; free chapter PDFs of the entire book on authors' homepage)",
    "url": "https://web.stanford.edu/~dntse/wireless_book.html",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第1章 Introduction（1.2 Wireless systems、1.3 Book outline）；第2章 The wireless channel（2.1 Physical modeling for wireless channels：路径损耗与阴影的大尺度衰落、多普勒频移；2.2 Input/output model of the wireless channel；2.3 Time and frequency coherence：时延扩展、相干带宽、多普勒扩展与相干时间；2.4 Statistical channel models）；第3章 Point-to-point communication（3.1 Detection in a Rayleigh fading channel、3.2 Time diversity、3.3 Antenna diversity、3.4 Frequency diversity、3.5 Impact of channel uncertainty）；第4章 Cellular systems: multiple access and interference management（4.1 Introduction、4.2 Narrowband cellular systems：频率复用与同频干扰、4.3 Wideband systems: CDMA、4.4 Wideband systems: OFDM）；第5章 Capacity of wireless channels（5.1 AWGN、5.3 LTI Gaussian channels、5.4 Capacity of fading channels）；第6章 Multiuser capacity and opportunistic communication（6.1 Uplink、6.2 Downlink、6.6–6.7 multiuser diversity）；第7–10章 MIMO I–IV（7.1–7.3 空间复用与信道建模、8.1–8.5 容量与复用架构、9.1–9.2 分集-复用折中、10.1–10.5 多用户 MIMO 与蜂窝视角）。",
-   "access": "斯坦福作者主页（David Tse）免费提供各章 PDF（全书按章下载）；纸质书由 Cambridge University Press 出版。英文。",
+   "covers": "Ch. 1 Introduction (1.2 Wireless systems, 1.3 Book outline); Ch. 2 The wireless channel (2.1 Physical modeling for wireless channels: large-scale fading via path loss and shadowing, Doppler shift; 2.2 Input/output model of the wireless channel; 2.3 Time and frequency coherence: delay spread, coherence bandwidth, Doppler spread and coherence time; 2.4 Statistical channel models); Ch. 3 Point-to-point communication (3.1 Detection in a Rayleigh fading channel, 3.2 Time diversity, 3.3 Antenna diversity, 3.4 Frequency diversity, 3.5 Impact of channel uncertainty); Ch. 4 Cellular systems: multiple access and interference management (4.1 Introduction, 4.2 Narrowband cellular systems: frequency reuse and co-channel interference, 4.3 Wideband systems: CDMA, 4.4 Wideband systems: OFDM); Ch. 5 Capacity of wireless channels (5.1 AWGN, 5.3 LTI Gaussian channels, 5.4 Capacity of fading channels); Ch. 6 Multiuser capacity and opportunistic communication (6.1 Uplink, 6.2 Downlink, 6.6–6.7 multiuser diversity); Chs. 7–10 MIMO I–IV (7.1–7.3 spatial multiplexing and channel modeling, 8.1–8.5 capacity and multiplexing architectures, 9.1–9.2 diversity-multiplexing tradeoff, 10.1–10.5 multiuser MIMO and cellular perspectives).",
+   "access": "Stanford author's homepage (David Tse) provides chapter PDFs for free (full book downloadable by chapter); print book published by Cambridge University Press. English.",
    "publisher": "David Tse（Stanford University）与 Pramod Viswanath 的作者主页；Cambridge University Press 出版（2005）",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "5G Physical Layer: Principles, Models and Technology Components（Ali Zaidi 等，Academic Press/Elsevier，2018）",
+   "title": "5G Physical Layer: Principles, Models and Technology Components (Ali Zaidi et al., Academic Press/Elsevier, 2018)",
    "url": "https://shop.elsevier.com/books/5g-physical-layer/zaidi/978-0-12-814578-4",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "只用于“4G/5G 物理层概述”与 5G 波形：第1章 5G Radio Access、第2章 NR Physical Layer: Overview、第6章 NR Waveform、第7章 Multi-antenna Techniques。第3章 Propagation & Channel Modeling、第4章 Hardware Impairment Modeling 与本技能的 4G/5G 概述无直接关系，未收。",
-   "access": "Elsevier Shop 官方书页给出章级目录与内容简介；正文需购买（纸质/电子书），本次只核到章级目录，正文未读。英文。",
+   "covers": "Used only for \"4G/5G Physical Layer Overview\" and 5G waveforms: Ch. 1 5G Radio Access, Ch. 2 NR Physical Layer: Overview, Ch. 6 NR Waveform, Ch. 7 Multi-antenna Techniques. Ch. 3 Propagation & Channel Modeling and Ch. 4 Hardware Impairment Modeling are not directly related to this skill's 4G/5G overview and were omitted.",
+   "access": "Official Elsevier Shop book page provides chapter-level table of contents and synopsis; body text requires purchase (print/e-book); only chapter-level TOC verified in this check, body text unread. In English.",
    "publisher": "Elsevier（Academic Press），作者 Ali Zaidi、Fredrik Athley、Jonas Medbo、Ulf Gustavsson、Giuseppe Durisi、Xiaoming Chen",
    "reupload": false,
    "evidence": {
@@ -79,7 +79,7 @@
  ],
  "topics": [
   {
-   "topic": "无线信道与路径损耗",
+   "topic": "Wireless channels & path loss",
    "stage": "core",
    "zh": [
     {
@@ -91,14 +91,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 2 The wireless channel：2.1 Physical modeling for wireless channels（path loss 与 shadowing 构成大尺度衰落）、2.4 Statistical channel models",
+     "section": "Chapter 2 The wireless channel: 2.1 Physical modeling for wireless channels (path loss and shadowing constitute large-scale fading), 2.4 Statistical channel models",
      "extent": "covered"
     }
    ],
-   "note": "中文把传播机制（反射/绕射/散射）与链路预算单列一章；英文在 2.1/2.4 的物理与统计建模里。"
+   "note": "Chinese devotes a standalone chapter to propagation mechanisms (reflection/diffraction/scattering) and link budgets; English covers them in 2.1/2.4 under physical and statistical modeling."
   },
   {
-   "topic": "多径衰落与多普勒",
+   "topic": "multipath fading & Doppler",
    "stage": "core",
    "zh": [
     {
@@ -110,14 +110,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 2：2.2 Input/output model of the wireless channel、2.3 Time and frequency coherence（时延扩展/相干带宽、多普勒扩展/相干时间）；Chapter 3：3.1 Detection in a Rayleigh fading channel",
+     "section": "Chapter 2: 2.2 Input/output model of the wireless channel, 2.3 Time and frequency coherence (delay spread/coherence bandwidth, Doppler spread/coherence time); Chapter 3: 3.1 Detection in a Rayleigh fading channel",
      "extent": "covered"
     }
    ],
-   "note": "中文有专门的“多普勒谱和衰落的时间依赖性”一节，英文在 2.3 的相干时间/相干带宽里讲。"
+   "note": "Chinese has a dedicated section on \"Doppler spectrum and time dependence of fading\"; English covers it in 2.3 under coherence time / coherence bandwidth."
   },
   {
-   "topic": "分集技术",
+   "topic": "diversity techniques",
    "stage": "core",
    "zh": [
     {
@@ -133,7 +133,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文按分集类型 + 合并方式 + 分集增益组织，英文按时间/天线/频率三类分集组织，可互补。"
+   "note": "Chinese organizes by diversity type + combining scheme + diversity gain; English organizes by time/antenna/frequency diversity, making them complementary."
   },
   {
    "topic": "OFDM",
@@ -153,11 +153,11 @@
     },
     {
      "source": "en2",
-     "section": "第6章 NR Waveform；第2章 NR Physical Layer: Overview（波形与参数集）",
+     "section": "Chapter 6 NR Waveform; Chapter 2 NR Physical Layer: Overview (waveforms and numerology)",
      "extent": "covered"
     }
    ],
-   "note": "中文整章讲 OFDM（含参数设计与 OFDMA）；英文在 4.4 一节，5G NR 波形另见 5G Physical Layer 第 6 章（章级目录，正文未读）。"
+   "note": "Chinese devotes an entire chapter to OFDM (including parameter design and OFDMA); English covers it in Section 4.4, with 5G NR waveforms also in 5G Physical Layer Ch. 6 (chapter-level TOC, body text unread)."
   },
   {
    "topic": "MIMO",
@@ -176,10 +176,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文用四章讲 MIMO（容量、架构、折中、多用户），比中文一章深得多；中文补了波束赋形与大规模天线这些工程侧内容。"
+   "note": "English spends four chapters on MIMO (capacity, architectures, tradeoffs, multiuser), far deeper than one Chinese chapter; Chinese supplements engineering topics like beamforming and massive MIMO."
   },
   {
-   "topic": "多址接入",
+   "topic": "multiple access",
    "stage": "core",
    "zh": [
     {
@@ -196,14 +196,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 4：4.2 Narrowband cellular systems（FDMA/TDMA 类）、4.3 Wideband systems: CDMA、4.4 Wideband systems: OFDM；Chapter 6：6.1 Uplink AWGN channel、6.2 Downlink AWGN channel",
+     "section": "Chapter 4: 4.2 Narrowband cellular systems (FDMA/TDMA-type), 4.3 Wideband systems: CDMA, 4.4 Wideband systems: OFDM; Chapter 6: 6.1 Uplink AWGN channel, 6.2 Downlink AWGN channel",
      "extent": "covered"
     }
    ],
-   "note": "中文把多址放在扩频（CDMA）与 OFDMA 两处；英文在第 4 章（CDMA/OFDM 多址）与第 6 章（上下行多用户容量）。"
+   "note": "Chinese places multiple access in two places: spread spectrum (CDMA) and OFDMA; English covers it in Ch. 4 (CDMA/OFDM multiple access) and Ch. 6 (uplink/downlink multiuser capacity)."
   },
   {
-   "topic": "蜂窝系统与频率复用",
+   "topic": "cellular systems & frequency reuse",
    "stage": "core",
    "zh": [
     {
@@ -220,14 +220,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 4：4.1 Introduction（cellular 的 multiple access 与 interference management、hexagonal cell）、4.2 Narrowband cellular systems（frequency reuse、同频干扰）、Chapter 10：10.5 Multiple antennas in cellular networks: a system view",
+     "section": "Chapter 4: 4.1 Introduction (cellular multiple access and interference management, hexagonal cell), 4.2 Narrowband cellular systems (frequency reuse, co-channel interference), Chapter 10: 10.5 Multiple antennas in cellular networks: a system view",
      "extent": "covered"
     }
    ],
-   "note": "北交大课程大纲里没有蜂窝/频率复用专章，故用杭电“2.4 蜂窝移动通信网络的频率规划”承担；英文在 Tse 第 4 章 4.1/4.2。"
+   "note": "BJTU's course syllabus lacked a dedicated cellular / frequency-reuse chapter, so HDU's \"2.4 Frequency Planning for Cellular Mobile Networks\" covers it; English covers it in Tse Ch. 4 4.1/4.2."
   },
   {
-   "topic": "4G/5G物理层概述",
+   "topic": "4G/5G physical-layer overview",
    "stage": "core",
    "zh": [
     {
@@ -239,11 +239,11 @@
    "en": [
     {
      "source": "en2",
-     "section": "第1章 5G Radio Access、第2章 NR Physical Layer: Overview（另第6章 NR Waveform、第7章 Multi-antenna Techniques）",
+     "section": "Chapter 1 5G Radio Access, Chapter 2 NR Physical Layer: Overview (plus Chapter 6 NR Waveform, Chapter 7 Multi-antenna Techniques)",
      "extent": "covered"
     }
    ],
-   "note": "中英文都只有 4G/5G 的概述级材料（中文是 MOOC 的两节，英文是 5G Physical Layer 的章级目录，正文未读），如实记概述而非标准细节。"
+   "note": "Both Chinese and English only have overview-level materials on 4G/5G (Chinese has two MOOC sections; English has chapter-level TOCs of 5G Physical Layer with body text unread), faithfully noted as overviews rather than standard specifications."
   }
  ],
  "routes": {

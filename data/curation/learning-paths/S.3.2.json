@@ -1,19 +1,19 @@
 {
  "id": "S.3.2",
  "name": "安全软件开发与程序分析",
- "description": "安全需求、代码审查、静态/动态分析、模糊测试与漏洞修复。",
+ "description": "Security requirements; code review; static/dynamic analysis; fuzzing & vulnerability remediation",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Introduction to Software Security（UW-Madison，Barton P. Miller & Elisa R. Heymann；开放教材 + 课程模块）",
+   "title": "Introduction to Software Security (UW-Madison, Barton P. Miller & Elisa R. Heymann; open textbook + course modules)",
    "url": "https://research.cs.wisc.edu/mist/SoftwareSecurityCourse/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Module 2 Thinking Like a Designer：Secure Design Principles、Overview of Threat Modeling、Microsoft SDL 与 Threat Modeling、DREAD、PASTA；Module 3 Secure Programming（指针/字符串、整数/浮点错误、目录穿越、异常、序列化、注入、XSS/CSRF/会话/CORS/SSRF）；Module 4 防御（ASLR、内存安全检查、CFI）；Module 5 FPVA 第一原理漏洞评估（架构/资源/信任/组件分析 = 代码审查方法）；Module 6 自动化评估工具（静态分析）；Module 7 动态技术（fuzz testing、AFL++）；Chapter 35 漏洞响应。",
-   "access": "免费开放教材与章节，个人学习可直接读；instructor 的练习与测验需向作者申请权限。英文。",
+   "covers": "Module 2 Thinking Like a Designer: Secure Design Principles, Overview of Threat Modeling, Microsoft SDL and Threat Modeling, DREAD, PASTA; Module 3 Secure Programming (pointers/strings, integer/floating-point errors, directory traversal, exceptions, serialization, injection, XSS/CSRF/sessions/CORS/SSRF); Module 4 Defenses (ASLR, memory safety checks, CFI); Module 5 FPVA First-Principles Vulnerability Assessment (architecture/resource/trust/component analysis = code review methodology); Module 6 Automated Assessment Tools (static analysis); Module 7 Dynamic Techniques (fuzz testing, AFL++); Chapter 35 Vulnerability Response.",
+   "access": "Free open textbook and chapters, directly readable for individual study; instructor exercises and quizzes require requesting access from the author. In English.",
    "publisher": "University of Wisconsin–Madison / Barton P. Miller, Elisa R. Heymann",
    "evidence": {
     "url": "https://research.cs.wisc.edu/mist/SoftwareSecurityCourse/",
@@ -29,8 +29,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "中文讲义：中间表示、数据流分析（applications、reaching definitions、live variables、available expressions）、指针分析（CHA 调用图、上下文敏感/不敏感）、安全分析（security analysis）与 soundiness；配套 bamboo 框架作业（常量传播、死代码检测、调用图、指针分析）。",
-   "access": "课程主页与讲义 PDF 免费公开；作业框架在 GitHub。讲义为中文（首页为“南京大学 李樾 谭添 计算机科学与技术系”），页面说明为南京大学 2020 春季新开课。",
+   "covers": "Chinese lecture notes: intermediate representations, dataflow analysis (applications, reaching definitions, live variables, available expressions), pointer analysis (CHA call graphs, context-sensitive/insensitive), security analysis, and soundiness; paired with bamboo framework assignments (constant propagation, dead-code detection, call graphs, pointer analysis).",
+   "access": "Course homepage and lecture note PDFs are publicly free; assignment skeleton is on GitHub. Lecture notes are in Chinese (cover page states \"Nanjing University, Yue Li & Tian Tan, Department of Computer Science and Technology\"), and the page notes it was a new course launched at Nanjing University in Spring 2020.",
    "publisher": "南京大学 PASCAL 研究组 / 李樾、谭添",
    "evidence": {
     "url": "https://pascal-group.bitbucket.io/courses/program-analysis-2020f/lectures/2020f-static-program-analysis-1.pdf",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "软件过程、软件需求、结构化与面向对象分析与设计、敏捷开发、软件测试、项目管理、开发工具与环境；提供“需求→设计→测试”的通用工程框架，但不含安全需求、威胁建模与代码审查的安全方法。",
-   "access": "中国大学MOOC 免费注册学习，页面标注“认证学习”（证书收费）；视频按学期开放，字幕未核对。",
+   "covers": "Software processes, software requirements, structured and object-oriented analysis and design, agile development, software testing, project management, and development tools and environments; provides a general engineering framework of \"requirements → design → testing\", but omits security requirements, threat modeling, and security code review methods.",
+   "access": "Free to study on Chinese University MOOC upon registration, page labeled \"Certified Learning\" (certificate is paid); videos open by term, subtitles unchecked.",
    "publisher": "北京大学（课程团队）",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -63,8 +63,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "软件逆向安全实践与缓冲区溢出安全实践单元：二进制层面的动态观测与调试操作，属“动态分析”的动手部分，不含模糊测试工程与漏洞修复流程。",
-   "access": "中国大学MOOC 免费注册学习；单元制考核，证书可能收费；视频按学期开放，字幕未核对。",
+   "covers": "Practical units on software reverse-engineering security and buffer overflow security: binary-level dynamic observation and debugging operations, forming the hands-on part of \"dynamic analysis\", excluding fuzzing engineering and vulnerability remediation workflows.",
+   "access": "Free to study on Chinese University MOOC upon registration; module-based assessment, certificate may charge a fee; videos open by term, subtitles unchecked.",
    "publisher": "北京理工大学 罗森林团队",
    "evidence": {
     "url": "https://www.icourse163.org/course/BIT-1206619844",
@@ -80,8 +80,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把安全需求落成可执行流程：威胁建模是“对这些重要设计任务的结构化方法”，威胁模型回答四个问题（哪些资产需要保护／资产易受哪些威胁／每个威胁多重要或多可能／如何缓解）；并说明应把威胁建模纳入更广的安全开发生命周期（SDL），给出 SDL 各阶段（培训与组织能力、要求和设计、实现、验证、发布）的关键输出，其中“要求和设计”阶段的关键输出是设定具体安全目标（例如要求所有代码通过某级别的静态分析且无警告）。",
-   "access": "免费中文文档，无需注册；简体中文；无视频。",
+   "covers": "Turns security requirements into an executable process: threat modeling is \"a structured approach to these important design tasks\", answering four questions (which assets need protection / which threats assets are vulnerable to / how important or likely each threat is / how to mitigate); explains integrating threat modeling into the broader Security Development Lifecycle (SDL), and gives key outputs of each SDL phase (training & organizational capability, requirements & design, implementation, verification, release), where the key output of the \"requirements & design\" phase is setting concrete security goals (e.g., requiring all code to pass a specific level of static analysis with zero warnings).",
+   "access": "Free Chinese documentation, no registration required; Simplified Chinese; no videos.",
    "publisher": "Microsoft（Microsoft Learn 官方中文文档）",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "分语言的代码安全审查检查表：C/C++、JavaScript、Node、Go、Java、Python 六份指南，按“API 层面的风险点 + 安全编码方案”组织，条目分级为【必须】/【建议】并配正反代码示例；README 明确四个使用场景——开发人员日常参考、编写安全系统扫描策略、安全组件开发、漏洞修复指引。例如 Java 指南目录含“异常捕获处理、数据泄露、webview 组件安全、传输安全、AndroidManifest 配置、数据持久化、文件操作、XML 读写、响应输出、OS 命令执行、会话管理、加解密、查询业务、操作业务”。",
-   "access": "免费开源仓库（CC BY 4.0），无需注册；简体中文；无视频。",
+   "covers": "Language-specific secure code review checklists: six guides for C/C++, JavaScript, Node, Go, Java, and Python, organized by \"API-level risk points + secure coding solutions\", with items graded as [Mandatory] / [Recommended] and paired with positive/negative code examples; the README specifies four use cases—daily developer reference, writing security scanner rules, developing security components, and vulnerability remediation guidance. For example, the Java guide TOC includes \"Exception Catching & Handling, Data Leakage, WebView Component Security, Transport Security, AndroidManifest Configuration, Data Persistence, File Operations, XML Read/Write, Response Output, OS Command Execution, Session Management, Encryption/Decryption, Query Business Logic, Operational Business Logic\".",
+   "access": "Free open-source repository (CC BY 4.0), no registration required; Simplified Chinese; no videos.",
    "publisher": "腾讯（Tencent）安全团队，GitHub 组织 Tencent",
    "reupload": false,
    "evidence": {
@@ -118,8 +118,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "模糊测试全流程的中文讲解：分类与工作流程、预处理与调度算法、测试用例生成策略（种子与变异）、测试与评估、测试过程中的分流（triage）策略与反馈迭代机制；其中“测试用例去重”给出三种工业做法（基于栈回溯哈希去重、基于覆盖率去重、语义感知去重如 RETracer），并讨论优先级设置与漏洞可利用性分析、程序插桩的静态/动态两类。",
-   "access": "免费网页，无需注册；简体中文（对英文综述的中文解读）；无视频。",
+   "covers": "Chinese-language walkthrough of the entire fuzzing pipeline: taxonomy and workflow, preprocessing and scheduling algorithms, test-case generation strategies (seeds and mutation), testing and evaluation, and triage strategies and feedback iteration during testing; for 'test-case deduplication', presents three industrial practices (stack-backtrace hash deduplication, coverage-based deduplication, and semantic-aware deduplication such as RETracer), and discusses prioritization, exploitability analysis, and both static and dynamic program instrumentation.",
+   "access": "Free webpage, no registration required; Simplified Chinese (Chinese walkthrough of an English survey); no videos.",
    "publisher": "安全内参（secrss.com）· 安全极客栏目，2024-02-29",
    "reupload": false,
    "evidence": {
@@ -137,8 +137,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "课程分两部分：Part 1 软件安全（信息安全与软件安全导论、缓冲区溢出、恶意软件、Web 漏洞、安全编程）；Part 2 软件测试（软件测试导论、软件安全测试 slides，配套资源“Fuzzing based on FileFuzz”“Application security testing”、安全测试实验：基于 Purify 的安全测试、基于 Quantify 的性能测试、基于 PureCoverage 的代码覆盖率测试；“软件测试：需求与设计”一讲含 Requirement and design review、测试用例设计、自动化测试；“单元 VS. 功能”一讲含单元测试与功能测试）。",
-   "access": "免费课程主页，slides 与实验说明可直接下载（PDF/PPT），无需注册；简体中文课程（页面标题注明 Chinese，个别资源为英文）；2014 春季版，内容偏旧。",
+   "covers": "Course is divided into two parts: Part 1 Software Security (introduction to information security and software security, buffer overflows, malware, Web vulnerabilities, secure programming); Part 2 Software Testing (introduction to software testing, software security testing slides, accompanying resources \"Fuzzing based on FileFuzz\" and \"Application security testing\", security testing labs: security testing with Purify, performance testing with Quantify, code coverage testing with PureCoverage; \"Software Testing: Requirements and Design\" covers Requirement and design review, test case design, automated testing; \"Unit vs. Functional\" covers unit testing and functional testing).",
+   "access": "Free course homepage with directly downloadable slides and lab instructions (PDF/PPT), no registration required; Simplified Chinese course (page title notes Chinese, a few resources in English); Spring 2014 edition, somewhat dated content.",
    "publisher": "中国科学技术大学 程绍银（教师个人课程主页 staff.ustc.edu.cn）",
    "reupload": false,
    "evidence": {
@@ -151,7 +151,7 @@
  ],
  "topics": [
   {
-   "topic": "安全需求",
+   "topic": "Security requirements",
    "stage": "core",
    "zh": [
     {
@@ -172,10 +172,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有通用软件工程的需求分析，没有把安全需求写成滥用用例/威胁模型/安全目标的内容。；旧结论说中文只有通用需求工程，没有安全需求/滥用用例/威胁建模。这份官方中文文档把安全需求讲成流程：先划资产，再枚举威胁并排优先级，最后落成可验证的安全目标（例如“所有代码通过某级别分析且无警告”），并把它放进 SDL 的“要求和设计”阶段。配合 r7-zh4 课程里“需求与设计评审/测试用例设计”一讲（把需求转成可测的检查项），中文可以走完“需求来源 → 威胁建模 → 可验证安全目标”的链条。"
+   "note": "Chinese only had general software-engineering requirements analysis without writing security requirements as abuse cases / threat models / security goals; an earlier conclusion said Chinese only had general requirements engineering without security requirements / abuse cases / threat modeling. This official Chinese doc frames security requirements as a process: first scoping assets, then enumerating and prioritizing threats, and finally landing on verifiable security goals (e.g., \"all code passes a certain analysis level with zero warnings\"), placing it in the \"Requirements and Design\" phase of SDL. Combined with the \"Requirements & Design Review / Test Case Design\" lecture in r7-zh4 (turning requirements into testable checklist items), Chinese walks through the chain \"requirement sources -> threat modeling -> verifiable security goals\"."
   },
   {
-   "topic": "代码审查",
+   "topic": "code review",
    "stage": "core",
    "zh": [
     {
@@ -192,14 +192,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 5 FPVA：架构分析、资源识别、信任与权限分析、组件分析",
+     "section": "Module 5 FPVA: architecture analysis, resource identification, trust and privilege analysis, component analysis",
      "extent": "covered"
     }
    ],
-   "note": "中文没有 FPVA 式的“第一原理”审查流程与检查表，只有通用测试。；旧结论说中文没有可用的代码审查检查表。腾讯这套指南正是按语言、按 API 落点的审查清单：每条给出风险点、必须/建议等级和正反代码，能直接当 review checklist 用，也能转成静态扫描规则；Java 指南还按“安卓类/后台类”覆盖会话管理、加解密、SQL/命令执行等审查重点。与 r7-zh4 课程的“需求与设计评审 + 测试用例设计”一讲合起来，既有一张张检查表，也有评审流程的位置。"
+   "note": "Chinese lacked an FPVA-style \"first-principles\" review workflow and checklists, having only general testing; an earlier conclusion said Chinese lacked usable code-review checklists. Tencent's guide series provides per-language, per-API review checklists: each item gives risk points, required/recommended severity, and positive/negative code examples, usable directly as a review checklist or converted into static-analysis rules; the Java guide additionally covers session management, crypto, and SQL/command execution across \"Android/backend\" categories. Combined with r7-zh4's lecture on \"Requirements & Design Review + Test Case Design\", there are both concrete checklists and a clear place in the review workflow."
   },
   {
-   "topic": "静态/动态分析",
+   "topic": "static/dynamic analysis",
    "stage": "core",
    "zh": [
     {
@@ -216,14 +216,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 6 自动化评估工具（静态分析）；Module 7 动态技术",
+     "section": "Module 6 automated evaluation tools (static analysis); Module 7 dynamic techniques",
      "extent": "covered"
     }
    ],
-   "note": "中文的静态分析课很扎实（含实现），动态分析只有逆向调试的动手单元，缺系统化的动态分析（插桩/沙箱/污点）教学。"
+   "note": "Chinese static-analysis courses are solid (including implementation), while dynamic analysis only has hands-on reverse-debugging units and lacks systematic instruction on dynamic analysis (instrumentation/sandboxing/tainting)."
   },
   {
-   "topic": "模糊测试与漏洞修复",
+   "topic": "fuzzing & vulnerability remediation",
    "stage": "core",
    "zh": [
     {
@@ -250,11 +250,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 7 fuzz testing（AFL++）；Chapter 35 漏洞响应（修复与管理视角）",
+     "section": "Module 7 fuzz testing (AFL++); Chapter 35 vulnerability response (remediation and management perspective)",
      "extent": "covered"
     }
    ],
-   "note": "中文没有模糊测试的种子/变异/覆盖率引导/崩溃去重教学，也没有漏洞修复与响应流程。；负责“模糊测试”的方法层：从种子与变异、覆盖率反馈到崩溃三元组的分流，再到三种去重策略与优先级排序，正好补上旧结论说的“种子/变异/覆盖率/崩溃去重”缺口；这部分是中文解读，但逐节对应原综述的框架，可作为方法地图。；负责“动手做一次”的部分：课程给出模糊测试入门讲稿与 FileFuzz 实操资源，并用 Purify/Quantify/PureCoverage 三个实验把“安全测试—性能—覆盖率”连起来，学生能实际跑出覆盖率数字并解释它为什么能指导变异。；负责“漏洞修复”这一半：每个风险点都给出正确写法（安全编码方案），可作为修复阶段的整改依据；配合 r7-zh3 的优先级/可利用性分析，能形成“先修哪些、怎么修”的基本闭环。注意：中文仍缺系统讲“修复验证与回归复测流程”的教材章节，本知识点这一小块偏薄。"
+   "note": "Chinese lacked instruction on fuzzing seeds/mutation/coverage guidance/crash deduplication, as well as vulnerability remediation and response workflows; covers the methodology layer of \"fuzzing\": from seeds and mutation, coverage feedback, and triaging crash triples to three deduplication strategies and prioritization, filling the \"seeds/mutation/coverage/crash deduplication\" gap noted earlier; this part is a Chinese walkthrough, mapping section by section to the original survey's framework as a methodology map; covers the \"hands-on\" part: the course provides an introductory fuzzing writeup and FileFuzz lab resources, linking \"security testing—performance—coverage\" via three Purify/Quantify/PureCoverage labs so students can actually collect coverage numbers and explain how they guide mutation; covers the \"vulnerability remediation\" half: every risk point provides correct secure-coding patterns usable as remediation baselines; paired with r7-zh3's prioritization/exploitability analysis, this forms a basic closed loop of \"what to fix first and how to fix it\". Note: Chinese still lacks a textbook chapter systematically teaching \"fix verification and regression re-testing workflows\", so that sub-area remains thin."
   }
  ],
  "routes": {
@@ -289,15 +289,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Module 1–2：从威胁到安全设计原则，再用 SDL/PASTA 给一个真实系统写威胁模型与安全需求。"
+     "read": "Module 1–2: from threats to secure design principles, then use SDL/PASTA to write a threat model and security requirements for a real system."
     },
     {
      "source": "en1",
-     "read": "Module 3–4：按章读安全编码与防御（指针/整数/注入/ASLR/CFI），每章配一个 CVE 复盘。"
+     "read": "Module 3–4: read secure coding and defenses chapter by chapter (pointers/integers/injection/ASLR/CFI), pairing each chapter with a CVE post-mortem."
     },
     {
      "source": "en1",
-     "read": "Module 5–7 + Ch.35：用 FPVA 做一次代码审查，跑静态分析工具与 AFL++，最后写漏洞响应与修复建议。"
+     "read": "Module 5–7 + Ch. 35: conduct a code review with FPVA, run static analysis tools and AFL++, and finally write vulnerability response and remediation recommendations."
     }
    ],
    "gaps": []

@@ -2,7 +2,7 @@
  "id": "E.3.1",
  "checkedAt": "2026-11-22",
  "name": "电力电子技术",
- "description": "功率半导体器件、整流电路、DC-DC变换器、逆变器、PWM控制、软开关、变换器建模与控制、磁性元件设计。",
+ "description": "Power semiconductor devices; rectifier circuits; DC-DC converters; inverters; PWM control; soft switching; converter modeling & control; magnetic component design",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "器件—变换电路—控制方法—系统应用整门课：第二章 电力电子器件（电力电子器件概述、不可控功率器件、晶闸管、全控型器件）、第三章 直直变换器（Buck/Boost/Buck-Boost/Cuk、正激、反激、推挽）、第四章 相控整流电路（单相半波/全控桥/半控桥、三相半波/桥式全控、变压器漏抗影响、有源逆变）、第五章 交交变换器、第六章 逆变电路（单相半桥、三相电压型、谐振型、三相电流型、多重化与多电平）、第七章 PWM 技术（SPWM 原理与实现、谐波消除、单相/三相 SPWM、死区、空间矢量 PWM、PWM 整流）、第八章 软开关技术。覆盖简介的功率半导体器件、整流电路、DC-DC 变换器、逆变器、PWM 控制、软开关六项；不覆盖变换器小信号建模与控制、磁性元件设计（大纲 8 章止于软开关，无状态空间平均/环路设计/磁芯设计章节）。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览课程简介与逐章大纲，无需注册；视频在中国大学MOOC（爱课程）按学期开课，学习需注册登录，认证证书收费；字幕未核对。教材：宋文胜、周国华《电力电子技术》（科学出版社 2024）、郭世明《电力电子技术》第 2 版（西南交大出版社）。",
+   "covers": "Full course spanning devices—converter circuits—control methods—system applications: Ch. 2 Power Electronic Devices (overview of power electronic devices, uncontrolled power devices, thyristors, fully controlled devices), Ch. 3 DC-DC Converters (Buck/Boost/Buck-Boost/Cuk, forward, flyback, push-pull), Ch. 4 Phase-Controlled Rectifier Circuits (single-phase half-wave/full-bridge/half-bridge, three-phase half-wave/full-bridge, transformer leakage inductance effects, active inversion), Ch. 5 AC-AC Converters, Ch. 6 Inverter Circuits (single-phase half-bridge, three-phase voltage-source, resonant, three-phase current-source, multi-pulse and multilevel), Ch. 7 PWM Techniques (SPWM principles and implementation, harmonic elimination, single/three-phase SPWM, dead time, space-vector PWM, PWM rectification), Ch. 8 Soft-Switching Techniques. Covers six items from the summary: power semiconductor devices, rectifier circuits, DC-DC converters, inverters, PWM control, and soft switching; does not cover converter small-signal modeling and control or magnetic component design (the 8-chapter syllabus ends at soft switching, with no chapters on state-space averaging, loop design, or magnetic core design).",
+   "access": "Free to browse the course description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page without registration; videos run by term on Chinese University MOOC (iCourse), studying requires registration and login, and verified certificates are paid; subtitles not verified. Textbooks: Wensheng Song & Guohua Zhou, Power Electronics (Science Press, 2024); Shiming Guo, Power Electronics (2nd ed., Southwest Jiaotong University Press).",
    "publisher": "西南交通大学（国家高等教育智慧教育平台课程页标注的开课高校；主讲 沙金、宋文胜、王滢、吴松荣、陆可、丁菊霞）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/688e7f6ef57d20271c45d4bb",
@@ -24,13 +24,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Switched Mode Power Conversion（NPTEL 视频课，IISc Bangalore，Prof. L. Umanand & Prof. V. Ramanarayanan，40 讲）",
+   "title": "Switched Mode Power Conversion (NPTEL video course, IISc Bangalore, Prof. L. Umanand & Prof. V. Ramanarayanan, 40 lectures)",
    "url": "https://nptel.ac.in/courses/108108036",
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "模块 2 Power semiconductor switches（2. Diode、3. Controlled Switches）、模块 4 Reactive components（5. Inductor、6. Transformer、7. Capacitor、9–10 Energy storage）、模块 5–6 非隔离与隔离变换器（11–15）、模块 7 CCM 与 DCM（16–18）、模块 8 Modeling of converters（19 Modeling DC-DC converters、20–21 State space representation、22–23 Circuit Averaging、24 State Space Model of Boost Converter）、模块 9–11 控制器与控制器设计（25–33，含 PID 与 Pulse Width Modulator）、模块 12 37. Current Control、模块 13 Basics on design of magnetics（39. Magnetic Design）、模块 14 40. DC-DC Converter Design。覆盖功率半导体器件、DC-DC 变换器、PWM 控制、变换器建模与控制、磁性元件设计；不覆盖整流电路（只有 38. Unity Power Factor Converter）、逆变器、软开关。",
-   "access": "NPTEL 免费：课程页提供 about course / downloads / Syllabus 等栏目，视频与讲义可下载，无需注册；英文字幕未核对。",
+   "covers": "Module 2 Power semiconductor switches (2. Diode, 3. Controlled Switches), Module 4 Reactive components (5. Inductor, 6. Transformer, 7. Capacitor, 9–10 Energy storage), Modules 5–6 non-isolated and isolated converters (11–15), Module 7 CCM and DCM (16–18), Module 8 Modeling of converters (19 Modeling DC-DC converters, 20–21 State space representation, 22–23 Circuit Averaging, 24 State Space Model of Boost Converter), Modules 9–11 controllers and controller design (25–33, including PID and Pulse Width Modulator), Module 12 37. Current Control, Module 13 Basics on design of magnetics (39. Magnetic Design), Module 14 40. DC-DC Converter Design. Covers power semiconductor devices, DC-DC converters, PWM control, converter modeling and control, and magnetics design; does not cover rectifiers (only 38. Unity Power Factor Converter), inverters, or soft switching.",
+   "access": "Free on NPTEL: course page provides about course / downloads / Syllabus tabs, videos and lecture notes downloadable, no registration required; English subtitles unchecked.",
    "publisher": "NPTEL（IISc Bangalore）",
    "evidence": {
     "url": "https://archive.nptel.ac.in/content/syllabus_pdf/108108036.pdf",
@@ -41,13 +41,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Power Electronics（NPTEL 视频课，IIT Delhi，Prof. G. Bhuvaneshwari，12 周）",
+   "title": "Power Electronics (NPTEL video course, IIT Delhi, Prof. G. Bhuvaneshwari, 12 weeks)",
    "url": "https://nptel.ac.in/courses/108102145",
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "补 en1 缺的整流与逆变：Week 2 Power devices（Diodes, SCRs, GTO, BJT, MOSFET, IGBT 的特性、工作与保护）、Week 3 AC-DC converter（半波/全波，不可控/半控/全控，单相与三相）、Week 5 AC-AC converters、Week 6–7 非隔离与隔离 DC-DC、Week 8 DC-AC Inverters（单相/三相与 modulation techniques）、Week 9 Current Source inverter。不覆盖：变换器建模与控制、磁性元件设计、软开关。",
-   "access": "NPTEL 免费，12 周课程视频与作业题公开；英文字幕未核对。",
+   "covers": "Supplements rectification and inversion missing from en1: Week 2 Power devices (characteristics, operation, and protection of Diodes, SCRs, GTO, BJT, MOSFET, IGBT), Week 3 AC-DC converters (half-wave/full-wave, uncontrolled/half-controlled/fully-controlled, single-phase and three-phase), Week 5 AC-AC converters, Weeks 6-7 non-isolated and isolated DC-DC converters, Week 8 DC-AC Inverters (single-phase/three-phase and modulation techniques), Week 9 Current Source inverters. Does not cover: converter modeling and control, magnetic component design, or soft switching.",
+   "access": "Free on NPTEL, 12-week course videos and assignments publicly available; English subtitles unchecked.",
    "publisher": "NPTEL（IIT Delhi）",
    "evidence": {
     "url": "https://archive.nptel.ac.in/content/syllabus_pdf/108102145.pdf",
@@ -58,13 +58,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Principles of Power Electronics, 2nd Edition（Kassakian, Perreault, Verghese, Schlecht；MIT 6.622 指定教材，Cambridge University Press 2023）",
+   "title": "Principles of Power Electronics, 2nd Edition (Kassakian, Perreault, Verghese, Schlecht; MIT 6.622 required textbook, Cambridge University Press 2023)",
    "url": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/pages/syllabus/",
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "整书覆盖简介全部八项并有节级标题：第 3、4 章整流器与相控变换器；第 5、7 章 PWM DC/DC 与隔离型 DC/DC；第 8、9 章单相与三相 DC/AC（含 9.7 空间矢量调制）；第 10 章谐振变换器（10.4 Soft Switching of Resonant Converters）；第 12–14 章动态模型与反馈控制（13.3 连续时间状态空间模型、14.1 线性化、14.8 反馈控制设计）；第 16–17 章半导体器件（17.5 Power MOSFET、17.7 IGBT、17.8 SiC 与 GaN、17.9 晶闸管）；第 18、20、21 章磁性元件与磁性元件设计（20.1 滤波电感设计与磁芯系数、20.3 电感储能极限、21 磁性元件损耗）；第 24 章缓冲电路与软开关（24.6 Soft Switching）。",
-   "access": "Cambridge University Press 出版，需购买纸本或电子版（价格未核）；MIT 6.622（Spring 2023）用其 2023 预印本授课，OCW 上另有讲义、视频与作业（免费）。",
+   "covers": "The entire book covers all eight topics in the overview with section-level headings: Chapters 3–4 rectifiers and phase-controlled converters; Chapters 5, 7 PWM DC/DC and isolated DC/DC converters; Chapters 8–9 single-phase and three-phase DC/AC inverters (including 9.7 space vector modulation); Chapter 10 resonant converters (10.4 Soft Switching of Resonant Converters); Chapters 12–14 dynamic modeling and feedback control (13.3 continuous-time state-space models, 14.1 linearization, 14.8 feedback control design); Chapters 16–17 semiconductor devices (17.5 Power MOSFET, 17.7 IGBT, 17.8 SiC and GaN, 17.9 thyristors); Chapters 18, 20, 21 magnetic components and magnetics design (20.1 filter inductor design and core geometry constant, 20.3 inductor energy storage limits, 21 magnetic component losses); Chapter 24 snubber circuits and soft switching (24.6 Soft Switching).",
+   "access": "Published by Cambridge University Press, print or e-book purchase required (price unchecked); MIT 6.622 (Spring 2023) uses its 2023 preprint, with lecture notes, videos, and assignments available free on OCW.",
    "publisher": "Cambridge University Press",
    "evidence": {
     "url": "https://assets.cambridge.org/97813165/19516/frontmatter/9781316519516_frontmatter.pdf",
@@ -75,7 +75,7 @@
  ],
  "topics": [
   {
-   "topic": "功率半导体器件",
+   "topic": "Power semiconductor devices",
    "stage": "core",
    "zh": [
     {
@@ -97,14 +97,14 @@
     },
     {
      "source": "en3",
-     "section": "第 16–17 章（17.5 Power MOSFET、17.6 Superjunction MOSFET、17.7 IGBT、17.8 Silicon Carbide and GaN Devices、17.9 Thyristor）",
+     "section": "Chapters 16–17 (17.5 Power MOSFET, 17.6 Superjunction MOSFET, 17.7 IGBT, 17.8 Silicon Carbide and GaN Devices, 17.9 Thyristor)",
      "extent": "covered"
     }
    ],
-   "note": "中文按二极管/晶闸管/全控型器件分类讲；英文 NPTEL 那门按“理想与真实开关特性、驱动与保护”讲，教材补 SiC/GaN 与超结器件。"
+   "note": "Chinese classifies by device type (diodes/thyristors/fully-controlled devices); the English NPTEL course organizes by \"ideal vs. real switching characteristics, gate drive, and protection\", while the textbook adds SiC/GaN and superjunction devices."
   },
   {
-   "topic": "整流电路",
+   "topic": "rectifier circuits",
    "stage": "core",
    "zh": [
     {
@@ -121,14 +121,14 @@
     },
     {
      "source": "en3",
-     "section": "第 3 章 Introduction to Rectifiers（3.2 Single-Phase Half-Wave Rectifier、3.3 AC-Side Reactance and Current Commutation）、第 4 章 Phase-Controlled Converters（4.2 Phase Control with AC-Side Reactance、4.3 Inversion Limits）",
+     "section": "Chapter 3 Introduction to Rectifiers (3.2 Single-Phase Half-Wave Rectifier, 3.3 AC-Side Reactance and Current Commutation), Chapter 4 Phase-Controlled Converters (4.2 Phase Control with AC-Side Reactance, 4.3 Inversion Limits)",
      "extent": "covered"
     }
    ],
-   "note": "en1（开关电源课）只讲 38. Unity Power Factor Converter，整流主线由 en2 + en3 承担。"
+   "note": "en1 (switching power supplies course) only covers 38. Unity Power Factor Converter; the main rectification thread is handled by en2 + en3."
   },
   {
-   "topic": "DC-DC变换器",
+   "topic": "DC-DC converters",
    "stage": "core",
    "zh": [
     {
@@ -140,7 +140,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Module 5 Non-isolated converters（11. Primitive Converter、12–13 Non-Isolated converter I/II）、Module 6 Isolated converters（14–15）、Module 7 CCM 与 DCM（16. Conduction Mode、17–18 Problem set）",
+     "section": "Module 5 Non-isolated converters (11. Primitive Converter, 12–13 Non-Isolated converter I/II), Module 6 Isolated converters (14–15), Module 7 CCM and DCM (16. Conduction Mode, 17–18 Problem set)",
      "extent": "covered"
     },
     {
@@ -150,14 +150,14 @@
     },
     {
      "source": "en3",
-     "section": "第 5 章 Pulse-Width-Modulated DC/DC Converters（5.1–5.9，含 5.9 断续导通）、第 7 章 Isolated PWM DC/DC Converters",
+     "section": "Chapter 5 Pulse-Width-Modulated DC/DC Converters (5.1–5.9, including 5.9 discontinuous conduction), Chapter 7 Isolated PWM DC/DC Converters",
      "extent": "covered"
     }
    ],
-   "note": "中英都按 Buck/Boost/Cuk → 隔离型 → CCM/DCM 的顺序。"
+   "note": "Both Chinese and English follow the order Buck/Boost/Cuk -> isolated topologies -> CCM/DCM."
   },
   {
-   "topic": "逆变器",
+   "topic": "inverters",
    "stage": "core",
    "zh": [
     {
@@ -174,14 +174,14 @@
     },
     {
      "source": "en3",
-     "section": "第 8 章 Single-Phase Switched-Mode DC/AC Converters（8.1、8.5 Multi-level Converters）、第 9 章（9.6 Three-Phase Inverters、9.8 Multi-Level Inverters）",
+     "section": "Chapter 8 Single-Phase Switched-Mode DC/AC Converters (8.1, 8.5 Multi-level Converters), Chapter 9 (9.6 Three-Phase Inverters, 9.8 Multi-Level Inverters)",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "PWM控制",
+   "topic": "PWM control",
    "stage": "core",
    "zh": [
     {
@@ -203,14 +203,14 @@
     },
     {
      "source": "en3",
-     "section": "第 8.3 Pulse-Width-Modulated DC/AC Converters、第 9.7 Space-Vector Representation and Modulation for Three-Phase Systems、第 14.11 Digital Control",
+     "section": "Section 8.3 Pulse-Width-Modulated DC/AC Converters, Section 9.7 Space-Vector Representation and Modulation for Three-Phase Systems, Section 14.11 Digital Control",
      "extent": "covered"
     }
    ],
-   "note": "中文把 SPWM/选择性谐波消除/SVPWM/死区放在同一章，英文分散在 PWM 调制器、逆变器调制与空间矢量三处。"
+   "note": "Chinese groups SPWM / selective harmonic elimination / SVPWM / dead time into a single chapter; English splits them across PWM modulators, inverter modulation, and space vectors."
   },
   {
-   "topic": "软开关",
+   "topic": "soft switching",
    "stage": "core",
    "zh": [
     {
@@ -222,32 +222,32 @@
    "en": [
     {
      "source": "en3",
-     "section": "第 24 章 24.6 Soft Switching（p739）、第 10 章 10.4 Soft Switching of Resonant Converters（p260）",
+     "section": "Chapter 24, Section 24.6 Soft Switching (p. 739), Chapter 10, Section 10.4 Soft Switching of Resonant Converters (p. 260)",
      "extent": "covered"
     }
    ],
-   "note": "英文两门 NPTEL 课程都不讲软开关（en1 大纲与 en2 十二周计划里没有），这项只有教材 en3 覆盖，属付费内容。"
+   "note": "Neither English NPTEL course covers soft switching (absent from en1's syllabus and en2's 12-week plan), so this item is covered only by textbook en3, which is paid content."
   },
   {
-   "topic": "变换器建模与控制",
+   "topic": "converter modeling & control",
    "stage": "core",
    "zh": [],
    "en": [
     {
      "source": "en1",
-     "section": "Module 8 Modeling of converters（19. Modeling DC-DC converters、20–21 State space representation、22–23 Circuit Averaging、24 State Space Model of Boost Converter）、Module 9–11 控制器与控制器设计（25–33）",
+     "section": "Module 8 Modeling of converters (19. Modeling DC-DC converters, 20–21 State space representation, 22–23 Circuit Averaging, 24 State Space Model of Boost Converter), Module 9–11 controllers and controller design (25–33)",
      "extent": "covered"
     },
     {
      "source": "en3",
-     "section": "第 12 章 Dynamic Models and Control: An Overview、第 13 章 Averaged-Circuit and State-Space Models（13.3 Continuous-Time State-Space Models）、第 14 章 Linear Models and Feedback Control（14.1 Linearization、14.8 Feedback Control Design、14.9 Multi-Loop Control）",
+     "section": "Chapter 12 Dynamic Models and Control: An Overview, Chapter 13 Averaged-Circuit and State-Space Models (13.3 Continuous-Time State-Space Models), Chapter 14 Linear Models and Feedback Control (14.1 Linearization, 14.8 Feedback Control Design, 14.9 Multi-Loop Control)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧缺口：西南交大课程八章止于软开关，没有状态空间平均、线性化与环路设计。"
+   "note": "Chinese gap: the 8 chapters of Southwest Jiaotong University's course stop at soft switching and do not cover state-space averaging, linearization, or loop design."
   },
   {
-   "topic": "磁性元件设计",
+   "topic": "magnetic component design",
    "stage": "core",
    "zh": [],
    "en": [
@@ -258,11 +258,11 @@
     },
     {
      "source": "en3",
-     "section": "第 18 章 Introduction to Magnetics（18.1 Inductor、18.3 Losses In Magnetic Components）、第 20 章 Introduction to Magnetics Design（20.1 Filter Inductor Design and Core Factor、20.3 Inductor Energy Storage Limits、20.4 AC Magnetics Sizing and Core Area Product）、第 21 章 Magnetics Loss Analysis（21.2 Winding Loss Calculation、21.3 Core Loss）",
+     "section": "Chapter 18 Introduction to Magnetics (18.1 Inductor, 18.3 Losses In Magnetic Components), Chapter 20 Introduction to Magnetics Design (20.1 Filter Inductor Design and Core Factor, 20.3 Inductor Energy Storage Limits, 20.4 AC Magnetics Sizing and Core Area Product), Chapter 21 Magnetics Loss Analysis (21.2 Winding Loss Calculation, 21.3 Core Loss)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧缺口：课程大纲里没有电感/磁芯设计章节。"
+   "note": "Chinese gap: there is no chapter on inductor/magnetic-core design in the course syllabus."
   }
  ],
  "routes": {
@@ -275,8 +275,8 @@
     }
    ],
    "gaps": [
-    "变换器建模与控制",
-    "磁性元件设计"
+    "converter modeling & control",
+    "magnetic component design"
    ]
   },
   "en": {
@@ -284,15 +284,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "先跟 IISc 的 Switched Mode Power Conversion 40 讲打主线：模块 2 器件 → 模块 4 电感/变压器/电容 → 模块 5–7 变换器与 CCM/DCM → 模块 8 建模（19–24 讲，边看边推状态空间平均）→ 模块 9–11 控制器与环路设计 → 模块 13–14 磁性设计与完整设计例题。"
+     "read": "First follow IISc's 40-lecture Switched Mode Power Conversion as the main track: Module 2 devices → Module 4 inductors/transformers/capacitors → Modules 5–7 converters and CCM/DCM → Module 8 modeling (Lectures 19–24, deriving state-space averaging as you watch) → Modules 9–11 controllers and loop design → Modules 13–14 magnetics design and complete design examples."
     },
     {
      "source": "en2",
-     "read": "补整流与逆变：看 Week 2 器件、Week 3 AC-DC 变换器（单相/三相、半控/全控）、Week 8–9 逆变器与调制、电流型逆变器，做 Week 4/11/12 的仿真作业。"
+     "read": "Cover rectification and inversion: watch Week 2 devices, Week 3 AC-DC converters (single-phase/three-phase, half-controlled/fully controlled), Weeks 8–9 inverters and modulation, and current-source inverters; complete simulation assignments in Weeks 4/11/12."
     },
     {
      "source": "en3",
-     "read": "用 KPVS 教材补两处：第 24.6 节 Soft Switching（配 10.4 谐振变换器的软开关）与第 3–4 章整流器推导；其余章节按需当参考书查（第 13–14 章对应 en1 的建模讲次）。"
+     "read": "Use the KPVS textbook to cover two areas: Sec. 24.6 Soft Switching (paired with 10.4 soft switching in resonant converters) and Ch. 3–4 rectifier derivations; treat remaining chapters as a reference as needed (Ch. 13–14 correspond to the modeling lectures in en1)."
     }
    ],
    "gaps": []
@@ -366,16 +366,16 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "变换器建模与控制",
+   "topic": "converter modeling & control",
    "source": "en1",
-   "reason": "中文侧课程（西南交大及平台上同类的电力电子技术课）大纲都止于软开关，没有状态空间平均、线性化与环路设计；B 站只有个人 UP 与考研速成，出版社目录本站无法打开。英文的 NPTEL Switched Mode Power Conversion 第 19–24 讲就是状态空间平均与电路平均建模、25–33 讲是控制器与环路设计，正好补齐。",
+   "reason": "Syllabi of Chinese courses (Southwest Jiaotong University and similar power electronics courses on the platform) all stop at soft switching, lacking state-space averaging, linearization, and loop design; Bilibili has only individual uploaders and postgraduate entrance exam crash courses, and publisher TOCs cannot be opened from this site. English NPTEL Switched Mode Power Conversion Lectures 19–24 cover state-space averaging and circuit-averaging modeling, and Lectures 25–33 cover controllers and loop design, cleanly filling the gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "磁性元件设计",
+   "topic": "magnetic component design",
    "source": "en1",
-   "reason": "中文课程大纲里没有电感/变压器/磁芯设计章节；中文侧只有行业机构的单讲视频与个人搬运，未见高校课程。英文 NPTEL 同课第 5–7 讲讲电感/变压器/电容，第 39 讲 Magnetic Design、第 40 讲 DC-DC Converter Design 给完整设计例题。",
+   "reason": "There are no chapters on inductor/transformer/magnetic core design in the Chinese course syllabus; on the Chinese side, only single-lecture videos from industry organizations and personal re-uploads were found, with no university courses. Lectures 5–7 of the corresponding English NPTEL course cover inductors/transformers/capacitors, Lecture 39 covers Magnetic Design, and Lecture 40 covers DC-DC Converter Design with complete worked design examples.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

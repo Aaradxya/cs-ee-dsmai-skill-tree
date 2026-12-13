@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "项目概览与构建、C++ 并发基础、Raft 论文解读、构建 Raft 库（Leader 选举/日志复制/持久化/快照）、基于 Raft 的 KV、Multi-Raft、分布式事务初探；对应 6.824 Lab 2/3/4。",
-   "access": "网站免费阅读；以 C++ 实现为主线，需要自备代码环境。中文。",
+   "covers": "Project overview and setup, C++ concurrency fundamentals, Raft paper walkthrough, building a Raft library (Leader election, log replication, persistence, snapshots), Raft-based KV store, Multi-Raft, and introduction to distributed transactions; corresponds to 6.824 Labs 2/3/4.",
+   "access": "Website is free to read; follows a C++-implementation main track and requires providing your own coding environment. Chinese.",
    "publisher": "eraft 开发组",
    "evidence": {
     "url": "https://eraft.cn",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "云计算关键技术、云服务体系、开源云平台；授课目标含分布式文件系统、并行处理框架、分布式锁服务与分布式数据库，OpenStack/Hadoop 实验。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "Key cloud computing technologies, cloud service models, and open-source cloud platforms; course objectives include distributed file systems, parallel processing frameworks, distributed lock services, and distributed databases, with OpenStack/Hadoop labs.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "河海大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/HHU-1001755117",
@@ -44,8 +44,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "TiDB/TiKV/PD 分层、Raft 多副本、分布式事务、TiFlash；作为复制、共识与事务的工业实例。",
-   "access": "官方文档免费；参考文档，不是课程。",
+   "covers": "TiDB/TiKV/PD layered architecture, multi-replica Raft, distributed transactions, TiFlash; serves as an industrial case study of replication, consensus, and transactions.",
+   "access": "Official documentation is free; reference documentation, not a course.",
    "publisher": "PingCAP",
    "evidence": {
     "url": "https://docs.pingcap.com/zh/tidb/stable/tidb-architecture/",
@@ -56,13 +56,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "MIT 6.5840 (6.824) Distributed Systems（课程主页、讲义、论文清单、lab）",
+   "title": "MIT 6.5840 (6.824) Distributed Systems (course homepage, lecture notes, paper list, labs)",
    "url": "http://nil.csail.mit.edu/6.5840/2025/schedule.html",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "以 fault tolerance、replication、consistency 为主线：一致性/线性化、主备复制、Raft 共识、分布式事务、分片 KV；5 个 lab 与往年试题。",
-   "access": "课程主页免费公开日程、论文清单与 lab；英文，视频/字幕未核对。",
+   "covers": "Centers on fault tolerance, replication, and consistency: consistency/linearizability, primary-backup replication, Raft consensus, distributed transactions, sharded KV; includes 5 labs and past exams.",
+   "access": "Course homepage publicly provides schedule, paper list, and labs for free; English, videos/subtitles not verified.",
    "publisher": "MIT PDOS（Robert Morris 等）",
    "evidence": {
     "url": "http://nil.csail.mit.edu/6.5840/2025/schedule.html",
@@ -78,8 +78,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "分布式系统中的 happened-before 偏序、逻辑时钟同步算法、全序与物理时钟同步误差界。",
-   "access": "作者站点免费 PDF；经典论文，不是课程。",
+   "covers": "Happened-before partial order in distributed systems, logical clock synchronization algorithms, total order, and physical clock synchronization error bounds.",
+   "access": "Free PDF on the author's site; classic paper, not a course.",
    "publisher": "Leslie Lamport",
    "evidence": {
     "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
@@ -95,8 +95,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 分布式系统模型：两将军问题、拜占庭将军问题、通信模型、故障模型、时间模型；第 3 章 分布式系统中的时间和顺序：状态/事件/快照、物理时钟（墙上时钟与单调时钟、物理时间同步、物理时钟的缺陷）、因果关系与事件先后顺序、全序与偏序、因果性与 happen-before、逻辑时钟（Lamport 时钟）；第 4 章 复制：节点失效、一致性模型（什么是一致性模型、一致性模型图例、顺序一致性、线性一致性、因果一致性、最终一致性、CAP 定理、客户端一致性模型）；第 5 章 共识算法；第 6 章 分区；第 7 章 事务：事务基础、多版本并发控制、分布式事务（两阶段提交、三阶段提交、Google Spanner、TCC 事务）。",
-   "access": "作者站点免费在线阅读（站点写明“免费阅读”），简体中文，逐章带图；无注册要求。",
+   "covers": "Ch. 2 Distributed System Models: Two Generals problem, Byzantine Generals problem, communication models, failure models, timing models; Ch. 3 Time and Ordering in Distributed Systems: states/events/snapshots, physical clocks (wall clocks and monotonic clocks, physical time synchronization, flaws of physical clocks), causality and event ordering, total vs. partial order, causality and happens-before, logical clocks (Lamport clocks); Ch. 4 Replication: node failures, consistency models (what a consistency model is, consistency model diagrams, sequential consistency, linearizability, causal consistency, eventual consistency, CAP theorem, client-centric consistency models); Ch. 5 Consensus Algorithms; Ch. 6 Partitioning; Ch. 7 Transactions: transaction fundamentals, multi-version concurrency control, distributed transactions (two-phase commit, three-phase commit, Google Spanner, TCC transactions).",
+   "access": "Free online reading on the author's site (site marks it \"free to read\"), Simplified Chinese, illustrated chapter-by-chapter; no registration required.",
    "publisher": "codedump（个人作者，中文原创在线书《图解分布式系统原理》）",
    "reupload": false,
    "official_search": "",
@@ -115,8 +115,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "可观测性三支柱：日志、指标（SLI/SLO）、链路（Trace）；“理解分布式链路”一节讲分布式链路让开发者观察请求如何在复杂分布式系统中传播、提高系统健康度可见性，并能调试那些难以在本地重现的行为；Spans 与上下文传播（跨服务传递追踪上下文）的机制与手动 Span 属性。",
-   "access": "opentelemetry.io 官方文档中文版，免费阅读；简体中文；含概念说明与后续“快速开始”示例页面。",
+   "covers": "Three pillars of observability: logs, metrics (SLI/SLO), and traces; the \"Understanding Distributed Tracing\" section explains how distributed tracing lets developers observe how requests propagate through complex distributed systems, improves visibility into system health, and helps debug behaviors that are hard to reproduce locally; mechanisms of Spans and context propagation (passing trace context across services) and manual Span attributes.",
+   "access": "Chinese edition of official opentelemetry.io documentation, free to read; Simplified Chinese; includes conceptual explanations and subsequent \"Quickstart\" example pages.",
    "publisher": "OpenTelemetry（CNCF 项目）官方文档，中文本地化",
    "reupload": false,
    "official_search": "",
@@ -130,7 +130,7 @@
  ],
  "topics": [
   {
-   "topic": "时钟",
+   "topic": "Clocks",
    "stage": "core",
    "zh": [
     {
@@ -147,14 +147,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "happened-before、逻辑时钟、全序与物理时钟同步",
+     "section": "happened-before, logical clocks, total ordering, and physical clock synchronization",
      "extent": "covered"
     }
    ],
-   "note": "英文由 Lamport 经典论文补逻辑/物理时钟；中文仍只有 Raft 任期。；原记录中文只有 eraft 的 Raft 论文解读，没讲时钟。这一章先讲物理时钟为什么不可靠（漂移、同步误差、墙上时钟可能跳变），再引出因果顺序与 happened-before，最后给 Lamport 逻辑时钟的更新规则与全序扩展，正是“时钟”这个知识点的完整中文教学。"
+   "note": "English fills in logical/physical clocks via Lamport's classic paper; Chinese still only had Raft terms; old Chinese records only had eraft's Raft paper walkthrough without clocks. This chapter first explains why physical clocks are unreliable (drift, synchronization error, wall-clock jumps), then introduces causal order and happened-before, and finally gives Lamport logical clock update rules and total-order extension—complete Chinese instruction for \"clocks\"."
   },
   {
-   "topic": "复制",
+   "topic": "replication",
    "stage": "core",
    "zh": [
     {
@@ -171,14 +171,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Raft 论文与 lab 2；复制相关论文",
+     "section": "Raft paper and lab 2; replication-related papers",
      "extent": "covered"
     }
    ],
-   "note": "中文从 Raft 实现与 HDFS 工程两侧覆盖复制。"
+   "note": "Chinese covers replication from both Raft implementation and HDFS engineering angles."
   },
   {
-   "topic": "一致性",
+   "topic": "consistency",
    "stage": "core",
    "zh": [
     {
@@ -200,14 +200,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "linearizability/consistency 讲义与 kvraft lab",
+     "section": "linearizability/consistency lecture notes and kvraft lab",
      "extent": "covered"
     }
    ],
-   "note": "中文有线性化 KV 的工程实现，但缺一致性模型的形式化讲解与验证。；把线性一致性作为最强的一致性模型与顺序/因果/最终一致并列比较，并给出图例与 CAP 的关系，补上原记录里只有 TiDB 架构图（partial）缺的理论定义；与已有 zh1 的 Raft 实现对照，可理解线性化的实现代价。"
+   "note": "Chinese had engineering implementations of linearizable KV stores, lacking formal explanation and verification of consistency models; places linearizability alongside sequential, causal, and eventual consistency as the strongest consistency model, with diagrams and its relation to CAP, filling in the theoretical definition missing from old records that only had TiDB architecture diagrams (partial); contrasted with existing zh1's Raft implementation, it clarifies the implementation cost of linearizability."
   },
   {
-   "topic": "共识",
+   "topic": "consensus",
    "stage": "core",
    "zh": [
     {
@@ -219,14 +219,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Raft 论文与 lab 2（2A–2D）",
+     "section": "Raft paper and lab 2 (2A–2D)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都以 Raft 为主线。"
+   "note": "Both sides take Raft as the main thread."
   },
   {
-   "topic": "事务",
+   "topic": "transactions",
    "stage": "core",
    "zh": [
     {
@@ -248,14 +248,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "distributed transactions 讲义/论文",
+     "section": "distributed transactions lecture notes/papers",
      "extent": "covered"
     }
    ],
-   "note": "中文只有初探与产品文档，缺 2PC/并发控制/隔离级别的系统推导。；原记录只有 eraft 的“分布式事务初探”和 TiDB 架构文档。这一章系统讲单机事务到分布式事务：2PC 的两个阶段与阻塞/单点问题、3PC 的改进、Spanner 用全局时钟做外部一致性、TCC 的补偿模型，属成章教学。"
+   "note": "Chinese only had introductory notes and product docs, lacking systematic derivation of 2PC/concurrency control/isolation levels; old records only had eraft's \"First Look at Distributed Transactions\" and TiDB architecture docs. This chapter systematically covers single-node to distributed transactions: the two phases of 2PC and its blocking/single-point issues, 3PC improvements, Spanner's use of global clocks for external consistency, and TCC's compensation model, constituting chapter-level instruction."
   },
   {
-   "topic": "容错与分布式调试",
+   "topic": "fault tolerance & distributed debugging",
    "stage": "core",
    "zh": [
     {
@@ -282,11 +282,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "lab 的故障注入、race/断点式排错与往年试题",
+     "section": "Fault injection in labs, race/breakpoint debugging, and past exam problems",
      "extent": "covered"
     }
    ],
-   "note": "中文项目会写测试，但没有系统讲分布式调试方法与工具。；容错一半：先建立故障模型（崩溃/遗漏/时序/拜占庭）与同步/异步时间模型，再用复制与共识说明系统如何在节点失效下继续提供一致的服务，是成体系的中文容错教学。；调试一半：分布式系统的 bug 常在本地无法复现，官方中文文档讲清用日志/指标/分布式链路三支柱与跨服务上下文传播来观察请求路径、定位问题，属“分布式调试”的方法教学；与 r7-zh1 的容错理论合起来覆盖该知识点。"
+   "note": "Chinese projects write tests, but did not systematically teach distributed debugging methods and tools; fault tolerance half: first establishing fault models (crash/omission/timing/Byzantine) and synchronous/asynchronous timing models, then using replication and consensus to show how systems keep providing consistent service despite node failures—systematic Chinese fault-tolerance instruction; debugging half: distributed-system bugs often cannot be reproduced locally, and the official Chinese docs explain using the three pillars (logs/metrics/distributed tracing) and cross-service context propagation to observe request paths and locate issues—method instruction for \"distributed debugging\" that combines with r7-zh1's fault-tolerance theory to cover this knowledge point."
   }
  ],
  "routes": {
@@ -317,11 +317,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按日程读复制→线性化→Raft→分布式事务论文并完成 lab 1–4。"
+     "read": "Follow the schedule to read papers on replication → linearizability → Raft → distributed transactions and complete Labs 1–4."
     },
     {
      "source": "en2",
-     "read": "读 Lamport 时钟论文，理解 happened-before、逻辑时钟与全序。"
+     "read": "Read Lamport's clocks paper to understand happened-before, logical clocks, and total ordering."
     }
    ],
    "gaps": []
@@ -388,7 +388,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "分布式系统",
- "description": "时钟、复制、一致性、共识、事务、容错与分布式调试。",
+ "description": "Clocks; replication; consistency; consensus; transactions; fault tolerance & distributed debugging",
  "applied_additions": [
   "review/pi-additions/C.4.1.json@6c375f7764"
  ]

@@ -2,12 +2,12 @@
  "id": "E.2.4",
  "resource": {
   "tier": "book",
-  "title": "Fundamentals of Wireless Communication（David Tse & Pramod Viswanath, Cambridge University Press 2005；作者主页提供在线版全书 PDF）",
+  "title": "Fundamentals of Wireless Communication (David Tse & Pramod Viswanath, Cambridge University Press 2005; online full-book PDF provided on authors' homepage)",
   "url": "https://web.stanford.edu/~dntse/wireless_book.html",
   "lang": "en",
   "free": true,
-  "access": "斯坦福作者主页（David Tse）提供全书各章 PDF 免费在线阅读；纸质书需向 Cambridge University Press 购买。各章可单独下载，含习题",
-  "covers": "按作者主页章节清单：'The wireless channel'（路径损耗、阴影、多径衰落）、'Point-to-point communication: detection, diversity and channel uncertainty'（分集、检测）、'Cellular systems: multiple access and interference management'（蜂窝与多址、频率复用/干扰）、'Capacity of wireless channels'、'Multiuser capacity…'、'MIMO I: spatial multiplexing and channel modeling'、'MIMO II…' —— 覆盖路径损耗、多径、分集、MIMO、多址接入与蜂窝；OFDM 没有独立章节（只在 MIMO 建模处涉及），4G/5G 物理层现状（书成于 2005 年）未覆盖",
+  "access": "Stanford author's homepage (David Tse) provides all chapter PDFs of the book free to read online; print book must be purchased from Cambridge University Press. Chapters are individually downloadable and include exercises.",
+  "covers": "Per the author's homepage chapter list: \"The wireless channel\" (path loss, shadowing, multipath fading), \"Point-to-point communication: detection, diversity and channel uncertainty\" (diversity, detection), \"Cellular systems: multiple access and interference management\" (cellular and multiple access, frequency reuse/interference), \"Capacity of wireless channels\", \"Multiuser capacity…\", \"MIMO I: spatial multiplexing and channel modeling\", \"MIMO II…\"—covering path loss, multipath, diversity, MIMO, multiple access, and cellular systems; OFDM has no standalone chapter (only touched on under MIMO modeling), and current 4G/5G physical layer standards (book written in 2005) are not covered.",
   "publisher": "David Tse（Stanford）与 Pramod Viswanath 的作者主页，Cambridge University Press 出版",
   "subtitles": "",
   "verified": true

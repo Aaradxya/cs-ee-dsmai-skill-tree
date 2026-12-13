@@ -2,11 +2,11 @@
  "id": "S.2.5",
  "resource": {
   "tier": "website",
-  "title": "ECE 4040/5040 Introduction to Hardware Security（University of Idaho，Fall 2026，Prof. Zain Ul Abideen；课程主页公开大纲、作业与评分）",
+  "title": "ECE 4040/5040 Introduction to Hardware Security (University of Idaho, Fall 2026, Prof. Zain Ul Abideen; course homepage with public syllabus, assignments, and grading)",
   "url": "https://hsc-research.org/hwsec.html",
   "lang": "en",
   "free": true,
-  "covers": "课程目标与作业逐条对应节点内容：跨 design / fabrication / test / deployment / end-of-life 的硬件威胁与 IC 供应链（仿冒、逆向、硬件木马、logic locking 与 SAT 攻击、reconfigurable obfuscation）；威胁建模（资产、可信/不可信方、攻击者能力、安全目标）；PUF/TRNG/DRBG 等设备身份与密钥原语；时序/功耗侧信道分析与对策；故障注入建模、RTL/门级 fault campaign 与容错；scan 与 debug 接口暴露、Linux/内核层约束；以及安全验证（断言、信息流推理、等价性检查）。实践用 Verilog、真实硅 PUF 数据集、功耗轨迹与故障日志。注意：安全启动与固件更新只作为“secure hardware subsystem”的一部分，没有单独的 secure boot/firmware 章节。",
+  "covers": "Course objectives and assignments map directly to node contents: hardware threats across design / fabrication / test / deployment / end-of-life and the IC supply chain (counterfeiting, reverse engineering, hardware Trojans, logic locking and SAT attacks, reconfigurable obfuscation); threat modeling (assets, trusted/untrusted parties, attacker capabilities, security goals); device identity and key primitives such as PUF/TRNG/DRBG; timing/power side-channel analysis and countermeasures; fault injection modeling, RTL/gate-level fault campaigns, and fault tolerance; exposure of scan and debug interfaces, Linux/kernel-level constraints; and security verification (assertions, information-flow reasoning, equivalence checking). Labs use Verilog, real silicon PUF datasets, power traces, and fault logs. Note: secure boot and firmware updates appear only as part of a \"secure hardware subsystem\", without dedicated secure boot/firmware chapters.",
   "verified": true
  },
  "zh_alt": null,

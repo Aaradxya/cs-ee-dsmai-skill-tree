@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Cornell CS 4120/5120 Introduction to Compilers（Spring 2026 课程站）",
+   "title": "Cornell CS 4120/5120 Introduction to Compilers (Spring 2026 course site)",
    "url": "https://www.cs.cornell.edu/courses/cs4120/2026sp/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程概览写明主题：lexical scanning、parsing、type checking、code generation and translation、introduction to optimization、compile-time and run-time support；作业与编程作业逐项核对：HW1 Lexical Analysis、HW2 Syntactic Analysis、HW3 Semantic Analysis、HW4 Program Analysis；PA1 实现词法、PA2 语法、PA3 语义、PA4 中间代码生成、PA5 汇编代码生成、PA6 优化与扩展。词法/语法分析、语义分析、中间表示、代码生成与编译优化五块齐全。",
-   "access": "免费公开课程站（overview、assignments、resources；有 Eta/Rho 语言规范与测试 harness），无需注册；讲义/录像链接在站内（部分年份完整公开）。",
+   "covers": "Course overview specifies topics: lexical scanning, parsing, type checking, code generation and translation, introduction to optimization, compile-time and run-time support; homework and programming assignments verified item by item: HW1 Lexical Analysis, HW2 Syntactic Analysis, HW3 Semantic Analysis, HW4 Program Analysis; PA1 implements lexing, PA2 parsing, PA3 semantics, PA4 intermediate code generation, PA5 assembly code generation, PA6 optimization and extensions. All five blocks—lexical/syntactic analysis, semantic analysis, intermediate representation, code generation, and compiler optimization—are complete.",
+   "access": "Free public course site (overview, assignments, resources; includes Eta/Rho language specs and test harness), no registration required; lecture notes/recordings linked on site (fully public for certain years).",
    "publisher": "Cornell University（CS 4120/5120 教学团队）",
    "evidence": {
     "url": "https://www.cs.cornell.edu/courses/cs4120/2026sp/",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "文档首页（README）说明课程目标：实现把 SysY 语言（精简版 C）编译到 RISC-V 汇编的编译器，并给出示例源码与生成的汇编。正文按实践阶段组织（站点为 docsify 单页应用，章节以 #/ 路由加载，单章正文无法直接抓取），可核到的是“从表达式、词法/语法分析到中间表示与目标代码生成逐步实现一个编译器”这条主线；没有独立的语义分析理论与编译优化章节。",
-   "access": "免费在线阅读，无需注册；实践需自备 RISC-V 工具链与实验框架。",
+   "covers": "The documentation homepage (README) states the course objective: implementing a compiler from the SysY language (a simplified subset of C) to RISC-V assembly, with sample source code and generated assembly. The body is organized by implementation stages (the site is a docsify single-page app loading chapters via #/ routes, so individual chapter bodies cannot be fetched directly); verified is the main progression 'incrementally building a compiler from expressions and lexical/syntax analysis to intermediate representation and target code generation'; there are no standalone chapters on semantic analysis theory or compiler optimization.",
+   "access": "Free online reading, no registration required; hands-on practice requires a self-provided RISC-V toolchain and lab framework.",
    "publisher": "北京大学（编译原理课程实践项目，pku-minic）",
    "evidence": {
     "url": "https://pku-minic.github.io/online-doc/",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "该合集只有 4 个分 P：p01 编译原理01（7:21:23）、p02 编译原理02（9:54:14）、p03 编译原理03（8:30:37）、p04 编译原理04（8:38:50），页面与元数据里都没有分节标题或简介，故只能确认是整门课的课堂录像，无法逐讲核对语义分析/代码优化在哪个时间段。",
-   "access": "B 站免费；中文授课；无分节标题，字幕未核对。",
+   "covers": "This collection has only 4 parts: p01 Compilers 01 (7:21:23), p02 Compilers 02 (9:54:14), p03 Compilers 03 (8:30:37), p04 Compilers 04 (8:38:50), with no section titles or descriptions in the page or metadata; thus it can only be confirmed as classroom recordings of the full course, and it is not possible to verify lecture-by-lecture which timestamps cover semantic analysis or code optimization.",
+   "access": "Free on Bilibili; taught in Chinese; no section titles, subtitles unchecked.",
    "publisher": "哈尔滨工业大学（B 站账号“哈尔滨工业大学”，简介“规格严格，功夫到家”，页面标注“未经作者授权，禁止转载”，属学校官方账号）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1KYrZB3EKo/",
@@ -65,8 +65,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "spContent 原文：“内容包括词法分析、语法分析、语义分析、中间代码生成、代码优化、目标代码生成等”；课程概述给出逐讲清单：第 1 讲 绪论、第 2 讲 程序设计语言及其文法、第 3 讲 词法分析、第 4–7 讲 语法分析_1–_4、第 8–10 讲 语法制导翻译_1–_3、第 11–14 讲 中间代码生成_1–_4、第 15 讲 运行存储分配、第 16–18 讲 代码优化_1–_3。中文侧缺的“语义分析”正是第 8–10 讲。",
-   "access": "中国大学MOOC 免费注册后可学习视频（认证证书另收费）；中文授课；字幕未核对。",
+   "covers": "spContent excerpt: 'Topics include lexical analysis, syntax analysis, semantic analysis, intermediate code generation, code optimization, target code generation, etc.'; the course overview gives a lecture-by-lecture list: Lecture 1 Introduction, Lecture 2 Programming Languages and Grammars, Lecture 3 Lexical Analysis, Lectures 4–7 Syntax Analysis 1–4, Lectures 8–10 Syntax-Directed Translation 1–3, Lectures 11–14 Intermediate Code Generation 1–4, Lecture 15 Runtime Storage Allocation, Lectures 16–18 Code Optimization 1–3. The 'semantic analysis' missing on the Chinese side corresponds precisely to Lectures 8–10.",
+   "access": "Course videos free to study on Chinese University MOOC after registration (verified certificate costs extra); taught in Chinese; subtitles unchecked.",
    "publisher": "哈尔滨工业大学，中国大学MOOC 平台",
    "reupload": false,
    "official_search": "",
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "词法/语法分析",
+   "topic": "Lexical/syntax analysis",
    "stage": "core",
    "zh": [
     {
@@ -96,10 +96,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧以实践任务体现（文档为 docsify 单页，章节正文不可抓取），理论讲解深度未核。"
+   "note": "Chinese demonstrates this via practical tasks (the documentation is a single-page docsify site whose chapter body text cannot be scraped), so the depth of theoretical explanation is unverified."
   },
   {
-   "topic": "语义分析",
+   "topic": "semantic analysis",
    "stage": "core",
    "zh": [
     {
@@ -116,14 +116,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Homework 3 Semantic Analysis、PA3 实现语义分析（含 Eta 类型系统规范）",
+     "section": "Homework 3 Semantic Analysis, PA3 implementing semantic analysis (including the Eta type system specification)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有可核的语义分析正文/讲次证据。；中文编译课程把语义分析放在“语法制导翻译”三讲里讲（属性文法、语法制导定义与翻译方案、类型检查与符号表相关处理），课程介绍也直接写明包含语义分析；这三讲就是该知识点的中文系统教学。"
+   "note": "Chinese had no verifiable body text or lecture evidence for semantic analysis; the Chinese compilers course places semantic analysis in three lectures on \"syntax-directed translation\" (attribute grammars, syntax-directed definitions and translation schemes, type checking and symbol-table handling), and the course overview explicitly states it includes semantic analysis; these three lectures serve as systematic Chinese instruction for this item."
   },
   {
-   "topic": "中间表示",
+   "topic": "intermediate representations",
    "stage": "core",
    "zh": [
     {
@@ -142,7 +142,7 @@
    "note": ""
   },
   {
-   "topic": "代码生成与编译优化",
+   "topic": "code generation & compiler optimizations",
    "stage": "core",
    "zh": [
     {
@@ -168,7 +168,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧代码生成只到实践层面，编译优化（数据流分析等）没有可核材料。；北大《编译实践》在线文档正文已核：Lv2.2 讲“把 Koopa IR 编译成 RISC-V 汇编”的目标代码生成；Lv9+ 系列讲优化的两类划分（机器无关/机器相关）、死代码消除实例、SSA 形式与寄存器分配，代码生成与优化两头都在，故这一项由 partial 升为 covered。"
+   "note": "Chinese code generation reached only the practical level, with no verifiable materials on compiler optimization (data-flow analysis, etc.); the online text of PKU's Compiler Practice has been verified: Lv2.2 covers target code generation (\"compiling Koopa IR into RISC-V assembly\"), and the Lv9+ series covers the two categories of optimizations (machine-independent and machine-dependent), dead code elimination examples, SSA form, and register allocation—both code generation and optimization are present, upgrading this item from partial to covered."
   }
  ],
  "routes": {
@@ -199,7 +199,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 HW1→HW2→HW3 学词法/语法/语义，再做 PA1–PA3；随后 PA4（IR）→PA5（汇编）→PA6（优化与扩展），HW4 补程序分析"
+     "read": "Follow HW1 → HW2 → HW3 to learn lexing/parsing/semantics, then do PA1–PA3; next PA4 (IR) → PA5 (assembly) → PA6 (optimizations and extensions), with HW4 filling in program analysis."
     }
    ],
    "gaps": []
@@ -256,7 +256,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "编译原理",
- "description": "词法/语法分析、语义分析、中间表示、代码生成与编译优化。",
+ "description": "Lexical/syntax analysis; semantic analysis; intermediate representations; code generation & compiler optimizations",
  "applied_additions": [
   "review/pi-additions/P.3.1.json"
  ]

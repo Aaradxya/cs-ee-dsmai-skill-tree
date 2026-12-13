@@ -2,7 +2,7 @@
  "id": "E.3.2",
  "checkedAt": "2026-11-22",
  "name": "电机与电力拖动",
- "description": "磁路与变压器、直流电机、感应电机、同步电机、永磁与步进电机、电力拖动的稳态特性、变频调速与矢量控制初步。",
+ "description": "Magnetic circuits & transformers; DC machines; induction machines; synchronous machines; permanent-magnet & stepper motors; steady-state electric drive characteristics; VFD & introductory vector control",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "绪论（电机理论常用基本定律、电机中铁磁材料的特性）；第一章 直流电机（工作原理与结构、电枢绕组、磁场、电枢电动势/电磁转矩/电磁功率、运行原理、换向）；第二章 直流电机的电力拖动（运动方程式、生产机械负载转矩特性、他励机械特性、起动、制动、调速）；第三章 变压器（结构、空载/负载运行、参数测定、标幺值与工作特性、三相变压器）；第四章 三相感应电机（结构、电枢绕组、感应电动势、磁动势、转子静止/转动运行分析、功率转矩与工作特性、参数测定）；第五章 三相感应电机的电力拖动（机械特性、起动、制动、调速）；第六章 三相同步电机（结构、工作原理、空载与负载运行特性、同步电动机与同步调相机）。覆盖磁路与变压器、直流电机、感应电机、同步电机、电力拖动的稳态特性五项；不覆盖永磁电机与步进电机（大纲无微特电机章节），变频调速只到第五章第四讲的稳态调速方法，没有矢量控制。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览课程简介与逐章大纲，无需注册；视频在中国大学MOOC 学习需注册登录，按学期开课，认证证书收费；页面注明提供 PDF 课件、单元测验与期末考试；字幕未核对。",
+   "covers": "Introduction (fundamental laws commonly used in electric machinery theory, properties of ferromagnetic materials in electric machines); Chapter 1 DC Machines (operating principles and structure, armature windings, magnetic fields, armature EMF/electromagnetic torque/electromagnetic power, operating principles, commutation); Chapter 2 Electric Drives with DC Motors (equations of motion, load torque characteristics of production machinery, separately excited mechanical characteristics, starting, braking, speed control); Chapter 3 Transformers (structure, no-load/load operation, parameter determination, per-unit values and operating characteristics, three-phase transformers); Chapter 4 Three-Phase Induction Machines (structure, armature windings, induced EMF, MMF, rotor stationary/rotating operation analysis, power/torque and operating characteristics, parameter determination); Chapter 5 Electric Drives with Three-Phase Induction Motors (mechanical characteristics, starting, braking, speed control); Chapter 6 Three-Phase Synchronous Machines (structure, operating principles, no-load and load operating characteristics, synchronous motors and synchronous condensers). Covers five items: magnetic circuits and transformers, DC machines, induction machines, synchronous machines, and steady-state characteristics of electric drives; does not cover permanent magnet machines or stepper motors (no micro/special machine chapters in the syllabus), and variable-frequency speed control only reaches steady-state speed control methods in Chapter 5 Lecture 4 without vector control.",
+   "access": "Free to browse the course description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page without registration; videos run by term on Chinese University MOOC, studying requires registration and login, and verified certificates are paid; page states PDF courseware, unit quizzes, and final exams are provided; subtitles not verified.",
    "publisher": "浙江大学（国家高等教育智慧教育平台课程页标注的开课高校；主讲 卢琴芬）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/6a90bac4b44e493c76477a2a",
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "补变频调速与矢量控制：第五章 基于稳态模型的异步电动机调速系统（5.1 交-直-交变压变频器、5.2 三相 SPWM 特点与应用、5.4 死区的影响、5.5 通用变频器-异步电动机调速系统、5.6 转速开环控制的变压变频、5.7 转差频率控制规律）；第六章 基于动态模型的异步电动机调速系统（6.1 电压空间矢量、6.2 正六边形旋转磁场与 SVPWM、6.3 SVPWM 实现过程、6.4 三段逼近 SVPWM、6.5 异步电动机的物理模型和方程、6.6 坐标变换、6.7 为何磁场定向、6.8 矢量控制系统）。课程基本要求原文含“掌握基于稳态等效电路的三相异步电动机变压变频调速方法”“掌握三相异步电动机的动态数学模型，理解坐标变换与磁场定向”。不覆盖电机本体原理与永磁/步进电机。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览大纲，无需注册；视频在中国大学MOOC 学习需注册登录（该期已结课，回放条件未核对）；字幕未核对。先修：电机学、电力电子技术、自动控制原理。",
+   "covers": "Supplements variable-frequency speed control and vector control: Chapter 5 Asynchronous Motor Speed Control Systems Based on Steady-State Models (5.1 AC-DC-AC VVVF converters, 5.2 Characteristics and Applications of Three-Phase SPWM, 5.4 Dead-Time Effects, 5.5 General-Purpose Inverter - Asynchronous Motor Speed Control Systems, 5.6 Open-Loop V/f Speed Control, 5.7 Slip-Frequency Control Laws); Chapter 6 Asynchronous Motor Speed Control Systems Based on Dynamic Models (6.1 Voltage Space Vectors, 6.2 Regular-Hexagon Rotating Magnetic Field and SVPWM, 6.3 SVPWM Implementation Process, 6.4 Three-Segment Approximation SVPWM, 6.5 Physical Model and Equations of Asynchronous Motors, 6.6 Coordinate Transformations, 6.7 Why Field Orientation, 6.8 Vector Control Systems). The original course requirements include \"mastering VVVF speed control methods for three-phase asynchronous motors based on steady-state equivalent circuits\" and \"mastering dynamic mathematical models of three-phase asynchronous motors, understanding coordinate transformations and field orientation\". Does not cover motor physical principles or permanent-magnet/stepper motors.",
+   "access": "Free to browse the syllabus on the National Smart Education Platform for Higher Education course page without registration; watching videos on Chinese University MOOC requires registration and login (this session has concluded; replay conditions not verified); subtitles not verified. Prerequisites: Electric Machinery, Power Electronics, Automatic Control Principles.",
    "publisher": "中国石油大学（华东）（国家高等教育智慧教育平台课程页标注的开课高校；主讲 冯兴田、胡慧慧、陈荣、刘希臣）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/641e2722af1f1b5d3ed10d05",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "只覆盖“永磁与步进电机”里的一半：“步进电动机控制系统”一章（含步进电机的控制方式与驱动器），另有“调速方法及电机调速系统”“电动机的工作原理及机械特性”两章可作拖动部分的补充。不覆盖永磁同步电机/无刷直流电机，也不讲电机的等效电路推导。",
-   "access": "国家高等教育智慧教育平台课程页免费浏览章节目录；视频在中国大学MOOC 学习需注册登录（该期已结课）；字幕未核对。机械类课程，电机部分比电机学浅。",
+   "covers": "Only covers half of \"Permanent Magnet and Stepper Motors\": one chapter on \"Stepper Motor Control Systems\" (covering stepper motor control modes and drivers), plus two chapters on \"Speed Control Methods and Motor Speed Control Systems\" and \"Working Principles and Mechanical Characteristics of Motors\" that serve as supplements for electric drives. Does not cover PMSM/BLDC motors, nor equivalent-circuit derivations for motors.",
+   "access": "Free to browse the chapter directory on the National Smart Education Platform for Higher Education course page; watching videos on Chinese University MOOC requires registration and login (this session has concluded); subtitles not verified. Mechanical-engineering course; the electric machinery portion is shallower than a dedicated Electric Machinery course.",
    "publisher": "四川轻化工大学（国家高等教育智慧教育平台课程页标注的开课高校；主讲 廖映华、黄波、李航、赵献丹、王春、付鸽）",
    "evidence": {
     "url": "https://higher.smartedu.cn/course/6947176c5345b68214aa3e22",
@@ -58,13 +58,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Electric Machines（MIT 6.685，Prof. James L. Kirtley Jr.，Fall 2013）—— MIT OpenCourseWare 课程讲义与讲座表",
+   "title": "Electric Machines (MIT 6.685, Prof. James L. Kirtley Jr., Fall 2013) — MIT OpenCourseWare course lecture notes and lecture schedule",
    "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Course Notes 12 章：1 Electromagnetic Forces、2 Magnetic Circuit Basics、3 Eddy Currents/Surface Impedances/Loss Mechanisms、4 Elementary Synchronous Machine Models、5 Winding Inductances、6 DC (Commutator) and Permanent Magnet Machines、7 Permanent Magnet “Brushless DC” Motors、8 Analytic Design Evaluation of Induction Machines、9 Synchronous Machine Simulation Models、10 Induction Machine Control and Simulation、11 Design Synthesis and Optimization、12 Single Phase Induction Motors；Calendar 逐讲：L3 Synchronous Machines (Round Rotor), Magnetic Circuits、L4 Transformers, Materials, Machine Size, Power Density、L5 Classical Synchronous Machine Theory、L6–L7 Park’s Transform、L8 Windings and Air-Gap Fields、L9 Induced Currents、L10 Induction Machines: Transformer Model、L11 Torque-Speed, Squirrel Cage Machines、L12 DC Machines: Faraday’s Law、L13 Variable Reluctance Machine Principles、L14 Synchronous Machine Dynamics、L17 Induction Motor Drives and Control、L20 Permanent Magnets in Machine Systems、L21 Brushless DC Motors。覆盖简介全部七项（永磁与步进电机由 ch6/ch7 与 L13/L20/L21 承担，变频调速与矢量控制由 L17 与 ch10 承担，Park 变换 L6/L7 是矢量控制的基础）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；Course Notes 逐章 PDF 与作业、考试、Instructor Insights 均可下载；课程按 MIT 研究生层级讲授（syllabus 原文 “at the level of MIT graduate students”），对入门层偏深，可配合本科教材使用。英文字幕未核对（OCW 站内未见逐讲视频页）。",
+   "covers": "12-chapter Course Notes: 1 Electromagnetic Forces, 2 Magnetic Circuit Basics, 3 Eddy Currents/Surface Impedances/Loss Mechanisms, 4 Elementary Synchronous Machine Models, 5 Winding Inductances, 6 DC (Commutator) and Permanent Magnet Machines, 7 Permanent Magnet \"Brushless DC\" Motors, 8 Analytic Design Evaluation of Induction Machines, 9 Synchronous Machine Simulation Models, 10 Induction Machine Control and Simulation, 11 Design Synthesis and Optimization, 12 Single Phase Induction Motors; Calendar lecture by lecture: L3 Synchronous Machines (Round Rotor), Magnetic Circuits; L4 Transformers, Materials, Machine Size, Power Density; L5 Classical Synchronous Machine Theory; L6–L7 Park’s Transform; L8 Windings and Air-Gap Fields; L9 Induced Currents; L10 Induction Machines: Transformer Model; L11 Torque-Speed, Squirrel Cage Machines; L12 DC Machines: Faraday’s Law; L13 Variable Reluctance Machine Principles; L14 Synchronous Machine Dynamics; L17 Induction Motor Drives and Control; L20 Permanent Magnets in Machine Systems; L21 Brushless DC Motors. Covers all seven items in the syllabus description (permanent magnet and stepper motors in ch6/ch7 and L13/L20/L21; variable-frequency speed control and vector control in L17 and ch10; Park transform in L6/L7 as the foundation of vector control).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; chapter-by-chapter Course Notes PDFs, assignments, exams, and Instructor Insights are all downloadable; taught at MIT graduate level (syllabus states \"at the level of MIT graduate students\"), advanced for beginners and can be paired with an undergraduate textbook. English subtitles unchecked (no per-lecture video pages found on OCW).",
    "publisher": "MIT OpenCourseWare（Massachusetts Institute of Technology）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/",
@@ -80,8 +80,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第 1 章 Magnetic Circuits and Magnetic Materials、第 2 章 Transformers、第 3 章 Electromechanical-Energy-Conversion Principles、第 4 章 Introduction to Rotating Machines、第 5 章 Synchronous Machines、第 6 章 Polyphase Induction Machines、第 7 章 DC Machines、第 8 章 Variable-Reluctance Machines and Stepping Motors、第 9 章 Single-and Two-Phase Motors、第 10 章 Speed and Torque Control。本科电机学标准教材，给 en1 的讲次提供等效电路与参数计算的系统推导；第 8 章是英文侧唯一成章的步进电机内容，第 10 章对应转速与转矩控制（拖动稳态特性、变频调速）。",
-   "access": "McGraw Hill 出版，需购买或租用（价格未核）；正文未读，只核到出版社产品页目录。",
+   "covers": "Ch. 1 Magnetic Circuits and Magnetic Materials, Ch. 2 Transformers, Ch. 3 Electromechanical-Energy-Conversion Principles, Ch. 4 Introduction to Rotating Machines, Ch. 5 Synchronous Machines, Ch. 6 Polyphase Induction Machines, Ch. 7 DC Machines, Ch. 8 Variable-Reluctance Machines and Stepping Motors, Ch. 9 Single- and Two-Phase Motors, Ch. 10 Speed and Torque Control. Standard undergraduate electric machinery textbook providing systematic derivations of equivalent circuits and parameter calculations for the lectures in en1; Ch. 8 is the only dedicated chapter on stepping motors on the English side, and Ch. 10 corresponds to speed and torque control (steady-state drive characteristics, variable-frequency speed control).",
+   "access": "Published by McGraw Hill, purchase or rental required (price unchecked); body text unread, only publisher product-page table of contents verified.",
    "publisher": "McGraw Hill",
    "evidence": {
     "url": "https://www.mheducation.com/highered/product/fitzgerald-and-kingsleys-electric-machinery-umans.html",
@@ -92,7 +92,7 @@
  ],
  "topics": [
   {
-   "topic": "磁路与变压器",
+   "topic": "Magnetic circuits & transformers",
    "stage": "core",
    "zh": [
     {
@@ -116,7 +116,7 @@
    "note": ""
   },
   {
-   "topic": "直流电机",
+   "topic": "DC machines",
    "stage": "core",
    "zh": [
     {
@@ -140,7 +140,7 @@
    "note": ""
   },
   {
-   "topic": "感应电机",
+   "topic": "induction machines",
    "stage": "core",
    "zh": [
     {
@@ -164,7 +164,7 @@
    "note": ""
   },
   {
-   "topic": "同步电机",
+   "topic": "synchronous machines",
    "stage": "core",
    "zh": [
     {
@@ -185,10 +185,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课把同步电机放在最后一章、篇幅较浅（第六讲含“简单介绍”），英文侧有 Park 变换与动态模型，深度更高。"
+   "note": "The Chinese course places synchronous machines in the final chapter with relatively shallow coverage (Lecture 6 includes a \"brief introduction\"); English includes the Park transformation and dynamic models at greater depth."
   },
   {
-   "topic": "永磁与步进电机",
+   "topic": "permanent-magnet & stepper motors",
    "stage": "core",
    "zh": [
     {
@@ -209,10 +209,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧只有机械类《机电传动控制》的“步进电动机控制系统”一章，永磁同步/无刷直流电机没有任何中文课程章节，故为缺口。"
+   "note": "Chinese only has a chapter on \"stepper motor control systems\" in mechanical engineering's Electromechanical Drive Control, with no Chinese course chapters on PMSM/BLDC motors, hence it is a gap."
   },
   {
-   "topic": "电力拖动的稳态特性",
+   "topic": "steady-state electric drive characteristics",
    "stage": "core",
    "zh": [
     {
@@ -224,7 +224,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Calendar L11 Torque-Speed, Squirrel Cage Machines；Course Notes ch10 Induction Machine Control and Simulation（课程大纲另有 system interaction characteristics, regulation, stability 的定位）",
+     "section": "Calendar L11 Torque-Speed, Squirrel Cage Machines; Course Notes ch10 Induction Machine Control and Simulation (syllabus also includes system interaction characteristics, regulation, and stability)",
      "extent": "covered"
     },
     {
@@ -233,10 +233,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文的“电力拖动”是独立的两章（运动方程式 + 负载转矩特性 + 机械特性 + 稳定运行），英文分散在转矩—转速讲次与 Speed and Torque Control 章。"
+   "note": "Chinese \"electric drives\" spans two standalone chapters (equation of motion + load torque characteristics + mechanical characteristics + stable operation); English splits it across torque–speed lectures and the Speed and Torque Control chapter."
   },
   {
-   "topic": "变频调速与矢量控制初步",
+   "topic": "VFD & introductory vector control",
    "stage": "core",
    "zh": [
     {
@@ -257,7 +257,7 @@
      "extent": "covered"
     }
    ],
-   "note": "6.685 是研究生课，矢量控制按“感应电机控制与仿真”讲；中文由中国石油大学（华东）运动控制系统给出变压变频 → 坐标变换 → 磁场定向的完整入门路径。"
+   "note": "6.685 is a graduate course teaching vector control under \"induction motor control and simulation\"; on the Chinese side, China University of Petroleum (East China)'s Motion Control Systems provides a complete introductory path from V/f control → coordinate transformations → field-oriented control."
   }
  ],
  "routes": {
@@ -278,7 +278,7 @@
     }
    ],
    "gaps": [
-    "永磁与步进电机"
+    "permanent-magnet & stepper motors"
    ]
   },
   "en": {
@@ -286,7 +286,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Course Notes 顺序学：ch2 Magnetic Circuit Basics → ch4/ch9 同步电机模型（配 L3、L5–L7 Park 变换）→ ch8/ch10 感应电机（配 L9–L11）→ ch6 直流与永磁电机（配 L12）→ ch7 永磁无刷直流电机（配 L20、L21）→ ch10 感应电机控制（配 L17）。"
+     "read": "Study in Course Notes order: ch2 Magnetic Circuit Basics → ch4/ch9 synchronous machine models (paired with L3, L5–L7 Park transform) → ch8/ch10 induction machines (paired with L9–L11) → ch6 DC and permanent-magnet machines (paired with L12) → ch7 brushless DC permanent-magnet motors (paired with L20, L21) → ch10 induction machine control (paired with L17)."
     }
    ],
    "gaps": []
@@ -346,9 +346,9 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "永磁与步进电机",
+   "topic": "permanent-magnet & stepper motors",
    "source": "en1",
-   "reason": "中文侧只有机械类《机电传动控制》的“步进电动机控制系统”一章与电工学里的单节“伺服电机/步进电机”，永磁同步电机与无刷直流电机没有任何中文课程章节；平台站内查不到《微特电机》《控制电机》课程，B 站也只有器件拆解与 PLC 接线类视频。英文 MIT 6.685 的 Course Notes 第 6 章（DC 与永磁电机）、第 7 章（永磁无刷直流电机）与 L13/L20/L21 正好补上永磁与变磁阻/步进电机。",
+   "reason": "On the Chinese side, there is only a chapter on \"stepper motor control systems\" in mechanical Electromechanical Drive Control and a single section on \"servo motors / stepper motors\" in electrical engineering, with no Chinese course chapters on permanent-magnet synchronous motors or brushless DC motors; no courses on \"micro-special motors\" or \"control motors\" were found on the platform, and Bilibili only has component teardown and PLC wiring videos. MIT 6.685 Course Notes Chapter 6 (DC and permanent-magnet machines), Chapter 7 (PM brushless DC motors), and L13/L20/L21 directly supply permanent-magnet and variable-reluctance/stepper motors.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

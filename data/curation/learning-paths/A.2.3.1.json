@@ -1,7 +1,7 @@
 {
  "id": "A.2.3.1",
  "name": "网络架构与表示学习",
- "description": "MLP、卷积、循环、注意力、Transformer、图网络与自监督表征。",
+ "description": "MLPs; convolutions; recurrence; attention; Transformers; graph networks & self-supervised representations",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "中文目录：4 多层感知机、6 卷积神经网络、7 现代卷积神经网络、8 循环神经网络、9 现代循环神经网络、10 注意力机制与 Transformer（10.6 自注意力/位置编码、10.7 Transformer）、14 自然语言处理：预训练（word2vec、BERT）、15 NLP 应用。与英文版同构。",
-   "access": "免费在线阅读，附可运行 notebook 与中文视频课。",
+   "covers": "Chinese table of contents: 4 Multilayer Perceptrons, 6 Convolutional Neural Networks, 7 Modern Convolutional Neural Networks, 8 Recurrent Neural Networks, 9 Modern Recurrent Neural Networks, 10 Attention Mechanisms and Transformers (10.6 Self-Attention/Positional Encoding, 10.7 Transformer), 14 Natural Language Processing: Pretraining (word2vec, BERT), 15 NLP Applications. Isomorphic to the English edition.",
+   "access": "Free online reading, with runnable notebooks and a Chinese video course.",
    "publisher": "d2l.ai 中文版（作者团队）",
    "evidence": {
     "url": "https://zh-v2.d2l.ai/",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "图网络的消息、聚合、更新及多层GraphSAGE训练；中文正文可独立学习。",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "covers": "Message passing, aggregation, update, and multi-layer GraphSAGE training on graph networks; Chinese text can be studied independently.",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "DGL 开发者及中文指南译者",
    "evidence": {
     "url": "https://www.dgl.ai/dgl_docs/guide_cn/message.html",
@@ -59,13 +59,13 @@
   {
    "key": "fix-en-gnn",
    "lang": "en",
-   "title": "William Hamilton: Graph Representation Learning（作者公开版）",
+   "title": "William Hamilton: Graph Representation Learning (author's public edition)",
    "url": "https://www.cs.mcgill.ca/~wlh/grl_book/",
    "tier": "material",
    "free": true,
    "role": "supplement",
    "covers": "Message passing GNN architecture, aggregation and graph-level pooling; graph learning objectives and training.",
-   "access": "作者/机构公开正文，无需注册；只链接，不复制材料。",
+   "access": "Body text publicly released by author/institution, no registration required; link only, do not copy materials.",
    "publisher": "William L. Hamilton / McGill; Morgan & Claypool",
    "evidence": {
     "url": "https://www.cs.mcgill.ca/~wlh/grl_book/",
@@ -77,7 +77,7 @@
  ],
  "topics": [
   {
-   "topic": "MLP",
+   "topic": "MLPs",
    "stage": "core",
    "zh": [
     {
@@ -96,7 +96,7 @@
    "note": ""
   },
   {
-   "topic": "卷积",
+   "topic": "convolutions",
    "stage": "core",
    "zh": [
     {
@@ -115,7 +115,7 @@
    "note": ""
   },
   {
-   "topic": "循环",
+   "topic": "recurrence",
    "stage": "core",
    "zh": [
     {
@@ -134,7 +134,7 @@
    "note": ""
   },
   {
-   "topic": "注意力",
+   "topic": "attention",
    "stage": "core",
    "zh": [
     {
@@ -153,7 +153,7 @@
    "note": ""
   },
   {
-   "topic": "Transformer",
+   "topic": "Transformers",
    "stage": "core",
    "zh": [
     {
@@ -172,7 +172,7 @@
    "note": ""
   },
   {
-   "topic": "图网络与自监督表征",
+   "topic": "graph networks & self-supervised representations",
    "stage": "core",
    "zh": [
     {
@@ -198,7 +198,7 @@
      "extent": "covered"
     }
    ],
-   "note": "自监督表征两边都有（word2vec/BERT），但图神经网络两边都没有章节，故组合项整体 partial。；原D2L负责自监督表征；补充中文DGL讲解图上消息传递、多层GraphSAGE和节点训练，二者组合覆盖图网络与自监督表征，不声称DGL单独覆盖全部自监督方法。；D2L already covers word embeddings and BERT self-supervision; Hamilton supplies GNN architecture and practice, closing the graph-network half."
+   "note": "Both sides cover self-supervised representations (word2vec/BERT), while neither side had chapters on graph neural networks, so the combined item was partial overall; original D2L handles self-supervised representation, and added Chinese DGL explains message passing on graphs, multilayer GraphSAGE, and node training—together covering graph networks and self-supervised representations without claiming DGL alone covers all self-supervised methods; D2L already covers word embeddings and BERT self-supervision; Hamilton supplies GNN architecture and practice, closing the graph-network half."
   }
  ],
  "routes": {

@@ -6,7 +6,7 @@
   "url": "https://www.statlearning.com/",
   "lang": "en",
   "free": true,
-  "covers": "作者官方站点，页面明确提供 'Download ISL with R' / 'Download ISL with Python' 的免费 PDF（两版都有），每章带 R 与 Python lab。内容正好覆盖本节点入门层：第 2 章统计学习的偏差-方差与泛化直觉；第 3 章线性回归；第 4 章分类（logistic、LDA/QDA、KNN）；第 5–6 章重采样、模型选择与正则化（ridge/lasso）；第 7 章非线性与样条/GAM；第 8 章树与集成；第 9 章 SVM；第 10 章神经网络入门；第 12 章无监督学习（PCA、k-means、层次聚类）。特征工程与半监督只在零散处提及，属该资源之外。",
+  "covers": "Official author site explicitly offering free PDFs for 'Download ISL with R' and 'Download ISL with Python' (both editions), with R and Python labs in every chapter. Directly covers the introductory tier of this node: Ch. 2 bias–variance and generalization intuition in statistical learning; Ch. 3 linear regression; Ch. 4 classification (logistic, LDA/QDA, KNN); Ch. 5–6 resampling, model selection, and regularization (ridge/lasso); Ch. 7 nonlinearity and splines/GAM; Ch. 8 trees and ensembles; Ch. 9 SVM; Ch. 10 intro to neural networks; Ch. 12 unsupervised learning (PCA, k-means, hierarchical clustering). Feature engineering and semi-supervised learning are mentioned only sporadically and fall outside this resource.",
   "verified": true
  },
  "zh_alt": null,

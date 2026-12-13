@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第一章绪论；鸽巢原理（2 讲）；排列与组合（5 讲）；二项式系数（4 讲）；容斥原理（7 讲）；递归（14 讲）；特殊系数序列（10 讲，含生成函数与常见序列）；组合设计（12 讲）；复习（2 讲）。",
-   "access": "第三方转载，授权未核。B 站免费观看，60 讲（约 44 小时），中文授课。上传者「欧拉的费米子」自述「资源来源于网络」，非大学官方账号；转载授权未核。字幕未核对。",
+   "covers": "Chapter 1 Introduction; Pigeonhole Principle (2 lectures); Permutations and Combinations (5 lectures); Binomial Coefficients (4 lectures); Inclusion-Exclusion Principle (7 lectures); Recurrence Relations (14 lectures); Special Coefficient Sequences (10 lectures, including generating functions and common sequences); Combinatorial Designs (12 lectures); Review (2 lectures).",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 60 lectures (approx. 44 hours), taught in Chinese. Uploader \"Euler's Fermion\" states \"resources sourced from the internet\", not an official university account; re-upload license unverified. Subtitles not verified.",
    "publisher": "张秀平（课程教师）；B 站上传者：欧拉的费米子",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1aC4y1c7c3/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 60 个分 P 标题；计数、容斥、递归／生成函数、组合设计都有多讲，组合设计占 12 讲。"
    },
    "reupload": true,
-   "official_search": "查了北京师范大学数学科学学院教师页（math.bnu.edu.cn，张秀平，主持「组合数学双语示范课程」项目，无公开录像链接）、中国大学 MOOC（有西电《组合数学》官方课 XDU-1206620829，但不是张秀平这门课）与学堂在线（site 搜索无张秀平组合数学），未找到该课堂录像的官方发布版；B 站上传者「欧拉的费米子」自述资源来源于网络，转载保留。北师大出版社 2011 年张秀平《组合数学》为配套教材（付费）。",
+   "official_search": "Checked BNU School of Mathematical Sciences faculty page (math.bnu.edu.cn, Zhang Xiuping, leads the \"Combinatorics Bilingual Demonstration Course\" project, no public video links), iCourse163 (has Xidian's official Combinatorics course XDU-1206620829, which is not Zhang Xiuping's course), and XuetangX (site search found no Zhang Xiuping Combinatorics); no official release of these classroom recordings was found. Bilibili uploader \"Oula de Feimizi\" states the resources come from the internet, so the re-upload is retained. Zhang Xiuping's Combinatorics (BNU Press, 2011) is the companion textbook (paid).",
    "updated_by": [
     "review/pi-additions/M.5.4.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "排列组合、容斥原理、生成函数、组合计数等演算法条目，附公式与代码；补影片的程式实作与竞赛例题。",
-   "access": "免费在线阅读（CC BY-SA 4.0）；中文；偏竞赛与工程算法。",
+   "covers": "Algorithm entries on permutations/combinations, inclusion-exclusion principle, generating functions, combinatorial counting, etc., with formulas and code; supplements the videos with programming implementations and contest examples.",
+   "access": "Free online reading (CC BY-SA 4.0); in Chinese; oriented toward competitive programming and engineering algorithms.",
    "publisher": "OI Wiki 社群",
    "evidence": {
     "url": "https://oi-wiki.org/math/",
@@ -44,13 +44,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Applied Combinatorics（Mitchel T. Keller & William T. Trotter，免费开放教材，HTML 版）",
+   "title": "Applied Combinatorics (Mitchel T. Keller & William T. Trotter, free open textbook, HTML version)",
    "url": "https://appliedcombinatorics.org/appcomb/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "排列、组合、子集、鸽巢原理；递归与数学归纳；容斥、生成函数、递推关系、Pólya 计数；图、有向图、偏序、区间序；最小生成树、最短路、网络流；离散概率、Ramsey 理论、网络流的组合应用。",
-   "access": "免费在线 HTML（CC BY-SA 4.0），无需注册；另有平价 print-on-demand。英文。",
+   "covers": "Permutations, combinations, subsets, pigeonhole principle; recursion and mathematical induction; inclusion-exclusion, generating functions, recurrence relations, Pólya enumeration; graphs, directed graphs, partial orders, interval orders; minimum spanning trees, shortest paths, network flows; discrete probability, Ramsey theory, and combinatorial applications of network flows.",
+   "access": "Free online HTML (CC BY-SA 4.0), no registration required; affordable print-on-demand also available. In English.",
    "publisher": "Mitchel T. Keller & William T. Trotter（开放教材；Georgia Tech MATH 3012 课程来源）",
    "evidence": {
     "url": "https://appliedcombinatorics.org/appcomb/",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "alternative",
-   "covers": "课程概述与授课目标写明覆盖：排列组合基本方法、母函数（生成函数）、递推关系、容斥原理、棋盘布局、波利亚（Pólya）定理、排列组合的生成算法、正整数分拆、简单存在性证明；不含组合设计章。具体章节列表需登录后才展开，未逐讲核对。",
-   "access": "中国大学 MOOC 免费注册学习（认证证书另收费）；中文授课；教材为姜建国、岳建国《组合数学》（西电出版社 2003）。字幕未核对。",
+   "covers": "Course overview and teaching objectives specify coverage of: basic permutation and combination methods, generating functions, recurrence relations, inclusion-exclusion principle, chessboard placements, Pólya's enumeration theorem, algorithms for generating permutations and combinations, integer partitions, and simple existence proofs; no chapter on combinatorial designs. Specific chapter lists require login to expand and were not verified lecture by lecture.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate costs extra); taught in Chinese; textbook is Jiang Jianguo & Yue Jianguo's Combinatorial Mathematics (Xidian University Press, 2003). Subtitles unchecked.",
    "publisher": "西安电子科技大学（课程页标注授课学校与教材，课程团队未在静态页列出）",
    "reupload": false,
    "evidence": {
@@ -80,7 +80,7 @@
  ],
  "topics": [
   {
-   "topic": "计数",
+   "topic": "Counting",
    "stage": "core",
    "zh": [
     {
@@ -101,10 +101,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文张秀平 4–14 讲从鸽巢、排列组合到二项式系数；英文 Applied Combinatorics 的 enumeration 章节对应，OI Wiki 补代码例题。"
+   "note": "Chinese Zhang Xiuping Lectures 4–14 cover pigeonhole principle, permutations/combinations, and binomial coefficients; English Applied Combinatorics's enumeration chapters correspond, and OI Wiki supplements code examples."
   },
   {
-   "topic": "容斥",
+   "topic": "inclusion-exclusion",
    "stage": "core",
    "zh": [
     {
@@ -125,10 +125,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 7 讲容斥原理，英文教材有 inclusion-exclusion 章；OI Wiki 补公式与题型。"
+   "note": "Chinese Lecture 7 teaches the inclusion-exclusion principle, and the English textbook has an inclusion-exclusion chapter; OI Wiki supplements formulas and problem types."
   },
   {
-   "topic": "生成函数",
+   "topic": "generating functions",
    "stage": "core",
    "zh": [
     {
@@ -149,10 +149,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把生成函数放在递归与特殊系数序列单元，英文 Applied Combinatorics 有 generating functions／recurrences／Pólya 章节；OI Wiki 补实作。"
+   "note": "Chinese places generating functions in the recursion and special-coefficient sequences unit; English Applied Combinatorics has chapters on generating functions/recurrences/Pólya, with OI Wiki supplementing implementation."
   },
   {
-   "topic": "组合设计",
+   "topic": "combinatorial designs",
    "stage": "extension",
    "zh": [
     {
@@ -164,14 +164,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Applied Combinatorics 没有组合设计专章（只有 Pólya 计数与图论）",
+     "section": "Applied Combinatorics has no dedicated chapter on combinatorial designs (only Pólya counting and graph theory)",
      "extent": "partial"
     }
    ],
-   "note": "依 boundary：「组合设计由导览里的 Stinson 出版社目录单独补充，完整正文可能付费；概率方法只作入门延伸」，故标 extension。中文张秀平有 12 讲组合设计，英文主教材没有；英文此项 partial，需另读 Stinson（付费）。"
+   "note": "Marked extension per boundary: \"combinatorial designs are supplemented separately by Stinson's publisher TOC in the guide (full text may be paid); the probabilistic method is only an introductory extension\". Chinese Zhang Xiuping has 12 lectures on combinatorial designs, whereas the English main textbook omits them; English is partial here and requires reading Stinson (paid)."
   },
   {
-   "topic": "极值与概率方法",
+   "topic": "extremal & probabilistic methods",
    "stage": "extension",
    "zh": [
     {
@@ -183,11 +183,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Discrete probability；Ramsey theory（入门，不是完整概率方法）",
+     "section": "Discrete probability; Ramsey theory (introductory, not a full probabilistic method treatment)",
      "extent": "partial"
     }
    ],
-   "note": "依 boundary：「概率方法只作入门延伸」，故标 extension。中文没有概率方法专章，英文教材有离散概率与 Ramsey 入门但不是完整 probabilistic method；两边都 partial，没有假报 covered。"
+   "note": "Marked extension per boundary: \"the probabilistic method is only an introductory extension\". Chinese has no dedicated chapter on the probabilistic method, and the English textbook covers discrete probability and introductory Ramsey theory rather than the full probabilistic method; both sides are partial without overclaiming covered."
   }
  ],
  "routes": {
@@ -319,7 +319,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "组合数学",
- "description": "计数、容斥、生成函数、组合设计、极值与概率方法。",
+ "description": "Counting; inclusion-exclusion; generating functions; combinatorial designs; extremal & probabilistic methods",
  "applied_additions": [
   "review/pi-additions/M.5.4.json@fb6f1b28e3"
  ]

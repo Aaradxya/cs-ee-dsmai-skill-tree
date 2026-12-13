@@ -2,11 +2,11 @@
  "id": "I.1.1",
  "resource": {
   "tier": "website",
-  "title": "BUS206: Management Information Systems（Saylor University，免费自学课程）",
+  "title": "BUS206: Management Information Systems (Saylor University, free self-paced course)",
   "url": "https://learn.saylor.org/course/info.php?id=41",
   "lang": "en",
   "free": true,
-  "covers": "Saylor 官方课程简介原文：'Learn about the components of business information systems, with an emphasis on data transmission, management information software, and the ways that businesses manage data.' 即信息系统的组成要素、数据传输与网络、管理信息软件与数据管理，并把技术放在企业业务与组织管理的语境里讲，对应节点要求的系统构成、数据/流程/决策与企业应用。",
+  "covers": "Official Saylor course description: 'Learn about the components of business information systems, with an emphasis on data transmission, management information software, and the ways that businesses manage data.' Covers information system components, data transmission and networking, management information software, and data management, framed within business operations and organizational management—matching the node's requirements on system composition, data/processes/decisions, and enterprise applications.",
   "verified": true
  },
  "zh_alt": null,
@@ -20,7 +20,7 @@
    "mapped_ids": []
   },
   {
-   "school": "MIT（OpenCourseWare）",
+   "school": "MIT OpenCourseWare",
    "course": "15.561 Information Technology Essentials",
    "url": "https://ocw.mit.edu/courses/15-561-information-technology-essentials-spring-2005/pages/syllabus/",
    "prereq_text": "This course is intended for students with little or no background in computer technology. Students with extensive education or work experience in computer technology should consider taking a more advanced course.",

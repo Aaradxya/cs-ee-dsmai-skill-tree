@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/12-540-principles-of-the-global-positioning-system-spring-2012/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册：Syllabus、Lecture Notes（21 讲 PDF，含配套 .m/.f 代码与数据文件）、Assignments 与习题解答",
-  "covers": "讲义目录（21 讲）覆盖：坐标系与时间系统（Lec 2、4）、GPS 卫星轨道（5）、GPS 观测量与载波相位（6、9）、GPS 信号结构与码（7）、伪距测量（8）、最小二乘/统计估计与 Kalman 滤波（10–13）、钟差与对流层/电离层延迟等误差源（14–16）、天线（17）、数学模型与差分/模糊度（18–19）、处理软件与 IGS 数据（20–21）。不覆盖：精度因子 DOP 未单列；接收机的信号捕获与跟踪（acquisition/tracking）没有单独讲义；惯性导航与 GNSS/INS 组合导航不在目录里",
+  "access": "Free and open on MIT OpenCourseWare, no registration required: Syllabus, Lecture Notes (21 lecture PDFs, including companion .m/.f code and data files), Assignments, and problem set solutions.",
+  "covers": "Lecture index (21 lectures) covers: coordinate and time systems (Lec 2, 4), GPS satellite orbits (5), GPS observables and carrier phase (6, 9), GPS signal structure and codes (7), pseudorange measurements (8), least squares / statistical estimation and Kalman filtering (10-13), error sources including clock bias and tropospheric/ionospheric delays (14-16), antennas (17), mathematical models and differencing / ambiguity resolution (18-19), processing software and IGS data (20-21). Not covered: dilution of precision (DOP) is not listed separately; receiver signal acquisition and tracking have no dedicated lecture notes; inertial navigation and integrated GNSS/INS navigation are not in the index.",
   "publisher": "",
   "subtitles": "",
   "verified": true
@@ -32,7 +32,7 @@
    "school": "Stanford University",
    "course": "AA 272 Global Positioning Systems",
    "url": "https://bulletin.stanford.edu/courses/aa-272",
-   "prereq_text": "Prerequisites: familiarity with matrix algebra and MatLab (or another mathematical programming language).（Bulletin 正文原句，印在课程描述末尾）",
+   "prereq_text": "Prerequisites: familiarity with matrix algebra and MatLab (or another mathematical programming language). (Verbatim from Bulletin course description.)",
    "prereq_kind": "required",
    "mapped_ids": [
     "M.3.1"
@@ -45,7 +45,7 @@
    "school": "University of Colorado Boulder",
    "course": "ASEN 5090 Introduction to Global Navigation Satellite Systems",
    "url": "https://catalog.colorado.edu/courses-a-z/asen/",
-   "prereq_text": "Requisites: Restricted to College of Engineering (ENGR) graduate students, Aerospace Engineering Concurrent Degree (C-ASEN and C-ASENP) majors, and Aerospace graduate certificate students.（另正文写 'Programming experience is required.'；目录没有印课程先修）",
+   "prereq_text": "Requisites: Restricted to College of Engineering (ENGR) graduate students, Aerospace Engineering Concurrent Degree (C-ASEN and C-ASENP) majors, and Aerospace graduate certificate students. (Description also states 'Programming experience is required.'; catalog lists no course prerequisites.)",
    "prereq_kind": "unspecified",
    "mapped_ids": [],
    "scope_text": "Global Navigation Satellite Systems (GNSS) are important tools for navigation, science, and engineering. Introduces GNSS hardware, signal structure, algorithms, error sources, and modeling techniques. Programming experience is required.",

@@ -2,11 +2,11 @@
  "id": "X.1.1",
  "resource": {
   "tier": "website",
-  "title": "MIT 6.5940 TinyML and Efficient Deep Learning Computing（Song Han，含每讲 slides 与视频、5 个 Lab）",
+  "title": "MIT 6.5940 TinyML and Efficient Deep Learning Computing (Song Han, with per-lecture slides and videos, 5 labs)",
   "url": "https://hanlab.mit.edu/courses/2023-fall-65940",
   "lang": "en",
   "free": true,
-  "covers": "课程页原文：'introduces efficient AI computing techniques that enable powerful deep learning applications on resource-constrained devices. Topics include model compression, pruning, quantization, neural architecture search, distributed training, data/model parallelism, gradient compression, and on-device fine-tuning… application-specific acceleration techniques for large language models and diffusion models. Students will get hands-on experience implementing model compression techniques and deploying large language models (Llama2-7B) on a laptop.' 对应节点的受限设备推理、模型压缩（剪枝/量化/NAS）与硬件协同优化。",
+  "covers": "Course page verbatim: 'introduces efficient AI computing techniques that enable powerful deep learning applications on resource-constrained devices. Topics include model compression, pruning, quantization, neural architecture search, distributed training, data/model parallelism, gradient compression, and on-device fine-tuning… application-specific acceleration techniques for large language models and diffusion models. Students will get hands-on experience implementing model compression techniques and deploying large language models (Llama2-7B) on a laptop.' Corresponds to the node's inference on constrained devices, model compression (pruning/quantization/NAS), and hardware co-optimization.",
   "verified": true
  },
  "zh_alt": null,

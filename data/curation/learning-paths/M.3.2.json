@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "第 1 章线性空间与线性变换；第 2 章 λ-矩阵、Smith 标准形、Jordan 标准形；第 3 章内积空间、Hermite 矩阵、Schur 引理与不等式、正（半正）定 Hermite 二次型；第 4 章满秩分解、QR 分解、奇异值分解、极分解、谱分解；第 5 章向量范数、矩阵范数、矩阵序列与极限、矩阵幂级数；第 6 章矩阵多项式、最小多项式、矩阵函数、矩阵指数／三角函数；第 7–9 章函数矩阵、广义逆、Kronecker 积。",
-   "access": "第三方转载，授权未核。B 站免费观看，56 讲（约 14.7 小时），中文授课。课程页标题与说明标「北京理工大学」「慕课」，但 B 站页未列授课教师；上传者 mayu326- 非官方账号，转载授权未核。字幕未核对。",
+   "covers": "Ch. 1 linear spaces and linear transformations; Ch. 2 λ-matrices, Smith normal form, Jordan canonical form; Ch. 3 inner product spaces, Hermitian matrices, Schur's lemma and inequalities, positive (semi)definite Hermitian quadratic forms; Ch. 4 full-rank decomposition, QR decomposition, singular value decomposition, polar decomposition, spectral decomposition; Ch. 5 vector norms, matrix norms, matrix sequences and limits, matrix power series; Ch. 6 matrix polynomials, minimal polynomials, matrix functions, matrix exponential/trigonometric functions; Chs. 7–9 matrix-valued functions, generalized inverses, Kronecker products.",
+   "access": "Third-party re-upload; license unverified. Free to watch on Bilibili, 56 lectures (approx. 14.7 hours), taught in Chinese. Course page title and description indicate \"Beijing Institute of Technology\" and \"MOOC\", but the Bilibili page does not list the instructor; uploader mayu326- is an unofficial account, re-upload license unverified. Subtitles not verified.",
    "publisher": "北京理工大学《矩阵分析》慕课（B 站上传者：mayu326-；教师未在页面标明）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1R341117kg/",
@@ -19,7 +19,7 @@
     "finding": "实际打开 B 站页并读取 56 个分 P 标题；矩阵范数、SVD、正定性、矩阵函数与 Schur 不等式都有明确讲次。"
    },
    "reupload": true,
-   "official_search": "官方渠道已查：①中国大学MOOC（限定 icourse163.org 检索“矩阵分析 北京理工大学 慕课 课程”）只找到北理工《线性代数》（BIT-32001 / BIT-1462537182）等本科课，没有《矩阵分析》；②学堂在线（限定 xuetangx.com 检索）只找到北航《矩阵理论》（degreecourse.xuetangx.com 工程类专业学位研究生在线课程公共平台）与武汉理工《矩阵论》（中国大学MOOC），没有北理工《矩阵分析》；③北京理工大学官网检索到研究生院“2025 年研究生人工智能赋能课程建设项目”立项名单里有“矩阵分析 / 数学与统计学院 / 张艳霞”（grd.bit.edu.cn 通知附件），属校内研究生课程建设项目，不是公开慕课页面。结论：B 站这套 56 讲“慕课”录像没有找到可核的公开官方上线页（可能只在校内平台或已下线），转载保留 reupload:true；B 站页简介只写“慕课”与课程简介，上传者 mayu326-（3.3 万粉）非学校官方账号。",
+   "official_search": "Official channels checked: (1) Searching iCourse163 (site:icourse163.org for \"Matrix Analysis Beijing Institute of Technology MOOC course\") only returned undergraduate BIT courses such as Linear Algebra (BIT-32001 / BIT-1462537182), with no Matrix Analysis; (2) searching XuetangX (site:xuetangx.com) only found Beihang's Matrix Theory (degreecourse.xuetangx.com, public online course platform for engineering professional-degree graduate students) and Wuhan University of Technology's Matrix Theory (iCourse163), with no BIT Matrix Analysis; (3) BIT's official site returned a Graduate School \"2025 Graduate AI-Empowered Course Construction Project\" approval list containing \"Matrix Analysis / School of Mathematics and Statistics / Zhang Yanxia\" (notice attachment on grd.bit.edu.cn), which is an internal graduate course construction project rather than a public MOOC page. Conclusion: no verifiable public official online page was found for this 56-lecture \"MOOC\" recording on Bilibili (it may be on an internal campus platform or offline), so the re-upload retains reupload:true; the Bilibili description only reads \"MOOC\" plus a course summary, and uploader mayu326- (33k followers) is not an official university account.",
    "updated_by": [
     "review/pi-additions/M.3.2.json"
    ]
@@ -32,8 +32,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "§4 特徵值理论、相似变换、Jordan 标准型；§5 内积空间、正交基与正交化、正交相似与奇异值分解、酉空间。提供 SVD 与 Jordan 的文字证明，补影片的板书。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文。",
+   "covers": "§4 Eigenvalue theory, similarity transformations, Jordan normal form; §5 Inner product spaces, orthonormal bases and orthogonalization, orthogonal similarity and singular value decomposition, unitary spaces. Provides written proofs of SVD and Jordan form to supplement video board work.",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text.",
    "publisher": "李思（香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/",
@@ -49,8 +49,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "SVD 与 Eckart–Young 低秩逼近、特徵值与正定／半正定矩阵、向量与矩阵范数、四类最小二乘解法、谱方法在数据中的应用；影片、讲义与习题。",
-   "access": "OCW 免费，无须注册；Lecture Videos、Lecture Notes、Problem Sets。影片字幕未逐一核对。",
+   "covers": "SVD and Eckart–Young low-rank approximation, eigenvalues and positive definite/semidefinite matrices, vector and matrix norms, four types of least-squares solutions, and spectral methods in data applications; videos, lecture notes, and exercises.",
+   "access": "Free on OCW, no registration required; Lecture Videos, Lecture Notes, Problem Sets. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Gilbert Strang）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "数值线性代数中的稳定性与精度、条件数、IEEE 浮点、矩阵分解、特徵值计算；可补「扰动」的数值观点（条件数与误差放大），但不是完整的矩阵扰动界理论。",
-   "access": "OCW 免费，无须注册；Lecture Notes、Problem Sets 与解答、考试。影片字幕未逐一核对。",
+   "covers": "Stability and accuracy in numerical linear algebra, condition numbers, IEEE floating-point arithmetic, matrix factorizations, and eigenvalue computation; supplements the numerical perspective on \"perturbation\" (condition numbers and error amplification), though not a complete theory of matrix perturbation bounds.",
+   "access": "Free on OCW, no registration required; Lecture Notes, Problem Sets with solutions, exams. Video subtitles not checked individually.",
    "publisher": "MIT OpenCourseWare（Steven G. Johnson）",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/",
@@ -78,7 +78,7 @@
  ],
  "topics": [
   {
-   "topic": "矩阵范数",
+   "topic": "Matrix norms",
    "stage": "core",
    "zh": [
     {
@@ -90,14 +90,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "vector and matrix norms（18.065 课程主题与讲次）",
+     "section": "vector and matrix norms (18.065 course topics and lectures)",
      "extent": "covered"
     }
    ],
-   "note": "中文北理工 5.1–5.4 从向量范数讲到矩阵范数、序列极限与幂级数；英文 18.065 把 matrix norms 放在 SVD／最小二乘的数值讨论中。"
+   "note": "Chinese BIT 5.1–5.4 progresses from vector norms to matrix norms, sequence limits, and power series; English 18.065 places matrix norms within numerical discussions of SVD/least squares."
   },
   {
-   "topic": "谱与奇异值分解",
+   "topic": "spectral & singular value decompositions",
    "stage": "core",
    "zh": [
     {
@@ -118,10 +118,10 @@
      "extent": "covered"
     }
    ],
-   "note": "谱与 SVD 合并映射：中文北理工 2.5、4.3–4.8 与李思 §4–§5；英文 18.065 以 SVD／Eckart–Young 与谱方法为主。"
+   "note": "Spectral theory and SVD are mapped together: Chinese BIT 2.5, 4.3–4.8 and Li Si §4–§5; English 18.065 centers on SVD/Eckart–Young and spectral methods."
   },
   {
-   "topic": "正定性",
+   "topic": "positive definiteness",
    "stage": "core",
    "zh": [
     {
@@ -133,14 +133,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "positive definite and semidefinite matrices（18.065 课程主题与讲次）",
+     "section": "positive definite and semidefinite matrices (18.065 course topics and lectures)",
      "extent": "covered"
     }
    ],
-   "note": "中文北理工 3.9–3.11 完整讲 Hermite 二次型与正定性；英文 18.065 以正定／半正定矩阵与其检定为核心主题之一。"
+   "note": "Chinese BIT 3.9–3.11 thoroughly covers Hermitian quadratic forms and positive definiteness; English 18.065 makes positive definite / semidefinite matrices and their tests one of its core themes."
   },
   {
-   "topic": "扰动",
+   "topic": "perturbation analysis",
    "stage": "extension",
    "zh": [
     {
@@ -152,14 +152,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "stability/accuracy、condition numbers、eigenvalue computation（数值观点）",
+     "section": "stability/accuracy, condition numbers, eigenvalue computation (numerical perspective)",
      "extent": "partial"
     }
    ],
-   "note": "依 granularity boundary：「完整扰动理论是延伸，当前主资源不完整覆盖」，故标 extension。中文北理工与英文 18.065 都没有特徵值／SVD 扰动界（Weyl、Davis–Kahan 等）；18.335J 只提供条件数与数值稳定的观点，不能冒充完整矩阵扰动理论。这是本节仍存的真实缺口。"
+   "note": "Marked extension per granularity boundary: \"complete perturbation theory is an extension, not completely covered by current main resources\". Neither Chinese BIT nor English 18.065 covers eigenvalue/SVD perturbation bounds (Weyl, Davis–Kahan, etc.); 18.335J only gives perspectives on condition numbers and numerical stability, which cannot stand in for full matrix perturbation theory. This remains a real gap in this section."
   },
   {
-   "topic": "矩阵函数与不等式",
+   "topic": "matrix functions & inequalities",
    "stage": "extension",
    "zh": [
     {
@@ -171,11 +171,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "18.065 不讲一般矩阵函数与矩阵不等式（仅谱方法与正定性）",
+     "section": "18.065 does not cover general matrix functions or matrix inequalities (only spectral methods and positive definiteness)",
      "extent": "partial"
     }
    ],
-   "note": "依 boundary 标 extension。中文北理工 6.1–6.6 与 3.7 实际覆盖矩阵函数与 Schur 不等式；英文 18.065 不覆盖，属英文侧的延伸缺口，不能说英文已完整。"
+   "note": "Marked extension per boundary. Chinese BIT 6.1–6.6 and 3.7 actually cover matrix functions and Schur inequalities; English 18.065 does not cover them, representing an extension gap on the English side so English cannot be claimed complete."
   }
  ],
  "routes": {
@@ -277,7 +277,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "矩阵理论与矩阵分析",
- "description": "矩阵范数、谱与奇异值分解、正定性、扰动、矩阵函数与不等式；合并两门高度重叠课程名称。",
+ "description": "Matrix norms; spectral & singular value decompositions; positive definiteness; perturbation analysis; matrix functions & inequalities; merged from two heavily overlapping course titles",
  "applied_additions": [
   "review/pi-additions/M.3.2.json"
  ]

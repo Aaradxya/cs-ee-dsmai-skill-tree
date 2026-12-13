@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Software Engineering at Google（免费在线版）：Part III Testing 第 11–14 章",
+   "title": "Software Engineering at Google (free online edition): Part III Testing Chapters 11–14",
    "url": "https://abseil.io/resources/swe-book/html/ch11.html",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第 11 章 Testing Overview（为何测试、测试与可变更性）、第 12 章 Unit Testing（单测价值、覆盖率的意义与误用、防止脆弱测试）、第 13 章 Test Doubles、第 14 章 Larger Testing（集成与端到端测试、单测覆盖不到的缺口）。覆盖单元/集成/系统测试与覆盖率评估；性质测试只有零散提及，故障注入与可靠性质量评估不在本部分。",
-   "access": "免费在线 HTML（O'Reilly 授权公开版），无需注册；纸质版付费。",
+   "covers": "Ch. 11 Testing Overview (why test, relationship between testing and changeability), Ch. 12 Unit Testing (value of unit tests, meaning and misuse of coverage, preventing brittle tests), Ch. 13 Test Doubles, Ch. 14 Larger Testing (integration and end-to-end tests, gaps not covered by unit tests). Covers unit/integration/system testing and coverage evaluation; property-based testing is only mentioned in passing, and fault injection and reliability quality assessment are outside this part.",
+   "access": "Free online HTML (O'Reilly authorized open edition), no registration required; print edition is paid.",
    "publisher": "Google（O'Reilly）",
    "evidence": {
     "url": "https://abseil.io/resources/swe-book/html/ch14.html",
@@ -27,8 +27,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "课程页列出的教材目录中，第 7 章为“软件测试”（第 8 章 软件集成、交付与部署）。章节标题可核，正文未打开；单元/集成/系统测试、覆盖率等小节内容未逐项核对，性质测试与故障注入是否覆盖未知。",
-   "access": "教材需购买（北京大学出版社 2024，价格未核、未购买）；章节表引自北大 MOOC 课页。",
+   "covers": "In the textbook table of contents listed on the course page, Chapter 7 is \"Software Testing\" (Chapter 8 is Software Integration, Delivery, and Deployment). The chapter title is verifiable, while the body text has not been opened; section contents such as unit/integration/system testing and code coverage have not been verified item by item, and whether property-based testing and fault injection are covered is unknown.",
+   "access": "Textbook requires purchase (Peking University Press, 2024; price not verified, not purchased); chapter list cited from the PKU MOOC course page.",
    "publisher": "北京大学出版社",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -44,8 +44,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "课程概述点名“软件测试”为课程内容之一，并含小型项目实践；无分讲大纲，测试部分的讲次与深度未核。",
-   "access": "中国大学MOOC 免费注册后按开放学期学习，认证证书另计；视频与字幕需登录，未核对。",
+   "covers": "Course overview explicitly names \"software testing\" as part of the course content and includes a small project practicum; no lecture-by-lecture syllabus, so lecture coverage and depth of testing are unverified.",
+   "access": "Free to study by open term on Chinese University MOOC after registration, verified certificate priced separately; videos and subtitles require login and were unchecked.",
    "publisher": "北京大学 / 中国大学MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/PKU-1003177002",
@@ -61,8 +61,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "讲清基于属性的测试与传统“例子驱动测试”的区别，并逐项解释关键概念：属性（对任何输入都成立的断言，如“排序后数组升序”）、生成器（随机生成整数/字符串/对象等输入）、以及缩小（shrinking）；末尾列出可直接用的工具：JUnit-quickcheck、jqwik（JUnit 5）、JCheck、QuickCheck、ScalaCheck，并说明哪些支持缩小。",
-   "access": "免费阅读，无需注册；简体中文。个人技术博客文章（非课程）。",
+   "covers": "Clearly explains the difference between property-based testing and traditional \"example-based testing\", and walks through key concepts one by one: properties (assertions that hold for any input, such as \"a sorted array is in ascending order\"), generators (randomly generating integer/string/object inputs), and shrinking; ends by listing ready-to-use tools: JUnit-quickcheck, jqwik (JUnit 5), JCheck, QuickCheck, and ScalaCheck, noting which support shrinking.",
+   "access": "Free to read, no registration required; Simplified Chinese. Personal tech blog post (not a course).",
    "publisher": "Echo Blog（houbb 的个人技术博客）",
    "reupload": false,
    "evidence": {
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "“白盒测试的度量”一节逐条给出代码覆盖率概念：语句覆盖、判定覆盖、判定/条件覆盖、条件组合覆盖、分支覆盖、路径覆盖、指令覆盖、方法覆盖、类覆盖；“覆盖率统计的工具”讲 emma/cobertura/JaCoCo，“插桩原理”讲对 JVM 字节码按 block 插桩并计算覆盖块，“JACOCO 覆盖率报告”给出读报告的实践，“流程覆盖”讲流程覆盖率＝测试经过路径/业务子集路径。",
-   "access": "免费阅读，无需注册；简体中文。培训机构公开教程站。",
+   "covers": "The 'White-box Testing Metrics' section defines code coverage concepts item-by-item: statement coverage, decision coverage, decision/condition coverage, multiple-condition coverage, branch coverage, path coverage, instruction coverage, method coverage, and class coverage; 'Coverage Tools' covers Emma/Cobertura/JaCoCo; 'Instrumentation Principles' explains block-level instrumentation of JVM bytecode and counting covered blocks; 'JaCoCo Coverage Reports' gives practical report reading; 'Flow Coverage' defines flow coverage rate as executed paths divided by business subset paths.",
+   "access": "Free to read, no registration required; Simplified Chinese. Public tutorial site by a training institution.",
    "publisher": "霍格沃兹测试开发学社（ceshiren.com）教程站",
    "reupload": false,
    "evidence": {
@@ -99,8 +99,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把混沌工程明确定义为“严谨的实验实施方法”（也称故障注入测试），讲其来历（Netflix Chaos Monkey）、服务可靠性与韧性的区别，并给出实验流程：先定义表征正常行为的“稳态”、把预期转成假设、用工具注入故障模拟真实事件、再按假设评估结果（指标是否在可接受范围、是否按预期恢复）；另讲错误预算如何为实验提供依据、把混沌实验接进 CI/CD、以及安全与治理。",
-   "access": "免费在线阅读（作者站点）；简体中文。",
+   "covers": "Explicitly defines chaos engineering as a \"disciplined experimental methodology\" (also called fault injection testing), explains its origins (Netflix Chaos Monkey) and the difference between service reliability and resilience, and gives the experimental workflow: define the \"steady state\" characterizing normal behavior, turn expectations into hypotheses, inject faults with tools to simulate real incidents, and evaluate results against hypotheses (whether metrics stay within acceptable bounds and recover as expected); also covers how error budgets inform experiments, integrating chaos experiments into CI/CD, and safety/governance.",
+   "access": "Free online reading (author's site); Simplified Chinese.",
    "publisher": "Jimmy Song（jimmysong.io）《AI 原生软件交付》在线书",
    "reupload": false,
    "evidence": {
@@ -113,13 +113,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Hypothesis 官方文档（Python 的 property-based testing 库，含 Tutorial 与 Strategies 参考）",
+   "title": "Hypothesis official documentation (Python property-based testing library, with Tutorial and Strategies reference)",
    "url": "https://hypothesis.readthedocs.io/en/latest/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "官方文档首页定义什么是 property-based testing（“写出对你描述的任意范围内所有输入都成立的测试，由库随机挑输入，包括你没想到的边界情况”）并给出可运行例子（@given(st.lists(st.integers() | st.floats())))；目录含 Quickstart、Tutorial、Introduction to Hypothesis、Built-in strategies、Custom strategies、Configuring test settings、Replaying failed tests 等，覆盖属性、生成器（strategies）、失败复现。",
-   "access": "免费阅读，无需注册；英文。官方 API/教程文档。",
+   "covers": "Official documentation homepage defines property-based testing (\"writing tests that hold for all inputs in any range you describe, where the library picks random inputs including edge cases you hadn't thought of\") and provides a runnable example (@given(st.lists(st.integers() | st.floats()))); the TOC covers Quickstart, Tutorial, Introduction to Hypothesis, Built-in strategies, Custom strategies, Configuring test settings, Replaying failed tests, etc., covering properties, generators (strategies), and failure reproduction.",
+   "access": "Free to read, no registration required; in English. Official API/tutorial documentation.",
    "publisher": "Hypothesis 项目（Read the Docs 官方文档站）",
    "reupload": false,
    "evidence": {
@@ -132,13 +132,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Principles of Chaos Engineering（principlesofchaos.org，混沌工程原则）",
+   "title": "Principles of Chaos Engineering (principlesofchaos.org, chaos engineering principles)",
    "url": "https://principlesofchaos.org/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "给出混沌工程的定义（对系统做实验以建立其承受生产环境扰动能力的信心），列出分布式系统的典型系统性弱点（回退设置不当、超时设置引发重试风暴、下游被打爆、单点故障级联失败），并把实验方法拆成四步：定义可度量的稳态（steady state）、假设对照组与实验组稳态不变、引入真实世界变量（服务器崩溃、磁盘故障、断网等）、通过比较两组稳态来否证假设；另讲如何在生产中把实验做安全。",
-   "access": "免费阅读，无需注册；英文（页面提供多语言切换）。",
+   "covers": "Defines Chaos Engineering (experimenting on a system to build confidence in its capability to withstand turbulent conditions in production), lists typical systemic weaknesses of distributed systems (improper fallback settings, retry storms triggered by timeouts, downstream overload, cascading single-point failures), and breaks the experimental method into four steps: define a measurable steady state, hypothesize that steady state continues in both control and experimental groups, introduce real-world variables (server crashes, disk failures, network partitions, etc.), and disprove the hypothesis by comparing steady states across the two groups; also discusses how to run experiments safely in production.",
+   "access": "Free to read, no registration required; in English (page offers a language switcher).",
    "publisher": "principlesofchaos.org（混沌工程原则站点）",
    "reupload": false,
    "evidence": {
@@ -156,8 +156,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "单元测试（函数/方法/类，开发者写，隔离依赖，Mock/Stub，TDD）、集成测试（模块/服务接口、数据传递、CI 触发）、系统测试（完整系统黑盒，功能/性能/安全/兼容性/体验，QA 执行）、回归测试（修改后重跑，CI/CD 自动化）；四者对象/关注点/执行者/阶段对照表。",
-   "access": "博客园公开中文文章，无需注册；短文，不是课程。",
+   "covers": "Unit testing (functions/methods/classes, written by developers, isolating dependencies, Mock/Stub, TDD), integration testing (module/service interfaces, data passing, CI-triggered), system testing (black-box testing of the complete system, functionality/performance/security/compatibility/UX, executed by QA), and regression testing (re-running after changes, automated in CI/CD); comparison table of target, focus, executor, and phase across all four.",
+   "access": "Public Chinese article on CNBlogs, no registration required; short article, not a course.",
    "publisher": "博客园 ljbguanli",
    "reupload": false,
    "evidence": {
@@ -170,7 +170,7 @@
  ],
  "topics": [
   {
-   "topic": "单元/集成/系统测试",
+   "topic": "Unit/integration/system testing",
    "stage": "core",
    "zh": [
     {
@@ -192,14 +192,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 12 章 Unit Testing、第 14 章 Larger Testing",
+     "section": "Chapter 12 Unit Testing, Chapter 14 Larger Testing",
      "extent": "covered"
     }
    ],
-   "note": "章节标题可核；正文小节未打开。；这一项的关键是分清层级边界：短文用「砖瓦—组件—整车—装修复查」四个比喻，把单元测试（函数/类、开发者、隔离依赖、Mock/Stub）、集成测试（模块/服务接口、数据传递、CI 触发）、系统测试（完整系统黑盒、功能/性能/安全/兼容性、QA）和回归测试（修改后重跑）的对象、关注点、执行者、阶段列成对照表；北大第 9 周再用「概念—过程模型和原则—白盒—黑盒—测试步骤」把方法放回测试过程。两者合起来覆盖「层级 + 方法 + 过程」；已有 r7-zh1（性质测试）、r7-zh2（覆盖率）、r7-zh3（混沌工程/故障注入）分别补性质测试、覆盖率与故障注入，不再依赖付费教材的测试章。"
+   "note": "Chapter titles are verifiable; body subsections were not opened; the key to this item is distinguishing level boundaries: the short article uses four metaphors (\"bricks—components—whole vehicle—renovation inspection\") to tabulate targets, concerns, executors, and phases across unit testing (functions/classes, developers, isolating dependencies, Mock/Stub), integration testing (module/service interfaces, data passing, CI-triggered), system testing (complete system black-box, functional/performance/security/compatibility, QA), and regression testing (re-running after changes); PKU Week 9 then places methods back into the testing process via \"concepts—process models & principles—white-box—black-box—testing steps\". Together they cover \"levels + methods + process\", while existing r7-zh1 (property-based testing), r7-zh2 (coverage), and r7-zh3 (chaos engineering / fault injection) respectively fill property testing, coverage, and fault injection, removing reliance on the paid textbook's testing chapter."
   },
   {
-   "topic": "性质测试",
+   "topic": "property-based testing",
    "stage": "core",
    "zh": [
     {
@@ -211,19 +211,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 11/12 章只在示例中提到 property-based 测试，无专章",
+     "section": "Chapters 11/12 mention property-based testing only in examples; no dedicated chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Welcome to Hypothesis（定义与示例）；Tutorial；Built-in/Custom strategies；Replaying failed tests",
+     "section": "Welcome to Hypothesis (definition and examples); Tutorial; Built-in/Custom strategies; Replaying failed tests",
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有系统讲性质测试的来源：英文书只在测试总览里提及，中文侧没有。；中文侧此前完全没有这一条。这篇文章讲清了性质测试的三个要点（属性是对任意输入都成立的断言、输入由生成器随机产生、失败用例要缩小），并给了排序的例子和可上手的 Java 工具（jqwik/JUnit-quickcheck）。属于入门级材料，够覆盖“性质测试”这个必学点的概念与做法，深度不如英文侧 Hypothesis 文档。；旧记录英文侧只有 SE at Google 第 11/12 章示例里提到 property-based 测试。Hypothesis 官方文档把它做成可执行的教程：怎么把“排序后升序”这类属性写成测试、怎么用 strategies 生成输入、失败后怎么复现，补上这一条。"
+   "note": "Neither language had a source systematically teaching property-based testing: the English book only mentions it in the testing overview, and the Chinese side lacked it.; Previously the Chinese side lacked this item entirely. This article explains the three essentials of property-based testing (properties are assertions holding for arbitrary inputs, inputs are randomly generated by generators, and failing cases are shrunk), provides a sorting example, and introduces approachable Java tools (jqwik/JUnit-quickcheck). As introductory material, it suffices to cover the concepts and practices of \"property-based testing,\" though with less depth than the English Hypothesis documentation.; Previously the English side only mentioned property-based testing in examples in SE at Google Ch. 11/12. Official Hypothesis documentation turns it into an executable tutorial: how to write properties like \"ascending order after sorting\" as tests, how to generate inputs with strategies, and how to reproduce failures, filling in this item."
   },
   {
-   "topic": "覆盖率",
+   "topic": "coverage",
    "stage": "core",
    "zh": [
     {
@@ -240,14 +240,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 12 章 Unit Testing（覆盖率的含义与误用）",
+     "section": "Chapter 12 Unit Testing (meaning and misuse of code coverage)",
      "extent": "covered"
     }
    ],
-   "note": "旧记录里中文只有教材“第 7 章 软件测试”的章名。这份教程把语句/判定/判定-条件/条件组合/分支/路径/指令/方法/类覆盖逐条定义清楚，再讲覆盖率是怎么靠字节码插桩统计出来的、怎么看 JaCoCo 报告，覆盖了“覆盖率”这一条（定义 + 工具 + 读报告）。"
+   "note": "Old Chinese records only had the textbook chapter title \"Ch. 7 Software Testing\". This tutorial clearly defines statement / decision / condition-decision / multiple-condition / branch / path / instruction / method / class coverage one by one, then explains how coverage is measured via bytecode instrumentation and how to read JaCoCo reports, covering \"coverage\" (definitions + tooling + reading reports)."
   },
   {
-   "topic": "故障注入与质量评估",
+   "topic": "fault injection & quality assessment",
    "stage": "core",
    "zh": [
     {
@@ -259,16 +259,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "第 14 章 Larger Testing（集成/端到端测试的质量评估）；无故障注入专章",
+     "section": "Chapter 14 Larger Testing (quality evaluation of integration / end-to-end tests); no dedicated fault-injection chapter",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "CHAOS IN PRACTICE（稳态、假设、引入故障变量、否证假设）与 ADVANCED PRINCIPLES",
+     "section": "CHAOS IN PRACTICE (steady state, hypothesis, injecting fault variables, disproving hypotheses) and ADVANCED PRINCIPLES",
      "extent": "covered"
     }
    ],
-   "note": "故障注入两语言都缺；质量评估英文只有测试层面的讨论（缺陷逃逸、测试金字塔），中文未核。；“故障注入”这一半由本章的混沌实验四步给出（定义稳态→假设→注入故障→评估），其中“稳态指标是否保持在可接受范围、系统是否按预期恢复”正是“质量评估”这一半：评估的不是代码覆盖率而是系统在故障下的可靠性表现。；故障注入这一半由四步实验法给出（含具体注入哪些真实故障变量）；质量评估这一半靠“稳态＝可度量输出”与“对照组/实验组比较”，即用可测指标判断系统在故障下是否仍达到质量要求。与已有的 SE at Google 第 14 章 Larger Testing（端到端质量判断）互补。"
+   "note": "Both languages lacked fault injection; for quality evaluation, English only had testing-level discussions (defect escape, testing pyramid) and Chinese was unverified; the \"fault injection\" half is given by this chapter's four steps of chaos experiments (define steady state -> hypothesize -> inject fault -> evaluate), where \"whether steady-state metrics stay within acceptable bounds and the system recovers as expected\" is the \"quality evaluation\" half—evaluating system reliability under faults rather than code coverage; fault injection is given by the four-step experimental method (including concrete real fault variables injected), while quality evaluation relies on \"steady state = measurable output\" and \"control vs. experiment comparison\", using measurable metrics to judge whether the system still meets quality requirements under faults—complementing existing SE at Google Ch. 14 Larger Testing (end-to-end quality judgment)."
   }
  ],
  "routes": {
@@ -303,15 +303,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "第 11 章 Testing Overview→第 12 章 Unit Testing→第 13 章 Test Doubles→第 14 章 Larger Testing"
+     "read": "Ch. 11 Testing Overview → Ch. 12 Unit Testing → Ch. 13 Test Doubles → Ch. 14 Larger Testing"
     },
     {
      "source": "r7-en1",
-     "read": "跟 Quickstart→Tutorial 写 3 个属性测试，再用 Custom strategies 造一个业务对象生成器，并用 Replaying failed tests 的方法复现一次失败"
+     "read": "Follow Quickstart → Tutorial to write 3 property tests, build a business-object generator using Custom strategies, and reproduce a failure using Replaying failed tests."
     },
     {
      "source": "r7-en2",
-     "read": "读四步法与 Advanced Principles，用其中的“steady state + 对照组/实验组”框架改写中文路线里的那个故障实验，并列出三条让实验在生产中安全的约束"
+     "read": "Read the four-step method and Advanced Principles, rewrite the fault experiment from the Chinese track using the \"steady state + control/experimental group\" framework, and list three constraints to keep experiments safe in production."
     }
    ],
    "gaps": []
@@ -424,7 +424,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "软件测试、质量与可靠性",
- "description": "单元/集成/系统测试、性质测试、覆盖率、故障注入与质量评估。",
+ "description": "Unit/integration/system testing; property-based testing; coverage; fault injection & quality assessment",
  "applied_additions": [
   "review/pi-additions/P.4.5.json",
   "review/video-engineering-additions/P.4.5.json@27676db740"

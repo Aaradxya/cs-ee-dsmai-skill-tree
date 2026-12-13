@@ -2,7 +2,7 @@
  "id": "E.2.1",
  "checkedAt": "2026-11-22",
  "name": "数字信号处理",
- "description": "离散时间信号与系统、z变换、DTFT与DFT、快速傅里叶变换、采样与重建、FIR滤波器设计、IIR滤波器设计、多速率信号处理、谱分析与窗函数。",
+ "description": "Discrete-time signals & systems; z-transform; DTFT & DFT; fast Fourier transform; sampling & reconstruction; FIR filter design; IIR filter design; multirate signal processing; spectral analysis & windowing",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "课程大纲逐讲列出 CH1 绪论、CH2 离散时间信号与系统（离散时间序列、离散系统分类与 LTI 卷积表示、卷积性质、差分方程）、CH3 三大变换（DTFT、DFS、Z 变换）、CH4 离散系统变换域分析（特征函数、频域表示、全通与最小相位、广义线性相位）、CH5 信号的采样与重建、CH6 DFT（定义与变换关系、频域采样、性质、线性卷积）、CH7 FFT（时域抽取、频域抽取、IFFT 与实现）、CH8 数字滤波器设计（模拟滤波器设计、冲激响应不变法、双线性变换法、窗函数设计、频率采样法）、CH9 数字滤波器实现（IIR/FIR 流图、有限字长效应）、CH10 信号的频域分析（时域加窗、DFT 运算、频域分析应用、采样率转换）。简介 9 项均有对应讲次，其中“多速率信号处理”只落在 CH10-4“采样率转换”一讲。",
-   "access": "国家高等教育智慧教育平台免费查看课程页与完整大纲，无需登录；学习入口为学堂在线（需注册登录）。课程 25 周，2026/07/23–2027/01/12 开课中，5000+ 人选课。中文授课；平台不显示字幕信息，字幕未核对。同一门北航《数字信号处理》在中国大学MOOC 另有版本（BUAA-1001807014，页面标“获得国家精品在线开放课程认定”），大纲栏为空。",
+   "covers": "Course syllabus lists lecture by lecture: CH1 Introduction, CH2 Discrete-Time Signals and Systems (discrete-time sequences, discrete system classification and LTI convolution representation, convolution properties, difference equations), CH3 Three Major Transforms (DTFT, DFS, Z-Transform), CH4 Transform-Domain Analysis of Discrete Systems (eigenfunctions, frequency-domain representation, all-pass and minimum-phase systems, generalized linear phase), CH5 Sampling and Reconstruction of Signals, CH6 DFT (definition and transform pairs, frequency-domain sampling, properties, linear convolution), CH7 FFT (decimation-in-time, decimation-in-frequency, IFFT and implementation), CH8 Digital Filter Design (analog filter design, impulse invariance, bilinear transformation, window design, frequency sampling), CH9 Digital Filter Implementation (IIR/FIR flowgraphs, finite word-length effects), CH10 Frequency-Domain Analysis of Signals (time-domain windowing, DFT computation, applications of frequency-domain analysis, sampling rate conversion). All 9 items in the overview have corresponding lectures, with \"multirate signal processing\" appearing only in CH10-4 \"Sampling Rate Conversion\".",
+   "access": "Free to view the course page and full syllabus on the National Smart Education Platform for Higher Education without login; study portal is XuetangX (registration and login required). 25 weeks, running 2026/07/23–2027/01/12, 5000+ enrolled. Taught in Chinese; platform does not display subtitle info, subtitles not verified. There is another version of the same Beihang Digital Signal Processing course on Chinese University MOOC (BUAA-1001807014, labeled \"recognized as a National Quality Online Open Course\"), whose syllabus section is empty.",
    "publisher": "北京航空航天大学（王俊、雷鹏、张玉玺、肖振宇）；平台：国家高等教育智慧教育平台 / 学堂在线",
    "reupload": false,
    "evidence": {
@@ -25,13 +25,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Discrete-Time Signal Processing, Third Edition（Oppenheim & Schafer；MIT OpenCourseWare 以开放教材形式公开的整本 PDF）",
+   "title": "Discrete-Time Signal Processing, Third Edition (Oppenheim & Schafer; full-book PDF published as an open textbook via MIT OpenCourseWare)",
    "url": "https://ocw.mit.edu/courses/res-6-dtsp-discrete-time-signal-processing/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 2 章 Discrete-Time Signals and Systems（2.1 Discrete-Time Signals、2.2 Discrete-Time Systems、2.3 LTI Systems、2.4 Properties of LTI Systems、2.5 Linear Constant-Coefficient Difference Equations、2.6–2.9 频域表示与傅里叶变换）；第 3 章 The z-Transform（3.1–3.6）；第 4 章 Sampling of Continuous-Time Signals（4.1 Periodic Sampling、4.2 采样的频域表示、4.3 由样本重建带限信号、4.6 Changing the Sampling Rate、4.7 Multirate Signal Processing：4.7.1 滤波与抽取/内插互换、4.7.2 多级抽取与内插、4.7.3–4.7.5 多相分解与多相实现）；第 5 章 变换域分析（5.5 All-Pass Systems、5.6 Minimum-Phase Systems、5.7 广义线性相位）；第 7 章 Filter Design Techniques（7.2 由连续时间滤波器设计 IIR、7.3 Butterworth/Chebyshev/Elliptic、7.4 频率变换、7.5 Design of FIR Filters by Windowing、7.6 Kaiser 窗、7.7 Optimum Approximations of FIR Filters）；第 8 章 The Discrete Fourier Transform（8.1–8.7）；第 9 章 Computation of the DFT（9.2 Decimation-in-Time FFT、9.3 Decimation-in-Frequency FFT、9.4 实际考虑）；第 10 章 用 DFT 作傅里叶分析（10.1–10.6，含 10.5 周期图）。",
-   "access": "MIT OpenCourseWare 免费开放，无需注册；该页将第三版教材整本 PDF 作为 Open Textbook 提供下载（mitres_6-dtsp_s26_thirdedition.pdf），无讲课录像；纸质书需另行购买。英文。",
+   "covers": "Ch. 2 Discrete-Time Signals and Systems (2.1 Discrete-Time Signals, 2.2 Discrete-Time Systems, 2.3 LTI Systems, 2.4 Properties of LTI Systems, 2.5 Linear Constant-Coefficient Difference Equations, 2.6–2.9 frequency-domain representation and Fourier transform); Ch. 3 The z-Transform (3.1–3.6); Ch. 4 Sampling of Continuous-Time Signals (4.1 Periodic Sampling, 4.2 frequency-domain representation of sampling, 4.3 reconstruction of a bandlimited signal from its samples, 4.6 Changing the Sampling Rate, 4.7 Multirate Signal Processing: 4.7.1 interchange of filtering and downsampling/upsampling, 4.7.2 multistage decimation and interpolation, 4.7.3–4.7.5 polyphase decompositions and polyphase implementations); Ch. 5 transform-domain analysis (5.5 All-Pass Systems, 5.6 Minimum-Phase Systems, 5.7 generalized linear phase); Ch. 7 Filter Design Techniques (7.2 IIR design from continuous-time filters, 7.3 Butterworth/Chebyshev/Elliptic, 7.4 frequency transformations, 7.5 Design of FIR Filters by Windowing, 7.6 Kaiser window, 7.7 Optimum Approximations of FIR Filters); Ch. 8 The Discrete Fourier Transform (8.1–8.7); Ch. 9 Computation of the DFT (9.2 Decimation-in-Time FFT, 9.3 Decimation-in-Frequency FFT, 9.4 practical considerations); Ch. 10 Fourier analysis of signals using the DFT (10.1–10.6, including 10.5 periodogram).",
+   "access": "Free and open on MIT OpenCourseWare, no registration required; page offers the full 3rd edition textbook PDF as an Open Textbook (mitres_6-dtsp_s26_thirdedition.pdf), no lecture recordings; print book requires separate purchase. In English.",
    "publisher": "MIT OpenCourseWare（作者 Alan V. Oppenheim、Ronald W. Schafer，MIT EECS）",
    "reupload": false,
    "evidence": {
@@ -43,7 +43,7 @@
  ],
  "topics": [
   {
-   "topic": "离散时间信号与系统",
+   "topic": "Discrete-time signals & systems",
    "stage": "core",
    "zh": [
     {
@@ -59,10 +59,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从序列与 LTI 卷积开始，再进差分方程。"
+   "note": "Both sides start from sequences and LTI convolution before moving to difference equations."
   },
   {
-   "topic": "z变换",
+   "topic": "z-transform",
    "stage": "core",
    "zh": [
     {
@@ -78,10 +78,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把 z 变换放在“三大变换”章的 CH3-3，收敛域、性质、反变换齐全。"
+   "note": "Chinese places the z-transform in CH3-3 of the \"Three Transforms\" chapter, complete with region of convergence, properties, and inverse transform."
   },
   {
-   "topic": "DTFT与DFT",
+   "topic": "DTFT & DFT",
    "stage": "core",
    "zh": [
     {
@@ -93,14 +93,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "2.6 Frequency-Domain Representation of Discrete-Time Signals and Systems、2.7 Representation of Sequences by Fourier Transforms、2.8 Symmetry Properties、2.9 Fourier Transform Theorems；Chapter 8 The Discrete Fourier Transform: 8.1 离散傅里叶级数、8.4 Sampling the Fourier Transform、8.5 有限长序列的傅里叶表示、8.6 Properties of the DFT、8.7 Linear Convolution Using the DFT",
+     "section": "2.6 Frequency-Domain Representation of Discrete-Time Signals and Systems, 2.7 Representation of Sequences by Fourier Transforms, 2.8 Symmetry Properties, 2.9 Fourier Transform Theorems; Chapter 8 The Discrete Fourier Transform: 8.1 Discrete Fourier Series, 8.4 Sampling the Fourier Transform, 8.5 Fourier Representation of Finite-Duration Sequences, 8.6 Properties of the DFT, 8.7 Linear Convolution Using the DFT",
      "extent": "covered"
     }
    ],
-   "note": "DTFT 与 DFT 分属两处（中文 CH3-1/CH3-2 与 CH6，英文 2.6–2.9 与第 8 章），学习时按同一条线索串起来：DTFT 的定义与性质 → DFS → DFT 与频域采样。"
+   "note": "DTFT and DFT appear in two separate places (Chinese CH3-1/CH3-2 and CH6; English 2.6–2.9 and Ch. 8) and should be studied along a single thread: DTFT definition and properties → DFS → DFT and frequency-domain sampling."
   },
   {
-   "topic": "快速傅里叶变换",
+   "topic": "fast Fourier transform",
    "stage": "core",
    "zh": [
     {
@@ -119,7 +119,7 @@
    "note": ""
   },
   {
-   "topic": "采样与重建",
+   "topic": "sampling & reconstruction",
    "stage": "core",
    "zh": [
     {
@@ -138,7 +138,7 @@
    "note": ""
   },
   {
-   "topic": "FIR滤波器设计",
+   "topic": "FIR filter design",
    "stage": "core",
    "zh": [
     {
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲窗函数法与频率采样法，英文除窗函数（含 Kaiser 窗）外还讲等波纹最优逼近，可用来补 FIR 设计的另一半。"
+   "note": "Chinese covers the window method and frequency-sampling method; English covers equiripple optimal approximation in addition to windows (including Kaiser windows), which can supplement the other half of FIR design."
   },
   {
-   "topic": "IIR滤波器设计",
+   "topic": "IIR filter design",
    "stage": "core",
    "zh": [
     {
@@ -173,10 +173,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都是“先设计模拟原型，再做冲激响应不变/双线性变换”的路线。"
+   "note": "Both sides follow the route of \"designing an analog prototype first, then applying impulse invariance / bilinear transformation.\""
   },
   {
-   "topic": "多速率信号处理",
+   "topic": "multirate signal processing",
    "stage": "core",
    "zh": [
     {
@@ -188,14 +188,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "4.6 Changing the Sampling Rate Using Discrete-Time Processing（含 4.6.4 非整数倍采样率转换）、4.7 Multirate Signal Processing：4.7.1–4.7.5（多级抽取/内插、多相分解与多相实现）",
+     "section": "4.6 Changing the Sampling Rate Using Discrete-Time Processing (including 4.6.4 non-integer sampling rate conversion), 4.7 Multirate Signal Processing: 4.7.1–4.7.5 (multistage decimation/interpolation, polyphase decomposition and polyphase implementations)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有 CH10-4 一讲“采样率转换”，覆盖抽取/内插与采样率转换的基本做法；多相分解、多级抽取这类内容要读英文 4.7.1–4.7.5。这是本技能中文学时最少的一块，属于深度差异，不是内容缺口。"
+   "note": "Chinese only has one lecture CH10-4 on \"Sampling Rate Conversion\", covering decimation/interpolation and basic sampling-rate conversion; topics like polyphase decomposition and multistage decimation require reading English 4.7.1–4.7.5. This is the skill area with the fewest Chinese instructional hours—a difference in depth rather than a content gap."
   },
   {
-   "topic": "谱分析与窗函数",
+   "topic": "spectral analysis & windowing",
    "stage": "core",
    "zh": [
     {
@@ -207,11 +207,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "10.1 Fourier Analysis of Signals Using the DFT、10.2 DFT Analysis of Sinusoidal Signals、10.3 The Time-Dependent Fourier Transform、10.5 Fourier Analysis of Stationary Random Signals: the Periodogram、10.6 Spectrum Analysis of Random Signals；7.5 窗函数",
+     "section": "10.1 Fourier Analysis of Signals Using the DFT, 10.2 DFT Analysis of Sinusoidal Signals, 10.3 The Time-Dependent Fourier Transform, 10.5 Fourier Analysis of Stationary Random Signals: the Periodogram, 10.6 Spectrum Analysis of Random Signals; 7.5 window functions",
      "extent": "covered"
     }
    ],
-   "note": "“窗函数”两侧都在滤波器设计章讲；“谱分析”两侧都在最后一章（中文 CH10 信号的频域分析方法、英文第 10 章）。"
+   "note": "\"Window functions\" are taught in the filter design chapter on both sides; \"spectral analysis\" is taught in the final chapter on both sides (Chinese CH10 Frequency-Domain Analysis Methods for Signals, English Ch. 10)."
   }
  ],
  "routes": {

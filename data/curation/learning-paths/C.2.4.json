@@ -10,8 +10,8 @@
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "第 36–45、48–49 章：I/O 设备与驱动、硬盘/块设备、RAID、文件系统实现、缓存与缓冲、FSCK 与日志、LFS、Flash SSD、数据完整性、NFS/AFS 分布式文件系统接口与可靠性。",
-   "access": "作者站点免费逐章 PDF；中文译文对应较早期版本。",
+   "covers": "Chs. 36–45, 48–49: I/O devices and drivers, hard disks/block devices, RAID, file system implementation, caching and buffering, FSCK and journaling, LFS, Flash SSDs, data integrity, and NFS/AFS distributed file system interfaces and reliability.",
+   "access": "Free chapter-by-chapter PDFs on the author's site; Chinese translation corresponds to an earlier edition.",
    "publisher": "Arpaci-Dusseau（威斯康星大学）；中文译本",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/Chinese/42.pdf",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "第 3 章分布式文件系统 HDFS：大规模廉价服务器集群上的分布式文件存储、副本放置与容错；配套 PPT、学习指南、上机习题与授课视频入口。",
-   "access": "教材官网免费提供配套讲义/视频/实验资源；教材本身为正式出版书。",
+   "covers": "Ch. 3 Distributed File System HDFS: distributed file storage, replica placement, and fault tolerance on large-scale clusters of commodity servers; paired with PPT slides, study guides, programming exercises, and lecture video portal.",
+   "access": "Textbook official website provides accompanying lecture notes/videos/lab resources for free; the textbook itself is a formally published book.",
    "publisher": "林子雨（厦门大学）",
    "evidence": {
     "url": "https://dblab.xmu.edu.cn/post/bigdata3/",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Operating Systems: Three Easy Pieces（OSTEP，免费在线教材）",
+   "title": "Operating Systems: Three Easy Pieces (OSTEP, free online textbook)",
    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
    "tier": "book",
    "free": true,
    "role": "primary",
    "covers": "Persistence：I/O devices、hard disks、RAID、file system implementation、caching/buffering、crash consistency (FSCK/journaling)、LFS、flash SSD、data integrity、NFS/AFS。",
-   "access": "免费 PDF；英文。",
+   "access": "Free PDF; in English.",
    "publisher": "Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau",
    "evidence": {
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
@@ -56,7 +56,7 @@
  ],
  "topics": [
   {
-   "topic": "块设备",
+   "topic": "Block devices",
    "stage": "core",
    "zh": [
     {
@@ -72,10 +72,10 @@
      "extent": "covered"
     }
    ],
-   "note": "从设备寄存器/驱动到磁盘寻道、旋转与传输讲块设备。"
+   "note": "Covers block devices from device registers/drivers to disk seek, rotation, and transfer."
   },
   {
-   "topic": "日志",
+   "topic": "journaling",
    "stage": "core",
    "zh": [
     {
@@ -91,10 +91,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧同一章，讲日志写入顺序、检查点与恢复。"
+   "note": "Same chapter on both sides, covering log write ordering, checkpoints, and recovery."
   },
   {
-   "topic": "崩溃一致性",
+   "topic": "crash consistency",
    "stage": "core",
    "zh": [
     {
@@ -110,10 +110,10 @@
      "extent": "covered"
     }
    ],
-   "note": "含 fsck、日志、写屏障/顺序约束。"
+   "note": "Includes fsck, journaling, and write barriers / ordering constraints."
   },
   {
-   "topic": "缓存",
+   "topic": "caching",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "讲文件系统如何用 DRAM 缓存降低磁盘 I/O，以及写缓冲与一致性的权衡。"
+   "note": "Teaches how file systems use DRAM caching to reduce disk I/O, along with tradeoffs between write buffering and consistency."
   },
   {
-   "topic": "分布式存储接口与可靠性",
+   "topic": "distributed storage interfaces & reliability",
    "stage": "core",
    "zh": [
     {
@@ -149,11 +149,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.48–49 Sun's NFS / Andrew File System；RAID/副本可靠性",
+     "section": "Ch. 48–49 Sun's NFS / Andrew File System; RAID/replica reliability",
      "extent": "covered"
     }
    ],
-   "note": "中文另有 HDFS 工程实例；英文以 NFS/AFS 为主。"
+   "note": "Chinese additionally includes HDFS engineering examples; English centers on NFS/AFS."
   }
  ],
  "routes": {
@@ -176,7 +176,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Persistence 章序读设备/磁盘/RAID→文件系统→崩溃一致性→分布式文件系统，配合 homework 和模拟器实验。"
+     "read": "Read Persistence chapters in order: devices/disks/RAID → file systems → crash consistency → distributed file systems, paired with homework and simulator labs."
     }
    ],
    "gaps": []
@@ -197,6 +197,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "存储系统与文件系统",
- "description": "块设备、日志、崩溃一致性、缓存、分布式存储接口与可靠性。",
+ "description": "Block devices; journaling; crash consistency; caching; distributed storage interfaces & reliability",
  "applied_additions": []
 }

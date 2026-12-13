@@ -105,7 +105,7 @@ const skillIds = new Set(skills.map((n) => n.id));
 // parentheses would cut one knowledge point in two, so descriptions must not contain one.
 for (const n of skills) if (/[（(][^）)]*[、，,；;][^）)]*[）)]/.test(n.desc)) fail(`${n.id}: separator inside parentheses in description: ${n.desc}`);
 // Description items that are notes rather than knowledge points (scope.json "meta"): excluded from learning-path topics.
-const scopeSkills = readJson(rel("data/curation/scope.json")).skills; const descNotesOf = new Map(Object.entries(scopeSkills).map(([id, e]) => [id, e.meta || []])); const zhDescNotesOf = new Map(Object.entries(scopeSkills).map(([id, e]) => [id, e.meta_zh || e.meta || []]));
+const descNotesOf = new Map(Object.entries(readJson(rel("data/curation/scope.json")).skills).map(([id, e]) => [id, e.meta || []]));
 
 const en = new Map();
 for (const line of fs.readFileSync(rel("data/curation/names-en.tsv"), "utf8").split(/\r?\n/)) {
@@ -201,7 +201,7 @@ function prereqEntry(id, q, kind) {
   return { id: q, why: note || reasonOf.get(`${q}>${id}`) || "", kind };
 }
 
-const srcNodeMap = new Map(src.nodes.map((n) => [n.id, n])); const learningPaths = readLearningPaths(rel("data/curation/learning-paths"), new Map(skills.map(s => [s.id, { ...s, desc: partition.nodes[s.id]?.desc_zh || srcNodeMap.get(s.id)?.desc || s.desc, descNotes: zhDescNotesOf.get(s.id) || [] }])));
+const learningPaths = readLearningPaths(rel("data/curation/learning-paths"), new Map(skills.map(s => [s.id, { ...s, descNotes: descNotesOf.get(s.id) || [] }])));
 for (const skill of skills) {
   const record = learningPaths.get(skill.id);
   if (!record) { incomplete(`missing bilingual learning path for ${skill.id}`); continue; }

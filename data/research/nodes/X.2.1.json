@@ -2,11 +2,11 @@
  "id": "X.2.1",
  "resource": {
   "tier": "website",
-  "title": "6.047 Computational Biology（MIT OpenCourseWare，Manolis Kellis，含开放教材）",
+  "title": "6.047 Computational Biology (MIT OpenCourseWare, Manolis Kellis, with open textbook)",
   "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/",
   "lang": "en",
   "free": true,
-  "covers": "本科层次的完整课程网站：讲义幻灯片 + 由学生 scribe 章节汇编成的整本开放教材（Online Textbook）+ 5 次作业（Python 骨架代码）+ 期末项目。内容按三大块覆盖节点简介：Genomes（序列分析、隐马尔可夫模型、基因识别、比较基因组学、RNA 结构、序列比对、哈希）、Networks（基因表达、聚类/分类、EM 与 Gibbs 采样、motif、贝叶斯网络、miRNA 与调控基因组学、表观基因组学）、Evolution（基因树/物种树、系统发育基因组学、溯祖、个人与群体基因组学、疾病定位），全部直接在当前大规模生物数据集上做。",
+  "covers": "Complete undergraduate-level course website: lecture slides + a full Online Textbook compiled from student-scribed chapters + 5 assignments (with Python skeleton code) + final project. Content covers the node overview in three blocks: Genomes (sequence analysis, hidden Markov models, gene finding, comparative genomics, RNA structure, sequence alignment, hashing), Networks (gene expression, clustering/classification, EM and Gibbs sampling, motifs, Bayesian networks, miRNA and regulatory genomics, epigenomics), and Evolution (gene trees/species trees, phylogenomics, coalescent theory, personal and population genomics, disease mapping), all working directly on current large-scale biological datasets.",
   "verified": true
  },
  "zh_alt": null,
@@ -27,7 +27,7 @@
    "school": "University of California, Berkeley",
    "course": "CS 176 Algorithms for Computational Biology",
    "url": "https://www2.eecs.berkeley.edu/Courses/CS176/",
-   "prereq_text": "Prerequisites: COMPSCI 70 and COMPSCI 170; experience programming in a language such as C, C++, Java, or Python. (Catalog Description 同页写明 'There are no biology prerequisites for this course, bu…')",
+   "prereq_text": "Prerequisites: COMPSCI 70 and COMPSCI 170; experience programming in a language such as C, C++, Java, or Python. (Catalog Description on the same page notes 'There are no biology prerequisites for this course...')",
    "prereq_kind": "required",
    "mapped_ids": [
     "M.5.3",

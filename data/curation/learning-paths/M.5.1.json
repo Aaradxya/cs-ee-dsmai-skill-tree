@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "§1 朴素逻辑与一阶语言；§2 一阶逻辑（命题逻辑、语法、语义、Gödel 完备性、理论与模型）；§3 ZF／ZFC 公理、归纳与递归、序数与序数算术、势与基数、大基数、选择公理、初等基数算术；§4–§6 拓扑与描述集合论（Borel 集、解析集等）。",
-   "access": "香蕉空间免费在线阅读，CC BY-SA 4.0；中文正文，无影片。",
+   "covers": "§1 Naive logic and first-order languages; §2 First-order logic (propositional logic, syntax, semantics, Gödel's completeness, theories and models); §3 ZF/ZFC axioms, induction and recursion, ordinals and ordinal arithmetic, cardinality and cardinals, large cardinals, Axiom of Choice, elementary cardinal arithmetic; §4–§6 Topology and descriptive set theory (Borel sets, analytic sets, etc.).",
+   "access": "Free to read online on Banana Space, CC BY-SA 4.0; Chinese main text, no videos.",
    "publisher": "OperatorP（香蕉空间）",
    "evidence": {
     "url": "https://bananaspace.org/books/%E9%9B%86%E5%90%88%E8%AE%BA%E5%9F%BA%E7%A1%80/",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "朴素集合论与 Russell 悖论、一阶逻辑与 ZFC 公理、关系与函数、自然数到实数的集合论重构、基数（Cantor–Schröder–Bernstein、基数算术）、良序与序数（超限递归、序数算术）、累积层谱、选择公理及等价命题、独立性证明入门。",
-   "access": "作者个人课程页公开逐讲 PDF，无需注册；英文；附期中考与期末考及答案。",
+   "covers": "Naive set theory and Russell's paradox, first-order logic and ZFC axioms, relations and functions, set-theoretic construction from natural numbers to real numbers, cardinals (Cantor–Schröder–Bernstein, cardinal arithmetic), well-ordering and ordinals (transfinite recursion, ordinal arithmetic), cumulative hierarchy, Axiom of Choice and equivalent statements, and introduction to independence proofs.",
+   "access": "Per-lecture PDFs publicly available on the author's personal course page, no registration required; in English; includes midterms, finals, and solutions.",
    "publisher": "UCLA Math 114S（授课者 Paolo Lutz；笔记托管於作者 Berkeley 目录）",
    "evidence": {
     "url": "https://math.berkeley.edu/~pglutz/114snotes.html",
@@ -39,7 +39,7 @@
  ],
  "topics": [
   {
-   "topic": "集合运算",
+   "topic": "Set operations",
    "stage": "core",
    "zh": [
     {
@@ -55,10 +55,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲义从朴素逻辑与 ZF 公理建立集合运算；英文 UCLA notes 的 naive set theory／ZFC 章节对应。"
+   "note": "Chinese lecture notes build set operations from naive logic and ZF axioms; English UCLA notes' naive set theory / ZFC chapters correspond."
   },
   {
-   "topic": "关系",
+   "topic": "relations",
    "stage": "core",
    "zh": [
     {
@@ -70,14 +70,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Relations（等价关系、偏序）；functions as relations",
+     "section": "Relations (equivalence relations, partial orders); functions as relations",
      "extent": "covered"
     }
    ],
-   "note": "中文讲义没有把「关系」单列成章，但在有序对、笛卡儿积与一阶语言关系符号中处理；英文 notes 有 relations 专节。"
+   "note": "Chinese lecture notes do not give \"relations\" a standalone chapter, handling them via ordered pairs, Cartesian products, and first-order relation symbols instead; English notes have a dedicated relations section."
   },
   {
-   "topic": "映射",
+   "topic": "mappings",
    "stage": "core",
    "zh": [
     {
@@ -93,10 +93,10 @@
      "extent": "covered"
     }
    ],
-   "note": "映射在中文讲义中以函数符号与集合论定义出现；英文 notes 有 functions 专节。"
+   "note": "Mappings appear in Chinese lecture notes as function notation and set-theoretic definitions; English notes have a dedicated functions section."
   },
   {
-   "topic": "基数",
+   "topic": "cardinals",
    "stage": "core",
    "zh": [
     {
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文 §3.5／§3.8 讲势、基数与基数算术；英文 notes 的 cardinality 章节对应，并含 CBS 定理。"
+   "note": "Chinese §3.5/§3.8 cover equipotence, cardinality, and cardinal arithmetic; the cardinality chapter of the English notes corresponds and includes the CBS theorem."
   },
   {
-   "topic": "序数与公理集合论",
+   "topic": "ordinals & axiomatic set theory",
    "stage": "core",
    "zh": [
     {
@@ -131,7 +131,7 @@
      "extent": "covered"
     }
    ],
-   "note": "序数与公理集合论合并映射：中文 §3.1–§3.7 完整讲 ZFC、递归、序数与选择公理；英文 notes 对应。"
+   "note": "Ordinals and axiomatic set theory are mapped together: Chinese §3.1–§3.7 thoroughly covers ZFC, recursion, ordinals, and the axiom of choice; English notes correspond."
   }
  ],
  "routes": {
@@ -198,6 +198,6 @@
  ],
  "cross_language_fallbacks": [],
  "name": "集合论",
- "description": "集合运算、关系、映射、基数、序数与公理集合论。",
+ "description": "Set operations; relations; mappings; cardinals; ordinals & axiomatic set theory",
  "applied_additions": []
 }

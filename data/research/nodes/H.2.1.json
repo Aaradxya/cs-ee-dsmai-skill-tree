@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/",
   "lang": "en",
   "free": true,
-  "covers": "数字逻辑与抽象层次、时序积木（计数器/寄存器）、有限状态机、FPGA 结构、时序与同步（建立/保持、时钟域）、以及用 Verilog/硬件描述语言写 RTL、仿真、综合并下载到 FPGA 的完整流程；后半学期以开放式大作业收尾，正好对应 D2 验收（写 RTL、仿真、部署一个时序正确的模块）。",
+  "covers": "Digital logic and levels of abstraction, sequential building blocks (counters/registers), finite state machines, FPGA architecture, timing and synchronization (setup/hold, clock domains), and the end-to-end flow of writing RTL in Verilog/HDL, simulating, synthesizing, and downloading to an FPGA; the second half of the semester concludes with an open-ended capstone project, aligning well with D2 acceptance (writing RTL, simulating, and deploying a timing-correct module).",
   "verified": true
  },
  "zh_alt": null,

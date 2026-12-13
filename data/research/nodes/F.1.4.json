@@ -2,11 +2,11 @@
  "id": "F.1.4",
  "resource": {
   "tier": "website",
-  "title": "A Course in Graduate Algorithms（Bo Waggoner, CU Boulder CSCI 5454）讲义与视频",
+  "title": "A Course in Graduate Algorithms (Bo Waggoner, CU Boulder CSCI 5454) lecture notes and videos",
   "url": "https://bowaggoner.com/courses/gradalg/",
   "lang": "en",
   "free": true,
-  "covers": "16 讲完整讲义＋视频。第 6 讲 近似算法入门（近似比、顶点覆盖/集合覆盖/带权背包等），第 7 讲 在线算法入门（竞争比、ski rental、确定性下界），第 8 讲 随机化算法（期望/高概率保证、随机化舍入），第 10 讲 流算法（草图/摘要、heavy hitters）；另有 Word-RAM 与 Big-O、DFS/拓扑排序、最短路、DP、最大流最小割等基础模块。正对应节点的随机化保证、近似比、竞争分析与下界。",
+  "covers": "16 lectures with complete notes + videos. Lecture 6 Intro to Approximation Algorithms (approximation ratio, vertex cover/set cover/weighted knapsack, etc.), Lecture 7 Intro to Online Algorithms (competitive ratio, ski rental, deterministic lower bounds), Lecture 8 Randomized Algorithms (expectation/high-probability guarantees, randomized rounding), Lecture 10 Streaming Algorithms (sketches/summaries, heavy hitters); plus foundational modules on Word-RAM and Big-O, DFS/topological sort, shortest paths, DP, max-flow min-cut, etc. Directly matches the node's randomized guarantees, approximation ratios, competitive analysis, and lower bounds.",
   "verified": true
  },
  "zh_alt": null,

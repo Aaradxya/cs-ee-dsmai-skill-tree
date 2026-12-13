@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-spring-2009/",
   "lang": "en",
   "free": true,
-  "covers": "器件建模与物理：pn 结、BJT、MOS 器件的物理电子学与端特性；大信号与小信号模型、单级放大器、电流源/电流镜、频率响应与反馈入门，以及器件行为如何约束电路实现（含版图/工艺常识）；有习题、实验 project 与完整讲义。",
+  "covers": "Device modeling and physics: physical electronics and terminal characteristics of pn junctions, BJTs, and MOS devices; large-signal and small-signal models, single-stage amplifiers, current sources/current mirrors, introduction to frequency response and feedback, and how device behavior constrains circuit implementation (including layout/process fundamentals); includes problem sets, lab project, and complete lecture notes.",
   "verified": true
  },
  "zh_alt": null,

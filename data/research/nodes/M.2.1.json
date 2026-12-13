@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
   "lang": "en",
   "free": true,
-  "covers": "一阶方程（分离变量、线性、积分因子、数值方法）、二阶常系数线性方程（特征方程、待定系数、共振、频率响应）、傅里叶级数与 Laplace 变换、一阶线性系统与矩阵方法、相图、非线性系统与线性化、极限环与混沌初步。有完整讲课视频、讲义与习题。",
+  "covers": "First-order equations (separation of variables, linear equations, integrating factors, numerical methods), second-order constant-coefficient linear equations (characteristic equations, undetermined coefficients, resonance, frequency response), Fourier series and Laplace transforms, first-order linear systems and matrix methods, phase portraits, nonlinear systems and linearization, limit cycles and an introduction to chaos. Includes full lecture videos, notes, and exercises.",
   "verified": true
  },
  "zh_alt": null,

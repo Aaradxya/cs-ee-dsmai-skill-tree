@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/pages/syllabus/",
   "lang": "en",
   "free": true,
-  "covers": "热/扩散方程、波方程、Poisson 方程；解析部分用线性代数视角讲算子伴随、本征问题、级数解、Green 函数与分离变量；数值部分用有限差分/有限元把 PDE 化为矩阵问题，含稳定性与收敛性分析、显隐式时间推进；弱解与 Sobolev 空间不在其中。附讲义摘要、作业、考试与项目。",
+  "covers": "Heat/diffusion equation, wave equation, Poisson equation; the analytical part takes a linear-algebra perspective covering operator adjoints, eigenproblems, series solutions, Green's functions, and separation of variables; the numerical part discretizes PDEs into matrix problems using finite differences/finite elements, including stability and convergence analysis and explicit/implicit time stepping; weak solutions and Sobolev spaces are excluded. Includes lecture summaries, homework, exams, and projects.",
   "verified": true
  },
  "zh_alt": null,

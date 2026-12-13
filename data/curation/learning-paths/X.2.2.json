@@ -1,7 +1,7 @@
 {
  "id": "X.2.2",
  "name": "计算金融",
- "description": "金融建模与数值定价、投资组合、风险度量；金融经济知识为树外背景。",
+ "description": "Financial modeling & numerical pricing; portfolios; risk measures; finance/economics background is outside the tree",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程概述：金融数学基础、投资组合理论、CAPM、套利定价理论、二叉树模型、Black-Scholes 期权定价、希腊字母、隐含波动率、奇异期权、期权定价数值方法、债券与随机利率模型；授课目标包括给远期/期货/互换/期权定价、用衍生品管理金融风险。",
-   "access": "中国大学MOOC 免费注册学习，视频按开课学期、认证证书另计；课程页给出预备知识（概率统计、随机过程、微分方程、数值计算、金融市场学），未登录核对视频。",
+   "covers": "Course overview: foundations of financial mathematics, portfolio theory, CAPM, arbitrage pricing theory, binomial tree models, Black-Scholes option pricing, Greeks, implied volatility, exotic options, numerical methods for option pricing, bonds and stochastic interest rate models; course objectives include pricing forwards/futures/swaps/options and managing financial risk with derivatives.",
+   "access": "Free to study on Chinese University MOOC upon registration, videos by active term, verified certificate priced separately; course page lists prerequisites (probability & statistics, stochastic processes, differential equations, numerical computation, financial markets); videos unverified without login.",
    "publisher": "常州工学院 / 中国大学MOOC",
    "evidence": {
     "url": "https://www.icourse163.org/course/CZU-1465310161",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "历史模拟VaR计算步骤、观察窗与假设、Kupiec失效率事后检验、历史数据案例。",
-   "access": "CFRN中国金融研究网公开8页中文PDF，已打开正文；是方法及实证补充材料，不是独立整课。2004年实例与当时监管标准仅作历史教学，不据此描述现行规则。",
+   "covers": "Calculation steps of historical simulation VaR, observation windows and assumptions, Kupiec failure-rate backtesting, and historical data case studies.",
+   "access": "Public 8-page Chinese PDF on CFRN (China Financial Research Network), body text opened; supplementary methodological and empirical material, not a standalone full course. 2004 examples and regulatory standards of that time are for historical instruction only and do not describe current rules.",
    "publisher": "中国金融研究网（CFRN）公开研究材料",
    "evidence": {
     "url": "https://www.cfrn.com.cn/uploads/fileupload/1033/paper/200411041033.pdf",
@@ -59,7 +59,7 @@
  ],
  "topics": [
   {
-   "topic": "金融建模与数值定价",
+   "topic": "Financial modeling & numerical pricing",
    "stage": "core",
    "zh": [
     {
@@ -78,7 +78,7 @@
    "note": ""
   },
   {
-   "topic": "投资组合",
+   "topic": "portfolios",
    "stage": "core",
    "zh": [
     {
@@ -97,7 +97,7 @@
    "note": ""
   },
   {
-   "topic": "风险度量",
+   "topic": "risk measures",
    "stage": "core",
    "zh": [
     {
@@ -118,7 +118,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文课程有风险管理目标但没有 VaR 的单独讲次；英文有专讲。；原zh1讲组合、衍生品定价与风险对冲，新材料补VaR定义下的具体计算、样本窗假设和事后失败率检验；把原课程的定价与组合接到损失分布和风险模型验证，覆盖风险度量，不再只依赖风险管理目标。"
+   "note": "The Chinese course covered risk-management objectives without a standalone lecture on VaR, which English has; original zh1 teaches portfolios, derivative pricing, and risk hedging, and the new material adds concrete VaR computation under its definition, sample-window assumptions, and backtesting failure-rate tests—connecting the course's pricing and portfolios to loss distributions and risk-model validation to cover risk measurement rather than relying solely on risk-management goals."
   }
  ],
  "routes": {

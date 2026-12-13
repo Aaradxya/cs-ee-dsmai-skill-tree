@@ -1,19 +1,19 @@
 {
  "id": "V.2.4",
  "name": "XR、空间交互与协作系统",
- "description": "虚实融合、追踪、空间界面、协作、沉浸与交互研究。",
+ "description": "Mixed reality; tracking; spatial interfaces; collaboration; immersion & interaction research",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Virtual Reality（Steven M. LaValle, Cambridge University Press, 2023；作者主页免费全文 + 配套 NPTEL/IIT Madras MOOC 讲座）",
+   "title": "Virtual Reality (Steven M. LaValle, Cambridge University Press, 2023; free full text on author's homepage + companion NPTEL/IIT Madras MOOC lectures)",
    "url": "https://lavalle.pl/vr/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "作者主页原文：geometric modeling、transformations、graphical rendering、optics、human vision/auditory/vestibular systems、tracking systems、interface design、human factors、developer recommendations、technological issues；配套 YouTube 讲座为 NPTEL/IIT Madras 2016 免费 MOOC。多用户协作只在人因/设计章节间接触及。",
-   "access": "全书 PDF 免费下载/打印/分发（作者明确许可，仅保留版权图片的 fair use 提示）；MOOC 讲座在 YouTube 免费。英文。",
+   "covers": "From the author's homepage: geometric modeling, transformations, graphical rendering, optics, human vision/auditory/vestibular systems, tracking systems, interface design, human factors, developer recommendations, and technological issues; companion YouTube lectures are a free NPTEL/IIT Madras 2016 MOOC. Multi-user collaboration is touched on only indirectly in the human-factors/design chapters.",
+   "access": "Full-book PDF free to download/print/distribute (explicitly permitted by author, retaining fair-use notices only for copyrighted images); MOOC lectures free on YouTube. In English.",
    "publisher": "Steven M. LaValle / Cambridge University Press",
    "evidence": {
     "url": "https://lavalle.pl/vr/",
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "XR 工程实践：XR 插件架构、输入系统、AR Foundation/VR 设备接入、渲染与性能设置；讲“怎么在引擎里做”，不讲显示光学、追踪原理、空间界面理论与协作研究。",
-   "access": "官方中文手册免费；随 Unity 版本更新（当前 Unity 6.0）；动手需安装 Unity 与设备 SDK。",
+   "covers": "XR engineering practice: XR plugin architecture, input systems, AR Foundation/VR device integration, rendering and performance settings; teaches 'how to build inside an engine' without covering display optics, tracking principles, spatial interface theory, or collaboration research.",
+   "access": "Official Chinese manual is free; updated with Unity versions (currently Unity 6.0); hands-on practice requires installing Unity and device SDKs.",
    "publisher": "Unity Technologies",
    "evidence": {
     "url": "https://docs.unity3d.com/cn/current/Manual/XR.html",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "alternative",
-   "covers": "第1章 VR 技术概论：1.1 定义、1.2 特性（1.2.1 沉浸性、1.2.2 交互性、1.2.3 想象性）、1.3 虚拟现实与增强现实/混合现实；第2章 VR 系统硬件设备：2.1 感知设备（视觉/听觉/触觉/嗅觉）、2.2 基于自然的交互设备（三维控制器、数据手套、体感交互、语音交互、触觉交互）、2.3 三维定位跟踪设备（2.3.1 电磁跟踪、2.3.4 机械跟踪、2.3.5 惯性位置跟踪）、2.4 虚拟世界生成设备；第3章 相关技术：3.1 立体显示技术（彩色眼镜/偏振/串行/裸眼/全息）、3.2 环境建模、3.3 真实感实时绘制、3.4 三维虚拟声音、3.5 自然交互与传感技术（手势、表情、眼动跟踪、触觉反馈、定位跟踪）、3.6 碰撞检测、3.7 数据传输（5G/蓝牙/WiFi）；第4章 建模软件与开发引擎（3ds Max/Maya/C4D/RealityCapture、Unity/Unreal/VRPlatform）；第5章 全景技术；第6章 Unity 3D 开发基础与 VR/AR 应用案例。",
-   "access": "付费教材（北京邮电大学出版社，2021-03-04，版次 1-6；出版社页面未列出定价与 ISBN，需在书店核实）；中文；本轮只读官方目录与内容简介，未购买正文。",
+   "covers": "Ch. 1 Overview of VR Technology: 1.1 definition, 1.2 characteristics (1.2.1 immersion, 1.2.2 interactivity, 1.2.3 imagination), 1.3 virtual reality vs. augmented/mixed reality; Ch. 2 VR System Hardware: 2.1 perceptual devices (visual/auditory/haptic/olfactory), 2.2 natural interaction devices (3D controllers, data gloves, motion-sensing interaction, voice interaction, haptic interaction), 2.3 3D tracking devices (2.3.1 electromagnetic tracking, 2.3.4 mechanical tracking, 2.3.5 inertial position tracking), 2.4 virtual-world generation hardware; Ch. 3 Related Technologies: 3.1 stereoscopic display technologies (anaglyph/polarized/shutter/glasses-free/holographic), 3.2 environment modeling, 3.3 photorealistic real-time rendering, 3.4 3D spatial audio, 3.5 natural interaction and sensing (gestures, facial expressions, eye tracking, haptic feedback, pose tracking), 3.6 collision detection, 3.7 data transmission (5G/Bluetooth/WiFi); Ch. 4 Modeling Software and Development Engines (3ds Max/Maya/C4D/RealityCapture, Unity/Unreal/VRPlatform); Ch. 5 panoramic technologies; Ch. 6 Unity 3D development fundamentals and VR/AR application cases.",
+   "access": "Paid textbook (Beijing University of Posts and Telecommunications Press, 2021-03-04, printing 1-6; publisher page omits price and ISBN, verify at bookstores); in Chinese; only official TOC and synopsis read in this round, body text unpurchased.",
    "publisher": "北京邮电大学出版社（胡小强 编着）",
    "reupload": false,
    "evidence": {
@@ -65,8 +65,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "课程概述自述「系统深入地讲解沉浸式媒体技术的三大重要方面：虚拟现实、增强现实与混合现实」，理论+前沿+实践（制作技术可上手）并重，落点是「知道采取什么技术路线及手段去实现」；参考教材《虚拟/增强现实技术及其应用》（张燕翔，中国科学技术大学出版社）。",
-   "access": "中国大学MOOC 免费注册学习；中文讲授；页面大纲区未列逐讲标题（只有课程概述与参考教材），字幕未核对。",
+   "covers": "Course overview states it \"systematically and deeply explains the three key pillars of immersive media technology: virtual reality, augmented reality, and mixed reality\", balancing theory, frontiers, and hands-on practice (production techniques you can immediately pick up), aiming for students to \"know which technical routes and means to adopt for implementation\"; reference textbook is Virtual/Augmented Reality Technology and Its Applications (Yanxiang Zhang, USTC Press).",
+   "access": "Free to study on Chinese University MOOC upon registration; taught in Chinese; syllabus area omits per-lecture titles (only course overview and reference textbooks), subtitles unchecked.",
    "publisher": "中国科学技术大学（中国大学MOOC 官方课程，张燕翔团队）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "教程 1 简介给出环境与版本前提（Unity 2020 LTS、MRTK 2.7）；教程 2「设置 Photon Unity 网络」逐屏讲导入 PUN 2、创建 Photon 应用（PUN 类型）、把 AppId 填进 PUN 向导；教程 3「连接多个用户」配置 PhotonUser prefab 并部署到 HoloLens，验证「多个用户连接到同一体验并看到彼此移动」；教程 4「与多名用户共享对象移动」把对象运动状态跨设备同步。",
-   "access": "微软官方文档，免费，中文为官方本地化页面（页面有「使用英语阅读」切换）；需 Unity、MRTK 与 Photon 账号（免费额度）才能动手；不含共享空间锚点与社会存在/协作行为研究。",
+   "covers": "Tutorial 1 Introduction specifies environment and version prerequisites (Unity 2020 LTS, MRTK 2.7); Tutorial 2 \"Setting up Photon Unity Networking\" walks screen-by-screen through importing PUN 2, creating a Photon app (PUN type), and entering the AppId into the PUN Wizard; Tutorial 3 \"Connecting multiple users\" configures the PhotonUser prefab and deploys to HoloLens, verifying that \"multiple users connect to the same experience and see each other move\"; Tutorial 4 \"Sharing object movement with multiple users\" synchronizes object motion state across devices.",
+   "access": "Microsoft official documentation, free, Chinese is an official localized page (page has a \"Read in English\" toggle); requires Unity, MRTK, and a Photon account (free tier) for hands-on practice; does not include shared spatial anchors or social presence/collaborative behavior research.",
    "publisher": "Microsoft（Microsoft Learn，混合现实开发文档）",
    "reupload": false,
    "evidence": {
@@ -103,8 +103,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲清晕动与不适的成因与对策：HoloLens 约 2.0 m 的固定光学距离导致 vergence-accommodation 冲突，内容该放在 1.25–5 m、40 cm 内淡出、30 cm 裁剪平面；近距交互的距离风险；IPD 与垂直偏移（VO）不匹配会加重不适；渲染至少 60 FPS、降低延迟（30 FPS 可能多 33.3 ms 延迟）以减少抖动与预测误差；虚拟移动与真实前庭线索冲突会诱发晕动，对策是「始终让用户控制其移动」、避开发方向性、按预计注视时长设「深度预算」并做用户测试。",
-   "access": "微软官方文档，免费；中文页面为机器本地化，标题被译成「安慰」（原文 Comfort），正文可读；面向 Windows Mixed Reality/HoloLens，原理可迁移到其他 HMD。",
+   "covers": "Clearly explains causes and mitigations of motion sickness and discomfort: HoloLens's fixed ~2.0 m optical focal distance causes vergence-accommodation conflict, so content should stay within 1.25-5 m, fade out within 40 cm, with a 30 cm clipping plane; distance risks in near-field interaction; IPD and vertical offset (VO) mismatches worsen discomfort; render at least 60 FPS and minimize latency (30 FPS can add 33.3 ms latency) to reduce judder and prediction error; conflicts between virtual motion and real vestibular cues induce motion sickness, mitigated by \"always keeping users in control of their movement\", avoiding omnidirectional movement, setting a \"depth budget\" based on expected gaze duration, and conducting user testing.",
+   "access": "Microsoft official documentation, free; Chinese page is machine-localized, with the title translated awkwardly (original \"Comfort\"), main text readable; targets Windows Mixed Reality/HoloLens, principles transferable to other HMDs.",
    "publisher": "Microsoft（Microsoft Learn，混合现实设计文档）",
    "reupload": false,
    "evidence": {
@@ -122,8 +122,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "「4.1 空间存在的实验研究范式」：先用问卷测被试特质（人口学、动机、兴趣、认知卷入）、设预实验熟悉流程；正式实验里个人特质作被试间变量、媒介特质作被试内变量，被试进入虚拟环境完成不同任务；最后用量表测空间存在，部分研究再做深度访谈。「4.2 空间存在的测量」：语义量表（SPES 8 题、两维信度 0.81/0.92；MEC-SPQ 16 题李克特 5 点；ITC-SOPI 等）与对语义量表局限的讨论。",
-   "access": "期刊官网开放阅读（中文），免费；是综述论文而非课程，但实验范式与量表两节是分步讲解；不含晕动量表（SSQ）操作细节。",
+   "covers": "'4.1 Experimental Research Paradigms for Spatial Presence': measure participant traits first via questionnaires (demographics, motivation, interest, cognitive involvement) and run a pilot/familiarization session; in the formal experiment, treat individual traits as between-subjects variables and media traits as within-subjects variables as participants enter virtual environments to perform different tasks; finally measure spatial presence with scales, sometimes followed by in-depth interviews. '4.2 Measurement of Spatial Presence': semantic scales (8-item SPES with two-dimension reliabilities 0.81/0.92; 16-item 5-point Likert MEC-SPQ; ITC-SOPI, etc.) and discussion of limitations of semantic scales.",
+   "access": "Open-access reading on the journal's official website (Chinese), free; survey paper rather than a course, though the two sections on experimental paradigms and scales are explained step by step; excludes operational details of the Simulator Sickness Questionnaire (SSQ).",
    "publisher": "《心理科学进展》（中国科学院心理研究所）",
    "reupload": false,
    "evidence": {
@@ -141,8 +141,8 @@
    "tier": "book",
    "free": false,
    "role": "reference",
-   "covers": "出版社内容简介：全书六章，包括「数字影像在虚拟现实语境下的发展与特征」「数字影像在虚拟现实语境下的交互品质」「原型设计与评估」「基于交互品质的设计与评估」等；作者为中国传媒大学动画与数字艺术学院副教授，主讲国家级一流本科课程「游戏心理学」。",
-   "access": "正版付费图书，出版社页面有「立即购买」但未标价；本轮只读出版社内容简介与书目信息，未购买正文，章节细节未核对。",
+   "covers": "Publisher book description: six chapters in total, including \"Development and Characteristics of Digital Imaging in the Context of Virtual Reality\", \"Interaction Quality of Digital Imaging in the Context of Virtual Reality\", \"Prototype Design and Evaluation\", \"Design and Evaluation Based on Interaction Quality\", etc.; the author is an Associate Professor at the School of Animation and Digital Arts, Communication University of China, and teaches the national first-class undergraduate course \"Game Psychology\".",
+   "access": "Licensed paid book; publisher page has a \"Buy Now\" button without a listed price; only read the publisher's content synopsis and bibliographic info in this round, did not purchase full text, chapter details not verified.",
    "publisher": "中国传媒大学出版社（中国传媒教育知识服务平台）",
    "reupload": false,
    "evidence": {
@@ -160,8 +160,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文正文解释表面网格如何使虚物与现实表面发生放置、遮挡及碰撞，包含流程、使用场景和原型验证。",
-   "access": "官方中文本地化正文免费；部分翻译生硬。内嵌演示的语音/字幕未核；实践可用仿真器，真实硬件另有成本。",
+   "covers": "Actual Chinese text explains how surface meshes enable virtual objects to be placed on, occluded by, and collide with real-world surfaces, including workflows, use cases, and prototype verification.",
+   "access": "Official Chinese localized text is free; some translations are awkward. Audio/subtitles of embedded demos not verified; practice can use simulators, while real hardware incurs additional cost.",
    "publisher": "Microsoft Mixed Reality",
    "reupload": false,
    "evidence": {
@@ -179,8 +179,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "公开中文正文按设备空间坐标和6DOF解释跟踪能力、定位点、房间/世界规模；配既有Unity XR输入与追踪材料。",
-   "access": "官方免费中文本地化正文；这里学坐标与跟踪模型，不替代机器人SLAM的算法推导；HoloLens为经典设备背景。",
+   "covers": "Public Chinese text explains tracking capabilities, anchors, and room/world scale in terms of device-space coordinates and 6DOF; paired with existing Unity XR input and tracking materials.",
+   "access": "Free official Chinese localized text; teaches coordinate and tracking models here, not a substitute for algorithmic derivations of robotic SLAM; HoloLens serves as classic hardware context.",
    "publisher": "Microsoft Mixed Reality",
    "reupload": false,
    "evidence": {
@@ -198,8 +198,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文正文讨论空间布局、注意引导、与对象绑定的菜单和避免头锁定界面，并有案例。",
-   "access": "官方免费中文本地化正文；少量机器翻译词汇需结合图示理解。",
+   "covers": "Actual Chinese text discusses spatial layout, attention guidance, object-bound menus, and avoiding head-locked interfaces, with examples.",
+   "access": "Free official Chinese localized text; a few machine-translated terms need to be understood with the aid of diagrams.",
    "publisher": "Microsoft Mixed Reality",
    "reupload": false,
    "evidence": {
@@ -217,8 +217,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "正文给头部和眼动视线向量、射线相交选取、视觉反馈及提交方式，补空间界面的具体交互。",
-   "access": "官方免费中文本地化正文；演示视频字幕未核，覆盖判断依文字与图示。",
+   "covers": "The text gives head and eye gaze vectors, ray-intersection selection, visual feedback, and submission mechanisms, supplementing concrete spatial UI interactions.",
+   "access": "Free official Chinese localized text; demo video subtitles not verified, coverage judged from text and diagrams.",
    "publisher": "Microsoft Mixed Reality",
    "reupload": false,
    "evidence": {
@@ -231,7 +231,7 @@
  ],
  "topics": [
   {
-   "topic": "虚实融合",
+   "topic": "Mixed reality",
    "stage": "core",
    "zh": [
     {
@@ -253,14 +253,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "optics、graphical rendering、human vision（显示与虚实融合的感知基础）",
+     "section": "optics, graphical rendering, human vision (perceptual foundations for displays and VR/AR integration)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有引擎接入，没有显示光学、透视式 HMD 的标定与虚实对齐原理。；教材先把 VR/AR/MR 的关系讲清，再用一章讲立体显示与全息等显示技术，正是「虚实融合」在显示侧的原理，而不是引擎接入配置；中文侧首次有了教材级依据。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese only had engine integration without display optics, see-through HMD calibration, or virtual-real alignment principles; the textbook first clarifies relationships among VR/AR/MR, then devotes a chapter to stereoscopic displays and holography and other display technologies—which is the display-side principle of \"virtual-real fusion\" rather than engine integration config, giving Chinese textbook-level backing for the first time; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "追踪",
+   "topic": "tracking",
    "stage": "core",
    "zh": [
     {
@@ -282,14 +282,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "tracking systems（inertial/optical 等）",
+     "section": "tracking systems (inertial/optical, etc.)",
      "extent": "covered"
     }
    ],
-   "note": "按电磁/机械/惯性三类跟踪原理分别成节，后面自然交互一章还有定位跟踪与眼动跟踪，覆盖「追踪」这条必学点（原理层面，未涉及具体 SDK 的延迟测量实验）。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Devotes separate sections to electromagnetic/mechanical/inertial tracking principles, followed by positioning tracking and eye tracking in the natural-interaction chapter, covering the required \"tracking\" item (at the principles level, without latency-measurement labs on specific SDKs); this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "空间界面",
+   "topic": "spatial interfaces",
    "stage": "core",
    "zh": [
     {
@@ -316,14 +316,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "interface design 与 human factors",
+     "section": "interface design and human factors",
      "extent": "covered"
     }
    ],
-   "note": "把空间交互的输入设备与识别技术分层讲清（设备层 + 交互技术层），是空间界面的技术基础；但界面设计原则与人因评估仍缺（见 unresolved）。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Explains input devices and recognition techniques for spatial interaction in layers (device layer + interaction-technique layer), forming the technical foundation of spatial interfaces; however, interface-design principles and human-factors evaluation remain missing (see unresolved); this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item (repeated note)."
   },
   {
-   "topic": "协作",
+   "topic": "collaboration",
    "stage": "core",
    "zh": [
     {
@@ -335,14 +335,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "人因/设计章节间接涉及多人使用（无协作系统专章）",
+     "section": "Human factors / design chapters touch indirectly on multi-user use (no dedicated collaborative systems chapter)",
      "extent": "covered"
     }
    ],
-   "note": "两边都没有多用户协作式 XR（共享锚点、网络同步、社交存在）的系统内容；英文仅间接涉及，gran 说明也承认“协作系统证据弱”。；中文侧第一次有可跟着做的多人 XR 协作路线：先用 PUN 建房间并把 Unity 工程接上 AppId，再让多个用户进同一体验、看到彼此头像移动，最后把对象运动状态在设备间同步——这正是协作 XR 的网络同步主干（房间/连接/状态复制）。范围说明：这套教程不含共享空间锚点（Azure Spatial Anchors 教程中文页已下线，跳到 HoloLens 训练路径）与社交存在/协作行为研究，那两块在中文侧仍薄。"
+   "note": "Neither side has systematic content on multi-user collaborative XR (shared anchors, network synchronization, social presence); English covers it only indirectly, and the gran note acknowledges \"weak evidence for collaborative systems.\"; For the first time, the Chinese side has a follow-along collaborative multi-user XR track: first creating a room with PUN and connecting the Unity project to an AppId, then letting multiple users enter the same experience and see each other's avatars move, and finally synchronizing object motion state across devices—precisely the network synchronization backbone of collaborative XR (rooms/connections/state replication). Scope note: this tutorial series does not include shared spatial anchors (the Chinese Azure Spatial Anchors tutorial page is offline and redirects to the HoloLens training path) or social presence / collaborative behavior studies, both of which remain thin on the Chinese side."
   },
   {
-   "topic": "沉浸与交互研究",
+   "topic": "immersion & interaction research",
    "stage": "core",
    "zh": [
     {
@@ -364,11 +364,11 @@
    "en": [
     {
      "source": "en1",
-     "section": "human factors（晕动、前庭系统）与 developer recommendations",
+     "section": "human factors (motion sickness, vestibular system) and developer recommendations",
      "extent": "covered"
     }
    ],
-   "note": "中文缺沉浸感/存在感/晕动的评估与研究设计。；把「沉浸」落成可测量的研究：先讲空间存在（being there）的两维结构，再给出完整实验流程（测特质→预实验→正式实验设被试间/被试内变量→量表测量→可选深访）与具体量表（题数、计分方式、信度），还讨论了语义量表的局限。中文侧此前只有「沉浸性」的概念定义，现在有了研究范式与测量工具。；补上晕动这一半：为什么持续虚拟运动会诱发晕动（视觉自我运动与前庭线索冲突）、哪些显示因素会加重不适（V-A 冲突、IPD/VO 失配、低帧率高延迟）、怎么缓解（用户控制移动、限制近距与深度移动、保证帧率）以及「超出深度预算就要做用户测试」。与 final-zh3 的存在感测量合起来，构成「沉浸感怎么测 + 晕动怎么来怎么防」的中文研究基础。"
+   "note": "Chinese lacked evaluation and study design for immersion/presence/cybersickness; turns \"immersion\" into measurable research: first explaining the two-dimensional structure of spatial presence (being there), then giving a complete experimental workflow (measuring traits -> pilot study -> formal study with between-/within-subject variables -> scale measurement -> optional in-depth interviews) and concrete scales (item counts, scoring, reliability), and also discussing limitations of semantic scales—previously Chinese only had conceptual definitions of \"immersion\", and now has research paradigms and measurement instruments; fills in the cybersickness half: why sustained virtual motion induces sickness (conflict between visual self-motion and vestibular cues), which display factors worsen discomfort (V-A conflict, IPD/VO mismatch, low frame rate / high latency), how to mitigate it (user-controlled locomotion, limiting close-range and depth motion, maintaining frame rate), and \"running user tests whenever exceeding the depth budget\". Combined with final-zh3's presence measurement, this forms the Chinese research foundation of \"how to measure immersion + what causes cybersickness and how to prevent it\"."
   }
  ],
  "routes": {
@@ -419,11 +419,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按书的光学/显示章理解透视式 HMD 与虚实对齐，按 tracking 章理解 IMU/光学追踪与延迟。"
+     "read": "Use the optics/display chapters to understand optical see-through HMDs and virtual-real alignment, and the tracking chapters for IMU/optical tracking and latency."
     },
     {
      "source": "en1",
-     "read": "读 interface design 与 human factors 章，设计一个空间交互并评估晕动与可用性。"
+     "read": "Read the interface design and human factors chapters, design a spatial interaction, and evaluate motion sickness and usability."
     }
    ],
    "gaps": []

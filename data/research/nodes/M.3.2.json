@@ -6,7 +6,7 @@
   "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
   "lang": "en",
   "free": true,
-  "covers": "SVD 与 Eckart-Young 低秩逼近、特征值与正定/半正定矩阵、向量与矩阵范数、四类最小二乘解法、谱方法在数据中的应用；不含矩阵函数与扰动分析的完整内容",
+  "covers": "SVD and Eckart-Young low-rank approximation, eigenvalues and positive definite/semidefinite matrices, vector and matrix norms, four types of least-squares solutions, and spectral methods in data applications; does not include complete coverage of matrix functions and perturbation analysis.",
   "verified": true
  },
  "zh_alt": null,

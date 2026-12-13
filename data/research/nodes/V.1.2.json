@@ -2,11 +2,11 @@
  "id": "V.1.2",
  "resource": {
   "tier": "material",
-  "title": "Multimedia Technologies & Applications — Lecture Notes（Hosei University, Jianhua Ma，14 讲 PDF 讲义）",
+  "title": "Multimedia Technologies & Applications — Lecture Notes (Hosei University, Jianhua Ma, 14 PDF lectures)",
   "url": "https://jianhua.cis.k.hosei.ac.jp/course/mm/Lecture_Note.html",
   "lang": "en",
   "free": true,
-  "covers": "14 讲英文讲义：多媒体概念与系统、音频基础、音频编码与标准、图像/视频基础、图像与视频编码（DCT/量化、JPEG、帧内帧间压缩、块运动补偿、H.261/H.263/H.264）、MPEG 标准、高级编码回顾、媒体对象制作、媒体集成与呈现（同步）、媒体保护、媒体检索、互联网媒体分发（流式传输）、IP 电话与视频会议、无线移动多媒体。对应节点里的图像/音频/视频表示、编码压缩、同步、传输与媒体管线；容器格式没有单独讲。",
+  "covers": "14 lectures of English notes: multimedia concepts and systems, audio fundamentals, audio coding and standards, image/video fundamentals, image and video coding (DCT/quantization, JPEG, intra/inter-frame compression, block motion compensation, H.261/H.263/H.264), MPEG standards, advanced coding review, media object authoring, media integration and presentation (synchronization), media protection, media retrieval, internet media delivery (streaming), IP telephony and video conferencing, wireless mobile multimedia. Maps to node topics on image/audio/video representation, coding/compression, synchronization, delivery, and media pipelines; container formats are not covered separately.",
   "verified": true
  },
  "zh_alt": null,

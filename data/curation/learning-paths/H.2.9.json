@@ -2,7 +2,7 @@
  "id": "H.2.9",
  "checkedAt": "2026-11-22",
  "name": "SoC设计与片上互连",
- "description": "片上系统架构与IP复用、处理器与加速器集成、片上总线与AXI协议、片上网络、存储子系统与DMA、时钟与电源域、软硬件协同设计、SoC验证与原型。",
+ "description": "SoC architecture & IP reuse; processor & accelerator integration; on-chip buses & AXI protocol; networks-on-chip; memory subsystems & DMA; clock & power domains; hardware-software co-design; SoC verification & prototyping",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "课程大纲可读：课程概要；数字逻辑电路设计基础（2.1–2.4）；硬件描述语言基础（3.1 Verilog HDL 描述的基本结构、3.2 常量/变量/数据类型、3.3 赋值语句）；数字逻辑电路设计方法（4.1 组合逻辑、4.2 时序逻辑）；微处理器的设计与实现（5.1 加法器与算术逻辑单元、5.2 简化 RISC 处理器设计）与实验（L.1 组合电路 HDL、L.2 时序电路 HDL、L.3 CPU 数据通路的关键模块、L.4 CPU 数据通路整合设计、L.5 CPU 控制器、L.6 CPU 的整合设计与验证）、“关于 Debug：如何构建一个 testbench”“如何在波形窗口观察模块内部的信号”；可编程逻辑器件（6.1 可编程逻辑器件、6.2 现场可编程门阵列）。覆盖处理器集成的一部分（从 ALU 到简化 RISC 处理器、数据通路与控制器整合）与 FPGA 原型、功能验证的一部分（testbench、CPU 整合验证）；不覆盖 SoC 架构与 IP 复用、片上总线/AXI、片上网络、存储子系统与 DMA、时钟与电源域、软硬件协同设计（全课没有这些章节）。",
-   "access": "国家高等教育智慧教育平台课程页免费看简介与逐章大纲；课程在中国大学MOOC 开课（2026/08/31–2027/01/04，18 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Readable course syllabus: Course Overview; Fundamentals of Digital Logic Circuit Design (2.1-2.4); Hardware Description Language Fundamentals (3.1 Basic Structure of Verilog HDL Descriptions, 3.2 Constants/Variables/Data Types, 3.3 Assignment Statements); Digital Logic Circuit Design Methods (4.1 Combinational Logic, 4.2 Sequential Logic); Microprocessor Design and Implementation (5.1 Adders and ALUs, 5.2 Simplified RISC Processor Design) and Labs (L.1 Combinational Circuit HDL, L.2 Sequential Circuit HDL, L.3 Key CPU Datapath Modules, L.4 CPU Datapath Integration Design, L.5 CPU Controller, L.6 CPU Integration Design and Verification), \"About Debug: How to Build a Testbench\", \"How to Observe Internal Module Signals in the Waveform Window\"; Programmable Logic Devices (6.1 Programmable Logic Devices, 6.2 Field-Programmable Gate Arrays). Covers part of processor integration (from ALU to simplified RISC processor, datapath and controller integration), FPGA prototyping, and part of functional verification (testbenches, CPU integration verification); does not cover SoC architecture and IP reuse, on-chip buses/AXI, networks-on-chip, memory subsystems and DMA, clock and power domains, or hardware-software co-design (no such chapters exist in the course).",
+   "access": "Free to view the description and chapter-by-chapter syllabus on the National Smart Education Platform for Higher Education course page; hosted on Chinese University MOOC (2026/08/31–2027/01/04, 18 weeks, in progress), watching videos requires registration, and whether fees apply was not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "电子科技大学（开课高校）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "补物理实现与验证一侧：第1章 集成电路物理设计方法（1.2 数字集成电路设计流程、1.3 设计收敛）；第2章 物理设计建库与验证（2.2 设计规则检查、2.3 电路规则检查、2.4 版图寄生参数提取与设计仿真）；第3章 布图规划和布局（3.1 布图规划和布局、3.2 电源规划、3.3 布局）；第4章 时钟树综合（4.1 时钟信号、4.2 时钟树综合方法、4.3 时钟树设计策略、4.4 时钟树分析）；第5章 布线；第6章 静态时序分析；第9章 低功耗设计技术与物理实施；第10章 芯片设计的最终验证与签核（10.1 时序验证、10.2 物理验证与芯片组装、10.3 逻辑等效验证与 ECO）。对“时钟与电源域”给出物理实现角度（时钟树、电源规划、低功耗实施）；对“SoC 验证与原型”只到签核/物理验证，不含功能验证方法与原型平台。",
-   "access": "智慧教育平台课程页免费看简介与逐章大纲；课程在爱课程（中国大学MOOC）开课（2026/10/19–2026/12/29，11 周），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。课程自述含 DC/ICC/Innovus 实训。",
+   "covers": "Supplements the physical implementation and verification side: Chapter 1 IC Physical Design Methodology (1.2 Digital IC Design Flow, 1.3 Design Closure); Chapter 2 Physical Design Library Creation and Verification (2.2 Design Rule Checking, 2.3 Electrical Rule Checking, 2.4 Layout Parasitic Extraction and Post-Layout Simulation); Chapter 3 Floorplanning and Placement (3.1 Floorplanning and Placement, 3.2 Power Planning, 3.3 Placement); Chapter 4 Clock Tree Synthesis (4.1 Clock Signals, 4.2 CTS Methods, 4.3 Clock Tree Design Strategies, 4.4 Clock Tree Analysis); Chapter 5 Routing; Chapter 6 Static Timing Analysis; Chapter 9 Low-Power Design Techniques and Physical Implementation; Chapter 10 Final Chip Verification and Signoff (10.1 Timing Verification, 10.2 Physical Verification and Chip Assembly, 10.3 Logic Equivalence Checking and ECO). Provides the physical implementation perspective for \"clocking and power domains\" (clock trees, power planning, low-power implementation); for \"SoC verification and prototyping\" it only reaches signoff/physical verification, without functional verification methodology or prototyping platforms.",
+   "access": "Free to view description and chapter-by-chapter syllabus on the Smart Education Platform course page; hosted on iCourse (Chinese University MOOC) (2026/10/19–2026/12/29, 11 weeks), watching videos requires registration, whether fees apply not verified in this round (free set to null); Chinese subtitles not verified. Course description includes DC/ICC/Innovus hands-on training.",
    "publisher": "三江学院（开课高校）；主讲 赵俊霞",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "video",
    "free": null,
    "role": "supplement",
-   "covers": "补时钟与功耗的原理侧：第五章 数字集成电路的功耗（5.1 引言、5.2 动态功耗、5.3 静态功耗、5.4 功耗优化技术）；第九章 时钟技术（9.1 同步时序逻辑的时钟、9.2 时钟偏差和时钟抖动、9.3 时钟分布网络）；第十章 数据通路（10.2 加法器、10.3 乘法器）可作处理器部件的原理补充。课程简介原文写“常见逻辑类型、基本功能单元、重要片内子系统（时钟、电源网络）的工作原理和设计方法”。对“时钟与电源域”给到原理与设计方法（时钟分布网络、功耗优化），但不讲多电压域/电源门控的 SoC 级规划。",
-   "access": "智慧教育平台课程页免费看简介与逐章大纲；课程在中国大学MOOC 开课（2026/07/23–2027/01/12，25 周，开课中），看视频需注册，是否收费本轮未核对（free 记 null）；中文字幕未核对。",
+   "covers": "Supplements the principle side of clocking and power consumption: Chapter 5 Power Consumption of Digital Integrated Circuits (5.1 Introduction, 5.2 Dynamic Power, 5.3 Static Power, 5.4 Power Optimization Techniques); Chapter 9 Clocking Techniques (9.1 Clocking in Synchronous Sequential Logic, 9.2 Clock Skew and Clock Jitter, 9.3 Clock Distribution Networks); Chapter 10 Datapaths (10.2 Adders, 10.3 Multipliers) can supplement processor datapath unit principles. The course overview states \"operating principles and design methods of common logic families, basic functional units, and key on-chip subsystems (clocks, power grids)\". Provides principles and design methods for \"clocking and power domains\" (clock distribution networks, power optimization), but does not cover SoC-level planning of multi-voltage domains or power gating.",
+   "access": "Free to view description and chapter-by-chapter syllabus on the Smart Education Platform course page; hosted on Chinese University MOOC (2026/07/23–2027/01/12, 25 weeks, in progress), watching videos requires registration, whether fees apply not verified in this round (free set to null); Chinese subtitles not verified.",
    "publisher": "清华大学（开课高校）；主讲 李翔宇",
    "reupload": false,
    "evidence": {
@@ -61,13 +61,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Computer System Design: System-on-Chip（Michael J. Flynn, Wayne Luk；Wiley 2011，出版社目录 PDF）",
+   "title": "Computer System Design: System-on-Chip (Michael J. Flynn, Wayne Luk; Wiley 2011, publisher table of contents PDF)",
    "url": "https://www.wiley.com/en-us/Computer+System+Design%3A+System+on+Chip-p-9780470643365",
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "出版社 Contents PDF 逐章逐节可读：1 Introduction to the Systems Approach（1.1 System Architecture: An Overview、1.2 Components of the System: Processors, Memories、1.3 Hardware and Software: Programmability versus Performance、1.4 Processor Architectures、1.5 Memory and Addressing、1.6 System-Level Interconnection—1.6.1 Bus-Based Approach、1.6.2 Network-on-Chip Approach、1.7 An Approach for SOC Design）；2 Chip Basics: Time, Area, Power, Reliability, Configurability（2.2 Cycle Time、2.5 Power、2.7 Reliability、2.8 Configurability）；3 Processors（3.2 Processor Selection for SOC、3.10 VLIW、3.11 Superscalar）；4 Memory Design: System-on-Chip and Board-Based Systems（4.3 Scratchpads and Cache Memory、4.13 SOC (On-Die) Memory Systems、4.14 Board-based (Off-Die) Memory Systems、4.16 Models of Simple Processor–Memory Interaction）；5 Interconnect（5.3 Bus: Basic Architecture、5.4 SOC Standard Buses—5.4.1 AMBA、5.5 Analytic Bus Models、5.6 Beyond the Bus: NOC with Switch Interconnects、5.7 Some NOC Switch Examples、5.8 Layered Architecture and Network Interface Unit）；6 Customization and Configurability（6.4 Customizing Instruction Processors、6.5 Reconfigurable Technologies）；7 Application Studies（7.2 SOC Design Approach、7.4.3 Prototyping）；8 What’s Next。覆盖架构与 IP/组件复用、处理器与定制加速（6.4/6.5）、片上总线与 AMBA、片上网络、存储子系统、时钟（2.2 Cycle Time）与功耗（2.5 Power）、软硬件权衡（1.3）。没有以 AXI 信号/时序命名的小节（AXI 属 5.4.1 AMBA 章内内容），也没有以 DMA 命名的小节（属第 4 章章内内容），这两点按章内内容记 covered 并在 topics 里注明。",
-   "access": "Wiley 在售（价格本轮未核）；Contents PDF 由 Wiley 媒体服务器公开，只核到目录，正文未读。",
+   "covers": "Publisher Contents PDF readable chapter-by-chapter and section-by-section: 1 Introduction to the Systems Approach (1.1 System Architecture: An Overview, 1.2 Components of the System: Processors, Memories, 1.3 Hardware and Software: Programmability versus Performance, 1.4 Processor Architectures, 1.5 Memory and Addressing, 1.6 System-Level Interconnection—1.6.1 Bus-Based Approach, 1.6.2 Network-on-Chip Approach, 1.7 An Approach for SOC Design); 2 Chip Basics: Time, Area, Power, Reliability, Configurability (2.2 Cycle Time, 2.5 Power, 2.7 Reliability, 2.8 Configurability); 3 Processors (3.2 Processor Selection for SOC, 3.10 VLIW, 3.11 Superscalar); 4 Memory Design: System-on-Chip and Board-Based Systems (4.3 Scratchpads and Cache Memory, 4.13 SOC (On-Die) Memory Systems, 4.14 Board-based (Off-Die) Memory Systems, 4.16 Models of Simple Processor–Memory Interaction); 5 Interconnect (5.3 Bus: Basic Architecture, 5.4 SOC Standard Buses—5.4.1 AMBA, 5.5 Analytic Bus Models, 5.6 Beyond the Bus: NOC with Switch Interconnects, 5.7 Some NOC Switch Examples, 5.8 Layered Architecture and Network Interface Unit); 6 Customization and Configurability (6.4 Customizing Instruction Processors, 6.5 Reconfigurable Technologies); 7 Application Studies (7.2 SOC Design Approach, 7.4.3 Prototyping); 8 What’s Next. Covers architecture and IP/component reuse, processors and custom acceleration (6.4/6.5), on-chip buses and AMBA, network-on-chip, memory subsystems, clocking (2.2 Cycle Time) and power (2.5 Power), and hardware-software tradeoffs (1.3). There are no subsections explicitly named for AXI signals/timing (AXI is covered inside section 5.4.1 AMBA), nor a subsection named DMA (covered inside Chapter 4); both are marked covered as in-chapter content and noted under topics.",
+   "access": "For sale by Wiley (price unchecked in this round); Contents PDF publicly available from the Wiley media server; only TOC verified, body text unread.",
    "publisher": "Wiley（Michael J. Flynn, Wayne Luk）",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "免费讲次页逐讲列出：1. Introduction to System-on-Chip；2. SoC Codesign, CoSpecs and SystemC Overview；3. JPEG Compression using SystemC；4. SoC Architecture and Co-design；5. Basics of SOC and IC；6. SoC-Platforms and DE1-SoC Design Methods for SoC Project and Labs；7. Network-on-Chip Interconnection Structures Part-1；8. Network-on-Chip Router Micro-architecture Part-2；9. Introduction to Bus-Interconnection / On-Chip Buses - Overview；10. On-Chip Bus-Interconnection Structures；11. SoC CPUs and Processor Selection；12. Bus and NoC Interconnect Models；13. (a) SoC Verification。补软硬件协同设计（2/4 讲，含 SystemC 与 co-specification）、片上总线与 NoC（7–10、12）、处理器选择（11）、SoC 验证（13）与 FPGA 原型平台（6 讲 DE1-SoC 设计方法与 lab）。AXI 协议细节页面上未单独成讲。",
-   "access": "多伦多都会大学课程站公开访问，lecture notes（half notes）可直接下载，无需登录；英文。课程站另有 Course Outline、Labs-Projects、Problem Sets 与样卷。",
+   "covers": "Free lecture page lists each lecture explicitly: 1. Introduction to System-on-Chip; 2. SoC Codesign, CoSpecs and SystemC Overview; 3. JPEG Compression using SystemC; 4. SoC Architecture and Co-design; 5. Basics of SOC and IC; 6. SoC-Platforms and DE1-SoC Design Methods for SoC Project and Labs; 7. Network-on-Chip Interconnection Structures Part-1; 8. Network-on-Chip Router Micro-architecture Part-2; 9. Introduction to Bus-Interconnection / On-Chip Buses - Overview; 10. On-Chip Bus-Interconnection Structures; 11. SoC CPUs and Processor Selection; 12. Bus and NoC Interconnect Models; 13. (a) SoC Verification. Supplements hardware/software co-design (Lectures 2/4, including SystemC and co-specification), on-chip buses and NoCs (7–10, 12), processor selection (11), SoC verification (13), and FPGA prototyping platforms (Lecture 6 DE1-SoC design methods and labs). AXI protocol details do not have a standalone lecture on the page.",
+   "access": "Publicly accessible on the Toronto Metropolitan University course site; lecture notes (half notes) are directly downloadable without login; English. Course site also includes Course Outline, Labs-Projects, Problem Sets, and sample exams.",
    "publisher": "Toronto Metropolitan University（Gul N. Khan 课程站）",
    "reupload": false,
    "evidence": {
@@ -97,7 +97,7 @@
  ],
  "topics": [
   {
-   "topic": "片上系统架构与IP复用",
+   "topic": "SoC architecture & IP reuse",
    "stage": "core",
    "zh": [],
    "en": [
@@ -112,10 +112,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文三门课都没有 SoC 架构章：电子科大只到处理器与 FPGA，三江学院是物理实现，清华是电路与片内子系统；架构与 IP 复用只能走英文。"
+   "note": "None of the three Chinese courses have an SoC architecture chapter: UESTC stops at processors and FPGAs, Sanjiang University covers physical implementation, and Tsinghua covers circuits and on-chip subsystems; architecture and IP reuse must rely on English."
   },
   {
-   "topic": "处理器与加速器集成",
+   "topic": "processor & accelerator integration",
    "stage": "core",
    "zh": [
     {
@@ -136,10 +136,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文那门课是“自己搭一个简化 RISC 处理器并上 FPGA”，没有加速器（定制指令/可重构单元）与多核集成；英文教材第 6 章专门讲定制指令与可重构功能单元。"
+   "note": "That Chinese course is \"building a simplified RISC processor yourself onto an FPGA\", without accelerators (custom instructions / reconfigurable units) or multicore integration; English textbook Ch. 6 specifically covers custom instructions and reconfigurable functional units."
   },
   {
-   "topic": "片上总线与AXI协议",
+   "topic": "on-chip buses & AXI protocol",
    "stage": "core",
    "zh": [],
    "en": [
@@ -154,10 +154,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两门英文材料到“AMBA 标准总线 + 总线模型”这一层；AXI 的信道/时序细节在目录里没有单列小节，属 AMBA 章内内容（未逐页核对）。中文侧没有总线协议课程。"
+   "note": "Both English materials go up to the level of \"AMBA standard bus + bus models\"; AXI channel/timing details are not listed as separate subsections in the table of contents and belong inside the AMBA chapter (not verified page by page). There is no bus-protocol course on the Chinese side."
   },
   {
-   "topic": "片上网络",
+   "topic": "networks-on-chip",
    "stage": "core",
    "zh": [],
    "en": [
@@ -172,10 +172,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文两侧都成章/成讲；中文侧没有 NoC 教学内容（B 站与平台课程都只有行业文章层面）。"
+   "note": "Both English sources have full chapters/lectures; Chinese has no NoC instructional content (Bilibili and platform courses only reach industry-article level)."
   },
   {
-   "topic": "存储子系统与DMA",
+   "topic": "memory subsystems & DMA",
    "stage": "core",
    "zh": [],
    "en": [
@@ -185,10 +185,10 @@
      "extent": "covered"
     }
    ],
-   "note": "目录里存储子系统成章（片上/板级存储、scratchpad 与 cache、处理器-存储交互模型），DMA 没有独立小节、属章内内容（未逐页核对）；中文三门课都没有片上存储子系统章节。"
+   "note": "The TOC has a full chapter on the memory subsystem (on-chip/board-level memory, scratchpad and cache, processor–memory interaction models), while DMA has no standalone subsection and belongs inside the chapter (not verified page by page); none of the three Chinese courses has an on-chip memory-subsystem chapter."
   },
   {
-   "topic": "时钟与电源域",
+   "topic": "clock & power domains",
    "stage": "core",
    "zh": [
     {
@@ -209,10 +209,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文两侧互补：清华给时钟分布网络与功耗原理，三江学院给时钟树综合与电源规划的物理实现；英文教材在第 2 章的 Cycle Time 与 Power 两节，没有“电源域/多电压域”专节（属章内内容）。"
+   "note": "The two Chinese sides complement each other: Tsinghua provides clock distribution networks and power principles, while Sanjiang University provides physical implementation of clock tree synthesis and power planning; the English textbook covers them in the Cycle Time and Power sections of Ch. 2, without a dedicated section on \"power domains / multi-voltage domains\" (covered within the chapter)."
   },
   {
-   "topic": "软硬件协同设计",
+   "topic": "hardware-software co-design",
    "stage": "core",
    "zh": [],
    "en": [
@@ -227,10 +227,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文有 co-specification + SystemC 的整套讲次（含 JPEG 例子）；中文三门课没有协同设计内容。"
+   "note": "English has a full set of lectures on co-specification + SystemC (including a JPEG example); the three Chinese courses have no co-design content."
   },
   {
-   "topic": "SoC验证与原型",
+   "topic": "SoC verification & prototyping",
    "stage": "core",
    "zh": [
     {
@@ -252,11 +252,11 @@
     },
     {
      "source": "en1",
-     "section": "7.4.3 Prototyping（3-D Graphics Processors 应用研究里的原型章节）",
+     "section": "7.4.3 Prototyping (prototyping section in the 3-D Graphics Processors application study)",
      "extent": "covered"
     }
    ],
-   "note": "中文只有 FPGA 上的功能验证（testbench/整合验证）与后端签核（时序/物理/等效验证），没有 UVM/验证方法学与原型平台；英文 COE838 有 SoC Verification 讲次与 DE1-SoC 平台 lab。"
+   "note": "Chinese only has functional verification on FPGA (testbench/integration verification) and back-end signoff (timing/physical/equivalence verification), without UVM/verification methodology or prototyping platforms; English COE838 has SoC Verification lectures and DE1-SoC platform labs."
   }
  ],
  "routes": {
@@ -277,13 +277,13 @@
     }
    ],
    "gaps": [
-    "片上系统架构与IP复用",
-    "处理器与加速器集成",
-    "片上总线与AXI协议",
-    "片上网络",
-    "存储子系统与DMA",
-    "软硬件协同设计",
-    "SoC验证与原型"
+    "SoC architecture & IP reuse",
+    "processor & accelerator integration",
+    "on-chip buses & AXI protocol",
+    "networks-on-chip",
+    "memory subsystems & DMA",
+    "hardware-software co-design",
+    "SoC verification & prototyping"
    ]
   },
   "en": {
@@ -291,11 +291,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按教材主线读：第 1 章系统方法（1.1 架构总览、1.2 处理器/存储器组件、1.3 软硬件权衡、1.5 存储与寻址、1.6.1 总线、1.6.2 NoC、1.7 SoC 设计方法）→ 第 2 章芯片基础（2.2 Cycle Time、2.5 Power）→ 第 3 章处理器选择（3.2/3.10/3.11）→ 第 4 章存储设计（4.3 scratchpad 与 cache、4.13 片上存储系统、4.16 处理器-存储交互模型）→ 第 5 章互连（5.3 总线基础、5.4 SOC 标准总线/5.4.1 AMBA、5.5 总线模型、5.6–5.8 NoC）→ 第 6 章定制与可重构（6.4 定制指令、6.5 可重构功能单元）→ 第 7 章应用研究（7.2 SoC 设计方法、7.4.3 原型）。"
+     "read": "Follow the textbook's main thread: Ch. 1 system-level approach (1.1 architecture overview, 1.2 processor/memory components, 1.3 hardware-software trade-offs, 1.5 memory and addressing, 1.6.1 buses, 1.6.2 NoC, 1.7 SoC design methodology) → Ch. 2 chip basics (2.2 Cycle Time, 2.5 Power) → Ch. 3 processor selection (3.2/3.10/3.11) → Ch. 4 memory design (4.3 scratchpad and cache, 4.13 on-chip memory systems, 4.16 processor-memory interaction models) → Ch. 5 interconnects (5.3 bus basics, 5.4 SoC standard buses/5.4.1 AMBA, 5.5 bus models, 5.6–5.8 NoC) → Ch. 6 customization and reconfigurability (6.4 custom instructions, 6.5 reconfigurable functional units) → Ch. 7 application studies (7.2 SoC design methodology, 7.4.3 prototyping)."
     },
     {
      "source": "en2",
-     "read": "配合课程讲次练手：2–4 讲 co-design/Cospecs 与 SystemC（用 JPEG 例子把软硬件划分写一遍）→ 6 讲 DE1-SoC 平台与 lab 做原型 → 7–8 讲 NoC 结构与路由器微架构 → 9–10 讲片上总线 → 11 讲处理器选择 → 12 讲总线与 NoC 互连模型（算延迟/吞吐）→ 13 讲 SoC Verification。"
+     "read": "Practice alongside the course lectures: Lectures 2–4 co-design/Cospecs and SystemC (write out a hardware/software partitioning using the JPEG example) → Lecture 6 DE1-SoC platform and lab prototyping → Lectures 7–8 NoC topologies and router microarchitecture → Lectures 9–10 on-chip buses → Lecture 11 processor selection → Lecture 12 bus and NoC interconnect models (calculate latency/throughput) → Lecture 13 SoC Verification."
     }
    ],
    "gaps": []
@@ -361,51 +361,51 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "片上系统架构与IP复用",
+   "topic": "SoC architecture & IP reuse",
    "source": "en1",
-   "reason": "中文课程里没有 SoC 架构章：电子科大 ASIC 课到处理器与 FPGA 为止，三江学院是物理实现，清华是电路与片内子系统；平台检索“片上系统”无课程，B 站无对应高校课，中文 SoC 教材目录（出版社 503、高校 OPAC 前端渲染）取不到。英文教材第 1 章（1.1 架构总览、1.2 组件、1.7 SoC 设计方法）与第 6.3 节定制化总览是成章内容。",
+   "reason": "The Chinese courses have no SoC architecture chapter: UESTC's ASIC course stops at processors and FPGAs, Sanjiang University covers physical implementation, and Tsinghua covers circuits and on-chip subsystems; platform searches for \"System-on-Chip\" returned no courses, Bilibili has no corresponding university course, and Chinese SoC textbook tables of contents could not be retrieved (publisher returned 503; university OPAC uses client-side rendering). English textbook Ch. 1 (1.1 architecture overview, 1.2 components, 1.7 SoC design methodology) and Section 6.3 (customization overview) provide chapter-level coverage.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "处理器与加速器集成",
+   "topic": "processor & accelerator integration",
    "source": "en1",
-   "reason": "中文只有电子科大那门课的“简化 RISC 处理器设计 + 数据通路/控制器整合实验”，没有加速器（定制指令、可重构单元）与多核集成；其余中文课程不涉及。英文教材第 6 章 Customization and Configurability 专门讲定制指令识别与可重构功能单元，第 3 章讲 SoC 处理器选择。",
+   "reason": "Chinese sources have only the UESTC course's \"simplified RISC processor design + datapath/controller integration lab,\" lacking accelerators (custom instructions, reconfigurable units) and multicore integration; other Chinese courses do not cover it. Chapter 6 Customization and Configurability of the English textbook specifically covers custom instruction identification and reconfigurable functional units, and Chapter 3 covers SoC processor selection.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "片上总线与AXI协议",
+   "topic": "on-chip buses & AXI protocol",
    "source": "en2",
-   "reason": "中文没有片上总线课程（平台与 B 站检索均无），中文 SoC 教材目录不可核。英文 COE838 第 9、10、12 讲就是片上总线互连结构与总线模型，Flynn & Luk 5.3/5.4（含 5.4.1 AMBA）成章。",
+   "reason": "No Chinese on-chip bus courses were found (neither on the platform nor via Bilibili search), and tables of contents for Chinese SoC textbooks could not be verified. English COE838 Lectures 9, 10, and 12 cover on-chip bus interconnect structures and bus models, and Flynn & Luk 5.3/5.4 (including 5.4.1 AMBA) cover them in dedicated chapters.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "片上网络",
+   "topic": "networks-on-chip",
    "source": "en1",
-   "reason": "中文侧只有行业文章与论文层面的 NoC 讨论（电子工程专辑、期刊论文），没有课程或教材目录可核。英文教材 1.6.2、5.6–5.8 与 COE838 第 7、8、12 讲都是 NoC 的成章内容（含路由器微架构与互连模型）。",
+   "reason": "On the Chinese side, only industry-article and research-paper discussions of NoC exist (EETimes China, journal papers), with no verifiable course or textbook TOC. Sections 1.6.2 and 5.6–5.8 of the English textbook and COE838 Lectures 7, 8, and 12 provide full-chapter NoC coverage (including router microarchitecture and interconnect models).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "存储子系统与DMA",
+   "topic": "memory subsystems & DMA",
    "source": "en1",
-   "reason": "中文三门课都不讲片上存储子系统（scratchpad/cache 与处理器-存储交互模型），也没有 DMA 章节；平台检索“片上系统/SOC”无课程。英文教材第 4 章 Memory Design: System-on-Chip and Board-Based Systems 成章（4.3、4.13、4.14、4.16）。",
+   "reason": "None of the three Chinese courses cover on-chip memory subsystems (scratchpad/cache and processor-memory interaction models) or DMA chapters; platform searches for \"System-on-Chip / SoC\" returned no courses. Chapter 4 Memory Design: System-on-Chip and Board-Based Systems of the English textbook provides full chapter coverage (4.3, 4.13, 4.14, 4.16).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "软硬件协同设计",
+   "topic": "hardware-software co-design",
    "source": "en2",
-   "reason": "中文课程没有协同设计讲次（电子科大是纯硬件 HDL 流程，三江学院是后端物理实现）。英文 COE838 第 2、3、4 讲是 SoC Codesign/CoSpecs + SystemC（含 JPEG 压缩例子）。",
+   "reason": "The Chinese courses have no hardware-software codesign lectures (UESTC follows a pure hardware HDL flow, and Sanjiang University focuses on back-end physical implementation). English COE838 Lectures 2, 3, and 4 cover SoC Codesign/CoSpecs + SystemC (including a JPEG compression example).",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "SoC验证与原型",
+   "topic": "SoC verification & prototyping",
    "source": "en2",
-   "reason": "中文只有 FPGA 功能验证（testbench 与 CPU 整合验证）与后端签核（时序/物理/等效验证），没有验证方法学（UVM）与原型平台的课程内容。英文 COE838 第 13 讲 SoC Verification、第 6 讲 DE1-SoC 平台与 lab 正好覆盖这两块。",
+   "reason": "Chinese sources cover only FPGA functional verification (testbenches and CPU integration verification) and back-end signoff (timing/physical/equivalence verification), lacking course content on verification methodology (UVM) and prototyping platforms. English COE838 Lecture 13 SoC Verification and Lecture 6 DE1-SoC platform and lab cover both areas.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

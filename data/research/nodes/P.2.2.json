@@ -2,11 +2,11 @@
  "id": "P.2.2",
  "resource": {
   "tier": "website",
-  "title": "Stanford CS107: Computer Organization & Systems（Autumn 2026 课程网站，lectures + assignments + labs 公开）",
+  "title": "Stanford CS107: Computer Organization & Systems (Autumn 2026 course website, lectures + assignments + labs public)",
   "url": "https://web.stanford.edu/class/cs107/",
   "lang": "en",
   "free": true,
-  "covers": "逐讲核对：02 Unix and C、03 Integers, Bits and Bytes、04–05 Bitwise Operators、06–07 Chars and C Strings（含 buffer overflow 与安全）、08 Introduction to Pointers、09 Stack and Heap、10 Heap Wrap, Generics and void *、11–12 Generics, void*, and Function Pointers、13–17 x86-64（寄存器、ALU、条件码与控制流）；配套 Assign0 Intro to Unix and C、Assign2 C Strings、Assign3 A Heap of Fun（自己写 malloc）、Assign4 Into the void*，以及 GDB/Valgrind/Callgrind 指南。对应节点的内存布局、指针、栈/堆生命周期与系统/Unix 接口。链接与单独编译（linking）讲得较少（见 notes）。",
+  "covers": "Lecture-by-lecture verification: 02 Unix and C, 03 Integers, Bits and Bytes, 04–05 Bitwise Operators, 06–07 Chars and C Strings (including buffer overflow and security), 08 Introduction to Pointers, 09 Stack and Heap, 10 Heap Wrap, Generics and void *, 11–12 Generics, void*, and Function Pointers, 13–17 x86-64 (registers, ALU, condition codes, and control flow); accompanied by Assign0 Intro to Unix and C, Assign2 C Strings, Assign3 A Heap of Fun (implementing malloc yourself), Assign4 Into the void*, and GDB/Valgrind/Callgrind guides. Maps to memory layout, pointers, stack/heap lifetimes, and system/Unix interfaces in the node. Linking and separate compilation receive less coverage (see notes).",
   "verified": true
  },
  "zh_alt": null,

@@ -2,12 +2,12 @@
  "id": "H.4.5",
  "resource": {
   "tier": "website",
-  "title": "Lessons In Industrial Automation · Chapter 4: Basics of Programmable Logic Controllers (PLCs)（control.com 开放教材，Tony R. Kuphaldt 体系）",
+  "title": "Lessons In Industrial Automation · Chapter 4: Basics of Programmable Logic Controllers (PLCs) (control.com open textbook, Tony R. Kuphaldt series)",
   "url": "https://control.com/textbook/programmable-logic-controllers/",
   "lang": "en",
   "free": true,
-  "access": "control.com 网站免费在线阅读，标注 “Published under the terms and conditions of the Creative Commons Attribution 4.0 International Public License”，可下载 PDF 版，无需注册",
-  "covers": "本章页面列表原文：Overview、Examples of PLC Systems、Input/Output (I/O) Capabilities of PLCs、Logic Programming in PLCs、Memory Maps and I/O Addressing、Ladder Diagram (LD) Programming Contacts and Coils、Ladder Diagram (LD) Structure Commands、Human-Machine Interfaces (HMIs)、How to Teach Yourself PLC Programming。Overview 正文讲了输入设备-控制器-输出设备三段结构、PLC 作为继电器控制替代的历史、梯形图（Ladder Diagram）的来历、典型输入（手开关、过程开关、传感器、4-20 mA 变送器、热电偶、应变片）与输出（灯、电磁阀、继电器线圈、电机接触器、调节阀、变频器）设备。对应简介的 PLC 硬件与 I/O、梯形图编程、传感器与执行器接线、HMI。不覆盖：扫描周期没有独立页面、IEC 61131-3 的其他语言（ST/FBD/SFC）、定时器与计数器在页面列表里没有单独标题（可能在 LD Structure Commands 内，未逐页核对）、顺序控制、工业现场总线、SCADA、安全联锁都不在本章页面列表里。",
+  "access": "Free online reading on control.com, labeled \"Published under the terms and conditions of the Creative Commons Attribution 4.0 International Public License\", PDF version downloadable, no registration required.",
+  "covers": "Verbatim page list for this chapter: Overview, Examples of PLC Systems, Input/Output (I/O) Capabilities of PLCs, Logic Programming in PLCs, Memory Maps and I/O Addressing, Ladder Diagram (LD) Programming Contacts and Coils, Ladder Diagram (LD) Structure Commands, Human-Machine Interfaces (HMIs), How to Teach Yourself PLC Programming. The Overview body explains the three-stage structure (input devices–controller–output devices), the history of PLCs as replacements for relay control, the origin of Ladder Diagrams, and typical input devices (hand switches, process switches, sensors, 4–20 mA transmitters, thermocouples, strain gauges) and output devices (indicator lamps, solenoid valves, relay coils, motor contactors, control valves, variable frequency drives). Maps to PLC hardware & I/O, ladder logic programming, sensor/actuator wiring, and HMI in the overview. Not covered in this chapter's page list: scan cycle as a standalone page, other IEC 61131-3 languages (ST/FBD/SFC), timers and counters as separate headings (possibly inside LD Structure Commands, not checked page by page), sequential control, industrial fieldbuses, SCADA, or safety interlocks.",
   "publisher": "",
   "subtitles": "",
   "verified": true

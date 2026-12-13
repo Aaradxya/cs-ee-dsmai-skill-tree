@@ -2,11 +2,11 @@
  "id": "M.7.2",
  "resource": {
   "tier": "website",
-  "title": "EE364a: Convex Optimization I (Stephen Boyd, Stanford University) — 全套讲义、习题与 CVXPY 教程",
+  "title": "EE364a: Convex Optimization I (Stephen Boyd, Stanford University) — full set of lecture notes, problem sets, and CVXPY tutorials",
   "url": "https://web.stanford.edu/class/ee364a/",
   "lang": "en",
   "free": true,
-  "covers": "课程主页免费给出全套讲义 PDF（'The full set of slides is available as one PDF file here'）、CVXPY 教程、以及凸优化应用专题讲义（stochastic programming、chance constrained optimization、filter design、L1 方法、convex-concave procedure）。官方 catalog description 覆盖：凸集/凸函数/凸优化问题、凸分析基础、最小二乘与 LP/QP/SDP、最优性条件、对偶理论、内点法、应用。正好对应节点的凸集凸函数、对偶、KKT（'optimality conditions' 与对偶理论章节）、内点方法；近端方法只部分涉及（EE364b 更完整，主页有链接）。",
+  "covers": "Course homepage freely provides the complete set of lecture slide PDFs ('The full set of slides is available as one PDF file here'), CVXPY tutorials, and special-topic slides on convex optimization applications (stochastic programming, chance constrained optimization, filter design, L1 methods, convex-concave procedure). Official catalog description covers: convex sets/convex functions/convex optimization problems, foundations of convex analysis, least squares and LP/QP/SDP, optimality conditions, duality theory, interior-point methods, and applications. Directly matches the node's convex sets and functions, duality, KKT ('optimality conditions' and duality theory chapters), and interior-point methods; proximal methods are only partially touched on (EE364b is more complete and linked from the homepage).",
   "verified": true
  },
  "zh_alt": null,
@@ -67,8 +67,8 @@
      "quote": "MATH 173A. Optimization Methods for Data Science I … Introduction to convexity: convex sets, convex functions; geometry of hyperplanes … Linear and quadratic programming: optimality conditions; duality … Prerequisites: MATH 20C or MATH 31BH and MATH 18 or 31AH. ／ MATH 20C. … Vector geometry, vector functions and their derivatives. Partial differentiation. Maxima and minima. Double integration. Prerequisites: … MATH 20B"
     }
    ],
-   "reason": "UCSD MATH 173A 是一门凸优化课（凸集/凸函数、支撑超平面、线性与二次规划的最优性条件、对偶、内点法），官方先修写 MATH 20C（或 31BH）与 MATH 18/31AH；而 MATH 20C 的官方描述正是偏微分、极值与二重积分。凸性判定、梯度/Hessian、二阶条件用到的就是 M.1.4.1 的内容。",
-   "limits": "节点收录的 Stanford EE364a 先修原文只写「Good knowledge of linear algebra (as in EE263) and probability」，不要求微积分；Berkeley EE 227BT 的原文只要 Mathematics 54 与 Statistics 2。所以这条边的课程证据只有 MATH 173A。映射只取 MATH 20C 的偏微分部分（M.1.4.1），不扩成 M.1.4.4（多元积分）或整门微积分。"
+   "reason": "UCSD MATH 173A is a convex optimization course (convex sets/functions, supporting hyperplanes, optimality conditions for linear and quadratic programming, duality, interior-point methods) whose official prerequisites list MATH 20C (or 31BH) and MATH 18/31AH; MATH 20C's official description covers partial differentiation, extrema, and double integrals. Convexity checks, gradients/Hessians, and second-order conditions directly use M.1.4.1 content.",
+   "limits": "Stanford EE364a included at the node only states \"Good knowledge of linear algebra (as in EE263) and probability\" without requiring calculus; Berkeley EE 227BT only requires Mathematics 54 and Statistics 2. Thus MATH 173A is the sole course evidence for this edge. The mapping only takes the partial differentiation portion of MATH 20C (M.1.4.1) and does not expand to M.1.4.4 (multivariable integration) or all of calculus."
   }
  ],
  "prereq_recheck": "2026-11-01 对无直接 required 映射的边重新读官方原文；采用 required_evidence 的结构化来源，历史 extra_prereqs 仅作为检索线索。"

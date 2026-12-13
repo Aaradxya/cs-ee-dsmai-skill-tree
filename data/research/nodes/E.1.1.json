@@ -6,8 +6,8 @@
   "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/",
   "lang": "en",
   "free": true,
-  "access": "MIT OpenCourseWare 免费开放，无需注册；页面提供完整讲义（Lecture Notes）、开放教材（Open Textbook）、作业与解答、考试与演示视频",
-  "covers": "按大纲原文覆盖：静态与动态电磁场、能量与功率；介质内部与界面上的场与波（对应反射与折射）；空间与传输线中的辐射和传播；传输线（含失配与调谐）；波导与隐失波；谐振器；导线/口径/阵列天线；光学与声学器件类比。即简介的 8 个知识点都有对应。不含深入的波导模场数值求解与复杂谐振腔设计",
+  "access": "Free and open on MIT OpenCourseWare, no registration required; page provides full Lecture Notes, Open Textbook, assignments with solutions, exams, and demo videos.",
+  "covers": "Per the original syllabus, covers: static and dynamic electromagnetic fields, energy and power; fields and waves inside media and at boundaries (corresponding to reflection and refraction); radiation and propagation in space and transmission lines; transmission lines (including mismatch and tuning); waveguides and evanescent waves; resonators; wire/aperture/array antennas; and optical and acoustic device analogies—matching all 8 topics in the summary. Does not include in-depth numerical solving of waveguide mode fields or complex cavity resonator design.",
   "publisher": "",
   "subtitles": "",
   "verified": true

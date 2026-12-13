@@ -10,8 +10,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第一部分：点集拓扑基础、单纯形与单纯复形、单纯链群与单纯同调；第二部分：从数据构建复形、持续同调、Z2 上的持续同调及计算、持续同调算法实践（调包实现）。",
-   "access": "作者个人网站公开 PDF，含中文目录与正文；需要点集拓扑、线性代数与证明基础；无影片。",
+   "covers": "Part 1: Point-set topology basics, simplices and simplicial complexes, simplicial chain groups and simplicial homology; Part 2: Constructing complexes from data, persistent homology, persistent homology over Z2 and its computation, practical implementation of persistent homology algorithms (using existing libraries).",
+   "access": "Public PDF on the author's personal website, including Chinese TOC and body text; requires point-set topology, linear algebra, and proof background; no videos.",
    "publisher": "齐天博（tianboqi.github.io）",
    "evidence": {
     "url": "https://tianboqi.github.io/files/tda.pdf",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "supplement",
-   "covers": "面向非拓扑专业的 TDA 入门：把代数拓扑部分理论封装成黑箱，解释输入、输出、背景与动机；作为点云与持续同调的直观补充。",
-   "access": "B 站免费观看，暑期课 4 讲（本页为第一讲，约 1 小时 44 分），中文授课；PPT 与视频可通过简介里的百度网盘获取；讲课者为个人账号（非学校官方）；字幕未核对。",
+   "covers": "Introduction to TDA for non-topologists: encapsulates algebraic topology theory as a black box while explaining inputs, outputs, background, and motivation; serves as an intuitive supplement to point clouds and persistent homology.",
+   "access": "Free to watch on Bilibili, 4-lecture summer course (this page is Lecture 1, approx. 1h 44m), taught in Chinese; slides and videos available via Baidu Netdisk in the description; lecturer uses a personal account (not university-official); subtitles unchecked.",
    "publisher": "B 站账号“阿斯特里克”（166 粉）。依据：视频页简介是讲课人自述——“这是一期非正式的拓扑数据分析（Topological Data Analysis, TDA）暑期课的录像……前置知识只需要线性代数……欢迎在评论区留言讨论。PPT 及视频下载可用以下度盘链接”“暑期课共四次……如果想与我合作可以私信聊”；页面版权位标“未经作者授权，禁止转载”。属讲课人本人发布自己的暑期课录像（4 讲合集），不是第三方转载；账号为个人账号，非学校官方号。",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV18z4y137Lv/",
@@ -43,13 +43,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Introduction to Topological Data Analysis — ETH Zürich 讲义（FS 2026）",
+   "title": "Introduction to Topological Data Analysis — ETH Zürich lecture notes (FS 2026)",
    "url": "https://ti.inf.ethz.ch/ew/courses/TDA26/Script.pdf",
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "点集／度量空间、代数基础、同调（单纯复形、链、边界映射、同调群、奇异同调）、持续同调（过滤、持久模、条形码、配对与矩阵约化）、点云复形（Čech／Vietoris–Rips、Delaunay／Alpha）、持续图距离与稳定性（bottleneck／Wasserstein、interleaving 距离与稳定性定理）、Reeb 图与 Mapper、最优生成元、多参数持续。",
-   "access": "ETH 课程站直接公开整本讲义 PDF（FS 2026 版），无需登录；无影片；只需线性代数，不要求先修拓扑。",
+   "covers": "Point-set/metric spaces, algebraic foundations, homology (simplicial complexes, chains, boundary maps, homology groups, singular homology), persistent homology (filtrations, persistence modules, barcodes, pairing and matrix reduction), point-cloud complexes (Čech/Vietoris–Rips, Delaunay/Alpha), persistence diagram distances and stability (bottleneck/Wasserstein, interleaving distance and stability theorems), Reeb graphs and Mapper, optimal generators, and multiparameter persistence.",
+   "access": "ETH course site directly publishes the full lecture notes PDF (FS 2026 edition), no login required; no videos; requires only linear algebra, no topology prerequisite.",
    "publisher": "ETH Zürich（P. Schnider / L. Slot / S. Weber）",
    "evidence": {
     "url": "https://ti.inf.ethz.ch/ew/courses/TDA26/Script.pdf",
@@ -60,13 +60,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "ETH Zürich TDA 课程 Chapter 6: Distances and Stability（PDF，2025 版讲义）",
+   "title": "ETH Zürich TDA course Chapter 6: Distances and Stability (PDF, 2025 edition lecture notes)",
    "url": "https://ti.inf.ethz.ch/ew/courses/TDA25/Chapter6.pdf",
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "整章讲持续同调的距离与稳定性：6.1 Distance Metrics on Persistence Diagrams、6.1.1 Bottleneck Distance（定义 6.2：db(Dgm_p(F),Dgm_p(G)) := inf_π sup_x ||x−π(x)||₁，先证明它是度量）、Hausdorff 距离、以及后续的稳定性定理（把过滤函数的扰动与条形码/图的距离联系起来）。",
-   "access": "ETH 课程站免费 PDF，无注册；英文；数学排版 PDF。",
+   "covers": "The entire chapter covers distances and stability in persistent homology: 6.1 Distance Metrics on Persistence Diagrams, 6.1.1 Bottleneck Distance (Definition 6.2: db(Dgm_p(F),Dgm_p(G)) := inf_π sup_x ||x−π(x)||₁, first proving it is a metric), Hausdorff distance, and the subsequent stability theorems (relating perturbations of filtration functions to distances between barcodes/diagrams).",
+   "access": "Free PDF on an ETH course site, no registration required; in English; mathematically typeset PDF.",
    "publisher": "ETH Zürich（TDA 课程教学团队，2025 版讲义）",
    "reupload": false,
    "official_search": "",
@@ -85,8 +85,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "主课学会持续图后，读第五节，区分函数扰动与点云扰动；用给定误差上界估算持续图变化。此短文补稳定性的陈述、意义和应用，不替代全课，也不承诺完整证明。",
-   "access": "作者官方中文正文免费；定位为专题入门讲解。",
+   "covers": "After learning persistence diagrams in the main course, read Section 5 to distinguish function perturbations from point-cloud perturbations and estimate diagram changes using given error upper bounds. This short article supplements the statement, meaning, and application of stability; it does not replace a full course or provide complete proofs.",
+   "access": "Author's official Chinese body text free; positioned as a topic-focused introductory explanation.",
    "publisher": "作者或出版社官方来源",
    "evidence": {
     "url": "https://faculty.sdu.edu.cn/ziyunpeng/zh_CN/article/1895214/content/9669.htm",
@@ -98,7 +98,7 @@
  ],
  "topics": [
   {
-   "topic": "单纯复形与同调",
+   "topic": "Simplicial complexes & homology",
    "stage": "core",
    "zh": [
     {
@@ -114,10 +114,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文齐天博第 2 章从单纯形、链群到同调群完整讲；英文 ETH 讲义的同调章节对应，并多讲奇异同调。"
+   "note": "Chinese Qi Tianbo Ch. 2 teaches thoroughly from simplices and chain groups to homology groups; English ETH notes' homology chapter corresponds and additionally covers singular homology."
   },
   {
-   "topic": "持续同调与条形码",
+   "topic": "persistent homology & barcodes",
    "stage": "core",
    "zh": [
     {
@@ -138,10 +138,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文齐天博第 3 章有持续同调与 Z2 计算，暑期课只作直观补充；英文 ETH 讲义有 filtration／barcode／matrix reduction 的完整处理。"
+   "note": "Chinese Qi Tianbo Ch. 3 covers persistent homology and Z2 computation, with the summer course serving only as an intuitive supplement; English ETH notes give a complete treatment of filtration/barcode/matrix reduction."
   },
   {
-   "topic": "点云的多尺度拓扑结构",
+   "topic": "multi-scale topological structure of point clouds",
    "stage": "core",
    "zh": [
     {
@@ -157,10 +157,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文讲义从数据构建复形并做多尺度持续同调；英文 ETH 讲义另列 Čech／VR／Delaunay／Alpha 复形。"
+   "note": "Chinese lecture notes construct complexes from data and perform multiscale persistent homology; English ETH notes separately list Čech/VR/Delaunay/Alpha complexes."
   },
   {
-   "topic": "拓扑摘要的稳定性",
+   "topic": "stability of topological summaries",
    "stage": "core",
    "zh": [
     {
@@ -181,7 +181,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文主讲义明确没有稳定性与 Reeb/Mapper；暑期课只有一讲入门，未见稳定性定理。此项中文标 partial，不假报 covered；英文 ETH 讲义有完整章节。；补充同语言具体教学章节，与既有主课组合学习。"
+   "note": "The main Chinese lecture notes explicitly lack stability and Reeb/Mapper; the summer school only has one introductory lecture without stability theorems. This item is marked partial in Chinese rather than falsely claiming covered; English ETH lecture notes have complete chapters.; Added specific same-language instructional chapters to study alongside the existing main course."
   }
  ],
  "routes": {
@@ -232,7 +232,7 @@
     },
     {
      "source": "r7-en1",
-     "read": "读 Chapter 6 的 6.1/6.1.1：先按定义 6.2 手算两个小的持久图之间的 bottleneck distance，再读稳定性定理部分，弄清过滤函数扰动 ≤ε 时条形码距离 ≤ε 的含义。"
+     "read": "Read Chapter 6 (6.1/6.1.1): first compute the bottleneck distance between two small persistence diagrams by hand per Definition 6.2, then read the stability theorem section to understand what barcode distance ≤ε means when the filtration function is perturbed by ≤ε."
     }
    ],
    "gaps": []
@@ -348,7 +348,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "拓扑数据分析",
- "description": "单纯复形与同调、持续同调与条形码、点云的多尺度拓扑结构；拓扑摘要的稳定性。",
+ "description": "Simplicial complexes & homology; persistent homology & barcodes; multi-scale topological structure of point clouds; stability of topological summaries",
  "applied_additions": [
   "review/main-additions/M.4.5.json",
   "review/pi-additions/M.4.5.json",

@@ -10,8 +10,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "GPIO 输入/输出、OLED 调试、EXTI 外部中断、TIM 定时中断/输出比较/PWM/输入捕获/编码器、ADC、DMA、USART 串口、I2C/SPI、STLINK 下载；以 STM32 裸机 C 为主线。",
-   "access": "B 站免费；2023 版，标题标“中文字幕”，未核实是人工还是自动字幕；配套资料在 jiangxiekeji.com 免费下载。",
+   "covers": "GPIO input/output, OLED debugging, EXTI external interrupts, TIM timer interrupts/output compare/PWM/input capture/encoders, ADC, DMA, USART serial, I2C/SPI, STLINK flashing; centered on bare-metal C on STM32.",
+   "access": "Free on Bilibili; 2023 edition, title indicates \"Chinese subtitles\" (not verified whether manual or auto-generated); companion materials free to download at jiangxiekeji.com.",
    "publisher": "江协科技",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1th411z7sn",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": null,
    "role": "supplement",
-   "covers": "ARM 处理器编程模型与 Keil4 实验；uC/OS-II 任务管理、同步通信、中断、时间与内存管理；可补中断/资源管理概念。",
-   "access": "视频需注册选课，按学期开放，认证证书收费。",
+   "covers": "ARM processor programming model and Keil4 labs; uC/OS-II task management, synchronization & communication, interrupts, time and memory management; supplements interrupt/resource management concepts.",
+   "access": "Videos require registration and course enrollment, open by term, verified certificates are paid.",
    "publisher": "电子科技大学",
    "evidence": {
     "url": "https://www.icourse163.org/course/UESTC-1206862805",
@@ -39,13 +39,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "Embedded Systems - Shape The World（Valvano & Yerraballi, UT Austin，免费在线教材 + 视频）",
+   "title": "Embedded Systems - Shape The World (Valvano & Yerraballi, UT Austin, free online textbook + videos)",
    "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "基本概念、电子学、数字逻辑、C、微控制器端口（GPIO）、设计与调试流程、开关/LED、数组与功能调试、FSM、UART、中断（定时器/SysTick）、DAC、ADC、LCD、IoT；每章配 EE319K lab 与视频。",
-   "access": "作者电子教材免费；实践需教材指定 Cortex-M 板卡或兼容仿真环境；英文。",
+   "covers": "Basic concepts, electronics, digital logic, C, microcontroller ports (GPIO), design and debugging workflow, switches/LEDs, arrays and functional debugging, FSMs, UART, interrupts (timers/SysTick), DAC, ADC, LCD, and IoT; each chapter is paired with an EE319K lab and videos.",
+   "access": "Author's e-textbook free; hands-on labs require the textbook-specified Cortex-M board or a compatible simulation environment; in English.",
    "publisher": "Jonathan Valvano & Ramesh Yerraballi, University of Texas at Austin",
    "evidence": {
     "url": "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/",
@@ -61,8 +61,8 @@
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "调试：第 3 章 DAP 仿真器下载程序、第 43 章 MDK 编译过程及文件类型全解、第 44 章在 SRAM 中调试代码（调试版本、分散加载文件、中断向量表配置）、第 45–46 章读写内部 FLASH 及其读写保护；资源限制：第 15 章启动文件详解（Stack 栈、Heap 堆、向量表、用户堆栈初始化）、RAM/FLASH 容量与启动方式。",
-   "access": "野火官方文档站免费在线阅读，全中文；配套开发板与例程，无需注册。",
+   "covers": "Debugging: Ch. 3 DAP emulator program downloading, Ch. 43 complete guide to MDK compilation process and file types, Ch. 44 debugging code in SRAM (debug builds, scatter-loading files, interrupt vector table configuration), Ch. 45–46 reading/writing internal FLASH and its read/write protection; Resource constraints: Ch. 15 detailed guide to startup files (Stack, Heap, vector table, user stack/heap initialization), RAM/FLASH capacity, and boot modes.",
+   "access": "EmbedFire official documentation site is free to read online, fully in Chinese; paired with dev boards and example code, no registration required.",
    "publisher": "野火电子（embedfire）",
    "reupload": false,
    "evidence": {
@@ -91,10 +91,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都从 GPIO 输入/输出开始。"
+   "note": "Both sides start from GPIO input/output."
   },
   {
-   "topic": "定时器",
+   "topic": "timers",
    "stage": "core",
    "zh": [
     {
@@ -106,14 +106,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Chapter 12 Interrupts（SysTick/定时器）",
+     "section": "Chapter 12 Interrupts (SysTick/timers)",
      "extent": "covered"
     }
    ],
-   "note": "中文定时器章节更细（PWM/输入捕获/编码器）。"
+   "note": "The Chinese timer chapter is more detailed (PWM / input capture / encoder)."
   },
   {
-   "topic": "中断",
+   "topic": "interrupts",
    "stage": "core",
    "zh": [
     {
@@ -129,10 +129,10 @@
      "extent": "covered"
     }
    ],
-   "note": "两侧都讲中断向量、优先级与 ISR。"
+   "note": "Both sides teach interrupt vectors, priorities, and ISRs."
   },
   {
-   "topic": "外设",
+   "topic": "peripherals",
    "stage": "core",
    "zh": [
     {
@@ -148,10 +148,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文外设种类更多（DMA/I2C/SPI）；英文有 DAC/LCD。"
+   "note": "Chinese covers a wider variety of peripherals (DMA/I2C/SPI); English includes DAC/LCD."
   },
   {
-   "topic": "裸机程序",
+   "topic": "bare-metal programming",
    "stage": "core",
    "zh": [
     {
@@ -163,14 +163,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.5 C、Ch.6 端口、各章 lab（无 OS）",
+     "section": "Ch. 5 C, Ch. 6 Ports, chapter labs (no OS)",
      "extent": "covered"
     }
    ],
-   "note": "两侧都不依赖 RTOS。"
+   "note": "Neither side relies on an RTOS."
   },
   {
-   "topic": "调试与资源限制",
+   "topic": "debugging & resource constraints",
    "stage": "core",
    "zh": [
     {
@@ -191,7 +191,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文有调试手段但没有 RAM/Flash/功耗预算的系统讨论；英文有设计流程与功能调试章。；江协科技课只有 OLED 显示调试和 STLINK 下载两处（旧记录 partial），既没讲调试器/断点/分散加载，也没讲 RAM/FLASH/栈堆预算；野火这两章把“怎么调（仿真器、SRAM 调试、分散加载）”和“资源怎么算（启动文件栈堆、FLASH 容量、读写保护）”都讲成可操作步骤，正好补上该知识点。"
+   "note": "Chinese had debugging techniques without systematic discussion of RAM/Flash/power budgets; English has chapters on design flow and functional debugging; Jiangxiekeji's course only touched on OLED display debugging and STLINK downloading (old record partial), covering neither debugger/breakpoints/scatter-loading nor RAM/Flash/stack-heap budgets; these two Wildfire chapters turn \"how to debug (emulator, SRAM debugging, scatter-loading)\" and \"how to budget resources (startup-file stack/heap, Flash capacity, read/write protection)\" into actionable steps, filling this knowledge point cleanly."
   }
  ],
  "routes": {
@@ -214,7 +214,7 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按第 5–14 章学 C/端口/调试/FSM/UART/中断/DAC/ADC，完成 EE319K 对应 lab。"
+     "read": "Study Ch. 5–14 covering C/ports/debugging/FSMs/UART/interrupts/DAC/ADC, completing the corresponding EE319K labs."
     }
    ],
    "gaps": []
@@ -251,7 +251,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "单片机与微控制器",
- "description": "GPIO、定时器、中断、外设、裸机程序、调试与资源限制。",
+ "description": "GPIO; timers; interrupts; peripherals; bare-metal programming; debugging & resource constraints",
  "applied_additions": [
   "review/pi-additions/H.3.1.json@f4bc0ee885"
  ]

@@ -1,19 +1,19 @@
 {
  "id": "S.5.2",
  "name": "系统安全研究与安全测量",
- "description": "漏洞成因、缓解设计、可复现实验、网络测量与安全经济学。",
+ "description": "Vulnerability root causes; mitigation design; reproducible experiments; network measurement & security economics",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "Security Engineering: A Guide to Building Dependable Distributed Systems, 3rd ed.（Ross Anderson；作者主页按章免费 PDF）",
+   "title": "Security Engineering: A Guide to Building Dependable Distributed Systems, 3rd ed. (Ross Anderson; free chapter-by-chapter PDFs on author's homepage)",
    "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
    "tier": "book",
    "free": true,
    "role": "primary",
-   "covers": "Ch.1 What is Security Engineering、Ch.2 Who is the Opponent、Ch.4 Protocols、Ch.6 Access Control、Ch.8 Economics（安全经济学）、Ch.10 Boundaries、Ch.12 Banking and Bookkeeping、Ch.14 Monitoring and Metering（测量与监测）、Ch.15 Nuclear Command and Control、Ch.17 Biometrics（错误率度量）、Ch.18 Physical Tamper Resistance，以及后段 Secure Systems Development/Assurance、Network Attack and Defence 等章。",
-   "access": "作者主页按章免费下载 PDF（第 3 版），无需注册；印刷版在 Wiley/Amazon 出售。英文。",
+   "covers": "Ch.1 What is Security Engineering, Ch.2 Who is the Opponent, Ch.4 Protocols, Ch.6 Access Control, Ch.8 Economics (security economics), Ch.10 Boundaries, Ch.12 Banking and Bookkeeping, Ch.14 Monitoring and Metering, Ch.15 Nuclear Command and Control, Ch.17 Biometrics (error rate metrics), Ch.18 Physical Tamper Resistance, plus later chapters on Secure Systems Development/Assurance, Network Attack and Defence, etc.",
+   "access": "Free chapter-by-chapter PDF downloads on the author's homepage (3rd ed.), no registration required; print edition sold on Wiley/Amazon. In English.",
    "publisher": "Ross Anderson / Cambridge University Press（第 3 版）",
    "evidence": {
     "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "MIT 6.858 Computer Systems Security（OCW）· labs 与论文阅读",
+   "title": "MIT 6.858 Computer Systems Security (OCW) · labs and paper readings",
    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "7 个 lab（缓冲区溢出、符号执行、Web 安全、网络等）与论文阅读清单，提供“可复现实验”的具体做法：环境隔离、实验步骤、结果对比。",
-   "access": "OCW 免费公开 lab 说明与讲义；无自动评分。英文。",
+   "covers": "7 labs (buffer overflow, symbolic execution, web security, networking, etc.) and a paper reading list, providing concrete practices for \"reproducible experiments\": environment isolation, lab steps, and result comparison.",
+   "access": "Free lab instructions and lecture notes on OCW; no auto-grading. In English.",
    "publisher": "MIT / Prof. Nickolai Zeldovich",
    "evidence": {
     "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/pages/calendar/",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "按测量架构、测量对象、流量与资源开销分析 SDN 的测量方法与评价指标，带参考文献；是中文“网络测量”综述，不含实验流程与安全经济学。",
-   "access": "期刊原站公开中文全文（HTML/PDF）免费；需网络与统计基础。",
+   "covers": "Analyzes SDN measurement methods and evaluation metrics across measurement architectures, measurement targets, and traffic/resource overhead, with references; this is a Chinese survey on \"network measurement\" and does not include experimental workflows or security economics.",
+   "access": "Public Chinese full text (HTML/PDF) free on the journal's original website; requires networking and statistics fundamentals.",
    "publisher": "《软件学报》/ 戴冕、程光、周余阳",
    "evidence": {
     "url": "https://www.jos.org.cn/html/2019/6/5832.htm",
@@ -63,8 +63,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第7章 网络攻击（踩点/扫描/缓冲区溢出/DoS/僵尸网络）与第8章 防护（防火墙/IDS/蜜罐/应急响应）：给出漏洞成因与缓解手段的中文描述，但没有研究级的可复现实验与度量设计。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "Chapter 7 Network Attacks (footprinting/scanning/buffer overflow/DoS/botnets) and Chapter 8 Defense (firewalls/IDS/honeypots/incident response): provides Chinese descriptions of vulnerability causes and mitigation measures, but lacks research-grade reproducible experiments and metric design.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec08.pdf",
@@ -72,7 +72,7 @@
     "finding": "infoSec08 目录列 7.3 缓冲区溢出攻击与防范、7.4 拒绝服务、7.5 僵尸网络、8.1 防火墙技术、8.2 入侵检测技术、8.3 蜜罐技术、8.4 应急响应技术。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认章节表列出“7 网络与系统攻击技术”“8 网络与系统安全防护技术”，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：相关课件只有学生上传 PDF，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed chapter table lists \"7 Network and System Attack Techniques\" and \"8 Network and System Security Defense Techniques,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for relevant slides, only student-uploaded PDFs exist; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.5.2.json",
     "review/main-additions/S.5.2.json"
@@ -86,8 +86,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第7章 操作系统安全：攻击对象为内存管理/进程管理/I-O 管理，第二节基础防御方案（W^X、NX/DEP、ASLR），第四节高级系统保护方案（控制流完整性、指针完整性），并把“未考虑不合法输入、随机化程度不够”总结为设计缺陷；第3章 基本机制：移动目标防御（“动态＋异构”，本质是“通过增加系统的随机性和不可预测性来防范网络攻击”“增加攻击者的攻击成本”，分动态网络/平台/环境/软件/数据五个层次）、拟态防御（“动态＋异构＋冗余”，扰乱攻击链、使攻击代价倍增），以及沙箱/入侵容忍/可信计算/零信任等机制的取舍。",
-   "access": "免费 GitHub 仓库，PDF 直接下载，无需注册；简体中文；团队自述为“大幅精简”版 PPT。",
+   "covers": "Ch. 7 Operating System Security: attack targets include memory management/process management/I-O management; Section 2 covers basic defenses (W^X, NX/DEP, ASLR), Section 4 covers advanced system protections (control-flow integrity, pointer integrity), and summarizes 'failure to account for invalid inputs and insufficient randomness' as design flaws; Ch. 3 Basic Mechanisms: moving target defense ('dynamic + heterogeneous', whose essence is 'preventing cyberattacks by increasing system randomness and unpredictability' and 'raising attacker cost', across five layers: dynamic network/platform/environment/software/data), mimic defense ('dynamic + heterogeneous + redundant', disrupting attack chains and multiplying attack cost), and trade-offs among sandboxing, intrusion tolerance, trusted computing, Zero Trust, and related mechanisms.",
+   "access": "Free GitHub repository, direct PDF download, no registration required; Simplified Chinese; described by the team as \"heavily abridged\" PPTs.",
    "publisher": "清华大学“网络空间安全导论”课程团队（GitHub 组织 Cybersecurity-THU）",
    "reupload": false,
    "evidence": {
@@ -105,8 +105,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "中文成体系的网络测量教材：全书 13 章，按「测量算法、测量工具、开源数据」三条线组织，内容含网络流量测量方法与分类、加密流量测量（加密协议分析、加密与非加密流量识别）、恶意流量测量、流量仿真、公共数据集等；把测量对象、测量方法、工具与公开数据放在同一框架里讲，正好补中文侧「网络测量」这一半（此前只有一篇 SDN 测量综述）。",
-   "access": "需购买（正版中文教材）。本轮只核到图书馆馆藏记录（香港理工大学 JULAC 联合目录）给出的书名、并列英文名与 13 章内容摘要，未核到出版社目录页、定价与出版年，也未购买或阅读正文；作者一般署为程光等（东南大学网络测量团队），但该馆藏记录未显示责任者字段，本轮未据以断定。",
+   "covers": "Structured Chinese textbook on network measurement: 13 chapters organized along three threads—'measurement algorithms, measurement tools, and open-source datasets'—covering network traffic measurement methods and taxonomy, encrypted traffic measurement (encrypted protocol analysis, encrypted vs. unencrypted traffic identification), malicious traffic measurement, traffic simulation, public datasets, etc.; unifies measurement targets, methods, tools, and public datasets in one framework, neatly filling the 'network measurement' half on the Chinese side (previously covered only by a single SDN measurement survey).",
+   "access": "Requires purchase (licensed Chinese textbook). Only a library catalog record (Hong Kong Polytechnic University JULAC union catalog) was verified in this round, giving the book title, parallel English title, and 13-chapter content summary; publisher TOC page, list price, and publication year were not verified, and main text was neither purchased nor read. Authorship is generally attributed to Guang Cheng et al. (Southeast University network measurement team), though that catalog record did not display the statement-of-responsibility field and no attribution is asserted solely from it.",
    "publisher": "中文教材《网络测量学》，出版社与出版年本轮未核实（馆藏记录未显示）",
    "reupload": false,
    "evidence": {
@@ -124,8 +124,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "把安全实验的「环境固定 + 步骤脚本化」做成可直接照做的流程：Vulhub 是「开源的、即开即用的漏洞靶场环境集合」，全部环境基于 Docker compose 制作，「只需一条命令即可快速启动用于安全研究、学习或演示的漏洞环境」；给出完整操作链——装 Docker → git clone → cd 到某个 CVE 目录 → docker compose up -d 启动 → 按该目录 README 的复现步骤操作 → docker compose down -v 清理；并提示内存/架构限制与「不要用于生产」。这解决的是复现实验最容易崩的一环：环境与依赖不再靠口口相传，而是容器化的可重建快照。",
-   "access": "免费开源（GitHub，中文 README 与英文 README 并存），无需注册；中文；仓库内含 CVE 目录与每环境 README。注意：仓库面向漏洞复现，不含实验日志规范、随机性控制与 artifact 评审流程；使用需遵守其「仅用于测试与教学」的声明。",
+   "covers": "Turns \"environment pinning + scripted steps\" for security experiments into a directly repeatable workflow: Vulhub is an \"open-source, out-of-the-box collection of vulnerable target environments\", all built with Docker Compose so \"a single command quickly spins up a vulnerable environment for security research, learning, or demos\"; provides the full operational chain—install Docker → git clone → cd into a CVE directory → docker compose up -d to start → follow the directory's README reproduction steps → docker compose down -v to clean up—while noting memory/architecture constraints and \"do not use in production\". This solves the most fragile part of reproducing experiments: environments and dependencies no longer rely on word of mouth, but on containerized, rebuildable snapshots.",
+   "access": "Free and open-source (GitHub, with both Chinese and English READMEs), no registration required; in Chinese; repo includes CVE directories and per-environment READMEs. Note: targets vulnerability reproduction and omits experiment logging standards, randomness control, and artifact review workflows; use must comply with its \"for testing and educational purposes only\" notice.",
    "publisher": "Vulhub（vulhub/vulhub，开源项目）",
    "reupload": false,
    "evidence": {
@@ -143,8 +143,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第7章从信息经济学、博弈论进入安全投入与激励分析；配既有清华流量测量课件，覆盖测量与安全经济学组合项。",
-   "access": "正版中文纸书；出版社公开目录已核对，完整正文需购买。本轮未购买或通读正文。",
+   "covers": "Chapter 7 approaches security investment and incentive analysis from information economics and game theory; paired with existing Tsinghua traffic measurement slides, this covers the measurement and security economics combination.",
+   "access": "Licensed Chinese print book; publisher's public table of contents verified, complete text requires purchase. Not purchased or read end-to-end in this round.",
    "publisher": "出版社官方图书页面",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/bookscenter/bookcatalog?id=03008201",
@@ -161,8 +161,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "第14–17页介绍柠檬市场、信息安全市场中的信息不对称、网络外部性和厂商/用户安全激励；属于概念导入。",
-   "access": "教师公开中文课件免费，文字提取有字体编码问题，本轮渲染核对第14–17页。2016年经济学专讲链接404，未用它证明覆盖；完整模型仍可配中文付费教材。",
+   "covers": "Pages 14–17 introduce the market for lemons, information asymmetry in information security markets, network externalities, and vendor/user security incentives; serves as a conceptual introduction.",
+   "access": "Instructor's public Chinese slides are free; text extraction had font-encoding issues, so pages 14–17 were verified by rendering in this round. The 2016 special lecture on economics link is 404 and was not used to prove coverage; complete models can still be paired with a paid Chinese textbook.",
    "publisher": "孙惠平，北京大学公开课程",
    "reupload": false,
    "evidence": {
@@ -175,7 +175,7 @@
  ],
  "topics": [
   {
-   "topic": "漏洞成因",
+   "topic": "Vulnerability root causes",
    "stage": "core",
    "zh": [
     {
@@ -187,19 +187,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.2 Who is the Opponent、Ch.12 Banking and Bookkeeping 等真实系统失效剖析",
+     "section": "Ch. 2 Who is the Opponent, Ch. 12 Banking and Bookkeeping, and other real-world system failure analyses",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Lec 2–3 控制流劫持与缓冲区溢出",
+     "section": "Lec 2–3 Control-flow hijacking and buffer overflows",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "缓解设计",
+   "topic": "mitigation design",
    "stage": "core",
    "zh": [
     {
@@ -216,7 +216,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.10 Boundaries、Ch.18 Tamper Resistance 及 Secure Systems Development/Assurance 章",
+     "section": "Ch. 10 Boundaries, Ch. 18 Tamper Resistance, and Secure Systems Development/Assurance chapters",
      "extent": "covered"
     },
     {
@@ -225,10 +225,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到“有哪些防范手段”，没有按攻击面/成本/可用性做缓解方案取舍的设计训练。；旧结论说中文只列防范手段、没有按攻击面/成本做取舍的设计训练。这两章正好给出“取舍”的两端：一端是具体缓解机制及其对应攻击面（W^X 挡代码注入、ASLR 挡固定地址跳转、CFI/指针完整性挡控制流劫持与任意写），另一端是把“提高攻击者成本/降低自身收益”作为设计目标（移动目标防御靠动态异构增加成本、拟态防御靠冗余与异构使攻击代价倍增），可以据此做“同一攻击面上多种缓解的成本—收益”比较。"
+   "note": "Chinese only listed \"what mitigations exist\", without design training on trading off mitigations by attack surface/cost/usability; an earlier conclusion stated Chinese only listed mitigations without attack-surface/cost tradeoff training. These two chapters provide both ends of the \"tradeoff\": one end covers concrete mitigation mechanisms and their target attack surfaces (W^X blocks code injection, ASLR blocks fixed-address jumps, CFI/pointer integrity block control-flow hijacking and arbitrary writes), and the other treats \"raising attacker cost / lowering own risk\" as a design objective (moving-target defense increases cost via dynamic heterogeneity, mimic defense multiplies attack cost via redundancy and heterogeneity), enabling \"cost–benefit\" comparisons across multiple mitigations on the same attack surface."
   },
   {
-   "topic": "可复现实验",
+   "topic": "reproducible experiments",
    "stage": "core",
    "zh": [
     {
@@ -245,14 +245,14 @@
    "en": [
     {
      "source": "en2",
-     "section": "Lab 1–7（隔离环境、步骤说明、结果对比）",
+     "section": "Lab 1–7 (isolated environments, step-by-step instructions, result comparisons)",
      "extent": "covered"
     }
    ],
-   "note": "中文没有“环境固定→步骤脚本化→结果可复现→artifact 共享”的实验教学。；此前中文这一条只有「无实验流程内容」。Vulhub 正好补上「环境固定」与「步骤脚本化」两环：环境用 Docker compose 固化成可重建快照，一条命令重建，复现步骤写在每个环境目录的 README 里，跑完 down -v 清理保证可重复；配合既有 r7-zh1（清华课程第 12 章的配套测量实验，给出原论文与开源代码、采集→特征→检测→评估的流程与评估口径），中文侧就凑齐了「环境固定 → 步骤脚本化 → 结果可复现 → 代码/数据共享」四环。代价是这一组合横跨两份材料：Vulhub 只管环境与步骤，日志规范与随机性控制仍要靠一般实验纪律。"
+   "note": "Chinese lacked experimental instruction on \"fixing environments -> scripting steps -> reproducible results -> sharing artifacts\"; previously this Chinese item only had \"no experimental workflow content\". Vulhub neatly supplies \"fixing environments\" and \"scripting steps\": environments are pinned as rebuildable Docker Compose snapshots (rebuilt with one command), reproduction steps are in each directory's README, and down -v cleans up for repeatability; paired with existing r7-zh1 (companion measurement labs in Ch. 12 of Tsinghua's course, providing original papers, open-source code, and the capture->features->detection->evaluation workflow and metrics), Chinese assembles all four links: \"fixed environment -> scripted steps -> reproducible results -> code/data sharing\". The tradeoff is spanning two resources: Vulhub handles only environment and steps, while logging discipline and randomness control still rely on general experimental rigor."
   },
   {
-   "topic": "网络测量与安全经济学",
+   "topic": "network measurement & security economics",
    "stage": "core",
    "zh": [
     {
@@ -288,7 +288,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只有网络测量综述（且限于 SDN），没有安全经济学（攻击成本/防御投入/激励）的内容。；只覆盖“网络测量”这一半：把面向安全的测量拆成“流量特征—分析算法—分析目标”三要素，说明特征选择决定系统能力上限，并比较专家规则与机器学习两类检测算法在覆盖面与误报上的差别；配套实验（含原论文与开源代码）给出可复现的测量流程（采集→特征→检测/指纹→评估）。“安全经济学”一半中文无可登记材料，故本知识点整体记 partial。；「网络测量」这一半中文已有教材级材料：一本 13 章的中文《网络测量学》把测量算法、测量工具、开源数据并列，并覆盖流量测量分类、加密流量识别与恶意流量测量、流量仿真与公共数据集，比此前只有一篇 SDN 测量综述要成体系。但本轮只核到馆藏记录的内容摘要，未核到出版社目录与正文，且该书是否讲到「面向安全的测量如何服务于攻防决策」无法确认，故只记 partial。；本书补安全经济学这一半；测量方法、数据与实验仍用既有r7-zh1第12章。两份中文材料组合覆盖，未把书目目录当作免费正文。；补到了免费经济学导入，但未把四张导入课件判成完整的安全经济学教学。"
+   "note": "Chinese only had network-measurement surveys (and limited to SDN) without content on security economics (attack cost/defense investment/incentives); covers only the \"network measurement\" half: breaking security-oriented measurement into three elements—\"traffic features, analysis algorithms, analysis goals\"—showing that feature selection bounds system capability, comparing rule-based vs. ML detection algorithms on coverage and false positives, and providing reproducible measurement workflows (capture -> features -> detection/fingerprinting -> evaluation) via companion labs (with original papers and open-source code). The \"security economics\" half has no registerable Chinese material, so the overall item is rated partial; Chinese already has textbook-level material for the \"network measurement\" half: a 13-chapter Chinese book Network Measurement places measurement algorithms, measurement tools, and open datasets side by side and covers traffic measurement taxonomy, encrypted traffic identification, malicious traffic measurement, traffic simulation, and public datasets—much more systematic than a single SDN measurement survey. However, this round only verified library catalog abstracts rather than publisher TOCs or body text, and cannot confirm whether the book explains \"how security-oriented measurement informs attack-defense decisions\", so it remains partial; this book fills in the security economics half, while measurement methods, data, and labs continue using existing r7-zh1 Ch. 12. Combining both Chinese materials provides coverage without treating a catalog TOC as free body text; found a free economics primer, but did not count four intro slides as complete security-economics instruction."
   }
  ],
  "routes": {
@@ -339,15 +339,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Ch.1–2 建立威胁与对手模型，Ch.12/Ch.15 读真实系统失效案例，提炼漏洞成因。"
+     "read": "Use Ch. 1–2 to establish threat and adversary models, and read real-world system failure case studies in Ch. 12/Ch. 15 to extract root causes of vulnerabilities."
     },
     {
      "source": "en1",
-     "read": "读 Ch.8 Economics 与 Ch.14 Monitoring and Metering，做一次“防御投入 vs 攻击成本”的量化估算。"
+     "read": "Read Ch. 8 Economics and Ch. 14 Monitoring and Metering, and perform a quantitative estimate of \"defense investment vs. attack cost\"."
     },
     {
      "source": "en2",
-     "read": "按 Lab 1–7 复现缓冲区溢出/沙箱等实验，固定环境与脚本，输出可复现的 artifact 说明。"
+     "read": "Reproduce Labs 1–7 such as buffer overflow and sandboxing, pin the environment and scripts, and produce reproducible artifact documentation."
     }
    ],
    "gaps": []

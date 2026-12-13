@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing（Fall 2026 课程站，逐讲 PDF 讲义 + Why3）",
+   "title": "CMU 15-414 Bug Catching: Automated Program Verification and Testing (Fall 2026 course site, per-lecture PDF notes + Why3)",
    "url": "https://www.cs.cmu.edu/~15414/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Fall 2026 Schedule 逐条核对：8/27 Contracts、9/1 Data Structures、9/3 Arrays and Ghosts、9/8 Semantics、9/10 Semantics in Why3、9/15 Dynamic Logic、9/17 Loops（循环不变式）、9/22 Arrays、9/24 Induction、9/29 Convergence、10/1 Predicate Transformers、10/8 Sequent Calculus、10/20 Certificates、11/5 Linear Temporal Logic、11/10 LTL Model Checking、11/12 Branching Time Properties、11/17 CTL Model Checking、11/19 Software and Bounded Model Checking、12/1 Real World Verification。覆盖契约、Hoare 逻辑（Dynamic Logic/predicate transformers）、不变式、时序逻辑与状态空间（模型检查）；没有抽象解释讲次。",
-   "access": "免费公开课表与讲义 pdf 链接，无需注册；作业用 Why3 写机器检查的验证代码。",
+   "covers": "Fall 2026 Schedule verified item by item: 8/27 Contracts, 9/1 Data Structures, 9/3 Arrays and Ghosts, 9/8 Semantics, 9/10 Semantics in Why3, 9/15 Dynamic Logic, 9/17 Loops (loop invariants), 9/22 Arrays, 9/24 Induction, 9/29 Convergence, 10/1 Predicate Transformers, 10/8 Sequent Calculus, 10/20 Certificates, 11/5 Linear Temporal Logic, 11/10 LTL Model Checking, 11/12 Branching Time Properties, 11/17 CTL Model Checking, 11/19 Software and Bounded Model Checking, 12/1 Real World Verification. Covers contracts, Hoare logic (Dynamic Logic/predicate transformers), invariants, temporal logic, and state space (model checking); no lecture on abstract interpretation.",
+   "access": "Free public schedule and lecture note PDF links, no registration required; assignments use Why3 to write machine-checked verification code.",
    "publisher": "Carnegie Mellon University（15-414 教学团队）",
    "evidence": {
     "url": "https://www.cs.cmu.edu/~15414/schedule.html",
@@ -27,8 +27,8 @@
    "tier": "material",
    "free": true,
    "role": "primary",
-   "covers": "第一卷《逻辑基础》与第二卷《编程语言基础》：第二卷讲操作语义、霍尔逻辑（前置/后置条件、循环不变式）与静态类型系统，全部用 Coq 证明脚本；覆盖契约式规格、Hoare 逻辑与不变式。不含抽象解释、时序逻辑与模型检查。",
-   "access": "免费在线阅读，无需注册；需安装 Rocq/Coq 做练习。",
+   "covers": "Volume 1 Logical Foundations and Volume 2 Programming Language Foundations: Volume 2 covers operational semantics, Hoare logic (pre-/post-conditions, loop invariants), and static type systems, all in Coq proof scripts; covers contract-based specifications, Hoare logic, and invariants. Does not include abstract interpretation, temporal logic, or model checking.",
+   "access": "Free online reading, no registration required; requires installing Rocq/Coq for exercises.",
    "publisher": "Benjamin C. Pierce 等（UPenn），中文译者项目",
    "evidence": {
     "url": "https://rocq-zh.github.io/SF-zh/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "以区间分析为例：有界半格、合并操作与变换函数；格的高度过高导致不收敛；加宽 widening（降低格的高度/按变化趋势猜测）与变窄 narrowing；伽罗瓦连接（Galois connection）D,⊆ ⇋α/γ 虚,⊑ 的定义与 α/γ 的单调性、γ∘α 与 α∘γ 的包含关系；由伽罗瓦连接定义程序分析的安全性（具体域=执行踪迹集合、抽象域=分析结果、α X = ⊔_{x∈X} β(x)、γ 甲 = {x | β x ⊑ 甲}）；函数的安全抽象、最佳抽象（α∘f∘γ = 子）与精确抽象的区别；用最小上界引理证明 α X ⊑ 甲 ⇔ X ⊆ γ 甲。",
-   "access": "免费 PDF（课程站公开讲义），无需注册；简体中文（数学符号较多）。",
+   "covers": "Uses interval analysis as a running example: bounded semilattices, join operations, and transfer functions; infinite ascending chains (excessive lattice height) causing non-convergence; widening (reducing lattice height / extrapolating trends) and narrowing; definition of a Galois connection (D, ⊆) ⇋_{α/γ} (A, ⊑), monotonicity of α/γ, and containment properties of γ∘α and α∘γ; defining soundness of program analysis via Galois connections (concrete domain = sets of execution traces, abstract domain = analysis results, α X = ⊔_{x∈X} β(x), γ a = {x | β(x) ⊑ a}); sound abstractions of functions and the distinction between best abstraction (α∘f∘γ = f^#) and exact abstraction; proving α X ⊑ a ⇔ X ⊆ γ a via the least-upper-bound lemma.",
+   "access": "Free PDF (public lecture notes on a course site), no registration required; Simplified Chinese (heavy mathematical notation).",
    "publisher": "熊英飞（北京大学计算机学院副教授），北京大学《软件分析技术》2025 秋",
    "reupload": false,
    "official_search": "",
@@ -59,13 +59,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Static Program Analysis（Anders Møller & Michael I. Schwartzbach，Aarhus University，免费在线教材）",
+   "title": "Static Program Analysis (Anders Møller & Michael I. Schwartzbach, Aarhus University, free online textbook)",
    "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "第 6 章 Widening（6.1 Interval Analysis、6.2 Widening and Narrowing）；第 12 章 Abstract Interpretation（12.1 A Collecting Semantics for TIP、12.2 Abstraction and Concretization 起）；前言说明全书覆盖 lattice theory、dataflow analysis、fixed-point algorithms、widening/narrowing、path sensitivity、relational analysis、interprocedural/context sensitivity、pointer analysis，以及 “key concepts of semantics-based abstract interpretation”。",
-   "access": "免费在线 PDF 全书（约 39 万字符），无需注册；英文。",
+   "covers": "Ch. 6 Widening (6.1 Interval Analysis, 6.2 Widening and Narrowing); Ch. 12 Abstract Interpretation (starting from 12.1 A Collecting Semantics for TIP, 12.2 Abstraction and Concretization); the preface states the book covers lattice theory, dataflow analysis, fixed-point algorithms, widening/narrowing, path sensitivity, relational analysis, interprocedural/context sensitivity, pointer analysis, and 'key concepts of semantics-based abstract interpretation'.",
+   "access": "Free online full-book PDF (approx. 390k characters), no registration required; in English.",
    "publisher": "Anders Møller & Michael I. Schwartzbach（Aarhus University）",
    "reupload": false,
    "official_search": "",
@@ -84,8 +84,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "先读第2章迁移系统及状态空间，再读第5章LTL与第6章CTL；画小系统的状态图并验证安全性与活性。",
-   "access": "出版社公开目录用于核对范围；完整中文教材需购买或通过合法馆藏借阅。本轮未购买、未读收费全文。",
+   "covers": "Read Ch. 2 on transition systems and state spaces first, then Ch. 5 on LTL and Ch. 6 on CTL; draw state diagrams for small systems and verify safety and liveness properties.",
+   "access": "Publisher's public table of contents is used to verify scope; the complete Chinese textbook must be purchased or borrowed through a legitimate library collection. Not purchased and paid full text not read in this round.",
    "publisher": "出版社官方页面",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/bookcatalog?id=08452701",
@@ -102,8 +102,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "课程按讲公开 PDF：lec02 Kripke 结构、lec03 公平 Kripke 结构、lec04 基于一阶逻辑的迁移系统、lec05–06 迁移系统模型、lec07–08 线性时序逻辑（LTL）、lec09 分支时序逻辑（CTL）、lec10–12 演绎验证、lec13 模型检测方法（符号模型、CTL/LTL 模型检测、显式/符号/限界模型检测）。覆盖状态空间建模（Kripke/迁移系统）、LTL/CTL 语法语义、模型检测算法与状态空间爆炸相关方法。",
-   "access": "中国科学院软件研究所教师主页公开的课程 PDF，免费、无需注册；中文正文（标题与术语中英混排），无视频/字幕问题。",
+   "covers": "Course publicly provides lecture PDFs: lec02 Kripke structures, lec03 fair Kripke structures, lec04 first-order logic based transition systems, lec05-06 transition system models, lec07-08 linear temporal logic (LTL), lec09 branching-time temporal logic (CTL), lec10-12 deductive verification, lec13 model checking methods (symbolic models, CTL/LTL model checking, explicit/symbolic/bounded model checking). Covers state-space modeling (Kripke/transition systems), LTL/CTL syntax and semantics, model checking algorithms, and methods addressing state-space explosion.",
+   "access": "Course PDF publicly available on an ISCAS (Chinese Academy of Sciences) faculty homepage, free, no registration required; Chinese body text (mixed Chinese/English headings and terminology), no video/subtitle issues.",
    "publisher": "张文辉（中国科学院软件研究所，计算机科学国家重点实验室）",
    "reupload": false,
    "official_search": "",
@@ -122,8 +122,8 @@
    "tier": "website",
    "free": true,
    "role": "reference",
-   "covers": "课程目录：形式化模型（Kripke 结构、公平 Kripke 结构、迁移系统）、时序逻辑（线性时序逻辑 I/II、分支时序逻辑）、演绎验证、模型检测方法与课程总结；附习题与习题解答。",
-   "access": "课程主页免费公开，中文；讲义为 PDF，可直接下载。",
+   "covers": "Course directory: formal models (Kripke structures, fair Kripke structures, transition systems), temporal logics (linear temporal logic I/II, branching-time temporal logic), deductive verification, model checking methods, and course summary; includes exercises and solutions.",
+   "access": "Course homepage is publicly free, Chinese; lecture notes are PDFs, directly downloadable.",
    "publisher": "张文辉（中国科学院软件研究所）",
    "reupload": false,
    "official_search": "",
@@ -137,7 +137,7 @@
  ],
  "topics": [
   {
-   "topic": "契约",
+   "topic": "Contracts",
    "stage": "core",
    "zh": [
     {
@@ -153,10 +153,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧是规格＝前后置条件的形式化写法，没有厂商契约语言（如 Dafny/Why3 的 contract 语法），但概念与写法都在。"
+   "note": "Chinese covers formal specification as pre/postconditions without a vendor-specific contract language (such as Dafny/Why3 contract syntax), though both concepts and notation are present."
   },
   {
-   "topic": "Hoare逻辑",
+   "topic": "Hoare logic",
    "stage": "core",
    "zh": [
     {
@@ -175,7 +175,7 @@
    "note": ""
   },
   {
-   "topic": "不变式",
+   "topic": "invariants",
    "stage": "core",
    "zh": [
     {
@@ -187,14 +187,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "9/17 Loops（循环不变式）、9/24 Induction、9/29 Convergence",
+     "section": "9/17 Loops (loop invariants), 9/24 Induction, 9/29 Convergence",
      "extent": "covered"
     }
    ],
-   "note": "英文侧还讲终止性（Convergence/variant），中文侧 SF 的 Hoare 部分对终止讨论较少。"
+   "note": "English also teaches termination (Convergence/variant), whereas the Hoare logic portion of Chinese SF discusses termination less."
   },
   {
-   "topic": "抽象解释",
+   "topic": "abstract interpretation",
    "stage": "core",
    "zh": [
     {
@@ -206,14 +206,14 @@
    "en": [
     {
      "source": "r7-en1",
-     "section": "第 12 章 Abstract Interpretation（12.1 Collecting Semantics、12.2 Abstraction and Concretization）；第 6 章 Widening and Narrowing",
+     "section": "Chapter 12 Abstract Interpretation (12.1 Collecting Semantics, 12.2 Abstraction and Concretization); Chapter 6 Widening and Narrowing",
      "extent": "covered"
     }
    ],
-   "note": "两种语言都没有来源：15-414 只到 predicate transformers 与 model checking，没有抽象解释；中文侧也没有。；旧记录中文侧这一项为空。r7-zh1 把抽象解释讲成一条完整链：先用区间分析暴露“格太高不收敛”，引入 widening/narrowing；再给具体域与抽象域之间的伽罗瓦连接 D,⊆ ⇋α/γ 虚,⊑，证明 α/γ 的单调性与两个包含关系；然后用“执行踪迹集合→分析结果”的 α、γ 定义说明什么是一个安全的程序分析；最后区分函数的安全抽象（α∘f∘γ ⊑ 子）、最佳抽象（α∘f∘γ = 子）与精确抽象。定义、证明与“为什么这样定义就安全”都在，属于抽象解释的核心内容。；旧记录英文侧这一项也是空的。r7-en1 是程序分析的标准开放教材：第 12 章先给 TIP 的收集语义（collecting semantics），再讲抽象与具体化（abstraction/concretization）的一般框架；第 6 章用区间分析讲 widening/narrowing，正好补上不动点求解不收敛的处理办法。与前面的数据流分析章节连起来，抽象解释在英文侧有了成体系的一章。"
+   "note": "Neither language had a source: 15-414 stops at predicate transformers and model checking without abstract interpretation, and the Chinese side lacked it too.; Previously this item was empty on the Chinese side. r7-zh1 teaches abstract interpretation as a complete chain: first using interval analysis to expose \"lattices too tall to converge\" and introducing widening/narrowing; then giving the Galois connection (D, ⊆) ⇋_{α/γ} (D#, ⊑) between concrete and abstract domains and proving monotonicity of α/γ and the two inclusion relations; then using α and γ defined on \"sets of execution traces → analysis results\" to explain what makes a program analysis sound; and finally distinguishing sound abstraction (α∘f∘γ ⊑ f#), best abstraction (α∘f∘γ = f#), and exact abstraction. Definitions, proofs, and \"why defining it this way guarantees soundness\" are all present, constituting the core of abstract interpretation.; Previously this item was also empty on the English side. r7-en1 is a standard open textbook on program analysis: Ch. 12 first gives collecting semantics for TIP and then the general abstraction/concretization framework; Ch. 6 uses interval analysis to teach widening/narrowing, directly addressing non-convergent fixed-point solving. Together with earlier dataflow analysis chapters, abstract interpretation now has a systematic chapter on the English side."
   },
   {
-   "topic": "时序逻辑与状态空间",
+   "topic": "temporal logic & state spaces",
    "stage": "core",
    "zh": [
     {
@@ -234,7 +234,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧完全没有 LTL/CTL 与模型检查材料（B 站搜索“模型检测 时序逻辑”只返回数字电路时序逻辑）。；中文侧本轮没找到 LTL/CTL 与状态空间搜索（模型检查）的教学正文：中国大学MOOC 与智慧高教检索到的“时序逻辑”全是数字电路的时序逻辑电路，B 站检索同样只返回电路与统计检验内容，中文教材也没有可核目录。故按 fallback 使用英文 en1 的模型检查讲次，中文仍记 partial 并列入 unresolved。；补充到同语言教学材料；按所列章节与现有主课组合学习。；现有中文只有付费的 Baier、Katoen《模型检验原理》中译本（verified-zh1）把状态空间、LTL/CTL 与模型检验算法串起来；免费中文的《软件基础》只讲 Hoare 逻辑，抽象解释讲义也不讲时序逻辑。中科院软件所这套课程讲义从 Kripke 结构与迁移系统（状态空间的形式模型）讲到 LTL/CTL 的语法语义，再到符号模型、CTL/LTL 模型检测与限界模型检测，正好覆盖该知识项的全部概念，并可与现有中文 Hoare/抽象解释材料组合，不再依赖付费译本。"
+   "note": "Chinese completely lacked LTL/CTL and model-checking materials (searching Bilibili for \"model checking temporal logic\" only returned digital sequential logic); this round found no Chinese instructional text for LTL/CTL and state-space search (model checking): results on China University MOOC and SmartEdu for \"temporal logic\" are all digital sequential logic circuits, Bilibili searches likewise return only circuits and statistical tests, and Chinese textbooks have no verifiable tables of contents. Thus English en1's model-checking lectures are used as fallback, while Chinese remains partial and listed in unresolved; supplemented with same-language instructional materials, studied alongside existing main courses per listed chapters; existing Chinese only had the paid translation of Baier & Katoen's Principles of Model Checking (verified-zh1) connecting state spaces, LTL/CTL, and model-checking algorithms; free Chinese Software Foundations only covers Hoare logic, and abstract interpretation notes do not cover temporal logic. This ISCAS course note set progresses from Kripke structures and transition systems (formal models of state spaces) to LTL/CTL syntax and semantics, then to symbolic models, CTL/LTL model checking, and bounded model checking—covering all concepts of this item and combinable with existing Chinese Hoare/abstract interpretation materials without relying on the paid translation."
   }
  ],
  "routes": {
@@ -269,11 +269,11 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Contracts→Semantics/Semantics in Why3→Dynamic Logic→Loops→Arrays/Induction/Convergence→Predicate Transformers→LTL 与 LTL Model Checking→Branching Time/CTL→Software and Bounded Model Checking，作业用 Why3 写验证代码"
+     "read": "Contracts → Semantics/Semantics in Why3 → Dynamic Logic → Loops → Arrays/Induction/Convergence → Predicate Transformers → LTL and LTL Model Checking → Branching Time/CTL → Software and Bounded Model Checking; write verification code in Why3 for assignments."
     },
     {
      "source": "r7-en1",
-     "read": "读第 12 章：先看 TIP 的 collecting semantics，再把 abstraction/concretization 与第 6 章的 interval analysis、widening/narrowing 对照，做一章末练习；需要更细的域构造时回看第 5 章 lattice 与不动点算法。"
+     "read": "Read Ch. 12: first check collecting semantics in TIP, then compare abstraction/concretization against interval analysis and widening/narrowing in Ch. 6 and solve one end-of-chapter exercise; refer back to Ch. 5 on lattices and fixed-point algorithms when finer domain construction is needed."
     }
    ],
    "gaps": []
@@ -394,7 +394,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "程序验证与模型检查",
- "description": "契约、Hoare逻辑、不变式、抽象解释、时序逻辑与状态空间。",
+ "description": "Contracts; Hoare logic; invariants; abstract interpretation; temporal logic & state spaces",
  "applied_additions": [
   "review/pi-additions/F.3.3.json@0997a35f0e",
   "review/verified-additions/F.3.3.json@288232a701",

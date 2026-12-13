@@ -10,8 +10,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "课程页的 lesson 链接逐条核对：timing、assets、hierarchy、collision、walkmesh、meshes、materials、lighting、shadows、framebuffers、sound、text、network（共 13 个 lesson 页）。课程目标写明“both runtime systems and the asset pipelines to fuel them”，从底层 C++/OpenGL 写小游戏。覆盖游戏循环与实时模拟（timing）、资源管线（assets）、场景层级（hierarchy）、碰撞（collision/walkmesh）、渲染与光照（meshes/materials/lighting/shadows/framebuffers）、声音与网络；没有输入/相机与玩法调试工具的专门 lesson，也未见 ECS 专页。",
-   "access": "免费公开课程页与 lesson 页，无需注册；作业为每周小游戏与期末小组游戏。",
+   "covers": "Lesson links on the course page verified item by item: timing, assets, hierarchy, collision, walkmesh, meshes, materials, lighting, shadows, framebuffers, sound, text, network (13 lesson pages in total). Course objectives state \"both runtime systems and the asset pipelines to fuel them\", building small games from low-level C++/OpenGL. Covers game loop and real-time simulation (timing), asset pipelines (assets), scene hierarchy (hierarchy), collision (collision/walkmesh), rendering and lighting (meshes/materials/lighting/shadows/framebuffers), audio and networking; has no dedicated lessons for input/camera or gameplay debugging tools, nor a dedicated ECS page.",
+   "access": "Free public course and lesson pages, no registration required; coursework consists of weekly mini-games and a final team game.",
    "publisher": "Carnegie Mellon University（Jim McCann）",
    "evidence": {
     "url": "https://graphics.cs.cmu.edu/courses/15-466-f25/",
@@ -27,8 +27,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "B 站合集页分 P 逐条核对（2026-11 打开 https://www.bilibili.com/video/BV1oU4y1R7Km/ 页内 part 列表）：01.游戏引擎导论、GAMES104_Lecture5–Lecture11（渲染/动画/物理等分集，分 P 标题只有讲次编号）、12.游戏引擎中的粒子和声效系统、13.引擎工具链基础、14.引擎工具链高级概念与应用、15.游戏引擎的 Gameplay 玩法系统基础、16–17 Gameplay 基础/高级 AI、18–19 网络游戏架构、20.现代游戏引擎架构：面向数据编程与任务系统（Part 1/2）、21.动态全局光照和 Lumen、22.GPU 驱动的几何管线 nanite；另有 Piccolo 自研引擎源码解读（反射系统/渲染系统）三集。",
-   "access": "B 站免费观看；发布账号为 GAMES 系列官方账号，字幕需登录后显示，未核对。",
+   "covers": "Part list on the Bilibili collection page verified item by item (opened https://www.bilibili.com/video/BV1oU4y1R7Km/ in-page part list on 2026-11): 01. Introduction to Game Engines, GAMES104_Lecture5–Lecture11 (rendering/animation/physics episodes where part titles show only lecture numbers), 12. Particle and Audio Systems in Game Engines, 13. Engine Toolchain Fundamentals, 14. Advanced Concepts and Applications of Engine Toolchains, 15. Fundamentals of Game Engine Gameplay Systems, 16–17 Gameplay Basic/Advanced AI, 18–19 Networked Game Architecture, 20. Modern Game Engine Architecture: Data-Oriented Programming and Job Systems (Part 1/2), 21. Dynamic Global Illumination and Lumen, 22. GPU-Driven Geometry Pipeline Nanite; plus three episodes walking through the source code of the Piccolo self-developed engine (reflection system / rendering system).",
+   "access": "Free to watch on Bilibili; published by the official GAMES series account; subtitles require login to view and were unchecked.",
    "publisher": "GAMES（图形学与游戏开发者社区）/ 王希",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1oU4y1R7Km/",
@@ -47,8 +47,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲清实时模拟的时间基准：Fixed Timestep（独立于帧率的时间间隔，决定物理计算与 FixedUpdate() 的执行间隔）、Maximum Allowed Timestep 等属性，以及“渲染帧率与物理步长分开”的基本设定。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Clearly explains the time base for real-time simulation: Fixed Timestep (a frame-rate-independent interval governing physics calculations and FixedUpdate() execution), Maximum Allowed Timestep and related settings, and the fundamental setup of \"decoupling rendering frame rate from physics step size\".",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册 docs.unity3d.com 中文版）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲游戏世界的组织方式：游戏对象是场景中的基本实体，本身不实现功能，功能由挂在对象上的组件（Component）提供；由此形成“对象＝容器、组件＝行为”的组合式（而非继承式）对象模型。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains how the game world is structured: GameObjects are the fundamental entities in a scene that implement no behavior themselves; functionality is provided by Components attached to them, forming a composition-based (rather than inheritance-based) object model where \"object = container, component = behavior\".",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -85,8 +85,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲玩家输入如何进入游戏循环：键盘/鼠标/触摸/手柄等输入源、Input Manager 的轴（Axis）与按键映射、以及用脚本轮询输入的用法。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains how player input enters the game loop: input sources such as keyboard/mouse/touch/gamepad, Input Manager axes and button mappings, and polling input from scripts.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -104,8 +104,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲相机这一“看世界的组件”：投影方式（透视/正交）、视场角、裁剪面、视口与深度、Clear Flags、以及相机与渲染管线的关系（决定场景如何被绘制）。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains the Camera as \"the component that sees the world\": projection modes (perspective/orthographic), field of view, clipping planes, viewport and depth, Clear Flags, and the relationship between cameras and the render pipeline (determining how the scene is drawn).",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -123,8 +123,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲碰撞检测的基本模型：当两个配置为碰撞的游戏对象占用相同物理空间时发生碰撞；碰撞体类型（盒/球/胶囊/网格等）的取舍、碰撞体与刚体的配合（谁提供物理模拟、谁只做检测）、触发器（Trigger）与碰撞事件的区别。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains the fundamental model of collision detection: collisions occur when two GameObjects configured to collide occupy the same physical space; trade-offs among collider types (box/sphere/capsule/mesh, etc.), coordination between Colliders and Rigidbodies (which handles physics simulation vs. detection only), and differences between Triggers and collision events.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -142,8 +142,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲动画系统如何接入运行时：动画剪辑（Clip）、动画控制器（Animator Controller）与状态机、骨骼与 Avatar、动画层与混合树，以及动画如何与游戏对象/脚本、渲染一起在每帧更新。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains how the animation system integrates into the runtime: animation clips, Animator Controllers and state machines, skeletons and Avatars, animation layers and blend trees, and how animations update each frame alongside GameObjects/scripts and rendering.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -161,8 +161,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲渲染管线是什么、内置渲染管线与可编程渲染管线（URP/HDRP）的差别、以及选择管线时对材质/着色器/平台的影响——即“渲染管线如何与场景、相机、材质集成”。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Explains what a render pipeline is, the differences between the Built-in Render Pipeline and Scriptable Render Pipelines (URP/HDRP), and how choosing a pipeline affects materials, shaders, and target platforms—namely \"how the render pipeline integrates with scenes, cameras, and materials\".",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -180,8 +180,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "讲调试/分析工具：性能分析器可获取应用运行的性能信息（CPU/GPU/内存/渲染各模块耗时），可连到网络设备或目标发布平台实测，也可在编辑器中运行以概览资源分配，从而定位瓶颈。",
-   "access": "免费阅读，无需注册；简体中文（Unity 官方手册中文版）。",
+   "covers": "Covers debugging/profiling tools: the Profiler captures runtime performance metrics (CPU/GPU/memory/rendering timings per module), can attach to networked devices or target release builds for live profiling, or run inside the editor for an overview of resource allocation to pinpoint bottlenecks.",
+   "access": "Free to read, no registration required; Simplified Chinese (Chinese edition of official Unity Manual).",
    "publisher": "Unity Technologies（官方手册中文版）",
    "reupload": false,
    "evidence": {
@@ -194,13 +194,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Game Programming Patterns（Bob Nystrom，全文免费在线）",
+   "title": "Game Programming Patterns (Bob Nystrom, free full text online)",
    "url": "https://gameprogrammingpatterns.com/contents.html",
    "tier": "book",
    "free": true,
    "role": "supplement",
-   "covers": "免费在线书，目录含 Sequencing Patterns（Double Buffer、Game Loop、Update Method）、Decoupling Patterns（Component、Event Queue、Service Locator）、Behavioral Patterns（Bytecode、Subclass Sandbox、Type Object）、Optimization Patterns（Data Locality、Dirty Flag、Object Pool）。其中 Component 与 Type Object 讲“用组合替代继承”的对象模型，Subclass Sandbox 与 Bytecode 讲玩法逻辑怎么组织成可扩展的行为。",
-   "access": "免费在线阅读（作者授权全文），无需注册；英文。",
+   "covers": "Free online book whose TOC covers Sequencing Patterns (Double Buffer, Game Loop, Update Method), Decoupling Patterns (Component, Event Queue, Service Locator), Behavioral Patterns (Bytecode, Subclass Sandbox, Type Object), and Optimization Patterns (Data Locality, Dirty Flag, Object Pool). Component and Type Object teach object models that 'favor composition over inheritance', while Subclass Sandbox and Bytecode explain how to organize gameplay logic into extensible behaviors.",
+   "access": "Free online reading (author-authorized full text), no registration required; in English.",
    "publisher": "Bob Nystrom（gameprogrammingpatterns.com，作者官方在线版）",
    "reupload": false,
    "evidence": {
@@ -218,8 +218,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文原版“Input”章节：输入源（键盘/鼠标/触摸/手柄）、Input Manager 的轴与按键映射、用脚本读取输入的用法。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Original English \"Input\" section: input sources (keyboard/mouse/touch/gamepad), Input Manager axis and button mappings, and reading input via scripts.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Unity Technologies（官方手册）",
    "reupload": false,
    "evidence": {
@@ -237,8 +237,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文原版相机参考：投影方式（perspective/orthographic）、Field of View、Clipping Planes、Viewport Rect、Depth、Clear Flags 等参数及其对渲染结果的影响。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Original English Camera reference: projection modes (perspective/orthographic), Field of View, Clipping Planes, Viewport Rect, Depth, Clear Flags, and other parameters along with their effects on rendering output.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Unity Technologies（官方手册）",
    "reupload": false,
    "evidence": {
@@ -256,8 +256,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "英文原版性能分析器：采集 CPU/GPU/内存/渲染等模块的耗时数据，可连设备或目标平台实测，用于定位帧内瓶颈与资源分配问题。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Original English Profiler documentation: collects timing data across CPU/GPU/memory/rendering modules, can attach to devices or target platforms for live measurement, and is used to locate per-frame bottlenecks and resource allocation issues.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "Unity Technologies（官方手册）",
    "reupload": false,
    "evidence": {
@@ -270,7 +270,7 @@
  ],
  "topics": [
   {
-   "topic": "游戏循环与实时模拟",
+   "topic": "Game loops & real-time simulation",
    "stage": "core",
    "zh": [
     {
@@ -287,14 +287,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "lesson: timing（帧时间与主循环）",
+     "section": "lesson: timing (frame timing and main loop)",
      "extent": "covered"
     }
    ],
-   "note": "中文侧只知道课程覆盖引擎原理，分集与“游戏循环”对应关系未核。；旧记录中文只有 GAMES104 的分集猜测。这一页讲清实时模拟的时间骨架：渲染帧（可变步长）与物理步（固定步长 Fixed Timestep）分离，FixedUpdate 按固定间隔执行——这正是“游戏循环与实时模拟”要掌握的核心机制。"
+   "note": "On the Chinese side, it was only known that the course covers engine principles, while episode-level mapping to \"game loop\" was unverified; old Chinese records only had episode guesses for GAMES104. This page clearly explains the temporal backbone of real-time simulation: separating render frames (variable step) from physics steps (Fixed Timestep), with FixedUpdate executing at fixed intervals—precisely the core mechanism to master for \"game loops and real-time simulation\"."
   },
   {
-   "topic": "游戏对象与组件架构",
+   "topic": "game objects & component architectures",
    "stage": "core",
    "zh": [
     {
@@ -311,19 +311,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "lesson: hierarchy（场景图/层级变换）；无 ECS 专页",
+     "section": "lesson: hierarchy (scene graph / hierarchical transforms); no dedicated ECS page",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Decoupling Patterns: Component；Behavioral Patterns: Type Object（另 Game Loop、Update Method 在 Sequencing Patterns）",
+     "section": "Decoupling Patterns: Component; Behavioral Patterns: Type Object (with Game Loop and Update Method in Sequencing Patterns)",
      "extent": "covered"
     }
    ],
-   "note": "英文侧只有场景层级，没有 ECS 组件架构 lesson；中文侧未核。；这一条要的是“对象不靠继承层级而靠组合组件”的架构观。中文手册明确写游戏对象本身是最重要的概念、功能由组件提供，配合 GAMES104 第 20 集“面向数据编程与任务系统”可延伸到 ECS 式组织。；旧记录英文侧只有 CMU 15-466 的 hierarchy（场景图）一节，没有组件化对象模型。GPP 的 Component 章讲“把对象拆成可插拔组件”的动机与实现、Type Object 章讲“用类型对象代替子类爆炸”，正好补上“游戏对象与组件架构”。"
+   "note": "English only had scene hierarchies without an ECS component-architecture lesson; Chinese was unverified; this item requires the architectural view that \"objects rely on composing components rather than inheritance hierarchies\". The Chinese manual explicitly states that GameObjects themselves are the core concept and functionality is provided by components, which paired with GAMES104 Ep. 20 \"Data-Oriented Programming & Job Systems\" extends to ECS-style organization; old English records only had CMU 15-466's hierarchy (scene graph) section without a componentized object model. GPP's Component chapter teaches the motivation and implementation of \"splitting objects into pluggable components\", and the Type Object chapter teaches \"replacing subclass explosion with type objects\", cleanly filling \"game objects and component architecture\"."
   },
   {
-   "topic": "输入与相机",
+   "topic": "input & cameras",
    "stage": "core",
    "zh": [
     {
@@ -340,19 +340,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "13 个 lesson 里没有输入/相机专页（并入主循环与场景图）",
+     "section": "No dedicated input/camera pages among the 13 lessons (folded into main loop and scene graph)",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Input（输入源与映射）；另 r7-en3 讲 Camera 参数",
+     "section": "Input (input sources and mapping); plus r7-en3 covers Camera parameters",
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有专门的输入/相机教学单元。；输入这一半由 r7-zh3 覆盖（输入源与映射、脚本读取），相机这一半由 r7-zh4 覆盖（投影方式、视场角、裁剪面、视口与深度、Clear Flags 与其对渲染的影响）。旧记录中文侧写“未核到输入/相机分集”，现在两半都有官方中文材料。；英文侧原记录写“13 个 lesson 里没有输入/相机专页”。现在用官方手册两页补齐：r7-en2 讲输入如何进入更新循环，r7-en3 讲相机参数（投影/视场/裁剪/视口/深度）如何决定画面。"
+   "note": "Neither language has a dedicated instructional unit on input/cameras.; The input half is covered by r7-zh3 (input sources and mapping, reading from scripts), and the camera half is covered by r7-zh4 (projection modes, field of view, clipping planes, viewport and depth, Clear Flags and their rendering effects). Previously the Chinese side noted \"no verified episodes on input/cameras\"; now both halves have official Chinese materials.; Previously the English record stated \"the 13 lessons have no dedicated input/camera pages.\" Two official manual pages now fill the gap: r7-en2 explains how input enters the update loop, and r7-en3 explains how camera parameters (projection/FOV/clipping/viewport/depth) determine the rendered frame."
   },
   {
-   "topic": "碰撞检测与物理",
+   "topic": "collision detection & physics",
    "stage": "core",
    "zh": [
     {
@@ -369,14 +369,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "lesson: collision、walkmesh（碰撞与可行走网格）",
+     "section": "lesson: collision, walkmesh (collision and walkable meshes)",
      "extent": "covered"
     }
    ],
-   "note": "英文侧是碰撞检测/可行走区域，没有刚体动力学；中文侧未核。；中文页讲清碰撞检测的基本模型（两个配置为碰撞的对象占用相同物理空间）、碰撞体类型选择、碰撞体与刚体分工、触发器与碰撞事件，覆盖该点；引擎无关的碰撞算法细节仍以英文 CMU 15-466 的 collision/walkmesh 课为主。"
+   "note": "English covered collision detection / walkmeshes without rigid-body dynamics; Chinese was unverified; the Chinese page clearly explains the basic model of collision detection (two objects configured to collide occupying the same physical space), collider type selection, division of labor between colliders and rigidbodies, and triggers vs. collision events, covering this point; engine-independent collision-algorithm details remain centered on English CMU 15-466's collision/walkmesh lectures."
   },
   {
-   "topic": "动画与渲染管线集成",
+   "topic": "animation & rendering pipeline integration",
    "stage": "core",
    "zh": [
     {
@@ -397,10 +397,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文侧覆盖渲染管线集成的多个环节（网格/材质/光照/阴影/帧缓冲）；蒙皮动画只在仓库记录的历届主题中出现，本次未核到 lesson 页。；动画这一半由 r7-zh6 覆盖（剪辑、状态机、Avatar、混合树），渲染管线这一半由 r7-zh7 覆盖（内置管线与 URP/HDRP 的差别、材质与平台影响）。“集成”部分即这两套系统如何在同一帧里更新与绘制。"
+   "note": "English covers multiple stages of rendering-pipeline integration (meshes/materials/lighting/shadows/framebuffers), whereas skinned animation appeared only in past-topic archives and no lesson page was verified this round; the animation half is covered by r7-zh6 (clips, state machines, Avatars, blend trees), and the rendering-pipeline half by r7-zh7 (differences between Built-in and URP/HDRP, materials, and platform impact), with \"integration\" being how these two systems update and draw within the same frame."
   },
   {
-   "topic": "资源管线与引擎架构",
+   "topic": "asset pipelines & engine architecture",
    "stage": "core",
    "zh": [
     {
@@ -412,14 +412,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "lesson: assets（资源管线）＋Course Goals 的 asset pipelines",
+     "section": "lesson: assets (asset pipeline) + asset pipelines in Course Goals",
      "extent": "covered"
     }
    ],
-   "note": "中文侧以 GAMES104 的引擎架构主线为准；其余知识项的分集对应未核。"
+   "note": "Chinese takes GAMES104's engine-architecture main track as the baseline; episode-level mappings for the remaining knowledge items have not been verified."
   },
   {
-   "topic": "玩法编程与调试工具",
+   "topic": "gameplay programming & debugging tools",
    "stage": "core",
    "zh": [
     {
@@ -436,16 +436,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "每周小游戏（small games）与期末游戏的编程实践；无调试工具专页",
+     "section": "Programming practice with weekly small games and final game; no dedicated debugging tools page",
      "extent": "partial"
     },
     {
      "source": "r7-en1",
-     "section": "Behavioral Patterns: Subclass Sandbox（玩法能力的沙箱基类）、Bytecode（用数据驱动的指令表达行为）；另 r7-en4 讲 Profiler",
+     "section": "Behavioral Patterns: Subclass Sandbox (sandbox base class for gameplay abilities), Bytecode (expressing behavior with data-driven instructions); plus r7-en4 covers Profiler",
      "extent": "covered"
     }
    ],
-   "note": "两语言都没有调试工具的系统教学（英文靠做游戏过程，中文未核）。；玩法编程这一半由 GAMES104 第 15 集“Gameplay 玩法系统基础”覆盖（分 P 标题已核），调试工具这一半由 r7-zh8（性能分析器：怎么采数据、怎么定位帧内瓶颈）覆盖；第 13–14 集工具链补引擎侧编辑器/工具的组织方式。；玩法编程这一半由 GPP 的 Subclass Sandbox 与 Bytecode 两章覆盖（怎么把玩法能力组织成可扩展、可数据驱动的形式）；调试工具这一半由 r7-en4（Unity Profiler：采集与定位帧内瓶颈）覆盖。CMU 15-466 的每周小游戏实践作为编程练习补充。"
+   "note": "Neither language has systematic instruction on debugging tools (English relies on the game-making process; Chinese was unverified).; The gameplay programming half is covered by GAMES104 Episode 15 \"Gameplay Systems Basics\" (part title verified), and the debugging tools half is covered by r7-zh8 (Profiler: how to collect data and pinpoint per-frame bottlenecks); Episodes 13–14 on toolchains supplement how engine-side editors/tools are organized.; The gameplay programming half is covered by GPP's Subclass Sandbox and Bytecode chapters (how to organize gameplay capabilities in an extensible, data-driven way), and the debugging tools half is covered by r7-en4 (Unity Profiler: collecting and pinpointing per-frame bottlenecks). Weekly mini-game practices from CMU 15-466 serve as programming exercises."
   }
  ],
  "routes": {
@@ -488,19 +488,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "timing→assets→hierarchy→collision/walkmesh→meshes/materials/lighting/shadows/framebuffers→sound/network，按周做小游戏"
+     "read": "timing → assets → hierarchy → collision/walkmesh → meshes/materials/lighting/shadows/framebuffers → sound/network; build mini-games week by week."
     },
     {
      "source": "r7-en1",
-     "read": "读 Game Loop、Update Method、Component、Type Object 四章，用其中一种方式重写自己的角色对象模型；再读 Subclass Sandbox 与 Bytecode，把两种技能实现成数据驱动的形式"
+     "read": "Read the four chapters Game Loop, Update Method, Component, and Type Object, and rewrite your character object model using one of them; then read Subclass Sandbox and Bytecode and implement two skills in a data-driven form."
     },
     {
      "source": "r7-en2",
-     "read": "读 Input 章，做一遍“同一套输入既支持键盘也支持手柄”的映射；再读 r7-en3 的相机参数表，逐项改一次并记录画面变化"
+     "read": "Read the Input chapter and implement input mapping where \"the same input set supports both keyboard and gamepad\"; then read the camera parameter table in r7-en3, tweak each parameter once, and record visual changes."
     },
     {
      "source": "r7-en4",
-     "read": "用 Profiler 抓一次 gameplay，按 CPU/GPU/内存分别定位一个瓶颈并复测"
+     "read": "Capture a gameplay trace with the Profiler, identify one bottleneck each in CPU, GPU, and memory, and re-measure after fixing."
     }
    ],
    "gaps": []
@@ -583,7 +583,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "游戏开发与游戏引擎",
- "description": "游戏循环与实时模拟、游戏对象与组件架构、输入与相机、碰撞检测与物理、动画与渲染管线集成、资源管线与引擎架构、玩法编程与调试工具。",
+ "description": "Game loops & real-time simulation; game objects & component architectures; input & cameras; collision detection & physics; animation & rendering pipeline integration; asset pipelines & engine architecture; gameplay programming & debugging tools",
  "applied_additions": [
   "review/pi-additions/P.5.5.json"
  ]

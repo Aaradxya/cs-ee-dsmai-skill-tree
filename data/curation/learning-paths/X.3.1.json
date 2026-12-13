@@ -1,7 +1,7 @@
 {
  "id": "X.3.1",
  "name": "量子计算与量子信息",
- "description": "量子态、门与测量、量子算法、纠错和量子信息；量子力学基础见物理领域N.2.1。",
+ "description": "Quantum states; gates & measurement; quantum algorithms; error correction & quantum information; see Physics N.2.1 for quantum mechanics foundations",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "video",
    "free": true,
    "role": "primary",
-   "covers": "中文授课：线性代数、量子力学假设、密度算子、施密特分解与纯化、量子电路、量子傅里叶变换、相位估计；参考书为 Nielsen & Chuang（孙晓明译本）。覆盖量子态、门与测量、部分算法基础；公开的 14 讲未到 Shor/Grover 与纠错。",
-   "access": "山东大学数据科学研究院官方 B 站账号发布，免费；14 个分P，未核对字幕。（本条原为 supplement，因该语言没有更完整的课程级材料，改作该语言主线；覆盖范围与缺口见 topics/routes。）",
+   "covers": "Taught in Chinese: linear algebra, postulates of quantum mechanics, density operators, Schmidt decomposition and purification, quantum circuits, quantum Fourier transform, and phase estimation; textbook is Nielsen & Chuang (Xiaoming Sun's translation). Covers quantum states, gates and measurement, and some algorithmic foundations; the 14 public lectures do not reach Shor/Grover or error correction.",
+   "access": "Published by the official Bilibili account of the Institute of Data Science, Shandong University, free; 14 parts, subtitles not verified. (Originally a supplement; promoted to primary track for this language due to lack of more complete course-level material; see topics/routes for coverage and gaps.)",
    "publisher": "山东大学数据科学研究院（王明强）",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1Z24y1X7b9/",
@@ -46,8 +46,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "第2章量子力学引论，第4章量子线路，第5章Fourier变换及应用，第6章量子搜索。",
-   "access": "正版中文译本，官网仅简介及部分目录，非免费正文；需购买/图书馆借阅，未购买。不可混同英文影印版。",
+   "covers": "Ch. 2 introduction to quantum mechanics, Ch. 4 quantum circuits, Ch. 5 Fourier transform and applications, Ch. 6 quantum search.",
+   "access": "Licensed Chinese translation; official site provides only description and partial table of contents, not free full text; requires purchase/library borrowing, not purchased. Not to be confused with the English photocopy edition.",
    "publisher": "清华大学出版社",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_00786701.html",
@@ -64,8 +64,8 @@
    "tier": "book",
    "free": false,
    "role": "supplement",
-   "covers": "量子噪声、纠错、熵及量子信息论。",
-   "access": "官网书目范围证据，正文非免费；正版购买/借阅，未购买，未核库存。",
+   "covers": "Quantum noise, error correction, entropy, and quantum information theory.",
+   "access": "Official website provides bibliographic scope evidence, main text is not free; licensed purchase/borrowing required, not purchased, stock not checked.",
    "publisher": "清华大学出版社",
    "evidence": {
     "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_01765301.html",
@@ -82,8 +82,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "已读实际中文讲稿的算法步骤与公式；本源量子公开教材4.4/4.7还可提供Grover/Shor实现例子。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Read the algorithmic steps and formulas in the actual Chinese lecture notes; sections 4.4/4.7 of Origin Quantum's public textbook can also provide implementation examples of Grover/Shor.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "北京大学2014《量子信息物理原理》公开课程讲稿",
    "reupload": false,
    "evidence": {
@@ -101,8 +101,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际正文从经典重复码进入量子误差的类型和纠正手续，有推导；量子信息一半配同课第13章，而不是只以科普充整项。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Actual text progresses from classical repetition codes to types of quantum errors and correction procedures with derivations; the quantum information half is paired with Ch. 13 of the same course rather than relying on popular science for the whole item.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "北京大学《量子信息物理原理》课程讲稿",
    "reupload": false,
    "evidence": {
@@ -120,8 +120,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "实际中文讲稿给出熵、典型序列与编码的推导；与第12章纠错讲稿共同覆盖中文组合项。",
-   "access": "原作者/教学机构公开中文正文，免费阅读；本轮核对指定章节，未通读所有内容。",
+   "covers": "Actual Chinese lecture notes give derivations of entropy, typical sequences, and coding; together with Ch. 12 error-correction notes, they cover the combined Chinese item.",
+   "access": "Chinese main text publicly posted by the original author/teaching institution, free to read; specified chapters were verified in this round without reading all content end-to-end.",
    "publisher": "北京大学《量子信息物理原理》课程讲稿",
    "reupload": false,
    "evidence": {
@@ -134,7 +134,7 @@
  ],
  "topics": [
   {
-   "topic": "量子态",
+   "topic": "Quantum states",
    "stage": "core",
    "zh": [
     {
@@ -153,7 +153,7 @@
    "note": ""
   },
   {
-   "topic": "门与测量",
+   "topic": "gates & measurement",
    "stage": "core",
    "zh": [
     {
@@ -172,7 +172,7 @@
    "note": ""
   },
   {
-   "topic": "量子算法",
+   "topic": "quantum algorithms",
    "stage": "core",
    "zh": [
     {
@@ -198,10 +198,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文只到 QFT/相位估计，没有 Shor/Grover 的完整讲次。；原zh1已教QFT与相位估计，本书接Fourier算法应用和Grover搜索；完成从线路到算法和复杂度分析的中文主线。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Chinese only reached QFT/phase estimation without complete lectures on Shor/Grover; while original zh1 already taught QFT and phase estimation, this book follows with Fourier algorithm applications and Grover search, completing the Chinese main track from circuits to algorithms and complexity analysis; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item."
   },
   {
-   "topic": "纠错和量子信息",
+   "topic": "error correction & quantum information",
    "stage": "core",
    "zh": [
     {
@@ -232,7 +232,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：纠错与量子信息英文都有专章；中文 14 讲未到。；原zh1提供态、测量、电路前置；本卷接噪声与纠错再到熵和信息论，两部分共同覆盖组合项，未用英文讲义顶替。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。；本轮补到实际免费的中文教学，和本路线已有材料组合学习；付费书可选，不再是此知识项唯一完整来源。"
+   "note": "Combined item: English has dedicated chapters on both error correction and quantum information, whereas the 14 Chinese lectures did not reach them; original zh1 provides states, measurements, and circuit prerequisites, while this volume continues with noise and error correction followed by entropy and information theory—jointly covering the combined item without substituting English notes; this round added actual free Chinese instruction to be studied alongside existing materials in this track; the paid book is optional and no longer the sole complete source for this item (repeated note)."
   }
  ],
  "routes": {

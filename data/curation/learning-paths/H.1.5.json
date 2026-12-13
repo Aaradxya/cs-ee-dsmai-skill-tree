@@ -2,7 +2,7 @@
  "id": "H.1.5",
  "checkedAt": "2026-11-22",
  "name": "电子测量与仪器",
- "description": "测量误差与不确定度、万用表与电压电流测量、示波器与触发、信号发生器、逻辑分析仪、频谱分析仪、阻抗与LCR测量、自动测试与仪器总线。",
+ "description": "Measurement error & uncertainty; multimeters & voltage/current measurement; oscilloscopes & triggering; signal generators; logic analyzers; spectrum analyzers; impedance & LCR measurement; automated testing & instrument buses",
  "sources": [
   {
    "key": "zh1",
@@ -12,8 +12,8 @@
    "tier": "video",
    "free": null,
    "role": "primary",
-   "covers": "七章按周次排的授课大纲：第一章 绪论；第二章 误差理论 1–3（2.1 测量误差基础知识、2.2 随机误差的分析、2.3 粗大误差的判断准则、2.4 系统误差的分析、2.5 误差的合成与分配、2.6 测量数据的处理）；第三章 频率和时间的测量技术（3.1 标准频率源、3.2–3.5 电子计数法测频/周期/时间间隔与通用计数器）；第四章 电压测量技术（4.2 交流电压的表征与测量、4.3 数字电压表概述、4.4 比较法 A/D、4.5 双积分 A/D、4.6 脉宽调制法 A/D、4.7 电荷平衡法 A/D）；第五章 波形测试技术（5.1 示波器概述、5.2 显示屏、5.4 通用示波器的垂直通道/水平通道/多波形显示/通用示波器的应用、5.5 取样示波器、5.6 数字示波器）；第六章 阻抗测量技术（6.1 概述、6.2 电桥法测量阻抗、6.3 谐振法测量阻抗、6.4 数字化方法测量阻抗：便携式/台式数字多用表、智能化 LCR 测量仪）；第七章 相位差测量技术。没有信号发生器、逻辑分析仪、频谱分析仪与自动测试/仪器总线章节。",
-   "access": "中国大学MOOC 免费注册学习（认证证书付费）；此 URL（detail.htm?cid=）把授课大纲渲染成文本，逐章逐知识点可读；字幕未核对。",
+   "covers": "Seven-chapter weekly syllabus: Ch. 1 Introduction; Ch. 2 Error Theory 1–3 (2.1 measurement error fundamentals, 2.2 random error analysis, 2.3 gross error rejection criteria, 2.4 systematic error analysis, 2.5 error propagation/combination and allocation, 2.6 measurement data processing); Ch. 3 Frequency and Time Measurement Techniques (3.1 standard frequency sources, 3.2–3.5 electronic counting for frequency/period/time interval and universal counters); Ch. 4 Voltage Measurement Techniques (4.2 characterization and measurement of AC voltage, 4.3 overview of digital voltmeters, 4.4 comparison ADC, 4.5 dual-slope integrating ADC, 4.6 PWM ADC, 4.7 charge-balance ADC); Ch. 5 Waveform Measurement Techniques (5.1 oscilloscope overview, 5.2 display screen, 5.4 vertical/horizontal channels, multi-trace display, and applications of general-purpose oscilloscopes, 5.5 sampling oscilloscopes, 5.6 digital oscilloscopes); Ch. 6 Impedance Measurement Techniques (6.1 overview, 6.2 bridge methods, 6.3 resonance methods, 6.4 digital impedance measurement: handheld/benchtop DMMs, smart LCR meters); Ch. 7 Phase Difference Measurement Techniques. Lacks chapters on signal generators, logic analyzers, spectrum analyzers, and automated testing / instrument buses.",
+   "access": "Free to study on Chinese University MOOC upon registration (verified certificate paid); this URL (detail.htm?cid=) renders the syllabus as plain text, making every chapter and topic readable; subtitles unchecked.",
    "publisher": "沈阳工业大学（中国大学MOOC/爱课程）",
    "reupload": false,
    "evidence": {
@@ -30,8 +30,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "十章目录：绪论、误差与不确定度、信号发生器、时频测量、电压测量、时域测量、阻抗测量、频域测量（频谱分析仪）、数据域测量（逻辑分析仪）、自动测试技术（含接口总线）。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程教学大纲不是教学材料，只用来核对“这门课应该讲哪些章、各章要点是什么”。",
+   "covers": "Ten-chapter table of contents: Introduction, Error and Uncertainty, Signal Generators, Time and Frequency Measurement, Voltage Measurement, Time-Domain Measurement, Impedance Measurement, Frequency-Domain Measurement (Spectrum Analyzers), Data-Domain Measurement (Logic Analyzers), Automated Test Techniques (including Interface Buses). Under the new rules, treated as reference only and not counted toward coverage.",
+   "access": "Free public PDF; course syllabus is not instructional material, used only to verify which chapters the course should cover and the key points of each chapter.",
    "publisher": "广州华商学院 电子信息工程专业（课程负责人 贾书香）",
    "reupload": false,
    "evidence": {
@@ -48,8 +48,8 @@
    "tier": "material",
    "free": true,
    "role": "reference",
-   "covers": "九章目录：绪论、测量结果的表示方法（2.2 误差理论、2.3 测量不确定度、2.4 数据处理）、示波测试与测量技术、信号源、时间频率测量、电压测量技术、频域测试、数据域测试、自动测试系统（9.1 组成、9.2 虚拟仪器、9.3 集成）。按新规则只作参考，不计覆盖。",
-   "access": "免费公开 PDF；课程教学大纲不是教学材料，只用来核对章节划分（例如“测量不确定度”与“自动测试系统”各占一章）。",
+   "covers": "Nine-chapter TOC: Introduction, Representation of Measurement Results (2.2 error theory, 2.3 measurement uncertainty, 2.4 data processing), Oscilloscope Testing and Measurement, Signal Sources, Time and Frequency Measurement, Voltage Measurement, Frequency-Domain Testing, Data-Domain Testing, Automated Test Systems (9.1 architecture, 9.2 virtual instruments, 9.3 integration). Under the new rule, serves as reference only and does not count toward coverage.",
+   "access": "Free public PDF; course syllabus is not instructional material, used only to verify chapter divisions (e.g., \"measurement uncertainty\" and \"automated test systems\" each occupy one chapter).",
    "publisher": "北京工业大学 信息学部（制定者 朱江淼）",
    "reupload": false,
    "evidence": {
@@ -66,8 +66,8 @@
    "tier": "book",
    "free": false,
    "role": "primary",
-   "covers": "Ch.1 Measurement Theory（误差、负载效应、输入阻抗、带宽与上升时间）、Ch.2 Voltmeters/Ammeters/Ohmmeters 与 Multimeters、Ch.3 Signal Sources、Ch.4 The Oscilloscope Concept（Triggering、探头补偿）、Ch.5 基本波形测量、Ch.6 电子计数器、Ch.7 电源、Ch.8 Spectrum and Network Analyzers、Ch.9 Logic Analyzers、Ch.10 Circuits for Electronic Measurements（电桥测量、谐振电路）。不含 ATE 与 GPIB/LXI 总线。",
-   "access": "付费教材（Prentice Hall / InformIT 销售页）；此处只核到出版社销售页的完整章节目录，正文未读。",
+   "covers": "Ch.1 Measurement Theory (errors, loading effect, input impedance, bandwidth and rise time), Ch.2 Voltmeters/Ammeters/Ohmmeters and Multimeters, Ch.3 Signal Sources, Ch.4 The Oscilloscope Concept (Triggering, probe compensation), Ch.5 Basic Waveform Measurements, Ch.6 Electronic Counters, Ch.7 Power Supplies, Ch.8 Spectrum and Network Analyzers, Ch.9 Logic Analyzers, Ch.10 Circuits for Electronic Measurements (bridge measurements, resonant circuits). Excludes ATE and GPIB/LXI buses.",
+   "access": "Paid textbook (Prentice Hall / InformIT sales page); only the full chapter-and-section TOC on the publisher's sales page verified here, body text unread.",
    "publisher": "Robert A. Witte / Prentice Hall (InformIT)",
    "reupload": false,
    "evidence": {
@@ -84,8 +84,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "2 Classification of Components of Uncertainty、3 Type A Evaluation、4 Type B Evaluation、5 Combined Standard Uncertainty、6 Expanded Uncertainty、7 Reporting Uncertainty，附录 A 不确定度传播律、附录 B 包含因子。",
-   "access": "免费，无需注册（NIST 官网逐节 HTML）。",
+   "covers": "2 Classification of Components of Uncertainty, 3 Type A Evaluation, 4 Type B Evaluation, 5 Combined Standard Uncertainty, 6 Expanded Uncertainty, 7 Reporting Uncertainty, Appendix A Law of Propagation of Uncertainty, Appendix B Coverage Factors.",
+   "access": "Free, no registration required (section-by-section HTML on the official NIST site).",
    "publisher": "NIST（B. N. Taylor, C. E. Kuyatt）",
    "reupload": false,
    "evidence": {
@@ -97,13 +97,13 @@
   {
    "key": "en3",
    "lang": "en",
-   "title": "Instrument Bus Performance: Making Sense of Competing Bus Technologies for Instrument Control（NI 白皮书）",
+   "title": "Instrument Bus Performance: Making Sense of Competing Bus Technologies for Instrument Control (NI white paper)",
    "url": "https://www.ni.com/en/support/downloads/instrument-drivers/instrument-bus-performance---making-sense-of-competing-bus-techn.html",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "仪器总线选型：GPIB（IEEE-488，1.8 MB/s、HS488 8 MB/s、20 m）、USB（含 USBTMC）、PCI、PCI Express、Ethernet/LAN/LXI 的带宽、延迟与适用场景；不含 ATE 系统级集成。",
-   "access": "免费公开网页（NI 官方技术白皮书）。",
+   "covers": "Instrument bus selection: bandwidth, latency, and use cases for GPIB (IEEE-488, 1.8 MB/s, HS488 8 MB/s, 20 m), USB (including USBTMC), PCI, PCI Express, and Ethernet/LAN/LXI; excludes system-level ATE integration.",
+   "access": "Free public webpage (official NI technical white paper).",
    "publisher": "National Instruments (NI)",
    "reupload": false,
    "evidence": {
@@ -115,7 +115,7 @@
  ],
  "topics": [
   {
-   "topic": "测量误差与不确定度",
+   "topic": "Measurement error & uncertainty",
    "stage": "core",
    "zh": [
     {
@@ -127,7 +127,7 @@
    "en": [
     {
      "source": "en2",
-     "section": "第 2–7 节：Classification of Components of Uncertainty、Type A/Type B Evaluation、Combined Standard Uncertainty、Expanded Uncertainty、Reporting Uncertainty",
+     "section": "Sections 2–7: Classification of Components of Uncertainty, Type A/Type B Evaluation, Combined Standard Uncertainty, Expanded Uncertainty, Reporting Uncertainty",
      "extent": "covered"
     },
     {
@@ -136,10 +136,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课按经典误差理论组织（误差来源/分类、随机误差、粗大误差、系统误差、误差合成与分配、数据处理），没有 GUM 的 A 类/B 类不确定度评定与扩展不确定度，所以中文侧记 partial，不确定度部分用英文 NIST TN 1297 补。"
+   "note": "This Chinese course organizes around classical error theory (error sources/classification, random errors, gross errors, systematic errors, error combination and allocation, data processing) without GUM Type A/Type B uncertainty evaluation or expanded uncertainty; thus Chinese is marked partial, with uncertainty supplemented by English NIST TN 1297."
   },
   {
-   "topic": "万用表与电压电流测量",
+   "topic": "multimeters & voltage/current measurement",
    "stage": "core",
    "zh": [
     {
@@ -151,14 +151,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Ch.2 Voltmeters, Ammeters, and Ohmmeters Meters（DC/AC 电压表、电流表与电流取样电阻、欧姆表与 4-Wire Ohms、Multimeters）",
+     "section": "Ch. 2 Voltmeters, Ammeters, and Ohmmeters Meters (DC/AC voltmeters, ammeters and current-sensing resistors, ohmmeters and 4-Wire Ohms, Multimeters)",
      "extent": "covered"
     }
    ],
-   "note": "中文只讲电压/DMM 一侧（交流电压表定度、数字电压表与 A/D），电流表内阻与负载效应的系统讨论在英文 Ch.2。"
+   "note": "Chinese only covers the voltage/DMM side (AC voltmeter calibration, digital voltmeters, and A/D), while systematic discussion of ammeter internal resistance and loading effects is in English Ch. 2."
   },
   {
-   "topic": "示波器与触发",
+   "topic": "oscilloscopes & triggering",
    "stage": "core",
    "zh": [
     {
@@ -174,10 +174,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文把触发放在 5.4“多波形显示/水平通道”里讲，没有单列“触发”知识点；英文有独立 Triggering 小节。"
+   "note": "Chinese covers triggering inside 5.4 \"Multi-waveform Display / Horizontal Channel\" without a standalone \"Triggering\" topic; English has a standalone Triggering subsection."
   },
   {
-   "topic": "信号发生器",
+   "topic": "signal generators",
    "stage": "core",
    "zh": [],
    "en": [
@@ -187,10 +187,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课没有信号源章节（章目只到相位差测量），中文侧记缺口。"
+   "note": "This Chinese course has no chapter on signal sources (the chapter list stops at phase-difference measurement), marked as a gap on the Chinese side."
   },
   {
-   "topic": "逻辑分析仪",
+   "topic": "logic analyzers",
    "stage": "core",
    "zh": [],
    "en": [
@@ -200,10 +200,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有数据域测量章（zh2 大纲把逻辑分析仪列在第九章，但那是另一门课的教学大纲，不是教学材料），记缺口。"
+   "note": "Chinese has no chapter on data-domain measurement (the zh2 syllabus lists logic analyzers in Ch. 9, but that is the syllabus of a different course rather than instructional material), so it is recorded as a gap."
   },
   {
-   "topic": "频谱分析仪",
+   "topic": "spectrum analyzers",
    "stage": "core",
    "zh": [],
    "en": [
@@ -213,10 +213,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧没有频域测量章，记缺口。"
+   "note": "Chinese has no frequency-domain measurement chapter, recorded as a gap."
   },
   {
-   "topic": "阻抗与LCR测量",
+   "topic": "impedance & LCR measurement",
    "stage": "core",
    "zh": [
     {
@@ -232,10 +232,10 @@
      "extent": "covered"
     }
    ],
-   "note": "中文侧多了“智能化 LCR 测量仪”一节，英文侧只到电桥/谐振法。"
+   "note": "Chinese includes an extra section on \"smart LCR meters\", while English stops at bridge/resonance methods."
   },
   {
-   "topic": "自动测试与仪器总线",
+   "topic": "automated testing & instrument buses",
    "stage": "core",
    "zh": [],
    "en": [
@@ -245,7 +245,7 @@
      "extent": "covered"
     }
    ],
-   "note": "中文这门课没有自动测试/总线章节；英文只有 NI 白皮书的仪器总线选型，ATE 系统组成（虚拟仪器、测试软件、集成）两侧都缺，英文侧只按总线部分记 covered。"
+   "note": "This Chinese course has no chapter on automated testing/buses; English only has NI's white paper on instrument-bus selection, while ATE system composition (virtual instruments, test software, integration) is missing on both sides—English is marked covered only for the bus part."
   }
  ],
  "routes": {
@@ -262,11 +262,11 @@
     }
    ],
    "gaps": [
-    "测量误差与不确定度",
-    "信号发生器",
-    "逻辑分析仪",
-    "频谱分析仪",
-    "自动测试与仪器总线"
+    "Measurement error & uncertainty",
+    "signal generators",
+    "logic analyzers",
+    "spectrum analyzers",
+    "automated testing & instrument buses"
    ]
   },
   "en": {
@@ -274,15 +274,15 @@
    "steps": [
     {
      "source": "en2",
-     "read": "先读 NIST TN 1297 第 2–7 节，按 Type A/Type B → 合成 → 扩展 → 报告的流程做一遍不确定度评定。"
+     "read": "First read NIST TN 1297 Sections 2–7 and walk through an uncertainty evaluation following the Type A/Type B → combined → expanded → reporting workflow."
     },
     {
      "source": "en3",
-     "read": "读 NI 白皮书的 Instrument Control Bus Comparison，搞清 GPIB/USB/PCI/PCIe/LAN(LXI) 的带宽、延迟与选型。"
+     "read": "Read NI's white paper Instrument Control Bus Comparison to understand the bandwidth, latency, and selection criteria of GPIB/USB/PCI/PCIe/LAN(LXI)."
     },
     {
      "source": "en1",
-     "read": "再按 Witte 第 2 版章序学仪器：Ch.1 测量理论 → Ch.2 电压/电流/欧姆表与万用表 → Ch.3 信号源 → Ch.4–5 示波器与波形测量 → Ch.6 计数器 → Ch.7 电源 → Ch.8 频谱与网络分析仪 → Ch.9 逻辑分析仪 → Ch.10 电桥与谐振测量。"
+     "read": "Next follow Witte 2nd edition chapter order for instruments: Ch. 1 measurement theory → Ch. 2 voltmeters/ammeters/ohmmeters and multimeters → Ch. 3 signal sources → Ch. 4–5 oscilloscopes and waveform measurements → Ch. 6 counters → Ch. 7 power supplies → Ch. 8 spectrum and network analyzers → Ch. 9 logic analyzers → Ch. 10 bridges and resonance measurements."
     }
    ],
    "gaps": []
@@ -349,37 +349,37 @@
  "cross_language_fallbacks": [
   {
    "lang_missing": "zh",
-   "topic": "测量误差与不确定度",
+   "topic": "Measurement error & uncertainty",
    "source": "en2",
-   "reason": "中文这门课只讲经典误差理论（误差分类、随机误差、粗大误差、系统误差、误差合成与分配、数据处理），没有 GUM 的 A 类/B 类不确定度评定、合成标准不确定度与扩展不确定度；NIST TN 1297 第 2–7 节正好补这一段。",
+   "reason": "This Chinese course only teaches classical error theory (error classification, random error, gross error, systematic error, error combination and allocation, data processing), without GUM Type A/Type B uncertainty evaluation, combined standard uncertainty, or expanded uncertainty; NIST TN 1297 Sections 2–7 directly fill this gap.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "信号发生器",
+   "topic": "signal generators",
    "source": "en1",
-   "reason": "中文这几门电子测量课都没有信号源章节（zh1 七章止于相位差测量），中文教材目录未能从出版社页/OPAC 核到；英文 Witte Ch.3 Signal Sources 讲函数/脉冲/RF 信号源与源内阻模型。",
+   "reason": "None of these Chinese electronic measurement courses have a signal source chapter (zh1's seven chapters stop at phase difference measurement), and Chinese textbook tables of contents could not be verified from publisher pages or OPACs; English Witte Ch. 3 Signal Sources covers function/pulse/RF signal sources and source-impedance models.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "逻辑分析仪",
+   "topic": "logic analyzers",
    "source": "en1",
-   "reason": "中文没有数据域测量章节（华商大纲把逻辑分析仪列在第九章，但那是课程大纲、不是教学材料），B 站站内检索也只有单机使用教程；英文 Witte Ch.9 有定时/状态分析与触发序列。",
+   "reason": "No Chinese chapters on data-domain measurement were found (Huashang's syllabus lists logic analyzers in Ch. 9, but that is a course syllabus rather than instructional material), and in-site Bilibili searches only returned standalone instrument tutorials; English Witte Ch. 9 covers timing/state analysis and trigger sequences.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "频谱分析仪",
+   "topic": "spectrum analyzers",
    "source": "en1",
-   "reason": "中文这门课没有频域测量章，中文侧也没找到可核目录的频域测量教学；英文 Witte Ch.8 讲滤波器组/FFT/扫频式频谱仪与分辨率带宽。",
+   "reason": "This Chinese course has no frequency-domain measurement chapter, and no Chinese frequency-domain measurement instruction with a verifiable table of contents was found; English Witte Ch. 8 covers filter-bank/FFT/swept spectrum analyzers and resolution bandwidth.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   },
   {
    "lang_missing": "zh",
-   "topic": "自动测试与仪器总线",
+   "topic": "automated testing & instrument buses",
    "source": "en3",
-   "reason": "中文这门课没有自动测试与总线章节；英文只有 NI 白皮书的仪器总线选型（GPIB/USB/PCI/LXI），ATE 系统组成两侧都缺，只能按总线部分补。",
+   "reason": "This Chinese course has no chapter on automated testing and instrument buses; on the English side, only the NI whitepaper covers instrument bus selection (GPIB/USB/PCI/LXI), while ATE system architecture is missing on both sides, so only the bus portion can be supplemented.",
    "confirmed_by": "2026-11-22 pi 联网检索"
   }
  ],

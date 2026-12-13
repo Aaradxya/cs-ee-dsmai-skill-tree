@@ -5,13 +5,13 @@
   {
    "key": "en1",
    "lang": "en",
-   "title": "The University of Queensland — CSSE6400 Software Architecture（课程站，按周主题 + handout）",
+   "title": "The University of Queensland — CSSE6400 Software Architecture (course site, weekly topics + handouts)",
    "url": "https://csse6400.uqcloud.net/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "Schedule 逐周核对：Week 1 Software Architecture / Layered Architecture、Week 2 Security Principles / Architectural Views / Architecture Decision Records / Pipeline Architecture、Week 3 起继续（微内核与容器等）。覆盖组件与边界、架构风格（分层/管道/微内核/容器）、架构视图、架构建档决策（ADR）与安全原则；系统演化只在 ADR 的演进语境中出现。",
-   "access": "免费公开课程站（schedule 与每周 handout 链接），无需注册；无公开录像。",
+   "covers": "Week-by-week schedule check: Week 1 Software Architecture / Layered Architecture, Week 2 Security Principles / Architectural Views / Architecture Decision Records / Pipeline Architecture, Week 3 onward continuing (microkernel, containers, etc.). Covers components and boundaries, architectural styles (layered/pipeline/microkernel/container), architectural views, architecture decision records (ADRs), and security principles; system evolution appears only in the context of ADR evolution.",
+   "access": "Free public course site (schedule and weekly handout links), no registration required; no public recordings.",
    "publisher": "The University of Queensland（CSSE6400 教学团队）",
    "evidence": {
     "url": "https://csse6400.uqcloud.net/",
@@ -27,8 +27,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "站点导航：体系结构样式（架构样式）、设计原则与最佳做法、云设计模式、参考架构与工作负载；体系结构样式页列出 N 层、Web-队列-工作角色、微服务、事件驱动、大数据、大计算等样式及各自适用场景与权衡。以 Azure 为案例，质量属性体现在 Well-Architected 框架的可靠性/安全性/成本/性能/运营等支柱；没有专门的 ADR/系统演化章节。",
-   "access": "免费阅读，无需注册；个别交互模块需微软账号（未核实具体条件）。页面为中文正文（zh-cn）。",
+   "covers": "Site navigation: architecture styles, design principles and best practices, cloud design patterns, reference architectures, and workloads; the architecture styles page lists N-tier, Web-Queue-Worker, microservices, event-driven, big data, and big compute styles along with their respective applicability and trade-offs. Uses Azure as the case platform, with quality attributes reflected in the Well-Architected Framework's pillars of reliability/security/cost/performance/operations; lacks dedicated chapters on ADRs or system evolution.",
+   "access": "Free to read, no registration required; a few interactive modules require a Microsoft account (exact conditions unverified). Chinese body text (zh-cn).",
    "publisher": "Microsoft（Azure Architecture Center 官方文档）",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/architecture/guide/architecture-styles/",
@@ -44,8 +44,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "按章组织的开源中文教程（每章一个 Markdown，带例子与反例）：第 3 章“读懂与画好架构图：C4 模型”——讲架构图必须有的“边界”、C4 的系统上下文/容器/组件/代码四个缩放级别、边界与抽象层次混乱的问题；第 4 章“十大核心架构模式”——分层、微服务、事件驱动、CQRS 各自如何划分与组织组件；第 6 章“质量属性与取舍”；第 8 章“架构决策记录与演进”——ADR 的定义、模板（状态/上下文/决策/后果）、追加不修改的写法，以及演进式架构（Evolutionary Architecture）与“接缝（seam）＝清晰的模块边界和接口”。",
-   "access": "免费阅读（GitHub），无需注册；简体中文。另有社区整理的 EPUB 版。",
+   "covers": "Chapter-organized open-source Chinese tutorial (one Markdown file per chapter, with examples and anti-patterns): Ch. 3 \"Reading and Drawing Good Architecture Diagrams: The C4 Model\"—explains the \"boundaries\" architecture diagrams must have, C4's four zoom levels (System Context, Container, Component, Code), and issues with muddled boundaries and abstraction levels; Ch. 4 \"Ten Core Architectural Patterns\"—how layered, microservices, event-driven, and CQRS architectures partition and organize components; Ch. 6 \"Quality Attributes and Tradeoffs\"; Ch. 8 \"Architecture Decision Records and Evolution\"—definition and template of ADRs (Status/Context/Decision/Consequences), append-only practice, plus Evolutionary Architecture and \"seams = clear module boundaries and interfaces\".",
+   "access": "Free to read (GitHub), no registration required; Simplified Chinese. Community-compiled EPUB edition also available.",
    "publisher": "study8677/awesome-architecture（开源中文架构知识库，README 标注章节表与作者复核说明）",
    "reupload": false,
    "evidence": {
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "从团队实际遇到的问题讲起（后人只知其然不知其所以然、决策演进过程无人能答），给出 ADR 的基本结构：标题、状态、上下文、决策（必选，用肯定式描述）、影响（必选，含好坏影响）、一致性（可选，如何度量与治理）、备注（元数据：作者、审核日期、替代关系）。",
-   "access": "免费阅读，无需注册；简体中文。企业开发者社区文章。",
+   "covers": "Starts from practical team pain points (future engineers know what was done but not why, and no one can explain how decisions evolved), presenting the basic ADR structure: Title, Status, Context, Decision (mandatory, stated affirmatively), Consequences (mandatory, both positive and negative), Compliance (optional, how to measure and govern), and Notes (metadata: author, review date, superseding links).",
+   "access": "Free to read, no registration required; Simplified Chinese. Enterprise developer community article.",
    "publisher": "京东云开发者社区（developer.jdcloud.com）",
    "reupload": false,
    "evidence": {
@@ -77,13 +77,13 @@
   {
    "key": "r7-en1",
    "lang": "en",
-   "title": "Quality Attribute Scenarios and Tactics — SWEN-440 Software Engineering 课程讲义（RIT，Lecture 17）",
+   "title": "Quality Attribute Scenarios and Tactics — SWEN-440 Software Engineering lecture notes (RIT, Lecture 17)",
    "url": "https://www.se.rit.edu/~swen-440/slides/instructor-specific/Kuehl/Lecture%2017%20Quality%20Attributes%20and%20Tactics%20LV.pdf",
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "以 Bass/Clements/Kazman《Software Architecture in Practice》第 3 版为底：质量属性总表（运行期：可用性、互操作性、可靠性；开发期：可修改性、可变性、可支持性、可构建性）、质量属性场景（stimulus/response/measure）、以及“tactic 是达成某质量属性的设计决策、是架构模式的基本构件”的战术讲解（含可用性探测与修复、控制资源等战术分类）。",
-   "access": "免费公开 PDF（RIT 课程站），无需注册；英文。",
+   "covers": "Based on Bass/Clements/Kazman 'Software Architecture in Practice' (3rd ed.): master table of quality attributes (runtime: availability, interoperability, reliability; design-time: modifiability, variability, supportability, buildability), quality attribute scenarios (stimulus/response/measure), and tactics as design decisions that satisfy quality attributes and serve as building blocks of architectural patterns (including availability fault-detection/recovery and resource-management tactics).",
+   "access": "Free public PDF (RIT course site), no registration required; in English.",
    "publisher": "Rochester Institute of Technology，SWEN-440 课程讲义（J. Scott Hawker / R. Kuehl）",
    "reupload": false,
    "evidence": {
@@ -96,13 +96,13 @@
   {
    "key": "r7-en2",
    "lang": "en",
-   "title": "Architectural Decision Records (ADRs) — adr.github.io（ADR GitHub 组织官方站点）",
+   "title": "Architectural Decision Records (ADRs) — adr.github.io (official ADR GitHub organization site)",
    "url": "https://adr.github.io/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "给出架构决策（AD）与架构决策记录（ADR）的定义（AD 是对架构有显着影响、有理由的设计选择；ASR 是对架构与质量有可度量影响的需求），并分栏提供 AD Practices、ADR Templates（含 Nygard 模板等）、Decision Capturing Tools 与文献/媒体列表，是记录与回溯架构决策的体系化入口。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Defines Architectural Decisions (AD) and Architecture Decision Records (ADR) (an AD is a justified design choice with significant impact on the architecture; an ASR is a requirement with measurable impact on architecture and quality), and provides categorized sections for AD Practices, ADR Templates (including Nygard's template, etc.), Decision Capturing Tools, and literature/media lists, serving as a systematic entry point for recording and tracing architectural decisions.",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "adr.github.io（ADR GitHub organization 的主页）",
    "reupload": false,
    "evidence": {
@@ -115,13 +115,13 @@
   {
    "key": "r7-en3",
    "lang": "en",
-   "title": "Patterns of Legacy Displacement（Martin Fowler 站，Rob Horn / James Lewis 等，Thoughtworks）",
+   "title": "Patterns of Legacy Displacement (Martin Fowler's site, Rob Horn / James Lewis et al., Thoughtworks)",
    "url": "https://martinfowler.com/articles/patterns-legacy-displacement/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "长文系列：为什么遗留系统替换总是半途而废（legacy replacement treadmill），如何拆成“可交付的片段”增量替换、用第二个接缝（second seam）切到生产，以及组织层面如何持续做下去；文中给出 Extract Event / Legacy Mimic / Transitional Architecture 等模式与案例。讲的是系统随时间的演化与迁移，不是“重写一遍”。",
-   "access": "免费阅读，无需注册；英文。",
+   "covers": "Long-form article series: why legacy system replacements get stuck halfway (legacy replacement treadmill), how to break them into \"deliverable slices\" for incremental replacement, switching to production via a second seam, and how to sustain the effort organizationally; presents patterns and case studies such as Extract Event, Legacy Mimic, and Transitional Architecture. Focuses on system evolution and migration over time rather than \"rewriting from scratch\".",
+   "access": "Free to read, no registration required; in English.",
    "publisher": "martinfowler.com（Thoughtworks 团队文章，作者 Rob Horn、James Lewis 等）",
    "reupload": false,
    "evidence": {
@@ -134,7 +134,7 @@
  ],
  "topics": [
   {
-   "topic": "组件与边界",
+   "topic": "Components & boundaries",
    "stage": "core",
    "zh": [
     {
@@ -151,14 +151,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 1 Software Architecture（组件与边界）与 Week 2 架构视图",
+     "section": "Week 1 Software Architecture (components and boundaries) and Week 2 architectural views",
      "extent": "covered"
     }
    ],
-   "note": "中文侧从云样式角度讲边界，没有“组件/连接件/边界”的一般化定义。；旧记录中文只有 MS Learn 的“架构样式”清单，没有讲“组件”是什么、边界画在哪。第 3 章直接以“没有边界”作为坏架构图的首要毛病，再用 C4 的容器级/组件级把边界画出来；第 4 章讲不同架构模式如何切分组件。两者合起来覆盖“组件与边界”。"
+   "note": "Chinese approaches boundaries from a cloud-pattern angle without a general definition of \"component/connector/boundary\"; old Chinese records only had MS Learn's list of \"architecture styles\" without explaining what a \"component\" is or where boundaries are drawn. Chapter 3 directly identifies \"lacking boundaries\" as the top flaw of bad architecture diagrams and uses C4 container/component levels to draw them, while Chapter 4 shows how different architectural patterns partition components; together they cover \"components and boundaries\"."
   },
   {
-   "topic": "架构风格",
+   "topic": "architectural styles",
    "stage": "core",
    "zh": [
     {
@@ -170,14 +170,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "Layered Architecture、Pipeline Architecture、微内核与容器",
+     "section": "Layered Architecture, Pipeline Architecture, microkernel and containers",
      "extent": "covered"
     }
    ],
-   "note": "英文侧有分层/管道/微内核/容器；中文侧是云场景的样式目录，两者互补。"
+   "note": "English covers layered/pipe-and-filter/microkernel/container architectures; Chinese is a catalog of cloud-scenario patterns—the two complement each other."
   },
   {
-   "topic": "质量属性",
+   "topic": "quality attributes",
    "stage": "core",
    "zh": [
     {
@@ -189,7 +189,7 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 2 Security Principles、Architectural Views（用视图表达质量属性）",
+     "section": "Week 2 Security Principles, Architectural Views (expressing quality attributes via views)",
      "extent": "partial"
     },
     {
@@ -198,10 +198,10 @@
      "extent": "covered"
     }
    ],
-   "note": "英文课程把质量属性放在架构视图与安全原则里，未系统列质量属性场景；中文侧用 WAF 支柱覆盖。；旧记录英文侧只有“Week 2 安全原则、架构视图”间接涉及质量属性。这份讲义把质量属性分类（运行期/开发期）、场景写法和达成质量属性的战术（tactics）分开讲，并明确 tactical 与架构模式的关系，正好补上这一条。"
+   "note": "The English course placed quality attributes inside architectural views and security principles without systematically listing quality-attribute scenarios; Chinese covers them via WAF pillars; old English records only touched on quality attributes indirectly via \"Week 2 security principles, architectural views\". This lecture note separates quality-attribute taxonomy (runtime/development-time), writing scenarios, and tactics for achieving quality attributes, explicitly explaining how tactics relate to architectural patterns—cleanly filling this item."
   },
   {
-   "topic": "架构决策和系统演化",
+   "topic": "architectural decisions & system evolution",
    "stage": "core",
    "zh": [
     {
@@ -218,16 +218,16 @@
    "en": [
     {
      "source": "en1",
-     "section": "Week 2 Architecture Decision Records（ADR）；系统演化只在 ADR 语境提到",
+     "section": "Week 2 Architecture Decision Records (ADR); system evolution is mentioned only in the ADR context",
      "extent": "partial"
     },
     {
      "source": "r7-en2",
-     "section": "Motivation and Definitions（AD/ASR/ADR 定义）；ADR Templates 与 AD Practices",
+     "section": "Motivation and Definitions (AD/ASR/ADR definitions); ADR Templates and AD Practices",
      "extent": "covered"
     }
    ],
-   "note": "英文侧有明确 ADR 讲次但演化只有提及；中文侧两者都弱。；这条要两半：决策怎么记录、系统怎么随时间演化。第 8 章前半讲 ADR 的目的与模板并给出可抄用的实例，后半讲演进式架构的核心（既然一次设计不对，就把架构设计成容易改对的样子）与“接缝”的构造方法；r7-zh2 再补 ADR 字段（决策/影响/一致性/备注）的工业写法。；决策这一半由 adr.github.io 提供：架构决策的定义、什么是“架构上重要的需求（ASR）”、ADR 模板与实践入口；演化这一半由 r7-en3（Fowler 站的遗留系统增量替换模式）提供——两者合起来覆盖“架构决策和系统演化”。单看 ADR 只等于决策，故两份材料搭配使用。"
+   "note": "English had explicit ADR lectures while evolution was only mentioned; Chinese was weak on both; this item needs two halves: how decisions are recorded and how systems evolve over time. The first half of Ch. 8 explains the purpose and template of ADRs with copyable examples, and the second half explains the core of evolutionary architecture (since design won't be right the first time, design architectures to be easy to change) and how to build \"seams\"; r7-zh2 adds industrial ADR fields (decision/consequences/compliance/notes); the decision half is provided by adr.github.io (definition of architecture decisions, what makes an Architecturally Significant Requirement (ASR), ADR templates and practice entry points), and the evolution half by r7-en3 (Fowler's patterns for incremental legacy-system replacement)—together covering \"architecture decisions and system evolution\". ADRs alone equal only decisions, so both materials are paired."
   }
  ],
  "routes": {
@@ -254,19 +254,19 @@
    "steps": [
     {
      "source": "en1",
-     "read": "Week 1（架构定义、分层）→Week 2（安全原则、架构视图、ADR、管道）→后续周的微内核/容器与安全实践"
+     "read": "Week 1 (architecture definition, layering) → Week 2 (security principles, architectural views, ADR, pipelines) → microkernel/container and security practices in subsequent weeks."
     },
     {
      "source": "r7-en1",
-     "read": "把 7 个运行期/开发期质量属性各写一条带度量指标的场景（stimulus→response→measure），再给“可用性”和“可修改性”各列 3 条 tactics，说明它们各自牺牲了什么"
+     "read": "Write one scenario with measurable metrics (stimulus → response → measure) for each of the 7 runtime/development-time quality attributes, then list 3 tactics each for \"availability\" and \"modifiability\" and explain what each tactic trades off."
     },
     {
      "source": "r7-en2",
-     "read": "读 AD/ASR/ADR 定义与模板栏，用 Nygard 模板把中文路线里写的那份 ADR 再写一版英文，比较两边字段差异"
+     "read": "Read the AD/ASR/ADR definitions and template fields, rewrite the ADR from the Chinese track in English using Nygard's template, and compare field differences between the two."
     },
     {
      "source": "r7-en3",
-     "read": "读“Legacy Replacement Treadmill”“Breaking the cycle”“second seam”三节，把一个假设的遗留系统拆成三个可独立交付的片段，并说明每个片段的接缝放在哪"
+     "read": "Read the three sections \"Legacy Replacement Treadmill\", \"Breaking the cycle\", and \"second seam\", split a hypothetical legacy system into three independently deliverable slices, and explain where the seam is placed for each slice."
     }
    ],
    "gaps": []
@@ -349,7 +349,7 @@
  ],
  "cross_language_fallbacks": [],
  "name": "软件架构",
- "description": "组件与边界、架构风格、质量属性、架构决策和系统演化。",
+ "description": "Components & boundaries; architectural styles; quality attributes; architectural decisions & system evolution",
  "applied_additions": [
   "review/pi-additions/P.4.4.json"
  ]

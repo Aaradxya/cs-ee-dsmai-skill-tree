@@ -1,19 +1,19 @@
 {
  "id": "S.4.4",
  "name": "安全运营、检测与攻防评估",
- "description": "日志关联、威胁情报、检测工程、演练、度量与持续改进。",
+ "description": "Log correlation; threat intelligence; detection engineering; red/blue exercises; metrics & continuous improvement",
  "checkedAt": "2026-11-01",
  "sources": [
   {
    "key": "en1",
    "lang": "en",
-   "title": "MITRE ATT&CK®（官方知识库：Matrices / Tactics / Techniques / Mitigations / Detections / CTI）",
+   "title": "MITRE ATT&CK® (official knowledge base: Matrices / Tactics / Techniques / Mitigations / Detections / CTI)",
    "url": "https://attack.mitre.org/",
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "对手行为与威胁情报建模（Groups/Software/Campaigns 的 CTI）、按 Tactics-Techniques 组织的攻击目录（Enterprise/Mobile/ICS）、检测侧（Detection Strategies、Analytics、Data Components，说明每个技术要看哪些日志与数据源）、Mitigations；可用于把红队演练与蓝队检测覆盖对齐。",
-   "access": "MITRE 官方免费在线，无需注册；是知识库而非课程，无作业与评分。英文。",
+   "covers": "Modeling adversary behavior and threat intelligence (CTI for Groups/Software/Campaigns), attack catalog organized by Tactics-Techniques (Enterprise/Mobile/ICS), detection side (Detection Strategies, Analytics, Data Components, specifying which logs and data sources to inspect for each technique), and Mitigations; can be used to align red-team exercises with blue-team detection coverage.",
+   "access": "Free online from official MITRE, no registration required; knowledge base rather than a course, no assignments or grading. In English.",
    "publisher": "MITRE",
    "evidence": {
     "url": "https://attack.mitre.org/",
@@ -24,13 +24,13 @@
   {
    "key": "en2",
    "lang": "en",
-   "title": "Sigma — SIEM Detection Format（官方文档与规则库）",
+   "title": "Sigma — SIEM Detection Format (official documentation and rule repository)",
    "url": "https://sigmahq.io/",
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "把日志检测写成可维护、可交换的规则（Sigma Specification、Rules、Rule Packs），用于检测工程：从日志字段→检测逻辑→跨 SIEM 转换。",
-   "access": "文档与规则库免费开源；规则需自行部署到 SIEM。英文。",
+   "covers": "Writes log detections as maintainable, exchangeable rules (Sigma Specification, Rules, Rule Packs) for detection engineering: from log fields → detection logic → cross-SIEM conversion.",
+   "access": "Documentation and rule repository are free and open source; rules must be self-deployed to a SIEM. English.",
    "publisher": "SigmaHQ 社区",
    "evidence": {
     "url": "https://sigmahq.io/",
@@ -46,8 +46,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "安全度量的识别、选择与评估流程（度量目的、对象、数据源、分析与报告），用于“度量与持续改进”。",
-   "access": "NIST 官方 PDF 免费；英文指南（非课程）。",
+   "covers": "Identification, selection, and evaluation workflow for security metrics (metric purpose, target, data sources, analysis, and reporting), used for \"measurement and continuous improvement\".",
+   "access": "Official NIST PDF free; English guide (not a course).",
    "publisher": "NIST",
    "evidence": {
     "url": "https://csrc.nist.gov/pubs/sp/800/55/v1/final",
@@ -63,8 +63,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "按 SOC 工作流组织：数据连接器与规范化、分析规则与告警、KQL 查询、威胁情报、事件调查、自动化规则/playbook、工作簿；是“日志关联→检测→调查→响应”的中文操作文档。",
-   "access": "文档免费；实际工作区、日志摄取与自动化按 Azure 订阅计费。中文（机器/人工本地化未标注），术语保留英文。",
+   "covers": "Organized by SOC workflow: data connectors and normalization, analytics rules and alerts, KQL queries, threat intelligence, incident investigation, automation rules/playbooks, and workbooks; a Chinese operational doc for \"log correlation → detection → investigation → response\".",
+   "access": "Documentation is free; actual workspaces, log ingestion, and automation are billed per Azure subscription. Chinese (machine vs. human localization not specified), with terminology kept in English.",
    "publisher": "Microsoft",
    "evidence": {
     "url": "https://learn.microsoft.com/zh-cn/azure/sentinel/",
@@ -80,8 +80,8 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "8.1 防火墙、8.2 入侵检测、8.3 蜜罐、8.4 应急响应；讲检测与响应的基本机制，不含 SIEM 日志关联、检测规则工程与度量。",
-   "access": "第三方转载，授权未核。免费：GitHub 仓库内中文 PDF（学生整理上传，非学校官方发布页，版权归授课教师）。",
+   "covers": "8.1 Firewalls, 8.2 Intrusion Detection, 8.3 Honeypots, 8.4 Incident Response; covers basic detection and response mechanisms, excluding SIEM log correlation, detection rule engineering, and metrics.",
+   "access": "Third-party re-upload; license unverified. Free: Chinese PDFs in a GitHub repository (compiled and uploaded by students, not an official university release page; copyright belongs to the course instructor).",
    "publisher": "中国科学技术大学 曾凡平（课件），仓库由学生整理",
    "evidence": {
     "url": "https://raw.githubusercontent.com/HoshiGaOChiru/USTC-Information-Security/main/%E8%AF%BE%E4%BB%B6/infoSec09.pdf",
@@ -89,7 +89,7 @@
     "finding": "infoSec09 目录含 8.2 入侵检测（分类、分布式 IDS、发展趋势）、8.3 蜜罐、8.4 应急响应技术；全文“应急响应”出现 28 处、“安全审计”28 处。"
    },
    "reupload": true,
-   "official_search": "查了①授课教师官方主页课程页 http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm（打开确认章节表列出“8 网络与系统安全防护技术”，但“资源地址”列无任何课件/录像链接）；②教师主页教学栏（只列教材《网络信息安全》机械工业出版社 2016）；③中国大学MOOC 检索未出现中国科大该课；④学堂在线检索无该课；⑤中国科大教务处精品课程页无信息安全导论。结论：安全防护与应急响应相关课件只有学生上传 PDF，保留 reupload:true。",
+   "official_search": "Checked: (1) Instructor's official homepage course page http://staff.ustc.edu.cn/~billzeng/InfoSecIntro/InfoSecIntro.htm (opened and confirmed chapter table lists \"8 Network and System Security Defense Techniques,\" but the \"Resource URL\" column has no slide/video links); (2) teaching section of instructor's homepage (lists only textbook Network Information Security, China Machine Press, 2016); (3) iCourse163 search did not return this USTC course; (4) XuetangX search found no such course; (5) USTC Academic Affairs Quality Course page has no Introduction to Information Security. Conclusion: for security defense and incident response slides, only student-uploaded PDFs exist; retain reupload:true.",
    "updated_by": [
     "review/pi-additions/S.4.4.json"
    ]
@@ -102,8 +102,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "检测覆盖率工程：用 MITRE ATT&CK 覆盖率矩阵按威胁方案查看组织的当前覆盖、用图例看某技术上的“活动检测数量”、用搜索按技术名/ID 定位、在详情面板看到“建议的覆盖比例（活动检测与安全服务占全部建议检测与服务的比例）”；并区分“当前覆盖”与“模拟覆盖”（工作区可用但尚未配置的检测），说明配置分析规则时应绑定具体 MITRE 技术、并按技术筛选规则。",
-   "access": "免费中文文档，无需注册；简体中文；页面部分交互依赖门户，正文可读。",
+   "covers": "Detection coverage engineering: viewing an organization's current coverage by threat scenario using the MITRE ATT&CK coverage matrix, inspecting 'active detection count' per technique via the legend, locating techniques via search by name/ID, viewing 'recommended coverage ratio (proportion of active detections and security services out of all recommended detections and services)' in the details panel; distinguishes 'current coverage' from 'simulated coverage' (detections available in the workspace but not yet configured), and explains binding analytic rules to specific MITRE techniques and filtering rules by technique.",
+   "access": "Free Chinese documentation, no registration required; Simplified Chinese; some page interactions depend on the portal, body text readable.",
    "publisher": "Microsoft（Microsoft Learn 官方中文文档，Microsoft Sentinel）",
    "reupload": false,
    "evidence": {
@@ -121,11 +121,11 @@
    "tier": "material",
    "free": true,
    "role": "supplement",
-   "covers": "“评估与工程”一章（第 29 页起）给出检测覆盖评估与规则构建的流程：选定技术 → 检查现有告警/规则是否已覆盖该技术（例：把“3389 端口内部流量”“tscon.exe 进程”等告警映射到 T1076 远程桌面协议）→ 若未覆盖则回看该技术页列出的数据源、确认是否已采集正确数据 → 已采集则只是“构建分析”的问题 → 记录覆盖并继续下一技术；另有“对手模拟与红队”一章（第 20 页起）讲如何用 ATT&CK 组织红队评估。作者为 MITRE 的 Adam Pennington 等。",
-   "access": "第三方转载，授权未核。免费 PDF（个人 wiki 托管的社区中文译本），无需注册；简体中文；译文版式与页码保留原书（评估与工程 29 页、作者简介 39 页）。",
+   "covers": "The 'Assessment and Engineering' chapter (starting on p. 29) provides a workflow for detection coverage assessment and rule building: select a technique → check whether existing alerts/rules cover that technique (e.g., mapping alerts like 'internal traffic on port 3389' or 'tscon.exe process' to T1076 Remote Desktop Protocol) → if uncovered, check the data sources listed on the technique page to confirm whether the right telemetry is collected → if collected, it is purely an 'analytics building' task → record coverage and move to the next technique; another chapter 'Adversary Emulation and Red Teaming' (starting on p. 20) covers organizing red-team assessments with ATT&CK. Authored by Adam Pennington et al. at MITRE.",
+   "access": "Third-party re-upload; license unverified. Free PDF (community Chinese translation hosted on a personal wiki), no registration required; Simplified Chinese; translation preserves the original book's layout and page numbering (29 pages on evaluation and engineering, 39 pages including author bio).",
    "publisher": "原着 MITRE（Adam Pennington 等）；中文译本托管于 wiki.y1ng.org",
    "reupload": true,
-   "official_search": "原着为 MITRE 免费英文版《ATT&CK Practitioner's Guide》（medium.com/mitre-attack 与 attack.mitre.org 发布），官方只有英文、无官方中文版；本 PDF 为社区中文译本（托管在个人 wiki），故标 reupload:true。中文侧另查了微软/Google 中文文档作为官方对照（见 r7-zh1）。",
+   "official_search": "The original work is MITRE's free English ATT&CK Practitioner's Guide (published on medium.com/mitre-attack and attack.mitre.org), which only exists officially in English with no official Chinese version; this PDF is a community Chinese translation (hosted on a personal wiki), so it is marked reupload:true. On the Chinese side, Microsoft/Google Chinese documentation was separately checked as an official reference (see r7-zh1).",
    "evidence": {
     "url": "https://wiki.y1ng.org/assets/ATT&CK%E5%AE%9E%E8%B7%B5%E5%85%A5%E9%97%A8.pdf",
     "location": "PDF 目录“对手模拟与红队 20”“评估与工程 29”“作者简介 39”与“评估与工程”章正文（远程桌面协议 T1076 检索引例）",
@@ -141,8 +141,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "攻防演练的组织与度量：分准备阶段（确定演练目标、准备内容、向管理层报备且对红军保密）、实施阶段（蓝军发起攻击、红军感知/溯源/拦截/止血；停止条件=达到攻击目的或指定时间）、复盘阶段（蓝军讲攻击流程与暴露风险、红军审视并制定整改计划、完善防御体系）；并提出“数据驱动的度量与复盘”：汇聚演练数据、自动化检验数据、红军推演巡检数据与外部资料，交叉验证后计算感知率、拦截率、攻击覆盖度等指标来量化安全水位，同时点出效率（避免重复演练）、覆盖度（模拟多变攻击路径）、价值量化三个待解问题。",
-   "access": "免费网页，无需注册；简体中文；个人技术博客系列文，篇幅较短（约 4 千字）。",
+   "covers": "Organization and measurement of offensive-defensive drills: divided into preparation phase (defining drill objectives, preparing content, reporting to management while keeping confidential from the defending Red Team), execution phase (Blue Team launches attacks, Red Team detects/traces/blocks/contains; stopping condition = attack objective achieved or allotted time elapsed), and review phase (Blue Team presents attack path and exposed risks, Red Team reviews and formulates remediation plans to strengthen defenses); also proposes \"data-driven metrics and post-mortem\": aggregating drill data, automated verification data, Red Team tabletop/inspection data, and external intelligence, cross-validating to compute detection rate, blocking rate, attack coverage, and other metrics to quantify security posture, while pointing out three open problems: efficiency (avoiding redundant drills), coverage (simulating varied attack paths), and value quantification.",
+   "access": "Free webpage, no registration required; Simplified Chinese; personal tech blog series, relatively short (~4,000 characters).",
    "publisher": "博客园（cnblogs.com）用户 ljbguanli 的《深入解析》系列",
    "reupload": false,
    "evidence": {
@@ -155,7 +155,7 @@
  ],
  "topics": [
   {
-   "topic": "日志关联",
+   "topic": "Log correlation",
    "stage": "core",
    "zh": [
     {
@@ -167,19 +167,19 @@
    "en": [
     {
      "source": "en1",
-     "section": "Detection Strategies / Data Components（每个技术需要哪些日志源）",
+     "section": "Detection Strategies / Data Components (which log sources each technique requires)",
      "extent": "covered"
     },
     {
      "source": "en2",
-     "section": "Sigma 规则中的 logsource 与字段映射",
+     "section": "logsource and field mapping in Sigma rules",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "威胁情报",
+   "topic": "threat intelligence",
    "stage": "core",
    "zh": [
     {
@@ -191,14 +191,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "CTI：Groups / Software / Campaigns 与 ATT&CK 映射",
+     "section": "CTI: Groups / Software / Campaigns and ATT&CK mapping",
      "extent": "covered"
     }
    ],
    "note": ""
   },
   {
-   "topic": "检测工程",
+   "topic": "detection engineering",
    "stage": "core",
    "zh": [
     {
@@ -220,19 +220,19 @@
    "en": [
     {
      "source": "en2",
-     "section": "Sigma Specification、Rules、Rule Packs（检测规则的可维护写法）",
+     "section": "Sigma Specification, Rules, Rule Packs (maintainable authoring of detection rules)",
      "extent": "covered"
     },
     {
      "source": "en1",
-     "section": "Detection Strategies 与 Analytics",
+     "section": "Detection Strategies and Analytics",
      "extent": "covered"
     }
    ],
-   "note": "中文只有厂商平台内的分析规则配置，没有“检测即代码/规则版本化/覆盖率评估”的工程方法。；旧结论说中文只有平台内规则配置、没有覆盖率评估。这份官方文档把检测做成可度量的工程：以 ATT&CK 技术为索引，统计每条技术上的活动检测数量、给出“建议覆盖比例”，并用“模拟覆盖”回答“如果把我能开的检测都开上，覆盖率会到多少”；同时要求在分析规则里显式绑定技术，使规则与威胁模型可对上号。；负责“流程与判据”：给定一个技术，先用现有告警/规则做匹配（文章用 T1076 的四条告警演示），未命中就回到技术页核对“该技术需要哪些数据源、我有没有采集”，已采集则只是构建分析的问题，最后把结果记为覆盖并推进下一项。这把“检测工程”落成可重复的评估—构建—记录循环，补上旧结论缺的“检测即工程”的方法。"
+   "note": "Chinese only had in-platform analytics rule configuration without engineering methods for \"detection-as-code / rule versioning / coverage evaluation\"; an earlier conclusion said Chinese only had in-platform rule config without coverage evaluation. This official doc turns detection into measurable engineering: indexing by ATT&CK techniques, counting active detections per technique, giving a \"recommended coverage ratio\", and using \"simulated coverage\" to answer \"what would coverage be if I enabled all available detections?\", while requiring analytics rules to explicitly bind techniques so rules map to the threat model; covers \"process and criteria\": given a technique, first match against existing alerts/rules (demonstrated with four alerts for T1076); if unmatched, return to the technique page to check \"what data sources are needed and whether I collect them\"—if already collected, it is purely an analytics-building issue—and finally record the result as covered and move to the next item. This turns \"detection engineering\" into a repeatable evaluate–build–record loop, filling the missing \"detection-as-engineering\" method."
   },
   {
-   "topic": "演练",
+   "topic": "red/blue exercises",
    "stage": "core",
    "zh": [
     {
@@ -249,14 +249,14 @@
    "en": [
     {
      "source": "en1",
-     "section": "用 ATT&CK 规划 adversary emulation 与检测覆盖对照（红蓝演练）",
+     "section": "Planning adversary emulation and mapping detection coverage with ATT&CK (red/blue exercises)",
      "extent": "covered"
     }
    ],
-   "note": "中文缺演练设计（场景、规则、评分、复盘）与红蓝对抗组织。；旧结论说中文缺红蓝演练设计与复盘方法。此文按阶段给出可执行要素：准备阶段定目标与演练内容并向管理层报备（对红军保密以检验真实应对）、实施阶段明确红蓝职责与停止条件、复盘阶段蓝军讲攻击链与暴露风险、红军出整改计划。这就是一套可直接照做的演练设计骨架。"
+   "note": "Chinese lacked exercise design (scenarios, rules, scoring, debriefing) and red/blue teaming organization; an earlier conclusion said Chinese lacked red/blue exercise design and debriefing methods. This article gives actionable elements by phase: the preparation phase sets objectives and exercise scope and reports to management (kept confidential from the Red Team to test real response), the execution phase defines Red and Blue responsibilities and stop conditions, and the debrief phase has the Blue Team explain attack chains and exposed risks while the Red Team produces a remediation plan—forming an actionable exercise-design skeleton."
   },
   {
-   "topic": "度量与持续改进",
+   "topic": "metrics & continuous improvement",
    "stage": "core",
    "zh": [
     {
@@ -273,11 +273,11 @@
    "en": [
     {
      "source": "en3",
-     "section": "SP 800-55 Vol.1：度量的识别、选择与评估流程",
+     "section": "SP 800-55 Vol. 1: metric identification, selection, and evaluation process",
      "extent": "covered"
     }
    ],
-   "note": "中文只有平台报表能力，没有安全度量指标设计与改进闭环。；旧结论说中文只有平台报表能力、没有度量指标设计与改进闭环。这里给出三个可算的指标（感知率=是否发现、拦截率=是否挡住、攻击覆盖度=演练覆盖了多少攻击路径）及其数据来源与交叉验证方式，并明确度量结果用于指导下一轮安全建设方向，形成“演练—度量—改进”的闭环；同时点出效率、覆盖度、价值量化三个未解问题，便于继续深入。"
+   "note": "Chinese only had platform reporting features without security metric design or improvement loops; an earlier conclusion stated Chinese only had platform reporting without metric design or improvement loops. This gives three computable metrics (detection rate = whether discovered, block rate = whether stopped, attack coverage = how many attack paths exercises covered) along with data sources and cross-validation methods, and explicitly uses metric results to guide the next round of security construction, forming an \"exercise—measure—improve\" closed loop, while noting three open questions—efficiency, coverage, and value quantification—for further study."
   }
  ],
  "routes": {
@@ -312,15 +312,15 @@
    "steps": [
     {
      "source": "en1",
-     "read": "按 Enterprise 矩阵读 tactics/techniques，用 Detection Strategies 与 Data Components 为 5 个技术列日志源与检测点。"
+     "read": "Read tactics/techniques in the Enterprise matrix, and use Detection Strategies and Data Components to list log sources and detection points for 5 techniques."
     },
     {
      "source": "en2",
-     "read": "把这些检测点写成 Sigma 规则（logsource + selection + condition），并跑一遍转换到目标 SIEM。"
+     "read": "Write these detection points as Sigma rules (logsource + selection + condition) and run a conversion to your target SIEM."
     },
     {
      "source": "en3",
-     "read": "按 800-55 的度量流程为检测覆盖、MTTD/MTTR 设计指标，形成季度改进清单。"
+     "read": "Design metrics for detection coverage and MTTD/MTTR following the NIST 800-55 measurement workflow to form a quarterly improvement checklist."
     }
    ],
    "gaps": []

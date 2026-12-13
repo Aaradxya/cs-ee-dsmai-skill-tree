@@ -1,7 +1,7 @@
 {
  "id": "A.3.3",
  "name": "语音与音频智能",
- "description": "语音识别、合成、声学建模、音频表征与语音交互。",
+ "description": "Speech recognition; synthesis; acoustic modeling; audio representations & spoken interaction",
  "checkedAt": "2026-11-01",
  "sources": [
   {
@@ -29,8 +29,8 @@
    "tier": "website",
    "free": true,
    "role": "supplement",
-   "covers": "与英文版同构的中文正文：音频数据与表征、音频分类、ASR（含 WER 与 Whisper 微调）、TTS、语音翻译项目；使用开源模型完成实践。",
-   "access": "免费在线阅读；需要时可注册 Hugging Face 账号上传/下载模型。",
+   "covers": "Chinese text isomorphic to the English edition: audio data and representations, audio classification, ASR (including WER and Whisper fine-tuning), TTS, and speech translation projects; hands-on practice using open-source models.",
+   "access": "Free online reading; optional Hugging Face account registration when uploading/downloading models.",
    "publisher": "Hugging Face",
    "evidence": {
     "url": "https://huggingface.co/learn/audio-course/zh-CN/chapter0/introduction",
@@ -46,8 +46,8 @@
    "tier": "video",
    "free": true,
    "role": "alternative",
-   "covers": "中文授课 16 讲：Speech Recognition 1–7（Overview、LAS、CTC/RNN-T、HMM 可选、对齐、语言模型）、Voice Conversion（特征解耦）、Speech Synthesis、Speech Separation。补声学建模（CTC/RNN-T/HMM）与合成的理论讲次。",
-   "access": "第三方转载，授权未核。B站搬运自李宏毅 YouTube 课程（简介给出原链接），免费；上传者非作者本人，未核对字幕。",
+   "covers": "16 lectures taught in Chinese: Speech Recognition 1–7 (Overview, LAS, CTC/RNN-T, optional HMM, alignment, language models), Voice Conversion (feature disentanglement), Speech Synthesis, and Speech Separation. Supplements theoretical lectures on acoustic modeling (CTC/RNN-T/HMM) and synthesis.",
+   "access": "Third-party re-upload; license unverified. Re-uploaded on Bilibili from Hung-yi Lee's YouTube course (description gives original link), free; uploader is not the author, subtitles not verified.",
    "publisher": "李宏毅（台大）主讲；B站 UP 主「ai_ai360」搬运",
    "evidence": {
     "url": "https://www.bilibili.com/video/BV1hZ4y1w7j1/",
@@ -55,7 +55,7 @@
     "finding": "视频接口返回 16 个分P，包括 Speech Recognition 1–7、Voice Conversion、Speech Synthesis 等，简介注明转自李宏毅 2020 春课程。"
    },
    "reupload": true,
-   "official_search": "查到作者官方课程页 https://speech.ee.ntu.edu.tw/~hylee/dlhlp/2020-spring.php（DLHLP 2020 Spring），逐讲附 slide 与 video（YouTube）链接，且 slides 托管在 speech.ee.ntu.edu.tw 官方域名；B 站 BV1hZ4y1w7j1 为第三方转载。官方版已作为新来源 r7-zh1 登记并把覆盖改记在它名下，zh2 保留 reupload:true 作备选。",
+   "official_search": "Found the author's official course page https://speech.ee.ntu.edu.tw/~hylee/dlhlp/2020-spring.php (DLHLP 2020 Spring), with slides and video (YouTube) links for every lecture, and the slides are hosted on the official speech.ee.ntu.edu.tw domain; Bilibili BV1hZ4y1w7j1 is a third-party re-upload. The official version has been registered as new source r7-zh1 with coverage reassigned to it, while zh2 retains reupload:true as an alternative.",
    "updated_by": [
     "review/pi-additions/A.3.3.json"
    ]
@@ -68,8 +68,8 @@
    "tier": "website",
    "free": true,
    "role": "primary",
-   "covers": "中文语音与语言处理成课内容：Speech Recognition 1–6（ASR/ASR2/ASR3 slides：LAS/CTC/RNA/RNN-T 等 seq2seq 声学模型与对齐问题、语言模型融合）、Speech Separation 1–2、Speech Synthesis 1–2（TTS slide）、Speaker Verification、Voice Conversion、NLP tasks/BERT、Chatbot 与 DSTQA 等对话相关讲次，并配 HW1–HW4。",
-   "access": "台大课程页免费公开每讲 slide 与 video 链接；中文授课（李宏毅）；无注册要求。",
+   "covers": "Complete Chinese course on speech and language processing: Speech Recognition 1–6 (ASR/ASR2/ASR3 slides: seq2seq acoustic models like LAS/CTC/RNA/RNN-T, alignment issues, language model fusion), Speech Separation 1–2, Speech Synthesis 1–2 (TTS slides), Speaker Verification, Voice Conversion, NLP tasks/BERT, and dialogue lectures such as Chatbot and DSTQA, paired with HW1–HW4.",
+   "access": "NTU course page publicly provides slide and video links for each lecture free of charge; taught in Chinese (Hung-yi Lee); no registration required.",
    "publisher": "台湾大学 / 李宏毅（Hung-yi Lee）",
    "reupload": false,
    "evidence": {
@@ -82,7 +82,7 @@
  ],
  "topics": [
   {
-   "topic": "语音识别",
+   "topic": "Speech recognition",
    "stage": "core",
    "zh": [
     {
@@ -108,10 +108,10 @@
      "extent": "covered"
     }
    ],
-   "note": "官方课程页的 Speech Recognition 单元用六讲从 seq2seq 角度讲语音识别，并配 HW1；把原来记在 B 站转载下的覆盖改记到官方版，避免用转载充当证据。"
+   "note": "The Speech Recognition unit on the official course page uses six lectures to teach ASR from a seq2seq perspective with companion HW1; coverage previously recorded under the Bilibili re-upload is moved to the official edition to avoid using re-uploads as evidence."
   },
   {
-   "topic": "合成",
+   "topic": "synthesis",
    "stage": "core",
    "zh": [
     {
@@ -137,10 +137,10 @@
      "extent": "covered"
     }
    ],
-   "note": "官方版有专门的语音合成两讲（TTS）与语音转换讲次，覆盖声码器/端到端 TTS 的思路；中文合成教学因此记在官方课程名下。"
+   "note": "The official edition has two dedicated lectures on speech synthesis (TTS) and voice conversion lectures covering vocoder/end-to-end TTS ideas, so Chinese synthesis instruction is recorded under the official course."
   },
   {
-   "topic": "声学建模",
+   "topic": "acoustic modeling",
    "stage": "core",
    "zh": [
     {
@@ -161,10 +161,10 @@
      "extent": "covered"
     }
    ],
-   "note": "ASR2 slide 正文用中文逐个说明 LAS 是 seq2seq、CTC 的 decoder 是线性分类器、RNN-T 输入一个可输出多个，正好是声学建模的核心模型族与对齐机制；覆盖改记官方版。"
+   "note": "The ASR2 slide body explains in Chinese one by one that LAS is seq2seq, CTC's decoder is a linear classifier, and RNN-T can output multiple tokens per input—precisely the core model families and alignment mechanisms of acoustic modeling; coverage is reassigned to the official version."
   },
   {
-   "topic": "音频表征与语音交互",
+   "topic": "audio representations & spoken interaction",
    "stage": "core",
    "zh": [
     {
@@ -185,7 +185,7 @@
      "extent": "covered"
     }
    ],
-   "note": "组合项：表征由 Unit 1 覆盖，语音交互只在 Unit 7 项目中体现，按原 granularity 不单列课时。；语音分离与说话人确认两讲处理音频表征与说话人信息，Chatbot/DSTQA 讲次处理对话式交互；与现有 HF 中文课的音频表征单元互补，覆盖记在官方版名下。"
+   "note": "Combined item: representation is covered by Unit 1, while speech interaction appears only in the Unit 7 project and is not given standalone lecture hours per original granularity; two lectures on speech separation and speaker verification handle audio representations and speaker information, while Chatbot/DSTQA lectures handle conversational interaction—complementing the audio-representation unit of the existing HF Chinese course, with coverage recorded under the official edition."
   }
  ],
  "routes": {

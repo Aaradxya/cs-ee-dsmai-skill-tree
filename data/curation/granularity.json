@@ -66,7 +66,7 @@
    "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
    "evidence": "Verified: Unit 3 covers double integrals in the plane, vector fields, line integrals, and Green's theorem; Unit 4 covers triple integrals, flux & divergence theorem, spatial line integrals, and Stokes' theorem, with videos, readings, examples, problem sets, and exams.",
    "note": "Second half of MIT 18.02 (paired with M.1.4.1) and marked elective, fitting the half-course rule. Both M.1.4.1 and M.1.4.4 represent halves of 18.02.",
-   "description": "Double & triple integrals; region decomposition; change of variables & Jacobian determinant; line & surface integrals; gradient/divergence/curl; Green/Gauss/Stokes theorems",
+   "description": "Double integrals; triple integrals; region decomposition; change of variables & Jacobian determinant; line & surface integrals; gradient/divergence/curl; Green/Gauss/Stokes theorems",
    "unit": "基础模块"
   },
   "M.1.5": {
