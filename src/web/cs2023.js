@@ -17,10 +17,14 @@ window.SkillTreeCS2023 = (() => {
     status: "all",   // all | unchecked | checked
   };
 
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORE) || "null");
-    if (saved && Array.isArray(saved.checked)) state.checked = new Set(saved.checked);
-  } catch { /* ignore storage errors */ }
+  function loadFromStorage() {
+    state.checked = new Set();
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE) || "null");
+      if (saved && Array.isArray(saved.checked)) state.checked = new Set(saved.checked);
+    } catch { /* ignore storage errors */ }
+  }
+  loadFromStorage();
 
   function save() {
     try { localStorage.setItem(STORE, JSON.stringify({ version: 1, checked: [...state.checked] })); }
@@ -347,6 +351,47 @@ window.SkillTreeCS2023 = (() => {
     flashEl(node);
   }
 
+  function getSummary() {
+    const d = data || window.CS2023_DATA;
+    let kuDone = 0;
+    let kuTotal = 0;
+    let itemDone = 0;
+    let itemTotal = 0;
+    if (!d?.knowledge_areas) return { kuDone, kuTotal, itemDone, itemTotal };
+    for (const ka of d.knowledge_areas) {
+      for (const ku of ka.knowledge_units || []) {
+        kuTotal++;
+        const ids = [];
+        for (const tier of ["cs_core", "ka_core", "non_core"]) {
+          (ku[tier] || []).forEach((_, idx) => ids.push(`t:${ku.code}:${tier}:${idx}`));
+        }
+        (ku.illustrative_learning_outcomes || []).forEach((_, idx) => ids.push(`o:${ku.code}:${idx}`));
+        itemTotal += ids.length;
+        let doneInKu = 0;
+        for (const id of ids) if (state.checked.has(id)) { doneInKu++; itemDone++; }
+        if (ids.length && doneInKu === ids.length) kuDone++;
+      }
+    }
+    return { kuDone, kuTotal, itemDone, itemTotal };
+  }
+
+  function reloadFromStorage() {
+    loadFromStorage();
+    if (!built) return;
+    for (const it of items) it.cbEl.checked = state.checked.has(it.id);
+    updateCounters();
+    applyFilters();
+  }
+
+  function reset() {
+    state.checked.clear();
+    save();
+    if (!built) return;
+    for (const it of items) it.cbEl.checked = false;
+    updateCounters();
+    applyFilters();
+  }
+
   return {
     init(a) {
       api = a;
@@ -358,5 +403,8 @@ window.SkillTreeCS2023 = (() => {
     },
     refreshSkills,
     focusItem,
+    getSummary,
+    reloadFromStorage,
+    reset,
   };
 })();

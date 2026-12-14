@@ -44,9 +44,10 @@
     <div class="menu">
       <button class="btn" id="btn-menu" aria-haspopup="true" aria-expanded="false">Progress ▾</button>
       <div class="menu-pop" id="menu-pop" hidden>
-        <button id="btn-export">Export progress (JSON)</button>
-        <label class="as-btn">Import progress…<input type="file" id="file-import" accept="application/json" hidden></label>
-        <button id="btn-reset" class="danger">Reset progress</button>
+        <div class="menu-summary" id="menu-summary" aria-live="polite"></div>
+        <button id="btn-export">Export All Progress (.json)</button>
+        <label class="as-btn">Import Progress (.json)…<input type="file" id="file-import" accept="application/json" hidden></label>
+        <button id="btn-reset" class="danger">Reset All Progress</button>
       </div>
     </div>
     <button class="icon-btn" id="btn-help" aria-label="Help" title="How to use">?</button>

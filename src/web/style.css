@@ -154,13 +154,17 @@ a { color: var(--accent); }
 .menu { position: relative; }
 .menu-pop {
   position: absolute; right: 0; top: calc(100% + 4px); background: var(--surface); border: 1px solid var(--line);
-  border-radius: 10px; box-shadow: var(--shadow-lg); padding: 4px; display: flex; flex-direction: column; min-width: 160px; z-index: 40;
+  border-radius: 10px; box-shadow: var(--shadow-lg); padding: 4px; display: flex; flex-direction: column; min-width: 255px; z-index: 40;
 }
 .menu-pop button, .menu-pop .as-btn {
   text-align: left; background: none; border: 0; padding: 8px 10px; border-radius: 7px; cursor: pointer; font-size: 13.5px;
 }
 .menu-pop button:hover, .menu-pop .as-btn:hover { background: var(--surface-2); }
 .menu-pop .danger { color: var(--danger); }
+.menu-summary { padding: 6px 10px 8px; margin-bottom: 4px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
+.menu-sum-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 12px; }
+.menu-sum-lbl { color: var(--text-3); font-weight: 600; }
+.menu-sum-val { color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .only-narrow { display: none; }
 
 /* ── layout ── */

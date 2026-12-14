@@ -860,14 +860,45 @@
   // ── menu, import / export, help ───────────────────────────────────
   const menuBtn = $("#btn-menu");
   const menuPop = $("#menu-pop");
+  const menuSummary = $("#menu-summary");
+  function readJsonStore(key) {
+    try { return JSON.parse(localStorage.getItem(key) || "null"); }
+    catch { return null; }
+  }
+  function updateMenuSummary() {
+    if (!menuSummary) return;
+    const cs = CS2023?.getSummary?.() || { kuDone: 0, kuTotal: 166, itemDone: 0 };
+    const pl = Plan?.getSummary?.() || { doneHrs: 0, totalHrs: 1502, topicsDone: 0, topicsTotal: 36 };
+    menuSummary.replaceChildren(
+      el("div", { class: "menu-sum-row" },
+        el("span", { class: "menu-sum-lbl" }, "Skill Map"),
+        el("span", { class: "menu-sum-val" }, `${state.learned.size} / ${D.skills.length} skills`)),
+      el("div", { class: "menu-sum-row" },
+        el("span", { class: "menu-sum-lbl" }, "CS2023"),
+        el("span", { class: "menu-sum-val" }, `${cs.kuDone} / ${cs.kuTotal} KUs (${cs.itemDone} items)`)),
+      el("div", { class: "menu-sum-row" },
+        el("span", { class: "menu-sum-lbl" }, "2-Yr Plan"),
+        el("span", { class: "menu-sum-val" }, `${pl.doneHrs.toLocaleString()} / ${pl.totalHrs.toLocaleString()}h (${pl.topicsDone}/${pl.topicsTotal} topics)`)));
+  }
   menuBtn.addEventListener("click", (e) => {
     e.stopPropagation();
+    updateMenuSummary();
     menuPop.hidden = !menuPop.hidden;
     menuBtn.setAttribute("aria-expanded", String(!menuPop.hidden));
   });
   document.addEventListener("click", (e) => { if (!menuPop.contains(e.target)) menuPop.hidden = true; });
   $("#btn-export").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify({ app: "cs-math-skilltree", version: 2, legacyProgress: state.legacyProgress, learned: [...state.learned], goal: state.goal, goalLabel: state.goalLabel }, null, 1)], { type: "application/json" });
+    const payload = {
+      app: "cs-math-skilltree",
+      version: 2,
+      legacyProgress: state.legacyProgress,
+      learned: [...state.learned],
+      goal: state.goal,
+      goalLabel: state.goalLabel,
+      cs2023: readJsonStore("cs-math-skilltree/cs2023-v1") || { version: 1, checked: [] },
+      plan2yr: readJsonStore("cs-math-skilltree/plan-2yr-v1") || { version: 1, checked: [] },
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 1)], { type: "application/json" });
     const a = el("a", { href: URL.createObjectURL(blob), download: `skilltree-progress-${new Date().toISOString().slice(0, 10)}.json` });
     document.body.append(a);
     a.click();
@@ -879,13 +910,50 @@
     if (!f) return;
     try {
       const data = JSON.parse(await f.text());
-      const before = new Set(state.learned);
+      const beforeSkills = new Set(state.learned);
+      const prevCs2023 = localStorage.getItem("cs-math-skilltree/cs2023-v1");
+      const prevPlan2yr = localStorage.getItem("cs-math-skilltree/plan-2yr-v1");
+
       for (const id of readProgress(data)) state.learned.add(id);
       if (!state.legacyProgress && (data.version || 1) < 2) state.legacyProgress = { learned: data.learned || [], goal: data.goal || [] };
       normalizeLearned();
       save();
       refresh();
-      toast(`Imported — ${state.learned.size} skill${state.learned.size === 1 ? "" : "s"} completed`, "Undo", () => { state.learned = before; save(); refresh(); });
+
+      if (data.cs2023 && Array.isArray(data.cs2023.checked)) {
+        localStorage.setItem("cs-math-skilltree/cs2023-v1", JSON.stringify({
+          version: 1,
+          checked: data.cs2023.checked.filter((x) => typeof x === "string"),
+        }));
+        CS2023?.reloadFromStorage?.();
+      }
+      if (data.plan2yr && Array.isArray(data.plan2yr.checked)) {
+        localStorage.setItem("cs-math-skilltree/plan-2yr-v1", JSON.stringify({
+          version: 1,
+          checked: data.plan2yr.checked.filter((x) => typeof x === "string"),
+        }));
+        Plan?.reloadFromStorage?.();
+      }
+
+      updateMenuSummary();
+      const csSum = CS2023?.getSummary?.() || { itemDone: 0 };
+      const plSum = Plan?.getSummary?.() || { doneHrs: 0 };
+      toast(
+        `Imported: ${state.learned.size} skill${state.learned.size === 1 ? "" : "s"} · ${csSum.itemDone} CS2023 items · ${plSum.doneHrs.toLocaleString()}h 2-Yr Plan`,
+        "Undo",
+        () => {
+          state.learned = beforeSkills;
+          save();
+          refresh();
+          if (prevCs2023 === null) localStorage.removeItem("cs-math-skilltree/cs2023-v1");
+          else localStorage.setItem("cs-math-skilltree/cs2023-v1", prevCs2023);
+          if (prevPlan2yr === null) localStorage.removeItem("cs-math-skilltree/plan-2yr-v1");
+          else localStorage.setItem("cs-math-skilltree/plan-2yr-v1", prevPlan2yr);
+          CS2023?.reloadFromStorage?.();
+          Plan?.reloadFromStorage?.();
+          updateMenuSummary();
+        }
+      );
     } catch { toast("Import failed: file is not valid progress JSON"); }
     e.target.value = "";
     menuPop.hidden = true;
@@ -893,11 +961,14 @@
   let resetArmed = false;
   $("#btn-reset").addEventListener("click", (e) => {
     e.stopPropagation();
-    if (!resetArmed) { resetArmed = true; e.target.textContent = "Click again to confirm reset"; return; }
+    if (!resetArmed) { resetArmed = true; e.target.textContent = "Click again to confirm reset all"; return; }
     resetArmed = false;
-    e.target.textContent = "Reset progress";
+    e.target.textContent = "Reset All Progress";
     menuPop.hidden = true;
-    unlearn([...state.learned], "All progress cleared");
+    unlearn([...state.learned], "All progress cleared (Skill Map, CS2023, 2-Yr Plan)");
+    CS2023?.reset?.();
+    Plan?.reset?.();
+    updateMenuSummary();
   });
   $("#btn-help").addEventListener("click", () => $("#help-dialog").showModal());
 

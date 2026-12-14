@@ -14,10 +14,14 @@ window.SkillTreeCurriculum = (() => {
     status: "all", // all | not_started | in_progress | completed
   };
 
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORE) || "null");
-    if (saved && Array.isArray(saved.checked)) state.checked = new Set(saved.checked);
-  } catch { /* ignore storage errors */ }
+  function loadFromStorage() {
+    state.checked = new Set();
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE) || "null");
+      if (saved && Array.isArray(saved.checked)) state.checked = new Set(saved.checked);
+    } catch { /* ignore storage errors */ }
+  }
+  loadFromStorage();
 
   function save() {
     try { localStorage.setItem(STORE, JSON.stringify({ version: 1, checked: [...state.checked] })); }
@@ -443,6 +447,52 @@ window.SkillTreeCurriculum = (() => {
     flashEl(node);
   }
 
+  function getSummary() {
+    const d = data || window.CURRICULUM_2YR_DATA;
+    let doneHrs = 0;
+    let totalHrs = d?.budget?.totalPlanHrs || 0;
+    let topicsDone = 0;
+    let topicsTotal = 0;
+    if (!d?.phases) return { doneHrs, totalHrs, topicsDone, topicsTotal };
+    let sumTotal = 0;
+    for (const phase of d.phases) {
+      for (const t of phase.topics || []) {
+        topicsTotal++;
+        sumTotal += t.totalHrs || 0;
+        let allDone = true;
+        for (const [k, hrsKey] of [["base", "baseHrs"], ["med", "medHrs"], ["hard", "hardHrs"]]) {
+          if (state.checked.has(`${t.id}:${k}`)) doneHrs += t[hrsKey] || 0;
+          else allDone = false;
+        }
+        if (allDone) topicsDone++;
+      }
+    }
+    if (!totalHrs) totalHrs = sumTotal;
+    return { doneHrs, totalHrs, topicsDone, topicsTotal };
+  }
+
+  function reloadFromStorage() {
+    loadFromStorage();
+    if (!built) return;
+    for (const tn of topicNodes) {
+      tn.tierCbs.forEach((cb, idx) => {
+        const k = ["base", "med", "hard"][idx];
+        cb.checked = state.checked.has(`${tn.topic.id}:${k}`);
+      });
+    }
+    updateProgress();
+    applyFilters();
+  }
+
+  function reset() {
+    state.checked.clear();
+    save();
+    if (!built) return;
+    for (const tn of topicNodes) tn.tierCbs.forEach((c) => { c.checked = false; });
+    updateProgress();
+    applyFilters();
+  }
+
   return {
     init(a) {
       api = a;
@@ -454,5 +504,8 @@ window.SkillTreeCurriculum = (() => {
     },
     refreshSkills,
     focusItem,
+    getSummary,
+    reloadFromStorage,
+    reset,
   };
 })();
