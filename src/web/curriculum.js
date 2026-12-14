@@ -102,19 +102,18 @@ window.SkillTreeCurriculum = (() => {
     const pct = totalPlanHrs ? Math.round((100 * totalDoneHrs) / totalPlanHrs) : 0;
     const remHrs = Math.max(0, totalPlanHrs - totalDoneHrs);
     dash.barFill.style.width = `${totalPlanHrs ? (100 * totalDoneHrs) / totalPlanHrs : 0}%`;
-    dash.pct.textContent = `${pct}%`;
-    dash.hrs.textContent = `${totalDoneHrs.toLocaleString()} / ${totalPlanHrs.toLocaleString()}h`;
-    dash.rem.textContent = `${remHrs.toLocaleString()}h left`;
-    dash.phases.textContent = `${phasesDone} / ${phaseNodes.length}`;
-    dash.topics.textContent = `${topicsDone} / ${topicNodes.length}`;
+    dash.summaryText.textContent = `${pct}% · ${totalDoneHrs.toLocaleString()}/${totalPlanHrs.toLocaleString()}h · ${phasesDone}/${phaseNodes.length}P · ${topicsDone}/${topicNodes.length}T`;
+    dash.progPill.title = `${remHrs.toLocaleString()}h left · Budget: ${(data.budget.totalBudgetHrs || 3600).toLocaleString()}h · Surplus: ~${data.budget.surplusHrs.toLocaleString()}h`;
 
     if (upNext) {
       dash.nextBtn.disabled = false;
-      dash.nextBtn.textContent = `Up Next: Wk ${upNext.topic.week} · ${upNext.topic.title}`;
+      dash.nextBtn.textContent = `Next: Wk ${upNext.topic.week}`;
+      dash.nextBtn.title = `Jump to Wk ${upNext.topic.week}: ${upNext.topic.title}`;
       dash.nextBtn._target = upNext;
     } else {
       dash.nextBtn.disabled = true;
-      dash.nextBtn.textContent = "All 36 topics completed!";
+      dash.nextBtn.textContent = "All done";
+      dash.nextBtn.title = "All 36 topics completed!";
       dash.nextBtn._target = null;
     }
   }
@@ -194,85 +193,94 @@ window.SkillTreeCurriculum = (() => {
     }
 
     const barFill = el("div", { class: "bar-fill" });
-    const pctEl = el("strong", {}, "0%");
-    const hrsEl = el("strong", {}, `0 / ${data.budget.totalPlanHrs.toLocaleString()}h`);
-    const remEl = el("span", { class: "pl-rem" }, `${data.budget.totalPlanHrs.toLocaleString()}h left`);
-    const phasesEl = el("strong", {}, `0 / ${data.phases.length}`);
-    const topicsEl = el("strong", {}, "0 / 36");
+    const summaryText = el("span", { class: "pl-prog-txt" }, `0% · 0/${data.budget.totalPlanHrs.toLocaleString()}h · 0/${data.phases.length}P · 0/36T`);
+    const progPill = el("div", {
+      class: "pl-prog-pill",
+      "aria-live": "polite",
+      title: `${data.budget.totalPlanHrs.toLocaleString()}h left · Budget: ${(data.budget.totalBudgetHrs || 3600).toLocaleString()}h · Surplus: ~${data.budget.surplusHrs.toLocaleString()}h`,
+    },
+      el("div", { class: "pl-mini-prog" }, barFill),
+      summaryText);
+
     const nextBtn = el("button", {
       type: "button",
       class: "pl-next-btn",
       onclick: () => scrollToTopic(nextBtn._target),
-    }, "Up Next");
-    dash = { barFill, pct: pctEl, hrs: hrsEl, rem: remEl, phases: phasesEl, topics: topicsEl, nextBtn };
+    }, "Next: Wk 1–2");
+    dash = { barFill, summaryText, progPill, nextBtn };
 
     const searchInput = el("input", {
       id: "plan-search",
       type: "search",
-      placeholder: "Search topics, institutions (IITB, ISI, IISc, IITD), exams (GATE, JAM, NBHM, CMI), or weeks…",
+      placeholder: "Search topic, inst, exam…",
       "aria-label": "Filter 2-year curriculum topics",
       oninput: (e) => { state.query = e.target.value; applyFilters(); },
     });
 
-    const statusBtns = [["all", "All"], ["not_started", "Not Started"], ["in_progress", "In Progress"], ["completed", "Completed"]].map(([val, lbl]) => {
-      const b = el("button", {
-        type: "button",
-        "aria-pressed": String(state.status === val),
-        onclick: () => {
-          state.status = val;
-          statusBtns.forEach(([v2, b2]) => b2.setAttribute("aria-pressed", String(v2 === val)));
-          applyFilters();
-        },
-      }, lbl);
-      return [val, b];
-    });
+    const statusSelect = el("select", {
+      id: "plan-status",
+      "aria-label": "Filter topics by status",
+      onchange: (e) => { state.status = e.target.value; applyFilters(); },
+    },
+      el("option", { value: "all" }, "All"),
+      el("option", { value: "not_started" }, "Not Started"),
+      el("option", { value: "in_progress" }, "In Progress"),
+      el("option", { value: "completed" }, "Completed"));
 
     summaryBox = buildSummary();
     const summaryBtn = el("button", {
       type: "button",
-      class: "btn small",
+      class: "btn small pl-ctl-btn",
       "aria-expanded": "false",
       "aria-controls": "plan-summary-box",
       onclick: () => {
         summaryBox.hidden = !summaryBox.hidden;
         summaryBtn.setAttribute("aria-expanded", String(!summaryBox.hidden));
       },
-    }, "Master Summary & Sequence");
+    }, "Summary");
 
-    const jumpNav = el("nav", { class: "cs-jumps", "aria-label": "Jump to Phase" });
+    let allExpanded = false;
+    const expandBtn = el("button", {
+      type: "button",
+      class: "btn small pl-icon-btn",
+      title: "Expand all phases",
+      "aria-label": "Expand all phases",
+      onclick: () => {
+        allExpanded = !allExpanded;
+        phaseNodes.forEach((p) => { p.el.open = allExpanded; });
+        expandBtn.textContent = allExpanded ? "⊟" : "⊞";
+        expandBtn.title = allExpanded ? "Collapse all phases" : "Expand all phases";
+        expandBtn.setAttribute("aria-label", expandBtn.title);
+      },
+    }, "⊞");
+
+    const resetBtn = el("button", {
+      type: "button",
+      class: "btn small pl-icon-btn",
+      title: "Reset progress",
+      "aria-label": "Reset progress",
+      onclick: () => {
+        if (!state.checked.size) return;
+        if (!window.confirm("Reset all checked 2-Yr Plan progress?")) return;
+        state.checked.clear();
+        for (const tn of topicNodes) tn.tierCbs.forEach((c) => { c.checked = false; });
+        save();
+        updateProgress();
+        applyFilters();
+      },
+    }, "↺");
+
+    const jumpNav = el("nav", { class: "pl-jumps", "aria-label": "Jump to Phase" });
 
     const header = el("div", { class: "pl-sticky" },
-      el("div", { class: "pl-top-row" },
-        el("div", { class: "pl-title-block" },
-          el("h2", {}, "2-Year Consolidated Curriculum"),
-          el("span", { class: "pl-budget-pill", title: data.budget.surplusText }, `Budget: 3,600h · Surplus: ~${data.budget.surplusHrs.toLocaleString()}h`)),
-        nextBtn,
-        el("div", { class: "cs-ctl-btns" },
-          summaryBtn,
-          el("button", { type: "button", class: "btn small", onclick: () => phaseNodes.forEach((p) => { p.el.open = true; }) }, "Expand All"),
-          el("button", { type: "button", class: "btn small", onclick: () => phaseNodes.forEach((p) => { p.el.open = false; }) }, "Collapse All"),
-          el("button", { type: "button", class: "btn small", onclick: () => {
-            if (!state.checked.size) return;
-            state.checked.clear();
-            for (const tn of topicNodes) tn.tierCbs.forEach((c) => { c.checked = false; });
-            save();
-            updateProgress();
-            applyFilters();
-          } }, "Reset"))),
-      el("div", { class: "pl-metrics-row" },
-        el("div", { class: "pl-prog-bar-wrap" },
-          el("div", { class: "bar" }, barFill),
-          el("span", { class: "pl-pct" }, pctEl)),
-        el("div", { class: "cs-stats", "aria-live": "polite" },
-          el("span", { class: "cs-stat" }, "Hours ", hrsEl, " · ", remEl),
-          el("span", { class: "cs-stat" }, "Phases ", phasesEl),
-          el("span", { class: "cs-stat" }, "Topics ", topicsEl))),
-      el("div", { class: "cs-filters-row" },
-        searchInput,
-        el("div", { class: "cs-filter-group", role: "group", "aria-label": "Status filter" },
-          el("span", { class: "cs-filter-lbl" }, "Status:"),
-          el("div", { class: "seg cs-seg" }, statusBtns.map(([, b]) => b)))),
-      jumpNav);
+      progPill,
+      jumpNav,
+      searchInput,
+      statusSelect,
+      nextBtn,
+      summaryBtn,
+      expandBtn,
+      resetBtn);
 
     const listWrap = el("div", { class: "pl-list" });
     listWrap.append(summaryBox);
