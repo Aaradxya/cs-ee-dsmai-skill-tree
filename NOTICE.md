@@ -1,6 +1,6 @@
 # Third-Party Notices & Licenses
 
-This repository combines and builds upon two open-source projects. All original copyright notices and license terms are preserved below and in their respective license files.
+This repository combines and builds upon three open-source / open-curriculum resources. All original copyright notices and license terms are preserved below and in their respective license files.
 
 ---
 
@@ -28,3 +28,11 @@ This repository combines and builds upon two open-source projects. All original 
 3. **Typography (`src/web/dsmai/assets/fonts/schibsted-grotesk.woff2`):**
    - **Font:** Schibsted Grotesk
    - **License:** SIL Open Font License 1.1 (see [`src/web/dsmai/assets/fonts/OFL.txt`](src/web/dsmai/assets/fonts/OFL.txt))
+
+---
+
+## 3. Computer Science Curricula 2023 (CS2023)
+- **Authors:** ACM/IEEE-CS/AAAI Joint Task Force on Computing Curricula
+- **Portal:** <https://csed.acm.org/>
+- **DOI:** <https://doi.org/10.1145/3664191>
+- **Copyright & Educational Use Notice:** Copyright (c) 2023–2024 Association for Computing Machinery (ACM), IEEE Computer Society, and Association for the Advancement of Artificial Intelligence (AAAI). Used here for non-commercial educational curriculum mapping and checklist reference (`data/cs2023.json`, `src/web/cs2023-data.js`), with attribution to the official CS2023 Final Report.
