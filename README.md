@@ -1,31 +1,26 @@
 # CS × CE × EE Skill Tree & DSMAI (English Offline Edition)
 
-An offline-ready, English-language interactive curriculum and dependency map combining two open-source learning projects in one static web application (`src/web/index.html`):
-
-1. **CS × CE × EE Skill Tree** (Overview & Skill Map tabs) — originally created by [`zeroa234`](https://github.com/zeroa234/cs-math-skill-tree) ([live upstream](https://zeroa234.github.io/cs-math-skill-tree/)), translated into English with collapsible overview header and sidebar controls.
-2. **DSMAI — Dependency Structure of Modern AI** (DSMAI tab) — created by **Arav Panwar** ([repository](https://github.com/aravpanwar/dsmai), [live site](https://dsmai.aravpanwar.com/)), bundled offline under [`src/web/dsmai/`](src/web/dsmai/) with external analytics removed.
+> **Credits & Upstream Projects:** This repository combines and builds entirely on two upstream open-source projects:
+> - **CS × CE × EE Skill Tree** by [`zeroa234`](https://github.com/zeroa234/cs-math-skill-tree) — Repo: <https://github.com/zeroa234/cs-math-skill-tree> | Live: <https://zeroa234.github.io/cs-math-skill-tree/> (MIT License)
+> - **DSMAI (Dependency Structure of Modern AI)** by **Arav Panwar** — Repo: <https://github.com/aravpanwar/dsmai> | Live: <https://dsmai.aravpanwar.com/> (Code: MIT; Data `assets/js/data.js`: CC BY 4.0; Font `Schibsted Grotesk`: SIL OFL 1.1)
+>
+> **What this edition adds:**
+> - Full English translation of the web UI, skill graph metadata, prerequisite notes, scope/granularity annotations, learning paths/resources, worked exercises, knowledge map outlines, and test suite.
+> - Compact single-row top bar with centered view tabs and slide-out search.
+> - Collapsible overview header (`.ov-head`) and left study-plan sidebar (`#side`) with persisted toggle preferences.
+> - Offline-bundled **DSMAI** tab (`src/web/dsmai/`) with external analytics removed so the entire app works locally via `file://` or on GitHub Pages with zero third-party network calls.
 
 ---
 
-## Upstream Credits & Attribution
+## Upstream Attribution & Licenses
 
-### 1. CS × CE × EE Skill Tree
-- **Author:** `zeroa234`
-- **Upstream Repository:** <https://github.com/zeroa234/cs-math-skill-tree>
-- **Upstream Live Site:** <https://zeroa234.github.io/cs-math-skill-tree/>
-- **License:** MIT ([`LICENSE`](LICENSE))
-- **Changes in this edition:** Full English translation of the web UI, skill graph metadata, prerequisite notes, scope/granularity annotations, learning paths/resources, worked exercises, knowledge map outlines, and test suite, plus collapsible `.ov-head` and `#side` peek toggles.
+See [`NOTICE.md`](NOTICE.md) for a consolidated summary of all copyright notices and licenses:
 
-### 2. DSMAI (Dependency Structure of Modern AI)
-- **Author:** Arav Panwar
-- **Upstream Repository:** <https://github.com/aravpanwar/dsmai>
-- **Upstream Live Site:** <https://dsmai.aravpanwar.com/>
-- **Licenses:**
-  - **Code:** MIT ([`src/web/dsmai/LICENSE`](src/web/dsmai/LICENSE))
-  - **Concept & dependency data (`src/web/dsmai/assets/js/data.js`):** CC BY 4.0
-  - **Font (`Schibsted Grotesk`):** SIL Open Font License 1.1 ([`src/web/dsmai/assets/fonts/OFL.txt`](src/web/dsmai/assets/fonts/OFL.txt))
-- **Citation:** See [`src/web/dsmai/CITATION.cff`](src/web/dsmai/CITATION.cff)
-- **Changes in this edition:** Bundled static assets offline in [`src/web/dsmai/`](src/web/dsmai/) and removed the external GoatCounter analytics script so the app makes zero third-party network calls.
+- **CS × CE × EE Skill Tree:** MIT License ([`LICENSE`](LICENSE)) — Copyright (c) 2026 `zeroa234`
+- **DSMAI Code:** MIT License ([`src/web/dsmai/LICENSE`](src/web/dsmai/LICENSE)) — Copyright (c) 2026 Arav Panwar
+- **DSMAI Data (`src/web/dsmai/assets/js/data.js`):** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **DSMAI Font (`Schibsted Grotesk`):** SIL Open Font License 1.1 ([`src/web/dsmai/assets/fonts/OFL.txt`](src/web/dsmai/assets/fonts/OFL.txt))
+- **DSMAI Citation:** [`src/web/dsmai/CITATION.cff`](src/web/dsmai/CITATION.cff)
 
 ---
 
@@ -39,7 +34,7 @@ An offline-ready, English-language interactive curriculum and dependency map com
 | **Learning Paths** | **228/228** bilingual topic-level routes with free/paid/access status and cross-language fallbacks |
 | **Exercises** | **228** worked exercises (1 per skill) with collapsible step-by-step solutions |
 | **Knowledge Maps** | **228** interactive textbook/course table-of-contents maps (`src/web/outlines.js`) |
-| **DSMAI Tab** | Embedded offline AI concept dependency map (`./dsmai/index.html?embed`) lazy-loaded on first click (`#dsmai`) |
+| **DSMAI Tab** | Embedded offline AI concept dependency map (`./dsmai/index.html`) lazy-loaded on first click (`#dsmai`) |
 
 ---
 
@@ -76,4 +71,4 @@ Key verification scripts in `tests/`:
 
 ### GitHub Pages Deployment
 
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) deploys the entire [`src/web/`](src/web/) directory (including [`src/web/dsmai/`](src/web/dsmai/)) directly to GitHub Pages on pushes to `main`.
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) deploys the entire [`src/web/`](src/web/) directory (including [`src/web/dsmai/`](src/web/dsmai/) and `.nojekyll`) directly to GitHub Pages on pushes to `main`.
