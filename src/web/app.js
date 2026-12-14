@@ -603,6 +603,23 @@
         el("h3", {}, "Related (Not a Prerequisite)"),
         el("p", { class: "pr-empty" }, s.related.map((r) => skillTitle(SK.get(r.id))).join(", "))));
     }
+    const xl = window.CROSSLINKS_DATA?.bySkill?.[id];
+    if (xl) {
+      const xlEl = window.SkillTreeCrosslinks?.renderChips({
+        groups: [
+          { tab: "cs2023", label: "CS2023", ids: xl.cs2023 },
+          { tab: "plan", label: "2-Yr Plan", ids: xl.plan2yr },
+          { tab: "dsmai", label: "DSMAI", ids: xl.dsmai },
+        ],
+        navigate: go,
+        isSkillLearned: (sid) => state.learned.has(sid),
+      });
+      if (xlEl) {
+        kids.push(el("section", { class: "p-sec" },
+          el("h3", {}, "Connected Across Tabs"),
+          xlEl));
+      }
+    }
 
     panelInner.replaceChildren(...kids);
     panel.hidden = false;
@@ -691,8 +708,11 @@
   let dsmaiLoaded = false;
   let view = "";
   let mapFitted = false;
-  function showView(v) {
-    if (v === view) return;
+  function showView(v, arg) {
+    if (v === view) {
+      if (v === "dsmai" && arg) focusDsmaiNode(arg);
+      return;
+    }
     view = v;
     layoutEl.dataset.view = v;
     ovWrap.hidden = v !== "overview";
@@ -717,7 +737,12 @@
     if (v === "cs2023") { panel.hidden = true; CS2023?.show(); return; }
     if (v === "dsmai") {
       panel.hidden = true;
-      if (!dsmaiLoaded) { dsmaiLoaded = true; dsmaiFrame.src = "./dsmai/index.html"; }
+      if (!dsmaiLoaded) {
+        dsmaiLoaded = true;
+        dsmaiFrame.src = arg ? `./dsmai/index.html#${encodeURIComponent(arg)}` : "./dsmai/index.html";
+      } else if (arg) {
+        focusDsmaiNode(arg);
+      }
       return;
     }
     if (selected) panel.hidden = false;
@@ -761,8 +786,7 @@
       showView("map");
       if (LANE.has(arg)) { mapFitted = true; focusLaneInMap(arg); }
     } else if (v === "dsmai") {
-      showView("dsmai");
-      if (arg) focusDsmaiNode(arg);
+      showView("dsmai", arg);
     } else if (v === "cs2023") {
       showView("cs2023");
       if (arg) CS2023?.focusItem?.(arg);
@@ -777,6 +801,9 @@
   const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
   const openSkill = (id) => (view === "map" ? select(id) : go(`#skill/${id}`));
   window.addEventListener("hashchange", route);
+  window.addEventListener("message", (e) => {
+    if (e.data?.type === "skilltree-navigate" && typeof e.data.hash === "string") go(e.data.hash);
+  });
   $("#tab-overview").addEventListener("click", () => go("#overview"));
   $("#tab-map").addEventListener("click", () => go(selected ? `#skill/${selected}` : "#map"));
   $("#tab-dsmai").addEventListener("click", () => go("#dsmai"));
@@ -1092,12 +1119,14 @@
     skill: (id) => SK.get(id),
     isLearned: (id) => state.learned.has(id),
     openSkill: (id) => go(`#skill/${id}`),
+    navigate: go,
   });
   Plan?.init({
     data: D,
     skill: (id) => SK.get(id),
     isLearned: (id) => state.learned.has(id),
     openSkill: (id) => go(`#skill/${id}`),
+    navigate: go,
   });
   window.SkillTreeGlobalSearch?.init({
     navigate: go,

@@ -391,7 +391,18 @@ window.SkillTreeCurriculum = (() => {
               t.unlocks.map((u) => el("span", { class: "pl-unlock-tag" }, u))) : null,
             chipEls.length ? el("div", { class: "pl-foot-row" },
               el("span", { class: "pl-foot-lbl" }, "Skill Map:"),
-              chipEls) : null));
+              chipEls) : null,
+            (() => {
+              const pXl = window.CROSSLINKS_DATA?.byPlan?.[t.id];
+              return pXl ? window.SkillTreeCrosslinks?.renderChips({
+                groups: [
+                  { tab: "cs2023", label: "CS2023", ids: pXl.cs2023 },
+                  { tab: "dsmai", label: "DSMAI", ids: pXl.dsmai },
+                ],
+                navigate: (h) => api?.navigate?.(h),
+                isSkillLearned: (sid) => api?.isLearned?.(sid),
+              }) : null;
+            })()));
 
         const searchText = [
           phase.id, phase.title, `week ${t.week}`, `wk ${t.week}`, t.week, t.title,

@@ -290,12 +290,23 @@ window.SkillTreeCS2023 = (() => {
           addItemRow(`o:${ku.code}:${idx}`, "ilo", ilo.tier || null, ilo.outcome);
         });
 
+        const kuXl = window.CROSSLINKS_DATA?.byCs2023?.[ku.code];
+        const kuXlEl = kuXl ? window.SkillTreeCrosslinks?.renderChips({
+          groups: [
+            { tab: "plan", label: "2-Yr Plan", ids: kuXl.plan2yr },
+            { tab: "dsmai", label: "DSMAI", ids: kuXl.dsmai },
+          ],
+          navigate: (h) => api?.navigate?.(h),
+          isSkillLearned: (sid) => api?.isLearned?.(sid),
+        }) : null;
+
         const kuEl = el("article", { class: "cs-ku" },
           el("header", { class: "cs-ku-head" },
             el("div", { class: "cs-ku-title-row" },
               el("h3", {}, `${ku.code}${ku.title ? `: ${ku.title}` : ""}`),
               el("span", { class: `cs-cov-badge ${ku.coverage}` }, ku.coverage === "new" ? "New (CS2023)" : "Existing")),
-            el("div", { class: "cs-chips" }, chipEls)),
+            el("div", { class: "cs-chips" }, chipEls),
+            kuXlEl),
           itemsBox);
 
         const headerText = `${ku.code} ${ku.title} ${skillTextParts.join(" ")}`.toLowerCase();

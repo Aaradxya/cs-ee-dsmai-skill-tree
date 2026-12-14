@@ -156,10 +156,19 @@ window.SkillTreeOverview = (() => {
         rects.set(s.id, rect);
         mini.append(rect);
       }
+      const dXl = window.CROSSLINKS_DATA?.byDomain?.[r.lane];
+      const xlText = dXl && (dXl.cs2023KAs.length || dXl.plan2yrTopics.length || dXl.dsmaiCount)
+        ? [
+            dXl.cs2023KAs.length ? `CS2023:${dXl.cs2023KAs.length} KA` : "",
+            dXl.plan2yrTopics.length ? `Plan:${dXl.plan2yrTopics.length}` : "",
+            dXl.dsmaiCount ? `DSMAI:${dXl.dsmaiCount}` : "",
+          ].filter(Boolean).join(" · ")
+        : "";
       const main = el("button", { class: "rg-main", onclick: () => api.enterLane(r.lane) },
         el("span", { class: "rg-swatch", "aria-hidden": "true" }),
         el("span", { class: "rg-titles" },
-          el("span", { class: "rg-name" }, laneTitle(lane))));
+          el("span", { class: "rg-name" }, laneTitle(lane)),
+          xlText ? el("span", { class: "rg-xlinks" }, xlText) : null));
       const badge = el("span", { class: "rg-badge" });
       const bar = el("span", { class: "rg-bar", "aria-hidden": "true" }, el("span", { class: "rg-bar-fill" }));
       const progText = el("span", { class: "rg-prog-text" });

@@ -775,6 +775,45 @@
         h("span", { className: "rnum" }, `${used.length}/${g.nodes.length}`))));
   }
 
+  function crosslinksBlock(n) {
+    const D = window.CROSSLINKS_DATA;
+    const xl = D?.byDsmai?.[n.id];
+    if (!xl) return null;
+    const groups = [
+      { tab: "map", label: "Skill Map", ids: xl.skillIds || [] },
+      { tab: "cs2023", label: "CS2023", ids: xl.cs2023 || [] },
+      { tab: "plan", label: "2-Yr Plan", ids: xl.plan2yr || [] },
+    ].filter((g) => g.ids.length);
+    if (!groups.length) return null;
+    const goParent = (hash) => {
+      if (window.parent && window.parent !== window) window.parent.postMessage({ type: "skilltree-navigate", hash }, "*");
+      else location.href = "../index.html" + hash;
+    };
+    const cap = 5;
+    const rows = groups.map((g) => {
+      const labels = D.labels?.[g.tab === "map" ? "skill" : g.tab === "plan" ? "plan2yr" : g.tab] || {};
+      const btns = g.ids.map((id, i) => {
+        const title = labels[id] || id;
+        const hash = g.tab === "map" ? `#skill/${id}` : g.tab === "cs2023" ? `#cs2023/${encodeURIComponent(id)}` : `#plan/${encodeURIComponent(id)}`;
+        const text = g.tab === "plan" ? title : `${id} · ${title}`;
+        const b = h("button", { type: "button", className: `dsmai-xl-chip tab-${g.tab}`, on: () => goParent(hash) }, text);
+        if (i >= cap) b.hidden = true;
+        return b;
+      });
+      const list = h("div", { className: "dsmai-xl-list" }, btns);
+      if (btns.length > cap) {
+        let exp = false;
+        const more = h("button", {
+          type: "button", className: "dsmai-xl-more",
+          on: () => { exp = !exp; btns.forEach((b, i) => { if (i >= cap) b.hidden = !exp; }); more.textContent = exp ? "Show less" : `+${btns.length - cap} more`; },
+        }, `+${btns.length - cap} more`);
+        list.append(more);
+      }
+      return h("div", { className: "dsmai-xl-row" }, h("span", { className: "dsmai-xl-lbl" }, g.label), list);
+    });
+    return h("div", { className: "dsmai-xlinks" }, h("h3", {}, "Connected Across Tabs"), ...rows);
+  }
+
   function showNode(n, keep) {
     const up = anc(n), down = desc(n);
     const meta = [];
@@ -810,6 +849,7 @@
       h("h3", {}, "Leads directly to"),
       chips(n.children, "Nothing yet. This is where the map ends."),
       h("div", { className: "act" }, studyBtn, pickBtn, "Or shift-click any concept to see how the two connect."),
+      crosslinksBlock(n),
     ].filter(Boolean));
     const top = panel.scrollTop;
     openPanel();

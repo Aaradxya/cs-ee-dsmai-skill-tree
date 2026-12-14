@@ -953,3 +953,36 @@ dialog.guide[open] { display: flex; }
   100% { box-shadow: 0 0 0 0 transparent; outline: 2px solid transparent; }
 }
 .flash-highlight { animation: flashRing 1.8s ease-out; }
+
+/* ── Cross-Tab Interconnectivity Chips ── */
+.xlink-wrap { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+.xlink-row { display: flex; align-items: flex-start; gap: 7px; flex-wrap: wrap; }
+.xlink-lbl { font-size: 11.5px; font-weight: 600; color: var(--text-3); min-width: 58px; padding-top: 4px; }
+.xlink-list { display: flex; flex-wrap: wrap; gap: 5px; flex: 1; min-width: 0; }
+.xlink-chip {
+  font-size: 11.5px; padding: 3px 8px; min-height: 24px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--text);
+  cursor: pointer; text-align: left; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.xlink-chip:hover { filter: brightness(0.96); border-color: var(--accent); }
+.xlink-chip.tab-map { background: rgba(47, 127, 209, .12); color: #164f8a; border-color: rgba(47, 127, 209, .35); }
+.xlink-chip.tab-cs2023 { background: rgba(217, 119, 6, .12); color: #854000; border-color: rgba(217, 119, 6, .35); }
+.xlink-chip.tab-plan { background: rgba(220, 38, 38, .10); color: #991b1b; border-color: rgba(220, 38, 38, .32); }
+.xlink-chip.tab-dsmai { background: rgba(147, 83, 211, .12); color: #5e2599; border-color: rgba(147, 83, 211, .35); }
+.xlink-chip.done { font-weight: 600; }
+:root[data-theme="dark"] .xlink-chip.tab-map { color: #7dd3fc; }
+:root[data-theme="dark"] .xlink-chip.tab-cs2023 { color: #fcd34d; }
+:root[data-theme="dark"] .xlink-chip.tab-plan { color: #fca5a5; }
+:root[data-theme="dark"] .xlink-chip.tab-dsmai { color: #d8b4fe; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .xlink-chip.tab-map { color: #7dd3fc; }
+  :root:not([data-theme="light"]) .xlink-chip.tab-cs2023 { color: #fcd34d; }
+  :root:not([data-theme="light"]) .xlink-chip.tab-plan { color: #fca5a5; }
+  :root:not([data-theme="light"]) .xlink-chip.tab-dsmai { color: #d8b4fe; }
+}
+.xlink-more {
+  font-size: 11.5px; padding: 3px 8px; min-height: 24px; border-radius: 999px;
+  border: 1px dashed var(--line); background: transparent; color: var(--text-2); cursor: pointer;
+}
+.xlink-more:hover { border-color: var(--accent); color: var(--text); }
+.rg-xlinks { display: block; font-size: 10px; line-height: 1.2; color: var(--text-2); margin-top: 2px; font-weight: 500; }

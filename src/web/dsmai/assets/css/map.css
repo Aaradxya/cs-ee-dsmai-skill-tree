@@ -390,3 +390,13 @@ ol.study input:checked + .slabel{ color:var(--rail-muted); text-decoration:line-
 /* numbers line up in columns; set per element because this font's tabular
    setting also widens punctuation */
 .lane .num,.lane .count,.rnum,.ticks span,.ix-layer header .num,.kicker .n,.panel h3.sub .n{ font-variant-numeric:tabular-nums; }
+.dsmai-xlinks{ margin-top:16px; padding-top:12px; border-top:1px solid var(--line); }
+.dsmai-xl-row{ display:flex; align-items:flex-start; gap:8px; margin-top:8px; }
+.dsmai-xl-lbl{ font-size:11px; font-weight:700; color:var(--mute); min-width:58px; padding-top:4px; }
+.dsmai-xl-list{ display:flex; flex-wrap:wrap; gap:5px; flex:1; }
+.dsmai-xl-chip{ font:inherit; font-size:11.5px; padding:3px 8px; border-radius:999px; border:1px solid var(--line); background:var(--panel-2, rgba(255,255,255,.04)); color:var(--ink); cursor:pointer; text-align:left; }
+.dsmai-xl-chip:hover{ border-color:var(--accent); }
+.dsmai-xl-chip.tab-map{ border-color:rgba(96,165,250,.45); color:#93c5fd; }
+.dsmai-xl-chip.tab-cs2023{ border-color:rgba(251,191,36,.45); color:#fcd34d; }
+.dsmai-xl-chip.tab-plan{ border-color:rgba(248,113,113,.45); color:#fca5a5; }
+.dsmai-xl-more{ font:inherit; font-size:11px; padding:3px 7px; border-radius:999px; border:1px dashed var(--line); background:transparent; color:var(--mute); cursor:pointer; }
