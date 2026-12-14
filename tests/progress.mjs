@@ -35,7 +35,7 @@ try{
  await check({version:2,learned:['D.3.1'],introSeen:true},async p=>{
   assert.equal(await p.locator('.card[data-id="D.3.1"]').evaluate(e=>e.classList.contains('lit')),true,'New completion must not be migrated again');
   await p.setInputFiles('#file-import',{name:'old.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({version:1,learned:['F.1.2']}))});
-  await p.waitForFunction(()=>document.querySelector('#toast').textContent.includes('已导入'));
+  await p.waitForFunction(()=>document.querySelector('#toast').textContent.includes('Imported'));
   assert.equal(await p.locator('.card[data-id="F.1.2"]').evaluate(e=>e.classList.contains('lit')),false,'Import also respects merged skill boundaries');
  });
  await check({version:2,learned:[],introSeen:true},async p=>{

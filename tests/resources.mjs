@@ -41,21 +41,21 @@ try {
   await page.waitForSelector(".learning-resources");
   for (const s of data.skills) {
     await page.evaluate(id => { location.hash = `skill/${id}`; }, s.id);
-    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, s.name);
+    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, s.en || s.name);
     const links = await page.locator(".learning-resources .res a").evaluateAll(els => els.map(a => ({ href: a.href, target: a.target, rel: a.rel })));
     assert.deepEqual(links.map(l => l.href), [s.resource, s.zhAlt, ...(s.extraResources || [])].filter(Boolean).map(r => new URL(r.url).href), `Wrong links for ${s.id}`);
     assert(links.every(l => l.target === "_blank" && l.rel.includes("noopener") && l.rel.includes("noreferrer")));
-    assert.equal(await page.locator(".res-heading", { hasText: "中文资源" }).count(), s.zhAlt ? 1 : 0, s.id);
-    if (!s.zhAlt) assert.match(await page.locator(".learning-resources .pending").innerText(), /暂未找到/);
+    assert.equal(await page.locator(".res-heading", { hasText: "Chinese Resource" }).count(), s.zhAlt ? 1 : 0, s.id);
+    if (!s.zhAlt) assert.match(await page.locator(".learning-resources .pending").innerText(), /No (suitable )?(Chinese|instructional)/i);
     const routes = page.locator(".learning-route");
     assert.equal(await routes.count(), 2, `${s.id}: both language routes must render`);
-    for (const [index, lang] of ["zh", "en"].entries()) {
+    for (const [index, lang] of ["en", "zh"].entries()) {
       const expected = s.learningPath.routes[lang];
       const route = routes.nth(index);
-      assert((await route.locator("summary").first().innerText()).includes(`免费已核 ${expected.freeCovered}/${expected.total}`), `${s.id}/${lang}: misleading free coverage`);
+      assert((await route.locator("summary").first().innerText()).includes(`Verified free ${expected.freeCovered}/${expected.total}`), `${s.id}/${lang}: misleading free coverage`);
       const text = await route.textContent();
-      if (expected.paidTopics.length) assert(text.includes(`当前需付费补读：${expected.paidTopics.join("、")}`));
-      if (expected.accessPendingTopics.length) assert(text.includes(`费用或回放条件待核：${expected.accessPendingTopics.join("、")}`));
+      if (expected.paidTopics.length) assert(text.includes(`Currently requires paid access: ${expected.paidTopics.join(", ")}`));
+      if (expected.accessPendingTopics.length) assert(text.includes(`Cost or playback conditions pending check: ${expected.accessPendingTopics.join(", ")}`));
     }
   }
   await page.evaluate(() => { location.hash = "skill/P.5.3"; });
@@ -66,7 +66,7 @@ try {
   assert(!(await page.locator(".learning-resources").evaluate(e => e.scrollWidth > e.clientWidth + 1)));
   for (const id of ["P.1.1", "P.4.1"]) {
     await page.evaluate(id => { location.hash = `skill/${id}`; }, id);
-    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, byId.get(id).name);
+    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, byId.get(id).en || byId.get(id).name);
     await page.locator(".coverage-details").evaluate(e => { e.open = true; });
     assert(!(await page.locator(".learning-paths").evaluate(e => e.scrollWidth > e.clientWidth + 1)), `${id}: chapter table overflows at 390px`);
   }
@@ -79,14 +79,14 @@ try {
   for (const [id, width, height, file] of [["M.1.1",1600,960,"desktop"],[conditional[0],390,844,"mobile-registration"],[conditional[1],390,844,"mobile-course"],[zhVideo,390,844,"mobile-bilibili"],[enVideo,390,844,"mobile-youtube"]]) {
     await page.setViewportSize({ width, height });
     await page.evaluate(id => { location.hash = `skill/${id}`; }, id);
-    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, byId.get(id).name);
+    await page.waitForFunction(name => document.querySelector(".p-title")?.textContent === name, byId.get(id).en || byId.get(id).name);
     const section = page.locator(".learning-resources");
     await section.scrollIntoViewIfNeeded();
     const overflow = await section.evaluate(e => e.scrollWidth > e.clientWidth + 1);
     assert(!overflow, `Resource content overflows at ${width}px: ${id}`);
     await section.screenshot({ path: path.join(output, file + ".png") });
-    if (file.startsWith("mobile-registration") || file === "mobile-course") assert.match(await section.innerText(), /访问条件见说明/);
-    if (["mobile-bilibili", "mobile-youtube"].includes(file)) assert.match(await section.innerText(), /视频课程 · 免费/);
+    if (file.startsWith("mobile-registration") || file === "mobile-course") assert.match(await section.innerText(), /See access details/);
+    if (["mobile-bilibili", "mobile-youtube"].includes(file)) assert.match(await section.innerText(), /Video Course · Free/);
     if (id === "M.1.1") {
       // The primary card's own details; supplementary cards sit inside a collapsed <details>.
       const primaryDetails = section.locator(".res-list").first().locator(".res-details").first();
@@ -101,17 +101,17 @@ try {
     s.resource.free = false;
     location.hash = "skill/S.5.1";
   });
-  await page.waitForFunction(() => document.querySelector(".p-title")?.textContent === "协议验证与信息流安全");
-  assert.match(await page.locator(".learning-resources .pending").innerText(), /暂未找到/);
-  assert.match(await page.locator(".learning-resources").innerText(), /付费/);
+  await page.waitForFunction(() => document.querySelector(".p-title")?.textContent === "Protocol Verification & Information-Flow Security");
+  assert.match(await page.locator(".learning-resources .pending").innerText(), /No (suitable )?(Chinese|instructional)/i);
+  assert.match(await page.locator(".learning-resources").innerText(), /Paid/);
   // A Chinese resource must still render if the English entry is absent.
   await page.evaluate(() => {
     window.SKILLTREE.skills.find(s => s.id === "M.1.1").resource = null;
     location.hash = "skill/M.1.1";
   });
-  await page.waitForFunction(() => document.querySelector(".p-title")?.textContent === "极限与连续");
+  await page.waitForFunction(() => document.querySelector(".p-title")?.textContent === "Limits & Continuity");
   assert.equal(await page.locator(".learning-resources > .res-list > .res").count(), 1, "only the Chinese main card remains");
-  assert.match(await page.locator(".learning-resources").innerText(), /中文资源/);
+  assert.match(await page.locator(".learning-resources").innerText(), /Chinese Resource/);
   assert.equal(errors.length, 0, errors.join("\n"));
   await ctx.close();
   console.log(`PASS: ${data.skills.length} skill panels; ${data.meta.withChineseResource} Chinese resources; desktop/mobile, cost labels, gap and Chinese-only fallback`);

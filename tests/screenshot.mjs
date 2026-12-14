@@ -41,13 +41,13 @@ await page("03-enter-lane", DESK, async (p) => {
 });
 await page("04-select-os", DESK, async (p) => {
   await dismissIntro(p);
-  await p.fill("#search-input", "操作系统");
+  await p.fill("#search-input", "Operating Systems");
   await p.keyboard.press("Enter");
 });
 await page("05-learn-flow", DESK, async (p) => {
   await dismissIntro(p);
   await p.click('.region[data-lane="P"] .rg-next-btn');
-  await p.click("text=学会了，点亮");
+  await p.locator("#panel .status-actions button", { hasText: "Mark Learned" }).click();
   await p.locator('.card[data-id="P.2.2"]').dispatchEvent("click");
 });
 await page("06-route-overview", DESK, async (p) => {
@@ -81,7 +81,7 @@ await page("12-deep-link", DESK, async (p) => {
   for (let i = 0; i < 3; i++) {
     await p.goto(`${url}#map/A`);
     await p.waitForTimeout(500);
-    const top = await p.evaluate(() => [...document.querySelectorAll(".lane")].find((l) => l.textContent.includes("人工智能")).getBoundingClientRect().top);
+    const top = await p.evaluate(() => [...document.querySelectorAll(".lane")].find((l) => l.textContent.includes("Artificial Intelligence")).getBoundingClientRect().top);
     if (top < 40 || top > 200) throw new Error(`#map/A left lane A at y=${Math.round(top)}`);
   }
 });
@@ -114,16 +114,16 @@ await page("13-overview-zoom", DESK, async (p) => {
 await page("15-goal-cancel", DESK, async (p) => {
   await p.goto(`${url}#skill/C.2.1`);
   await p.waitForTimeout(400);
-  await p.click("text=设为目标，排出学习顺序");
+  await p.click("text=Set as Goal & Build Plan");
   if (!(await p.locator("#plan").isVisible())) throw new Error("setting a goal did not show the plan");
-  await p.click("#panel >> text=取消目标");
-  if (await p.locator("#plan").isVisible()) throw new Error("取消目标 in the panel did not clear the goal");
-  await p.click("text=设为目标，排出学习顺序");
-  if ((await p.locator("#btn-plan-clear").textContent()) !== "取消目标") throw new Error("plan button is not labelled 取消目标");
+  await p.click("#panel >> text=Clear Goal");
+  if (await p.locator("#plan").isVisible()) throw new Error("Clear Goal in the panel did not clear the goal");
+  await p.click("text=Set as Goal & Build Plan");
+  if ((await p.locator("#btn-plan-clear").textContent()) !== "Clear Goal") throw new Error("plan button is not labelled Clear Goal");
   await p.click("#btn-plan-clear");
   if (await p.locator("#plan").isVisible()) throw new Error("the plan button did not clear the goal");
   await p.selectOption("#route-select", "1");
-  if ((await p.locator("#btn-plan-clear").textContent()) !== "退出路线") throw new Error("route plan button is not labelled 退出路线");
+  if ((await p.locator("#btn-plan-clear").textContent()) !== "Exit Route") throw new Error("route plan button is not labelled Exit Route");
   await p.click("#btn-plan-clear");
   if ((await p.locator("#route-select").inputValue()) !== "") throw new Error("leaving the route did not reset the route menu");
 });
@@ -132,20 +132,20 @@ await page("16-cascade-unlearn", DESK, async (p) => {
   const btn = (name) => p.locator("#panel .status-actions button", { hasText: name });
   await p.goto(`${url}#skill/P.1.1`);
   await p.waitForTimeout(300);
-  await btn("学会了，点亮").click();
+  await btn("Mark Learned").click();
   await p.goto(`${url}#skill/P.2.2`);
   await p.waitForTimeout(300);
-  await btn("学会了，点亮").click();
+  await btn("Mark Learned").click();
   await p.goto(`${url}#skill/P.1.1`);
   await p.waitForTimeout(300);
-  await btn("取消点亮").click();
-  await btn("都不取消").click();
-  if ((await lit()) !== 2) throw new Error("都不取消 changed the progress");
-  await btn("取消点亮").click();
-  await btn("一起取消").click();
-  if ((await lit()) !== 0) throw new Error("一起取消 did not cancel the skill and its lit dependents");
+  await btn("Unmark Learned").click();
+  await btn("Keep all").click();
+  if ((await lit()) !== 2) throw new Error("Keep all changed the progress");
+  await btn("Unmark Learned").click();
+  await btn("Unmark all").click();
+  if ((await lit()) !== 0) throw new Error("Unmark all did not cancel the skill and its lit dependents");
   await p.click("#toast-action");
-  if ((await lit()) !== 2) throw new Error("撤销 did not restore both skills");
+  if ((await lit()) !== 2) throw new Error("Undo did not restore both skills");
 });
 await page("14-phone-overview-scroll", PHONE, async (p) => {
   const y = await p.evaluate(() => { const a = document.querySelector(".ov-scroll"); a.scrollTop = 600; return a.scrollTop; });

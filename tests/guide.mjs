@@ -42,7 +42,7 @@ async function check(page, id, shots) {
       numbers: [...d.querySelectorAll(".g-svg [data-section]")].map(e => e.dataset.section),
       mapping: [...d.querySelectorAll(".g-mapping tbody tr")].map(e => e.dataset.section),
       refs: [...d.querySelectorAll(".g-coverage .g-ref")].map(e => e.dataset.section),
-      sourceHints: [...d.querySelectorAll(".g-svg [data-section]")].every(e => e.title.includes("《")),
+      sourceHints: [...d.querySelectorAll(".g-svg [data-section]")].every(e => e.title.includes(": ")),
     };
   });
   const outline = outlines[id].outline;
@@ -55,14 +55,14 @@ async function check(page, id, shots) {
   same(r.mapping, numbers(outline), "source mapping rows");
   same(r.refs, outlines[id].coverage.flatMap(c => c.sections), "coverage chapter numbers");
   if (!r.sourceHints) failures.push(`${id}: map entries lack source hints`);
-  if (!r.title.includes(s.name)) failures.push(`${id}: wrong title ${r.title}`);
+  if (!r.title.includes(s.en || s.name)) failures.push(`${id}: wrong title ${r.title}`);
   if (r.nodes !== leaves(outline) + 1) failures.push(`${id}: drew ${r.nodes} nodes, outline has ${leaves(outline) + 1}`);
   if (!r.coverage) failures.push(`${id}: no coverage list`);
   if (r.hash !== `#skill/${id}/guide`) failures.push(`${id}: hash ${r.hash}`);
   if (shots) {
     await page.screenshot({ path: path.join(out, `guide-${id}-${shots}-map.png`) });
-    await page.click('[aria-label="放大"] >> nth=-1');
-    await page.click('[aria-label="放大"] >> nth=-1');
+    await page.click('[aria-label="Zoom in"] >> nth=-1');
+    await page.click('[aria-label="Zoom in"] >> nth=-1');
     await page.waitForTimeout(500);
     await page.screenshot({ path: path.join(out, `guide-${id}-${shots}-zoom.png`) });
     await page.click(".g-coverage .g-ref >> nth=-1").catch(() => failures.push(`${id}: no coverage ref to click`));
