@@ -300,7 +300,13 @@ window.SkillTreeCS2023 = (() => {
           isSkillLearned: (sid) => api?.isLearned?.(sid),
         }) : null;
 
-        const kuEl = el("article", { class: "cs-ku" },
+        const kuEl = el("article", {
+          class: "cs-ku",
+          onclick: (e) => {
+            if (e.target.closest("button, a, input")) return;
+            api?.onSelectItem?.("cs2023", ku.code, kuEl);
+          },
+        },
           el("header", { class: "cs-ku-head" },
             el("div", { class: "cs-ku-title-row" },
               el("h3", {}, `${ku.code}${ku.title ? `: ${ku.title}` : ""}`),

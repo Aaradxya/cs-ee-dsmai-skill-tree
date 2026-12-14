@@ -252,7 +252,11 @@ window.SkillTreeOverview = (() => {
       const lane = D.lanes.find((l) => l.id === laneId);
       const { needs, feeds } = regionText(laneId);
       caption.textContent = `${laneTitle(lane)}: ${needs}${feeds ? `; ${feeds}` : ""}. Numbers show cross-domain required prerequisite counts.`;
-    } else caption.textContent = caption.dataset.idle;
+      api.onSelectItem?.("overview", laneId, tiles.get(laneId)?.box);
+    } else {
+      caption.textContent = caption.dataset.idle;
+      api.onClearSelection?.();
+    }
   }
 
   function render() {
@@ -309,7 +313,10 @@ window.SkillTreeOverview = (() => {
       return;
     }
     const created = !pz;
-    if (created) pz = window.Panzoom(stage, { canvas: true, maxScale: 2, minScale: 0.3, step: 0.2, cursor: "" });
+    if (created) {
+      pz = window.Panzoom(stage, { canvas: true, maxScale: 2, minScale: 0.3, step: 0.2, cursor: "" });
+      stage.addEventListener("panzoomchange", () => api.onPanZoom?.());
+    }
     const place = () => {
       const { width, height } = D.overview;
       const r = area.getBoundingClientRect();

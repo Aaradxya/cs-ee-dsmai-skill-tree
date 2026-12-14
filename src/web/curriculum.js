@@ -374,7 +374,14 @@ window.SkillTreeCurriculum = (() => {
           return chip;
         });
 
-        const card = el("article", { class: "pl-topic", id: `plan-topic-${t.id}` },
+        const card = el("article", {
+          class: "pl-topic",
+          id: `plan-topic-${t.id}`,
+          onclick: (e) => {
+            if (e.target.closest("button, a, input")) return;
+            api?.onSelectItem?.("plan", t.id, card);
+          },
+        },
           el("header", { class: "pl-topic-head" },
             el("label", { class: "pl-quick-check" }, quickCb),
             el("span", { class: "pl-wk-badge" }, `Wk ${t.week}`),

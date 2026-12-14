@@ -854,6 +854,12 @@
     const top = panel.scrollTop;
     openPanel();
     if (keep) panel.scrollTop = top;
+    if (window.parent && window.parent !== window && n.el) {
+      requestAnimationFrame(() => {
+        const r = n.el.getBoundingClientRect();
+        window.parent.postMessage({ type: "dsmai-select", id: n.id, x: r.left + r.width / 2, y: r.top + r.height / 2 }, "*");
+      });
+    }
   }
 
   /* ---------------- study list ---------------- */
@@ -937,6 +943,9 @@
     showStudy(n);
     track("study/" + n.id);
     writeMarker();
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "dsmai-select", id: null }, "*");
+    }
   }
 
   function byLayer(list) {
@@ -1064,6 +1073,9 @@
     refresh();
     showNode(n);
     writeMarker();
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "dsmai-select", id: null }, "*");
+    }
     if (opts.center) centerOn([n], opts.instant);
   }
 
@@ -1076,6 +1088,9 @@
     refresh();
     showPath(a, b);
     writeMarker();
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "dsmai-select", id: null }, "*");
+    }
     if (opts.center) centerOn([a, b], opts.instant);
   }
 
@@ -1087,6 +1102,9 @@
     closePanel();
     refresh();
     writeMarker();
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "dsmai-select", id: null }, "*");
+    }
   }
 
   function tap(n, shift) {

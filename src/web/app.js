@@ -631,6 +631,8 @@
     drawFocus();
     if (id) ensureVisible(id);
     if (view === "map") history.replaceState(null, "", id ? `#skill/${id}` : "#map");
+    if (id && view === "map") window.SkillTreeEdgeRails?.select("map", id, cards.get(id));
+    else window.SkillTreeEdgeRails?.clear();
   }
 
   // ── pan / zoom ────────────────────────────────────────────────────
@@ -639,6 +641,7 @@
   // helpers below convert between map coordinates and wrap-local screen coordinates with that origin:
   //   screen = c + (p + t − c)·s,  c = map centre, t = pan, s = scale
   var pz = Panzoom(mapEl, { maxScale: 2, minScale: 0.15, step: 0.25, canvas: true, cursor: "" });
+  mapEl.addEventListener("panzoomchange", () => window.SkillTreeEdgeRails?.refreshLines());
   function screenOf(px, py) {
     const s = pz.getScale();
     const t = pz.getPan();
@@ -715,6 +718,7 @@
     }
     view = v;
     layoutEl.dataset.view = v;
+    window.SkillTreeEdgeRails?.setView(v);
     ovWrap.hidden = v !== "overview";
     wrap.hidden = v !== "map";
     dsmaiView.hidden = v !== "dsmai";
@@ -803,6 +807,11 @@
   window.addEventListener("hashchange", route);
   window.addEventListener("message", (e) => {
     if (e.data?.type === "skilltree-navigate" && typeof e.data.hash === "string") go(e.data.hash);
+    else if (e.data?.type === "dsmai-select") {
+      if (!e.data.id) { window.SkillTreeEdgeRails?.clear(); return; }
+      const r = dsmaiFrame.getBoundingClientRect();
+      window.SkillTreeEdgeRails?.select("dsmai", e.data.id, { x: r.left + e.data.x, y: r.top + e.data.y });
+    }
   });
   $("#tab-overview").addEventListener("click", () => go("#overview"));
   $("#tab-map").addEventListener("click", () => go(selected ? `#skill/${selected}` : "#map"));
@@ -1107,6 +1116,9 @@
     },
     enterLane: (laneId) => go(`#map/${laneId}`),
     pickSkill: (id) => go(`#skill/${id}`),
+    onSelectItem: (tab, id, node) => window.SkillTreeEdgeRails?.select(tab, id, node),
+    onClearSelection: () => window.SkillTreeEdgeRails?.clear("overview"),
+    onPanZoom: () => window.SkillTreeEdgeRails?.refreshLines(),
   });
   Guide.init({
     skill: (id) => SK.get(id),
@@ -1120,6 +1132,7 @@
     isLearned: (id) => state.learned.has(id),
     openSkill: (id) => go(`#skill/${id}`),
     navigate: go,
+    onSelectItem: (tab, id, node) => window.SkillTreeEdgeRails?.select(tab, id, node),
   });
   Plan?.init({
     data: D,
@@ -1127,6 +1140,11 @@
     isLearned: (id) => state.learned.has(id),
     openSkill: (id) => go(`#skill/${id}`),
     navigate: go,
+    onSelectItem: (tab, id, node) => window.SkillTreeEdgeRails?.select(tab, id, node),
+  });
+  window.SkillTreeEdgeRails?.init({
+    navigate: go,
+    isSkillLearned: (id) => state.learned.has(id),
   });
   window.SkillTreeGlobalSearch?.init({
     navigate: go,
