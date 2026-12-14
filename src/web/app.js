@@ -637,6 +637,7 @@
 
   // ── pan / zoom ────────────────────────────────────────────────────
   const wrap = $("#map-wrap");
+  const mapViewport = $("#map-viewport");
   // Panzoom's wheel-zoom focal math assumes the default transform-origin (50% 50%) for HTML elements, so the
   // helpers below convert between map coordinates and wrap-local screen coordinates with that origin:
   //   screen = c + (p + t − c)·s,  c = map centre, t = pan, s = scale
@@ -651,23 +652,23 @@
     const s = pz.getScale();
     pz.pan((sx - mapW / 2) / s + mapW / 2 - px, (sy - mapH / 2) / s + mapH / 2 - py, { animate, force: true });
   }
-  wrap.addEventListener("wheel", (e) => { e.preventDefault(); pz.zoomWithWheel(e); }, { passive: false });
+  mapViewport.addEventListener("wheel", (e) => { e.preventDefault(); pz.zoomWithWheel(e); }, { passive: false });
   // Focusing an off-screen card (Tab) makes the browser scroll this overflow:hidden box, which shifts the
   // zoom buttons and breaks the pan maths. Undo it; the card's focus handler pans instead.
-  wrap.addEventListener("scroll", () => { wrap.scrollTop = 0; wrap.scrollLeft = 0; });
+  mapViewport.addEventListener("scroll", () => { mapViewport.scrollTop = 0; mapViewport.scrollLeft = 0; });
   let dragMoved = false;
   let downAt = null;
-  wrap.addEventListener("pointerdown", (e) => { downAt = [e.clientX, e.clientY]; dragMoved = false; }, true);
-  wrap.addEventListener("pointermove", (e) => {
+  mapViewport.addEventListener("pointerdown", (e) => { downAt = [e.clientX, e.clientY]; dragMoved = false; }, true);
+  mapViewport.addEventListener("pointermove", (e) => {
     if (downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 5) dragMoved = true;
   }, true);
-  wrap.addEventListener("pointerup", () => { downAt = null; }, true);
-  wrap.addEventListener("click", () => { if (!dragMoved && selected) select(null); });
+  mapViewport.addEventListener("pointerup", () => { downAt = null; }, true);
+  mapViewport.addEventListener("click", () => { if (!dragMoved && selected) select(null); });
 
   // fit(): every step column in view (button / key 0). fit(false), used when entering the map, keeps cards
   // readable (scale >= 0.8) and lets a wide map pan instead.
   function fit(all = true) {
-    const r = wrap.getBoundingClientRect();
+    const r = mapViewport.getBoundingClientRect();
     const toWidth = Math.min(1, (r.width - 40) / (mapW + 40));
     // phones: stay readable and show the first columns instead of shrinking the whole width
     const scale = narrow() ? 0.62 : Math.max(all ? 0.3 : 0.8, toWidth);
@@ -677,7 +678,7 @@
   function ensureVisible(id) {
     const c = cards.get(id);
     if (!c || c.hidden) return;
-    const r = wrap.getBoundingClientRect();
+    const r = mapViewport.getBoundingClientRect();
     const cr = c.getBoundingClientRect();
     const pad = 40;
     if (cr.left >= r.left + pad && cr.right <= r.right - pad && cr.top >= r.top + pad && cr.bottom <= r.bottom - pad) return;
@@ -706,7 +707,9 @@
   const cs2023View = $("#cs2023-view");
   const planView = $("#plan-view");
   const dsmaiFrame = $("#dsmai-frame");
-  const skillSearch = $("#skill-search");
+  const wsControls = $("#ws-controls");
+  const mapStrip = $("#map-strip");
+  const mapLanePills = $("#map-lane-pills");
   const ovScroll = $(".ov-scroll");
   let dsmaiLoaded = false;
   let view = "";
@@ -730,11 +733,10 @@
     $("#tab-cs2023").setAttribute("aria-pressed", String(v === "cs2023"));
     $("#tab-plan").setAttribute("aria-pressed", String(v === "plan"));
     $("#btn-fit").hidden = v === "dsmai" || v === "cs2023" || v === "plan";
-    $("#route-select").hidden = v === "dsmai" || v === "cs2023" || v === "plan";
-    if (skillSearch) {
-      if (v === "overview") { ovScroll?.append(skillSearch); skillSearch.hidden = false; }
-      else if (v === "map") { wrap?.append(skillSearch); skillSearch.hidden = false; }
-      else { skillSearch.hidden = true; }
+    if (wsControls) {
+      if (v === "overview") { ovScroll?.append(wsControls); wsControls.hidden = false; }
+      else if (v === "map") { mapStrip?.insertBefore(wsControls, mapLanePills); wsControls.hidden = false; }
+      else { wsControls.hidden = true; }
     }
     if (v === "overview") { panel.hidden = true; Overview.show(); return; }
     if (v === "plan") { panel.hidden = true; Plan?.show(); return; }
@@ -1006,7 +1008,52 @@
     Plan?.reset?.();
     updateMenuSummary();
   });
-  $("#btn-help").addEventListener("click", () => $("#help-dialog").showModal());
+  $("#btn-help").addEventListener("click", () => {
+    const dlg = $("#help-dialog");
+    dlg.showModal();
+    dlg.scrollTop = 0;
+    dlg.querySelector("#help-close")?.focus();
+  });
+
+  // ── Skill Map top control strip (Expand/Collapse/Only Selected + Domain pills) ──
+  $("#btn-map-expand-all")?.addEventListener("click", () => {
+    state.collapsed.clear();
+    layout();
+    refresh();
+    save();
+  });
+  $("#btn-map-collapse-all")?.addEventListener("click", () => {
+    for (const l of D.lanes) state.collapsed.add(l.id);
+    layout();
+    refresh();
+    save();
+  });
+  $("#btn-map-expand-only")?.addEventListener("click", () => {
+    const keepLane = selected ? SK.get(selected)?.lane : D.skills.find((s) => status(s.id) === "avail")?.lane;
+    if (!keepLane) return;
+    for (const l of D.lanes) {
+      if (l.id === keepLane) state.collapsed.delete(l.id);
+      else state.collapsed.add(l.id);
+    }
+    layout();
+    refresh();
+    save();
+    if (selected) ensureVisible(selected);
+    else focusLaneInMap(keepLane);
+  });
+  if (mapLanePills) {
+    mapLanePills.replaceChildren(...D.lanes.map((l) => el("button", {
+      type: "button",
+      class: "map-lane-pill",
+      style: `--lc:${l.color}`,
+      title: l.en || l.name,
+      onclick: () => {
+        if (state.collapsed.has(l.id)) { state.collapsed.delete(l.id); layout(); refresh(); save(); }
+        mapFitted = true;
+        focusLaneInMap(l.id);
+      },
+    }, `${l.id} ${l.short || ""}`.trim())));
+  }
 
   // ── intro, narrow-screen side panel ───────────────────────────────
   const intro = $("#intro");

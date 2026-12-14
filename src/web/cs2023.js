@@ -135,28 +135,17 @@ window.SkillTreeCS2023 = (() => {
       return;
     }
 
-    const seg = (label, options, prop) => {
-      const btns = options.map(([val, text]) => {
-        const b = el("button", {
-          type: "button",
-          "aria-pressed": String(state[prop] === val),
-          onclick: () => {
-            state[prop] = val;
-            btns.forEach(([v2, btn2]) => btn2.setAttribute("aria-pressed", String(v2 === val)));
-            applyFilters();
-          },
-        }, text);
-        return [val, b];
-      });
-      return el("div", { class: "cs-filter-group", role: "group", "aria-label": label },
-        el("span", { class: "cs-filter-lbl" }, `${label}:`),
-        el("div", { class: "seg cs-seg" }, btns.map(([, b]) => b)));
-    };
+    const mkSelect = (id, label, options, prop) => el("select", {
+      id,
+      class: "cs-sel",
+      "aria-label": label,
+      onchange: (e) => { state[prop] = e.target.value; applyFilters(); },
+    }, options.map(([val, text]) => el("option", { value: val }, text)));
 
     const searchInput = el("input", {
       id: "cs2023-search",
       type: "search",
-      placeholder: "Filter KAs, KUs, topics, learning outcomes, or skills (e.g., P.1.5, SF-Overview)…",
+      placeholder: "Search KAs, KUs, topics, skills…",
       "aria-label": "Filter CS2023 Knowledge Units and topics",
       oninput: (e) => { state.query = e.target.value; applyFilters(); },
     });
@@ -166,33 +155,52 @@ window.SkillTreeCS2023 = (() => {
       return [val, el("span", { class: "cs-stat" }, `${label} `, val)];
     };
     const [sKus, elKus] = statChip("KUs");
-    const [sCs, elCs] = statChip("CS Core");
-    const [sKa, elKa] = statChip("KA Core");
-    const [sNc, elNc] = statChip("Non-core");
-    const [sIlo, elIlo] = statChip("Outcomes");
+    const [sCs, elCs] = statChip("CS");
+    const [sKa, elKa] = statChip("KA");
+    const [sNc, elNc] = statChip("Non");
+    const [sIlo, elIlo] = statChip("ILO");
     statEls = { kus: sKus, cs: sCs, ka: sKa, nc: sNc, ilo: sIlo };
 
+    let allExpanded = false;
+    const expandBtn = el("button", {
+      class: "btn small pl-icon-btn",
+      type: "button",
+      title: "Expand all Knowledge Areas",
+      "aria-label": "Expand all Knowledge Areas",
+      onclick: () => {
+        allExpanded = !allExpanded;
+        kaNodes.forEach((k) => { k.el.open = allExpanded; });
+        expandBtn.textContent = allExpanded ? "⊟" : "⊞";
+        expandBtn.title = allExpanded ? "Collapse all Knowledge Areas" : "Expand all Knowledge Areas";
+        expandBtn.setAttribute("aria-label", expandBtn.title);
+      },
+    }, "⊞");
+
+    const resetBtn = el("button", {
+      class: "btn small pl-icon-btn",
+      type: "button",
+      title: "Reset CS2023 progress",
+      "aria-label": "Reset CS2023 progress",
+      onclick: () => {
+        if (!state.checked.size) return;
+        if (!window.confirm("Reset all checked CS2023 items?")) return;
+        state.checked.clear();
+        for (const it of items) it.cbEl.checked = false;
+        save();
+        updateCounters();
+        applyFilters();
+      },
+    }, "↺");
+
     const header = el("div", { class: "cs-sticky" },
-      el("div", { class: "cs-top-row" },
-        el("div", { class: "cs-title-wrap" },
-          el("h2", {}, "ACM CS2023 Body of Knowledge Checklist"),
-          el("div", { class: "cs-stats", "aria-live": "polite" }, elKus, elCs, elKa, elNc, elIlo)),
-        el("div", { class: "cs-ctl-btns" },
-          el("button", { class: "btn small", type: "button", onclick: () => { kaNodes.forEach((k) => { k.el.open = true; }); } }, "Expand All"),
-          el("button", { class: "btn small", type: "button", onclick: () => { kaNodes.forEach((k) => { k.el.open = false; }); } }, "Collapse All"),
-          el("button", { class: "btn small", type: "button", onclick: () => {
-            if (!state.checked.size) return;
-            state.checked.clear();
-            for (const it of items) it.cbEl.checked = false;
-            save();
-            updateCounters();
-            applyFilters();
-          } }, "Reset"))),
-      el("div", { class: "cs-filters-row" },
+      el("div", { class: "cs-row-1" },
+        el("div", { class: "cs-stats", "aria-live": "polite" }, elKus, elCs, elKa, elNc, elIlo),
         searchInput,
-        seg("Tier", [["all", "All"], ["cs_core", "CS Core"], ["ka_core", "KA Core"], ["non_core", "Non-core"]], "tier"),
-        seg("Source", [["all", "All"], ["existing", "Existing"], ["new", "New (CS2023)"]], "source"),
-        seg("Status", [["all", "All"], ["unchecked", "Unchecked"], ["checked", "Checked"]], "status")),
+        mkSelect("cs2023-tier", "Filter by tier", [["all", "All Tiers"], ["cs_core", "CS Core"], ["ka_core", "KA Core"], ["non_core", "Non-core"]], "tier"),
+        mkSelect("cs2023-source", "Filter by source", [["all", "All Sources"], ["existing", "Existing"], ["new", "New (CS2023)"]], "source"),
+        mkSelect("cs2023-status", "Filter by status", [["all", "All Status"], ["unchecked", "Unchecked"], ["checked", "Checked"]], "status"),
+        expandBtn,
+        resetBtn),
       el("nav", { class: "cs-jumps", "aria-label": "Jump to Knowledge Area" },
         data.knowledge_areas.map((ka) => el("button", {
           type: "button",
@@ -352,9 +360,10 @@ window.SkillTreeCS2023 = (() => {
       state.status = "all";
       const s = document.getElementById("cs2023-search");
       if (s) s.value = "";
-      root?.querySelectorAll(".cs-seg button[aria-pressed]").forEach((b) => {
-        b.setAttribute("aria-pressed", String(b.textContent === "All"));
-      });
+      for (const sid of ["cs2023-tier", "cs2023-source", "cs2023-status"]) {
+        const sel = document.getElementById(sid);
+        if (sel) sel.value = "all";
+      }
       applyFilters();
     }
     if (kuTarget) {

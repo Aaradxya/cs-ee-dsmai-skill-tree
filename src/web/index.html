@@ -10,6 +10,9 @@
 <button class="skip-link" id="skip-link">Skip to main content</button>
 <header class="topbar">
   <div class="top-left">
+    <a class="icon-btn github-btn" id="btn-github" href="https://github.com/Aaradxya/cs-ee-dsmai-skill-tree" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub repository" title="GitHub Repository">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
     <button class="icon-btn only-narrow" id="btn-side" aria-label="Open study plan" aria-controls="side" aria-expanded="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
@@ -37,10 +40,6 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     </button>
     <button class="btn small er-toggle" id="btn-edge-rails" type="button" aria-pressed="true" title="Hide cross-tab edge rails">Links</button>
-    <label class="sr-only" for="route-select">Learning path</label>
-    <select id="route-select" title="Choose a route to list skills in prerequisite order on the left">
-      <option value="">Route: Free Explore</option>
-    </select>
     <button class="btn" id="btn-fit" title="Zoom to fit the full view (shortcut: 0)">Fit Screen</button>
     <div class="menu">
       <button class="btn" id="btn-menu" aria-haspopup="true" aria-expanded="false">Progress ▾</button>
@@ -114,44 +113,61 @@
         <li><span class="road-key"></span>Cross-domain required prerequisites</li>
       </ul>
     </div>
-    <div class="ov-head-bar">
+    <div class="ov-axis">
+      <span>Foundations</span><i></i>
       <button class="peek-btn peek-top" id="btn-ov-head" type="button" aria-expanded="true" aria-controls="ov-head" aria-label="Collapse overview header" title="Collapse overview header">▲</button>
+      <i></i><span>Intermediate</span><i></i><span>Advanced</span>
     </div>
-    <div class="ov-axis" aria-hidden="true"><span>Foundations</span><i></i><span>Intermediate</span><i></i><span>Advanced</span></div>
     <div class="ov-scroll">
       <div class="ov-stage"></div>
-      <div class="skill-search" id="skill-search">
-        <label class="sr-only" for="skill-search-input">Search skills only</label>
-        <input id="skill-search-input" type="search" placeholder="Jump to skill…" autocomplete="off"
-          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="skill-search-results">
-        <ul id="skill-search-results" class="search-results" role="listbox" aria-label="Skill search results" hidden></ul>
+      <div class="ws-controls" id="ws-controls">
+        <div class="skill-search" id="skill-search">
+          <label class="sr-only" for="skill-search-input">Search skills only</label>
+          <input id="skill-search-input" type="search" placeholder="Jump to skill…" autocomplete="off"
+            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="skill-search-results">
+          <ul id="skill-search-results" class="search-results" role="listbox" aria-label="Skill search results" hidden></ul>
+        </div>
+        <label class="sr-only" for="route-select">Learning path</label>
+        <select id="route-select" title="Choose a route to list skills in prerequisite order on the left">
+          <option value="">Route: Free Explore</option>
+        </select>
       </div>
       <div class="zoom-ctl" role="group" aria-label="Overview zoom">
         <button class="icon-btn" id="ov-zoom-in" aria-label="Zoom in">+</button>
         <button class="icon-btn" id="ov-zoom-out" aria-label="Zoom out">−</button>
       </div>
     </div>
-    <p class="ov-caption" id="ov-caption" data-idle="Hover over a domain (or focus it with Tab) to see which domains it depends on and which domains depend on it. Scroll to zoom, drag to pan, and press 0 or &quot;Fit Screen&quot; to reset the view."></p>
+    <p class="ov-caption" id="ov-caption" data-idle="Hover or Tab a domain to inspect dependencies. Scroll to zoom, drag to pan, and press 0 or Fit Screen to reset."></p>
   </section>
 
   <section class="map-wrap" id="map-wrap" hidden aria-label="Skill tree map. Use Tab to move between skills, Enter to view details, G to open the knowledge map, L to toggle learned, and Esc to clear selection.">
-    <div class="map" id="map">
-      <div id="lanes"></div>
-      <svg class="edges" id="edges" aria-hidden="true">
-        <defs>
-          <marker id="arr-req" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-req"/></marker>
-          <marker id="arr-rec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-rec"/></marker>
-          <marker id="arr-out" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-out"/></marker>
-        </defs>
-        <g id="edges-base"></g>
-        <g id="edges-focus"></g>
-      </svg>
-      <div id="cols"></div>
-      <div id="cards"></div>
+    <div class="map-strip" id="map-strip">
+      <div class="map-strip-btns">
+        <button type="button" class="btn small" id="btn-map-expand-all">Expand All</button>
+        <button type="button" class="btn small" id="btn-map-collapse-all">Collapse All</button>
+        <button type="button" class="btn small" id="btn-map-expand-only" title="Keep only the selected skill's domain expanded">Expand Only Selected</button>
+      </div>
+      <nav class="map-lane-pills" id="map-lane-pills" aria-label="Jump to domain"></nav>
     </div>
-    <div class="zoom-ctl" role="group" aria-label="Zoom">
-      <button class="icon-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
-      <button class="icon-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
+    <div class="map-viewport" id="map-viewport">
+      <div class="map" id="map">
+        <div id="lanes"></div>
+        <svg class="edges" id="edges" aria-hidden="true">
+          <defs>
+            <marker id="arr-req" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-req"/></marker>
+            <marker id="arr-rec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-rec"/></marker>
+            <marker id="arr-out" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" class="arr-out"/></marker>
+          </defs>
+          <g id="edges-base"></g>
+          <g id="edges-focus"></g>
+        </svg>
+        <div id="cols"></div>
+        <div id="cards"></div>
+      </div>
+      <div class="zoom-ctl" role="group" aria-label="Zoom">
+        <button class="icon-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
+        <button class="icon-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
+      </div>
     </div>
   </section>
 
@@ -180,7 +196,10 @@
 </div>
 
 <dialog id="help-dialog">
-  <h2>How to Use</h2>
+  <div class="help-head">
+    <h2 tabindex="-1">How to Use</h2>
+    <form method="dialog"><button class="icon-btn" id="help-close" aria-label="Close help" title="Close (Esc)">✕</button></form>
+  </div>
   <ul>
     <li><b>Overview</b>: Each tile is a domain; roads show cross-domain required prerequisites (thicker lines mean more edges). Click a tile to enter its skill map, or click "Next" to jump straight to the top available skill in that domain.</li>
     <li><b>Goals &amp; Routes</b>: Click "Set as Goal" inside any skill panel, or select a Route at the top, to generate an ordered study list on the left. To clear it, click "Clear Goal" / "Exit Route", or switch the route dropdown back to "Route: Free Explore".</li>
