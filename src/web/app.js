@@ -472,22 +472,23 @@
     const isGoal = state.goal.length === 1 && state.goal[0] === id;
     const kids = [];
 
-    kids.push(el("button", { class: "icon-btn p-close", "aria-label": "Close details", onclick: () => select(null) }, "×"));
-    kids.push(el("div", {},
-      el("div", { class: "p-crumb" }, s.path.map((p) => p.en || p.name).join(" › ")),
-      el("h2", { class: "p-title" }, skillTitle(s)),
-      el("div", { class: "chips" },
-        el("span", { class: "chip", title: "Minimum number of prior required-prerequisite layers" }, `Step ${s.step}`),
-        el("span", { class: "chip", title: D.depths[s.entry]?.goal }, `Entry D${s.entry} ${D.depths[s.entry]?.name || ""}`),
-        el("span", { class: "chip" }, `Depth ${s.levels.map((l) => "D" + l).join(" ")}`),
-        s.optional ? el("span", { class: "chip", title: s.scope }, "Elective") : null,
-        // Which curriculum standards count it as core: CS2023 (CS), CE2016 (CE), the Chinese national standard (EE).
-        ...(s.optional ? [] : (s.standards?.length ? s.standards : [""]).map((std) =>
-          el("span", { class: "chip", title: s.scope }, { CS2023: "CS Core", CE2016: "CE Core", "国标": "EE Core" }[std] || "Core"))),
-        s.prereqStatus === "verified"
-          ? el("span", { class: "chip ok", title: "Required/recommended prerequisites verified against real course syllabi" }, "Prereqs verified")
-          : el("span", { class: "chip warn", title: "Drafted from standard curricula; awaiting course evidence" }, "Prereqs pending")),
-      s.optional ? el("p", { class: "p-scope" }, s.scope) : null));
+    kids.push(el("div", { class: "p-head" },
+      el("button", { class: "icon-btn p-close", "aria-label": "Close details", onclick: () => select(null) }, "×"),
+      el("div", { class: "p-head-main" },
+        el("div", { class: "p-crumb" }, s.path.map((p) => p.en || p.name).join(" › ")),
+        el("h2", { class: "p-title" }, skillTitle(s)),
+        el("div", { class: "chips" },
+          el("span", { class: "chip", title: "Minimum number of prior required-prerequisite layers" }, `Step ${s.step}`),
+          el("span", { class: "chip", title: D.depths[s.entry]?.goal }, `Entry D${s.entry} ${D.depths[s.entry]?.name || ""}`),
+          el("span", { class: "chip" }, `Depth ${s.levels.map((l) => "D" + l).join(" ")}`),
+          s.optional ? el("span", { class: "chip", title: s.scope }, "Elective") : null,
+          // Which curriculum standards count it as core: CS2023 (CS), CE2016 (CE), the Chinese national standard (EE).
+          ...(s.optional ? [] : (s.standards?.length ? s.standards : [""]).map((std) =>
+            el("span", { class: "chip", title: s.scope }, { CS2023: "CS Core", CE2016: "CE Core", "国标": "EE Core" }[std] || "Core"))),
+          s.prereqStatus === "verified"
+            ? el("span", { class: "chip ok", title: "Required/recommended prerequisites verified against real course syllabi" }, "Prereqs verified")
+            : el("span", { class: "chip warn", title: "Drafted from standard curricula; awaiting course evidence" }, "Prereqs pending")),
+        s.optional ? el("p", { class: "p-scope" }, s.scope) : null)));
 
     // status + primary action
     const box = el("div", { class: `status-box ${st}` });
@@ -707,10 +708,14 @@
   const cs2023View = $("#cs2023-view");
   const planView = $("#plan-view");
   const dsmaiFrame = $("#dsmai-frame");
+  dsmaiFrame?.addEventListener("load", () => window.SkillTreeEdgeRails?.updateRailOffsets?.());
   const wsControls = $("#ws-controls");
+  const progBox = $("#progress-bar-box");
   const mapStrip = $("#map-strip");
   const mapLanePills = $("#map-lane-pills");
-  const ovScroll = $(".ov-scroll");
+  const ovStageWrap = $("#ov-stage-wrap");
+  const ovBottom = $("#ov-bottom");
+  const mapBottom = $("#map-bottom");
   let dsmaiLoaded = false;
   let view = "";
   let mapFitted = false;
@@ -734,9 +739,14 @@
     $("#tab-plan").setAttribute("aria-pressed", String(v === "plan"));
     $("#btn-fit").hidden = v === "dsmai" || v === "cs2023" || v === "plan";
     if (wsControls) {
-      if (v === "overview") { ovScroll?.append(wsControls); wsControls.hidden = false; }
+      if (v === "overview") { ovStageWrap?.append(wsControls); wsControls.hidden = false; }
       else if (v === "map") { mapStrip?.insertBefore(wsControls, mapLanePills); wsControls.hidden = false; }
       else { wsControls.hidden = true; }
+    }
+    if (progBox) {
+      if (v === "overview") { ovBottom?.prepend(progBox); progBox.hidden = false; }
+      else if (v === "map") { mapBottom?.prepend(progBox); progBox.hidden = false; }
+      else { progBox.hidden = true; }
     }
     if (v === "overview") { panel.hidden = true; Overview.show(); return; }
     if (v === "plan") { panel.hidden = true; Plan?.show(); return; }

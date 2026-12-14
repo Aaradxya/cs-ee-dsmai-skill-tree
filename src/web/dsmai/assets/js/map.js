@@ -1278,6 +1278,11 @@
   window.addEventListener("hashchange", () => {
     if (!readMarker(false) && state.focus) clear();
   });
+  window.addEventListener("message", (e) => {
+    if (e.data?.type === "dsmai-rail-offset") {
+      document.documentElement.style.setProperty("--parent-right-rail", `${Number(e.data.right) || 0}px`);
+    }
+  });
 
   /* ---------------- search ---------------- */
 

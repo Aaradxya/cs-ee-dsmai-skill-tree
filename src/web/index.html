@@ -23,10 +23,6 @@
         <span class="sub">Pick a domain, unlock skills step by step</span>
       </span>
     </a>
-    <div class="progress" aria-live="polite">
-      <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
-      <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-fill"></div></div>
-    </div>
   </div>
   <div class="seg" role="group" aria-label="View">
     <button id="tab-overview" aria-pressed="true">Overview</button>
@@ -114,12 +110,19 @@
       </ul>
     </div>
     <div class="ov-axis">
-      <span>Foundations</span><i></i>
+      <div class="ov-ax-side"><span>Foundations</span><i aria-hidden="true"></i></div>
+      <span class="ov-ax-mid">Intermediate</span>
+      <div class="ov-ax-side"><i aria-hidden="true"></i><span>Advanced</span></div>
       <button class="peek-btn peek-top" id="btn-ov-head" type="button" aria-expanded="true" aria-controls="ov-head" aria-label="Collapse overview header" title="Collapse overview header">▲</button>
-      <i></i><span>Intermediate</span><i></i><span>Advanced</span>
     </div>
-    <div class="ov-scroll">
-      <div class="ov-stage"></div>
+    <div class="ov-stage-wrap" id="ov-stage-wrap">
+      <div class="ov-scroll">
+        <div class="ov-stage"></div>
+        <div class="zoom-ctl" role="group" aria-label="Overview zoom">
+          <button class="icon-btn" id="ov-zoom-in" aria-label="Zoom in">+</button>
+          <button class="icon-btn" id="ov-zoom-out" aria-label="Zoom out">−</button>
+        </div>
+      </div>
       <div class="ws-controls" id="ws-controls">
         <div class="skill-search" id="skill-search">
           <label class="sr-only" for="skill-search-input">Search skills only</label>
@@ -132,12 +135,14 @@
           <option value="">Route: Free Explore</option>
         </select>
       </div>
-      <div class="zoom-ctl" role="group" aria-label="Overview zoom">
-        <button class="icon-btn" id="ov-zoom-in" aria-label="Zoom in">+</button>
-        <button class="icon-btn" id="ov-zoom-out" aria-label="Zoom out">−</button>
-      </div>
     </div>
-    <p class="ov-caption" id="ov-caption" data-idle="Hover or Tab a domain to inspect dependencies. Scroll to zoom, drag to pan, and press 0 or Fit Screen to reset."></p>
+    <div class="ws-bottom" id="ov-bottom">
+      <div class="progress" id="progress-bar-box" aria-live="polite">
+        <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
+        <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-fill"></div></div>
+      </div>
+      <p class="ov-caption" id="ov-caption" data-idle="Hover or Tab a domain to inspect dependencies. Scroll to zoom, drag to pan, and press 0 or Fit Screen to reset."></p>
+    </div>
   </section>
 
   <section class="map-wrap" id="map-wrap" hidden aria-label="Skill tree map. Use Tab to move between skills, Enter to view details, G to open the knowledge map, L to toggle learned, and Esc to clear selection.">
@@ -168,6 +173,9 @@
         <button class="icon-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
         <button class="icon-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
       </div>
+    </div>
+    <div class="ws-bottom" id="map-bottom">
+      <p class="ov-caption map-hint">Drag to pan · Scroll to zoom · Click a skill for details · / or Ctrl+K for global search</p>
     </div>
   </section>
 

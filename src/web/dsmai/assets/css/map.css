@@ -232,7 +232,7 @@ a.icon.gh{ width:auto; padding:0 10px; display:flex; gap:7px; font-family:var(--
 .embed .embed-link:hover{ color:var(--ochre); }
 
 .zoom{
-  position:absolute; right:16px; bottom:16px; z-index:3; display:flex; flex-direction:column;
+  position:absolute; right:calc(var(--parent-right-rail, 0px) + 16px); bottom:16px; z-index:3; display:flex; flex-direction:column;
   background:var(--paper); border:1px solid var(--line); box-shadow:var(--shadow); transition:right .25s ease;
 }
 .zoom button{
@@ -241,7 +241,7 @@ a.icon.gh{ width:auto; padding:0 10px; display:flex; gap:7px; font-family:var(--
 }
 .zoom button + button{ border-top:1px solid var(--line); }
 .zoom button:hover{ color:var(--ink); background:var(--band); }
-.stage.panel-open .zoom{ right:396px; }
+.stage.panel-open .zoom{ right:calc(var(--parent-right-rail, 0px) + 396px); }
 /* The panel moves the zoom buttons left; the legend wraps before reaching them. */
 @media (min-width: 761px){
   .stage.panel-open .legend{ max-width:min(520px, calc(100% - 462px)); }

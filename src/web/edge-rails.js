@@ -164,11 +164,27 @@ window.SkillTreeEdgeRails = (() => {
     return `#plan/${encodeURIComponent(id)}`;
   }
 
+  function updateRailOffsets() {
+    const idx = ORDER.indexOf(currentView);
+    const activeRails = enabled && idx >= 0 && window.innerWidth >= 960;
+    const leftCount = activeRails ? idx : 0;
+    const rightCount = activeRails ? ORDER.length - 1 - idx : 0;
+    const leftW = leftCount * 24;
+    const rightW = rightCount * 24;
+    document.body.style.setProperty("--left-rail-width", `${leftW}px`);
+    document.body.style.setProperty("--right-rail-width", `${rightW}px`);
+    const frame = document.getElementById("dsmai-frame");
+    if (frame?.contentWindow) {
+      try { frame.contentWindow.postMessage({ type: "dsmai-rail-offset", right: rightW }, "*"); } catch { /* ignore */ }
+    }
+  }
+
   function buildRails() {
     stripMap.clear();
     leftWrap.replaceChildren();
     rightWrap.replaceChildren();
     const idx = ORDER.indexOf(currentView);
+    updateRailOffsets();
     if (idx < 0 || !enabled) {
       leftWrap.hidden = true;
       rightWrap.hidden = true;
@@ -403,7 +419,7 @@ window.SkillTreeEdgeRails = (() => {
     buildRails();
 
     toggleBtn?.addEventListener("click", toggle);
-    window.addEventListener("resize", scheduleLines);
+    window.addEventListener("resize", () => { updateRailOffsets(); scheduleLines(); });
     layoutEl.addEventListener("scroll", scheduleLines, true);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && active) clear();
@@ -415,5 +431,5 @@ window.SkillTreeEdgeRails = (() => {
     });
   }
 
-  return { init, setView, select, clear, refreshLines: scheduleLines, toggle };
+  return { init, setView, select, clear, refreshLines: scheduleLines, updateRailOffsets, toggle };
 })();
