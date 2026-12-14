@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://eecs390.github.io/notes/"
    ],
-   "why": "节点现有英文资源；整套在线讲义的目录直接分层到小节：Functional Programming（Scheme、函数、递归、高阶函数、lambda）一章讲函数式计算，Theory 一章有 Lambda Calculus（正规序求值、Church 数、等价模型）与操作语义（求值顺序、λ 演算的操作语义），Declarative Programming 一章有 Prolog 与合一/搜索，正好覆盖函数式与逻辑式两种范式。"
+   "why": "Existing English learning resource for the node; the TOC of the entire online lecture-note set is structured directly down to subsections: the Functional Programming chapter (Scheme, functions, recursion, higher-order functions, lambda) covers functional computation, the Theory chapter has Lambda Calculus (normal-order evaluation, Church numerals, equivalence models) and Operational Semantics (evaluation order, operational semantics of lambda calculus), and the Declarative Programming chapter has Prolog and unification/search, covering both functional and logic paradigms."
   }
  ],
  "outline": [
@@ -335,7 +335,7 @@
  ],
  "coverage": [
   {
-   "topic": "函数式计算",
+   "topic": "Functional Computation",
    "refs": [
     "A:#1",
     "A:#2",
@@ -345,21 +345,21 @@
    ]
   },
   {
-   "topic": "逻辑式计算",
+   "topic": "Logic-Based Computation",
    "refs": [
     "A:#8",
     "A:#9"
    ]
   },
   {
-   "topic": "替换（substitution / β-归约）",
+   "topic": "Substitution (substitution / beta-reduction)",
    "refs": [
     "A:#6",
     "A:#2"
    ]
   },
   {
-   "topic": "求值策略",
+   "topic": "Evaluation Strategies",
    "refs": [
     "A:#6",
     "A:#7",
@@ -367,14 +367,14 @@
    ]
   },
   {
-   "topic": "计算模型",
+   "topic": "Models of Computation",
    "refs": [
     "A:#6",
     "A:#7"
    ]
   }
  ],
- "omitted": "讲义目录里的 Foundations（Python 语法、名字与作用域、控制流、内存管理、文法）、Data Abstraction、Object-Oriented Programming、Static Analysis、Generics、Modules and Namespaces、Macros and Code Generation、Parallel Computing 等章讲的是命令式/面向对象/工程实现，与“计算范式与 λ 演算”无关，故未收；“替换”一项讲义没有单独小节，落在 λ 演算（β-归约）与函数调用求值两节里。",
+ "omitted": "Chapters in the lecture notes TOC such as Foundations (Python syntax, names and scopes, control flow, memory management, grammars), Data Abstraction, Object-Oriented Programming, Static Analysis, Generics, Modules and Namespaces, Macros and Code Generation, and Parallel Computing cover imperative/OO/engineering implementation unrelated to \"computational paradigms and lambda calculus\" and were omitted; \"substitution\" has no standalone subsection in the notes and falls under the two sections on lambda calculus (beta-reduction) and function-call evaluation.",
  "notes": "讲义目录没有编号（Sphinx 站点，条目无 ref），所以 ref 一律留空，coverage 用 A:#n 指第几个分支。部分小节名很通用（Expressions、Recursion、Examples、Lists、Search），在整套讲义里多次出现，此处按所在章标注层级。",
  "checked": {
   "date": "2026-11-01",

@@ -22,7 +22,7 @@
     "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/C13_DACSound.htm",
     "https://users.ece.utexas.edu/~valvano/Volume1/E-Book/C14_ADCdataAcquisition.htm"
    ],
-   "why": "节点“现有英文学习资源”就是这本书（UT Austin 作者主页上的免费在线教材，CC BY-NC-ND）。它从裸机 C 编程讲到 GPIO、SysTick 定时器、中断、串口/ADC/DAC 等片上外设，并把调试（LED 监视、逻辑分析仪、功能调试）作为贯穿全书的工程技能，正好覆盖本节点的 GPIO、定时器、中断、外设、裸机程序、调试；目录页给到章，各章页面给到小节。"
+   "why": "This is the node's \"existing English learning resource,\" this book (free online textbook on the UT Austin author's homepage, CC BY-NC-ND). It progresses from bare-metal C programming to GPIO, SysTick timers, interrupts, and on-chip peripherals such as UART/ADC/DAC, treating debugging (LED monitoring, logic analyzers, functional debugging) as an engineering skill throughout the book, covering this node's GPIO, timers, interrupts, peripherals, bare-metal programming, and debugging; the TOC page goes to chapters, and each chapter page goes to subsections."
   }
  ],
  "outline": [
@@ -348,7 +348,7 @@
    ]
   },
   {
-   "topic": "定时器",
+   "topic": "Timers",
    "refs": [
     "A:9.2",
     "A:12.5",
@@ -356,7 +356,7 @@
    ]
   },
   {
-   "topic": "中断",
+   "topic": "Interrupts",
    "refs": [
     "A:12",
     "A:12.1",
@@ -366,7 +366,7 @@
    ]
   },
   {
-   "topic": "外设",
+   "topic": "Peripherals",
    "refs": [
     "A:11.2",
     "A:11.5",
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "topic": "裸机程序",
+   "topic": "Bare-Metal Programs",
    "refs": [
     "A:2.3",
     "A:2.5",
@@ -388,7 +388,7 @@
    ]
   },
   {
-   "topic": "调试",
+   "topic": "Debugging",
    "refs": [
     "A:9.1",
     "A:9.5",
@@ -398,16 +398,16 @@
    ]
   },
   {
-   "topic": "资源限制",
+   "topic": "Resource Constraints",
    "refs": [
     "A:2.2",
     "A:7.1",
     "A:7.3"
    ],
-   "note": "这本书没有专门一章讲资源限制（RAM/Flash 容量、功耗预算、成本），只在 2.2 嵌入式系统与 7.1/7.3 的需求与约束、质量设计里正面提到；若要看完整的资源受限设计方法，需另找《Making Embedded Systems》一类的书。"
+   "note": "This book has no dedicated chapter on resource constraints (RAM/Flash capacity, power budget, cost), only mentioning them explicitly in 2.2 Embedded Systems and 7.1/7.3 on requirements, constraints, and quality design; for a complete treatment of resource-constrained design, consult a book such as 'Making Embedded Systems'."
   }
  ],
- "omitted": "第 1 章（Introduction，课程介绍与学习目标）、第 3 章（Electronics）、第 4 章（Digital Logic）、第 15 章（Systems Approach to Game Design）、第 16 章（The Internet of Things）与各章小测、附录、索引都未收：前四章是前置电路/数字逻辑与课程说明，第 15 章是综合游戏项目，第 16 章属物联网节点（H.4.3），小测与附录不是知识目录。各章内的汇编语法（2.6）、scanf 键盘输入（5.6）、C++（14.6）等与节点无关的小节也没收。",
+ "omitted": "Chapter 1 (Introduction, course intro and learning objectives), Chapter 3 (Electronics), Chapter 4 (Digital Logic), Chapter 15 (Systems Approach to Game Design), Chapter 16 (The Internet of Things), and chapter quizzes, appendices, and index were all omitted: the first four are prerequisite circuits/digital logic and course info, Chapter 15 is an integrated game project, Chapter 16 belongs to the IoT node (H.4.3), and quizzes/appendices are not knowledge TOCs. Unrelated subsections within chapters such as assembly syntax (2.6), scanf keyboard input (5.6), and C++ (14.6) were also omitted.",
  "notes": "目录来自书的目录页（章级）+ 各相关章的章内小节标题（h2 级），已逐条核对页面正文。第 11 章标题按目录页写作“UART - The Serial Interface”（章内标题为“Chapter 11: Serial Interfacing”）。",
  "checked": {
   "date": "2026-11-01",

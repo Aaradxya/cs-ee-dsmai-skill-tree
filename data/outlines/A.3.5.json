@@ -15,7 +15,7 @@
     "https://deepgenerativemodels.github.io/notes/flow/",
     "https://deepgenerativemodels.github.io/notes/gan/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课，详细 syllabus 按周列出每讲的题目（不是只写 Week 1、Week 2）：autoregressive、maximum likelihood、VAE、normalizing flow、GAN、energy-based、score-based、generative-model evaluation、discrete latent variable、diffusion。正好覆盖本节点的自回归、潜变量、对抗、扩散与可靠评估。"
+   "why": "This is the node's \"existing English learning resource\"; the detailed syllabus lists specific lecture topics week-by-week (not just Week 1, Week 2): autoregressive, maximum likelihood, VAE, normalizing flow, GAN, energy-based, score-based, generative-model evaluation, discrete latent variable, and diffusion, covering this node's autoregressive, latent-variable, adversarial, diffusion, and reliable evaluation topics."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
    "toc_urls": [
     "https://multicomp.cs.cmu.edu/mmml-course/fall2023/schedule/"
    ],
-   "why": "补“多模态生成”：A 只讲单模态（图像/文本）生成模型，没有跨模态生成。这是 CMU 多模态课的官方课表，9.1 Multimodal Generation 与 9.2 New Generation Models 两讲专门讲跨模态生成（翻译、摘要、创作，自回归语言模型，VAE/扩散），下面还列了每讲的小标题。"
+   "why": "Supplements \"multimodal generation\": A only covers unimodal (image/text) generative models without cross-modal generation. This is the official schedule of CMU's multimodal course, where Lectures 9.1 Multimodal Generation and 9.2 New Generation Models focus on cross-modal generation (translation, summarization, creation, autoregressive language models, VAE/diffusion), with subheadings listed under each lecture."
   },
   {
    "key": "C",
@@ -39,7 +39,7 @@
    "toc_urls": [
     "https://huggingface.co/learn/llm-course/chapter12/1"
    ],
-   "why": "补“对齐”：A、B 都没有 RLHF/RL 后训练内容。这里取 Hugging Face 官方 LLM 课程第 12 单元（Build Reasoning Models）的目录：Reinforcement Learning on LLMs、DeepSeek R1 论文、DeepSeekMath 里的 GRPO、用 TRL 实现 GRPO 等，是当前公开课里对“用强化学习做后训练/对齐”讲得最具体的逐节目录。"
+   "why": "Supplements \"alignment\": neither A nor B covers RLHF/RL post-training. Here the TOC of Unit 12 (Build Reasoning Models) of the official Hugging Face LLM course is taken: Reinforcement Learning on LLMs, the DeepSeek R1 paper, GRPO in DeepSeekMath, implementing GRPO with TRL, etc.—currently the most concrete section-by-section TOC in public courses for \"using RL for post-training/alignment.\""
   }
  ],
  "outline": [
@@ -303,13 +303,13 @@
  ],
  "coverage": [
   {
-   "topic": "自回归",
+   "topic": "Autoregression",
    "refs": [
     "A:#3"
    ]
   },
   {
-   "topic": "潜变量",
+   "topic": "Latent Variables",
    "refs": [
     "A:#5",
     "A:#6",
@@ -317,13 +317,13 @@
    ]
   },
   {
-   "topic": "对抗模型",
+   "topic": "Adversarial Models",
    "refs": [
     "A:#7"
    ]
   },
   {
-   "topic": "扩散模型",
+   "topic": "Diffusion Models",
    "refs": [
     "A:#9",
     "A:#11",
@@ -331,27 +331,27 @@
    ]
   },
   {
-   "topic": "多模态生成",
+   "topic": "Multimodal Generation",
    "refs": [
     "B:9.1",
     "B:9.2"
    ]
   },
   {
-   "topic": "对齐",
+   "topic": "Alignment",
    "refs": [
     "C:12"
    ],
-   "note": "三份来源里只有 C（Hugging Face LLM 课程第 12 单元）讲后训练对齐，且目录层面只有“在 LLM 上做强化学习 / GRPO”这些条目；RLHF 三步（SFT→奖励模型→PPO）与 DPO 的具体小节，两份课程目录里都没有单独列出，需要另找资料。"
+   "note": "Among the three sources, only C (Hugging Face LLM Course Unit 12) covers post-training alignment, and at the TOC level it only has entries like \"RL on LLMs / GRPO\"; specific subsections on the three-step RLHF pipeline (SFT -> reward model -> PPO) and DPO are not listed separately in either course TOC and require external resources."
   },
   {
-   "topic": "可靠评估",
+   "topic": "Reliable Evaluation",
    "refs": [
     "A:#10"
    ]
   }
  ],
- "omitted": "A（CS236）只收了 syllabus 上与生成模型直接相关的 13 讲；同一页的课程作业（HW 1–3）、期中期末、项目提案与最终报告、Additional Reading 的综述列表未收。B（CMU 11-777）只取 9.1、9.2 两讲，其余讲（单模态/多模态表示、对齐与 grounding、多模态 transformer、交互、转导、协同学习、量化、客座讲）不属于本节点的生成式 AI 主题；两讲里 “Xixture of Guassians, VAE, diffusion models” 这条原页面有拼写错误，未抄。C（Hugging Face LLM 课程第 12 单元）的 Introduction、Coming soon... 与练习说明未收。",
+ "omitted": "From A (CS236), only 13 lectures on the syllabus directly related to generative models were included; course assignments (HW 1-3), midterm/final, project proposal and final report, and Additional Reading survey lists on the same page were omitted. From B (CMU 11-777), only Lectures 9.1 and 9.2 were taken, as remaining lectures (unimodal/multimodal representations, alignment and grounding, multimodal transformers, interaction, transduction, co-learning, quantification, guest lectures) do not belong to this node's generative AI topic; the misspelled entry \"Xixture of Guassians, VAE, diffusion models\" on the original page was not copied. From C (Hugging Face LLM Course Unit 12), Introduction, Coming soon..., and exercise instructions were omitted.",
  "notes": "A 的 syllabus 是 2023 秋季版，课程主页同时挂着 notes 站（https://deepgenerativemodels.github.io/notes/）与往年版本；syllabus 页按周列每讲题目（有的周一次列两讲，如 “VAEs + Normalizing Flows”“Score Based Diffusion Models + Discrete Latent Variable Models”），这里按题目拆成 13 个分支，原文没有讲次编号，ref 留空。B 的课表页标题里写 “Lecture 9.1: Multimodal Generation”，分支配的 ref 即 9.1。 本轮（deepen-6）按第 1 种方式加深：CS236 课程站上的官方课程笔记（deepgenerativemodels.github.io/notes/，作者 Aditya Grover，据 CS236 讲义写成）只有五篇成文的笔记（Introduction、Autoregressive Models、Variational Autoencoders、Normalizing Flow Models、Generative Adversarial Networks），其中四篇与本节点的模型家族分支对应，已按笔记里的标题（Representation / Learning and inference / Black-Box Variational Inference / Change of Variables Formula / GAN Objective 等）拆到节；其余九个分支（Background、Maximum Likelihood Learning、Energy Based Models、Score Based Models、Evaluation of Generative Models、Score Based Diffusion Models、Discrete Latent Variable Models、Diffusion Models for Discrete Data）在课程站上只有 slides、没有带小节的讲义正文（slides 是逐页标题、没有分节结构，多份 deck 第二页直接是 Recap），所以仍停在讲级。也曾试过换一本有章→节两层目录的教材（Prince《Understanding Deep Learning》、Tomczak《Deep Generative Modeling》、Murphy《Probabilistic Machine Learning: Advanced Topics》），它们的官方 PDF 地址在本机都取不到（作者站点的下载链接是脚本渲染，按猜测的 release 地址返回 404），故本轮没有换源。",
  "checked": {
   "date": "2026-11-01",

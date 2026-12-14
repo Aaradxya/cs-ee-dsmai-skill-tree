@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://see.stanford.edu/Course/CS223A"
    ],
-   "why": "节点“现有英文学习资源”就是这门课（免费视频 + 讲义 + 作业）。课程页把 16 讲按讲列出 Topics，并按讲义分成 Kinematics-1/2、Jacobian、Robots and Vision、Trajectory Planning、Dynamics、Control 几个单元，覆盖本节点的运动学、动力学、轨迹规划、机器人控制与视觉感知。"
+   "why": "This is the node's \"existing English learning resource\" (free videos + lecture notes + assignments). The course page lists Topics for all 16 lectures and groups the notes into units—Kinematics-1/2, Jacobian, Robots and Vision, Trajectory Planning, Dynamics, and Control—covering this node's kinematics, dynamics, trajectory planning, robot control, and visual perception."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "http://ais.informatik.uni-freiburg.de/teaching/ws22/mapping"
    ],
-   "why": "补“定位建图”和“感知融合”的概率部分（CS223A 只讲到立体视觉与跟踪，没有 SLAM）：这是弗赖堡大学 Robot Mapping 课的官方课表，逐讲列出 Bayes 滤波、EKF/UKF/EIF、EKF SLAM、粒子滤波定位、占据栅格、最小二乘与图优化 SLAM、前端配准，是 SLAM 最经典的一套教学顺序（沿 Stachniss 的课程）。"
+   "why": "Supplements the probabilistic part of \"localization & mapping\" and \"sensor fusion\" (CS223A only goes up to stereo vision and tracking without SLAM): this is the official schedule of the University of Freiburg's Robot Mapping course, listing Bayes filters, EKF/UKF/EIF, EKF SLAM, particle filter localization, occupancy grids, least-squares and graph-based SLAM, and front-end registration lecture-by-lecture—the classic teaching sequence for SLAM (following Stachniss's course)."
   }
  ],
  "outline": [
@@ -330,7 +330,7 @@
  ],
  "coverage": [
   {
-   "topic": "运动学",
+   "topic": "Kinematics",
    "refs": [
     "A:Lectures 1-3",
     "A:Lectures 4-5",
@@ -338,13 +338,13 @@
    ]
   },
   {
-   "topic": "动力学",
+   "topic": "Dynamics",
    "refs": [
     "A:Lectures 11-12"
    ]
   },
   {
-   "topic": "定位建图",
+   "topic": "Localization and Mapping",
    "refs": [
     "B:#1",
     "B:#4",
@@ -354,13 +354,13 @@
    ]
   },
   {
-   "topic": "轨迹规划",
+   "topic": "Trajectory Planning",
    "refs": [
     "A:Lecture 10"
    ]
   },
   {
-   "topic": "感知融合",
+   "topic": "Sensor Fusion",
    "refs": [
     "B:#2",
     "B:#3",
@@ -369,13 +369,13 @@
    ]
   },
   {
-   "topic": "机器人控制",
+   "topic": "Robot Control",
    "refs": [
     "A:Lectures 13-15"
    ]
   }
  ],
- "omitted": "A 只收了 Handouts 里分好单元的 7 个单元（Kinematics-1/2、Jacobian、Robots and Vision、Trajectory Planning、Dynamics、Control）；讲义里“Course Introduction”（Lecture 1，课程概览与历史视频）以及不在这些单元里的 Lecture 16（柔顺与力控制、任务姿态与全身控制）没收录，作业与试卷也不收。B 的课表 21 讲里只收了与定位建图/感知融合直接相关的 8 讲，Homogenous Coordinates、Unscented Kalman Filter、Extended Information Filter、Sparse EIF SLAM、Summary on the Kalman Filter and its Friends for SLAM、Grid-Based SLAM with Rao-Blackwellized Particle Filters、Least-Squares、Hierarchical Pose-Graphs for Online Mapping、Graph-Based SLAM with Landmarks、Max-Mixture and Robust Least Squares for SLAM、Stochastic Gradient Descent for SLAM、Short Summary 等属具体算法变体或总结，未收。",
+ "omitted": "From A, only the 7 units organized in Handouts (Kinematics-1/2, Jacobian, Robots and Vision, Trajectory Planning, Dynamics, Control) were included; \"Course Introduction\" (Lecture 1, course overview and historical videos) and Lecture 16 (compliant and force control, task posture and whole-body control), which are not in those units, were omitted, as were homework and exams. Out of 21 lectures in B's schedule, only 8 directly related to localization/mapping/sensor fusion were included; Homogenous Coordinates, Unscented Kalman Filter, Extended Information Filter, Sparse EIF SLAM, Summary on the Kalman Filter and its Friends for SLAM, Grid-Based SLAM with Rao-Blackwellized Particle Filters, Least-Squares, Hierarchical Pose-Graphs for Online Mapping, Graph-Based SLAM with Landmarks, Max-Mixture and Robust Least Squares for SLAM, Stochastic Gradient Descent for SLAM, Short Summary, etc., are specific algorithm variants or summaries and were omitted.",
  "notes": "A 的分支用讲义（Handouts）里的单元名，ref 抄该单元对应的讲次（如 Lectures 1-3）；items 是该单元内各讲 Topics 里的关键词，已逐条核对页面原文。B 的课表只有讲次标题没有编号，ref 留空。CS223A 在 Stanford 由 Oussama Khatib 讲授，SEE 上是 2008 年录制的版本。",
  "checked": {
   "date": "2026-11-01",

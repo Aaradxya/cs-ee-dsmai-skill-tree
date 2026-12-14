@@ -22,7 +22,7 @@
     "https://jianhua.cis.k.hosei.ac.jp/course/mm/Lesson13.pdf",
     "https://jianhua.cis.k.hosei.ac.jp/course/mm/Lesson14.pdf"
    ],
-   "why": "节点现有的英文学习资源就是这套 14 讲讲义；本轮把每讲 PDF 首页的提纲（该讲要讲的各节主题）抄成讲内小节，讲义逐节覆盖音频/图像/视频表示、编码标准、集成与同步、分发与无线服务。"
+   "why": "The node's existing English learning resource is this 14-lecture set of notes; in this round, the outline on page 1 of each lecture PDF (the sections covered in that lecture) is transcribed as intra-lecture sections, covering audio/image/video representation, coding standards, integration and synchronization, and distribution and wireless services section-by-section."
   },
   {
    "key": "B",
@@ -34,7 +34,7 @@
    "toc_urls": [
     "https://course.ece.cmu.edu/~ece796/outline.htm"
    ],
-   "why": "补 Hosei 讲义没有专门章节的两点：容器/复用（MPEG-1/2 系统层、MPEG-4 Systems）与系统层同步；这是 CMU 这门多媒体通信课的官方课程大纲页。"
+   "why": "Supplements two points without dedicated chapters in the Hosei lecture notes: containers/multiplexing (MPEG-1/2 system layer, MPEG-4 Systems) and system-layer synchronization; this is the official syllabus page of CMU's multimedia communications course."
   }
  ],
  "outline": [
@@ -488,25 +488,25 @@
  ],
  "coverage": [
   {
-   "topic": "图像表示",
+   "topic": "Image Representation",
    "refs": [
     "A:Lesson 04"
    ]
   },
   {
-   "topic": "音频表示",
+   "topic": "Audio Representation",
    "refs": [
     "A:Lesson 02"
    ]
   },
   {
-   "topic": "视频表示",
+   "topic": "Video Representation",
    "refs": [
     "A:Lesson 04"
    ]
   },
   {
-   "topic": "编码压缩",
+   "topic": "Coding and Compression",
    "refs": [
     "A:Lesson 03",
     "A:Lesson 05",
@@ -515,21 +515,21 @@
    ]
   },
   {
-   "topic": "容器",
+   "topic": "Containers",
    "refs": [
     "B:#1",
     "B:#2"
    ]
   },
   {
-   "topic": "同步",
+   "topic": "Synchronization",
    "refs": [
     "A:Lesson 09",
     "B:#2"
    ]
   },
   {
-   "topic": "传输",
+   "topic": "Transmission",
    "refs": [
     "A:Lesson 12",
     "A:Lesson 13",
@@ -537,14 +537,14 @@
    ]
   },
   {
-   "topic": "媒体管线",
+   "topic": "Media Pipelines",
    "refs": [
     "A:Lesson 08",
     "A:Lesson 09"
    ]
   }
  ],
- "omitted": "Hosei 讲义里的 Lesson 10（Media Protection，数字版权保护）与 Lesson 11（Media Retrieval，媒体检索）不属于节点简介列的表示/编码/容器/同步/传输/管线，未收；每讲提纲里只抄了与节点知识点相关的条目，各讲内部展开的幻灯片细节（比特率算例、标准组织历史等）未逐条抄。",
+ "omitted": "Lesson 10 (Media Protection, DRM) and Lesson 11 (Media Retrieval) in the Hosei lecture notes do not belong to the node summary's representation/coding/containers/synchronization/transport/pipelines and were omitted; within each lecture outline, only items relevant to the node's topics were transcribed, without copying slide-level details (bitrate worked examples, standards organization history, etc.).",
  "notes": "本轮按“目录太平”的第 1 种做法加深：每讲 PDF 第一页有一张提纲页，逐条列出该讲要讲的各节主题，就把这些条目录成该分支的小节（toc_urls 里加了 12 个 Lesson PDF，逐条核对过原文）。提纲原文有若干拼写错误（Quantuzation、Nyquest、Analogy NTSC），为与原文逐字可比，标题照抄未改，中文译名用规范术语。B（CMU 18-796）仍是两行大纲条目，没有小节能抄，保留为容器/系统同步的补充。",
  "checked": {
   "date": "2026-11-01",

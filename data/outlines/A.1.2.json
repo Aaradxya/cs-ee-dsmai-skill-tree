@@ -23,7 +23,7 @@
     "https://ermongroup.github.io/cs228-notes/learning/bayesian/",
     "https://ermongroup.github.io/cs228-notes/learning/structure/"
    ],
-   "why": "节点“现有英文学习资源”本身就是斯坦福 CS228 的公开讲义网站，按 Representation（有向/无向模型与独立性）/ Inference（变量消去、置信传播、MAP、采样、变分）/ Learning（极大似然、隐变量与 EM、贝叶斯学习、结构学习）三部分组织，每一章都是独立网页，章内二级标题可直接抄；Bayes 网络、Markov 网络、推断、学习与结构建模四块全在范围内。"
+   "why": "The node's \"existing English learning resource\" is itself Stanford CS228's public lecture notes site, organized into three parts—Representation (directed/undirected models and independence) / Inference (variable elimination, belief propagation, MAP, sampling, variational) / Learning (MLE, latent variables and EM, Bayesian learning, structure learning)—where each chapter is a standalone web page with H2 headings directly transcribable; Bayes networks, Markov networks, inference, learning, and structural modeling are all covered."
   }
  ],
  "outline": [
@@ -346,21 +346,21 @@
  ],
  "coverage": [
   {
-   "topic": "Bayes网络",
+   "topic": "Bayesian Networks",
    "refs": [
     "A:#1"
    ],
-   "note": "Bayesian networks 一章：概率建模的紧凑参数化、有向图表示与形式定义、DAG 结构蕴含的（条件）独立性、有向图的表示能力。"
+   "note": "Bayesian networks chapter: compact parameterization for probabilistic modeling, directed graphical representation and formal definition, (conditional) independencies implied by DAG structure, and expressive power of directed graphs."
   },
   {
-   "topic": "Markov网络",
+   "topic": "Markov Networks",
    "refs": [
     "A:#2"
    ],
-   "note": "Markov random fields 一章：无向模型的形式定义、与贝叶斯网络的对比、无向模型中的独立性、条件随机场与因子图。"
+   "note": "Markov random fields chapter: formal definition of undirected models, comparison with Bayesian networks, independence in undirected models, conditional random fields, and factor graphs."
   },
   {
-   "topic": "推断",
+   "topic": "Inference (Statistics)",
    "refs": [
     "A:#3",
     "A:#4",
@@ -368,10 +368,10 @@
     "A:#6",
     "A:#7"
    ],
-   "note": "五章分别对应精确推断（变量消去及其复杂度）、置信传播与联结树（含 loopy BP）、MAP 推断（图割、LP 松弛、对偶分解）、采样推断（前向/拒绝/重要性采样、MCMC）、变分推断（KL、变分下界、平均场）。"
+   "note": "The five chapters correspond respectively to exact inference (variable elimination and its complexity), belief propagation and junction trees (including loopy BP), MAP inference (graph cuts, LP relaxations, dual decomposition), sampling inference (forward/rejection/importance sampling, MCMC), and variational inference (KL, variational lower bound, mean field)."
   },
   {
-   "topic": "学习与结构建模",
+   "topic": "Learning and Structure Modeling",
    "refs": [
     "A:#8",
     "A:#9",
@@ -379,10 +379,10 @@
     "A:#11",
     "A:#12"
    ],
-   "note": "有向模型的极大似然与经验风险、无向模型（含 CRF）的似然学习、隐变量模型与 EM、贝叶斯学习与共轭先验、结构学习（评分搜索与 Chow-Liu、约束方法）。"
+   "note": "Maximum likelihood and empirical risk for directed models, likelihood learning for undirected models (including CRFs), latent variable models and EM, Bayesian learning with conjugate priors, and structure learning (score-based search and Chow–Liu, constraint-based methods)."
   }
  ],
- "omitted": "A（CS228 notes）未收：Preliminaries 三页（Introduction、Review of probability theory、Real-world applications —— 前者是课程导论，第二个是概率论复习，属先修 M.6.1，都不讲图模型本身）、Bringing it all together 的 The variational autoencoder 与 List of further readings（VAE 属于深度生成模型，节点简介不含），以及各章内部的例题小节（如 Bayesian learning 的 Example 1/Example 2、undirected 的 Example/Example (continued)、jt 的 An illustrative example 等只讲例子的小节未单列）。",
+ "omitted": "Omitted from A (CS228 notes): the three Preliminaries pages (Introduction, Review of probability theory, Real-world applications -- the first is a course intro, the second is a probability review belonging to prerequisite M.6.1, neither covers graphical models themselves), The variational autoencoder and List of further readings under Bringing it all together (VAE belongs to deep generative models, not in the node summary), and example-only subsections within chapters (e.g., Example 1/Example 2 in Bayesian learning, Example/Example (continued) in undirected, An illustrative example in jt were not listed separately).",
  "notes": "这套讲义没有给章编号（目录是 Representation / Inference / Learning 三部分 + 章名，章内是二级标题），所以所有条目的 ref 留空，coverage 用 A:#序号 指到章（#1–#12 按 outline 顺序编号）。为了能精确指到章，outline 的分支直接用的是 12 个章，而不是三层（部分→章→节）。章节标题取目录页的写法（如 TOC 上的 “Belief propagation”“Structure learning”），个别章的内页标题更长（如 Structure learning for Bayesian networks），未采用。",
  "checked": {
   "date": "2026-11-01",

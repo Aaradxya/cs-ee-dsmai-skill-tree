@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/pages/lecture-notes/"
    ],
-   "why": "节点“现有英文学习资源”里的那门课，讲义按 Rabaey《Digital Integrated Circuits》组织；OCW 的 Lecture Notes 页除了讲次标题，每讲还列出该讲的几个子主题（器件模型、VTC、传播延迟、动态与静态功耗、逻辑努力、时序与锁存器、互连与时钟分布、测试），正好对上 CMOS 数字设计、时序/功耗/面积、物理设计与测试；研究生课，适合 D2–D4。"
+   "why": "The course in the node's \"existing English learning resources,\" whose lecture notes follow Rabaey's Digital Integrated Circuits; beyond lecture titles, OCW's Lecture Notes page lists subtopics for each lecture (device models, VTC, propagation delay, dynamic and static power, logical effort, timing and latches, interconnects and clock distribution, testing), matching CMOS digital design, timing/power/area, physical design, and testing; graduate-level course, suitable for D2-D4."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://eclipse.umbc.edu/robucci/cmpeRSD/lectures/Physical_Design_Flow_and_Timing_Analysis/Physical_Design_Flow_and_Timing_Analysis.html"
    ],
-   "why": "节点简介里的“设计自动化、综合、布局布线、等价性/时序验证”在这份大学讲义的编号小节里逐条拆开：EDA 工具分工、自动化物理设计、综合与映射、打包、布局布线、静态/动态时序分析、时序验证与逻辑验证的分工。节点现有的 CMPE 691 HDV 讲义页是加密的，所以把这一讲作为主来源。"
+   "why": "Design automation, synthesis, placement and routing, and equivalence/timing verification from the node overview are broken down item-by-item in the numbered subsections of this university lecture note: division of labor among EDA tools, automated physical design, synthesis and mapping, packing, placement and routing, static/dynamic timing analysis, and the roles of timing verification vs. logic verification. The node's existing CMPE 691 HDV lecture-notes page is password-protected, so this lecture is used as the primary source."
   }
  ],
  "outline": [
@@ -474,7 +474,7 @@
  ],
  "coverage": [
   {
-   "topic": "CMOS数字设计",
+   "topic": "CMOS Digital Design",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 5",
@@ -482,15 +482,15 @@
    ]
   },
   {
-   "topic": "标准单元",
+   "topic": "Standard Cells",
    "refs": [
     "A:Lecture 5",
     "A:Lecture 8"
    ],
-   "note": "标准单元库的构建（单元高度、引脚访问、库特征化）在本课没有专讲；这里给的是标准单元内部的两件事——静态 CMOS 门的构造与逻辑努力尺寸设计，库级内容见 notes。"
+   "note": "Standard cell library construction (cell height, pin access, library characterization) has no dedicated lecture in this course; what is given here are two topics inside standard cells—construction of static CMOS gates and logical effort sizing—while library-level content is in notes."
   },
   {
-   "topic": "时序",
+   "topic": "Timing",
    "refs": [
     "A:Lecture 12",
     "A:Lecture 13",
@@ -498,7 +498,7 @@
    ]
   },
   {
-   "topic": "功耗",
+   "topic": "Power Consumption",
    "refs": [
     "A:Lecture 4",
     "A:Lecture 7",
@@ -506,27 +506,27 @@
    ]
   },
   {
-   "topic": "面积",
+   "topic": "Area",
    "refs": [
     "A:Lecture 3",
     "A:Lecture 9"
    ]
   },
   {
-   "topic": "物理设计",
+   "topic": "Physical Design",
    "refs": [
     "A:Lecture 15",
     "A:Lecture 17"
    ]
   },
   {
-   "topic": "测试",
+   "topic": "Testing",
    "refs": [
     "A:Lecture 22"
    ]
   },
   {
-   "topic": "逻辑综合与布局布线",
+   "topic": "Logic Synthesis and Place-and-Route",
    "refs": [
     "B:6",
     "B:7",
@@ -535,7 +535,7 @@
    "note": ""
   }
  ],
- "omitted": "6.374 未收的讲次：L1（课程概览与设计挑战，属导论）、L10（晚间项目选题）、L11（集成 CMOS 工艺客座讲，器件工艺属 H.2.5）、L18–L20（ROM/EPROM/PLA、SRAM、DRAM 存储器设计）与 L21（电压缩放与 DC-DC 变换）——存储器与电压调节不在节点简介的七块知识点里；各讲旁边的 Tutorial on Design Tools、Quiz、Project Schedule、Presentation 等管理性条目也未收。",
+ "omitted": "Omitted lectures from 6.374: L1 (course overview and design challenges, introductory), L10 (evening project topic selection), L11 (guest lecture on integrated CMOS process; device fabrication belongs to H.2.5), L18-L20 (ROM/EPROM/PLA, SRAM, DRAM memory design), and L21 (voltage scaling and DC-DC conversion) -- memory and voltage regulation are outside the seven topics in the node summary; administrative items alongside lectures such as Tutorial on Design Tools, Quiz, Project Schedule, and Presentation were also omitted.",
  "notes": "本轮把每个分支加深了一层：6.374 的讲义 PDF 挂在教材网站上，OCW 页面本身没有 PDF 链接，但 Lecture Notes 页每讲下面列出了该讲的子主题（如 L3 的 CMOS Propagation Delay / Parasitic Capacitance Estimation / Layout of an Inverter …），这些就是讲内的知识块，已逐条作为 items 收进来（原文的行内换行与下划线前缀已去掉，例如 “_MOS Device Model with Sub-micron Effects” 写成 “MOS Device Model with Sub-micron Effects”）。原来作为 L1 的“Challenges in Digital IC Design”已删，使分支数落在 15 个；子主题行的 ref 留空，因为原文没有编号。",
  "checked": {
   "date": "2026-11-01",

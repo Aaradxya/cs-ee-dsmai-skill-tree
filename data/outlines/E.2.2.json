@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-432-stochastic-processes-detection-and-estimation-spring-2004/pages/calendar/"
    ],
-   "why": "节点现有的英文学习资源本身，也是统计信号处理最标准的研究生入门课：Calendar 页逐讲列出主题（每一讲都有具体内容，不是只写 Week n），从假设检验、CRB/ML/LS、随机过程与功率谱、有色噪声中的检测一直讲到维纳滤波与卡尔曼滤波，正好对上节点简介的八项知识点"
+   "why": "The node's existing English learning resource itself, and also the most standard graduate introductory course for statistical signal processing: the Calendar page lists lecture-by-lecture topics (every lecture has specific content, not just Week n), progressing from hypothesis testing, CRB/ML/LS, random processes and power spectra, and detection in colored noise to Wiener filtering and Kalman filtering, matching all eight knowledge points in the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.ele.uri.edu/faculty/kay/New%20web/Table%20of%20Contents.htm"
    ],
-   "why": "补匹配滤波与检测器的系统分类：主来源只有 L17 一讲把白噪声中的检测讲完，Kay 的检测论教材有确定性信号、随机信号、未知参数等专章，作者本人在 URI 主页上给出章目录"
+   "why": "Supplements a systematic taxonomy of matched filtering and detectors: the primary source covers detection in white noise in a single lecture L17, whereas Kay's detection theory textbook has dedicated chapters on deterministic signals, random signals, and unknown parameters, with the chapter TOC provided by the author on his URI homepage."
   }
  ],
  "outline": [
@@ -223,7 +223,7 @@
  ],
  "coverage": [
   {
-   "topic": "随机信号的相关与功率谱",
+   "topic": "Correlation and Power Spectrum of Random Signals",
    "refs": [
     "A:L12",
     "A:L13",
@@ -231,7 +231,7 @@
    ]
   },
   {
-   "topic": "线性系统对随机信号的响应",
+   "topic": "Response of Linear Systems to Random Signals",
    "refs": [
     "A:L16",
     "A:L15",
@@ -239,13 +239,13 @@
    ]
   },
   {
-   "topic": "参数估计与克拉美-罗界",
+   "topic": "Parameter Estimation and Cramér-Rao Bound",
    "refs": [
     "A:L9"
    ]
   },
   {
-   "topic": "最大似然与最小二乘估计",
+   "topic": "Maximum Likelihood and Least Squares Estimation",
    "refs": [
     "A:L10",
     "A:L6",
@@ -254,21 +254,21 @@
    ]
   },
   {
-   "topic": "维纳滤波",
+   "topic": "Wiener Filtering",
    "refs": [
     "A:L21",
     "A:L22"
    ]
   },
   {
-   "topic": "卡尔曼滤波",
+   "topic": "Kalman Filtering",
    "refs": [
     "A:L23",
     "A:L24"
    ]
   },
   {
-   "topic": "假设检验与信号检测",
+   "topic": "Hypothesis Testing and Signal Detection",
    "refs": [
     "A:L3",
     "A:L4",
@@ -279,14 +279,14 @@
    ]
   },
   {
-   "topic": "匹配滤波",
+   "topic": "Matched Filtering",
    "refs": [
     "B:4",
     "A:L17"
    ]
   }
  ],
- "omitted": "A 的 L11、L20（两次随堂测验）与 L25（Estimation of Statistics; 与 L24 重复）不是教学内容，未收；B 的各章之后无节级目录（作者主页只列到章），故 B 的分支都是章级。",
+ "omitted": "From A, L11 and L20 (two in-class quizzes) and L25 (Estimation of Statistics; duplicates L24) are not instructional content and were omitted; B has no section-level TOC under its chapters (the author's homepage lists only chapters), so B's branches are all at chapter level.",
  "notes": "6.432 的 OCW 站上没有讲义/lecture notes 页（/pages/lecture-notes/ 返回 404），Calendar 页只有“讲次 → 主题”一层，所以 A 的 23 个分支都没有子节（全节点共 27 个分支，B 的 4 个章级分支同样没有子节）；已核对该校课程没有更细的公开目录，如需节级可换教材（Kay Vol. I 的第 2–13 章：CRB、线性模型、BLUE、ML、最小二乘、贝叶斯、卡尔曼）或读 Kay Vol. II 各章，作者主页 https://www.ele.uri.edu/faculty/kay/New%20web/Table%20of%20Contents.htm 只给到章。B 与 A 同页可查，都是作者本人维护的目录页。",
  "checked": {
   "date": "2026-11-22",

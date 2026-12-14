@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.pearson.com/en-gb/subject-catalog/p/Dix-Human-Computer-Interaction-3rd-Edition/P200000008804?view=educator"
    ],
-   "why": "本科 HCI 标准教材（作者主页 hcibook.com 仍在维护），出版社官方目录页给出章→节两层：第 1 章 The human 讲输入输出通道（感知与注意）、记忆、思维、情绪与个体差异，第 3 章讲交互模型与人机工程，第 5–7 章讲以用户为中心的设计、可用性工程与支持可用性的原则/启发式，正好把“感知—注意—心智模型—人因—可用性原理”落成小节。"
+   "why": "Standard undergraduate HCI textbook (the authors' homepage hcibook.com is still maintained); the publisher's official TOC page provides two levels (chapter -> section): Chapter 1 The human covers input-output channels (perception and attention), memory, thinking, emotion, and individual differences; Chapter 3 covers interaction models and ergonomics; Chapters 5-7 cover user-centered design, usability engineering, and principles/heuristics supporting usability, mapping \"perception - attention - mental models - human factors - usability principles\" into sections."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/pages/lecture-notes/"
    ],
-   "why": "节点现有的英文课程，保留为课程入口，并补 Dix 公开目录里没有的两块：第 7 讲 Task analysis（任务分析）与第 21 讲 Accessibility（可访问性，属人因/个体差异）。"
+   "why": "The node's existing English course, kept as the course entry point and supplementing two blocks missing from Dix's public TOC: Lecture 7 Task analysis and Lecture 21 Accessibility (belonging to human factors/individual differences)."
   }
  ],
  "outline": [
@@ -216,34 +216,34 @@
  ],
  "coverage": [
   {
-   "topic": "感知",
+   "topic": "Perception",
    "refs": [
     "A:1.2"
    ]
   },
   {
-   "topic": "注意",
+   "topic": "Attention / Care",
    "refs": [
     "A:1.2",
     "A:3.3"
    ]
   },
   {
-   "topic": "心智模型",
+   "topic": "Mental Models",
    "refs": [
     "A:1.4",
     "A:3.2"
    ],
-   "note": "Dix 有专章“12 Cognitive models”，但出版社公开目录只列到第 9 章、作者主页只给章摘要，抄不到第 12 章的节标题；这里用心智模型相关的思维/推理（1.4）与交互模型（3.2，Norman 七阶段模型）支撑，未硬凑第 12 章的条目。"
+   "note": "Dix has a dedicated chapter \"12 Cognitive models\", but the publisher's public TOC only lists up to Chapter 9 and the author's homepage only gives chapter abstracts, so section titles for Chapter 12 cannot be copied; here it is supported by thinking/reasoning related to mental models (1.4) and interaction models (3.2, Norman's seven-stage model), without forcing Chapter 12 entries."
   },
   {
-   "topic": "任务分析",
+   "topic": "Task Analysis",
    "refs": [
     "B:7"
    ]
   },
   {
-   "topic": "人因",
+   "topic": "Human Factors",
    "refs": [
     "A:1.6",
     "A:3.4",
@@ -251,7 +251,7 @@
    ]
   },
   {
-   "topic": "可用性原理",
+   "topic": "Usability Principles",
    "refs": [
     "A:7.2",
     "A:7.5",
@@ -261,7 +261,7 @@
    ]
   }
  ],
- "omitted": "Dix 只取了第 1、3、5、6、7 章的相关节：第 1、3 章里的 Summary/Exercises 与各条 Design Focus 小栏未收；第 2 章（The computer：输入设备、显示设备、存储与网络）、第 4 章（Paradigms）、第 8 章（Implementation support：窗口系统、工具箱、UIMS）、第 9 章（Evaluation techniques，属 V.2.2）与第 10 章以后（Universal design、User support、Cognitive models、Socio-organizational、Communication and collaboration、Task analysis、Dialogue notations、Models of the system、Modelling rich interaction、Groupware、Ubiquitous computing、Hypertext）未收——其中第 9 章归测试与评估节点，其余章节的节标题在出版社公开目录里看不到（目录只列到 9.5）。MIT 6.831 的其余讲次（Usability、Learnability、Efficiency、Layout、Graphic design、Heuristic evaluation、各类用户测试与研究讲次）不再单列分支，其主题已被 Dix 第 5–7 章覆盖。",
+ "omitted": "From Dix, only relevant sections of Chapters 1, 3, 5, 6, and 7 were taken: Summary/Exercises and Design Focus boxes in Chapters 1 and 3 were omitted; Chapter 2 (The computer: input devices, display devices, memory and networks), Chapter 4 (Paradigms), Chapter 8 (Implementation support: windowing systems, toolkits, UIMS), Chapter 9 (Evaluation techniques, belongs to V.2.2), and Chapters 10 onward (Universal design, User support, Cognitive models, Socio-organizational, Communication and collaboration, Task analysis, Dialogue notations, Models of the system, Modelling rich interaction, Groupware, Ubiquitous computing, Hypertext) were omitted -- Chapter 9 belongs to testing and evaluation, and section titles for the remaining chapters are not visible in the publisher's public TOC (which stops at 9.5). Remaining lectures of MIT 6.831 (Usability, Learnability, Efficiency, Layout, Graphic design, Heuristic evaluation, various user testing and research lectures) were not branched separately since their topics are covered by Chapters 5-7 of Dix.",
  "notes": "本轮按“目录太平”的第 2 种做法换主来源：MIT 6.831 的讲义 PDF 只有幻灯片式的零散标题（试过 lec01、lec04，读不出可成体系的节标题），所以把主来源换成这门课的本科标准教材 Dix 等《Human-Computer Interaction》第 3 版；出版社 Pearson 官方目录页给出章→节两层（只列到第 9 章 9.5），第 12/15 章的节标题抄不到，因此“任务分析”用 6.831 第 7 讲补、“可访问性”用第 21 讲补，心智模型在 coverage 里注明只有间接支撑。6.831 仍留在 sources 里作为课程入口。",
  "checked": {
   "date": "2026-11-01",

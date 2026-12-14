@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.stat.berkeley.edu/~aldous/150/"
    ],
-   "why": "节点“现有英文学习资源”本身：伯克利随机过程第二门课，页面同时给出按教材章节排的 Outline of topics 和逐次课（Topic each class）的主题，从条件期望、马尔可夫链、Poisson 过程、连续时间链到鞅与布朗运动，正好是这个节点的主干。"
+   "why": "The node's \"existing English learning resource\" itself: Berkeley's second course on stochastic processes, whose page provides both an Outline of topics arranged by textbook chapters and a Topic each class list, progressing from conditional expectation, Markov chains, Poisson processes, and continuous-time chains to martingales and Brownian motion, forming the backbone of this node."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://www.probabilitycourse.com/chapter10/10_1_4_stationary_processes.php",
     "https://www.probabilitycourse.com/chapter10/10_1_5_gaussian_random_processes.php"
    ],
-   "why": "补平稳性：A 只在马尔可夫链的意义上讲平稳分布与平稳链，没有随机过程意义上的（严平稳/宽平稳）平稳过程；这本开放存取本科教材第 10 章专门给出平稳过程与高斯随机过程的定义与判别。"
+   "why": "Supplements stationarity: A only discusses stationary distributions and stationary chains in the sense of Markov chains, without stationary processes in the sense of stochastic processes (strictly/wide-sense stationary); Chapter 10 of this open-access undergraduate textbook specifically gives definitions and criteria for stationary processes and Gaussian random processes."
   }
  ],
  "outline": [
@@ -271,7 +271,7 @@
  ],
  "coverage": [
   {
-   "topic": "随机序列（离散时间随机过程）",
+   "topic": "Random Sequences (Discrete-Time Stochastic Processes)",
    "refs": [
     "A:Week 2",
     "A:Weeks 3-5",
@@ -279,7 +279,7 @@
    ]
   },
   {
-   "topic": "随机函数（连续时间随机过程）",
+   "topic": "Random Functions (Continuous-Time Stochastic Processes)",
    "refs": [
     "A:Weeks 7-8",
     "A:Weeks 8-9",
@@ -287,36 +287,36 @@
    ]
   },
   {
-   "topic": "平稳性",
+   "topic": "Stationarity",
    "refs": [
     "A:Weeks 5-6",
     "B:10.1.4",
     "B:10.1.5"
    ],
-   "note": "A 的平稳是马尔可夫链的平稳分布、平稳链以及链的极限分布（Long-Run Behavior），不是随机过程意义上的平稳性；严平稳/宽平稳的完整定义与判别由 B 的 10.1.4 补，高斯过程由 10.1.5 补。"
+   "note": "Stationarity in A refers to stationary distributions, stationary chains, and limiting distributions (Long-Run Behavior) of Markov chains, not stationarity in the sense of stochastic processes; complete definitions and criteria for strict/wide-sense stationarity are supplemented by 10.1.4 of B, and Gaussian processes by 10.1.5."
   },
   {
-   "topic": "鞅",
+   "topic": "Martingales",
    "refs": [
     "A:Week 10"
    ]
   },
   {
-   "topic": "Poisson过程",
+   "topic": "Poisson Processes",
    "refs": [
     "A:Weeks 7-8",
     "A:Weeks 8-9"
    ]
   },
   {
-   "topic": "Brown运动",
+   "topic": "Brownian Motion",
    "refs": [
     "A:Weeks 11-13",
     "B:10.1.5"
    ]
   }
  ],
- "omitted": "A 的第 13 周之后还有 Queueing theory I–III（M 11/20、11/23、11/30）和一节 Waves in a spatial queue and card-shuffling models，属排队论与专题趣例，归 M.6.4 或与节点无关，未收；A 的作业、考试、办公室时间等公告未收。（Renewal theory 这一讲虽不在 Outline of topics 里，但与连续时间链紧邻，收在连续时间链分支下。）",
+ "omitted": "After Week 13 in A, Queueing theory I-III (M 11/20, 11/23, 11/30) and Waves in a spatial queue and card-shuffling models belong to queueing theory and special-interest examples (assigned to M.6.4 or unrelated to the node) and were omitted; announcements such as homework, exams, and office hours in A were omitted. (The Renewal theory lecture, though not in the Outline of topics, sits right next to continuous-time chains and was included under the continuous-time chains branch.)",
  "notes": "A 的目录由两块拼成：Outline of topics 给出按教材章节排的 8 个主题块（用作分支，ref 抄原文的 Week 标注），Topic each class 给出逐次课的具体主题（用作叶子）。原文 W 9/9 那一行是 “t-step transition matrix and and first-step analysis”，多打了一个 and，这里按正常拼写录，核对时会是 fuzzy 而不是 exact。B 只用来补平稳性，其余章节（第 1–9 章的概率基础、泊松、马尔可夫链）与 A 重复，未收。",
  "checked": {
   "date": "2026-11-01",

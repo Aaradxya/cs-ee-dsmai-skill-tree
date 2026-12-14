@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://developer.android.com/courses/android-basics-compose/course"
    ],
-   "why": "节点“现有英文学习资源”就是这门官方免费课程；页面按 Unit 1–8 逐条列出 pathway 与学习目标，活动生命周期、ViewModel/UI State、自适应布局、联网、Room/DataStore、WorkManager（离线后台任务）都有对应单元，正好覆盖平台生命周期、界面状态、设备能力与离线同步。"
+   "why": "The node's \"existing English learning resource\" is this official free course; the page lists pathways and learning objectives across Units 1-8, with dedicated units for activity lifecycle, ViewModel/UI State, adaptive layouts, networking, Room/DataStore, and WorkManager (offline background tasks), covering platform lifecycle, UI state, device capabilities, and offline synchronization."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://docs.flutter.dev/"
    ],
-   "why": "补 A 的两个大缺口：A 只讲 Android 原生，没有桌面/跨平台，也完全没有发布环节；Flutter 官方文档有 Platform integration（支持的平台、构建桌面应用、平台特定代码、原生绑定）和 Deployment（各平台发布构建、渠道 flavor、混淆、持续部署）两节，另有自适应设计与联网/持久化的跨平台对照。"
+   "why": "Supplements two major gaps in A: A only covers native Android, with no desktop/cross-platform coverage and no release/deployment pipeline; Flutter's official documentation has two sections—Platform integration (supported platforms, building desktop apps, platform-specific code, native bindings) and Deployment (release builds per platform, flavors, obfuscation, continuous deployment)—along with cross-platform comparisons for adaptive design and networking/persistence."
   }
  ],
  "outline": [
@@ -399,55 +399,55 @@
  ],
  "coverage": [
   {
-   "topic": "平台生命周期",
+   "topic": "Platform Lifecycle",
    "refs": [
     "A:#4"
    ],
-   "note": "A:#4 Unit 4 的学习目标写明 “Explain activities and their lifecycles”，并由 Architecture Components 讲 ViewModel 与 UI State；A 的其他单元、B 的 Flutter 文档都没有单列应用/窗口生命周期一节（B 只有 “Restore state on Android / on iOS” 这类页面，未收）。"
+   "note": "The learning objectives of A:#4 Unit 4 explicitly state \"Explain activities and their lifecycles\", and Architecture Components covers ViewModel and UI State; neither other units of A nor the Flutter docs in B have a standalone section on app/window lifecycles (B only has pages like \"Restore state on Android / on iOS\", which were not included)."
   },
   {
-   "topic": "界面状态",
+   "topic": "Interface States",
    "refs": [
     "A:#2",
     "A:#4"
    ],
-   "note": "A:#2 的 Interacting with UI and state 讲输入驱动界面状态，A:#4 的 Architecture Components 讲 ViewModel/UI State/StateFlow 的状态持有。"
+   "note": "Interacting with UI and state in A:#2 covers input-driven UI state, and Architecture Components in A:#4 covers state holding with ViewModel/UI State/StateFlow."
   },
   {
-   "topic": "设备能力",
+   "topic": "Device Capabilities",
    "refs": [
     "A:#5",
     "A:#3",
     "B:#1"
    ],
-   "note": "A:#5 联网与图片加载、A:#3 的 Material Design/动画/可访问性实践；B:#1 是跨平台视角下的屏幕形态、输入方式与平台能力/政策。"
+   "note": "A:#5 covers networking and image loading, and A:#3 covers Material Design/animation/accessibility practices; B:#1 covers screen form factors, input modalities, and platform capabilities/policies from a cross-platform perspective."
   },
   {
-   "topic": "离线同步",
+   "topic": "Offline Synchronization",
    "refs": [
     "A:#6",
     "A:#7",
     "B:#2",
     "B:#3"
    ],
-   "note": "A:#6 单元导语明确 “keep your apps working through any network disruptions”（Room + DataStore），A:#7 WorkManager 做后台同步任务；B:#2/B:#3 是同样的联网与本地持久化能力的跨平台版本。真正的同步冲突消解（offline-first、冲突合并策略）两源都没有专门章节。"
+   "note": "The unit introduction of A:#6 explicitly states \"keep your apps working through any network disruptions\" (Room + DataStore), and A:#7 WorkManager handles background sync tasks; B:#2/B:#3 are the cross-platform equivalents of the same networking and local persistence capabilities. Neither source has a dedicated chapter on actual sync conflict resolution (offline-first, conflict merge strategies)."
   },
   {
-   "topic": "发布",
+   "topic": "Publishing / Release",
    "refs": [
     "B:#5"
    ],
-   "note": "A 的课程到 Unit 8 为止没有任何发布内容；B:#5 Deployment 有各平台发布构建、渠道 flavor、混淆与持续部署。Google Play 上架、签名密钥管理等细节两源都未单列（开发者站点另有 Publish your app 页面）。"
+   "note": "Course A up through Unit 8 has no release/publishing content; B:#5 Deployment covers platform-specific release builds, flavors, obfuscation, and continuous deployment. Details such as Google Play publishing and signing key management are not listed separately in either source (the developer site has a separate Publish your app page)."
   },
   {
-   "topic": "跨平台与桌面（节点名里的“桌面与跨平台”）",
+   "topic": "Cross-Platform and Desktop ('Desktop and Cross-Platform' in the node title)",
    "refs": [
     "B:#4"
    ],
-   "note": "A 只讲 Android 原生开发；B:#4 Platform integration 讲受支持平台、用 Flutter 构建桌面应用、平台特定代码与原生绑定。"
+   "note": "A only covers native Android development; B:#4 Platform integration covers supported platforms, building desktop apps with Flutter, platform-specific code, and native bindings."
   }
  ],
- "omitted": "A 只收 8 个 Unit 与其下的 pathway（课程页上每个 pathway 里还有若干 Video/Codelab/Quiz，原始列表里以 video_library、code 前缀混排、没有独立课名，未收）；A 也没收页面顶部的 “(Optional) Android device” 之类环境说明。B 未收 Flutter 文档的 User interface、Layout、Interactivity、Assets & media、App architecture、Testing & debugging、Performance & optimization、Packages & plugins、Tools & editors、Flutter concepts、Add to an existing app、Firebase/AI 等大块，以及 Networking 下的 Serialization/Firebase、Adaptive 下的 Additional resources。",
+ "omitted": "From A, only the 8 Units and their pathways were included (each pathway on the course page also contains several Videos/Codelabs/Quizzes mixed with video_library and code prefixes in the raw list without standalone lesson names, which were omitted); environment notes at the top of the page such as \"(Optional) Android device\" were also omitted. From B, major sections of the Flutter documentation were omitted: User interface, Layout, Interactivity, Assets & media, App architecture, Testing & debugging, Performance & optimization, Packages & plugins, Tools & editors, Flutter concepts, Add to an existing app, Firebase/AI, as well as Serialization/Firebase under Networking and Additional resources under Adaptive.",
  "notes": "A 的页面把课程组织成 Unit → Pathway → (Video/Codelab/Quiz)，我只抄到 Pathway 一层，Unit 的编号写进 ref（Unit 1…Unit 8），Pathway 的 “Pathway n” 编号是每个 Unit 内部从 1 重数，避免混淆没有写进 ref。A 的 Unit 8 在页面上只有 1 个 pathway，与节点 resource 里写的 “Unit 8 Views 与 Compose” 一致。B 的目录取自 docs.flutter.dev 首页左侧整套文档树，条目按原层级抄（分支=文档大节，items=其下页面），原文没有编号，ref 留空。节点 resource 自己也注明这门 Android 课“未完整覆盖桌面与跨平台开发”，B 就是补这一块的；两个来源都没有覆盖 iOS 原生开发（A 是 Android 课，B 只有 iOS 的构建发布页）。",
  "checked": {
   "date": "2026-11-01",

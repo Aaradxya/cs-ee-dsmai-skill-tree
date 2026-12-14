@@ -12,7 +12,7 @@
     "https://attack.mitre.org/tactics/enterprise/",
     "https://attack.mitre.org/resources/"
    ],
-   "why": "节点现有英文资源就是它。两页合起来正好是本节点的骨架：Enterprise tactics 页给出 15 个战术（TA0043–TA0040）的编号与定义，是威胁行为目录的“章”；Get Started 页把 ATT&CK 的四种主流用法分成 Detections and Analytics、Threat Intelligence、Adversary Emulation and Red Teaming、Assessment and Engineering，对应检测工程、情报、攻防演练、评估度量四块，还专门讲了“不要拿覆盖率当 100% 目标”的度量误区。"
+   "why": "This is the node's existing English learning resource. Together, the two pages form the exact skeleton of this node: the Enterprise tactics page gives the IDs and definitions of 15 tactics (TA0043-TA0040) as the \"chapters\" of the threat behavior catalog; the Get Started page divides ATT&CK's four main uses into Detections and Analytics, Threat Intelligence, Adversary Emulation and Red Teaming, and Assessment and Engineering, corresponding to detection engineering, intelligence, adversary emulation, and assessment metrics, and specifically warns against the metric fallacy of \"treating 100% coverage as the goal.\""
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
    ],
-   "why": "补“日志关联”：ATT&CK 只说某个技术该看哪些数据源，不讲日志怎么采、怎么集中、怎么归一化和关联分析。SP 800-92 第 3 章讲集中式日志架构与 SIEM，第 5 章讲日志源配置、日志分析（先理解日志、再排优先级、系统级与基础设施级分析的差别）、事件响应与测试验证，正是日志关联的工程面。"
+   "why": "Supplements \"log correlation\": ATT&CK only states which data sources to check for a technique without explaining how logs are collected, centralized, normalized, and correlated. SP 800-92 Chapter 3 covers centralized log architectures and SIEM, and Chapter 5 covers log source configuration, log analysis (understanding logs first, then prioritizing, and differences between system-level and infrastructure-level analysis), incident response, and testing/validation—the exact engineering side of log correlation."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-84.pdf"
    ],
-   "why": "补“演练”：ATT&CK 的 Adversary Emulation 讲红队照着哪些技术打，但没有讲演练怎么立项、怎么定范围与目标、怎么组织与评估。SP 800-84 给出 TT&E 计划的四件事（政策、角色、日程、方法），以及桌面推演、功能性演练、测试三类活动的设计—实施—评估流程，可直接拿来设计紫队演练并转成检测改进。"
+   "why": "Supplements \"exercises\": ATT&CK's Adversary Emulation explains which techniques a red team emulates, but not how an exercise is chartered, scoped, targeted, organized, and evaluated. SP 800-84 sets out four elements of a TT&E program (policy, roles, schedule, methodology) plus the design-conduct-evaluation workflow for tabletop exercises, functional exercises, and tests, which can be used directly to design purple-team exercises and feed back into detection improvements."
   },
   {
    "key": "D",
@@ -48,7 +48,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-55v1.pdf"
    ],
-   "why": "补“度量与持续改进”：ATT&CK 的 Assessment and Engineering 只给评估思路，不讲度量怎么定义、怎么保证数据质量和不确定性、怎么按实现/有效性/效率/影响分类挑选指标。SP 800-55v1 的“测量考量”（文档化、报告、数据管理、数据质量、不确定性）与“选择并排序度量”（识别定义、开发验证、比较、排序）正是 MTTD/MTTR 一类运营指标要守的规矩。"
+   "why": "Supplements \"metrics and continuous improvement\": ATT&CK's Assessment and Engineering only gives assessment ideas without explaining how metrics are defined, how data quality and uncertainty are ensured, or how indicators are selected across implementation/effectiveness/efficiency/impact. SP 800-55v1's \"Measurement Considerations\" (documentation, reporting, data management, data quality, uncertainty) and \"Select and Prioritize Measures\" (identify/define, develop/validate, compare, prioritize) are the exact rules operational metrics like MTTD/MTTR must follow."
   }
  ],
  "outline": [
@@ -587,7 +587,7 @@
  ],
  "coverage": [
   {
-   "topic": "日志关联",
+   "topic": "Log Correlation",
    "refs": [
     "B:5.2",
     "B:5.2.1",
@@ -597,14 +597,14 @@
    ]
   },
   {
-   "topic": "威胁情报",
+   "topic": "Threat Intelligence",
    "refs": [
     "A:#3",
     "A:#1"
    ]
   },
   {
-   "topic": "检测工程",
+   "topic": "Detection Engineering",
    "refs": [
     "A:#2",
     "A:#1",
@@ -613,7 +613,7 @@
    ]
   },
   {
-   "topic": "演练",
+   "topic": "Drills / Exercises",
    "refs": [
     "A:#4",
     "C:2",
@@ -623,7 +623,7 @@
    ]
   },
   {
-   "topic": "度量与持续改进",
+   "topic": "Metrics and Continuous Improvement",
    "refs": [
     "D:3",
     "D:3.1",
@@ -634,7 +634,7 @@
    ]
   }
  ],
- "omitted": "A（ATT&CK）只收了战术目录、四种用法、以及“不要怎么用”三条；Matrices/Techniques/Mitigations/Detections/CTI 里成百上千条具体条目没有逐条抄（那是查表，不是导览）。B（SP 800-92）只收第 3 章基础设施与第 5 章运行流程，第 2 章日志基础与第 4 章规划偏管理，略过。C（SP 800-84）只收 TT&E 计划、桌面推演、功能性演练、测试四块，第 3 章培训偏员工培训。D（SP 800-55v1）只收第 3、4 章，第 1 章引言与第 2 章基础概念略过。",
+ "omitted": "From A (ATT&CK), only the tactics catalog, four usage patterns, and three \"how not to use\" items were included; hundreds of specific entries in Matrices/Techniques/Mitigations/Detections/CTI were not copied one by one (that is a lookup table, not a guide). From B (SP 800-92), only Chapter 3 infrastructure and Chapter 5 operational processes were included, skipping Chapter 2 log basics and Chapter 4 planning which lean toward management. From C (SP 800-84), only four blocks -- TT&E planning, tabletop exercises, functional exercises, and testing -- were included, skipping Chapter 3 training which leans toward staff training. From D (SP 800-55v1), only Chapters 3 and 4 were included, skipping Chapter 1 introduction and Chapter 2 foundational concepts.",
  "notes": "1) ATT&CK 的 tactics 页与 resources 页都是静态 HTML，fetch 可读；tactics 页 15 个战术的编号照抄（含 TA0005 Stealth 与 TA0112 Defense Impairment）。2) A 的四条用法分支（Detections and Analytics、Threat Intelligence、Adversary Emulation and Red Teaming、Assessment and Engineering）在页面上是 h3 小标题，没有编号，ref 留空，coverage 用 A:#N 指分支；它们下面的 blog/presentation 链接作为条目照抄，方便按图索骥。3) B/C/D 都是 NIST 官方 PDF，三份的目录页都能直接读到章→节。4) 节点入门层是 D2，ATT&CK 本身不是从零开始的 SOC 课程（资源页也这么说），导览图按“知识地图”用，配套阅读顺序建议先 B 再 A。5) 若以后要补“检测规则怎么写”的实操（Sigma/YARA 规则语法），可在下一轮加 Sigma 官方文档作为补充来源。",
  "checked": {
   "date": "2026-11-01",

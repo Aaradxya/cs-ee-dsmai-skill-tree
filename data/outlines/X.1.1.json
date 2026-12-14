@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://hanlab.mit.edu/courses/2023-fall-65940"
    ],
-   "why": "节点“现有英文学习资源”本身就是 MIT 这门研究生课的官方课表：逐讲列出 Lecture 1–26 的具体主题，并按 Chapter I 高效推理 / Chapter II 领域专用优化 / Chapter III 高效训练 / Chapter IV 进阶专题 分组；压缩四件套（剪枝、量化、NAS、蒸馏）、微控制器上的推理（MCUNet、TinyEngine 并行）与端侧训练正好对上节点的“资源受限设备上的推理、压缩和硬件协同”。"
+   "why": "The node's \"existing English learning resource\" is itself the official schedule of this MIT graduate course: it lists specific topics for Lectures 1-26 and groups them into Chapter I Efficient Inference / Chapter II Domain-Specific Optimization / Chapter III Efficient Training / Chapter IV Advanced Topics; the four compression pillars (pruning, quantization, NAS, distillation), microcontroller inference (MCUNet, TinyEngine parallelism), and on-device training match the node's \"inference, compression, and hardware co-design on resource-constrained devices.\""
   },
   {
    "key": "B",
@@ -28,7 +28,7 @@
     "https://mlsysbook.ai/vol1/12_benchmarking/12_benchmarking.html",
     "https://mlsysbook.ai/vol1/13_model_serving/13_model_serving.html"
    ],
-   "why": "节点“现有英文学习资源”Edge AI learning path 自述尚无学期课表（the path has no semester syllabus yet），它指定的读物就是这本 CC-BY-NC-SA 开放教材 Volume I；第 2 章 System Paradigms 正好按 Cloud/Edge/Mobile/TinyML 四种部署范式讲边缘部署的延迟与隐私、混合分层协同，第 10–13 章补上边缘侧压缩、加速器、测量与延迟预算。"
+   "why": "The node's \"existing English learning resource\" Edge AI learning path states that \"the path has no semester syllabus yet,\" and its assigned reading is Volume I of this CC-BY-NC-SA open textbook; Chapter 2 System Paradigms covers edge deployment latency, privacy, and hybrid hierarchical collaboration across four deployment paradigms (Cloud/Edge/Mobile/TinyML), while Chapters 10-13 supplement edge-side compression, accelerators, measurement, and latency budgets."
   }
  ],
  "outline": [
@@ -498,24 +498,24 @@
  ],
  "coverage": [
   {
-   "topic": "资源受限设备上的推理",
+   "topic": "Inference on Resource-Constrained Devices",
    "refs": [
     "A:Lecture 10",
     "A:Lecture 11",
     "A:Lecture 19"
    ],
-   "note": "Lecture 10 讲微控制器级别的推理（MCUNet 的 TinyNAS + TinyEngine 协同设计），Lecture 11 讲推理引擎的算子实现与并行处理，Lecture 19 讲在设备上训练/迁移学习。课程 5 个 Lab 也是这条线：剪枝、量化、NAS、LLM 压缩、在笔记本上部署 LLM。"
+   "note": "Lecture 10 covers microcontroller-scale inference (MCUNet's TinyNAS + TinyEngine co-design), Lecture 11 covers inference engine operator implementation and parallel processing, and Lecture 19 covers on-device training/transfer learning. The 5 course labs follow the same thread: pruning, quantization, NAS, LLM compression, and deploying an LLM on a laptop."
   },
   {
-   "topic": "感知",
+   "topic": "Perception",
    "refs": [
     "A:Lecture 14",
     "A:Lecture 15"
    ],
-   "note": "感知模型的专用优化：Lecture 14 视觉 Transformer，Lecture 15 GAN、视频与点云等感知/生成模型的效率优化；Lecture 16 扩散模型同属生成模型侧。"
+   "note": "Domain-specific optimizations for perception models: Lecture 14 Vision Transformers, Lecture 15 efficiency optimizations for GANs, video, and point clouds (perception/generative models); Lecture 16 diffusion models also belong to the generative model side."
   },
   {
-   "topic": "压缩",
+   "topic": "Compression",
    "refs": [
     "A:Chapter I",
     "A:Lecture 3",
@@ -528,26 +528,26 @@
     "A:Lecture 12",
     "A:Lecture 13"
    ],
-   "note": "第一章整章是压缩：剪枝与稀疏化两讲、量化两讲、神经架构搜索两讲、知识蒸馏一讲；第二章的 Lecture 12–13 是 LLM 的压缩与加速。"
+   "note": "All of Chapter 1 is compression: two lectures on pruning and sparsity, two on quantization, two on neural architecture search, and one on knowledge distillation; Lectures 12–13 in Chapter 2 cover LLM compression and acceleration."
   },
   {
-   "topic": "硬件协同",
+   "topic": "Hardware Co-Design",
    "refs": [
     "A:Lecture 10",
     "A:Lecture 11"
    ],
-   "note": "Lecture 10 MCUNet 是模型-系统协同设计（TinyNAS 与 TinyEngine 联合搜），Lecture 11 TinyEngine 讲内存调度、算子实现与并行处理，即算法与硬件/运行时的协同。"
+   "note": "Lecture 10 MCUNet covers model-system co-design (joint search of TinyNAS and TinyEngine), and Lecture 11 TinyEngine covers memory scheduling, operator implementation, and parallel processing—i.e., co-design of algorithms with hardware/runtime."
   },
   {
-   "topic": "边缘部署的学习",
+   "topic": "Learning at the Edge",
    "refs": [
     "B:2.8",
     "B:2.10"
    ],
-   "note": "书里没有单独一节的“端上学习”：2.8 TinyML 讲微控制器的两级存储划分与端上训练的内存约束（引 TinyTL），2.10 混合架构讲把个性化/更新放到哪一层。系统化的端上训练在节点 X.1.1 的课程 Lecture 19。"
+   "note": "The book has no standalone section on \"on-device learning\": 2.8 TinyML covers two-tier memory partitioning on microcontrollers and memory constraints of on-device training (citing TinyTL), and 2.10 hybrid architectures covers which tier should host personalization/updates. Systematic on-device training is in Lecture 19 of the course at node X.1.1."
   },
   {
-   "topic": "边缘部署的推理",
+   "topic": "Inference at the Edge",
    "refs": [
     "B:2.6",
     "B:2.6.1",
@@ -556,10 +556,10 @@
     "B:10.1",
     "B:13.3"
    ],
-   "note": "2.6 整节讲把推理放到边缘时的延迟/容量约束，第 10 章讲把模型压进部署预算，13.3 讲线上推理的请求生命周期与延迟预算。"
+   "note": "2.6 is devoted to latency/capacity constraints when moving inference to the edge, Chapter 10 covers compressing models into deployment budgets, and 13.3 covers the request lifecycle and latency budgets for online inference."
   },
   {
-   "topic": "端边云协同",
+   "topic": "Device-Edge-Cloud Collaboration",
    "refs": [
     "B:2.1",
     "B:2.5",
@@ -570,10 +570,10 @@
     "B:2.10.2",
     "B:2.11"
    ],
-   "note": "2.1 给出云/边/移动/TinyML 四种部署格局，2.9 讲如何在层间选型，2.10 整节是混合架构（跨层分工的三种集成模式与生产通信方式），2.11 收在各层共有的约束。"
+   "note": "2.1 presents four deployment tiers (cloud/edge/mobile/TinyML), 2.9 covers how to choose among tiers, 2.10 is devoted to hybrid architectures (three integration patterns for cross-tier division of labor and production communication methods), and 2.11 concludes with constraints common to all tiers."
   },
   {
-   "topic": "时延",
+   "topic": "Latency",
    "refs": [
     "B:2.6.1",
     "B:2.6.3",
@@ -583,35 +583,35 @@
     "B:13.3.2",
     "B:13.4.3"
    ],
-   "note": "2.6.1 的数据本地性论证说明为什么远传延迟无法靠更快的远端算力消除；12.6.2 给出延迟/尾延迟等推理度量，12.6.4 是移动与边缘基准；13.3.1–13.3.2 拆解延迟预算，13.4.3 是尾延迟。"
+   "note": "The data locality argument in 2.6.1 explains why remote transmission latency cannot be eliminated by faster remote compute; 12.6.2 gives inference metrics such as latency and tail latency, and 12.6.4 covers mobile and edge benchmarks; 13.3.1–13.3.2 break down the latency budget, and 13.4.3 covers tail latency."
   },
   {
-   "topic": "功耗",
+   "topic": "Power Consumption",
    "refs": [
     "B:2.2",
     "B:2.8",
     "B:10.3.2",
     "B:11.6.1"
    ],
-   "note": "2.2 的物理约束里有功率墙（power wall）与内存墙，2.8 讲 TinyML 的功耗-能力权衡，10.3.2 讲精度与能耗的关系，11.6.1 的屋脊线把算力/带宽约束画成上界。"
+   "note": "Physical constraints in 2.2 include the power wall and memory wall; 2.8 covers power-capability trade-offs for TinyML; 10.3.2 covers the relationship between precision and energy consumption; the roofline in 11.6.1 plots compute/bandwidth constraints as upper bounds."
   },
   {
-   "topic": "隐私",
+   "topic": "Privacy",
    "refs": [
     "B:2.6"
    ],
-   "note": "只有 2.6 的标题与正文正面讨论（数据本地性即隐私动机）；本书这一卷没有差分隐私、联邦学习之类的专章，故只到 2.6 一节。"
+   "note": "Only the title and body text of 2.6 address this directly (data locality as a privacy motivation); this volume of the book has no dedicated chapters on differential privacy or federated learning, so it stops at Section 2.6."
   },
   {
-   "topic": "时延/功耗与隐私的权衡",
+   "topic": "Latency / Power vs. Privacy Trade-offs",
    "refs": [
     "B:2.9",
     "B:2.11"
    ],
-   "note": "2.9 讲跨层权衡后的选型（含按运营代价筛选部署层），2.11 归纳各层共有的约束；具体的量化权衡分散在 2.5–2.8 各层的 trade-off 小节里。"
+   "note": "2.9 covers tier selection after cross-tier trade-offs (including filtering deployment tiers by operational cost), and 2.11 summarizes constraints common to all tiers; specific quantitative trade-offs are scattered across the trade-off subsections for each tier in 2.5–2.8."
   }
  ],
- "omitted": "A 未收：Chapter IV: Advanced Topics 下的 Lecture 21 Basics of Quantum Computing、Lecture 22 Quantum Machine Learning、Lecture 23 Noise Robust Quantum ML（量子计算与节点无关）；Sep 13 / Oct 18 / Nov 6 / Nov 27 四行只是各章的小标题行（页面里也带 Lecture 编号，故编号有重复），已作为分支标题使用；Oct 10 Student Holiday、Nov 23 Thanksgiving 两行无课，与 Lecture 24–26 Final Project Presentation 一并未收；课程事务（评分、Labs 说明、迟到政策）不是目录内容。；A 未收：第 1、16 章（导论与结论）、第 3–9 章（生命周期、数据工程、神经网络计算与架构、框架、训练、数据选择——系统本身而非边缘侧问题）、第 14 章 ML Operations（云端运维）、第 15 章 Responsible Engineering（公平性/环境影响，非本节点的隐私权衡）；第 2 章内 2.4 System Balance and Hardware（单机硬件配比，属通用系统基础）；第 10 章内 10.2.2 Low-rank factorization、10.2.6 Adaptive computation methods、10.3.1 Numerical formats、10.3.5 When fewer bits run faster、10.4.1、10.5.1–10.5.4、第 11 章内 11.2 Hardware Specialization、11.3 Compute Primitives、第 12 章内 12.2 Benchmark Carpentry、12.4 Benchmark Suites、12.5 Training Benchmarks、第 13 章内 13.1 The Serving Inversion、13.2 Serving System Architecture。",
+ "omitted": "From A (first source), omitted: Lecture 21 Basics of Quantum Computing, Lecture 22 Quantum Machine Learning, Lecture 23 Noise Robust Quantum ML under Chapter IV: Advanced Topics (quantum computing is unrelated to the node); the four lines Sep 13 / Oct 18 / Nov 6 / Nov 27 are chapter subheading lines (with repeated Lecture numbers on the page) used as branch titles; Oct 10 Student Holiday and Nov 23 Thanksgiving (no class) were omitted along with Lecture 24-26 Final Project Presentation; course logistics (grading, Labs info, late policy) are not syllabus content. From A (second source), omitted: Chapters 1 and 16 (introduction and conclusion), Chapters 3-9 (lifecycle, data engineering, neural network compute and architecture, frameworks, training, data selection -- general systems rather than edge issues), Chapter 14 ML Operations (cloud ops), Chapter 15 Responsible Engineering (fairness/environmental impact, not this node's privacy trade-off); 2.4 System Balance and Hardware in Chapter 2 (single-machine hardware balance, general systems foundation); 10.2.2 Low-rank factorization, 10.2.6 Adaptive computation methods, 10.3.1 Numerical formats, 10.3.5 When fewer bits run faster, 10.4.1, 10.5.1-10.5.4 in Chapter 10; 11.2 Hardware Specialization, 11.3 Compute Primitives in Chapter 11; 12.2 Benchmark Carpentry, 12.4 Benchmark Suites, 12.5 Training Benchmarks in Chapter 12; and 13.1 The Serving Inversion, 13.2 Serving System Architecture in Chapter 13.",
  "notes": "课程页面没有节一级的编号，故只到“章 → 讲（Lecture N）”两层，ref 照抄页面的 Lecture 编号。页面里 Lecture 2、9、12、16、20、21 各出现两次（一次是章标题行，一次是正式讲座），本导览图只保留正式讲座那一条。；并入 X.1.2 的导览图：A 是整本书一个 HTML（首页 + 各章 HTML），章节目录取自各章页的编号小节标题；分支标题照抄章首页的“章号 + 章名”（如 2 System Paradigms）。书的首页把章节按 Part I Foundations / Part II Development / Part III Optimization / Part IV Deployment 分组，本节点用到 Part I 的第 2 章与 Part III–IV 的第 10–13 章。",
  "checked": {
   "date": "2026-11-01",

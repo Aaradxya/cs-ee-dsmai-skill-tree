@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://pbr-book.org/4ed/contents"
    ],
-   "why": "节点现有的英文学习资源，也是物理渲染的行业标准教材（第 4 版全文作者免费在线）；目录从蒙特卡洛积分、采样重建、反射模型、体散射一直排到光传输方程与体渲染，正对节点的光传输与蒙特卡洛渲染两块。"
+   "why": "The node's existing English learning resource, and also the industry-standard textbook for physically based rendering (4th edition full text free online from the authors); the TOC progresses from Monte Carlo integration, sampling and reconstruction, reflection models, and volume scattering to the light transport equation and volume rendering, matching the node's two blocks of light transport and Monte Carlo rendering."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://imaging.cs.cmu.edu/15-468"
    ],
-   "why": "补 PBRT 第 4 版没有专章的三点：光传输的路径积分表述、逆向/可微渲染、物理仿真；这是 CMU 该课官网页上的逐讲提纲。"
+   "why": "Supplements three topics without dedicated chapters in PBRT 4th edition: the path-integral formulation of light transport, inverse/differentiable rendering, and physics simulation; this is the lecture-by-lecture outline on the official web page of the CMU course."
   }
  ],
  "outline": [
@@ -338,7 +338,7 @@
  ],
  "coverage": [
   {
-   "topic": "光传输",
+   "topic": "Optical Transmission",
    "refs": [
     "A:4",
     "A:11",
@@ -350,7 +350,7 @@
    ]
   },
   {
-   "topic": "蒙特卡洛渲染",
+   "topic": "Monte Carlo Rendering",
    "refs": [
     "A:2",
     "A:8",
@@ -359,20 +359,20 @@
    ]
   },
   {
-   "topic": "可选：物理仿真导论",
+   "topic": "Optional: Introduction to Physics Simulation",
    "refs": [
     "B:#3"
    ],
-   "note": "CMU 的一讲导论；不相当于完整物理动画、流体或刚体动力学课程。"
+   "note": "A single introductory lecture from CMU; not equivalent to a full course on physics-based animation, fluids, or rigid-body dynamics."
   },
   {
-   "topic": "逆向图形与可微渲染",
+   "topic": "Inverse Graphics and Differentiable Rendering",
    "refs": [
     "B:#2"
    ]
   }
  ],
- "omitted": "PBRT 第 4 版里未收的章：1（导论）、3（几何与变换的实现）、5（相机与胶片）、6（形状）、7（图元与求交加速）、10（纹理与材质）、15（GPU 波前式渲染实现）、16（回顾与展望），以及附录 A（采样算法）、B（工具代码）、C（场景描述解析）——它们要么是实现细节、要么不属于光传输/蒙特卡洛/仿真/可微这条线。CMU 15-468 提纲只取了与节点简介对应的三讲，其余讲次（纹理、BRDF、直接光照、参与介质、双向光传输、光子映射、MCMC 渲染等）已在 PBRT 目录里有对应章，未重复收。",
+ "omitted": "Omitted chapters in PBRT 4th ed.: 1 (introduction), 3 (implementation of geometry and transforms), 5 (cameras and film), 6 (shapes), 7 (primitives and intersection acceleration), 10 (textures and materials), 15 (wavefront GPU rendering implementation), 16 (retrospective and outlook), plus Appendices A (sampling algorithms), B (utility code), and C (scene description parsing) -- these are either implementation details or outside the light-transport/Monte-Carlo/simulation/differentiable line. From the CMU 15-468 syllabus, only three lectures matching the node summary were taken; remaining lectures (textures, BRDF, direct lighting, participating media, bidirectional light transport, photon mapping, MCMC rendering, etc.) already have corresponding chapters in the PBRT TOC and were not duplicated.",
  "notes": "收窄为物理与可微渲染。CMU15-468 的确有一讲 Physics simulation，原检索备注称其完全没有仿真不准确；一讲导论不等于布料/流体/刚体仿真课程，不独立要求掌握这些领域。",
  "checked": {
   "date": "2026-11-01",

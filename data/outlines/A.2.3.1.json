@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://d2l.ai/"
    ],
-   "why": "就是节点“现有英文学习资源”（d2l.ai 交互式在线教材，另有中文版 zh-v2.d2l.ai），整书目录按架构分章：MLP（第 5 章）、卷积（第 7–8 章）、循环（第 9–10 章）、注意力与 Transformer（第 11 章）、自监督预训练（第 15 章），正好是这个节点的主干；唯一空缺是图网络，用补充分支 B 补。"
+   "why": "This is the node's \"existing English learning resource\" (the d2l.ai interactive online textbook, also with a Chinese edition zh-v2.d2l.ai); the book's TOC is organized by architecture: MLP (Chapter 5), convolutions (Chapters 7-8), recurrence (Chapters 9-10), attention and Transformers (Chapter 11), and self-supervised pretraining (Chapter 15), forming the backbone of this node; the only gap is graph neural networks, which is filled by supplementary branch B."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.cs.mcgill.ca/~wlh/grl_book/files/GRL_Book.pdf"
    ],
-   "why": "补图网络：主来源 A 没有图神经网络章。这是该领域最常用的入门书（McGill 作者主页按出版社许可公开的预印本），第 3 章讲浅层嵌入（自监督式的邻域重构），第 5–7 章讲消息传递 GNN、工程实践与理论（图卷积、同构）。"
+   "why": "Supplements graph networks: primary source A has no graph neural networks chapter. This is the most widely used introductory book in the field (preprint publicly hosted on the McGill author's homepage by publisher permission), with Chapter 3 covering shallow embeddings (self-supervised neighborhood reconstruction) and Chapters 5-7 covering message-passing GNNs, engineering practice, and theory (graph convolutions, isomorphism)."
   }
  ],
  "outline": [
@@ -437,10 +437,10 @@
     "A:5.5",
     "A:5.6"
    ],
-   "note": "A:5.1 感知机结构与激活函数；A:5.3 前向/反向传播与计算图；A:5.4 数值稳定性与初始化；A:5.6 正则化（Dropout）；A:5.5 泛化。"
+   "note": "A:5.1 perceptron structure and activation functions; A:5.3 forward/backward propagation and computation graphs; A:5.4 numerical stability and initialization; A:5.6 regularization (Dropout); A:5.5 generalization."
   },
   {
-   "topic": "卷积",
+   "topic": "Convolution",
    "refs": [
     "A:7",
     "A:7.1",
@@ -452,10 +452,10 @@
     "A:8",
     "A:8.6"
    ],
-   "note": "A:7 是卷积算子本身（从全连接到卷积、填充步幅、多通道、汇聚、LeNet）；A:8 是卷积架构演进（AlexNet、VGG、NiN、GoogLeNet、批量规范化、ResNet/ResNeXt、DenseNet）。"
+   "note": "A:7 covers the convolution operator itself (from fully connected to convolution, padding and stride, multiple channels, pooling, LeNet); A:8 covers the evolution of convolutional architectures (AlexNet, VGG, NiN, GoogLeNet, batch normalization, ResNet/ResNeXt, DenseNet)."
   },
   {
-   "topic": "循环",
+   "topic": "Loops",
    "refs": [
     "A:9",
     "A:9.3",
@@ -467,10 +467,10 @@
     "A:10.3",
     "A:10.4"
    ],
-   "note": "A:9 序列建模与朴素 RNN（含通过时间反向传播 BPTT）；A:10 门控 RNN（LSTM、GRU）、深层与双向 RNN，以及编码器-解码器/seq2seq（A:10.6、A:10.7）。"
+   "note": "A:9 sequence modeling and vanilla RNNs (including backpropagation through time, BPTT); A:10 gated RNNs (LSTM, GRU), deep and bidirectional RNNs, and encoder-decoder/seq2seq (A:10.6, A:10.7)."
   },
   {
-   "topic": "注意力",
+   "topic": "Attention",
    "refs": [
     "A:11",
     "A:11.1",
@@ -479,7 +479,7 @@
     "A:11.5",
     "A:11.6"
    ],
-   "note": "A:11 全章；核心是 A:11.1 查询-键-值、A:11.3 评分函数、A:11.4 Bahdanau 加性注意力、A:11.5 多头注意力、A:11.6 自注意力与位置编码。"
+   "note": "All of Chapter A:11; core sections are A:11.1 queries-keys-values, A:11.3 scoring functions, A:11.4 Bahdanau additive attention, A:11.5 multi-head attention, and A:11.6 self-attention and positional encoding."
   },
   {
    "topic": "Transformer",
@@ -489,10 +489,10 @@
     "A:11.9",
     "A:15.8"
    ],
-   "note": "A:11.7 架构本身；A:11.8 视觉 Transformer；A:11.9 大规模预训练；A:15.8 BERT（Transformer 编码器的自监督预训练用法）。"
+   "note": "A:11.7 the architecture itself; A:11.8 Vision Transformer; A:11.9 large-scale pretraining; A:15.8 BERT (self-supervised pretraining usage of Transformer encoders)."
   },
   {
-   "topic": "图网络",
+   "topic": "Graph Networks",
    "refs": [
     "B:5",
     "B:5.1",
@@ -508,10 +508,10 @@
     "B:7.1",
     "B:7.3"
    ],
-   "note": "主来源 A 完全没有图章，全部由补充分支 B 承担：B:5 消息传递 GNN 及其聚合/更新/多关系/池化变体，B:6 实践（任务与损失、节点采样、正则与 GNN 预训练），B:7 理论（图卷积、概率图模型视角、WL 同构与表达能力）。"
+   "note": "Primary source A has no graph chapter at all, so this is handled entirely by supplemental branch B: B:5 message-passing GNNs and their aggregation/update/multi-relational/pooling variants, B:6 practice (tasks and losses, node sampling, regularization, and GNN pretraining), and B:7 theory (graph convolutions, probabilistic graphical model perspective, WL isomorphism, and expressive power)."
   },
   {
-   "topic": "自监督表征",
+   "topic": "Self-Supervised Representations",
    "refs": [
     "A:15",
     "A:15.1",
@@ -522,20 +522,20 @@
     "B:3.3",
     "B:6.1"
    ],
-   "note": "A 里“自监督”是以预训练任务出现：A:15.1 word2vec（上下文预测）、A:15.5 GloVe、A:15.8/A:15.10 BERT 掩码语言模型；B:3 邻域重构（随机游走嵌入等把图结构当监督信号）与 B:6.1 的图预训练是图上的自监督。对照学习（contrastive，SimCLR/MoCo 一类）与 VAE/GAN 式表征学习在两份来源里都没有专章，见 note。"
+   "note": "In A, \"self-supervised\" appears as pretraining tasks: A:15.1 word2vec (context prediction), A:15.5 GloVe, A:15.8/A:15.10 BERT masked language modeling; B:3 neighborhood reconstruction (random-walk embeddings, etc. that treat graph structure as supervision) and B:6.1 graph pretraining are self-supervision on graphs. Contrastive learning (SimCLR/MoCo-style) and VAE/GAN representation learning have no dedicated chapters in either source; see note."
   },
   {
-   "topic": "表示学习（一般意义）",
+   "topic": "Representation Learning (General)",
    "refs": [
     "A:15",
     "B:3",
     "B:3.1",
     "B:3.4"
    ],
-   "note": "A:15 学词/句子表示；B:3 用编码器-解码器框架统一讲嵌入学习（B:3.1），并说明浅层嵌入的局限（B:3.4）——这正是转向深层架构（第 5 章 GNN、A 的各章网络）的动机。"
+   "note": "A:15 learns word/sentence representations; B:3 unifies embedding learning under an encoder-decoder framework (B:3.1) and explains the limitations of shallow embeddings (B:3.4)—which motivates moving to deep architectures (Chapter 5 GNNs, and the networks in various chapters of A)."
   }
  ],
- "omitted": "A（Dive into Deep Learning 1.0.3）未收：Preface / Installation / Notation，第 1 章 Introduction、第 2 章 Preliminaries（线性代数、微积分、自动微分等，属本节点前置）、第 3–4 章线性回归与 softmax 分类（属基础模型节点）、第 6 章 Builders' Guide（工程实现细节）、第 12 章 Optimization Algorithms 与第 13 章 Computational Performance（属训练与推理系统节点 A.2.3.2）、第 14 章 Computer Vision（检测/分割/风格迁移等应用）、第 16 章 NLP 应用（情感分析、NLI 微调）、第 17 章 Reinforcement Learning（属 A.2.4）、第 18 章 Gaussian Processes、第 19 章及以后（超参数优化、推荐系统、生成对抗网络等）。各章内的数据集/实现小节（如 5.7 Kaggle 房价、9.2 文本序列化数据、9.5–9.6 RNN 的从零与简洁实现、10.5 机器翻译数据集、11.2 注意力池化、15.3/15.9 预训练数据集、15.7 词相似度与类比）也没有单列，避免与相邻小节重复。B（Graph Representation Learning）未收：Preface/Acknowledgments、第 1 章 Introduction 与第 2 章 Background and Traditional Approaches（图论与传统方法，属前置）、第 4 章 Multi-relational Data and Knowledge Graphs（知识图谱嵌入，只作为 B:5.4 的背景）、第 8–9 章图生成模型（Traditional Graph Generation Approaches、Deep Generative Models，属生成模型方向而非本节点的架构主线）。",
+ "omitted": "Omitted from A (Dive into Deep Learning 1.0.3): Preface / Installation / Notation, Chapter 1 Introduction, Chapter 2 Preliminaries (linear algebra, calculus, automatic differentiation, etc., prerequisites to this node), Chapters 3-4 linear regression and softmax classification (basic models node), Chapter 6 Builders' Guide (engineering implementation details), Chapter 12 Optimization Algorithms and Chapter 13 Computational Performance (training and inference systems node A.2.3.2), Chapter 14 Computer Vision (applications such as detection/segmentation/style transfer), Chapter 16 NLP applications (sentiment analysis, NLI fine-tuning), Chapter 17 Reinforcement Learning (A.2.4), Chapter 18 Gaussian Processes, and Chapter 19 onward (hyperparameter optimization, recommender systems, GANs, etc.). Dataset/implementation subsections within chapters (e.g., 5.7 Kaggle house prices, 9.2 text sequences, 9.5-9.6 RNN from scratch and concise implementation, 10.5 machine translation dataset, 11.2 attention pooling, 15.3/15.9 pretraining datasets, 15.7 word similarity and analogy) were not listed separately to avoid duplication with adjacent subsections. From B (Graph Representation Learning), omitted were Preface/Acknowledgments, Chapter 1 Introduction and Chapter 2 Background and Traditional Approaches (graph theory and traditional methods, prerequisites), Chapter 4 Multi-relational Data and Knowledge Graphs (used only as background for B:5.4), and Chapters 8-9 graph generative models (Traditional Graph Generation Approaches, Deep Generative Models -- generative modeling rather than this node's architecture line).",
  "notes": "d2l 的章标题在网页目录里带编号前缀（“5. Multilayer Perceptrons”“8.5. Batch Normalization”），题名按不带编号的原文抄；正文里出现的撇号是 U+2019（Builders’ Guide），本节点未收该章。d2l 目录随版本略有变动（1.0.3 共 19+ 章），这里按 2025 年抓到的当前目录。B 的书名页信息：Synthesis Lectures on Artificial Intelligence and Machine Learning, Vol. 14, No. 3，Morgan & Claypool 出版，作者主页公开预印本可直接打开。",
  "checked": {
   "date": "2026-11-01",

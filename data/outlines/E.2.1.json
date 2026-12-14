@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/res-6-dtsp-discrete-time-signal-processing/mitres_6-dtsp_s26_thirdedition.pdf"
    ],
-   "why": "节点现有英文资源就是 Oppenheim 的 MIT 6.341，而这本正是该课指定教材、由 MIT OCW 作为开放教材整本公开（作者本人授权），章节目录到节一级，正好覆盖节点简介的九项知识点"
+   "why": "The node's existing English learning resource is Oppenheim's MIT 6.341, and this book is the assigned textbook for that course, made publicly available in full as an open textbook by MIT OCW (with the authors' permission); the chapter-section TOC goes down to the section level and covers all nine knowledge points in the node overview."
   }
  ],
  "outline": [
@@ -397,7 +397,7 @@
  ],
  "coverage": [
   {
-   "topic": "离散时间信号与系统",
+   "topic": "Discrete-Time Signals and Systems",
    "refs": [
     "A:2",
     "A:2.1",
@@ -408,7 +408,7 @@
    ]
   },
   {
-   "topic": "z变换",
+   "topic": "z-Transform",
    "refs": [
     "A:3",
     "A:3.1",
@@ -418,7 +418,7 @@
    ]
   },
   {
-   "topic": "DTFT与DFT",
+   "topic": "DTFT and DFT",
    "refs": [
     "A:2.6",
     "A:2.7",
@@ -429,7 +429,7 @@
    ]
   },
   {
-   "topic": "快速傅里叶变换",
+   "topic": "Fast Fourier Transform",
    "refs": [
     "A:9",
     "A:9.2",
@@ -437,7 +437,7 @@
    ]
   },
   {
-   "topic": "采样与重建",
+   "topic": "Sampling and Reconstruction",
    "refs": [
     "A:4.1",
     "A:4.2",
@@ -445,7 +445,7 @@
    ]
   },
   {
-   "topic": "FIR滤波器设计",
+   "topic": "FIR Filter Design",
    "refs": [
     "A:7.5",
     "A:7.7",
@@ -453,7 +453,7 @@
    ]
   },
   {
-   "topic": "IIR滤波器设计",
+   "topic": "IIR Filter Design",
    "refs": [
     "A:7.2",
     "A:7.3",
@@ -461,14 +461,14 @@
    ]
   },
   {
-   "topic": "多速率信号处理",
+   "topic": "Multirate Signal Processing",
    "refs": [
     "A:4.6",
     "A:4.7"
    ]
   },
   {
-   "topic": "谱分析与窗函数",
+   "topic": "Spectral Analysis and Window Functions",
    "refs": [
     "A:10.2",
     "A:10.5",
@@ -477,7 +477,7 @@
    ]
   }
  ],
- "omitted": "A 的第 1 章（Introduction）、第 6 章（Structures for Discrete-Time Systems）、第 11 章（Parametric Signal Modeling）、第 12 章（Discrete Hilbert Transforms）、第 13 章（Cepstrum Analysis and Homomorphic Deconvolution）以及三个附录不属于节点简介列出的九项知识点，未收。",
+ "omitted": "Chapter 1 (Introduction), Chapter 6 (Structures for Discrete-Time Systems), Chapter 11 (Parametric Signal Modeling), Chapter 12 (Discrete Hilbert Transforms), Chapter 13 (Cepstrum Analysis and Homomorphic Deconvolution), and the three appendices of A do not belong to the nine topics listed in the node summary and were omitted.",
  "notes": "MIT 6.341 的 OCW 页面只有零散讲义（Lecture Notes 只列出 L7、L8、L9、L10、L15 等少数几讲），目录抄不全，故改用同一位作者、被该课列为指定教材、且由 MIT OCW 作为开放教材整本公开的第三版，目录从 PDF 第 4–12 页的 Contents 原样抄录。各章后的 Problems 与 Summary 小节按规则未收。",
  "checked": {
   "date": "2026-11-22",

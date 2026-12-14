@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.cornell.edu/courses/cs5412/2022fa/Syllabus.html"
    ],
-   "why": "节点现有英文资源，Cornell 官方 syllabus 逐讲列出主题与阅读（云概述、键值分片、无状态编程/弹性池与微服务、可定制平台服务、跨地域强一致、隐私、容错、云的商业模型），覆盖弹性、无服务器、平台服务与成本直觉。"
+   "why": "Existing English learning resource for the node; Cornell's official syllabus lists lecture-by-lecture topics and readings (cloud overview, key-value sharding, stateless programming/elastic pools and microservices, customizable platform services, geo-distributed strong consistency, privacy, fault tolerance, cloud business models), covering elasticity, serverless, platform services, and cost intuition."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-146.pdf"
    ],
-   "why": "补“IaaS/PaaS、多租户、成本模型”：CS5412 的讲次表没有按服务模型分章，也没有多租户隔离与成本的专章；NIST 这份官方报告按 SaaS/PaaS/IaaS 各给一章（含运营视图与建议），Open Issues 里有 Economic Goals 与 Multi-tenancy 小节。"
+   "why": "Supplements \"IaaS/PaaS, multi-tenancy, and cost models\": CS5412's lecture schedule does not divide chapters by service model and has no dedicated chapters on multi-tenant isolation or cost; this official NIST report devotes one chapter each to SaaS/PaaS/IaaS (including operational views and recommendations), and Open Issues has subsections on Economic Goals and Multi-tenancy."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://kubernetes.io/docs/concepts/"
    ],
-   "why": "补“编排”：CS5412 不讲容器编排，NIST 800-146 成文于 2012 年也没有编排章节；Kubernetes 官方文档的 Concepts 目录（集群架构、工作负载与控制器、调度与自动伸缩）是编排的权威定义来源。"
+   "why": "Supplements \"orchestration\": CS5412 does not cover container orchestration, and NIST 800-146 was written in 2012 so it also lacks orchestration chapters; the Concepts TOC of Kubernetes' official documentation (cluster architecture, workloads and controllers, scheduling and autoscaling) is the authoritative definition source for orchestration."
   }
  ],
  "outline": [
@@ -340,7 +340,7 @@
    ]
   },
   {
-   "topic": "弹性",
+   "topic": "Elasticity",
    "refs": [
     "A:3.",
     "A:2.",
@@ -349,7 +349,7 @@
    ]
   },
   {
-   "topic": "多租户",
+   "topic": "Multi-Tenancy",
    "refs": [
     "B:8.5.4",
     "B:7.5",
@@ -357,7 +357,7 @@
    ]
   },
   {
-   "topic": "编排",
+   "topic": "Orchestration",
    "refs": [
     "C:#1",
     "C:#2",
@@ -365,21 +365,21 @@
    ]
   },
   {
-   "topic": "无服务器",
+   "topic": "Serverless",
    "refs": [
     "A:3."
    ],
-   "note": "CS5412 第 3 讲把函数服务器/微服务的弹性池当作无状态编程讲，但没有单独以 serverless 为题的一讲；NIST 800-146（2012）早于 FaaS 普及，也没有 serverless 章节。"
+   "note": "CS5412 Lecture 3 covers elastic pools of function servers/microservices as stateless programming, but has no standalone lecture titled serverless; NIST 800-146 (2012) predates the widespread adoption of FaaS and also has no serverless chapter."
   },
   {
-   "topic": "成本模型",
+   "topic": "Cost Models",
    "refs": [
     "B:8.3",
     "A:28."
    ]
   }
  ],
- "omitted": "A 里没收：第 5 讲 More on DHTs、第 6 讲 The State Machine Replication Model、第 7 讲 Paxos and Derecho、第 8–10 讲（IoT 传感器注册、时钟与因果序、带时间戳的 IoT 数据）、第 12 讲 Tracking state in big data-center systems、第 14–16 讲（区块链三讲）、第 18–19 讲（SQL 与集合访问）、第 20 讲（面向对象计算）、第 21–23 讲（MapReduce/Spark、Apache 大数据工具、FLP）、第 25–27 讲（社交图数据、硬件加速器、新硬件上线），这些是云上数据系统与容错理论专题，与节点简介的六个知识点关系较远；B 里没收第 1–5 章（引言、云定义、服务条款、通用云环境、SaaS）与第 9 章（通用建议）；C 里只取 Concepts 下的三节，未收 Services/Storage/Configuration/Security 等其它目录。",
+ "omitted": "Omitted from A: Lecture 5 More on DHTs, Lecture 6 The State Machine Replication Model, Lecture 7 Paxos and Derecho, Lectures 8-10 (IoT sensor registration, clocks and causal ordering, timestamped IoT data), Lecture 12 Tracking state in big data-center systems, Lectures 14-16 (three blockchain lectures), Lectures 18-19 (SQL and set access), Lecture 20 (object-oriented computing), Lectures 21-23 (MapReduce/Spark, Apache big data tools, FLP), and Lectures 25-27 (social graph data, hardware accelerators, new hardware deployment) -- these are cloud data systems and fault-tolerance theory topics tangential to the node summary's six topics; from B, Chapters 1-5 (introduction, cloud definitions, service terms, general cloud environments, SaaS) and Chapter 9 (general advice) were omitted; from C, only three sections under Concepts were taken, omitting Services/Storage/Configuration/Security and other directories.",
  "notes": "A 是逐讲清单，每讲一个分支叶子，ref 用 syllabus 里的讲次编号（原文写作“1.”“28.”）。B 的 6./7./8. 三章是补充分支，标题按 PDF 目录原样抄（去掉页码与点线）。C 的分支没有编号，coverage 里用 C:#1/#2/#3 指分支序号。课程讲次表里没有专门的“多租户隔离”与“成本核算”讲，所以这两项主要落在 B。",
  "checked": {
   "date": "2026-11-01",

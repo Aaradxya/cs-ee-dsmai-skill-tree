@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/09/11198471/1119847109-3.pdf"
    ],
-   "why": "Wiley-IEEE Press 出版、斯坦福大学 Masters 教材第 3 版；出版社公开的目录 PDF 给出章→节→小节三层，光伏材料与 I-V 特性、MPPT（Buck-Boost 与 MPPT 控制器）、光伏系统、风电（转子/发电机/功率曲线/Betz 极限）、电力电子变换、电池储能、微电网各成一章，正好覆盖节点简介"
+   "why": "Masters's (Stanford University) textbook, 3rd edition, published by Wiley-IEEE Press; the publisher's public TOC PDF provides three levels (chapter -> section -> subsection) with dedicated chapters on PV materials and I-V characteristics, MPPT (Buck-Boost and MPPT controllers), PV systems, wind power (rotors/generators/power curves/Betz limit), power electronic conversion, battery energy storage, and microgrids, fully covering the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P2192.aspx"
    ],
-   "why": "补“电池管理系统”：主来源 A 只讲电池化学、容量与系统应用，没有 BMS 的荷电状态/健康状态估计与均衡；Plett（科罗拉多大学科罗拉多斯普林斯分校）这三卷本是 BMS 的标准参考书，出版社页面列出需求、电池组仿真、状态估计、健康估计、均衡等章"
+   "why": "Supplements \"battery management systems\": primary source A only covers battery chemistry, capacity, and system applications without BMS state-of-charge/state-of-health estimation and balancing; Plett's (University of Colorado Colorado Springs) three-volume series is the standard reference on BMS, and the publisher's page lists chapters on requirements, battery-pack simulation, state estimation, health estimation, and balancing."
   }
  ],
  "outline": [
@@ -360,7 +360,7 @@
  ],
  "coverage": [
   {
-   "topic": "光伏电池与光伏系统",
+   "topic": "Photovoltaic Cells and PV Systems",
    "refs": [
     "A:5",
     "A:5.4",
@@ -373,7 +373,7 @@
    ]
   },
   {
-   "topic": "风力机与风电机组",
+   "topic": "Wind Turbines and Wind Turbine Generators",
    "refs": [
     "A:7",
     "A:7.2",
@@ -388,7 +388,7 @@
    ]
   },
   {
-   "topic": "并网变流器",
+   "topic": "Grid-Connected Converters",
    "refs": [
     "A:3.9",
     "A:3.9.1",
@@ -399,7 +399,7 @@
    ]
   },
   {
-   "topic": "储能技术与电池模型",
+   "topic": "Energy Storage Technologies and Battery Models",
    "refs": [
     "A:10",
     "A:10.2",
@@ -412,7 +412,7 @@
    ]
   },
   {
-   "topic": "电池管理系统",
+   "topic": "Battery Management Systems",
    "refs": [
     "B:#1",
     "B:#2",
@@ -421,7 +421,7 @@
    ]
   },
   {
-   "topic": "微电网与能量管理",
+   "topic": "Microgrids and Energy Management",
    "refs": [
     "A:11",
     "A:11.1",
@@ -429,10 +429,10 @@
     "A:11.4",
     "A:11.6"
    ],
-   "note": "微电网架构、离网系统选型与分布式能源有专章；“能量管理（EMS）”本身没有单列章节，A 只在 11.6 分布式能源资源与 11.2 本地韧性里涉及调度，未找到更专门的权威目录，故不单列"
+   "note": "Microgrid architectures, off-grid system sizing, and distributed energy resources have dedicated chapters; \"energy management (EMS)\" itself has no standalone chapter—A only touches on dispatch in 11.6 distributed energy resources and 11.2 local resilience, and no more specialized authoritative TOC was found, so it is not listed separately."
   },
   {
-   "topic": "最大功率点跟踪",
+   "topic": "Maximum Power Point Tracking",
    "refs": [
     "A:5.9",
     "A:5.9.1",
@@ -440,7 +440,7 @@
    ]
   }
  ],
- "omitted": "A 只收了与节点相关的章：第 5、6 章（光伏材料与系统）、第 7 章（风电）、第 3 章的 3.9/3.10（电力电子与并网换流器）、第 10 章（电池储能）、第 11 章（微电网）；第 1 章美国电力工业与监管、第 2 章电路基础、第 3 章其余节（交流电路、功率因数、三相、输配电）、第 4 章太阳能资源、第 8 章光热/波浪/潮汐/水电/生物质/地热、第 9 章能效与需求侧管理、附录 A 能源经济均未收；各章 Problems/References 未收。B 只收了 BMS 的四章。",
+ "omitted": "From A, only chapters relevant to the node were included: Chapters 5 and 6 (PV materials and systems), Chapter 7 (wind power), Sections 3.9/3.10 of Chapter 3 (power electronics and grid-tied converters), Chapter 10 (battery energy storage), and Chapter 11 (microgrids); Chapter 1 US electric power industry and regulation, Chapter 2 circuit fundamentals, remaining sections of Chapter 3 (AC circuits, power factor, three-phase, transmission and distribution), Chapter 4 solar resources, Chapter 8 solar thermal/wave/tidal/hydro/biomass/geothermal, Chapter 9 energy efficiency and demand-side management, and Appendix A energy economics were omitted; all chapter Problems/References were omitted. From B, only four chapters on BMS were included.",
  "notes": "A 的目录来自 Wiley 出版社的 Contents PDF（媒体服务器 media.wiley.com，页面“Table of Contents (PDF)”链接），PDF 提取时单词被粘连（“Electromagnetism:TheTechnologyBehindElectricPower”），已按正确拼写抄写；check_outlines 的规范化比对可对上。A 是 2023 年第 3 版，新增第 10 章电池储能与第 11 章微电网，正好补上光伏课程缺的储能与微电网部分。B 的出版社页面只给章名（分号分隔），没有节，故补充分支只到章。",
  "checked": {
   "date": "2026-11-22",

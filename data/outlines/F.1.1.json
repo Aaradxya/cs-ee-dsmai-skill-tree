@@ -12,7 +12,7 @@
     "https://opendatastructures.org/ods-java.pdf",
     "https://opendatastructures.org/ods-java/"
    ],
-   "why": "CS 61B 春季 2021 课程站的可抓取页面只有公告、资源与考卷清单，没有逐讲主题表，也没有指定教材的目录；改用 Pat Morin 的开放教材（AU Press 出版、官方站点免费全文、每章带不变量与运行时间分析），章节与节点简介的数组、链表、栈队列、哈希、树、堆、图存储逐项对应。"
+   "why": "The crawlable pages of the CS 61B Spring 2021 course site only contain announcements, resources, and past exam lists without a lecture-by-lecture topic table or a designated textbook TOC; replaced with Pat Morin's open textbook (published by AU Press, full text free on the official site, each chapter with invariants and runtime analysis), whose chapters correspond item by item to arrays, linked lists, stacks/queues, hashing, trees, heaps, and graph representations in the node summary."
   }
  ],
  "outline": [
@@ -185,7 +185,7 @@
  ],
  "coverage": [
   {
-   "topic": "数组",
+   "topic": "Arrays",
    "refs": [
     "A:2",
     "A:2.1",
@@ -193,7 +193,7 @@
    ]
   },
   {
-   "topic": "链表",
+   "topic": "Linked Lists",
    "refs": [
     "A:3",
     "A:3.1",
@@ -202,7 +202,7 @@
    ]
   },
   {
-   "topic": "栈队列",
+   "topic": "Stacks and Queues",
    "refs": [
     "A:2.1",
     "A:2.3",
@@ -211,7 +211,7 @@
    ]
   },
   {
-   "topic": "哈希",
+   "topic": "Hashing",
    "refs": [
     "A:5",
     "A:5.1",
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "topic": "树",
+   "topic": "Trees",
    "refs": [
     "A:6",
     "A:6.1",
@@ -230,7 +230,7 @@
    ]
   },
   {
-   "topic": "堆",
+   "topic": "Heaps",
    "refs": [
     "A:10",
     "A:10.1",
@@ -238,7 +238,7 @@
    ]
   },
   {
-   "topic": "图存储",
+   "topic": "Graph Storage",
    "refs": [
     "A:12",
     "A:12.1",
@@ -247,36 +247,36 @@
    ]
   },
   {
-   "topic": "不变量",
+   "topic": "Invariants",
    "refs": [
     "A:9.1",
     "A:9.2",
     "A:10.1",
     "A:2.1"
    ],
-   "note": "这本教材没有把“不变量”单列成章，而是每个结构都用不变量证明正确性：2.1 的 backing array 与元素位置约定、9.1 的 2-4 树性质、9.2 的红黑树性质（根的黑色、红节点不红红相连、黑高相等）、10.1 的堆序性质。"
+   "note": "This textbook does not isolate 'invariants' into a separate chapter; instead, every structure is proved correct using invariants: 2.1 backing array and element position conventions, 9.1 2-4 tree properties, 9.2 red-black tree properties (black root, no adjacent red nodes, equal black height), and 10.1 heap-order property."
   },
   {
-   "topic": "D2 验收：为一个容器选实现并给出摊还/期望运行时间论证",
+   "topic": "D2 Verification: Choose an implementation for a container and provide amortized/expected runtime arguments",
    "refs": [
     "A:2.1",
     "A:5.1",
     "A:5.2",
     "A:9.2"
    ],
-   "note": "数组扩容、拉链法期望 O(1)、线性探测、红黑树 O(log n) 的证明都在这些小节。"
+   "note": "Array resizing, expected O(1) for separate chaining, linear probing, and the O(log n) proof for red-black trees are all in these subsections."
   },
   {
-   "topic": "D3 验收：从抽象接口与不变量推导实现、给出最坏情况界",
+   "topic": "D3 Verification: Derive implementations from abstract interfaces and invariants and give worst-case bounds",
    "refs": [
     "A:6.2",
     "A:3.3",
     "A:2.6"
    ],
-   "note": "不平衡 BST 的最坏情况退化、SEList 分块、RootishArrayStack 的空间界。"
+   "note": "Worst-case degeneration of unbalanced BSTs, block-based SEList, and space bounds of RootishArrayStack."
   }
  ],
- "omitted": "第 1 章（导论：效率、接口定义、数学预备、计算模型）是通用铺垫，与节点的八个知识点不直接对应；第 4 章 Skiplists、第 7 章随机 BST、第 8 章 Scapegoat 树、第 13 章整数数据结构、第 14 章外存 B 树属于进阶或特定场景，未收；各章末“Discussion and Exercises”为习题，按要求不收；参考文献与索引同样未收。",
+ "omitted": "Chapter 1 (introduction: efficiency, interface definitions, mathematical preliminaries, computation models) is general groundwork not directly matching the node's eight topics; Chapter 4 Skiplists, Chapter 7 randomized BSTs, Chapter 8 Scapegoat trees, Chapter 13 integer data structures, and Chapter 14 external-memory B-trees are advanced or specialized scenarios and were omitted; end-of-chapter \"Discussion and Exercises\" are exercises and were omitted per requirements; references and index were likewise omitted.",
  "notes": "目录从官方 PDF（ods-java.pdf）前几页逐条抄录，并核对了 ods-java/ 的 HTML 目录（章名一致）。CS 61B 课程站本身没找到逐讲主题表，若主代理想要“课程视角”，可把本导览图与 CS 61B 的 lab/project 顺序对照使用。",
  "checked": {
   "date": "2026-11-01",

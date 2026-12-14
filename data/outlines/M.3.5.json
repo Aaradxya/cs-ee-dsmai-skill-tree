@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://wstein.org/ent/ent.pdf"
    ],
-   "why": "本科入门层次的标准教材（Springer Undergraduate Texts in Mathematics，作者主页提供合法免费全文 PDF，作者授权 Springer 公开）：目录是章 → 节两层——素数、模 n 的整数环、公钥密码、二次互反律、连分数、椭圆曲线，覆盖节点的整除与同余、素数、数论算法和代数数论专题。"
+   "why": "Standard textbook at the undergraduate entry level (Springer Undergraduate Texts in Mathematics; the author's homepage provides a legal free full-text PDF authorized by Springer): the TOC has two levels (chapter -> section)—primes, the ring of integers mod n, public-key cryptography, quadratic reciprocity, continued fractions, and elliptic curves—covering the node's divisibility and congruences, primes, number-theoretic algorithms, and algebraic number theory topics."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/calendar/",
     "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/lecture-notes/"
    ],
-   "why": "补 Stein 没有的专题：解析数论（算术函数、Möbius 反演与 Zeta 函数、生成函数）、分圆多项式与 Pell 方程、四平方和、勾股三元组与 Fermat 下降、圆锥曲线上的有理点。"
+   "why": "Supplements topics absent from Stein: analytic number theory (arithmetic functions, Möbius inversion and the Zeta function, generating functions), cyclotomic polynomials and Pell's equation, sum of four squares, Pythagorean triples and Fermat's descent, and rational points on conics."
   }
  ],
  "outline": [
@@ -268,7 +268,7 @@
  ],
  "coverage": [
   {
-   "topic": "整除与同余",
+   "topic": "Divisibility and Congruences",
    "refs": [
     "A:1",
     "A:1.1",
@@ -276,20 +276,20 @@
     "A:2.1",
     "A:2.2"
    ],
-   "note": "A 第 1.1 节是素因数分解（含算术基本定理与 gcd/lcm），第 2 章讲模 n 同余、中国剩余定理与单位群。"
+   "note": "Section 1.1 of A covers prime factorization (including the Fundamental Theorem of Arithmetic and gcd/lcm), and Chapter 2 covers congruences modulo n, the Chinese Remainder Theorem, and the group of units."
   },
   {
-   "topic": "素数",
+   "topic": "Prime Numbers",
    "refs": [
     "A:1.2",
     "A:2.4",
     "A:2.5",
     "B:13"
    ],
-   "note": "A:1.2 素数序列（含素数计数与分布的开问题），2.4 素性检测，2.5 讨论 (Z/pZ)* 的结构；B:Lec 13 补模 n 余 1 的素数与分圆多项式。"
+   "note": "A:1.2 prime sequence (including prime counting and open problems in prime distribution), 2.4 primality testing, 2.5 structure of (Z/pZ)*; B:Lec 13 supplements with primes congruent to 1 mod n and cyclotomic polynomials."
   },
   {
-   "topic": "数论算法",
+   "topic": "Number-Theoretic Algorithms",
    "refs": [
     "A:2.3",
     "A:2.4",
@@ -297,10 +297,10 @@
     "A:4.5",
     "A:6.3"
    ],
-   "note": "A:2.3 快速求逆元与快速幂，2.4 素性检测，3.4 攻击 RSA（分解与指数演算一类的计算问题），4.5 Tonelli 式求平方根，6.3 用椭圆曲线做整数分解。"
+   "note": "A:2.3 fast modular inverse and fast exponentiation, 2.4 primality testing, 3.4 attacking RSA (computational problems such as factoring and index calculus), 4.5 Tonelli-style square roots, 6.3 integer factorization using elliptic curves."
   },
   {
-   "topic": "代数数论专题",
+   "topic": "Topics in Algebraic Number Theory",
    "refs": [
     "A:5.5",
     "A:5.7",
@@ -310,20 +310,20 @@
     "B:25",
     "B:26"
    ],
-   "note": "A:5.5 二次无理数（二次域的入门形态）、5.7 二平方和（Gauss 整数）、6.5 有理数域上的椭圆曲线（Mordell–Weil 等）；B 补 Pell 方程、四平方和、Fermat 下降法与圆锥曲线上的有理点。"
+   "note": "A:5.5 quadratic irrationals (introductory form of quadratic fields), 5.7 sums of two squares (Gaussian integers), 6.5 elliptic curves over the rationals (Mordell–Weil, etc.); B supplements with Pell's equation, sums of four squares, Fermat's descent, and rational points on conics."
   },
   {
-   "topic": "解析数论专题",
+   "topic": "Topics in Analytic Number Theory",
    "refs": [
     "B:14",
     "B:15",
     "B:17",
     "A:1.2"
    ],
-   "note": "A 是初等教材，没有 Zeta 函数与素数定理的解析处理；解析数论部分靠 B：算术函数、Möbius 反演与 Zeta 函数、生成函数，加上 A:1.2 的素数计数内容。"
+   "note": "A is an elementary textbook without analytic treatments of the zeta function and prime number theorem; the analytic number theory portion relies on B: arithmetic functions, Möbius inversion and the zeta function, generating functions, plus the prime counting content from A:1.2."
   }
  ],
- "omitted": "A（Stein）的章末 Exercises 小节、Preface、Answers and Hints、References、Index 未收（习题与附录类）。B（18.781）的 SES 1–8、10–12（整除与 gcd、欧几里得算法、同余、Fermat/Euler/Wilson、中国剩余定理、RSA、原根、二次剩余与二次互反）与 SES 16、19–22（线性递推、生成函数续与二平方和、连分数 I–II）已由 A 的第 1、2、4、5 章覆盖，SES 9、18 是期中考试，均未收。",
+ "omitted": "End-of-chapter Exercises subsections, Preface, Answers and Hints, References, and Index of A (Stein) were omitted (exercises and appendices). From B (18.781), SES 1-8 and 10-12 (divisibility and gcd, Euclidean algorithm, congruences, Fermat/Euler/Wilson, Chinese Remainder Theorem, RSA, primitive roots, quadratic residues and quadratic reciprocity) and SES 16, 19-22 (linear recurrences, generating functions continued and sums of two squares, continued fractions I-II) are already covered by Chapters 1, 2, 4, and 5 of A, and SES 9 and 18 are midterm exams, so all were omitted.",
  "notes": "第一轮是 18.781 的逐讲清单（24 个分支、无小节）。本轮先试办法 1：18.781 课程站的官方讲义 PDF（lec1…lec25）是散文式讲义，正文里没有编号小节标题（打开 lec1.pdf 核对过），补不出小节；于是按办法 2 换成 Stein 的本科教材作为新主来源 A（作者主页的合法免费 PDF 里有完整章 → 节目录），18.781 只保留 A 没有的专题作为 B（解析数论、分圆多项式、Pell、四平方和、Fermat 下降、圆锥曲线有理点）。第一轮 notes 里提到的 Niven–Zuckerman–Montgomery 目录页仍不可得（Wiley 站点没有这本书的产品页），改用 Stein。 B 的八讲合成一个分支 “Topics”（课表页的列标题），逐讲主题作为它的 items。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/72/04704311/0470431172-1.pdf"
    ],
-   "why": "本科层次的傅里叶分析 + 小波标准教材，Wiley 官方提供的前置页 PDF 含完整目录（章 → 节 → 小节）：内积空间与 L2、傅里叶级数及其收敛定理、傅里叶变换与采样/不确定性原理、DFT 与 FFT、Haar 小波、多分辨率分析、Daubechies 小波、小波变换，正好覆盖节点的傅里叶级数/变换、频域表示、小波与函数空间。"
+   "why": "Standard undergraduate-level textbook on Fourier analysis + wavelets; Wiley's official front-matter PDF contains the complete TOC (chapter -> section -> subsection): inner product spaces and L2, Fourier series and convergence theorems, Fourier transforms and sampling/uncertainty principle, DFT and FFT, Haar wavelets, multiresolution analysis, Daubechies wavelets, and wavelet transforms, covering the node's Fourier series/transforms, frequency-domain representation, wavelets, and function spaces."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/syllabus/"
    ],
-   "why": "补函数空间与测度版本：A 只在 L2 内积空间层面谈函数空间，18.103 的 Lecture 6–7 是 Lebesgue 空间、Hilbert 空间与正交基，Lecture 11 是测度的傅里叶积分与中心极限定理——这些 A 没有。"
+   "why": "Supplements function spaces and the measure-theoretic version: A only discusses function spaces at the L2 inner-product-space level, whereas 18.103 Lectures 6-7 cover Lebesgue spaces, Hilbert spaces, and orthonormal bases, and Lecture 11 covers the Fourier integral of measures and the central limit theorem—none of which A has."
   }
  ],
  "outline": [
@@ -171,26 +171,26 @@
  ],
  "coverage": [
   {
-   "topic": "傅里叶级数",
+   "topic": "Fourier Series",
    "refs": [
     "A:1",
     "A:1.2",
     "A:1.3"
    ],
-   "note": "A 第 1 章：1.2 算傅里叶系数（各种区间、正余弦展开、复形式），1.3 是收敛定理（Riemann–Lebesgue 引理、连续点/间断点收敛、一致收敛、均方收敛）。"
+   "note": "Chapter 1 of A: 1.2 computes Fourier coefficients (various intervals, sine/cosine expansions, complex form), and 1.3 covers convergence theorems (Riemann–Lebesgue lemma, convergence at points of continuity/discontinuity, uniform convergence, mean-square convergence)."
   },
   {
-   "topic": "傅里叶变换",
+   "topic": "Fourier Transform",
    "refs": [
     "A:2",
     "A:2.1",
     "A:2.2",
     "B:11"
    ],
-   "note": "A 第 2 章：2.1 反演定理与例子，2.2 基本性质、卷积定理、伴随与 Plancherel 定理；B 的 Lecture 11 把它推到测度的傅里叶积分与中心极限定理。"
+   "note": "Chapter 2 of A: 2.1 inversion theorem and examples, 2.2 basic properties, convolution theorem, adjoint, and Plancherel theorem; Lecture 11 of B extends this to Fourier integrals of measures and the central limit theorem."
   },
   {
-   "topic": "频域表示",
+   "topic": "Frequency-Domain Representation",
    "refs": [
     "A:2.2",
     "A:2.4",
@@ -198,10 +198,10 @@
     "A:3.1",
     "A:3.2"
    ],
-   "note": "傅里叶变换的卷积与 Plancherel 性质，离散傅里叶变换及频域计算。"
+   "note": "Convolution and Plancherel properties of the Fourier transform, discrete Fourier transform, and frequency-domain computation."
   },
   {
-   "topic": "函数空间",
+   "topic": "Function Spaces",
    "refs": [
     "A:0",
     "A:0.3",
@@ -209,10 +209,10 @@
     "B:6",
     "B:7"
    ],
-   "note": "A 第 0 章铺内积空间、L2/l2、正交投影与 Gram–Schmidt；B 的 Lecture 6–7 把它换成 Lebesgue 空间与 Hilbert 空间的正交基，是傅里叶级数收敛的严格框架。"
+   "note": "Chapter 0 of A lays out inner product spaces, L2/l2, orthogonal projection, and Gram–Schmidt; Lectures 6–7 of B replace this with Lebesgue spaces and orthogonal bases in Hilbert spaces, providing the rigorous framework for Fourier series convergence."
   }
  ],
- "omitted": "A 的第 0.7 节（Least Squares and Linear Predictive Coding，最小二乘与线性预测编码）、2.3 已收但 1.1/2.1 等纯导言类小节只保留在分支里；A 的 Appendix A–C（技术性证明、习题答案、MATLAB 例程）与各章 Exercises 未收。B（18.103）的 Lecture 1–5（掷硬币与大数定律、测度论、可测函数与 Lebesgue 积分、收敛定理、Fubini 定理）属测度论基础，Lecture 8–10（傅里叶级数及其收敛、应用、傅里叶积分）与 Lecture 12–13（布朗运动）已由 A 的对应章覆盖或超出简介，均未收。C（Folland）的 Banach 代数与谱理论、Basic Representation Theory、Induced Representations、Further Topics in Representation Theory 与 Appendices 未收。",
+ "omitted": "Section 0.7 (Least Squares and Linear Predictive Coding) and 2.3 of A were included, while purely introductory subsections such as 1.1/2.1 were kept only within branches; Appendix A-C of A (technical proofs, exercise solutions, MATLAB routines) and chapter Exercises were omitted. From B (18.103), Lectures 1-5 (coin tossing and LLN, measure theory, measurable functions and Lebesgue integral, convergence theorems, Fubini's theorem) belong to measure theory foundations, while Lectures 8-10 (Fourier series, convergence, applications, Fourier integrals) and Lectures 12-13 (Brownian motion) are covered by corresponding chapters of A or exceed the summary, and were omitted. From C (Folland), Banach algebras and spectral theory, Basic Representation Theory, Induced Representations, Further Topics in Representation Theory, and Appendices were omitted.",
  "notes": "边界收窄为傅里叶分析。一般局部紧群上的调和分析与独立小波课程不作为本技能的点亮要求。",
  "checked": {
   "date": "2026-11-01",

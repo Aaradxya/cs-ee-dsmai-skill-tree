@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
    ],
-   "why": "节点现有英文资源 EE364a 的指定教材，作者主页按出版社授权整本开放；凸集、凸函数、对偶与 KKT、无约束最小化与内点法正是它的第 2、3、5、9、11 章。"
+   "why": "Assigned textbook for the node's existing English resource EE364a, made openly available in full on the authors' homepage by publisher permission; convex sets, convex functions, duality and KKT, unconstrained minimization, and interior-point methods are its Chapters 2, 3, 5, 9, and 11."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://web.stanford.edu/~boyd/papers/pdf/prox_algs.pdf"
    ],
-   "why": "补“近端方法”：Boyd 的凸优化教材正文没有近端算子与近端梯度法，这本作者主页公开的 Foundations and Trends 专著就是该主题的标准综述。"
+   "why": "Supplements \"proximal methods\": the main text of Boyd's convex optimization textbook lacks proximal operators and proximal gradient methods, whereas this Foundations and Trends monograph on the authors' homepage is the standard survey on the topic."
   }
  ],
  "outline": [
@@ -346,7 +346,7 @@
  ],
  "coverage": [
   {
-   "topic": "凸集",
+   "topic": "Convex Sets",
    "refs": [
     "A:2",
     "A:2.1",
@@ -355,7 +355,7 @@
    ]
   },
   {
-   "topic": "凸函数",
+   "topic": "Convex Functions",
    "refs": [
     "A:3",
     "A:3.1",
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "topic": "对偶",
+   "topic": "Duality",
    "refs": [
     "A:5",
     "A:5.1",
@@ -373,16 +373,16 @@
    ]
   },
   {
-   "topic": "KKT条件",
+   "topic": "KKT Conditions",
    "refs": [
     "A:5.5",
     "A:5.6",
     "A:5.7"
    ],
-   "note": "第 5.5 节 Optimality conditions 里给出 KKT 条件与互补松弛，5.6 讲扰动与灵敏度。"
+   "note": "Section 5.5 (Optimality conditions) presents KKT conditions and complementary slackness; 5.6 covers perturbation and sensitivity."
   },
   {
-   "topic": "近端方法",
+   "topic": "Proximal Methods",
    "refs": [
     "B:1",
     "B:1.1",
@@ -394,7 +394,7 @@
    ]
   },
   {
-   "topic": "内点方法",
+   "topic": "Interior-Point Methods",
    "refs": [
     "A:11",
     "A:11.2",
@@ -404,7 +404,7 @@
    ]
   },
   {
-   "topic": "D2 验收：建立凸模型，选择求解器并检查约束残差",
+   "topic": "D2 Verification: Formulate a convex model, select a solver, and check constraint residuals",
    "refs": [
     "A:4.2",
     "A:4.3",
@@ -412,10 +412,10 @@
     "A:5.5",
     "A:11.8"
    ],
-   "note": "建模看 4.2–4.4（LP/QP 标准形），残差与可行性看 5.5 最优性条件与 11.4 可行性方法；求解器用法在 EE364a 网站的 CVXPY 教程。"
+   "note": "For modeling see 4.2–4.4 (LP/QP standard forms), for residuals and feasibility see 5.5 optimality conditions and 11.4 feasibility methods; for solver usage see the CVXPY tutorials on the EE364a website."
   },
   {
-   "topic": "D3 验收：推导对偶、KKT与收敛条件，解释失效假设",
+   "topic": "D3 Verification: Derive duality, KKT, and convergence conditions, and explain failure assumptions",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -425,10 +425,10 @@
     "A:9.3",
     "A:9.6"
    ],
-   "note": "对偶与 KKT 在 5 章；收敛率在 9.2–9.3（与 9.6 自和谐性）；失效假设（Slater 条件、强对偶不成立）在 5.2 与 5.6。"
+   "note": "Duality and KKT are in Chapter 5; convergence rates are in 9.2–9.3 (and self-concordance in 9.6); failure of assumptions (Slater's condition, failure of strong duality) is in 5.2 and 5.6."
   },
   {
-   "topic": "D4 验收：分析新算法的复杂度、下界或更一般问题类",
+   "topic": "D4 Verification: Analyze complexity, lower bounds, or more general problem classes for new algorithms",
    "refs": [
     "A:11.5",
     "A:11.7",
@@ -436,10 +436,10 @@
     "A:4.6",
     "A:4.7"
    ],
-   "note": "书里有内点法的复杂度上界（11.5、11.7）与更一般问题类（4.6 广义不等式约束、4.7 向量优化），但没有算法下界理论。"
+   "note": "The book has complexity upper bounds for interior-point methods (11.5, 11.7) and more general problem classes (4.6 generalized inequality constraints, 4.7 vector optimization), but no algorithmic lower-bound theory."
   }
  ],
- "omitted": "第 1 章 Introduction（优化问题分类，已由第 4 章覆盖概念）、第 6 章 Approximation and fitting、第 7 章 Statistical estimation、第 8 章 Geometric problems（都是应用，与节点的六个知识点无关）、第 10 章 Equality constrained minimization（等式约束 Newton 法属 9 章特例）、附录 A/B/C（数学背景、二次函数问题、数值线性代数背景）与各章习题、参考文献、索引未收。",
+ "omitted": "Chapter 1 Introduction (optimization problem classification, already covered by Chapter 4), Chapter 6 Approximation and fitting, Chapter 7 Statistical estimation, Chapter 8 Geometric problems (all applications unrelated to the node's six topics), Chapter 10 Equality constrained minimization (Newton's method with equality constraints is a special case of Chapter 9), Appendices A/B/C (mathematical background, quadratic functions, numerical linear algebra background), and chapter exercises, references, and index were omitted.",
  "notes": "EE364a 课程页没有逐讲主题表，所以按优先级改用其指定教材（作者主页整本开放）；EE364a 的讲义 PDF 就是这本书的章节讲义，可直接配合本导览图。“近端方法”由 B 补：A 书正文无近端算法。D4 的“下界”两个来源都未涉及。",
  "checked": {
   "date": "2026-11-01",

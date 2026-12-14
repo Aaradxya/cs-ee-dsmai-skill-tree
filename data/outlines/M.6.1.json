@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://math.dartmouth.edu/~prob/prob/prob.pdf"
    ],
-   "why": "经典本科概率论开放教材（AMS 版，作者授权自由分发），目录从离散/连续两条平行线索展开，覆盖概率公理、随机变量、分布、条件概率、期望与大数定律、中心极限定理，正对节点 D1–D3 的内容。"
+   "why": "Classic open undergraduate probability textbook (AMS edition, freely distributed by author permission); the TOC unfolds along two parallel tracks—discrete and continuous—covering probability axioms, random variables, distributions, conditional probability, expectation and the law of large numbers, and the central limit theorem, directly matching the node's D1-D3 content."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://services.math.duke.edu/~rtd/PTE/PTE5_011119.pdf"
    ],
-   "why": "补测度化表述（概率空间、分布、随机变量、期望的积分定义）、条件期望与各种收敛方式、极限定理的完整条件；这部分只服务于节点深入层（D3/D4）。"
+   "why": "Supplements the measure-theoretic formulation (probability spaces, distributions, random variables, integral definition of expectation), conditional expectation and modes of convergence, and full conditions of limit theorems; this part serves only the node's advanced depth (D3/D4)."
   }
  ],
  "outline": [
@@ -361,15 +361,15 @@
  ],
  "coverage": [
   {
-   "topic": "概率空间",
+   "topic": "Probability Spaces",
    "refs": [
     "A:1.2",
     "B:1.1"
    ],
-   "note": "本科层面看 1.2（样本空间、事件、概率公理），测度化定义看 B 的 1.1。"
+   "note": "At the undergraduate level see 1.2 (sample spaces, events, probability axioms); for the measure-theoretic definition see 1.1 of B."
   },
   {
-   "topic": "随机变量",
+   "topic": "Random Variables",
    "refs": [
     "A:5",
     "A:5.1",
@@ -378,7 +378,7 @@
    ]
   },
   {
-   "topic": "分布",
+   "topic": "Distributions",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -386,7 +386,7 @@
    ]
   },
   {
-   "topic": "条件概率",
+   "topic": "Conditional Probability",
    "refs": [
     "A:4",
     "A:4.1",
@@ -395,7 +395,7 @@
    ]
   },
   {
-   "topic": "期望",
+   "topic": "Expectation",
    "refs": [
     "A:6",
     "A:6.1",
@@ -405,7 +405,7 @@
    ]
   },
   {
-   "topic": "极限定理",
+   "topic": "Limit Theorems",
    "refs": [
     "A:8",
     "A:9",
@@ -414,7 +414,7 @@
    ]
   },
   {
-   "topic": "测度化表述（深入层）",
+   "topic": "Measure-Theoretic Formulation (Advanced Track)",
    "refs": [
     "B:1",
     "B:1.1",
@@ -423,7 +423,7 @@
    ]
   },
   {
-   "topic": "D1 验收：计算条件概率、期望与常用分布，理解极限定理",
+   "topic": "D1 Verification: Compute conditional probability, expectation, and common distributions, and understand limit theorems",
    "refs": [
     "A:4.1",
     "A:5.1",
@@ -435,15 +435,15 @@
    ]
   },
   {
-   "topic": "D2 验收：构造随机模型并用模拟检查分析结果",
+   "topic": "D2 Verification: Construct a stochastic model and verify analytical results via simulation",
    "refs": [
     "A:1.1",
     "A:2.1"
    ],
-   "note": "第 1、2 章各自的模拟小节就是“把模型写出来跑一遍再和理论值对照”的模板。"
+   "note": "The simulation sections in Chapters 1 and 2 serve as templates for writing out a model, running it, and comparing against theoretical values."
   },
   {
-   "topic": "D3 验收：分析条件期望、收敛方式与极限定理条件",
+   "topic": "D3 Verification: Analyze conditional expectation, modes of convergence, and limit theorem conditions",
    "refs": [
     "B:4.1",
     "B:4.1.2",
@@ -455,17 +455,17 @@
    ]
   },
   {
-   "topic": "D4 验收：在测度框架中研究概率极限、耦合或集中现象",
+   "topic": "D4 Verification: Study probability limits, coupling, or concentration phenomena in a measure-theoretic framework",
    "refs": [
     "B:1",
     "B:1.1",
     "B:2.4",
     "B:3.4"
    ],
-   "note": "两个来源都没有以“耦合（coupling）”或“集中不等式”为题的独立章节：Durrett 把耦合放在马尔可夫链一章（本次未收），集中现象只以 1.6.1 不等式与 2.7 大偏差（星号进阶节）的形式出现。"
+   "note": "Neither source has an independent chapter titled \"coupling\" or \"concentration inequalities\": Durrett places coupling in the Markov chains chapter (not included here), and concentration phenomena appear only in the form of inequalities in 1.6.1 and large deviations in 2.7 (starred advanced section)."
   }
  ],
- "omitted": "A 的第 11 章（马尔可夫链）、第 12 章（随机游走）属于随机过程，与节点的六个知识点无关，未收；A 第 3 章的 3.3“Card Shuffling”是扑克牌洗牌的应用，且 PDF 目录行连字丢失，未收；A 书末的 Appendices 与 Index 未收。B 只收第 1 章（测度论）、第 2 章（大数定律）、第 3 章（中心极限定理）与 4.1 条件期望，第 4 章其余各节（鞅收敛、可选停时）、第 5–8 章（马尔可夫链、遍历定理、布朗运动、PDE）未收。",
+ "omitted": "Chapters 11 (Markov chains) and 12 (random walks) of A belong to stochastic processes and are unrelated to the node's six topics, so they were omitted; Section 3.3 \"Card Shuffling\" in Chapter 3 is a card-shuffling application with corrupted ligatures in the PDF TOC line and was omitted; Appendices and Index at the end of A were omitted. From B, only Chapter 1 (measure theory), Chapter 2 (laws of large numbers), Chapter 3 (central limit theorems), and 4.1 conditional expectation were included; remaining sections of Chapter 4 (martingale convergence, optional stopping) and Chapters 5-8 (Markov chains, ergodic theorems, Brownian motion, PDEs) were omitted.",
  "notes": "节点“现有英文学习资源”Pishro-Nik 的 probabilitycourse.com 正文按章分散在几十个 section 页里，站上没有可抓取的整书目录页（sitemap 只有首页，目录侧栏是脚本渲染），因此改用它所属层次的标准本科教材 Grinstead & Snell。Durrett 是研究生教材，仅作为深入层（D3/D4）补充分支，本科阶段按 A 的章节走即可。",
  "checked": {
   "date": "2026-11-01",

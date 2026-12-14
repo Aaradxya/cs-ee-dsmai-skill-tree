@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.cornell.edu/courses/cs4120/2026sp/schedule.html"
    ],
-   "why": "节点现有英文资源就是这门课；它的 schedule 把 38 讲按“Parsing / Semantic analysis / Code generation / Optimization and program analysis / language runtime systems”分组，每讲有具体主题（词法、LL/LR、符号表、IR、指令选择、数据流、寄存器分配、SSA），与节点简介逐条对应，且是编译原理的标准本科/研究生入门课。"
+   "why": "This course is the node's existing English learning resource; its schedule groups 38 lectures into \"Parsing / Semantic analysis / Code generation / Optimization and program analysis / language runtime systems,\" with specific topics per lecture (lexing, LL/LR, symbol tables, IR, instruction selection, dataflow, register allocation, SSA), matching the node overview point-by-point and serving as a standard undergraduate/graduate introductory course in compilers."
   }
  ],
  "outline": [
@@ -205,7 +205,7 @@
  ],
  "coverage": [
   {
-   "topic": "词法分析",
+   "topic": "Lexical Analysis",
    "refs": [
     "A:#1",
     "A:Lecture 2",
@@ -213,7 +213,7 @@
    ]
   },
   {
-   "topic": "语法分析",
+   "topic": "Syntax Analysis / Parsing",
    "refs": [
     "A:#1",
     "A:Lecture 4",
@@ -223,7 +223,7 @@
    ]
   },
   {
-   "topic": "语义分析",
+   "topic": "Semantic Analysis",
    "refs": [
     "A:#2",
     "A:Lecture 9",
@@ -231,7 +231,7 @@
    ]
   },
   {
-   "topic": "中间表示",
+   "topic": "Intermediate Representation",
    "refs": [
     "A:Lecture 13",
     "A:Lecture 14",
@@ -240,7 +240,7 @@
    ]
   },
   {
-   "topic": "代码生成",
+   "topic": "Code Generation",
    "refs": [
     "A:#3",
     "A:Lecture 17",
@@ -248,7 +248,7 @@
    ]
   },
   {
-   "topic": "编译优化",
+   "topic": "Compiler Optimizations",
    "refs": [
     "A:#4",
     "A:Lecture 20",
@@ -257,7 +257,7 @@
    ]
   }
  ],
- "omitted": "schedule 里第 32–38 讲（Memory management and garbage collection、Linking and shared libraries、Subtyping、Object layout and method dispatch、First-class functions、Type inference、More functional-language features）属于运行时系统与高级语言特性，是另一个节点（运行时与虚拟机）的内容；另有 Lab（Assembling and disassembling x86-64）、Prelim 复习、作业等非讲课条目，均未收。",
+ "omitted": "Lectures 32-38 in the schedule (Memory management and garbage collection, Linking and shared libraries, Subtyping, Object layout and method dispatch, First-class functions, Type inference, More functional-language features) belong to runtime systems and advanced language features, which are content for another node (runtime and virtual machines); non-lecture entries such as Lab (Assembling and disassembling x86-64), Prelim review, and homework were also omitted.",
  "notes": "schedule 页面用一行分组标题（Parsing、Semantic analysis、Code generation、Optimization and program analysis…）分隔讲课，分组标题原文没有编号，故分支 ref 留空；讲课号用页面第一列的 Lecture N，coverage 里 A:#1–A:#4 指这四个分组分支。",
  "checked": {
   "date": "2026-11-01",

@@ -20,7 +20,7 @@
     "https://craftinginterpreters.com/garbage-collection.html",
     "https://craftinginterpreters.com/optimization.html"
    ],
-   "why": "节点现有英文资源就是这本书；全书分“树遍历解释器”和“字节码虚拟机”两套实现，章节正好覆盖解释执行、值栈与调用帧、堆上的上值、标记-清除 GC、原生函数与运行时性能，是作者主页免费公开的完整教材。"
+   "why": "This book is the node's existing English learning resource; the book implements two systems—a tree-walk interpreter and a bytecode virtual machine—whose chapters cover interpreted execution, value stacks and call frames, heap-allocated upvalues, mark-sweep GC, native functions, and runtime performance, as a complete textbook freely published on the author's homepage."
   },
   {
    "key": "B",
@@ -32,7 +32,7 @@
    "toc_urls": [
     "https://www.graalvm.org/latest/graalvm-as-a-platform/language-implementation-framework/"
    ],
-   "why": "补“JIT”：Crafting Interpreters 只做解释器和字节码 VM，没有动态编译；GraalVM 官方文档这一组页面讲 Truffle 解释器如何被动态编译（编译队列、栈上替换、函数内联、剖析）、AOT 对照，以及本地函数接口，正是 JIT 与 FFI 的现代实现说明。"
+   "why": "Supplements \"JIT\": Crafting Interpreters only builds an interpreter and a bytecode VM without dynamic compilation; this group of pages in the official GraalVM documentation explains how Truffle interpreters are dynamically compiled (compilation queue, on-stack replacement, function inlining, profiling), contrasted with AOT, along with the Native Function Interface—the modern explanation of JIT and FFI."
   }
  ],
  "outline": [
@@ -375,7 +375,7 @@
  ],
  "coverage": [
   {
-   "topic": "解释执行",
+   "topic": "Interpreted Execution",
    "refs": [
     "A:2.3",
     "A:7",
@@ -398,7 +398,7 @@
    ]
   },
   {
-   "topic": "栈与堆",
+   "topic": "Stack and Heap",
    "refs": [
     "A:15.1",
     "A:15.2",
@@ -415,7 +415,7 @@
    ]
   },
   {
-   "topic": "运行时性能",
+   "topic": "Runtime Performance",
    "refs": [
     "A:30",
     "A:30.1",
@@ -423,7 +423,7 @@
    ]
   }
  ],
- "omitted": "书中与本节点无关的章节未收：1（引言）、3（Lox 语言）、4–6（扫描、语法树表示、表达式解析）、8–13（语句与状态、控制流、函数、解析与绑定、类与继承，属树遍历解释器的语言特性实现）、16–21（按需扫描、编译表达式、值的类型、字符串、哈希表、全局变量）、23（跳转）、27–29（类、方法与初始化器、超类），以及三个附录；这些偏语言前端与对象模型，不是运行时/虚拟机/内存管理的核心。",
+ "omitted": "Chapters in the book unrelated to this node were omitted: 1 (introduction), 3 (the Lox language), 4-6 (scanning, representing code, parsing expressions), 8-13 (statements and state, control flow, functions, resolving and binding, classes and inheritance -- language-feature implementation in a tree-walk interpreter), 16-21 (scanning on demand, compiling expressions, types of values, strings, hash tables, global variables), 23 (jumping), 27-29 (classes, methods and initializers, superclasses), and three appendices; these lean toward language front-ends and object models rather than the core of runtimes/VMs/memory management.",
  "notes": "Crafting Interpreters 的目录页 contents.html 只列到章（并带 Design Note 边栏），各章的小节标题在章页上，所以 toc_urls 列了实际抄录的 9 个章页。节点简介里“FFI”对应 A 的第 24.7 节 Native Functions（字节码 VM 调用 C 函数）；“JIT”这本书没有，用 B 的 GraalVM/Truffle 文档补。第 30 章的“Where to Next”里也提到 JIT，但不构成独立章节。",
  "checked": {
   "date": "2026-11-01",

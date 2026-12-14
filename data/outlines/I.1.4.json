@@ -18,7 +18,7 @@
     "https://opentextbc.ca/projectmanagement/chapter/chapter-15-communications-planning/",
     "https://opentextbc.ca/projectmanagement/chapter/chapter-16-risk-management-planning/"
    ],
-   "why": "BCcampus 开放教材（CC-BY，Open Textbook Library 收录），按项目生命周期分章、章内分节，范围/进度/资源/成本/质量/沟通/风险七个知识领域逐条对得上节点简介，且每节都可直接在线打开。"
+   "why": "BCcampus open textbook (CC-BY, indexed in the Open Textbook Library), organized by project lifecycle into chapters and sections; the seven knowledge areas -- scope, schedule, resources, cost, quality, communication, and risk -- match the node summary item by item, and every section can be opened directly online."
   },
   {
    "key": "B",
@@ -34,7 +34,7 @@
     "https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/cost-and-schedule-control-monitoring-and-accounting/",
     "https://ecampusontario.pressbooks.pub/projectmanagementforconstructionanddeconstruction/chapter/quality-control-during-construction/"
    ],
-   "why": "补方法层：Hendrickson 的《Project Management for Construction》正是 MIT 1.040 阅读清单里的必读书，新版由 CMU 与 eCampusOntario 以 CC-BY-SA 公开；它的章内小节带编号（10.1、12.8…），给出 CPM/PERT、资源受限排程、成本与进度控制、统计质量控制的算法细节，是主来源只有“规划层面”标题的缺口。"
+   "why": "Supplements the methodology layer: Hendrickson's Project Management for Construction is required reading in MIT 1.040's reading list, and the new edition is publicly available from CMU and eCampusOntario under CC-BY-SA; its numbered subsections (10.1, 12.8...) give algorithmic details of CPM/PERT, resource-constrained scheduling, cost and schedule control, and statistical quality control, filling the gap where the primary source only has \"planning-level\" headings."
   }
  ],
  "outline": [
@@ -550,14 +550,14 @@
  ],
  "coverage": [
   {
-   "topic": "范围",
+   "topic": "Scope",
    "refs": [
     "A:9",
     "A:7"
    ]
   },
   {
-   "topic": "进度",
+   "topic": "Progress",
    "refs": [
     "A:10",
     "B:10",
@@ -565,7 +565,7 @@
    ]
   },
   {
-   "topic": "资源",
+   "topic": "Resources",
    "refs": [
     "A:11",
     "B:10",
@@ -573,14 +573,14 @@
    ]
   },
   {
-   "topic": "成本",
+   "topic": "Cost",
    "refs": [
     "A:12",
     "B:12"
    ]
   },
   {
-   "topic": "风险",
+   "topic": "Risk",
    "refs": [
     "A:16",
     "B:11",
@@ -588,21 +588,21 @@
    ]
   },
   {
-   "topic": "沟通",
+   "topic": "Communication",
    "refs": [
     "A:15",
     "B:2"
    ]
   },
   {
-   "topic": "质量",
+   "topic": "Quality",
    "refs": [
     "A:14",
     "B:13"
    ]
   },
   {
-   "topic": "利益相关者",
+   "topic": "Stakeholders",
    "refs": [
     "A:7",
     "B:2.5",
@@ -610,7 +610,7 @@
    ]
   }
  ],
- "omitted": "主来源 A 未收的章：第 1 章（项目管理的由来）、第 2 章（项目管理概览）、第 3 章（项目生命周期）、第 4 章（项目管理框架）是总论；第 5 章 Stakeholder Management 的章页在站上取不到（试过多种 slug 全部 404），干系人内容改由第 7 章项目章程与 B 的 2.5 参与方组织覆盖；第 6 章（文化与项目管理）、第 13 章（采购管理）、第 17–18 章（实施概览、项目收尾）与节点简介的八个知识领域关系较远；第 8 章（规划概览）只有两行示例、没有节标题，未收。B 未收的章：第 1、3、4、6、7、8 章（业主视角、设计施工过程、人力材料设备利用、经济评价、融资、定价与合同）偏建设投资与采购，与 IT 项目管理节点关系较远。",
+ "omitted": "Omitted chapters in primary source A: Chapter 1 (origins of project management), Chapter 2 (project management overview), Chapter 3 (project lifecycle), and Chapter 4 (project management framework) are general introductions; Chapter 5 Stakeholder Management's page could not be fetched from the site (multiple slugs all returned 404), so stakeholder content is covered by Chapter 7 project charter and B's 2.5 participant organization; Chapter 6 (culture and project management), Chapter 13 (procurement management), and Chapters 17-18 (implementation overview, project closure) are tangential to the eight knowledge areas in the node summary; Chapter 8 (planning overview) has only two example lines and no section titles, so it was omitted. Omitted chapters in B: Chapters 1, 3, 4, 6, 7, and 8 (owner perspective, design-construction process, labor/material/equipment utilization, economic evaluation, financing, pricing and contracts) lean toward construction investment and procurement, tangential to the IT project management node.",
  "notes": "第二轮按 deepen 说明第 2 种做法处理：主来源换成有章→节两层的开放教材 A，第一轮用的 MIT 1.040 讲次列表（18 讲，讲内无小节）不再作为主来源——它的方法内容（CPM/PERT、模拟、成本与进度控制、质量控制）已由 B 的编号小节覆盖，故按说明删去该补充分支，课程本身仍留在技能树的“学习资源”里。试过但没用上的加深途径：MIT OCW 1.040 的 Lecture Notes 页在纯 HTTP 下取不到正文（表格由脚本渲染），逐讲幻灯片 PDF 的 resource 地址一律 301 循环，因此“给每讲补讲内小节”的做法（第 1 种）走不通。B 的章页上小节都有编号，ref 按原文抄；A 的章内小节在原页面没有编号，故 A 的条目 ref 一律留空。",
  "checked": {
   "date": "2026-11-01",

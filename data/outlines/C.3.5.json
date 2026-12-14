@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://courses.cs.washington.edu/courses/cse561/26au/"
    ],
-   "why": "节点主来源：UW CSE 561 2026 秋季课程表，逐讲给出具体主题和指定论文。其中 DC topology and network virtualization、Guest lecture: Flat network topologies、ML networks、End host stack、Collective communication 五讲正对数据中心的拓扑、RDMA/InfiniBand、端主机协议栈旁路与集合通信。"
+   "why": "Node primary source: UW CSE 561 Fall 2026 course schedule, giving specific topics and assigned papers lecture-by-lecture. Five lectures—DC topology and network virtualization, Guest lecture: Flat network topologies, ML networks, End host stack, and Collective communication—directly match data center topologies, RDMA/InfiniBand, end-host stack bypass, and collective communication."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://networking-docs.nvidia.com/doca/archive/3-5-0/rdma-aware-networks-programming-guide"
    ],
-   "why": "补 RDMA 的章/节级技术目录：InfiniBand、RoCE、iWARP 三种实现的对比，HCA/子网管理器/交换机，以及 SEND/RECV 与 READ/WRITE、RC/UC/UD、QP/CQ/MR 的官方说明。"
+   "why": "Supplements a chapter/section-level technical TOC for RDMA: comparison of InfiniBand, RoCE, and iWARP implementations, HCAs/subnet managers/switches, and official descriptions of SEND/RECV vs. READ/WRITE, RC/UC/UD, and QP/CQ/MR."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://www.rfc-editor.org/rfc/rfc5040.txt"
    ],
-   "why": "补 iWARP 的标准原文：RDMAP 直接写入 ULP 缓冲、免中间拷贝与内核旁路，以及 RDMAP/DDP/MPA/TCP 的分层。"
+   "why": "Supplements original iWARP standard text: RDMAP direct placement into ULP buffers, zero intermediate copies and kernel bypass, and the RDMAP/DDP/MPA/TCP layering."
   },
   {
    "key": "D",
@@ -48,7 +48,7 @@
     "https://doc.dpdk.org/guides/prog_guide/overview.html",
     "https://doc.dpdk.org/guides/prog_guide/env_abstraction_layer.html"
    ],
-   "why": "补内核旁路与零拷贝的官方程序员指南目录：轮询模式驱动、核心组件、内存池与 mbuf，以及 EAL 的大页、核绑定和内存段管理。"
+   "why": "Supplements the official programmer's guide TOC for kernel bypass and zero-copy: poll-mode drivers, core components, mempools and mbufs, and EAL hugepages, core affinity, and memory segment management."
   },
   {
    "key": "E",
@@ -59,7 +59,7 @@
    "toc_urls": [
     "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html"
    ],
-   "why": "补 NCCL 官方集合操作定义：AllReduce、Broadcast、Reduce、AllGather、ReduceScatter、AlltoAll，是 GPU 集合通信的标准 API 语义。"
+   "why": "Supplements official NCCL collective operation definitions: AllReduce, Broadcast, Reduce, AllGather, ReduceScatter, and AlltoAll, which form the standard API semantics for GPU collective communication."
   },
   {
    "key": "F",
@@ -70,7 +70,7 @@
    "toc_urls": [
     "https://docs.nvidia.com/cuda/gpudirect-rdma/index.html"
    ],
-   "why": "补 GPU 显存与网卡直连的官方机制：标准 DMA 与 GPUDirect RDMA 传输的差异，以及 PCI BAR、支持的平台和内存序限制。"
+   "why": "Supplements official mechanisms for direct GPU memory-to-NIC transfers: differences between standard DMA and GPUDirect RDMA transfers, along with PCI BAR, supported platforms, and memory ordering constraints."
   },
   {
    "key": "G",
@@ -82,7 +82,7 @@
    "toc_urls": [
     "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/lossless.pdf"
    ],
-   "why": "补 RoCEv2 无损以太网的 PFC 缺点与 DCQCN 的完整控制回路：ECN 标记、CNP、速率恢复，以及 ECN/PFC 阈值的缓冲区设置。"
+   "why": "Supplements PFC shortcomings in lossless RoCEv2 Ethernet and the complete DCQCN control loop: ECN marking, CNPs, rate recovery, and buffer sizing for ECN/PFC thresholds."
   },
   {
    "key": "H",
@@ -94,7 +94,7 @@
    "toc_urls": [
     "https://www.usenix.org/system/files/conference/nsdi18/nsdi18-firestone.pdf"
    ],
-   "why": "补 SmartNIC 卸载的生产案例：卸载主机 SDN/VFP 的动机、ASIC/SoC/FPGA 硬件选型，以及 AccelNet 的 SmartNIC 系统架构与软件设计。"
+   "why": "Supplements production case studies of SmartNIC offloading: motivation for offloading host SDN/VFP, ASIC/SoC/FPGA hardware selection, and AccelNet's SmartNIC system architecture and software design."
   }
  ],
  "outline": [
@@ -631,12 +631,12 @@
  ],
  "coverage": [
   {
-   "topic": "数据中心网络拓扑",
+   "topic": "Data Center Network Topologies",
    "refs": [
     "A:#1",
     "A:#2"
    ],
-   "note": "A:#1 收 VL2、胖树（A Scalable, Commodity Data Center Network Architecture）与多租户网络虚拟化；A:#2 收 RNG/Jellyfish/Xpander 等扁平拓扑。"
+   "note": "A:#1 includes VL2, fat-tree (A Scalable, Commodity Data Center Network Architecture), and multi-tenant network virtualization; A:#2 includes flat topologies such as RNG/Jellyfish/Xpander."
   },
   {
    "topic": "RDMA（InfiniBand/RoCE/iWARP）",
@@ -652,10 +652,10 @@
     "C:1.3",
     "A:#3"
    ],
-   "note": "B:3.4 给出 IB/RoCE/iWARP 三者对比，iWARP 的协议分层由 RFC 5040 的 C:1.3 补足；B:4.1/B:4.2/B:4.3 给出 SEND/RECV、READ/WRITE、RC/UC/UD 与 QP 相关对象。"
+   "note": "B:3.4 compares IB/RoCE/iWARP, with iWARP protocol layering supplemented by C:1.3 of RFC 5040; B:4.1/B:4.2/B:4.3 cover SEND/RECV, READ/WRITE, RC/UC/UD, and QP-related objects."
   },
   {
-   "topic": "无损网络与拥塞控制",
+   "topic": "Lossless Networking and Congestion Control",
    "refs": [
     "A:#3",
     "B:3.3",
@@ -665,10 +665,10 @@
     "G:4",
     "G:6"
    ],
-   "note": "A:#3 的 InfiniBand 信用流控与 ATM 信用流控给链路层无损方案；G:1–G:4/G:6 给 PFC 的队头阻塞与不公平、DCQCN 的 ECN/CNP 闭环和 ECN 阈值低于 PFC 阈值的设置。"
+   "note": "InfiniBand credit-based flow control and ATM credit-based flow control in A:#3 provide link-layer lossless mechanisms; G:1–G:4/G:6 cover PFC head-of-line blocking and unfairness, the ECN/CNP closed loop of DCQCN, and setting ECN thresholds below PFC thresholds."
   },
   {
-   "topic": "内核旁路与零拷贝（DPDK）",
+   "topic": "Kernel Bypass and Zero-Copy (DPDK)",
    "refs": [
     "A:#4",
     "D:2",
@@ -679,10 +679,10 @@
     "D:1.2",
     "D:2.3.3"
    ],
-   "note": "A:#4（Falcon/Snap）给端主机旁路的内核/用户态路径；D:2.4 给轮询模式驱动，D:1.1/D:1.2 给大页与内存段，D:2.3.3 给 mbuf 报文缓冲（零拷贝的数据结构基础）。"
+   "note": "A:#4 (Falcon/Snap) provides kernel/user-space paths for host bypass; D:2.4 provides poll-mode drivers, D:1.1/D:1.2 provide hugepages and memory segments, and D:2.3.3 provides mbuf packet buffers (the data-structure foundation for zero-copy)."
   },
   {
-   "topic": "SmartNIC 卸载",
+   "topic": "SmartNIC Offloading",
    "refs": [
     "H:2.1",
     "H:2.2",
@@ -695,10 +695,10 @@
     "H:5.1",
     "H:5.2"
    ],
-   "note": "H 是 Azure 的生产案例：2.1–2.4 交代主机网络处理、主机 SDN、SR-IOV 与通用流表卸载；4/5 章给 ASIC/SoC/FPGA 选型与 AccelNet 软硬件设计。"
+   "note": "H is Azure's production case study: 2.1–2.4 cover host network processing, host SDN, SR-IOV, and generic flow-table offload; Chapters 4/5 cover ASIC/SoC/FPGA selection and AccelNet hardware/software co-design."
   },
   {
-   "topic": "GPU 互连与集合通信",
+   "topic": "GPU Interconnects and Collective Communication",
    "refs": [
     "E:#1",
     "F:1",
@@ -709,10 +709,10 @@
     "A:#5",
     "A:#3"
    ],
-   "note": "E:#1 给 NCCL 集合操作；F:1/F:1.3/F:3.4 给 GPU 显存与网卡直连（GPUDirect RDMA）的机制与平台限制；A:#5 给 TACCL/NCCL 的集合算法与协议分析，A:#3 的 Meta 论文给节点内 NVLink、节点间 RoCE 的分层。NVLink/NVSwitch 本身没有单列章节，见 notes 的 gap。"
+   "note": "E:#1 gives NCCL collective operations; F:1/F:1.3/F:3.4 give mechanisms and platform constraints of direct GPU memory–NIC communication (GPUDirect RDMA); A:#5 gives collective algorithms and protocol analysis for TACCL/NCCL, and the Meta paper in A:#3 gives the hierarchy of intra-node NVLink and inter-node RoCE. NVLink/NVSwitch itself has no standalone chapter; see the gap in notes."
   }
  ],
- "omitted": "CSE 561 课程表里的 Optical switching、Guest lecture: Multipath Reliable Connection、Global routing、Traffic engineering、Network management、AI in Physical Networks、DDoS/网络验证等讲次未收：它们属光交换、广域路由或运维专题，与本节点 6 个知识项无关。DOCA 的 5–9 章（VPI Verbs API、RDMA_CM API、RDMA Verbs API、Events、示例）是 API 参考与示例代码，不是概念导览，未收；第 2 章 Glossary 也未收；3.5.2 Range Extenders、3.6 ULP 支持、4.3.2 Receive Request、4.3.5 Memory Window、4.4 Typical Application 同样未收（4.1.2 Receive 与 4.3.3/4.3.4 已覆盖对应概念）。DPDK 的 Memory Pool Library、Packet (Mbuf) Library 独立页面未收，其核心内容已由 Overview 的 2.3.2/2.3.3 覆盖。NCCL 的 Gather/Scatter 未收（与 AllGather/ReduceScatter/AlltoAll 重复度高）；Azure 论文的 4.1.1–4.1.4 硬件子选项、6–10 章（性能、运维、经验、相关工作）未收，4.1 Hardware Options 已概括硬件取舍。",
+ "omitted": "Lectures in the CSE 561 schedule on Optical switching, Guest lecture: Multipath Reliable Connection, Global routing, Traffic engineering, Network management, AI in Physical Networks, DDoS/network verification, etc. were omitted: they are optical switching, wide-area routing, or operations topics unrelated to this node's 6 topics. Chapters 5-9 of DOCA (VPI Verbs API, RDMA_CM API, RDMA Verbs API, Events, examples) are API references and sample code rather than conceptual guides and were omitted; Chapter 2 Glossary was also omitted; 3.5.2 Range Extenders, 3.6 ULP support, 4.3.2 Receive Request, 4.3.5 Memory Window, and 4.4 Typical Application were likewise omitted (4.1.2 Receive and 4.3.3/4.3.4 already cover the corresponding concepts). Standalone pages for DPDK's Memory Pool Library and Packet (Mbuf) Library were omitted as their core content is covered by 2.3.2/2.3.3 in Overview. NCCL's Gather/Scatter was omitted (high overlap with AllGather/ReduceScatter/AlltoAll); 4.1.1-4.1.4 hardware sub-options and Sections 6-10 (performance, operations, experience, related work) of the Azure paper were omitted, as 4.1 Hardware Options already summarizes hardware trade-offs.",
  "notes": "主来源 A 是研究生论文研讨课，页面本身没有章/节编号，分支是讲次主题、叶子是当讲指定论文（不是教材节号），因此 A 的 ref 一律留空字符串，coverage 用 A:#1–A:#5 指讲次；A 只核对课程表页面上的论文标题，未逐篇打开这 15 篇论文。B 为 DOCA SDK 3.5.0 归档页（页面标注 Last updated: September 01, 2026）；DOCA 对 iWARP 的评价带厂商倾向（称 RoCE 在时延/吞吐/CPU 开销上优于 iWARP），iWARP 的规范细节应以 RFC 5040 为准。G 与 H 是开放获取的会议论文 PDF（Microsoft Research / USENIX），kind 记为 docs，不是商业教材，未使用任何商业整书 PDF；G/H 的 PDF 已亲自打开并核对章节标题。已知 gap：NVIDIA NVLink/NVSwitch 没有找到带章/节标题的官方文档页，GPU 互连改由 GPUDirect RDMA（GPU–NIC）与 CSE561 的 Meta/NCCL 论文覆盖，节点内 NVLink 只有论文级证据；SmartNIC 也没有单一权威定义，H 是 Azure 的生产案例而非教材，卸载边界（哪些规则不适合下硬件）主要见 H:3 的设计目标与 H:4.1 的硬件取舍。DPDK 的 mempool 专页、DOCA 的 verbs API 细节与 RFC 5040 的头部/数据转移章节未收，若需要更细可再补。",
  "checked": {
   "date": "2026-11-03",

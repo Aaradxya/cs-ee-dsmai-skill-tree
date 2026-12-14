@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.utexas.edu/~ear/cs341/automatabook/AutomataTheoryBook.pdf"
    ],
-   "why": "本轮换源：18.404J 在 OCW 上只有幻灯片，没有章—节目录，Sipser 原书的官方目录在出版社页面是按需加载、正文里读不到小节标题。这本 UT Austin 作者主页公开的本科教材有完整的章→节目录，第 3 章讲语言层级，第 5–9 章讲有限状态机与正则语言，第 11–14 章讲上下文无关文法与下推自动机，第 24 章讲乔姆斯基层级，与本节点四条知识点逐一对应。"
+   "why": "Source replaced in this round: 18.404J on OCW only has slides without a chapter-section TOC, and Sipser's official TOC on the publisher's page is lazy-loaded so subsection titles cannot be read from the page source. This undergraduate textbook published on the UT Austin author's homepage has a complete chapter -> section TOC: Chapter 3 covers the language hierarchy, Chapters 5-9 cover finite state machines and regular languages, Chapters 11-14 cover context-free grammars and pushdown automata, and Chapter 24 covers the Chomsky hierarchy, matching this node's four knowledge points one-to-one."
   }
  ],
  "outline": [
@@ -366,7 +366,7 @@
  ],
  "coverage": [
   {
-   "topic": "正则语言",
+   "topic": "Regular Languages",
    "refs": [
     "A:5.3",
     "A:6",
@@ -375,14 +375,14 @@
    ]
   },
   {
-   "topic": "上下文无关语言",
+   "topic": "Context-Free Languages",
    "refs": [
     "A:11.2",
     "A:13"
    ]
   },
   {
-   "topic": "有限自动机",
+   "topic": "Finite Automata",
    "refs": [
     "A:5",
     "A:5.2",
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "topic": "下推自动机",
+   "topic": "Pushdown Automata",
    "refs": [
     "A:12",
     "A:12.1",
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "topic": "文法",
+   "topic": "Grammars",
    "refs": [
     "A:7",
     "A:11",
@@ -409,7 +409,7 @@
    ]
   },
   {
-   "topic": "形式语言层级",
+   "topic": "Formal Language Hierarchy",
    "refs": [
     "A:3",
     "A:3.3",
@@ -418,7 +418,7 @@
    ]
   }
  ],
- "omitted": "Rich 原书共 26 章：第 1–2 章（为什么学计算理论、字符串与语言）、第 4 章（判定过程与确定性/非确定性的一般讨论）是预备知识；第 10、16、26 章是各部分的总结与文献；第 15 章（上下文无关剖析）、第 11.9 岛文法、11.10 随机上下文无关文法、5.11–5.13（双向转换器、马尔可夫模型/HMM、Büchi 自动机）属应用与自然语言处理专题，不在“正则/上下文无关语言、有限/下推自动机、文法与形式语言层级”范围内；第 17 章以后（图灵机、可判定性、复杂度）归 F.2.2、F.2.3。",
+ "omitted": "Rich's book has 26 chapters in total: Chapters 1-2 (why study theory of computation, strings and languages) and Chapter 4 (decision procedures and general discussion of determinism/nondeterminism) are prerequisites; Chapters 10, 16, and 26 are part summaries and references; Chapter 15 (context-free parsing), 11.9 island grammars, 11.10 stochastic context-free grammars, and 5.11-5.13 (two-way transducers, Markov models/HMMs, Buchi automata) are applications and NLP special topics outside \"regular/context-free languages, finite/pushdown automata, grammars and formal language hierarchy\"; Chapters 17 onward (Turing machines, decidability, complexity) belong to F.2.2 and F.2.3.",
  "notes": "第二轮按办法 2 换了主来源。原主来源 MIT 18.404J 在 OCW 上只有 PPT/PDF 幻灯片（每讲十几张幻灯片，标题零散且常被公式拆断），Sipser 原书 3rd ed. 的出版社目录页（cengage.com）把章—节目录放在前端脚本里，fetch/extract 都只能读到 “Ch 0: Introduction” 及 Part 名，抄不出节标题，所以改用作者 Elaine Rich 在 UT Austin 主页公开的整书 PDF（书站 https://www.cs.utexas.edu/~ear/cs341/automatabook/ 上的 AutomataTheoryBook.pdf，2007 年 1 月草稿），目录在第 3–6 页。原 18.404J 的 8 个讲次已删除：书里从有限自动机到上下文无关语言、判定问题的内容与那 8 讲一一覆盖，保留讲次只会重复。注意原书第 5 章没有 5.1（章内直接起于 5.2）。第 24 章按节点“形式语言层级”只取 24.1、24.2。",
  "checked": {
   "date": "2026-11-01",

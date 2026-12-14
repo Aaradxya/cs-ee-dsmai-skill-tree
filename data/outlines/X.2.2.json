@@ -12,7 +12,7 @@
     "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/calendar/",
     "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/lecture-notes/"
    ],
-   "why": "节点“现有英文学习资源”就是这门 MIT 本科课：课表逐讲列出 26 个专题，并标明每讲属于 Math（线代、概率、随机过程、时间序列、投资组合、因子模型、伊藤微积分、随机微分方程）还是 Applications（VAR 模型、正则化定价与风险模型、大宗商品、组合管理、Black-Scholes 与风险中性定价、外汇执行、信用对冲、HJM、交易对手信用风险），正对节点的“量化建模”与“风控”。"
+   "why": "The node's \"existing English learning resource\" is this MIT undergraduate course: the schedule lists 26 topics lecture-by-lecture and marks whether each lecture belongs to Math (linear algebra, probability, stochastic processes, time series, portfolio theory, factor models, Itô calculus, SDEs) or Applications (VAR models, regularized pricing and risk models, commodities, portfolio management, Black-Scholes and risk-neutral pricing, FX execution, credit hedging, HJM, counterparty credit risk), matching the node's \"quantitative modeling\" and \"risk management.\""
   }
  ],
  "outline": [
@@ -165,7 +165,7 @@
  ],
  "coverage": [
   {
-   "topic": "量化建模",
+   "topic": "Quantitative Modeling",
    "refs": [
     "A:Math",
     "A:2",
@@ -180,10 +180,10 @@
     "A:19",
     "A:20"
    ],
-   "note": "Math 分支给工具链（线代、概率、随机过程 I/II、回归、伊藤微积分、随机微分方程），Applications 分支的 Black-Scholes 与风险中性定价、期权价格与概率对偶性、投资组合理论/因子建模是模型落地。"
+   "note": "The Math branch provides the toolchain (linear algebra, probability, stochastic processes I/II, regression, Itô calculus, SDEs), while Black-Scholes and risk-neutral pricing, option prices and probability duality, and portfolio theory/factor modeling in the Applications branch are the model implementations."
   },
   {
-   "topic": "风控",
+   "topic": "Risk Control",
    "refs": [
     "A:Applications",
     "A:7",
@@ -193,10 +193,10 @@
     "A:24",
     "A:26"
    ],
-   "note": "VAR 模型（第 7 讲）、正则化定价与风险模型（第 10 讲）、大宗商品模型（13）、Quanto 信用对冲（23）、利率与信用的 HJM 模型（24）、交易对手信用风险（26）。"
+   "note": "VAR models (Lecture 7), regularized pricing and risk models (Lecture 10), commodity models (13), Quanto credit hedging (23), HJM models for interest rates and credit (24), and counterparty credit risk (26)."
   }
  ],
- "omitted": "A 未收：课程页的 Syllabus（先修、评分）、Assignments、Projects、Case Studies、Instructor Insights 不是目录内容；26 讲全部收录（Math 13 讲、Applications 13 讲），没有省略的讲次。 B（PFMI）只收了第 1–3 章（导论、关键风险概览、24 条原则中的 8 条），第 4 章（央行与监管当局的职责）及评估方法、披露框架两份配套文件未收；C（OWASP）只收一页榜单，其详细说明页与译版未收。",
+ "omitted": "From A, omitted: Syllabus (prerequisites, grading), Assignments, Projects, Case Studies, Instructor Insights on the course page are not syllabus content; all 26 lectures were included (13 Math lectures, 13 Applications lectures) with no lectures omitted. From B (PFMI), only Chapters 1-3 (introduction, overview of key risks, 8 of the 24 principles) were included; Chapter 4 (responsibilities of central banks and authorities) and the two companion documents (assessment methodology, disclosure framework) were omitted; from C (OWASP), only the single ranking page was included, omitting detailed explanation pages and translations.",
  "notes": "仅计算金融的建模、定价与风险度量，金融科技的支付/账本工程不作为本技能学习目标。",
  "checked": {
   "date": "2026-11-01",

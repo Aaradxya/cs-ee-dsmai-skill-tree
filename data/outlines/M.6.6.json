@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://www.cse.wustl.edu/~jain/queue/index.html"
    ],
-   "why": "一门完整的排队论小课（Raj Jain，华盛顿大学圣路易斯分校），按讲列出排队系统构件与 Kendall 记号、Poisson 与生灭过程、M/M/* 单队列指标、排队网络、操作定律与均值分析，正好对应节点简介；也是节点的英文学习资源。"
+   "why": "A complete mini-course on queueing theory (Raj Jain, Washington University in St. Louis) listing queueing system components and Kendall notation, Poisson and birth-death processes, M/M/* single-queue metrics, queueing networks, and operational laws and mean value analysis by lecture, directly matching the node overview; it is also an English learning resource for the node."
   }
  ],
  "outline": [
@@ -235,49 +235,49 @@
  ],
  "coverage": [
   {
-   "topic": "到达与服务过程",
+   "topic": "Arrival and Service Processes",
    "refs": [
     "A:#1",
     "A:#2"
    ],
-   "note": "指数、Erlang 与超指数分布刻画服务时间，Poisson 与生灭过程刻画到达，PASTA 性质连接两者。"
+   "note": "Exponential, Erlang, and hyperexponential distributions characterize service times, Poisson and birth-death processes characterize arrivals, and the PASTA property connects the two."
   },
   {
-   "topic": "Kendall 记号",
+   "topic": "Kendall's Notation",
    "refs": [
     "A:#1"
    ]
   },
   {
-   "topic": "M/M/1 等单队列模型",
+   "topic": "Single-Queue Models (M/M/1, etc.)",
    "refs": [
     "A:#3"
    ],
-   "note": "M/M/1、M/M/m、M/M/m/B 的队长与等待时间公式；M/G/1、G/G/1 不在这门小课里。"
+   "note": "Queue length and waiting time formulas for M/M/1, M/M/m, and M/M/m/B; M/G/1 and G/G/1 are not in this short course."
   },
   {
-   "topic": "排队网络",
+   "topic": "Queueing Networks",
    "refs": [
     "A:#4"
    ]
   },
   {
-   "topic": "操作定律与均值分析",
+   "topic": "Operational Laws and Mean Value Analysis",
    "refs": [
     "A:#5",
     "A:#6"
    ]
   },
   {
-   "topic": "用排队模型预测系统性能",
+   "topic": "Predicting System Performance with Queueing Models",
    "refs": [
     "A:#4",
     "A:#6"
    ],
-   "note": "中心服务器模型、机器修理工模型与均值分析把排队模型用到计算机系统的响应时间与吞吐量预测上。"
+   "note": "Central server models, machine repairman models, and mean value analysis apply queueing models to predict response time and throughput of computer systems."
   }
  ],
- "omitted": "课程介绍（Goals、Prerequisite、Tentative Schedule、Homeworks、Quiz 0）与重复出现的 Little's Law、Birth-Death Processes 条目未重复收录。",
+ "omitted": "Course overview items (Goals, Prerequisite, Tentative Schedule, Homeworks, Quiz 0) and duplicate entries for Little's Law and Birth-Death Processes were not duplicated.",
  "notes": "2026-11-01 从 M.6.4“时间序列与排队论”拆出，导览图沿用原图里这门课的分支（原来是 M.6.4 的补充来源 B）。页面按讲列主题，条目本身没有编号，ref 一律为空。",
  "checked": {
   "date": "2026-11-01",

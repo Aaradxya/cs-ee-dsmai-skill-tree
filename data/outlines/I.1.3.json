@@ -12,7 +12,7 @@
     "https://link.springer.com/content/pdf/bfm:978-3-662-56509-4/1",
     "https://link.springer.com/book/10.1007/978-3-662-56509-4"
    ],
-   "why": "节点现有英文资源就是这本书的配套站；Springer 出版社官方公开的前置页 PDF（Front Matter）含完整目录（章→节→小节三层），章的排列就是 BPM 生命周期（识别—建模—发现—分析—重设计—系统与执行—监控—企业级 BPM），与节点的“发现、建模、分析、执行、自动化、持续改进”一一对应。"
+   "why": "The companion site of this book is the node's existing English learning resource; Springer's official public Front Matter PDF contains the complete TOC (three levels: chapter -> section -> subsection), where the chapters are arranged along the BPM lifecycle (identification - modeling - discovery - analysis - redesign - systems and execution - monitoring - enterprise BPM), matching one-to-one with the node's \"discovery, modeling, analysis, execution, automation, and continuous improvement.\""
   }
  ],
  "outline": [
@@ -360,7 +360,7 @@
  ],
  "coverage": [
   {
-   "topic": "流程发现",
+   "topic": "Process Discovery",
    "refs": [
     "A:5",
     "A:5.2",
@@ -369,7 +369,7 @@
    ]
   },
   {
-   "topic": "建模",
+   "topic": "Modeling",
    "refs": [
     "A:3",
     "A:3.1",
@@ -379,7 +379,7 @@
    ]
   },
   {
-   "topic": "分析",
+   "topic": "Analysis",
    "refs": [
     "A:6",
     "A:6.1",
@@ -388,7 +388,7 @@
    ]
   },
   {
-   "topic": "执行",
+   "topic": "Execution",
    "refs": [
     "A:9",
     "A:9.2",
@@ -397,7 +397,7 @@
    ]
   },
   {
-   "topic": "自动化",
+   "topic": "Automation",
    "refs": [
     "A:10.1",
     "A:10.2",
@@ -406,7 +406,7 @@
    ]
   },
   {
-   "topic": "持续改进",
+   "topic": "Continuous Improvement",
    "refs": [
     "A:8",
     "A:8.2",
@@ -416,7 +416,7 @@
    ]
   }
  ],
- "omitted": "只收 12 章正文里的相关节：各章 Recap、Solutions to Exercises、Further Exercises、Further Readings（1.5–1.8、2.4–2.7 等）与书末附录 A（Redesign Heuristics）、索引、参考文献未收；各章内更细的小节（如 1.3.1 The Functional Organization、5.4.1 Syntactic Quality and Verification、10.5.1 Variables, Messages, Signals, Errors, and Their Data Types）保持在节一级，未逐条下钻到第三层，以免目录过长。",
+ "omitted": "Only relevant sections in the 12 main chapters were included: chapter Recap, Solutions to Exercises, Further Exercises, Further Readings (1.5-1.8, 2.4-2.7, etc.), back-matter Appendix A (Redesign Heuristics), Index, and Bibliography were omitted; finer subsections within chapters (e.g., 1.3.1 The Functional Organization, 5.4.1 Syntactic Quality and Verification, 10.5.1 Variables, Messages, Signals, Errors, and Their Data Types) were kept at the section level without drilling down to a third level to avoid an overly long TOC.",
  "notes": "本轮按“目录太平”的第 1/2 种做法加深：本书是节点现有资源，配套站 fundamentals-of-bpm.org 不列章节，改用 Springer 官方公开的前置页（Front Matter）PDF 的完整三层目录，把 12 个章分支补上 49 个节。PDF 提取在单词内插了空格（如“Ingredientsof a Business Process”“Fle xible System Inte gration”），条目已按正确拼写录入；核对脚本忽略空格，因此仍能逐条对上原文。",
  "checked": {
   "date": "2026-11-01",

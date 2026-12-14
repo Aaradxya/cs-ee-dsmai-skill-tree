@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.jirka.org/ra/realanal.pdf"
    ],
-   "why": "节点“现有英文学习资源”MIT 18.100A 的指定教材就是这本（课程 syllabus 写明 Textbook: Lebl, Basic Analysis I），作者官网公开整书 PDF，目录按“实数—数列与级数—连续—导数—黎曼积分—函数序列—度量空间”分章分节，实数完备性、函数序列、极限交换与积分理论都在其中。"
+   "why": "The assigned textbook for the node's \"existing English learning resource\" MIT 18.100A is this book (the course syllabus specifies Textbook: Lebl, Basic Analysis I); the author's official site publishes the full-book PDF, with the TOC divided into chapters and sections on \"real numbers - sequences and series - continuity - derivatives - Riemann integration - sequences of functions - metric spaces,\" covering completeness of the reals, sequences of functions, interchange of limits, and integration theory."
   }
  ],
  "outline": [
@@ -249,41 +249,41 @@
  ],
  "coverage": [
   {
-   "topic": "实数完备性",
+   "topic": "Completeness of Real Numbers",
    "refs": [
     "A:1.2",
     "A:2.3",
     "A:2.4",
     "A:7.4"
    ],
-   "note": "1.2 用最小上界性（least upper bound property）刻画实数；2.3 的上/下极限与 2.4 的柯西数列是完备性的序列等价形式；7.4 在一般度量空间里重讲完备性。"
+   "note": "1.2 characterizes the real numbers via the least upper bound property; limsup/liminf in 2.3 and Cauchy sequences in 2.4 are sequential equivalents of completeness; 7.4 revisits completeness in general metric spaces."
   },
   {
-   "topic": "函数序列",
+   "topic": "Sequences of Functions",
    "refs": [
     "A:6.1"
    ],
-   "note": "6.1 区分逐点收敛与一致收敛，给出一致收敛的判别与例子。"
+   "note": "6.1 distinguishes pointwise convergence from uniform convergence and gives criteria and examples for uniform convergence."
   },
   {
-   "topic": "收敛交换",
+   "topic": "Converged Switching",
    "refs": [
     "A:6.2"
    ],
-   "note": "6.2 Interchange of limits 讨论在一致收敛下交换极限、积分与求导的次序。"
+   "note": "6.2 Interchange of limits discusses interchanging the order of limits, integration, and differentiation under uniform convergence."
   },
   {
-   "topic": "积分理论",
+   "topic": "Integration Theory",
    "refs": [
     "A:5.1",
     "A:5.2",
     "A:5.3",
     "A:5.5"
    ],
-   "note": "5.1 给黎曼积分的定义（上和/下和与可积性），5.2 是线性性、单调性等性质，5.3 微积分基本定理，5.5 反常积分。"
+   "note": "5.1 gives the definition of the Riemann integral (upper/lower sums and integrability), 5.2 covers properties such as linearity and monotonicity, 5.3 covers the Fundamental Theorem of Calculus, and 5.5 covers improper integrals."
   },
   {
-   "topic": "为现代分析提供严谨基础",
+   "topic": "Providing Rigorous Foundations for Modern Analysis",
    "refs": [
     "A:1",
     "A:2",
@@ -293,10 +293,10 @@
     "A:6",
     "A:7"
    ],
-   "note": "整本书按严格的 ε-δ 与集合论方式重建微积分：实数构造 → 数列/级数 → 连续 → 导数 → 积分 → 函数序列 → 度量空间。"
+   "note": "The entire book reconstructs calculus using rigorous ε-δ and set-theoretic methods: construction of the reals -> sequences/series -> continuity -> derivatives -> integrals -> sequences of functions -> metric spaces."
   }
  ],
- "omitted": "Lebl 第 0 章（Introduction：About this book、About analysis、Basic set theory）是预备与集合论约定，未收；Further Reading、Index、List of Notation 未收。第 4 章（导数）虽不是节点简介的重点，但它是“严谨化微积分”链条上的一环，保留。",
+ "omitted": "Chapter 0 of Lebl (Introduction: About this book, About analysis, Basic set theory) is preliminary and set-theory conventions and was omitted; Further Reading, Index, and List of Notation were omitted. Although Chapter 4 (derivatives) is not the focus of the node summary, it is part of the \"rigorous calculus\" chain and was kept.",
  "notes": "节点“现有英文学习资源”是 MIT 18.100A，其 Lecture Notes and Readings 页是按 Week 1–Week 11 组织的逐讲清单（每讲有标题但没有章/节层级），所以导览图改用该课 syllabus 指定的教材 Lebl《Basic Analysis I》的作者官网公开 PDF 目录，章=章、叶=节，结构与课程内容一一对应。课程页：https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/ 。PDF 是 version 6.3，页内日期 May 15, 2026。",
  "checked": {
   "date": "2026-11-01",

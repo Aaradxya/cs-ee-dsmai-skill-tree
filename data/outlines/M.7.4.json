@@ -23,7 +23,7 @@
     "https://yuxinchen2020.github.io/ele522_optimization/lectures/variance_reduction.pdf",
     "https://yuxinchen2020.github.io/ele522_optimization/lectures/quasi_Newton.pdf"
    ],
-   "why": "节点现有英文资源：Princeton 研究生课，12 份官方讲义 PDF 每份开头都有 Outline 页列出讲内各节，逐讲补上小节后即可看到随机梯度、方差缩减与收敛分析的内部结构。"
+   "why": "Existing English learning resource for the node: Princeton graduate course where each of the 12 official lecture note PDFs begins with an Outline page listing sections within the lecture; supplementing subsections lecture-by-lecture reveals the internal structure of stochastic gradients, variance reduction, and convergence analysis."
   },
   {
    "key": "B",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://link.springer.com/book/10.1007/978-1-4614-0237-4"
    ],
-   "why": "补“随机规划”：ELE522 是数据科学侧的随机算法课，不讲随机规划建模（两阶段/多阶段补偿、样本平均近似），这本 Springer 教材是该主题的标准教科书。"
+   "why": "Supplements \"stochastic programming\": ELE522 is a data-science-oriented randomized algorithms course and does not cover stochastic programming modeling (two-stage/multistage recourse, sample average approximation); this Springer textbook is the standard textbook on the subject."
   }
  ],
  "outline": [
@@ -458,32 +458,32 @@
  ],
  "coverage": [
   {
-   "topic": "随机梯度",
+   "topic": "Stochastic Gradient",
    "refs": [
     "A:#10",
     "A:#1",
     "A:#11"
    ],
-   "note": "第 10 讲 Stochastic gradient methods 的主节即“随机梯度下降（随机逼近）”+“收敛性分析”+“迭代平均降方差”；第 1 讲讲清梯度法在二次/强凸/凸/非凸四类问题上的框架，第 11 讲是随机梯度的方差缩减版本。"
+   "note": "The main sections of Lecture 10 (Stochastic gradient methods) cover stochastic gradient descent (stochastic approximation), convergence analysis, and variance reduction via iterate averaging; Lecture 1 lays out the framework of gradient methods across quadratic, strongly convex, convex, and non-convex problems, and Lecture 11 covers variance-reduced variants of stochastic gradient."
   },
   {
-   "topic": "随机逼近",
+   "topic": "Stochastic Approximation",
    "refs": [
     "A:#10",
     "A:#3"
    ],
-   "note": "ELE522 用“随机优化/随机梯度”的现代叫法，Robbins-Monro 随机逼近只作为 SGD 一节里的别名出现（“Stochastic gradient descent (stochastic approximation)”），没有单列章节；第 3 讲的次梯度/投影次梯度是随机逼近的另一条路线。"
+   "note": "ELE522 uses the modern terminology \"stochastic optimization / stochastic gradient\", with Robbins–Monro stochastic approximation appearing only as an alias in the SGD section (\"Stochastic gradient descent (stochastic approximation)\") rather than as a standalone chapter; subgradients/projected subgradients in Lecture 3 represent another route to stochastic approximation."
   },
   {
-   "topic": "方差缩减",
+   "topic": "Variance Reduction",
    "refs": [
     "A:#11",
     "A:#10"
    ],
-   "note": "第 11 讲按 SVRG / SARAH / SDCA 三条路线组织，每个算法下面直接挂“强凸/非凸收敛性分析”；第 10 讲的“Reducing variance via iterate averaging”是更基础的降方差手段。"
+   "note": "Lecture 11 is organized along three tracks—SVRG / SARAH / SDCA—with strongly convex and non-convex convergence analysis directly under each algorithm; 'Reducing variance via iterate averaging' in Lecture 10 is a more basic variance-reduction technique."
   },
   {
-   "topic": "随机规划",
+   "topic": "Stochastic Programming",
    "refs": [
     "B:#1",
     "B:#2",
@@ -491,7 +491,7 @@
    ]
   },
   {
-   "topic": "收敛分析",
+   "topic": "Convergence Analysis",
    "refs": [
     "A:#10",
     "A:#11",
@@ -500,10 +500,10 @@
     "A:#7",
     "B:#3"
    ],
-   "note": "A 的每份讲义末尾都有 Convergence analysis 一节（第 4、5、6、7 讲都有同名小节），第 10、11 讲给随机梯度的收敛速率；随机规划侧的收敛性（样本平均近似的收敛）在 B 第 3 部分。"
+   "note": "Every lecture note in A ends with a Convergence analysis section (Lectures 4, 5, 6, and 7 all have identically titled subsections), and Lectures 10 and 11 give convergence rates for stochastic gradient; convergence on the stochastic programming side (convergence of sample average approximation) is in Part 3 of B."
   }
  ],
- "omitted": "ELE522 的作业、项目页与课程信息页已略；B 书 Front Matter、Back Matter（前言、索引、参考文献）未收，其余建模与求解章节保留在三个部分内未再细分。",
+ "omitted": "Homework, project pages, and course info pages of ELE522 were skipped; Front Matter and Back Matter (preface, index, references) of Book B were omitted, and the remaining modeling and solving chapters were kept within the three parts without further subdivision.",
  "notes": "本轮按做法 1 加深：ELE522 的讲义页仍是 12 条平铺讲次，但每份讲义 PDF 开头都有 Outline 页，本轮把这 12 份 PDF 的 Outline 各节抄成分支的 items（PDF 已放进 A 的 toc_urls，可逐条核对）。第 12 讲 Quasi-Newton 没有 Outline 页，用的是幻灯片里的一级标题（Newton's method、Quasi-Newton methods、Criterion for choosing Ht、Secant equation、BFGS、Local superlinear convergence、L-BFGS 等）。分支仍按讲次排列（ref 留空，coverage 用 A:#序号 指向），因为讲义页本身没有编号与单元分组。",
  "checked": {
   "date": "2026-11-01",

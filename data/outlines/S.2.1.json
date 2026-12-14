@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/pages/lecture-notes/"
    ],
-   "why": "节点现有英文资源就是这门课；OCW 的 lecture notes 目录逐讲列出主题，控制流劫持、缓冲区溢出防护、权限分离、能力、沙箱正好覆盖操作系统防护、内存安全、权限与隔离四块。"
+   "why": "This course is the node's existing English learning resource; OCW's lecture notes TOC lists topics lecture-by-lecture, where control-flow hijacking, buffer overflow defenses, privilege separation, capabilities, and sandboxing cover the four blocks of OS protection, memory safety, privileges, and isolation."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://hsc-research.org/hwsec.html"
    ],
-   "why": "补 6.858（2014 年版）没有的两块：可信执行（Session 11 讲硬件信任根、隔离执行、密钥生命周期）与固件/可信启动（Session 12 讲固件认证、度量启动、远程证明、防回滚）。"
+   "why": "Supplements two blocks missing from 6.858 (2014 edition): trusted execution (Session 11 covers hardware root of trust, isolated execution, and key lifecycle) and firmware/trusted boot (Session 12 covers firmware authentication, measured boot, remote attestation, and anti-rollback)."
   }
  ],
  "outline": [
@@ -88,63 +88,63 @@
  ],
  "coverage": [
   {
-   "topic": "操作系统防护",
+   "topic": "OS Hardening",
    "refs": [
     "A:4",
     "A:6",
     "A:7"
    ],
-   "note": "A 侧没有以“操作系统防护”为题的讲，防护机制按机制拆开讲：权限分离（L4）、能力（L6）、沙箱（L7）；A:1 的威胁模型是这些机制的前提。"
+   "note": "A has no lecture titled \"OS protection\"; protection mechanisms are split by mechanism: privilege separation (L4), capabilities (L6), and sandboxing (L7); the threat model in A:1 is the prerequisite for these mechanisms."
   },
   {
-   "topic": "内存安全",
+   "topic": "Memory Safety",
    "refs": [
     "A:2",
     "A:3"
    ],
-   "note": "L2 Control Hijacking Attacks 讲攻击面（栈溢出、整数溢出、format string、use-after-free），L3 Buffer Overflow Exploits and Defenses 讲防护（栈保护、NX、ASLR、CFI）。"
+   "note": "L2 Control Hijacking Attacks covers the attack surface (stack overflows, integer overflows, format strings, use-after-free), and L3 Buffer Overflow Exploits and Defenses covers mitigations (stack canaries, NX, ASLR, CFI)."
   },
   {
-   "topic": "权限",
+   "topic": "Permissions / Privileges",
    "refs": [
     "A:4",
     "A:6"
    ],
-   "note": "L4 Privilege Separation（setuid、守护进程拆分）与 L6 Capabilities（能力代替全权）是两讲完整的权限机制。"
+   "note": "L4 Privilege Separation (setuid, daemon splitting) and L6 Capabilities (capabilities instead of full privileges) are two complete lectures on privilege mechanisms."
   },
   {
-   "topic": "隔离",
+   "topic": "Isolation",
    "refs": [
     "A:7",
     "B:Session 11"
    ],
-   "note": "软件隔离看 L7 Sandboxing Native Code（系统调用拦截、SFI）；硬件支持的隔离执行在 B 的 Session 11 里讲。"
+   "note": "For software isolation, see L7 Sandboxing Native Code (system call interposition, SFI); hardware-assisted isolated execution is covered in B's Session 11."
   },
   {
-   "topic": "可信执行",
+   "topic": "Trusted Execution",
    "refs": [
     "B:Session 11"
    ],
-   "note": "B 的 Session 11 Roots of trust and the key lifecycle 明确讲 immutable first code、isolated execution、device identity、密钥供给/派生/存储/零化与生命周期状态。"
+   "note": "Session 11 Roots of trust and the key lifecycle in B explicitly covers immutable first code, isolated execution, device identity, key provisioning/derivation/storage/zeroization, and lifecycle states."
   },
   {
-   "topic": "固件",
+   "topic": "Firmware",
    "refs": [
     "B:Session 12"
    ],
-   "note": "B 的 Session 12 讲 firmware authentication、measurements and event logs、authenticated updates、rollback protection；A（2014 年版 6.858）没有固件相关的讲。"
+   "note": "Session 12 of B covers firmware authentication, measurements and event logs, authenticated updates, and rollback protection; A (the 2014 edition of 6.858) has no firmware-related lectures."
   },
   {
-   "topic": "系统加固",
+   "topic": "System Hardening",
    "refs": [
     "A:3",
     "A:7",
     "B:Session 12"
    ],
-   "note": "“加固”在 A 里体现为逐项缓解措施（L3 的溢出防护、L7 的沙箱与系统调用过滤），在 B 里体现为固件侧的认证更新与防回滚；两个来源都没有以“系统加固/基线配置”为题的章节，CIS Benchmark 式的配置基线未收。"
+   "note": "\"Hardening\" appears in A as individual mitigations (overflow protections in L3, sandboxing and syscall filtering in L7) and in B as firmware-side authenticated updates and rollback protection; neither source has a chapter titled \"system hardening / baseline configuration\", and CIS Benchmark-style configuration baselines are not included."
   }
  ],
- "omitted": "A 只收 6.858 里属于系统安全的 6 讲（L1–L4、L6、L7）；同课其余讲次未收：L5 与 L22 是客座讲座（无讲义），L8–L11（Web 安全模型、Web 应用加固、符号执行、Ur/Web）属 Web 安全，L12–L14（Network Security、Network Protocols、SSL and HTTPS）属网络安全的 S.2.2，L15 医疗软件、L16 侧信道、L17 用户认证、L18 隐私浏览、L19 匿名通信、L20 移动手机安全、L21 数据追踪、L23 安全经济学分属其他节点。B 只从这门硬件安全课里取 Session 11、12 两节，其余 28 节（密码硬件、PQC 硬件、PUF、侧信道、故障注入、木马、逆向与逻辑锁定等）留给 S.2.5。",
+ "omitted": "From A, only 6 lectures in 6.858 belonging to systems security (L1-L4, L6, L7) were included; other lectures in the same course were omitted: L5 and L22 are guest lectures (no lecture notes), L8-L11 (Web security model, Web app hardening, symbolic execution, Ur/Web) belong to Web security, L12-L14 (Network Security, Network Protocols, SSL and HTTPS) belong to network security S.2.2, L15 medical software, L16 side channels, L17 user authentication, L18 private browsing, L19 anonymous communication, L20 mobile phone security, L21 data tracking, and L23 security economics belong to other nodes. From B, only Sessions 11 and 12 were taken from this hardware security course, leaving the remaining 28 sessions (cryptographic hardware, PQC hardware, PUF, side channels, fault injection, Trojans, reverse engineering, logic locking, etc.) to S.2.5.",
  "notes": "A 的 lecture notes 页面用 LEC # 编号（1–24），所以分支 ref 用讲次号；OCW 把这门课标为 Graduate 层次，但节点现有英文资源就是它（节点入门层 D2），因此照用，若需要更浅的入门可参考 CS161（见 S.1.1、S.2.2）。B 的页面把讲次写成“Session 11 Tuesday, September 29: Roots of trust and the key lifecycle”，我去掉日期只留主题作为 title，ref 用 Session 编号。 本轮（deepen-6）试了第 1、2 两种做法都没成：(1) 同一门课的官方讲义——OCW 上 6.858 的 lecture notes 是逐讲正文 PDF（MIT6_858F14_lec*.pdf），用 research_tool 打开 lec2/lec4/lec7 核对过，正文是纯散文、只用全大写小标题（如 “REVIEW OF BUFFER OVERFLOW ATTACKS”）、没有编号小节，且首页多栏排版抽取后是乱序的，拿不出可靠的“节”目录；后续课程 6.5660（css.csail.mit.edu/6.5660/2024/）的课表只挂阅读材料、不挂讲义。(2) 换标准教材——Ross Anderson《Security Engineering》3rd ed 的第 4 章 System security 最贴合本节点，但本轮剩余额度与时间不允许把六个分支按该章的章→节目录重做一遍并逐条核对，故保持原样：八条分支仍是讲级/节级混排，B 的两条是 Session 级。",
  "checked": {
   "date": "2026-11-01",

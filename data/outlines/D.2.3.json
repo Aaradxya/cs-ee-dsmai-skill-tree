@@ -13,7 +13,7 @@
     "https://nlp.stanford.edu/IR-book/html/htmledition/irbook.html",
     "https://nlp.stanford.edu/IR-book/information-retrieval-book.html"
    ],
-   "why": "节点现有英文资源（Stanford CS276）在主页上把这本书列为 Required textbook，并逐讲标注读哪几章（IIR chapter 1/2/4/5/6/7/8/11/20/21），所以这本书的目录就是这门课的详细教学大纲；书是作者与出版社公开的官方在线版（PDF + HTML 全书），章节最细、最权威。"
+   "why": "The node's existing English learning resource (Stanford CS276) lists this book as the Required textbook on its homepage and specifies which chapters to read for each lecture (IIR chapter 1/2/4/5/6/7/8/11/20/21), making this book's TOC the detailed syllabus for the course; the book is the official online edition made public by the authors and publisher (full-book PDF + HTML), with the finest and most authoritative chapter structure."
   },
   {
    "key": "B",
@@ -26,7 +26,7 @@
     "http://infolab.stanford.edu/~ullman/mmds/preface.pdf",
     "http://www.mmds.org/"
    ],
-   "why": "补两块 IIR（2008）没有的内容：①近似最近邻/局部敏感哈希（Ch4 Finding Similar Items 的第 3 章），即现代稠密向量检索的索引算法；②推荐系统（Ch9 Recommendation Systems），节点标题里的“推荐基础设施”。MMDS 是 Stanford CS246 的官方教材，作者站点按出版社授权免费提供全书 PDF。"
+   "why": "Supplements two blocks absent from IIR (2008): (1) approximate nearest neighbors / locality-sensitive hashing (Chapter 3 of Ch4 Finding Similar Items), i.e., the indexing algorithm for modern dense vector retrieval; (2) recommender systems (Ch9 Recommendation Systems), the \"recommendation infrastructure\" in the node title. MMDS is the official textbook for Stanford CS246, with the full-book PDF freely provided on the authors' site by publisher permission."
   }
  ],
  "outline": [
@@ -391,7 +391,7 @@
  ],
  "coverage": [
   {
-   "topic": "倒排索引",
+   "topic": "Inverted Indexes",
    "refs": [
     "A:1.2",
     "A:2.2",
@@ -401,10 +401,10 @@
     "A:4",
     "A:5"
    ],
-   "note": "IIR 第 1–5 章就是倒排索引的完整链路：1.2 建索引、2.2 词项规范化/词干化后的词表、2.3 跳表指针加速求交、2.4 位置索引与短语查询、3.1 词典查找结构、第 4 章各种索引构建算法（含分布式）、第 5 章词典与倒排记录压缩。"
+   "note": "Chapters 1–5 of IIR form the complete inverted index pipeline: 1.2 building the index, 2.2 vocabulary after term normalization/stemming, 2.3 skip pointers to speed up intersection, 2.4 positional indexes and phrase queries, 3.1 dictionary lookup structures, Chapter 4 index construction algorithms (including distributed), and Chapter 5 dictionary and postings compression."
   },
   {
-   "topic": "排序",
+   "topic": "Sorting / Ranking",
    "refs": [
     "A:6.2",
     "A:6.3",
@@ -414,20 +414,20 @@
     "A:11.4",
     "A:7.1"
    ],
-   "note": "tf-idf 与向量空间打分（6.2–6.4）、概率排序原理与二值独立模型、Okapi BM25（11.2–11.4）、以及在线打分时的高效 top-K（7.1 非精确 top K、索引消除、冠军列表、静态质量分、影响因子排序、聚类剪枝）。"
+   "note": "tf-idf and vector-space scoring (6.2–6.4), probability ranking principle, binary independence model, and Okapi BM25 (11.2–11.4), as well as efficient top-K during online scoring (7.1 inexact top K, index elimination, champion lists, static quality scores, impact-ordered postings, cluster pruning)."
   },
   {
-   "topic": "向量检索",
+   "topic": "Vector Retrieval",
    "refs": [
     "A:6.3",
     "A:6.4",
     "B:3.4",
     "B:3.6"
    ],
-   "note": "词项向量空间的检索打分在 A 的 6.3（向量空间模型、点积、查询向量、计算向量得分）与 6.4（各种 tf-idf 变体与长度归一化）；词嵌入/稠密向量的近似最近邻索引 IIR（2008）没有，用 B 的局部敏感哈希（3.4 分带技术、3.6 局部敏感函数理论）补。"
+   "note": "Term vector space retrieval scoring is in A's 6.3 (vector space model, dot product, query vectors, computing vector scores) and 6.4 (tf-idf variants and length normalization); IIR (2008) lacks approximate nearest neighbor indexing for word embeddings / dense vectors, which is supplemented by B's locality-sensitive hashing (3.4 banding technique, 3.6 theory of locality-sensitive functions)."
   },
   {
-   "topic": "检索评估",
+   "topic": "Retrieval Evaluation",
    "refs": [
     "A:8.1",
     "A:8.2",
@@ -437,27 +437,27 @@
     "A:8.6",
     "A:8.7"
    ],
-   "note": "第 8 章整章：评价指标与 Cranfield 范式（8.1）、标准测试集（8.2）、无序结果的 precision/recall（8.3）、排序结果的 MAP/NDCG（8.4）、相关性判定与 kappa（8.5）、系统质量与用户效用（8.6）、结果摘要（8.7）。"
+   "note": "All of Chapter 8: evaluation metrics and the Cranfield paradigm (8.1), standard test collections (8.2), precision/recall for unranked results (8.3), MAP/NDCG for ranked results (8.4), relevance judgments and kappa (8.5), system quality and user utility (8.6), and result snippets (8.7)."
   },
   {
-   "topic": "在线服务",
+   "topic": "Online Serving",
    "refs": [
     "A:7.1",
     "A:7.2",
     "A:20.3",
     "A:20.4"
    ],
-   "note": "7.1 讲在线查询时怎么把打分算得足够快，7.2 讲一个完整检索系统的组件（分层索引、查询词邻近度、解析与打分函数、集成）；20.3 索引的分发部署与 20.4 连通性服务器补大规模部署侧。"
+   "note": "7.1 covers how to compute scores fast enough during online queries, and 7.2 covers components of a complete retrieval system (tiered indexes, query term proximity, parsing and scoring functions, integration); 20.3 distributed indexing and 20.4 connectivity servers supplement the large-scale deployment side."
   },
   {
-   "topic": "推荐基础设施",
+   "topic": "Recommendation Infrastructure",
    "refs": [
     "B:9"
    ],
-   "note": "节点标题含“推荐”，简介里没单列。IIR 无推荐系统内容，用 B 第 9 章补（效用矩阵、基于内容、协同过滤、UV 分解、Netflix 评测）；推荐系统的在线服务/召回漏斗是工程话题，两本书都没有专门章节。"
+   "note": "The node title includes 'recommendation', which is not listed separately in the overview. IIR has no recommender systems content, so Chapter 9 of B is used to supplement it (utility matrix, content-based, collaborative filtering, UV decomposition, Netflix evaluation); online serving / retrieval funnels for recommender systems are engineering topics with no dedicated chapter in either book."
   }
  ],
- "omitted": "A（IIR）未收：第 9 章相关反馈与查询扩展、第 10 章 XML 检索、第 12 章语言模型检索（属检索模型细节，排序主线已由 6/11 章覆盖）、第 13–17 章文本分类与聚类（属机器学习，另有节点）、第 18 章矩阵分解与 LSI、第 19 章 Web 搜索概况、第 21 章链接分析（PageRank/HITS，属网页排序与图算法）——这些超出“倒排索引—排序—评估—在线服务”这条基础设施主线；第 20 章只收了 20.3/20.4 两节，抓取器与 URL 前沿（20.1–20.2）未收；每章末尾的 References and further reading、Exercises 也不算目录条目。B（MMDS）只收第 3 章（缺 3.7–3.10 的 LSH 其他距离族、应用与高度相似项方法）与第 9 章，其中 9.x 的 Exercises 条目未收。",
+ "omitted": "Omitted from A (IIR): Chapter 9 relevance feedback and query expansion, Chapter 10 XML retrieval, Chapter 12 language models for IR (retrieval model details; ranking main line is covered by Chapters 6/11), Chapters 13-17 text classification and clustering (machine learning, covered in other nodes), Chapter 18 matrix decompositions and LSI, Chapter 19 Web search basics, Chapter 21 link analysis (PageRank/HITS, web ranking and graph algorithms) -- these exceed the infrastructure main line of \"inverted index - ranking - evaluation - online serving\"; from Chapter 20 only 20.3/20.4 were included, omitting crawling and URL frontier (20.1-20.2); end-of-chapter References and further reading and Exercises are not TOC entries. From B (MMDS), only Chapter 3 (omitting 3.7-3.10 on other LSH distance families, applications, and high-similarity methods) and Chapter 9 were included, omitting 9.x Exercises.",
  "notes": "两点说明：(1) 选 IIR 作为主来源，是因为 CS276 主页把 IIR 写成 Required textbook 并逐讲标注章节（“IIR chapter 1/2/4/5/6/7/8/11/20/21”），课程 schedule 与书目录是同一份材料；章节号、节号与标题全部照官方在线版 PDF（irbookprint.pdf，2009-04-01 版）的 Contents 抄录。(2) B 的目录取自作者站点 mmds.org 第 3 版表格里链接的 preface.pdf，该 PDF 正文的版权年份是 2014（第 2 版），第 1–12 章章节名与站上第 3 版表列章节名一致（第 3 版只新增第 13 章神经网络），故本节目录按该 PDF 抄录；mmds.org 首页文本用于核对章名。",
  "checked": {
   "date": "2026-11-01",

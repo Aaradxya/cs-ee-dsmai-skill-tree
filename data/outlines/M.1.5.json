@@ -22,7 +22,7 @@
     "https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series",
     "https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series"
    ],
-   "why": "节点“现有英文学习资源”就是这本书第 5 章：OpenStax 官方开放本科教材，第 5 章（数列与级数：收敛判别、交错级数、比值/根值）与第 6 章（幂级数、泰勒级数）正好是节点简介里的数项级数与幂级数部分，章→节→小节的三层目录都在公开页面上。"
+   "why": "This is the node's \"existing English learning resource,\" Chapter 5 of this book: OpenStax's official open undergraduate textbook, where Chapter 5 (sequences and series: convergence tests, alternating series, ratio/root tests) and Chapter 6 (power series, Taylor series) correspond to the numerical series and power series parts in the node overview, with the three-level chapter -> section -> subsection TOC available on the public pages."
   },
   {
    "key": "B",
@@ -34,7 +34,7 @@
    "toc_urls": [
     "https://www.jirka.org/ra/realanal.pdf"
    ],
-   "why": "补“一致收敛与逐项运算”：OpenStax 微积分教材不涉及一致收敛，Lebl 这本实分析教材第 6 章专门讲函数序列的一致收敛与极限交换（MIT 18.100A 的指定教材）。"
+   "why": "Supplements \"uniform convergence and term-by-term operations\": the OpenStax calculus textbook does not cover uniform convergence, whereas Chapter 6 of Lebl's real analysis textbook specifically covers uniform convergence of sequences of functions and interchange of limits (the assigned textbook for MIT 18.100A)."
   }
  ],
  "outline": [
@@ -290,7 +290,7 @@
  ],
  "coverage": [
   {
-   "topic": "数项级数",
+   "topic": "Infinite Series of Numbers",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -299,41 +299,41 @@
     "A:5.5",
     "A:5.6"
    ],
-   "note": "5.1 数列与极限是基础；5.2 给级数（部分和）、调和级数与收敛级数的代数性质；5.3–5.6 是四个收敛判别法（发散/积分与 p 级数、比较、交错、比值/根值）。"
+   "note": "5.1 sequences and limits provide the foundation; 5.2 gives series (partial sums), the harmonic series, and algebraic properties of convergent series; 5.3–5.6 cover four convergence tests (divergence/integral and p-series, comparison, alternating series, ratio/root)."
   },
   {
-   "topic": "函数项级数",
+   "topic": "Series of Functions",
    "refs": [
     "A:6.1",
     "B:6"
    ],
-   "note": "A:6.1 把幂级数看成函数的级数展开（以多项式逼近函数）；B:6 才是系统的“函数序列/函数项级数”理论。"
+   "note": "A:6.1 treats power series as series expansions of functions (approximating functions with polynomials); B:6 covers the systematic theory of \"sequences and series of functions\"."
   },
   {
-   "topic": "幂级数",
+   "topic": "Power Series",
    "refs": [
     "A:6.1",
     "A:6.2"
    ],
-   "note": "6.1 讲幂级数的形式、收敛区间与收敛半径、把函数写成幂级数；6.2 讲幂级数的代数运算（组合、乘法）与由已知级数构造新级数。"
+   "note": "6.1 covers the form of power series, interval and radius of convergence, and representing functions as power series; 6.2 covers algebraic operations on power series (composition, multiplication) and constructing new series from known ones."
   },
   {
-   "topic": "一致收敛",
+   "topic": "Uniform Convergence",
    "refs": [
     "B:6.1"
    ],
-   "note": "OpenStax 只在 6.3 讨论泰勒级数在区间上收敛，没有一致收敛的定义；由补充分支 B:6.1 承担。"
+   "note": "OpenStax only discusses convergence of Taylor series on an interval in 6.3, without defining uniform convergence; handled by supplemental branch B:6.1."
   },
   {
-   "topic": "逐项运算",
+   "topic": "Elementwise Operations",
    "refs": [
     "A:6.2",
     "B:6.2"
    ],
-   "note": "A:6.2 的幂级数性质给出“收敛半径内可逐项求导、逐项积分、逐项相加相乘”；B:6.2 给出一般函数项级数在一致收敛下交换极限/积分/导数的定理。"
+   "note": "Properties of power series in A:6.2 give \"term-by-term differentiation, integration, addition, and multiplication within the radius of convergence\"; B:6.2 gives theorems for interchanging limits/integrals/derivatives for general series of functions under uniform convergence."
   }
  ],
- "omitted": "OpenStax 第 5、6 章的 Introduction、Key Terms、Key Equations、Review Exercises 未收；书内各 Example 的小标题（如 “Using the divergence test”“Approximating sin x Using Maclaurin Polynomials”）是例题标题，不是节内小节，未收。该书第 1–4 章（积分、积分应用、积分技巧、微分方程）与本节点无关，未收。Lebl 第 6 章只收 6.1–6.2，6.3（Picard's theorem，常微分方程存在性）未收；Lebl 其余各章未收。",
+ "omitted": "Introduction, Key Terms, Key Equations, and Review Exercises of OpenStax Chapters 5 and 6 were omitted; Example subheadings in the book (such as \"Using the divergence test\", \"Approximating sin x Using Maclaurin Polynomials\") are example titles rather than subsections and were omitted. Chapters 1-4 of that book (integration, applications of integration, integration techniques, differential equations) are unrelated to this node and were omitted. From Lebl Chapter 6, only 6.1-6.2 were included, omitting 6.3 (Picard's theorem, existence for ODEs); remaining chapters of Lebl were omitted.",
  "notes": "A 的 toc_urls 同时列了两章的 Introduction 页（章级 Chapter Outline）与 10 个节的页面（节内小节标题），第三层条目全部来自节页面正文里的小节标题。OpenStax 的页内小节没有编号，所以节内小标题的 ref 留空。B 用整书 PDF（作者官网公开版本，version 6.3，PDF 标注 May 15, 2026）的目录页核对。",
  "checked": {
   "date": "2026-11-01",

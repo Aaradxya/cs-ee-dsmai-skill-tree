@@ -12,7 +12,7 @@
     "https://www.stat.cmu.edu/~larry/=sml/",
     "https://www.stat.cmu.edu/~larry/=sml/syllabus.pdf"
    ],
-   "why": "节点“现有英文学习资源”本身，CMU 统计系研究生课，课程大纲的 Topics 带编号和字母分项，集中不等式、偏差-方差、极小极大、非参数推断、高维方法（Lasso/岭回归）与维数约简都在里面，正对节点的五个知识点。"
+   "why": "The node's \"existing English learning resource\" itself, a CMU Statistics graduate course whose syllabus Topics have numbered and lettered sub-items covering concentration inequalities, bias-variance, minimax, nonparametric inference, high-dimensional methods (Lasso/ridge regression), and dimensionality reduction, directly matching the node's five knowledge points."
   }
  ],
  "outline": [
@@ -181,14 +181,14 @@
  ],
  "coverage": [
   {
-   "topic": "集中不等式",
+   "topic": "Concentration Inequalities",
    "refs": [
     "A:1(b)"
    ],
-   "note": "大纲只在“导论与复习”里列了 concentration 一项，具体的不等式（Hoeffding、Bernstein、矩阵集中）在课程的 Review 讲义与 36-705 里展开。"
+   "note": "The syllabus only lists concentration as an item under \"Introduction and Review\"; specific inequalities (Hoeffding, Bernstein, matrix concentration) are developed in the course's Review notes and in 36-705."
   },
   {
-   "topic": "稀疏性",
+   "topic": "Sparsity",
    "refs": [
     "A:3",
     "A:3(b)",
@@ -196,17 +196,17 @@
    ]
   },
   {
-   "topic": "一致性",
+   "topic": "Consistency",
    "refs": [
     "A:2",
     "A:2(a)",
     "A:2(b)",
     "A:6"
    ],
-   "note": "非参数密度/回归估计的相合性在 2(a)、2(b)，极小极大下界在 Topic 6。"
+   "note": "Consistency of nonparametric density/regression estimation is in 2(a) and 2(b); minimax lower bounds are in Topic 6."
   },
   {
-   "topic": "风险界",
+   "topic": "Risk Bounds",
    "refs": [
     "A:1(c)",
     "A:1(d)",
@@ -214,7 +214,7 @@
    ]
   },
   {
-   "topic": "高维估计",
+   "topic": "High-Dimensional Estimation",
    "refs": [
     "A:3",
     "A:3(a)",
@@ -223,7 +223,7 @@
    ]
   }
  ],
- "omitted": "大纲里与节点无关的 Topic 4（Clustering）、5（Graphical models）、7（Causality）与 9（Other Possible Topics：混合模型、最优传输、boosting、主动学习、非参数贝叶斯、深度学习、差分隐私等）未收。课程页另列的讲义（Conformal Prediction、Differential Privacy、Two Sample Testing、Online Learning 等）也不在节点范围内。",
+ "omitted": "Topics in the syllabus unrelated to the node -- Topic 4 (Clustering), 5 (Graphical models), 7 (Causality), and 9 (Other Possible Topics: mixture models, optimal transport, boosting, active learning, nonparametric Bayes, deep learning, differential privacy, etc.) -- were omitted. Additional lecture notes listed on the course page (Conformal Prediction, Differential Privacy, Two Sample Testing, Online Learning, etc.) are also outside the node scope.",
  "notes": "大纲是 PDF（syllabus.pdf），编号写作“1. Introduction and Review”“(b) concentration”“i. kernels”这种形式，本导览图的 ref 用 1(b)、2(b)i 还原这层编号。节点是“机器学习视角的高维统计”，这门课正好以统计学习理论为主线；若要看更细的讲义分节，可沿课程页的 Lecture Notes 链接逐份打开（每份 PDF 自带小节）。",
  "checked": {
   "date": "2026-11-01",

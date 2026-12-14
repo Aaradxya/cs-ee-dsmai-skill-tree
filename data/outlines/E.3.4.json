@@ -11,18 +11,18 @@
    "toc_urls": [
     "https://shop.elsevier.com/books/high-voltage-engineering-fundamentals/kuffel/978-0-7506-3634-6"
    ],
-   "why": "Elsevier（Newnes）出版、2000 年第 2 版的出版社产品页，Table of contents 列出高电压产生、高电压测量、气体击穿、固体与液体介质击穿、非破坏性绝缘试验、过电压与绝缘配合、外绝缘设计与试验各章，与节点简介逐条对应；该页只到章，节级内容由补充分支 B 补齐"
+   "why": "Publisher product page for the 2nd edition (2000) published by Elsevier (Newnes); the Table of Contents lists chapters on high-voltage generation, high-voltage measurement, breakdown in gases, solid and liquid dielectric breakdown, non-destructive insulation testing, overvoltages and insulation coordination, and outdoor insulation design and testing, corresponding point-by-point to the node overview. This page only goes to the chapter level; section-level content is supplemented by branch B."
   },
   {
    "key": "B",
    "kind": "course",
-   "title": "《高电压技术》课程教学大纲（重庆大学网络教育学院，72 学时）",
-   "by": "重庆大学网络教育学院",
+   "title": "Course Syllabus for \"High Voltage Technology\" (College of Network Education, Chongqing University, 72 Credit Hours)",
+   "by": "College of Network Education, Chongqing University",
    "url": "https://ke.5any.com/eLearning/Trail/ActivityContent/CourseTeachDesc/ce7fd153-dc55-41d1-b30c-ce30740b88da?CId=f400a8f9",
    "toc_urls": [
     "https://ke.5any.com/eLearning/Trail/ActivityContent/CourseTeachDesc/ce7fd153-dc55-41d1-b30c-ce30740b88da?CId=f400a8f9"
    ],
-   "why": "大学课程教学大纲，按章→节→小节列出气体的绝缘强度（含沿面放电）、液体和固体介质绝缘强度、电气设备的绝缘试验（含绝缘预防性试验各项）、雷电与防雷、稳态与操作过电压、绝缘配合，补 A 只有章级、且没有单列的沿面放电与预防性试验项目"
+   "why": "University course syllabus listing chapter -> section -> subsection coverage of gas dielectric strength (including surface discharge), liquid and solid dielectric strength, insulation testing of electrical equipment (including preventive insulation test items), lightning and lightning protection, steady-state and switching overvoltages, and insulation coordination; supplement A only has chapter-level entries and lacks dedicated entries for surface discharge and preventive testing."
   }
  ],
  "outline": [
@@ -78,68 +78,68 @@
   {
    "src": "B",
    "ref": "第一章",
-   "title": "气体的绝缘强度",
+   "title": "Dielectric Strength of Gases",
    "fill": "补气体放电理论、沿面放电与影响放电电压因素的节级内容（A 只到章级，且没有沿面放电专节）",
    "items": [
     {
      "ref": "1.1",
-     "title": "气体放电的基本物理过程",
+     "title": "Basic Physical Processes of Gas Discharge",
      "items": [
       {
        "ref": "1.1.1",
-       "title": "气体中带电质点的产生和消失"
+       "title": "Generation and Loss of Charged Particles in Gases"
       },
       {
        "ref": "1.1.2",
-       "title": "汤逊理论和巴申定律"
+       "title": "Townsend Theory and Paschen's Law"
       },
       {
        "ref": "1.1.3",
-       "title": "流注理论"
+       "title": "Streamer Theory"
       },
       {
        "ref": "1.1.4",
-       "title": "不均匀电场中的放电过程"
+       "title": "Discharge Processes in Non-Uniform Electric Fields"
       },
       {
        "ref": "1.1.5",
-       "title": "冲击电压下气体间隙的击穿特性"
+       "title": "Breakdown Characteristics of Gas Gaps under Impulse Voltage"
       }
      ]
     },
     {
      "ref": "1.2",
-     "title": "影响气体放电电压的因素",
+     "title": "Factors Affecting Gas Discharge Voltage",
      "items": [
       {
        "ref": "1.2.1",
-       "title": "电场形式对放电电压的影响"
+       "title": "Effect of Electric Field Configuration on Discharge Voltage"
       },
       {
        "ref": "1.2.2",
-       "title": "电压波形对击穿电压的影响"
+       "title": "Effect of Voltage Waveform on Breakdown Voltage"
       },
       {
        "ref": "1.2.3",
-       "title": "气体的性质和状态对放电电压的影响"
+       "title": "Effects of Gas Properties and State on Discharge Voltage"
       }
      ]
     },
     {
      "ref": "1.3",
-     "title": "沿面放电",
+     "title": "Surface Discharge",
      "items": [
       {
        "ref": "1.3.1",
-       "title": "沿面放电的物理过程"
+       "title": "Physical Processes of Surface Discharge"
       },
       {
        "ref": "1.3.2",
-       "title": "沿面放电的影响因素"
+       "title": "Factors Affecting Surface Discharge"
       },
       {
        "ref": "1.3.3",
-       "title": "提高沿面放电措施"
+       "title": "Measures to Improve Surface Flashover Performance"
       }
      ]
     }
@@ -148,52 +148,52 @@
   {
    "src": "B",
    "ref": "第二章",
-   "title": "液体和固体介质的绝缘强度",
+   "title": "Dielectric Strength of Liquid and Solid Dielectrics",
    "fill": "补液体与固体电介质击穿的机理、影响因素与改进措施的节级内容",
    "items": [
     {
      "ref": "2.1",
-     "title": "电介质的极化、电导和损耗",
+     "title": "Polarization, Conduction, and Loss in Dielectrics",
      "items": [
       {
        "ref": "2.1.1",
-       "title": "电介质的极化"
+       "title": "Dielectric Polarization"
       },
       {
        "ref": "2.1.2",
-       "title": "电介质的电导"
+       "title": "Dielectric Conduction"
       },
       {
        "ref": "2.1.3",
-       "title": "电介质的损耗"
+       "title": "Dielectric Loss"
       }
      ]
     },
     {
      "ref": "2.2",
-     "title": "液体介质的击穿",
+     "title": "Breakdown of Liquid Dielectrics",
      "items": [
       {
        "ref": "2.2.1",
-       "title": "液体介质的击穿机理"
+       "title": "Breakdown Mechanisms of Liquid Dielectrics"
       },
       {
        "ref": "2.2.2",
-       "title": "影响液体介质的击穿因素和改进措施"
+       "title": "Factors Affecting Liquid Dielectric Breakdown and Improvement Measures"
       }
      ]
     },
     {
      "ref": "2.3",
-     "title": "固体介质的击穿",
+     "title": "Breakdown of Solid Dielectrics",
      "items": [
       {
        "ref": "2.3.1",
-       "title": "固体介质的击穿机理"
+       "title": "Breakdown Mechanisms of Solid Dielectrics"
       },
       {
        "ref": "2.3.2",
-       "title": "影响固体介质的击穿因素和改进措施"
+       "title": "Factors Affecting Solid Dielectric Breakdown and Improvement Measures"
       }
      ]
     }
@@ -202,60 +202,60 @@
   {
    "src": "B",
    "ref": "第三章",
-   "title": "电气设备的绝缘试验",
+   "title": "Insulation Testing of Electrical Equipment",
    "fill": "补绝缘预防性试验的具体项目（绝缘电阻与吸收比、泄漏电流、介质损耗角正切）与交直流、冲击耐压试验的产生和测量（A 只有一章非破坏性试验与非单列的试验设备）",
    "items": [
     {
      "ref": "3.1",
-     "title": "绝缘电阻及吸收比的测量",
+     "title": "Measurement of Insulation Resistance and Absorption Ratio",
      "items": [
       {
        "ref": "3.1.1",
-       "title": "吸收比的测量"
+       "title": "Measurement of Absorption Ratio"
       },
       {
        "ref": "3.1.2",
-       "title": "绝缘电阻的测量"
+       "title": "Measurement of Insulation Resistance"
       }
      ]
     },
     {
      "ref": "3.2",
-     "title": "泄漏电流的测量"
+     "title": "Measurement of Leakage Current"
     },
     {
      "ref": "3.3",
-     "title": "介质损耗角正切的测量"
+     "title": "Measurement of Dielectric Loss Tangent"
     },
     {
      "ref": "3.4",
-     "title": "工频交流耐压试验"
+     "title": "Power-Frequency AC Withstand Voltage Test"
     },
     {
      "ref": "3.5",
-     "title": "直流耐压试验",
+     "title": "DC Withstand Voltage Test",
      "items": [
       {
        "ref": "3.5.1",
-       "title": "直流高压的产生"
+       "title": "Generation of DC High Voltage"
       },
       {
        "ref": "3.5.2",
-       "title": "直流高压的测量"
+       "title": "Measurement of DC High Voltage"
       }
      ]
     },
     {
      "ref": "3.6",
-     "title": "冲击高压试验",
+     "title": "Impulse High-Voltage Testing",
      "items": [
       {
        "ref": "3.6.1",
-       "title": "冲击高压的产生"
+       "title": "Generation of Impulse High Voltage"
       },
       {
        "ref": "3.6.2",
-       "title": "冲击高压的测量"
+       "title": "Measurement of Impulse High Voltage"
       }
      ]
     }
@@ -264,205 +264,205 @@
   {
    "src": "B",
    "ref": "第五章",
-   "title": "雷电及防雷设备",
+   "title": "Lightning and Lightning Protection Equipment",
    "fill": "补雷电过电压与防雷保护的节级内容：雷电参数、避雷针/避雷线保护范围、避雷器类型与防雷接地",
    "items": [
     {
      "ref": "5.1",
-     "title": "雷电的电气参数",
+     "title": "Electrical Parameters of Lightning",
      "items": [
       {
        "ref": "5.1.1",
-       "title": "雷闪放电过程"
+       "title": "Lightning Discharge Process"
       },
       {
        "ref": "5.1.2",
-       "title": "雷电基本参数"
+       "title": "Basic Parameters of Lightning"
       }
      ]
     },
     {
      "ref": "5.2",
-     "title": "避雷针、避雷线的保护范围",
+     "title": "Protection Zones of Lightning Rods and Shield Wires",
      "items": [
       {
        "ref": "5.2.1",
-       "title": "避雷针的保护范围"
+       "title": "Protection Zone of Lightning Rods"
       },
       {
        "ref": "5.2.2",
-       "title": "避雷线的保护范围"
+       "title": "Protection Zone of Shield Wires"
       }
      ]
     },
     {
      "ref": "5.3",
-     "title": "避雷器",
+     "title": "Surge Arresters",
      "items": [
       {
        "ref": "5.3.1",
-       "title": "保护间隙、管型避雷器、阀型避雷器"
+       "title": "Protective Gaps, Expulsion Arresters, and Valve-Type Arresters"
       },
       {
        "ref": "5.3.2",
-       "title": "金属氧化物避雷器"
+       "title": "Metal-Oxide Surge Arresters"
       }
      ]
     },
     {
      "ref": "5.4",
-     "title": "防雷接地装置"
+     "title": "Lightning Protection Grounding Devices"
     }
    ]
   },
   {
    "src": "B",
    "ref": "第六章",
-   "title": "输电线路雷电过电压",
+   "title": "Lightning Overvoltage on Transmission Lines",
    "fill": "补输电线路雷电过电压的节级内容：感应雷与直击雷过电压、耐雷水平、雷击跳闸率与防雷措施",
    "items": [
     {
      "ref": "6.1",
-     "title": "输电线路感应雷过电压",
+     "title": "Induced Lightning Overvoltage on Transmission Lines",
      "items": [
       {
        "ref": "6.1.1",
-       "title": "雷击线路附近大地时感应雷过电压"
+       "title": "Induced Lightning Overvoltage When Lightning Strikes Ground Near a Line"
       },
       {
        "ref": "6.1.2",
-       "title": "雷击线路杆塔时导线上的感应过电压"
+       "title": "Induced Overvoltage on Conductors When Lightning Strikes a Line Tower"
       }
      ]
     },
     {
      "ref": "6.2",
-     "title": "输电线路直击雷过电压和耐雷水平",
+     "title": "Direct Lightning Strike Overvoltage and Lightning Withstand Level of Transmission Lines",
      "items": [
       {
        "ref": "6.2.1",
-       "title": "雷直击导线时的过电压和耐雷水平"
+       "title": "Overvoltage and Lightning Withstand Level for Direct Lightning Strikes to Conductors"
       },
       {
        "ref": "6.2.2",
-       "title": "雷击杆塔塔顶时的过电压和耐雷水平"
+       "title": "Overvoltage and Lightning Withstand Level for Lightning Strikes to Tower Tops"
       },
       {
        "ref": "6.2.3",
-       "title": "雷击避雷线档距中央时的过电压"
+       "title": "Overvoltage When Lightning Strikes Mid-Span of a Shield Wire"
       }
      ]
     },
     {
      "ref": "6.3",
-     "title": "输电线路的雷击跳闸率",
+     "title": "Lightning Trip-Out Rate of Transmission Lines",
      "items": [
       {
        "ref": "6.3.1",
-       "title": "雷击跳闸条件"
+       "title": "Conditions for Lightning Trip-Out"
       },
       {
        "ref": "6.3.2",
-       "title": "雷击跳闸率计算"
+       "title": "Calculation of Lightning Trip-Out Rate"
       }
      ]
     },
     {
      "ref": "6.4",
-     "title": "输电线路的防雷措施"
+     "title": "Lightning Protection Measures for Transmission Lines"
     }
    ]
   },
   {
    "src": "B",
    "ref": "第八章",
-   "title": "电力系统稳态过电压",
+   "title": "Steady-State Overvoltages in Power Systems",
    "fill": "补内部过电压（工频稳态过电压）的节级内容：空载长线电容效应与谐振过电压",
    "items": [
     {
      "ref": "8.1",
-     "title": "空载长线的电容效应"
+     "title": "Ferranti Effect (Capacitive Effect of Unloaded Long Lines)"
     },
     {
      "ref": "8.2",
-     "title": "谐振过电压"
+     "title": "Resonance Overvoltage"
     }
    ]
   },
   {
    "src": "B",
    "ref": "第九章",
-   "title": "电力系统操作过电压",
+   "title": "Switching Overvoltages in Power Systems",
    "fill": "补操作过电压的节级内容：切/合空载线路、切除空载变压器、电弧接地过电压的机理与限制措施",
    "items": [
     {
      "ref": "9.1",
-     "title": "切除空载线路过电压",
+     "title": "Overvoltage from Switching Off Unloaded Lines",
      "items": [
       {
        "ref": "9.1.1",
-       "title": "切空载线路过电压产生的机理"
+       "title": "Mechanism of Overvoltage Caused by Switching Off Unloaded Lines"
       },
       {
        "ref": "9.1.2",
-       "title": "限制过电压措施"
+       "title": "Measures to Limit Overvoltage"
       }
      ]
     },
     {
      "ref": "9.2",
-     "title": "合空载线路过电压",
+     "title": "Overvoltage from Energizing Unloaded Lines",
      "items": [
       {
        "ref": "9.2.1",
-       "title": "合闸过电压产生的机理"
+       "title": "Mechanism of Switching-On Overvoltage"
       },
       {
        "ref": "9.2.2",
-       "title": "限制合闸过电压的措施"
+       "title": "Measures to Limit Switching-On Overvoltage"
       }
      ]
     },
     {
      "ref": "9.3",
-     "title": "切除空载变压器过电压",
+     "title": "Overvoltage from Switching Off Unloaded Transformers",
      "items": [
       {
        "ref": "9.3.1",
-       "title": "切空载变压器过电压产生的机理"
+       "title": "Mechanism of Overvoltage Caused by Switching Off Unloaded Transformers"
       },
       {
        "ref": "9.3.2",
-       "title": "切空载变压器过电压的影响因素与限制措施"
+       "title": "Influencing Factors and Limiting Measures for Overvoltage from Switching Off Unloaded Transformers"
       }
      ]
     },
     {
      "ref": "9.4",
-     "title": "电弧接地过电压"
+     "title": "Arcing Ground Overvoltage"
     }
    ]
   },
   {
    "src": "B",
    "ref": "第十章",
-   "title": "电力系统绝缘配合",
+   "title": "Insulation Coordination in Power Systems",
    "fill": "补绝缘配合的原则与方法两节（A 只有一章合并讲绝缘配合）",
    "items": [
     {
      "ref": "10.1",
-     "title": "电力系统绝缘配合的原则"
+     "title": "Principles of Insulation Coordination in Power Systems"
     },
     {
      "ref": "10.2",
-     "title": "电力系统绝缘配合的方法"
+     "title": "Methods of Insulation Coordination in Power Systems"
     }
    ]
   }
  ],
  "coverage": [
   {
-   "topic": "气体放电理论",
+   "topic": "Gas Discharge Theory",
    "refs": [
     "A:#3",
     "B:第一章",
@@ -474,7 +474,7 @@
    ]
   },
   {
-   "topic": "液体与固体电介质击穿",
+   "topic": "Liquid and Solid Dielectric Breakdown",
    "refs": [
     "A:#4",
     "B:第二章",
@@ -483,7 +483,7 @@
    ]
   },
   {
-   "topic": "绝缘子与沿面放电",
+   "topic": "Insulators and Surface Discharge",
    "refs": [
     "A:#7",
     "B:1.3",
@@ -492,7 +492,7 @@
    ]
   },
   {
-   "topic": "高电压试验设备与测量",
+   "topic": "High-Voltage Testing Equipment and Measurement",
    "refs": [
     "A:#1",
     "A:#2",
@@ -503,7 +503,7 @@
    ]
   },
   {
-   "topic": "绝缘预防性试验",
+   "topic": "Preventive Insulation Testing",
    "refs": [
     "A:#5",
     "B:3.1",
@@ -512,7 +512,7 @@
    ]
   },
   {
-   "topic": "雷电过电压与防雷保护",
+   "topic": "Lightning Overvoltage and Lightning Protection",
    "refs": [
     "A:#6",
     "B:第五章",
@@ -524,7 +524,7 @@
    ]
   },
   {
-   "topic": "内部过电压",
+   "topic": "Internal Overvoltages",
    "refs": [
     "A:#6",
     "B:第八章",
@@ -536,7 +536,7 @@
    ]
   },
   {
-   "topic": "绝缘配合",
+   "topic": "Insulation Coordination",
    "refs": [
     "A:#6",
     "B:第十章",
@@ -545,7 +545,7 @@
    ]
   }
  ],
- "omitted": "A 的 8 章中，Electrostatic fields and field stress control（静电场与场强控制）属电场计算基础、不在节点简介范围，未收；B 只收了第一章、第二章、第三章、第五章、第六章、第八章、第九章、第十章，第四章（线路与绕组中的波过程）、第七章（发电厂和变电所防雷保护）超出节点简介范围，未收；两来源的参考文献、习题部分未收。",
+ "omitted": "Out of the 8 chapters in A, Electrostatic fields and field stress control belongs to electric field calculation basics outside the node summary scope and was omitted; from B only Chapters 1, 2, 3, 5, 6, 8, 9, and 10 were included, as Chapter 4 (wave processes in lines and windings) and Chapter 7 (lightning protection for power plants and substations) exceed the node summary scope and were omitted; references and exercises from both sources were omitted.",
  "notes": "A 的 Elsevier 产品页目录没有章号，且各章标题在页面文字里是连写的，ref 留空、标题按页面原文抄写（含原书排版错字 bielectrics）。B 是重庆大学网络教育学院的课程教学大纲，章→节→小节三层；大纲每条后面的（识记/理解/掌握）是要求标记，已去掉，只保留标题文字。原先那份版权声明为 All rights reserved 的作者草稿版 PDF 已整份删除，url 与 toc_urls 都不再保留，不作为任何来源。",
  "checked": {
   "date": "2026-11-22",

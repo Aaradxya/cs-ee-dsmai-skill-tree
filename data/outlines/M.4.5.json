@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ti.inf.ethz.ch/ew/courses/TDA26/Script.pdf"
    ],
-   "why": "ETH 14 周课程配套完整讲义，明确只需线性代数；与拓扑数据分析、持续性和稳定性直接对应。"
+   "why": "Complete lecture notes accompanying ETH's 14-week course, explicitly requiring only linear algebra; directly corresponds to topological data analysis, persistence, and stability."
   }
  ],
  "outline": [
@@ -161,21 +161,21 @@
  ],
  "coverage": [
   {
-   "topic": "单纯复形与同调",
+   "topic": "Simplicial Complexes and Homology",
    "refs": [
     "A:3.1",
     "A:3.2"
    ]
   },
   {
-   "topic": "持续同调与条形码",
+   "topic": "Persistent Homology and Barcodes",
    "refs": [
     "A:4.2",
     "A:4.3"
    ]
   },
   {
-   "topic": "点云的多尺度拓扑结构",
+   "topic": "Multiscale Topological Structure of Point Clouds",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -183,7 +183,7 @@
    ]
   },
   {
-   "topic": "拓扑摘要的稳定性",
+   "topic": "Stability of Topological Summaries",
    "refs": [
     "A:6.1",
     "A:6.2",

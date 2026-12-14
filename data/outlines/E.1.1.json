@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/mit6_013_s09_coursetextbook.pdf"
    ],
-   "why": "MIT 6.013（节点现有英文资源）的开放教材，作者主页级官方发布，章→节→小节结构完整，从静场、麦克斯韦方程、均匀平面波到边界反射、传输线、波导与辐射全覆盖。"
+   "why": "The open textbook for MIT 6.013 (the node's existing English resource), officially published on the author's homepage with a complete chapter -> section -> subsection structure covering everything from static fields, Maxwell's equations, and uniform plane waves to boundary reflections, transmission lines, waveguides, and radiation."
   }
  ],
  "outline": [
@@ -233,20 +233,20 @@
  ],
  "coverage": [
   {
-   "topic": "静电场",
+   "topic": "Electrostatic Field",
    "refs": [
     "A:1.3"
    ]
   },
   {
-   "topic": "恒定电流与静磁场",
+   "topic": "Steady Currents and Magnetostatics",
    "refs": [
     "A:1.4",
     "A:4.3"
    ]
   },
   {
-   "topic": "时变电磁场与麦克斯韦方程组",
+   "topic": "Time-Varying Electromagnetic Fields and Maxwell's Equations",
    "refs": [
     "A:2.1",
     "A:2.4",
@@ -255,21 +255,21 @@
    ]
   },
   {
-   "topic": "均匀平面波",
+   "topic": "Uniform Plane Waves",
    "refs": [
     "A:2.2",
     "A:2.3"
    ]
   },
   {
-   "topic": "反射与折射",
+   "topic": "Reflection and Refraction",
    "refs": [
     "A:9.1",
     "A:9.2"
    ]
   },
   {
-   "topic": "传输线",
+   "topic": "Transmission Lines",
    "refs": [
     "A:7.1",
     "A:7.2",
@@ -278,21 +278,21 @@
    ]
   },
   {
-   "topic": "波导与谐振腔",
+   "topic": "Waveguides and Resonant Cavities",
    "refs": [
     "A:9.3",
     "A:9.4"
    ]
   },
   {
-   "topic": "电磁辐射基础",
+   "topic": "Fundamentals of Electromagnetic Radiation",
    "refs": [
     "A:10.1",
     "A:10.2"
    ]
   }
  ],
- "omitted": "未收第 3 章（简单器件与电路中的场）、第 5 章（电磁力）、第 6 章（执行器、电机与传感器）、第 8 章（快速电子学与 TEM 线瞬态）、第 11 章（常用天线与应用）、第 12 章（光通信）、第 13 章（声学）与各附录：这些是器件、机电和光学/声学专题，与节点要求的场与波主线关系较远。",
+ "omitted": "Omitted were Chapter 3 (fields in simple devices and circuits), Chapter 5 (electromagnetic forces), Chapter 6 (actuators, motors, and sensors), Chapter 8 (fast electronics and TEM line transients), Chapter 11 (common antennas and applications), Chapter 12 (optical communications), Chapter 13 (acoustics), and appendices: these are device, electromechanical, and optical/acoustic special topics tangential to the node's main line of fields and waves.",
  "notes": "主来源就是 MIT 6.013 课程自带的开放教材（Open Textbook），与节点“现有英文学习资源”为同一门课。恒定电流主要在 1.4 安培定律与 4.3 导体中场弛豫/趋肤深度里讲，本书没有单独成章的“恒定电流场”。",
  "checked": {
   "date": "2026-11-22",

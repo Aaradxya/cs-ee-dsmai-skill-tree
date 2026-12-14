@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://shop.elsevier.com/books/programmable-logic-controllers/bolton/978-0-12-802929-9"
    ],
-   "why": "Newnes/Elsevier 出版、Bolton 的 PLC 教材第 6 版（不绑定任何厂商），出版社产品页给出完整章→节目录：PLC 硬件与架构、I/O 设备与 I/O 处理、梯形图与功能块、IL/SFC/ST 三种 IEC 1131-3 语言、内部继电器、定时器、计数器、系统设计与安全系统，正好是节点简介的主干"
+   "why": "Bolton's vendor-neutral PLC textbook, 6th edition, published by Newnes/Elsevier; the publisher product page gives a complete chapter -> section TOC: PLC hardware and architecture, I/O devices and I/O processing, ladder diagrams and function blocks, the three IEC 1131-3 languages IL/SFC/ST, internal relays, timers, counters, and system design and safety systems, forming the exact backbone of the node overview."
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/mh041/2003062072.html"
    ],
-   "why": "补主来源没有的 SCADA 与数据采集：美国国会图书馆编目页收录的出版社目录数据（Programmable logic controllers / Frank D. Petruzella）里有第 14 章 Process Control and Data Acquisition Systems；McGraw-Hill 的 PLC 标准教材"
+   "why": "Supplements SCADA and data acquisition absent from the primary source: the publisher's TOC data recorded on the Library of Congress catalog page (Programmable logic controllers / Frank D. Petruzella) includes Chapter 14 Process Control and Data Acquisition Systems; standard McGraw-Hill PLC textbook."
   }
  ],
  "outline": [
@@ -329,7 +329,7 @@
  ],
  "coverage": [
   {
-   "topic": "PLC硬件结构与扫描周期",
+   "topic": "PLC Hardware Architecture and Scan Cycle",
    "refs": [
     "A:Chapter 1",
     "A:1.2",
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "topic": "梯形图与IEC 61131-3语言",
+   "topic": "Ladder Diagrams and IEC 61131-3 Languages",
    "refs": [
     "A:Chapter 5",
     "A:5.1",
@@ -350,7 +350,7 @@
    ]
   },
   {
-   "topic": "定时器与计数器",
+   "topic": "Timers and Counters",
    "refs": [
     "A:Chapter 9",
     "A:9.1",
@@ -365,7 +365,7 @@
    ]
   },
   {
-   "topic": "顺序控制",
+   "topic": "Sequential Control",
    "refs": [
     "A:6.2",
     "A:10.5",
@@ -374,7 +374,7 @@
    ]
   },
   {
-   "topic": "传感器与执行器接线",
+   "topic": "Sensor and Actuator Wiring",
    "refs": [
     "A:Chapter 2",
     "A:2.1",
@@ -385,21 +385,21 @@
    ]
   },
   {
-   "topic": "工业现场总线",
+   "topic": "Industrial Fieldbuses",
    "refs": [
     "A:4.3",
     "A:4.4"
    ]
   },
   {
-   "topic": "HMI与SCADA",
+   "topic": "HMI and SCADA",
    "refs": [
     "B:#1"
    ],
-   "note": "主来源 A 的目录里没有 HMI/SCADA 章（只有 4.3 远程连接、4.4 网络）；B 的章名只到“过程控制与数据采集系统”这一级，没细分到 HMI/SCADA 小节"
+   "note": "Primary source A's TOC has no HMI/SCADA chapter (only 4.3 remote connections and 4.4 networking); B's chapter title only goes down to the level of \"process control and data acquisition systems\", without breaking down into HMI/SCADA subsections."
   },
   {
-   "topic": "安全联锁",
+   "topic": "Safety Interlocks",
    "refs": [
     "A:13.2",
     "A:7.6",
@@ -407,7 +407,7 @@
    ]
   }
  ],
- "omitted": "A 只收了与节点相关的第 1、2、4、5、6、7、9、10、13 章：第 3 章 Digital Systems（二进制/BCD/组合与时序逻辑）属先修的数字电路基础，第 8 章 Jump and Call（跳转与子程序）与第 11 章 Shift Registers（移位寄存器）、第 12 章 Data Handling（数据处理与闭环控制）超出节点简介范围，第 14 章 Programs 是综合编程例题，均未收；各章 Summary/Problems/Lookup Tasks 未收。B 只收了第 14 章。",
+ "omitted": "From A, only Chapters 1, 2, 4, 5, 6, 7, 9, 10, and 13 relevant to the node were included: Chapter 3 Digital Systems (binary/BCD/combinational and sequential logic) is prerequisite digital circuit fundamentals, Chapter 8 Jump and Call and Chapter 11 Shift Registers and Chapter 12 Data Handling (data processing and closed-loop control) exceed the node summary scope, and Chapter 14 Programs consists of comprehensive programming examples, so all were omitted; all chapter Summary/Problems/Lookup Tasks were omitted. From B, only Chapter 14 was included.",
  "notes": "A 的目录直接抄自 Elsevier Shop 产品页的 Table of contents（含 Abstract/Summary/Problems 等栏，只收章与节）。A 的章号用原文“Chapter 1”等；节号 1.1 等在书中唯一（每章独立编号），因此覆盖里用 A:Chapter 9 与 A:9.1 这种形式不会混淆。B 用 catdir.loc.gov 编目目录（出版社提供的数据），只有章级。",
  "checked": {
   "date": "2026-11-22",

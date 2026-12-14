@@ -13,7 +13,7 @@
     "https://cs186berkeley.net/notes/note17",
     "https://cs186berkeley.net/notes/note16"
    ],
-   "why": "就是节点“现有英文学习资源”里的这份公开讲义：NoSQL 一篇按“分区(分片)→复制→CAP→NoSQL 数据模型（键值/宽列/文档）”展开，Distributed Transactions 一篇讲分布式锁与两阶段提交，正好对上节点简介；CS186 是本科课程，符合 D2 入门层。"
+   "why": "This is the public lecture note in the node's \"existing English learning resources\": the NoSQL note unfolds as \"partitioning (sharding) -> replication -> CAP -> NoSQL data models (key-value/wide-column/document),\" and the Distributed Transactions note covers distributed locks and two-phase commit, directly matching the node overview; CS186 is an undergraduate course, fitting entry depth D2."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
    "toc_urls": [
     "https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/"
    ],
-   "why": "补“图数据模型”：CS186 讲义通篇没有 graph 相关内容（全文检索 graph 为 0 命中），这里用图数据库官方文档的属性图模型（节点、标签、关系、属性、遍历）补上。"
+   "why": "Supplements \"graph data models\": the CS186 lecture notes contain zero graph-related content (full-text search for \"graph\" yields 0 hits), so the property graph model (nodes, labels, relationships, properties, traversal) from the official graph database documentation is used to fill the gap."
   }
  ],
  "outline": [
@@ -181,38 +181,38 @@
  ],
  "coverage": [
   {
-   "topic": "分片",
+   "topic": "Sharding",
    "refs": [
     "A:#1",
     "A:#3"
    ],
-   "note": "NoSQL 讲义里 Methods for Scaling Databases 一节的 Partitioning（讲义正文注明 partitioning 也叫 sharding）讲按范围/哈希把数据切分到多台机器；Parallel Query Processing 一篇是分片在并行查询里的用法。"
+   "note": "Partitioning in the Methods for Scaling Databases section of the NoSQL lecture notes (the text notes that partitioning is also called sharding) covers splitting data across multiple machines by range/hash; the Parallel Query Processing article covers using sharding in parallel queries."
   },
   {
-   "topic": "复制",
+   "topic": "Replication",
    "refs": [
     "A:#1",
     "A:#4"
    ],
-   "note": "NoSQL 讲义 Replication 一节讲多副本扩缩容与容错，CAP Theorem 一节讲一致性与可用性的权衡；Consensus 一篇（Paxos/共识）对应多副本之间达成一致的机制。"
+   "note": "The Replication section of the NoSQL lecture notes covers multi-replica scaling and fault tolerance, and the CAP Theorem section covers the consistency-availability trade-off; the Consensus article (Paxos/consensus) corresponds to the mechanism for reaching agreement across replicas."
   },
   {
-   "topic": "分布式事务",
+   "topic": "Distributed Transactions",
    "refs": [
     "A:#2"
    ],
-   "note": "Distributed Transactions 一篇：分布式加锁与 waits-for 图死锁检测、两阶段提交 2PC、2PC 的分布式恢复与 presumed abort 优化。"
+   "note": "Distributed Transactions article: distributed locking and waits-for graph deadlock detection, two-phase commit (2PC), distributed recovery for 2PC, and presumed abort optimization."
   },
   {
-   "topic": "键值/文档/列族/图数据模型",
+   "topic": "Key-Value / Document / Column-Family / Graph Data Models",
    "refs": [
     "A:#1",
     "B:#1"
    ],
-   "note": "键值存储、宽列存储（列族）、文档存储在 NoSQL 讲义的 NoSQL Data Models 一节逐个讲，并对比文档模型与关系模型；图数据模型 A 没有，用 Neo4j 官方文档的属性图模型（节点/标签/关系/属性/遍历）补。"
+   "note": "Key-value stores, wide-column stores (column families), and document stores are covered one by one in the 'NoSQL Data Models' section of the NoSQL lecture notes, comparing document and relational models; A lacks graph data models, which are supplemented by the property graph model (nodes/labels/relationships/properties/traversal) from Neo4j's official documentation."
   }
  ],
- "omitted": "A（CS186 在线讲义）只收了与节点相关的三篇（NoSQL、Distributed Transactions）与两篇相邻主题（Parallel Query Processing、Consensus）；其余篇目（SQL Part 1/2、Disks and Files、B+Trees、Buffer Management、Relational Algebra、Hashing、Sorting、Iterators and Joins、Query Optimization、Transactions & Concurrency I/II、DB Design、Recovery、MapReduce and Spark、Spatial and Vector Indexes）属于单机内核、SQL 或其它节点主题，未收；NoSQL 讲义末尾的 MongoDB 实操示例、Problems/Solutions 习题也不算目录条目。B（Neo4j 文档）只收 Graph database concepts 这一页，页面里的 Example graph、Cypher 语法示例与“Is this page helpful”等导航不算标题。",
+ "omitted": "From A (CS186 online notes), only three notes directly related to the node (NoSQL, Distributed Transactions) and two adjacent topics (Parallel Query Processing, Consensus) were included; remaining notes (SQL Part 1/2, Disks and Files, B+Trees, Buffer Management, Relational Algebra, Hashing, Sorting, Iterators and Joins, Query Optimization, Transactions & Concurrency I/II, DB Design, Recovery, MapReduce and Spark, Spatial and Vector Indexes) belong to single-node internals, SQL, or other node topics and were omitted; MongoDB hands-on examples and Problems/Solutions exercises at the end of the NoSQL note are not TOC entries. From B (Neo4j docs), only the Graph database concepts page was included; Example graph, Cypher syntax examples, and navigation elements like \"Is this page helpful\" are not headings.",
  "notes": "两点需要注意：(1) CS186 讲义首页自己声明 “As of Spring 2025, our notes are under construction and are not comprehensive”，所以这份目录是课程级而非教材级；章节标题里的编号在讲义中不统一（有的篇有二级标题、有的只是页面），故 ref 全部留空。(2) 讲义页面地址是 /notes/note16（Distributed Transactions）、/notes/note17（NoSQL），编号与首页侧栏顺序（note15=Parallel Query Processing、note18=MapReduce and Spark、note20=Consensus）一致，其余未逐页打开，故只用首页列出的篇名。",
  "checked": {
   "date": "2026-11-01",

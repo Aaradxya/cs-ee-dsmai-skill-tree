@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://assets.cambridge.org/97810093/03583/toc/9781009303583_toc.pdf"
    ],
-   "why": "剑桥大学出版社 2023 年出版、Stanford 两位作者维护的教材（作者主页提供免费个人版），章→节齐全：CMOS 工艺集成 → 硅材料与晶圆 → 洁净室/清洗/吸杂/良率 → 光刻 → 氧化 → 掺杂扩散 → 离子注入 → 刻蚀与 CMP → 薄膜沉积 → 后段互连，与节点简介九项知识点逐一对应，深度适合 D3/D4"
+   "why": "Textbook published by Cambridge University Press in 2023 and maintained by two Stanford authors (free personal edition available on the authors' homepage), with complete chapter -> section structure: CMOS process integration -> silicon materials and wafers -> cleanroom/cleaning/gettering/yield -> lithography -> oxidation -> dopant diffusion -> ion implantation -> etching and CMP -> thin-film deposition -> back-end interconnects, corresponding one-to-one with the nine knowledge points in the node overview at a depth suitable for D3/D4."
   }
  ],
  "outline": [
@@ -368,7 +368,7 @@
  ],
  "coverage": [
   {
-   "topic": "晶圆与洁净室",
+   "topic": "Wafers and Cleanrooms",
    "refs": [
     "A:3",
     "A:3.7",
@@ -378,7 +378,7 @@
    ]
   },
   {
-   "topic": "氧化",
+   "topic": "Oxidation",
    "refs": [
     "A:6",
     "A:6.2",
@@ -387,7 +387,7 @@
    ]
   },
   {
-   "topic": "光刻",
+   "topic": "Photolithography",
    "refs": [
     "A:5",
     "A:5.2",
@@ -397,7 +397,7 @@
    ]
   },
   {
-   "topic": "刻蚀",
+   "topic": "Etching",
    "refs": [
     "A:9",
     "A:9.2",
@@ -407,7 +407,7 @@
    ]
   },
   {
-   "topic": "扩散与离子注入",
+   "topic": "Diffusion and Ion Implantation",
    "refs": [
     "A:7",
     "A:7.3",
@@ -418,7 +418,7 @@
    ]
   },
   {
-   "topic": "薄膜沉积",
+   "topic": "Thin-Film Deposition",
    "refs": [
     "A:10",
     "A:10.2.1",
@@ -428,7 +428,7 @@
    ]
   },
   {
-   "topic": "金属化与化学机械抛光",
+   "topic": "Metallization and Chemical Mechanical Polishing",
    "refs": [
     "A:11",
     "A:11.3",
@@ -437,7 +437,7 @@
    ]
   },
   {
-   "topic": "CMOS工艺集成",
+   "topic": "CMOS Process Integration",
    "refs": [
     "A:2",
     "A:2.2",
@@ -447,7 +447,7 @@
    ]
   },
   {
-   "topic": "良率与工艺监控",
+   "topic": "Yield and Process Monitoring",
    "refs": [
     "A:4.6",
     "A:4.7",
@@ -455,7 +455,7 @@
    ]
   }
  ],
- "omitted": "第 1 章（Historical Perspective, Moore's Law and Future Technology Prospects）讲历史与摩尔定律，属背景不是工艺；第 12 章是附录（半导体材料基础、单位换算、物理常数、Irvin 曲线、误差函数表等）；各章末尾的 Summary of Key Ideas / References and Notes / Problems 与各节的下一级小节（如 5.2.1 Light Sources、9.9.x 刻蚀仿真子节）本次只抄到 x.y 一层，未展开，也没有抄习题与索引。",
+ "omitted": "Chapter 1 (Historical Perspective, Moore's Law and Future Technology Prospects) covers history and Moore's Law as background rather than fabrication processes; Chapter 12 is an appendix (semiconductor material basics, unit conversions, physical constants, Irvin curves, error function tables, etc.); end-of-chapter Summary of Key Ideas / References and Notes / Problems and lower-level subsections (e.g., 5.2.1 Light Sources, 9.9.x etching simulation subsections) were copied only to the x.y level without expanding further or copying exercises and index.",
  "notes": "现有英文资源 MIT 6.152J 只有一层讲次列表（Overview/Safety/Lab、Oxidation、Diffusion、CVD、Sputtering、Lithography、Etching、CMOS 等），且是本科课，深度不匹配 D3 节点；故改用 Plummer & Griffin 2023 年的研究生教材。目录取自剑桥大学出版社官方 assets 域上的 TOC PDF（assets.cambridge.org/.../9781009303583_toc.pdf，该 PDF 只有目录不带正文）；CUP 书籍页 www.cambridge.org/9781009303583 抓取返回 403，作者主页（plummergriffinbook.stanford.edu）的免费 PDF 下载要先填问卷+验证码，故未用整书。原 PDF 有连字与缺空格（Coefûcients、High-KDielectrics、Dry O2Ambients），已按正确拼写记录。未收录 9.1 等节的下一级子节，节点若要更细可再抓各章。",
  "checked": {
   "date": "2026-11-22",

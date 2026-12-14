@@ -12,7 +12,7 @@
     "http://infolab.stanford.edu/~ullman/mmds/preface.pdf",
     "http://www.mmds.org/"
    ],
-   "why": "节点现有英文资源本身：mmds.org 是 Stanford CS246 的官方教材站点，按出版社授权免费提供全书 PDF 与讲义；这本就是“大数据上的知识发现”标准教材——第 1 章讲数据挖掘与统计局限（发现过程、假发现），第 6 章频繁项集与关联规则，第 7 章聚类，第 10 章图上的社区发现，第 11 章降维。"
+   "why": "The node's existing English learning resource itself: mmds.org is the official textbook site for Stanford CS246, freely providing the full-book PDF and lecture slides by publisher permission; this is the standard textbook for \"knowledge discovery on big data\"—Chapter 1 covers data mining and statistical limits (discovery process, false discoveries), Chapter 6 frequent itemsets and association rules, Chapter 7 clustering, Chapter 10 community detection in graphs, and Chapter 11 dimensionality reduction."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://scikit-learn.org/stable/modules/outlier_detection.html"
    ],
-   "why": "补“异常”：MMDS 全书没有异常检测（anomaly/outlier detection）的章节，这里用 scikit-learn 官方用户指南的 2.7 节补新颖性与离群点检测的方法体系（椭圆包络、孤立森林、局部离群因子、单类 SVM）。"
+   "why": "Supplements \"anomalies\": MMDS has no chapter on anomaly/outlier detection, so Section 2.7 of the official scikit-learn user guide is used to supplement the taxonomy of novelty and outlier detection methods (elliptic envelope, isolation forest, local outlier factor, one-class SVM)."
   }
  ],
  "outline": [
@@ -306,7 +306,7 @@
  ],
  "coverage": [
   {
-   "topic": "关联",
+   "topic": "Associations / Correlations",
    "refs": [
     "A:6.1",
     "A:6.2",
@@ -314,10 +314,10 @@
     "A:6.4",
     "A:6.5"
    ],
-   "note": "第 6 章整章：购物篮模型与关联规则（6.1，含支持度/置信度）、A-Priori 与项集单调性（6.2）、更大数据集上的 Park-Chen-Yu/多阶段/多哈希（6.3）、有限扫描算法与 SON（6.4）、数据流上的频繁项（6.5）。"
+   "note": "All of Chapter 6: market-basket model and association rules (6.1, including support/confidence), A-Priori and itemset monotonicity (6.2), Park-Chen-Yu / multistage / multihash for larger datasets (6.3), limited-pass algorithms and SON (6.4), and frequent items in data streams (6.5)."
   },
   {
-   "topic": "聚类",
+   "topic": "Clustering",
    "refs": [
     "A:7.1",
     "A:7.2",
@@ -330,10 +330,10 @@
     "A:10.4",
     "A:10.5"
    ],
-   "note": "第 7 章讲点空间的聚类（距离与维度灾难、层次聚类、k-means 与 BFR、CURE、GRGPF、流与并行聚类）；第 10 章的 10.2–10.5 讲图上的聚类/社区发现（Girvan-Newman 与介数、完全二部图找社区、图划分与归一化割、重叠社区与从属图模型）。"
+   "note": "Chapter 7 covers clustering in point spaces (distance and curse of dimensionality, hierarchical clustering, k-means and BFR, CURE, GRGPF, streaming and parallel clustering); Chapter 10, Sections 10.2–10.5 cover graph clustering/community detection (Girvan-Newman and betweenness, finding communities via complete bipartite graphs, graph partitioning and normalized cuts, overlapping communities and affiliation graph models)."
   },
   {
-   "topic": "异常",
+   "topic": "Exceptions / Anomalies",
    "refs": [
     "B:2.7.1",
     "B:2.7.2",
@@ -343,10 +343,10 @@
     "B:2.7.3.3",
     "B:2.7.4"
    ],
-   "note": "A 全书没有异常检测章节（书中最近的概念是 6.5 的流上稀有项与 1.2 的假发现），故用 B（scikit-learn 官方用户指南 2.7）补：方法概览、新颖性检测、离群检测（椭圆包络、孤立森林、局部离群因子）。"
+   "note": "Book A has no anomaly detection chapter (the closest concepts in the book are rare items on streams in 6.5 and false discoveries in 1.2), so B (scikit-learn official User Guide 2.7) is used to supplement: method overview, novelty detection, and outlier detection (elliptic envelope, isolation forest, local outlier factor)."
   },
   {
-   "topic": "模式挖掘",
+   "topic": "Pattern Mining",
    "refs": [
     "A:6",
     "A:10.5",
@@ -356,10 +356,10 @@
     "A:11.3",
     "A:11.4"
    ],
-   "note": "频繁项集/关联规则是核心（第 6 章）；图上的模式有重叠社区（10.5）、Simrank 相似传播（10.6）、三角形计数（10.7）；潜结构用降维挖（PCA 11.2、SVD 11.3、CUR 11.4）。序列模式挖掘（如 GSP/SPADE/PrefixSpan）A 没有专章。"
+   "note": "Frequent itemsets / association rules are the core (Ch. 6); graph patterns include overlapping communities (10.5), SimRank similarity propagation (10.6), and triangle counting (10.7); latent structure is mined via dimensionality reduction (PCA 11.2, SVD 11.3, CUR 11.4). A has no dedicated chapter on sequential pattern mining (e.g., GSP/SPADE/PrefixSpan)."
   },
   {
-   "topic": "数据选择",
+   "topic": "Data Selection",
    "refs": [
     "A:1.1",
     "A:1.3",
@@ -368,20 +368,20 @@
     "A:3.3",
     "A:3.4"
    ],
-   "note": "1.1 讲数据挖掘的五类任务（统计建模、机器学习、计算建模、汇总、特征抽取），即选什么数据、做什么分析；4.2 流上采样与 4.3 布鲁姆过滤是从大数据里挑出要处理的部分；3.3/3.4 的 minhash 与 LSH 用来在去重/相似约束下选数据。"
+   "note": "1.1 covers five categories of data mining tasks (statistical modeling, machine learning, computational modeling, summarization, feature extraction), i.e., what data to select and what analysis to perform; 4.2 stream sampling and 4.3 Bloom filters select the subset to process from big data; minhash and LSH in 3.3/3.4 select data under deduplication/similarity constraints."
   },
   {
-   "topic": "发现过程",
+   "topic": "Discovery Process",
    "refs": [
     "A:1.2",
     "A:1.1",
     "A:4.1",
     "A:4.7"
    ],
-   "note": "1.2 Statistical Limits on Data Mining（Total Information Awareness、Bonferroni 原理：发现太多模式会撞上随机巧合）是“发现过程”里最关键的防假发现一节；1.1 给任务分类；4.1/4.7 讲流数据模型与衰减窗口这种持续发现过程。KDD 的选数→预处理→挖掘→解释流水线 A 没有完整章节，只有 1.1 的任务概览。"
+   "note": "1.2 Statistical Limits on Data Mining (Total Information Awareness, Bonferroni's principle: discovering too many patterns runs into random coincidences) is the most critical section on preventing false discoveries in the \"discovery process\"; 1.1 provides task classification; 4.1/4.7 cover continuous discovery processes such as data stream models and decaying windows. For the KDD selection->preprocessing->mining->interpretation pipeline, A has no complete chapter, only the task overview in 1.1."
   }
  ],
- "omitted": "A（MMDS）未收：第 2 章 MapReduce 与新型软件栈（分布式计算平台，属 D.2.x 数据工程）、第 5 章 Link Analysis（PageRank/HITS，属检索排序）、第 8 章 Advertising on the Web（计算广告）、第 9 章 Recommendation Systems（推荐，已在 D.2.3 收录）、第 12 章 Large-Scale Machine Learning（SVM/梯度下降/在线学习，属机器学习），第 13 章 Neural Nets and Deep Learning 不在所抄的目录 PDF（第 2 版）里，且属深度学习；第 3 章的 3.2/3.6/3.7/3.9 未收（shingling 细节与其它 LSH 族，已在 D.2.3 收录）；第 10 章的 10.8 邻域性质（可达性与传递闭包）与 10.9/10.10 未收；第 11 章的 11.1 只作背景，未逐节展开；各章 Summary/References/Exercises 与 Preface 不算目录条目。B（scikit-learn 2.7）只收该节本身，页面上下的官方教程导航栏（1.x/2.x 其它节）不是目录条目。",
+ "omitted": "Omitted from A (MMDS): Chapter 2 MapReduce and the New Software Stack (distributed computing platforms, D.2.x data engineering), Chapter 5 Link Analysis (PageRank/HITS, retrieval ranking), Chapter 8 Advertising on the Web (computational advertising), Chapter 9 Recommendation Systems (already covered in D.2.3), Chapter 12 Large-Scale Machine Learning (SVM/gradient descent/online learning, machine learning), and Chapter 13 Neural Nets and Deep Learning (not in the 2nd ed. TOC PDF used, and belongs to deep learning); 3.2/3.6/3.7/3.9 in Chapter 3 (shingling details and other LSH families, already in D.2.3); 10.8 neighborhood properties (reachability and transitive closure) and 10.9/10.10 in Chapter 10; 11.1 in Chapter 11 was used only as background without section-by-section expansion; chapter Summary/References/Exercises and Preface are not TOC entries. From B (scikit-learn 2.7), only the section itself was included; the official tutorial navigation bar (other 1.x/2.x sections) above and below the page is not TOC entries.",
  "notes": "A 的目录取自作者站点 mmds.org 第 3 版表格里链接的 preface.pdf，该 PDF 正文版权年份为 2014（第 2 版），第 1–12 章章节名与站上第 3 版表列的章名一致（第 3 版仅新增第 13 章神经网络），因此本节按该 PDF 抄录节名；mmds.org 首页文本用于核对章名。节点简介里的“异常”在 A 中确实缺席，已用 B 补并在 coverage 里注明；B 的书目信息为 scikit-learn 用户指南（版本见页面标题 scikit-learn 1.9.1 documentation）。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/ecip071/2006030554.html"
    ],
-   "why": "数字设计与 RTL 的标准本科教材（Morgan Kaufmann，Verilog 版），目录是完整的章→节：第 2 章组合逻辑（含门级延迟与毛刺）、第 3 章时序逻辑（锁存器/触发器、同步设计与时序约束、亚稳态）、第 4 章 HDL（仿真与综合、组合/时序/状态机建模、testbench）、第 5 章功能模块（算术电路、存储器、PLA/FPGA）、第 7 章微体系结构（流水线、HDL 表示），正好对上节点简介的 RTL、仿真、综合、可编程逻辑与时序。"
+   "why": "The standard undergraduate textbook for digital design and RTL (Morgan Kaufmann, Verilog edition), with a complete chapter -> section TOC: Chapter 2 combinational logic (including gate delays and glitches), Chapter 3 sequential logic (latches/flip-flops, synchronous design and timing constraints, metastability), Chapter 4 HDL (simulation and synthesis, combinational/sequential/FSM modeling, testbenches), Chapter 5 functional building blocks (arithmetic circuits, memory, PLA/FPGA), and Chapter 7 microarchitecture (pipelining, HDL representation), directly matching RTL, simulation, synthesis, programmable logic, and timing in the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://eclipse.umbc.edu/robucci/cmpeRSD/lectures/Physical_Design_Flow_and_Timing_Analysis/Physical_Design_Flow_and_Timing_Analysis.html"
    ],
-   "why": "补主来源没有的工具链细节：RTL→综合→映射→打包→布局布线→静态时序分析的整条流程，以及时钟周期约束、建立/保持、skew、slack、多周期与伪路径、跨时钟域。"
+   "why": "Supplements toolchain details absent from the primary source: the full flow from RTL -> synthesis -> mapping -> packing -> placement and routing -> static timing analysis, as well as clock period constraints, setup/hold, skew, slack, multicycle and false paths, and clock-domain crossing."
   }
  ],
  "outline": [
@@ -350,7 +350,7 @@
    ]
   },
   {
-   "topic": "仿真",
+   "topic": "Simulation",
    "refs": [
     "A:4.1.3",
     "A:4.8",
@@ -359,14 +359,14 @@
    ]
   },
   {
-   "topic": "综合",
+   "topic": "Synthesis",
    "refs": [
     "A:4.1.3",
     "B:6"
    ]
   },
   {
-   "topic": "约束",
+   "topic": "Constraints",
    "refs": [
     "B:13",
     "B:14",
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "topic": "时序收敛",
+   "topic": "Timing Closure",
    "refs": [
     "A:2.9",
     "A:3.5",
@@ -385,14 +385,14 @@
    ]
   },
   {
-   "topic": "可编程逻辑",
+   "topic": "Programmable Logic",
    "refs": [
     "A:5.6",
     "A:5.6.2"
    ]
   }
  ],
- "omitted": "A 未收的章：1（从 0 到 1：数字抽象与数制）、6（体系结构/汇编）、8（存储系统）——这些属于体系结构节点的范围；第 2 章的卡诺图细目、第 3 章的 3.2.7 与 3.5.3/3.5.6（晶体管级触发器、skew 推导、分辨率时间推导）等带 * 的选读小节未逐条收。B 的其余讲次（Verilog 基础、数据流建模、FSM、数据通路、亚稳态、通信与时钟管理）与 A 重复，未收。",
+ "omitted": "Omitted chapters from A: 1 (From Zero to One: digital abstraction and number systems), 6 (architecture/assembly), 8 (memory systems) -- these belong to architecture nodes; optional starred subsections such as Karnaugh map details in Chapter 2 and 3.2.7, 3.5.3/3.5.6 in Chapter 3 (transistor-level flip-flops, skew derivation, resolution time derivation) were not included item by item. Other lectures in B (Verilog basics, dataflow modeling, FSM, datapath, metastability, communication and clock management) duplicate A and were omitted.",
  "notes": "本轮换源：6.111 的 Lecture Notes 页只有 SES/TOPICS 两列（每讲一行，无讲内小节），所以按“换一本标准教材”的做法把主来源换成 Harris & Harris 的《Digital Design and Computer Architecture》，原 6.111 的逐讲列表内容被 A、B 覆盖后删掉（它作为实验课的价值在“去学”链接里仍保留在节点资源中）。A 的目录抄自 Library of Congress 书目页上由出版社提供的目录数据；原页面里“Z¿s and X¿s”“Don¿t Cares”这类 ¿ 是 PDF 编码残缺，按规则写成 Z's/X's/Don't，未收录这些条目。B 的目录仍是那 17 个编号小节，未变。",
  "checked": {
   "date": "2026-11-01",

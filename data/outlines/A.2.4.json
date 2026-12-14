@@ -21,7 +21,7 @@
     "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-9-exploration-and-exploitation.pdf",
     "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-10-case-study-rl-in-classic-games.pdf"
    ],
-   "why": "就是节点“现有英文学习资源”（UCL 课程，10 讲 slides + 录像 + Easy21 作业）。作者本人的课程站把十讲 slides 都以 PDF 直接挂出，每份讲义第二页就是该讲的 Outline（编号小节，如第 3 讲的 Policy Evaluation / Policy Iteration / Value Iteration / Extensions to Dynamic Programming / Contraction Mapping），所以本轮把每讲拆到了节；十讲正好是这个节点的经典骨架：MDP、动态规划、无模型预测/控制（价值与时序差分）、价值函数近似、策略梯度、探索与利用。"
+   "why": "This is the node's \"existing English learning resource\" (UCL course, 10 lectures of slides + recordings + Easy21 assignment). The author's course site hosts all ten lecture slide decks directly as PDFs, and page 2 of each deck is that lecture's Outline (numbered sections, e.g., Policy Evaluation / Policy Iteration / Value Iteration / Extensions to Dynamic Programming / Contraction Mapping in Lecture 3), so this round splits each lecture down to the section level; the ten lectures form the classic skeleton of this node: MDPs, dynamic programming, model-free prediction/control (value-based and TD), value function approximation, policy gradients, and exploration vs. exploitation."
   },
   {
    "key": "B",
@@ -33,7 +33,7 @@
    "toc_urls": [
     "https://rail.eecs.berkeley.edu/deeprlcourse/"
    ],
-   "why": "补主来源 A 缺的两块：离线学习（Offline RL 上下两讲）与更细的探索（Exploration / Advanced Exploration）；同时用 Control as Inference 与 Model-Based RL 补“与控制的交叉”。Berkeley 官方课程页按周列出每讲主题，属于逐讲 lecture 列表。"
+   "why": "Supplements two blocks missing from primary source A: offline learning (two lectures on Offline RL) and finer-grained exploration (Exploration / Advanced Exploration), while using Control as Inference and Model-Based RL to supplement the \"intersection with control.\" Berkeley's official course page lists each lecture's topics week-by-week as a lecture-by-lecture list."
   }
  ],
  "outline": [
@@ -353,53 +353,53 @@
     "A:Lecture 2",
     "A:Lecture 1"
    ],
-   "note": "A 第 2 讲的四个小节正好是 MDP 的形式化链：Markov Processes（马尔可夫性、状态转移矩阵）→ Markov Reward Processes（回报、价值函数、贝尔曼期望方程）→ Markov Decision Processes（策略、值函数、贝尔曼期望/最优方程）→ Extensions to MDPs（无穷/连续状态、POMDP）；第 1 讲给智能体-环境交互的框架与 MDP 的动机。"
+   "note": "The four subsections of Lecture 2 in A form the exact formalization chain for MDPs: Markov Processes (Markov property, state transition matrix) -> Markov Reward Processes (return, value function, Bellman expectation equation) -> Markov Decision Processes (policy, value function, Bellman expectation/optimality equations) -> Extensions to MDPs (infinite/continuous states, POMDPs); Lecture 1 gives the agent-environment interaction framework and motivation for MDPs."
   },
   {
-   "topic": "价值/策略",
+   "topic": "Value / Policy",
    "refs": [
     "A:Lecture 3",
     "A:Lecture 4",
     "A:Lecture 5",
     "A:Lecture 6"
    ],
-   "note": "价值：第 3 讲的 Policy Evaluation 与 Value Iteration/Policy Iteration（有模型），第 4 讲的 Monte-Carlo Learning 与 Temporal-Difference Learning（无模型预测），第 6 讲的 Incremental Methods/Batch Methods（用函数逼近表示价值）；策略：第 5 讲 On-Policy Monte-Carlo Control 与 On-Policy Temporal-Difference Learning 做策略改进，第 6 讲把评估与改进都放到近似价值函数下，第 7 讲三层策略梯度（Finite Difference / Monte-Carlo / Actor-Critic）。"
+   "note": "Value: Policy Evaluation and Value Iteration/Policy Iteration in Lecture 3 (model-based), Monte-Carlo Learning and Temporal-Difference Learning in Lecture 4 (model-free prediction), Incremental Methods/Batch Methods in Lecture 6 (representing value with function approximation); Policy: On-Policy Monte-Carlo Control and On-Policy Temporal-Difference Learning in Lecture 5 for policy improvement, Lecture 6 puts both evaluation and improvement under approximate value functions, and Lecture 7 covers three levels of policy gradient (Finite Difference / Monte-Carlo / Actor-Critic)."
   },
   {
-   "topic": "时序差分",
+   "topic": "Temporal Difference",
    "refs": [
     "A:Lecture 4",
     "A:Lecture 5"
    ],
-   "note": "TD(λ) 与资格迹在第 4 讲第 4 节，TD 控制（SARSA、Q-learning、期望 SARSA）在第 5 讲 On-Policy Temporal-Difference Learning 与 Off-Policy Learning 两节；第 8 讲的 Model-Based Reinforcement Learning（Dyna）与第 10 讲的对弈案例里也再用到 TD。"
+   "note": "TD(λ) and eligibility traces are in Lecture 4 Section 4, and TD control (SARSA, Q-learning, Expected SARSA) is in the two sections On-Policy Temporal-Difference Learning and Off-Policy Learning of Lecture 5; TD is also used in Model-Based Reinforcement Learning (Dyna) in Lecture 8 and the game-playing case study in Lecture 10."
   },
   {
-   "topic": "策略梯度",
+   "topic": "Policy Gradients",
    "refs": [
     "A:Lecture 7"
    ],
-   "note": "A 第 7 讲拆成三节：Finite Difference Policy Gradient（有限差分）、Monte-Carlo Policy Gradient（REINFORCE 与策略梯度定理）、Actor-Critic Policy Gradient（带基线、相容函数近似、优势函数）。CS285 另有 Lecture 5/6/9/10 专门讲 policy gradient 与 actor-critic、高级策略梯度，本节点没有单列（见 omitted）。"
+   "note": "Lecture 7 of A is split into three sections: Finite Difference Policy Gradient, Monte-Carlo Policy Gradient (REINFORCE and the policy gradient theorem), and Actor-Critic Policy Gradient (with baseline, compatible function approximation, advantage function). CS285 also has Lectures 5/6/9/10 specifically on policy gradients, actor-critic, and advanced policy gradients, which are not listed separately in this node (see omitted)."
   },
   {
-   "topic": "探索",
+   "topic": "Exploration",
    "refs": [
     "A:Lecture 9",
     "B:Lecture 19",
     "B:Lecture 23"
    ],
-   "note": "A 第 9 讲分三节逐级上升：Multi-Armed Bandits（ε-greedy、softmax、UCB、乐观初始化）→ Contextual Bandits → MDPs（在 MDP 里做探索）；B:Lecture 19 系统讲基于不确定性/计数/内在奖励的探索，B:Lecture 23 讲到稀疏奖励与分布式设定下的探索。"
+   "note": "Lecture 9 of A progresses through three sections: Multi-Armed Bandits (ε-greedy, softmax, UCB, optimistic initialization) -> Contextual Bandits -> MDPs (exploration in MDPs); B:Lecture 19 systematically covers exploration based on uncertainty/counts/intrinsic rewards, and B:Lecture 23 covers exploration in sparse-reward and distributed settings."
   },
   {
-   "topic": "离线学习",
+   "topic": "Offline Learning",
    "refs": [
     "B:Lecture 17",
     "B:Lecture 18",
     "A:Lecture 5"
    ],
-   "note": "主来源 A（2015 年 UCL 课程）没有离线 RL：它假设能在线与环境交互做无模型控制，只在第 5 讲 Off-Policy Learning 一节讲重要性采样式的异策略学习。B 的 Offline RL 上下两讲专讲只用固定数据集训练的设定（分布偏移、离线策略评估、约束/不确定性方法、离线到在线）。"
+   "note": "Primary source A (the 2015 UCL course) has no offline RL: it assumes online interaction with the environment for model-free control, covering only importance-sampling-based off-policy learning in the Off-Policy Learning section of Lecture 5. The two-part Offline RL lectures in B are dedicated to the fixed-dataset training setting (distribution shift, offline policy evaluation, constraint/uncertainty methods, offline-to-online)."
   },
   {
-   "topic": "与控制和运筹的交叉",
+   "topic": "Intersection with Control and Operations Research",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 3",
@@ -407,10 +407,10 @@
     "B:Lecture 13",
     "B:Lecture 15"
    ],
-   "note": "与控制：A:Lecture 2 的 MDP 与 A:Lecture 3 的 Policy Evaluation/Policy Iteration/Value Iteration 就是最优控制里动态规划那一套（贝尔曼方程、压缩映射），A:Lecture 8 的 Model-Based Reinforcement Learning 与 Simulation-Based Search 对应 MPC 式前瞻，B:Lecture 13 把控制写成推断，B:Lecture 15 讲基于模型的规划。与运筹：赌博机式的探索（A:Lecture 9 的多臂/上下文赌博机）与 MDP 决策模型是运筹里资源分配/库存/定价模型的同一形式化。两份来源都没有以“运筹”为题的专门章节，这一条是用共用的形式化对应出来的。"
+   "note": "With control: MDP in A:Lecture 2 and Policy Evaluation/Policy Iteration/Value Iteration in A:Lecture 3 are the dynamic programming machinery of optimal control (Bellman equations, contraction mappings), Model-Based Reinforcement Learning and Simulation-Based Search in A:Lecture 8 correspond to MPC-style lookahead, B:Lecture 13 casts control as inference, and B:Lecture 15 covers model-based planning. With operations research: bandit-style exploration (multi-armed/contextual bandits in A:Lecture 9) and MDP decision models share the same formalization as resource allocation/inventory/pricing models in OR. Neither source has a dedicated chapter titled \"operations research\"; this connection is established via the shared formalization."
   }
  ],
- "omitted": "本轮把主来源改成“这门课的官方讲义 PDF”之后：A 十份讲义里，每份 Outline 中的 “Admin”“Introduction”“Summary”“Conclusions” 四个通用小节没有收（分别是课程事务、本讲导引、小结与课程结论，不是知识点），所以第 1 讲只收 4 节（去掉 Admin）、第 3–9 讲各去掉 Introduction/Summary、第 10 讲去掉 Conclusions；第 6 讲与第 8 讲的 Deck 里 Introduction 只是复述上一讲，去掉后剩 2–3 节。B（CS285）未收：Lecture 1–4（导论、行为克隆、RL 基础）、Lecture 5–10（Policy Gradients、Actor Critic、Value-Based RL、Q-learning in Practice、Advanced Policy Gradients 上下 —— 策略梯度本节点已由 A:Lecture 7 承担）、Lecture 11–12（变分推断及其在 RL 中的用法）、Lecture 14（LLM RL）、Lecture 16（Model-Based RL Part 2）、Lecture 20（RL Theory）、Lecture 21–22（期中复习）、Lecture 24（Multi-task RL，属节点 A.2.5 的多任务学习）、Lecture 25（开放问题）。",
+ "omitted": "After changing the primary source to \"the official lecture PDFs of this course\" in this round: in the ten lecture decks of A, the four generic subsections \"Admin\", \"Introduction\", \"Summary\", and \"Conclusions\" in each Outline were omitted (course logistics, lecture lead-in, summary, and course conclusions, not knowledge topics), leaving 4 sections in Lecture 1 (removing Admin), removing Introduction/Summary in Lectures 3-9, and removing Conclusions in Lecture 10; in Lectures 6 and 8, Introduction merely recaps the previous lecture, leaving 2-3 sections after removal. Omitted from B (CS285): Lectures 1-4 (intro, behavioral cloning, RL basics), Lectures 5-10 (Policy Gradients, Actor Critic, Value-Based RL, Q-learning in Practice, Advanced Policy Gradients I/II -- policy gradients in this node are already handled by A:Lecture 7), Lectures 11-12 (variational inference and its use in RL), Lecture 14 (LLM RL), Lecture 16 (Model-Based RL Part 2), Lecture 20 (RL Theory), Lectures 21-22 (midterm review), Lecture 24 (Multi-task RL, belongs to multi-task learning in node A.2.5), and Lecture 25 (open problems).",
  "notes": "本轮（deepen-6）的做法：按第 1 种方式（同一门课的官方讲义 PDF）加深，A 的十讲全部拆到了节，节标题照抄每份讲义第 2 页 Outline 的原文，ref 用 Outline 上的编号（1、2、3…），由于编号按讲重新起，coverage 一律引用讲次分支（A:Lecture N），不引用节编号。本来按批次说明的提示想用 Sutton & Barto《Reinforcement Learning: An Introduction》2nd ed 做有章节两层的主来源，但作者主页的整书 PDF（http://incompleteideas.net/book/RLbook2020.pdf）实测 73 129 769 字节（curl 取 Content-Length），超过 research_tool 单次读取上限 60 MB，下载被截断、pypdf 报 PdfStreamError，目录仍然读不出来，故放弃；因此仍用 Silver 课程的官方讲义做两层结构。B（CS285）的六个补充分支仍停在讲级：2026 版课程站的 calendar 页在纯 HTTP 下取不到正文（页面只有导航，课表由脚本渲染），站上也没有直接挂出的逐讲 slides PDF（static/ 下只有 homework、sections、misc），所以没有再往下拆；若后续要补，可换成 CS285 往年的 offering 页或直接换一本带章节的教材。",
  "checked": {
   "date": "2026-11-01",

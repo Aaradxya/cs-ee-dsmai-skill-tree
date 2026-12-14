@@ -16,7 +16,7 @@
     "https://web.mit.edu/15.053/www/AMP-Chapter-05.pdf",
     "https://web.mit.edu/15.053/www/AMP-Chapter-08.pdf"
    ],
-   "why": "节点现有英文资源本身就是这本书：MIT 15.053 Optimization Methods in Business Analytics 的官方在线参考书，由 MIT 站点分章公开；建模、线性规划、对偶、灵敏度、网络模型正好是它的第 1–5、8 章。"
+   "why": "The node's existing English learning resource is itself this book: the official online reference book for MIT 15.053 Optimization Methods in Business Analytics, publicly hosted chapter-by-chapter on the MIT site; modeling, linear programming, duality, sensitivity, and network models are its Chapters 1-5 and 8."
   }
  ],
  "outline": [
@@ -271,7 +271,7 @@
  ],
  "coverage": [
   {
-   "topic": "目标与约束",
+   "topic": "Objectives and Constraints",
    "refs": [
     "A:1",
     "A:1.2",
@@ -280,7 +280,7 @@
    ]
   },
   {
-   "topic": "线性规划",
+   "topic": "Linear Programming",
    "refs": [
     "A:1.4",
     "A:2",
@@ -290,7 +290,7 @@
    ]
   },
   {
-   "topic": "对偶",
+   "topic": "Duality",
    "refs": [
     "A:4",
     "A:4.1",
@@ -300,7 +300,7 @@
    ]
   },
   {
-   "topic": "灵敏度",
+   "topic": "Sensitivity",
    "refs": [
     "A:3",
     "A:3.2",
@@ -310,7 +310,7 @@
    ]
   },
   {
-   "topic": "网络优化",
+   "topic": "Network Optimization",
    "refs": [
     "A:8",
     "A:8.1",
@@ -320,16 +320,16 @@
    ]
   },
   {
-   "topic": "资源配置",
+   "topic": "Resource Allocation",
    "refs": [
     "A:1.3",
     "A:3.2",
     "A:8.4"
    ],
-   "note": "资源最优配置由“建模示例 + 影子价格（资源边际价值）+ 带产能的生产网络”三处共同覆盖，书里没有单独叫 Resource Allocation 的章。"
+   "note": "Optimal resource allocation is jointly covered by 'modeling examples + shadow prices (marginal value of resources) + capacitated production networks'; the book has no chapter titled Resource Allocation."
   }
  ],
- "omitted": "第 6、7、10、14 章是行业案例（铝业战略与战术计划、美国商船队编成、海军船厂作业车间、银行资产组合），第 9 章整数规划归 M.7.5，第 11 章动态规划、第 12 章大规模系统、第 13 章非线性规划分别属其他节点，附录 A/B/C（向量矩阵、矩阵形式的线性规划、最大流标号算法）与各章习题、索引未收。",
+ "omitted": "Chapters 6, 7, 10, and 14 are industry case studies (aluminum industry strategic/tactical planning, US merchant fleet scheduling, naval shipyard job shop, bank asset portfolio), Chapter 9 integer programming belongs to M.7.5, Chapter 11 dynamic programming, Chapter 12 large-scale systems, and Chapter 13 nonlinear programming belong to other nodes, and Appendices A/B/C (vectors and matrices, matrix form of LP, max-flow labeling algorithm) plus chapter exercises and index were omitted.",
  "notes": "AMP.htm 是 Word 导出的 UTF-16 页面，正文有 NUL 字节，plain fetch 读出来是乱码但可以核对标题；目录（章 → 节）是从该页链出的 6 个分章 PDF 的第一页和节标题（全大写）逐字抄的，书的分章 PDF 没有单独的目录页。章标题取自各章 PDF 第 1 页，节标题取自正文中的全大写节标题。",
  "checked": {
   "date": "2026-11-01",

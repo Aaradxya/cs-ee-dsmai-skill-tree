@@ -12,7 +12,7 @@
     "https://www.cs.cornell.edu/courses/cs2110/2023fa/schedule.html",
     "https://www.cs.cornell.edu/courses/cs2110/2023fa/lectures.html"
    ],
-   "why": "节点现有英文资源就是这门课的公开网站；课表按讲给出主题（对象、抽象与封装、接口与子类型、继承与动态分派、泛型），且每讲列出配套阅读的具体章节，与节点简介逐条对得上。"
+   "why": "This course's public website is the node's existing English learning resource; the schedule gives lecture-by-lecture topics (objects, abstraction and encapsulation, interfaces and subtyping, inheritance and dynamic dispatch, generics) and lists specific chapters for accompanying readings for each lecture, matching the node overview point-by-point."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
     "https://docs.oracle.com/javase/tutorial/java/concepts/",
     "https://docs.oracle.com/javase/tutorial/java/concepts/object.html"
    ],
-   "why": "补“对象协作”：Java 官方教程把对象定义为通过方法（消息）互相通信的单元，这一课正好给出对象—类—继承—接口的入门级定义。"
+   "why": "Supplements \"object collaboration\": the official Java tutorials define objects as units that communicate with one another through methods (messages), and this lesson provides the introductory definitions of object - class - inheritance - interface."
   },
   {
    "key": "C",
@@ -37,7 +37,7 @@
    "toc_urls": [
     "https://java-programming.mooc.fi/part-6/"
    ],
-   "why": "补“组合”：CS 2110 与 Java 教程都只讲继承这条关系，这个部分专门讲“对象内部持有其他对象”，即 has-a 的对象组合。"
+   "why": "Supplements \"composition\": both CS 2110 and the Java tutorials only cover inheritance as a relationship; this section specifically covers \"objects holding other objects internally,\" i.e., has-a object composition."
   },
   {
    "key": "D",
@@ -59,7 +59,7 @@
     "https://java-programming.mooc.fi/part-11/",
     "https://java-programming.mooc.fi/part-12/"
    ],
-   "why": "节点现有英文资源就是这门课；14 个 part 每个都列出本章主题（类型与变量、类与对象、集合、继承与接口、异常、文件、类型参数），与节点简介逐条对应，且与赫尔辛基大学 CS1/高级编程课的正式内容同源。"
+   "why": "This course is the node's existing English learning resource; each of its 14 parts lists the chapter's topics (types and variables, classes and objects, collections, inheritance and interfaces, exceptions, files, type parameters), matching the node overview point-by-point and originating from the same official content as the University of Helsinki's CS1/advanced programming courses."
   },
   {
    "key": "E",
@@ -71,7 +71,7 @@
    "toc_urls": [
     "https://docs.oracle.com/javase/tutorial/essential/concurrency/"
    ],
-   "why": "补“并发基础”：MOOC 前 12 个 part 只到 GUI 与类型参数，不讲线程；Java 官方教程的并发一课按“进程与线程 → 同步 → 活跃性 → 高层并发对象”组织，是 Java 并发的最小完整目录。"
+   "why": "Supplements \"concurrency fundamentals\": the first 12 parts of the MOOC only go up to GUIs and type parameters without covering threads; the concurrency lesson in the official Java tutorials is organized as \"processes and threads -> synchronization -> liveness -> high-level concurrency objects,\" forming the minimal complete TOC for Java concurrency."
   },
   {
    "key": "F",
@@ -83,7 +83,7 @@
    "toc_urls": [
     "https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html"
    ],
-   "why": "补“构建工具”：MOOC 全程用 IDE 的 TMC 插件交作业，不讲构建工具；Maven 官方这份指南讲清生命周期、阶段、插件目标与绑定，正是 Maven/Gradle 这类工具的共同心智模型。"
+   "why": "Supplements \"build tools\": the MOOC submits assignments exclusively via the IDE's TMC plugin and does not cover build tools; this official Maven guide explains lifecycles, phases, plugin goals, and bindings—the shared mental model behind tools like Maven and Gradle."
   }
  ],
  "outline": [
@@ -624,54 +624,54 @@
  ],
  "coverage": [
   {
-   "topic": "对象",
+   "topic": "Objects",
    "refs": [
     "A:2",
     "B:#1"
    ]
   },
   {
-   "topic": "封装",
+   "topic": "Encapsulation / Packaging",
    "refs": [
     "A:3",
     "B:#1"
    ]
   },
   {
-   "topic": "继承",
+   "topic": "Inheritance",
    "refs": [
     "A:6",
     "B:#1"
    ]
   },
   {
-   "topic": "接口",
+   "topic": "Interfaces",
    "refs": [
     "A:5",
     "B:#1"
    ]
   },
   {
-   "topic": "组合",
+   "topic": "Combinations / Composition",
    "refs": [
     "C:1"
    ]
   },
   {
-   "topic": "泛型",
+   "topic": "Generics",
    "refs": [
     "A:8"
    ]
   },
   {
-   "topic": "对象协作",
+   "topic": "Object Collaboration",
    "refs": [
     "B:#1",
     "A:2"
    ]
   },
   {
-   "topic": "类型",
+   "topic": "Types",
    "refs": [
     "D:Part 1",
     "D:Part 5",
@@ -679,7 +679,7 @@
    ]
   },
   {
-   "topic": "类与接口",
+   "topic": "Classes and Interfaces",
    "refs": [
     "D:Part 4",
     "D:Part 5",
@@ -688,7 +688,7 @@
    ]
   },
   {
-   "topic": "集合",
+   "topic": "Sets",
    "refs": [
     "D:Part 3",
     "D:Part 8",
@@ -697,7 +697,7 @@
    ]
   },
   {
-   "topic": "异常",
+   "topic": "Exceptions / Anomalies",
    "refs": [
     "D:Part 11",
     "D:Part 3"
@@ -712,19 +712,19 @@
    ]
   },
   {
-   "topic": "并发基础",
+   "topic": "Concurrency Fundamentals",
    "refs": [
     "E:#1"
    ]
   },
   {
-   "topic": "构建工具",
+   "topic": "Build Tools",
    "refs": [
     "F:#1"
    ]
   }
  ],
- "omitted": "CS 2110 课表里与面向对象无关的讲次没收：第 1 讲（课程概览）、第 4 讲（规格说明与测试）、第 7 讲（异常与 I/O，属节点 P.2.1 的 Java 内容）、第 9 讲起的数据结构与算法（链表、集合、树、排序、哈希、图、并发、GUI）。Java 教程只取了“面向对象编程概念”一课，同一 trail 里的 Language Basics、Numbers and Strings 等未收。；MOOC 里没收：Part 7（Programming paradigms、Algorithms、Larger programming exercises，属算法与范式节点）、Part 13 与 Part 14（Swing/JavaFX 图形界面），以及各部分里的 End questionnaire / Summary / Conclusion 等行政性小节。Java 教程只取了并发一课，同一 trail 的 “The try-with-resources Statement”“Basic I/O” 等未收；Maven 只取了生命周期这一篇，POM、依赖机制、插件配置等未收。",
+ "omitted": "Lectures in the CS 2110 schedule unrelated to object-oriented programming were omitted: Lecture 1 (course overview), Lecture 4 (specifications and testing), Lecture 7 (exceptions and I/O, belongs to Java content in node P.2.1), and data structures and algorithms from Lecture 9 onward (linked lists, sets, trees, sorting, hashing, graphs, concurrency, GUI). From the Java Tutorials, only the \"Object-Oriented Programming Concepts\" lesson was taken, omitting Language Basics, Numbers and Strings, etc. in the same trail. From MOOC, omitted were Part 7 (Programming paradigms, Algorithms, Larger programming exercises -- belongs to algorithms and paradigms nodes), Part 13 and Part 14 (Swing/JavaFX GUIs), and administrative subsections such as End questionnaire / Summary / Conclusion in each part. From the Java Tutorials (second instance), only the Concurrency lesson was taken, omitting \"The try-with-resources Statement\", \"Basic I/O\", etc. in the same trail; from Maven, only the lifecycle page was taken, omitting POM, dependency mechanism, plugin configuration, etc.",
  "notes": "CS 2110 的讲次是课程层面的“章”，配套阅读（Prelude、Appendix B/C、Java Interlude 1/6）来自其指定教材 Data Structures and Abstractions with Java 第 5 版，我没有打开该教材的官方目录页，只按课表原文抄了阅读名。Java 教程页面注明面向 JDK 8，属概念入门，不影响术语。；并入 P.2.1 的导览图：MOOC 的 part 内小节编号在每个 part 内从 1 重新开始，所以 items 的 ref 直接抄原编号（会跨 part 重复），引用时请按 “Part N” 层级定位；“Java Programming I/II” 两级是 MOOC 自己的课程划分（Part 1–7 / Part 8–14）。构建工具只给了 Maven 的生命周期模型，没有 Gradle 的目录。",
  "checked": {
   "date": "2026-11-01",

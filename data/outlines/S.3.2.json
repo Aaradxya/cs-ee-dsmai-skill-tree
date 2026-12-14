@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://research.cs.wisc.edu/mist/SoftwareSecurityCourse/"
    ],
-   "why": "节点现有英文资源就是这本开放教材（UW-Madison，作者把各章免费放在课程站上）；它按 8 个模块、43 章列出目录，正好把“设计—编码—人工审查（FPVA）—自动化静态工具—动态/模糊测试—加固”这条链走完，是这一节点最贴合的体系。"
+   "why": "This open textbook is the node's existing English learning resource (UW-Madison, with chapters hosted free on the course site by the author); its TOC lists 8 modules and 43 chapters walking through the chain \"design - coding - manual review (FPVA) - automated static tools - dynamic/fuzz testing - hardening,\" making it the closest-fitting structure for this node."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf"
    ],
-   "why": "补“安全需求”和“漏洞修复与根因分析”：A 从代码和工具讲起，没有讲组织层面的安全需求怎么定义、怎么下发给第三方，也没有讲收到漏洞后如何评估、排序、修复与找根因；SSDF 的 PO.1、PW.1、PW.2、RV.1–RV.3 正是这四件事的权威实践清单。"
+   "why": "Supplements \"security requirements\" and \"vulnerability remediation and root-cause analysis\": A starts from code and tools without explaining how organizational security requirements are defined and flowed down to third parties, or how vulnerabilities are triaged, prioritized, fixed, and root-caused once received; SSDF's PO.1, PW.1, PW.2, and RV.1-RV.3 form the authoritative practice checklist for these four tasks."
   }
  ],
  "outline": [
@@ -277,7 +277,7 @@
  ],
  "coverage": [
   {
-   "topic": "安全需求",
+   "topic": "Security Requirements",
    "refs": [
     "A:Module 2",
     "A:5",
@@ -285,10 +285,10 @@
     "B:PW.1",
     "B:PW.2"
    ],
-   "note": "A 只能给到“需求的前一步”：Module 2 的 Overview of Threat Modeling、Microsoft Security Design Lifecycle and Threat Modeling Methodology、DREAD、PASTA 把“系统要保护什么、对手是谁、先修哪个”讲清楚，安全设计原则一章讲怎么用这些结论约束设计。真正“定义、记录、下发安全需求，并把需求拿来做设计评审与验收判据”的是 B 的 PO.1、PW.1、PW.2。"
+   "note": "A only reaches the \"step before requirements\": Module 2's Overview of Threat Modeling, Microsoft Security Design Lifecycle and Threat Modeling Methodology, DREAD, and PASTA clarify \"what the system must protect, who the adversaries are, and what to fix first\", and the security design principles chapter covers how to use these conclusions to constrain design. Actually \"defining, documenting, distributing security requirements, and using them for design reviews and acceptance criteria\" is covered by PO.1, PW.1, and PW.2 in B."
   },
   {
-   "topic": "代码审查",
+   "topic": "Code Review",
    "refs": [
     "A:Module 5",
     "A:29",
@@ -297,39 +297,39 @@
     "A:34",
     "B:PW.7"
    ],
-   "note": "A 的人工审查方法论是 FPVA：29 讲第一性原理漏洞评估的思路，30 做体系结构分析，31 识别资源，32 做信任与权限分析，33 逐组件分析，34 把结果发布出去。B 的 PW.7 从流程上规定“必须审读/分析人可读代码并验证符合安全需求”。"
+   "note": "A's manual review methodology is FPVA: 29 covers the mindset of first-principles vulnerability assessment, 30 performs architectural analysis, 31 identifies resources, 32 performs trust and privilege analysis, 33 analyzes component by component, and 34 publishes the results. PW.7 in B procedurally mandates \"reviewing/analyzing human-readable code and verifying compliance with security requirements\"."
   },
   {
-   "topic": "静态分析",
+   "topic": "Static Analysis",
    "refs": [
     "A:Module 6",
     "A:36",
     "A:37",
     "B:PW.7"
    ],
-   "note": "A 的 Module 6 是自动化评估工具：36 讲静态分析工具的数据流/污点分析等概念，37 讲依赖分析（第三方组件、SBOM 类）的概念与工具用法。B 的 PW.7 允许用工具辅助完成代码分析。"
+   "note": "Module 6 of A covers automated evaluation tools: 36 covers concepts of static analysis tools such as dataflow/taint analysis, and 37 covers concepts and tool usage for dependency analysis (third-party components, SBOM-like). PW.7 in B permits using tools to assist code analysis."
   },
   {
-   "topic": "动态分析",
+   "topic": "Dynamic Analysis",
    "refs": [
     "A:Module 7",
     "A:43",
     "B:PW.8"
    ],
-   "note": "A 的动态技术模块把“用输入去撞运行中的程序”作为主线，43 Memory Error Checking Tools 给运行期错误检测工具；B 的 PW.8 要求对可执行代码做测试。"
+   "note": "A's dynamic techniques module centers on \"throwing inputs at a running program\", and 43 Memory Error Checking Tools covers runtime error detection tools; PW.8 in B requires testing executable code."
   },
   {
-   "topic": "模糊测试",
+   "topic": "Fuzz Testing",
    "refs": [
     "A:38",
     "A:39",
     "A:42",
     "A:41"
    ],
-   "note": "A 从 38 模糊测试导论、Classic Fuzz Testing: Background 讲起，39/40/41 是经典模糊测试的命令行、图形界面与其他研究案例，42 讲用 AFL++ 做现代覆盖率引导模糊测试。"
+   "note": "A starts with 38 Introduction to Fuzzing and Classic Fuzz Testing: Background; 39/40/41 cover CLI, GUI, and other case studies in classic fuzzing; 42 covers modern coverage-guided fuzzing with AFL++."
   },
   {
-   "topic": "漏洞修复",
+   "topic": "Vulnerability Remediation",
    "refs": [
     "A:35",
     "A:Module 4",
@@ -337,10 +337,10 @@
     "B:RV.2",
     "B:RV.3"
    ],
-   "note": "A 的 Module 5 末章 35 从管理者视角讲收到漏洞报告后怎么决策与响应，Module 4 则是修复时可直接加的缓解手段（ASLR、内存安全检查、控制流完整性）。B 的 RV.1–RV.3 给完整闭环：持续发现与确认、评估排序与修复、根因分析防止同类问题复发。"
+   "note": "Chapter 35 at the end of Module 5 in A covers how managers decide and respond upon receiving a vulnerability report, while Module 4 covers mitigations that can be added directly during remediation (ASLR, memory safety checks, control-flow integrity). RV.1–RV.3 in B provide the complete closed loop: continuous discovery and confirmation, assessment/prioritization and remediation, and root-cause analysis to prevent recurrence."
   }
  ],
- "omitted": "A 只收 Module 2、4、5、6、7 共 25 章。未收：Module 1 Introduction（术语、威胁、风险概念，属 S.1.1 安全基础）、Module 3 Thinking Like a Programmer: Secure Programming 全 17 章（指针与字符串、整数/浮点错误、目录穿越、异常、序列化、SQL/命令/代码/XML 注入、XSS、CSRF、会话管理、CORS、SSRF，属 S.2.x 与 S.3.1）、Module 8 Secure Use of Cryptography（属密码学节点）；Module 5 的 FPVA Step 1/Step 4 各只收了 (part 1)，后续分片是同一步的续讲；Module 7 的 Classic Fuzz Web Resources 与 Supplementary Sections 的 Glossary of Terms 也不收。B 只收 PO、PW、RV 三组里与需求、审查、测试、修复直接相关的 11 条实践，PS 组（保护代码与发布件的完整性与归档）与 PO.2/PO.3/PO.5、PW.4/PW.6 属构建与供应链安全，未收。",
+ "omitted": "From A, only 25 chapters across Modules 2, 4, 5, 6, and 7 were included. Omitted: Module 1 Introduction (terminology, threats, risk concepts, belonging to S.1.1 Security Foundations), all 17 chapters of Module 3 Thinking Like a Programmer: Secure Programming (pointers and strings, integer/floating-point errors, path traversal, exceptions, serialization, SQL/command/code/XML injection, XSS, CSRF, session management, CORS, SSRF, belonging to S.2.x and S.3.1), and Module 8 Secure Use of Cryptography (belonging to cryptography nodes); in Module 5, only (part 1) was included for FPVA Step 1 and Step 4 as subsequent parts are continuations of the same step; Classic Fuzz Web Resources in Module 7 and Glossary of Terms in Supplementary Sections were also omitted. From B, only 11 practices in PO, PW, and RV directly related to requirements, review, testing, and remediation were included; the PS group (protecting integrity and archiving of code and releases) along with PO.2/PO.3/PO.5 and PW.4/PW.6 belong to build and supply-chain security and were omitted.",
  "notes": "A 是开放教材，站点页脚写 © 2023-2026、最后修改时间为 2026 年，year 取 2026。A 的模块与章节编号在页面上是分开的两行（如“Module 5: …”下一行“29 Introduction to FPVA…”），分支 ref 用“Module N”，条目 ref 用章号；Module 7 的 Classic Fuzz Testing 系列在页面上没有章号（只有 38–43 有），所以这些条目的 ref 留空。B 是 NIST SP 800-218 v1.1 的 PDF，分支与条目都取“Table 1”里的实践组名与实践名（括号里的编号即原始编号），PS 组的原始写法是“Protect Software (PS)”，此处未收该组。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/ecip083/2007044907.html"
    ],
-   "why": "节点简介的六块里，原理图之外的布局布线/供电/电磁兼容/制造约束都能在这本教材里找到章→节结构：第 3 章 PCB Design 讲 PCB 结构与设计、制造、测试、环保法规（含电磁兼容），第 2 章 Electronic Systems Design 讲板级的复位、时钟、电源、电源管理与 I/O 电平/噪声容限。"
+   "why": "Among the six blocks in the node overview, everything beyond schematics—layout/routing, power delivery, EMC, and manufacturing constraints—has a chapter -> section structure in this textbook: Chapter 3 PCB Design covers PCB structure and design, manufacturing, testing, and environmental regulations (including EMC), while Chapter 2 Electronic Systems Design covers board-level reset, clocking, power supplies, power management, and I/O levels/noise margins."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://pcb.mit.edu/schedule/",
     "https://pcb.mit.edu/syllabus/"
    ],
-   "why": "补现代 ECAD 实操流程：从原理图录入（Lab 01）、基础元件、电路拓扑，到布局入门、大功率与高速布局、制造/装配/调试——这是 A 的教材章节里没有的工具与流程视角。"
+   "why": "Supplements the modern hands-on ECAD workflow: from schematic capture (Lab 01), basic components, and circuit topologies to layout basics, high-power and high-speed layout, and manufacturing/assembly/debugging—a tool and workflow perspective absent from A's textbook chapters."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://www.ucsc-extension.edu/courses/printed-circuit-board-design-signal-integrity-and-emc-compliance"
    ],
-   "why": "补信号完整性与电磁兼容这一侧：课程说明逐条列出层叠分配、电源分配网络（旁路/去耦）、需要阻抗控制的传输线与布线、传输线端接、抑制与接地等主题，A 只在 3.4.5 用一小节点到电磁兼容。"
+   "why": "Supplements the signal integrity and EMC side: the course description lists stackup assignment, power distribution networks (bypass/decoupling), controlled-impedance transmission lines and routing, transmission line termination, and suppression and grounding item-by-item, whereas A only touches on EMC in a brief subsection 3.4.5."
   }
  ],
  "outline": [
@@ -302,15 +302,15 @@
  ],
  "coverage": [
   {
-   "topic": "原理图",
+   "topic": "Schematics",
    "refs": [
     "B:Lab 01",
     "B:Lecture 01"
    ],
-   "note": "A 没有原理图录入的章节（它把“PCB 设计”压成 3.3.1 一节），原理图这一块只能靠 MIT IAP 的实验与导论课。"
+   "note": "A has no schematic capture chapter (it compresses \"PCB design\" into Section 3.3.1); schematic capture relies on the MIT IAP lab and introductory course."
   },
   {
-   "topic": "布局布线",
+   "topic": "Place and Route",
    "refs": [
     "A:3.3.1",
     "B:Lecture 05",
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "topic": "供电",
+   "topic": "Power Supply",
    "refs": [
     "A:2.17",
     "A:2.18",
@@ -327,21 +327,21 @@
    ]
   },
   {
-   "topic": "信号完整性",
+   "topic": "Signal Integrity",
    "refs": [
     "C:#1",
     "B:Lecture 08"
    ]
   },
   {
-   "topic": "电磁兼容",
+   "topic": "Electromagnetic Compatibility",
    "refs": [
     "A:3.4.5",
     "C:#1"
    ]
   },
   {
-   "topic": "制造约束",
+   "topic": "Manufacturing Constraints",
    "refs": [
     "A:3.3.2",
     "A:3.3.3",
@@ -349,7 +349,7 @@
    ]
   }
  ],
- "omitted": "A 只收第 3 章与第 2 章的板级相关小节：第 2 章的 2.1–2.9、2.11–2.12、2.20–2.26（流程管理、框图、协同设计、UML、数据手册、封装、认证等）与板级电气约束关系较远；第 3 章的 3.4.1–3.4.4（WEEE/RoHS/无铅焊料）是环保法规细节，未收；第 1 章（可编程逻辑器件）、第 4 章（设计语言）、第 5–8 章（逻辑设计、VHDL、DSP、接口转换）不属于 PCB 节点。B 只收 8 条与设计流程直接相关的讲次/实验，Lab 02（SPICE 仿真）与 Lab 03–08 的重复项目课未收；Recitation、Quiz、Office Hours 等管理性条目也未收。",
+ "omitted": "From A, only Chapter 3 and board-level subsections of Chapter 2 were included: 2.1-2.9, 2.11-2.12, 2.20-2.26 in Chapter 2 (process management, block diagrams, co-design, UML, datasheets, packaging, certifications, etc.) are tangential to board-level electrical constraints; 3.4.1-3.4.4 in Chapter 3 (WEEE/RoHS/lead-free solder) are environmental regulation details and were omitted; Chapter 1 (programmable logic devices), Chapter 4 (design languages), and Chapters 5-8 (logic design, VHDL, DSP, interface conversion) do not belong to the PCB node. From B, only 8 lectures/labs directly related to the design flow were included; Lab 02 (SPICE simulation) and repeated project sessions in Lab 03-08 were omitted; administrative items such as Recitation, Quiz, and Office Hours were also omitted.",
  "notes": "本轮换源：MIT IAP 的 Schedule 页每讲只有一条“Topics:”行（一课一题，没有讲内小节），按“换一本标准教材”的做法把主来源换成 Grout 的《Digital Systems Design with FPGAs and CPLDs》，取它的第 3 章 PCB Design 与第 2 章的板级小节作为 A（真正的章→节→小节）。MIT 的课程安排不再一讲一支，而是收成一个分支、每讲（含 Lab 01）作为 items，这样导览图的两层结构完整；UCSC 那门的 Topics Include 清单同样收成一个分支 + 10 条 items。A 的目录抄自 Library of Congress 书目页上由出版社提供的目录数据（原文把章节号与标题分成两行，已合并为“号 + 标题”）。",
  "checked": {
   "date": "2026-11-01",

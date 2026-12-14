@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://theory.cs.princeton.edu/complexity/book.pdf"
    ],
-   "why": "本轮换源：CMU 15-455 课程页只有逐讲主题、没有讲义 PDF，也没有讲内小节。作者在普林斯顿课程站公开的整书 PDF 是复杂度理论的标准研究生教材，第 1–4、6、7、13 章正好覆盖 P/NP、完备性、空间复杂度、随机复杂度、线路复杂度与下界，目录细到 1.1 一级（原文还有 1.1.1 等更细的三级小节）。"
+   "why": "Source replaced in this round: CMU 15-455's course page only has lecture-by-lecture topics without lecture-note PDFs or intra-lecture sections. The full-book PDF published by the authors on Princeton's course site is the standard graduate textbook for complexity theory: Chapters 1-4, 6, 7, and 13 cover P/NP, completeness, space complexity, randomized complexity, circuit complexity, and lower bounds, with the TOC going down to the 1.1 level (the original text also has finer third-level subsections like 1.1.1)."
   }
  ],
  "outline": [
@@ -298,7 +298,7 @@
    ]
   },
   {
-   "topic": "完备性",
+   "topic": "Completeness",
    "refs": [
     "A:2.2",
     "A:2.3",
@@ -309,7 +309,7 @@
    ]
   },
   {
-   "topic": "空间复杂度",
+   "topic": "Space Complexity",
    "refs": [
     "A:3.2",
     "A:4",
@@ -318,7 +318,7 @@
    ]
   },
   {
-   "topic": "随机复杂度",
+   "topic": "Randomized Complexity",
    "refs": [
     "A:7",
     "A:7.1",
@@ -328,7 +328,7 @@
    ]
   },
   {
-   "topic": "线路复杂度",
+   "topic": "Circuit Complexity",
    "refs": [
     "A:6",
     "A:6.1",
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "topic": "下界",
+   "topic": "Lower Bounds",
    "refs": [
     "A:3.1",
     "A:3.3",
@@ -348,7 +348,7 @@
    ]
   }
  ],
- "omitted": "Arora-Barak 全书 17 章，只收了第 1–4、6、7、13 章：第 5 章（多项式层级与交替）与第 8 章（交互证明）、第 9 章（计数复杂度）、第 10 章（密码学）、第 11–12、14–17 章（判定树、通信复杂度、代数模型、平均情形、去随机化、硬度放大）都超出节点简介的四条知识点；原主来源 CMU 15-455 的 28 讲已删除，其 P/NP、归约与完备性、空间与随机复杂度内容被本书第 1–4、6、7 章完整覆盖且更系统，多出来的“Problems in P”“Why is P vs. NP difficult?”只是课程编排上的讲次，没有本书之外的独立知识点。",
+ "omitted": "Out of 17 chapters in Arora-Barak, only Chapters 1-4, 6, 7, and 13 were included: Chapter 5 (polynomial hierarchy and alternation), Chapter 8 (interactive proofs), Chapter 9 (counting complexity), Chapter 10 (cryptography), and Chapters 11-12, 14-17 (decision trees, communication complexity, algebraic models, average-case, derandomization, hardness amplification) all exceed the four topics in the node summary; the 28 lectures of the previous primary source CMU 15-455 were removed, as its P/NP, reductions and completeness, space, and randomized complexity material is completely and more systematically covered by Chapters 1-4, 6, and 7 of this book, and the extra \"Problems in P\" and \"Why is P vs. NP difficult?\" lectures are merely course-schedule divisions without independent topics outside the book.",
  "notes": "第二轮按办法 2 换了主来源。CMU 15-455 的课程主页只有逐讲主题与 Sipser 章节对照，没有任何讲义/幻灯片文件可读，故按教材目录加深。书稿 PDF 由作者放在普林斯顿课程站（theory.cs.princeton.edu/complexity/book.pdf，2007-01-08 草稿），目录在第 5–12 页，原文到 1.1.1 三级；本导览图只取到节（1.x）一级，第三级小节按约定不收。原文 PDF 文字层的 “PSP ACE”“eﬃciency”“Conﬁguration”“tradeoﬀs”等是断字/连字，已按正确拼写录入（核对脚本忽略这些差异）；13.1 的 “H ˚ astad’s” 是 å 的分解，按 Håstad 录入，核对结果是 fuzzy。",
  "checked": {
   "date": "2026-11-01",

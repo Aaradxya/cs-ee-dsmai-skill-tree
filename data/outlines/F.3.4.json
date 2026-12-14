@@ -13,7 +13,7 @@
     "https://softwarefoundations.cis.upenn.edu/lf-current/toc.html",
     "https://softwarefoundations.cis.upenn.edu/plf-current/toc.html"
    ],
-   "why": "节点现有英文资源；全系列正文本身就是机器检查的证明脚本，Logical Foundations 的 The Curry-Howard Correspondence 一章有 “Logical Connectives as Inductive Types” 与 “Rocq's Trusted Computing Base”，正好对应命题即类型与可信计算基；每一章都靠 proof script 逐条检查，就是“机器检查证明”的实操。"
+   "why": "Existing English learning resource for the node; the main text of the entire series consists of machine-checked proof scripts, and The Curry-Howard Correspondence chapter of Logical Foundations has \"Logical Connectives as Inductive Types\" and \"Rocq's Trusted Computing Base,\" matching propositions-as-types and the trusted computing base; every chapter is checked statement-by-statement via proof scripts, providing hands-on \"machine-checked proofs.\""
   }
  ],
  "outline": [
@@ -175,14 +175,14 @@
  ],
  "coverage": [
   {
-   "topic": "命题即类型",
+   "topic": "Propositions as Types",
    "refs": [
     "A:ProofObjects",
     "A:Logic"
    ]
   },
   {
-   "topic": "机器检查证明",
+   "topic": "Machine-Checked Proofs",
    "refs": [
     "A:Basics",
     "A:Induction",
@@ -190,19 +190,19 @@
    ]
   },
   {
-   "topic": "精化",
+   "topic": "Refinement",
    "refs": [
     "A:Equiv"
    ]
   },
   {
-   "topic": "可信计算基",
+   "topic": "Trusted Computing Base",
    "refs": [
     "A:ProofObjects"
    ]
   }
  ],
- "omitted": "Logical Foundations 里 Poly、Tactics、Maps、IndProp、IndPrinciples、Rel 等章是铺垫（多态、策略、映射、归纳定义的关系），Proof by Simplification/Rewriting/Case Analysis 已能代表“机器逐条检查”的方式；系列第 2 卷只取了 Program Equivalence 一章（最接近“精化/程序变换”），第 3–7 卷（Verified Functional Algorithms、QuickChick、Verifiable C、Separation Logic Foundations、Security Foundations）是数据结构验证、测试、C 程序验证与安全，超出本节点简介。",
+ "omitted": "Chapters in Logical Foundations such as Poly, Tactics, Maps, IndProp, IndPrinciples, and Rel are groundwork (polymorphism, tactics, maps, inductively defined relations), whereas Proof by Simplification/Rewriting/Case Analysis already represents machine-checked step-by-step proofs; from Volume 2 of the series only Program Equivalence was taken (closest to \"refinement/program transformation\"), while Volumes 3-7 (Verified Functional Algorithms, QuickChick, Verifiable C, Separation Logic Foundations, Security Foundations) cover data structure verification, testing, C program verification, and security, exceeding this node's summary.",
  "notes": "精化一项要说明：SF 全系列没有名为 refinement（精化）的一章，这里把第 2 卷 Program Equivalence 的 Program Transformations / Soundness of Constant Folding 当作“把程序按保持语义的方式逐步精化”的对应内容，属于最接近的映射而非原书的“精化”专章；若主代理要求严格对应，可把这一条改成 refs 留空并注明。分支的 ref 用的是 SF 每章的缩写名（Basics、Induction、Logic、ProofObjects、Equiv）；分支内的小节没有单独编号，coverage 只能指到章。",
  "checked": {
   "date": "2026-11-01",

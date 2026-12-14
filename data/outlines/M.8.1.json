@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/calendar/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课，OCW 的 Calendar 页把 39 讲逐讲列出，讲题直接对应浮点运算、后向稳定性、范数与条件数、LU/Cholesky、特征值算法（幂法/QR/位移 QR）、Krylov–Arnoldi–GMRES–共轭梯度与预条件、稀疏直接法，即节点简介里的全部知识点。"
+   "why": "This is the node's \"existing English learning resource\"; the OCW Calendar page lists all 39 lectures, whose titles directly correspond to floating-point arithmetic, backward stability, norms and condition numbers, LU/Cholesky, eigenvalue algorithms (power method/QR/shifted QR), Krylov-Arnoldi-GMRES-conjugate gradient and preconditioning, and sparse direct methods—all knowledge points in the node overview."
   }
  ],
  "outline": [
@@ -190,40 +190,40 @@
  ],
  "coverage": [
   {
-   "topic": "浮点数",
+   "topic": "Floating-Point Numbers",
    "refs": [
     "A:2",
     "A:3"
    ],
-   "note": "第 2 讲 Floating-point arithmetic（IEEE 浮点标准与舍入）与第 3 讲 Floating-point summation and backwards stability（浮点求和误差、后向稳定性）。"
+   "note": "Lecture 2 covers Floating-point arithmetic (IEEE floating-point standard and rounding) and Lecture 3 covers Floating-point summation and backwards stability."
   },
   {
-   "topic": "条件数",
+   "topic": "Condition Numbers",
    "refs": [
     "A:5",
     "A:7"
    ],
-   "note": "第 5 讲 Condition numbers；第 7 讲 SVD 及其条件数，把条件数用到奇异值上。"
+   "note": "Lecture 5 covers Condition numbers; Lecture 7 covers SVD and its condition number, applying condition numbers to singular values."
   },
   {
-   "topic": "后向稳定性",
+   "topic": "Backwards Stability",
    "refs": [
     "A:3"
    ],
-   "note": "第 3 讲标题即含 backwards stability；课程描述也把 stability and accuracy of numerical algorithms 列为主题。"
+   "note": "The title of Lecture 3 explicitly includes 'backwards stability', and the course description lists 'stability and accuracy of numerical algorithms' as a core topic."
   },
   {
-   "topic": "直接线性求解",
+   "topic": "Direct Linear Solvers",
    "refs": [
     "A:13",
     "A:14",
     "A:9",
     "A:10"
    ],
-   "note": "第 13 讲 LU 分解与部分主元、第 14 讲 Cholesky 与其它专用解法器；第 9–10 讲 QR/Gram-Schmidt/Householder 是正交化的直接法（用于最小二乘与正规方程）。"
+   "note": "Lecture 13 covers LU decomposition with partial pivoting, and Lecture 14 covers Cholesky and other specialized solvers; Lectures 9–10 cover QR / Gram-Schmidt / Householder as direct orthogonalization methods (for least squares and normal equations)."
   },
   {
-   "topic": "迭代线性求解",
+   "topic": "Iterative Linear Solvers",
    "refs": [
     "A:20",
     "A:21",
@@ -231,20 +231,20 @@
     "A:23",
     "A:24"
    ],
-   "note": "第 18–20 讲 Krylov 子空间、Arnoldi、GMRES 及其收敛性；第 21–23 讲预条件、共轭梯度及其收敛性、双共轭梯度；第 24 讲稀疏直接法（与迭代法对照）。"
+   "note": "Lectures 18–20 cover Krylov subspaces, Arnoldi, GMRES, and their convergence; Lectures 21–23 cover preconditioning, conjugate gradient and its convergence, and biconjugate gradient; Lecture 24 covers sparse direct methods (contrasted with iterative methods)."
   },
   {
-   "topic": "特征值计算",
+   "topic": "Eigenvalue Computation",
    "refs": [
     "A:14",
     "A:15",
     "A:16",
     "A:17"
    ],
-   "note": "第 14 讲末尾的特征值问题与 Schur 分解；第 15–17 讲特征值算法（友矩阵、病态性、Hessenberg 化、幂法、QR 算法、位移 QR 与 Rayleigh 商）。"
+   "note": "The end of Lecture 14 introduces eigenvalue problems and Schur decomposition; Lectures 15–17 cover eigenvalue algorithms (companion matrices, ill-conditioning, Hessenberg reduction, power method, QR algorithm, shifted QR, and Rayleigh quotient)."
   }
  ],
- "omitted": "A 未收：第 6 讲（常微分方程数值方法，属 M.8.3）、第 8 讲（线性回归与广义 SVD，偏统计应用）、第 11–12 讲（矩阵运算、cache 与分块算法，属性能工程，节点简介未涉及）、第 25–32 讲（优化算法、伴随法、BFGS、无导数优化）、第 33–37 讲（数值积分、Clenshaw–Curtis、Chebyshev 逼近、Gauss 求积，属 M.8.2）、第 38–39 讲（DFT/FFT）。",
+ "omitted": "From A, omitted: Lecture 6 (numerical methods for ODEs, node M.8.3), Lecture 8 (linear regression and generalized SVD, statistical application), Lectures 11-12 (matrix operations, cache and blocking algorithms -- performance engineering, not in node summary), Lectures 25-32 (optimization algorithms, adjoint methods, BFGS, derivative-free optimization), Lectures 33-37 (numerical integration, Clenshaw-Curtis, Chebyshev approximation, Gauss quadrature, node M.8.2), and Lectures 38-39 (DFT/FFT).",
  "notes": "OCW 把这门课标为 Graduate，但先修只要求 18.06 线性代数、课程定位是 advanced introduction，内容即节点简介的全部条目，故仍按“现有英文学习资源优先”采用；若主代理希望严格本科层次，可换用同页所列教材 Trefethen & Bau, Numerical Linear Algebra（SIAM，该书的 Required Textbook）。分支按 OCW Calendar 的周次原句抄（原文即“Week N covers Lectures a–b.”），讲题按 LEC# 编号，个别周只收了与节点相关的讲次，故 zh 里注明“收第 x–y 讲”。",
  "checked": {
   "date": "2026-11-01",

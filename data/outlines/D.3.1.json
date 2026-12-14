@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://jakevdp.github.io/PythonDataScienceHandbook/"
    ],
-   "why": "节点现有英文资源本身：作者站点提供全书 HTML，五章目录（IPython、NumPy、Pandas、Matplotlib、scikit-learn）逐节列出，正好覆盖 Notebook 工作流、NumPy/Pandas 数据操作与清洗、探索性可视化和统计/机器学习包；CC-BY-NC-ND 合法公开。"
+   "why": "The node's existing English learning resource itself: the author's site provides the full-book HTML with a five-chapter TOC (IPython, NumPy, Pandas, Matplotlib, scikit-learn) listed section-by-section, covering Notebook workflows, NumPy/Pandas data manipulation and cleaning, exploratory visualization, and statistical/ML packages; legally open under CC-BY-NC-ND."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://learningds.org/intro.html"
    ],
-   "why": "补 PDSH 缺的两头：①“问题定义”与“工作流”——第 1 章数据科学生命周期、第 2 章 Questions and Data Scope（目标总体/访问框/样本、测量与精度）；②“数据获取”——第 8 章 Wrangling Files（数据源、文件格式、编码）、第 9 章 Quality Checks 与缺失值处理、第 14 章 Data Exchange（JSON/HTTP/REST 取数）。这是 Berkeley Data 100 的官方在线教材，面向刚入门的数据科学课程。"
+   "why": "Supplements both ends missing from PDSH: (1) \"Problem formulation\" and \"workflow\"—Chapter 1 the data science lifecycle, Chapter 2 Questions and Data Scope (target population/access frame/sample, measurement and precision); (2) \"Data acquisition\"—Chapter 8 Wrangling Files (data sources, file formats, encoding), Chapter 9 Quality Checks and handling missing values, and Chapter 14 Data Exchange (fetching data via JSON/HTTP/REST). This is the official online textbook for Berkeley Data 100, aimed at introductory data science courses."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
     "https://scikit-learn.org/stable/modules/model_evaluation.html",
     "https://scikit-learn.org/stable/common_pitfalls.html"
    ],
-   "why": "补两处 A 缺的：①“指标”——A 全书没有 accuracy/precision/recall/F1/ROC、回归误差这类评估指标的专门章节，scikit-learn 3.4 节按分类/回归/排序分组给出指标定义与选用建议；②“泄漏”——12.2 节专讲 data leakage（含预处理阶段的泄漏）与如何避免，12.3 节讲随机性控制与可复现的交叉验证结果。"
+   "why": "Supplements two gaps in A: (1) \"metrics\"—A has no dedicated chapter on evaluation metrics such as accuracy/precision/recall/F1/ROC or regression errors, whereas scikit-learn Section 3.4 groups metrics by classification/regression/ranking with definitions and selection advice; (2) \"leakage\"—Section 12.2 focuses on data leakage (including preprocessing-stage leakage) and how to avoid it, and Section 12.3 covers controlling randomness and reproducible cross-validation results."
   },
   {
    "key": "D",
@@ -48,7 +48,7 @@
    "toc_urls": [
     "https://dvc.org/doc/user-guide/experiment-management"
    ],
-   "why": "补“实验记录”：A 与 B 都是方法侧材料，没有讲怎么把每次实验的参数、指标、产物和版本记下来；实验记录是工程实践，按“工程实践类用权威官方文档”的规则，用数据/实验版本管理的事实标准 DVC 的官方用户指南（实验对象、保存实验、指标/曲线/参数、模型与数据集的记录方式）。"
+   "why": "Supplements \"experiment logging\": A and B are both methodology-side materials and do not cover how to record parameters, metrics, artifacts, and versions for each experiment; experiment logging is an engineering practice, so per the rule \"engineering practices use authoritative official documentation,\" the official user guide of DVC (the de facto standard for data/experiment versioning) is used (experiment objects, saving experiments, metrics/plots/parameters, and how models and datasets are tracked)."
   }
  ],
  "outline": [
@@ -693,82 +693,82 @@
  ],
  "coverage": [
   {
-   "topic": "问题定义",
+   "topic": "Problem Definition",
    "refs": [
     "B:#1",
     "B:#2"
    ],
-   "note": "A 里没有；B 第 1 章讲生命周期的各阶段（提问→数据获取→探索→建模→结论），第 2 章把问题落成目标总体、访问框、样本、测量工具与精度。"
+   "note": "Not in A; Chapter 1 of B covers the stages of the lifecycle (question -> data acquisition -> exploration -> modeling -> conclusions), and Chapter 2 translates the problem into target population, access frame, sample, measurement instruments, and accuracy."
   },
   {
-   "topic": "数据获取",
+   "topic": "Data Acquisition",
    "refs": [
     "B:#3",
     "B:#5"
    ],
-   "note": "B 第 8 章（数据源示例、文件格式、编码、文件大小、表形状与粒度）与第 14 章（JSON、HTTP、REST）负责取数与读入；A 的 Pandas 章只有 concat/merge 这类拼接，不含取数。"
+   "note": "Chapter 8 of B (data source examples, file formats, encoding, file sizes, table shape and granularity) and Chapter 14 (JSON, HTTP, REST) handle data acquisition and ingestion; the Pandas chapter in A only covers concatenation/merging such as concat/merge, not data acquisition."
   },
   {
-   "topic": "清洗",
+   "topic": "Data Cleaning",
    "refs": [
     "A:#3",
     "B:#4"
    ],
-   "note": "A 第 3 章 Handling Missing Data（缺失值）、Data Indexing and Selection、Vectorized String Operations、Time Series 承担日常清洗操作；B 第 9 章补质量检查、缺失记录、时间戳变换与结构修改这类系统性检查。"
+   "note": "Chapter 3 of A—Handling Missing Data, Data Indexing and Selection, Vectorized String Operations, and Time Series—handles day-to-day cleaning operations; Chapter 9 of B supplements with systematic checks such as quality checks, missing records, timestamp transformations, and structural modifications."
   },
   {
-   "topic": "探索分析",
+   "topic": "Exploratory Analysis",
    "refs": [
     "A:#3",
     "A:#4"
    ],
-   "note": "A 的聚合与分组、透视表、层次化索引用于分组统计；Matplotlib 章（折线、散点、误差、密度与等高线、直方图分箱、图例、多子图、Seaborn）用于看分布与关系。"
+   "note": "Aggregation and grouping, pivot tables, and hierarchical indexing in A are used for grouped statistics; the Matplotlib chapter (line plots, scatter plots, error bars, density and contour plots, histogram binning, legends, multiple subplots, Seaborn) is used to inspect distributions and relationships."
   },
   {
    "topic": "Notebook",
    "refs": [
     "A:#1"
    ],
-   "note": "A 第 1 章整章是 IPython/Jupyter：帮助与文档、魔术命令、输入输出历史、错误与调试、性能分析与计时。"
+   "note": "Chapter 1 of A is entirely about IPython/Jupyter: help and documentation, magic commands, input/output history, errors and debugging, profiling and timing."
   },
   {
-   "topic": "统计包",
+   "topic": "Statistical Packages",
    "refs": [
     "A:#2",
     "A:#5"
    ],
-   "note": "A 覆盖 NumPy 与 scikit-learn 的用法；推断与评估读 B 的相关章，非一个统计包的完整 API 课。"
+   "note": "A covers NumPy and scikit-learn usage; for inference and evaluation read the relevant chapters of B—it is not a complete API course on a single statistical package."
   },
   {
-   "topic": "工作流",
+   "topic": "Workflows",
    "refs": [
     "A:#1",
     "B:#1"
    ],
-   "note": "A 第 1 章的魔术命令、输入输出历史、性能分析与计时是 notebook 内的操作流；项目级工作流（生命周期、每个阶段产出什么）只有 B 第 1 章讲；工程化的管道/调度/环境复现两本书都没有专章。"
+   "note": "Magic commands, input/output history, and profiling/timing in Chapter 1 of A are in-notebook operational workflows; project-level workflows (lifecycle, what each stage produces) are only covered in Chapter 1 of B; neither book has a dedicated chapter on engineering pipelines, scheduling, or environment reproducibility."
   },
   {
-   "topic": "抽样偏差",
+   "topic": "Sampling Bias",
    "refs": [
     "B:2.2",
     "B:2.5",
     "B:3.1",
     "B:3.2"
    ],
-   "note": "B 第 2 章讨论总体、访问框、样本和精度，第 3 章用模拟说明偏差与方差。"
+   "note": "Chapter 2 of B discusses population, access frame, sample, and accuracy, and Chapter 3 uses simulation to illustrate bias and variance."
   },
   {
-   "topic": "泄漏",
+   "topic": "Leakage",
    "refs": [
     "C:12.2",
     "C:12.2.1",
     "C:12.2.2",
     "B:16.1"
    ],
-   "note": "C 第 12.2 节专讲数据泄漏，B 第 16 章讲训练与测试划分。"
+   "note": "Section 12.2 of C is dedicated to data leakage, and Chapter 16 of B covers train-test splitting."
   },
   {
-   "topic": "指标",
+   "topic": "Metrics / Indicators",
    "refs": [
     "C:3.4.1",
     "C:3.4.4",
@@ -781,27 +781,27 @@
     "C:3.4.6.2",
     "C:3.4.6.3"
    ],
-   "note": "C 第 3.4 节给分类、回归指标与选用原则。"
+   "note": "Section 3.4 of C gives classification and regression metrics and principles for choosing among them."
   },
   {
-   "topic": "交叉验证",
+   "topic": "Cross-Validation",
    "refs": [
     "B:16.2",
     "B:16.3",
     "B:16.6",
     "C:12.3.3.2"
    ],
-   "note": "B 第 16 章讲交叉验证和偏差方差，C 补随机性及结果稳健性。"
+   "note": "Chapter 16 of B covers cross-validation and bias-variance, and C supplements with randomness and robustness of results."
   },
   {
-   "topic": "实验记录",
+   "topic": "Experiment Logging",
    "refs": [
     "D:#1"
    ],
-   "note": "D 用实验对象与参数、指标、模型和数据版本介绍可追溯的实验记录。"
+   "note": "D introduces traceable experiment logging using experiment objects, parameters, metrics, models, and data versions."
   },
   {
-   "topic": "不确定性",
+   "topic": "Uncertainty",
    "refs": [
     "B:17.1",
     "B:17.2",
@@ -809,10 +809,10 @@
     "B:17.4",
     "B:17.5"
    ],
-   "note": "B 第 17 章覆盖抽样分布、自助法、置信区间与预测区间。"
+   "note": "Chapter 17 of B covers sampling distributions, the bootstrap, confidence intervals, and prediction intervals."
   }
  ],
- "omitted": "A（PDSH）第 1 章未收 Keyboard Shortcuts in the IPython Shell、IPython and Shell Commands、More IPython Resources；第 2 章整章收；第 3 章未收 Further Resources；第 4 章只收与探索分析直接相关的 8 节，未收 Text and Annotation、Customizing Ticks、Customizing Colorbars、Customizing Matplotlib: Configurations and Stylesheets、Three-Dimensional Plotting in Matplotlib、Geographic Data with Basemap、Further Resources；第 5 章只收与“统计包/模型验证”相关的 6 节，未收朴素贝叶斯、线性回归、SVM、决策树、流形学习、高斯混合、核密度估计、人脸检测流水线、Further Machine Learning Resources（这些属于机器学习节点的内容）。另有 Preface、Appendix: Figure Code 未收。B（Learning Data Science）未收第 3–7、10–13、15–21 章（模拟与实验设计、汇总统计建模、pandas/SQL、探索分析与可视化、线性模型、模型选择、推断理论、分类、案例研究），因为它们分别属于节点的其它兄弟（D.3.3 评估与实验、M.6.x 统计、A.x 机器学习），与“导论与工具箱”这条线关系较远。；A（Learning Data Science）未收：第 1 章 The Data Science Lifecycle（已在 D.3.1 收录）、第 4–8 章（常量模型与损失、公交车案例、pandas、SQL、文件整理）、第 10–12 章（探索性分析、可视化、空气质量案例）、第 13–15 章（文本、数据交换、线性模型）、第 18 章驴子案例、第 20 章数值优化、第 21 章假新闻案例，以及概率与向量空间附录——它们要么属于兄弟节点（D.3.1 工具箱、M.6.x 统计、A.x 机器学习），要么是案例章节；9.1 的案例引导与 9.5–9.7 也未收。B 只收 3.4 与 12 两节，3.4 内部的 3.4.2/3.4.3（scoring API 与 make_scorer 用法）、3.4.5 多标签排序指标、3.4.7 聚类指标、3.4.8 dummy 估计器与 12.3.1/.2 的 RandomState 细节未收（属实现细节）。C 只收实验管理页的正文小节，页面上下的大量 CLI 命令清单（dvc exp run/save/list…）与站点导航不算目录条目。",
+ "omitted": "In A (PDSH), Chapter 1 omitted Keyboard Shortcuts in the IPython Shell, IPython and Shell Commands, More IPython Resources; Chapter 2 was included in full; Chapter 3 omitted Further Resources; Chapter 4 included only 8 sections directly related to exploratory analysis, omitting Text and Annotation, Customizing Ticks, Customizing Colorbars, Customizing Matplotlib: Configurations and Stylesheets, Three-Dimensional Plotting in Matplotlib, Geographic Data with Basemap, Further Resources; Chapter 5 included only 6 sections related to statistical packages/model validation, omitting naive Bayes, linear regression, SVM, decision trees, manifold learning, Gaussian mixtures, KDE, face detection pipeline, Further Machine Learning Resources (machine learning node content). Preface and Appendix: Figure Code were also omitted. From B (Learning Data Science), Chapters 3-7, 10-13, and 15-21 (simulation and experimental design, summary statistics modeling, pandas/SQL, EDA and visualization, linear models, model selection, inference theory, classification, case studies) were omitted as they belong to sibling nodes (D.3.3 evaluation and experiments, M.6.x statistics, A.x machine learning) and are tangential to \"introduction and toolbox\". From A (Learning Data Science), omitted were Chapter 1 The Data Science Lifecycle (already in D.3.1), Chapters 4-8 (constant model and loss, bus case study, pandas, SQL, file wrangling), Chapters 10-12 (EDA, visualization, air quality case study), Chapters 13-15 (text, data exchange, linear models), Chapter 18 donkey case study, Chapter 20 numerical optimization, Chapter 21 fake news case study, and the probability and vector space appendices -- they either belong to sibling nodes (D.3.1 toolbox, M.6.x statistics, A.x machine learning) or are case-study chapters; 9.1 case-study lead-in and 9.5-9.7 were also omitted. From B, only 3.4 and 12 were included, omitting 3.4.2/3.4.3 (scoring API and make_scorer usage), 3.4.5 multilabel ranking metrics, 3.4.7 clustering metrics, 3.4.8 dummy estimators, and RandomState details in 12.3.1/.2 (implementation details). From C, only body subsections of the experiment management page were included; the long CLI command list (dvc exp run/save/list...) and site navigation above and below the page are not TOC entries.",
  "notes": "A 的目录页每章只印章节号（1.～5.），节标题不印编号；item 的 ref（1.1、3.4 这类章.节号）按站点自身的小节页地址补（目录页各节链接名形如 03.04-missing-values.html，编号与节一一对应），节标题全部按目录页原文抄录。coverage 里用 A:#编号 指章。B 的目录页每行是“1.1. 标题”形式，ref 抄编号、title 抄编号后的标题原文。PDSH 的年份取首版（2016，O'Reilly），站点上的 HTML 版是全文；B 是 O'Reilly 2023 版全文（CC BY-NC-ND）。；并入 D.3.3 的导览图：两点说明：(1) A 的目录页每行是“16.3. Cross-Validation”形式，ref 抄编号、title 抄编号后的原文；第 16 章目录里从 16.4 直接跳到 16.6（原书没有 16.5），照抄未改。(2) 实验记录这一项本想用 MLflow Tracking 官方页（更标准），但该站是 JS 渲染，research_tool 的 fetch 拿到 0 字符、extract 返回 Failed to fetch url，读不到正文，故改用 DVC 官方用户指南（同为实验/数据版本管理的事实标准），并在 why 里写明；DVC 页面无章节编号，ref 留空，coverage 用 C:#1 指向该分支。B 的书目信息为 scikit-learn 用户指南（页面标题显示 scikit-learn 1.9.1 documentation）。",
  "checked": {
   "date": "2026-11-01",

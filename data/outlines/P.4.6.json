@@ -12,7 +12,7 @@
     "https://abseil.io/resources/swe-book/html/toc.html",
     "https://abseil.io/resources/swe-book/html/ch01.html"
    ],
-   "why": "节点“现有英文学习资源”就是这个免费在线版；它把“软件工程 = 编程对时间积分”、弃用与兼容、代码搜索式代码理解、大规模变更迁移写成独立章节，正好对上可维护性/兼容性/迁移/代码理解四条主线。"
+   "why": "This is the node's \"existing English learning resource,\" a free online edition; it treats \"software engineering = programming integrated over time,\" deprecation and compatibility, code-search-based code comprehension, and large-scale change migration as standalone chapters, matching the four backbones: maintainability, compatibility, migration, and code comprehension."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://ptgmedia.pearsoncmg.com/images/9780135645932/samplepages/9780135645932_Sample.pdf"
    ],
-   "why": "A 全书没有技术债的专门章节（只在第 1 章 Trade-offs and Costs 里提权衡成本）；技术债的定义、本金/利息、成因、偿还路径用 CMU SEI 这本书的目录补齐，目录取自 Pearson 出版社公开的试读 PDF（含完整 Contents）。"
+   "why": "Book A has no dedicated chapter on technical debt (mentioning trade-off costs only in Chapter 1 Trade-offs and Costs); the definition, principal/interest, causes, and repayment paths of technical debt are filled in using the TOC of this CMU SEI book, taken from Pearson's public sample PDF (including the complete Contents)."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://www.ifi.uzh.ch/en/seal/teaching/courses/archive/HS21/sme.html"
    ],
-   "why": "A 和 B 都不讲 Lehman 演化定律、再工程流程，也不讲维护领域的经验研究方法（用户评论分类、变更类型分析、缺陷预测）；这门课是节点先修证据里的课，Timetable 每讲有具体题目，正好补“演化规律”和“经验研究”。"
+   "why": "Neither A nor B covers Lehman's laws of evolution, reengineering processes, or empirical research methods in maintenance (user review classification, change-type analysis, defect prediction); this course is listed in the node's prerequisite evidence, and its Timetable has specific topics per lecture that fill in \"evolution laws\" and \"empirical studies\"."
   }
  ],
  "outline": [
@@ -554,36 +554,36 @@
  ],
  "coverage": [
   {
-   "topic": "可维护性",
+   "topic": "Maintainability",
    "refs": [
     "A:#1"
    ],
-   "note": "A:#1 的 Time and Change、Hyrum’s Law、Trade-offs and Costs 讲“软件工程是编程对时间积分”、长期变更成本与可持续性，是维护成本的根源论述；维护活动本身的分类（纠错性/适应性/完善性/预防性）A 与 B 都没有单列小节。"
+   "note": "Time and Change, Hyrum's Law, and Trade-offs and Costs in A:#1 state that \"software engineering is programming integrated over time\", covering long-term change costs and sustainability as the root cause of maintenance costs; neither A nor B has a standalone subsection classifying maintenance activities (corrective/adaptive/perfective/preventive)."
   },
   {
-   "topic": "兼容性",
+   "topic": "Compatibility",
    "refs": [
     "A:#2"
    ],
-   "note": "A:#2 Deprecation 的 Why Is Deprecation So Hard?、Types of Deprecation、Deprecation Warnings 讲向后兼容、兼容期与弃用警告；B 讲技术债，不涉及兼容性。"
+   "note": "Why Is Deprecation So Hard?, Types of Deprecation, and Deprecation Warnings in A:#2 Deprecation cover backward compatibility, compatibility windows, and deprecation warnings; B covers technical debt and does not address compatibility."
   },
   {
-   "topic": "迁移",
+   "topic": "Migration / Transfer",
    "refs": [
     "A:#2",
     "A:#4",
     "A:#1"
    ],
-   "note": "A:#2 的 Managing the Deprecation Process / Milestones 讲把调用方迁到新接口；A:#4 的 The LSC Process 讲一次改动波及全库时的迁移流程；A:#1 的 Example: Compiler Upgrade 是一个迁移案例。"
+   "note": "Managing the Deprecation Process / Milestones in A:#2 covers migrating callers to new interfaces; The LSC Process in A:#4 covers migration workflows when a single change affects the entire codebase; Example: Compiler Upgrade in A:#1 is a migration case study."
   },
   {
-   "topic": "代码理解",
+   "topic": "Code Comprehension",
    "refs": [
     "A:#3"
    ]
   },
   {
-   "topic": "技术债",
+   "topic": "Technical Debt",
    "refs": [
     "B:#1",
     "B:#2",
@@ -591,26 +591,26 @@
     "B:#5",
     "B:#3"
    ],
-   "note": "B:#1 定义（本金/利息、潜在债与实际债、时间线），B:#2 识别与描述，B:#4 成因分类，B:#5 无意技术债的预防，B:#3 偿还路径与发布流水线。A:#1 的 Trade-offs and Costs 只有一段权衡成本。"
+   "note": "B:#1 definitions (principal/interest, potential vs. actual debt, timeline), B:#2 identification and description, B:#4 root-cause classification, B:#5 prevention of unintentional technical debt, B:#3 repayment paths and release pipelines. Trade-offs and Costs in A:#1 only has one paragraph on trade-off costs."
   },
   {
-   "topic": "经验研究",
+   "topic": "Empirical Studies",
    "refs": [
     "C:#2",
     "C:#3"
    ],
-   "note": "只有 C 讲维护/演化领域的经验研究方法；A 是工程实践书，B 是技术债管理书，都没有实证研究方法的章节。"
+   "note": "Only C covers empirical research methods in maintenance/evolution; A is an engineering practice book and B is a technical debt management book, neither of which has a chapter on empirical research methods."
   },
   {
-   "topic": "软件演化与遗留系统",
+   "topic": "Software Evolution and Legacy Systems",
    "refs": [
     "C:#1",
     "A:#4"
    ],
-   "note": "C:#1 是 Lehman 演化定律 + 逆向工程/再工程；A:#4 的 No Haunted Graveyards 讲遗留代码里不敢动的部分。"
+   "note": "C:#1 covers Lehman's laws of evolution + reverse engineering / reengineering; No Haunted Graveyards in A:#4 covers parts of legacy code that nobody dares to touch."
   }
  ],
- "omitted": "A 只收了 4 章：What Is Software Engineering?（去掉 Conclusion/TL;DRs 与 Hash Ordering、Distributed Builds 等示例小节）、Deprecation、Code Search（只收到“为什么需要独立工具”这一层，未收实现细节：Search Query Latency、Index Latency、Search Index、Ranking、Selected Trade-Offs）、Large-Scale Changes（去掉 Conclusion/TL;DRs）；Culture/Processes 下的团队、知识共享、代码评审、文档、测试等章与本节点无关，未收。B 未收 Ch1 Friction in Software Development（引论与书的结构说明）、Ch3 Moons of Saturn（案例）、Ch5/6/7（源码、架构、生产层面的技术债识别细则）、Ch8 Costing the Technical Debt（成本核算）、Ch11 Technical Debt Credit Check、Ch13 Living with Your Technical Debt（工具汇总与收尾），以及各章的 What Can You Do Today? 与 For Further Reading。C 只收了演化基础、经验软件工程、变更类型分析三讲，未收 Mining (un)Structured Data (1)/(2)、Summarization Techniques、Peer Code Review、Search-based Software Testing 及练习课。",
+ "omitted": "From A, only 4 chapters were included: What Is Software Engineering? (excluding Conclusion/TL;DRs and example subsections like Hash Ordering and Distributed Builds), Deprecation, Code Search (included only up to why a standalone tool is needed, omitting implementation details: Search Query Latency, Index Latency, Search Index, Ranking, Selected Trade-Offs), and Large-Scale Changes (excluding Conclusion/TL;DRs); chapters under Culture/Processes on teams, knowledge sharing, code review, documentation, testing, etc. are unrelated to this node and were omitted. From B, omitted were Ch1 Friction in Software Development (introduction and book structure), Ch3 Moons of Saturn (case study), Ch5/6/7 (source, architecture, and production technical debt identification details), Ch8 Costing the Technical Debt, Ch11 Technical Debt Credit Check, Ch13 Living with Your Technical Debt (tooling summary and wrap-up), as well as What Can You Do Today? and For Further Reading in each chapter. From C, only three lectures on evolution fundamentals, empirical software engineering, and change-type analysis were included; Mining (un)Structured Data (1)/(2), Summarization Techniques, Peer Code Review, Search-based Software Testing, and exercise sessions were omitted.",
  "notes": "A 的 toc.html 没有章号也没有缩进层级，章名与节名混成一条流；分支与条目的层级是按原书章序（Ch1、Ch15、Ch17、Ch22）重建的，所以 A 的所有 ref 都留空，coverage 用 A:#n 指第 n 个分支。B 的目录来自 Pearson 出版社公开的试读 PDF（ptgmedia.pearsoncmg.com，含完整 Contents），不是整书盗版；PDF 提取把词拆开的（“Y our”、“T oday”）已按正确拼写写回。B 是实践者向的 SEI 书而非研究生专著，只用它补 A 完全缺失的“技术债”概念，节点主来源仍是 A。C 的讲题按课程页 Timetable 的原文抄（原文写作 “Lecture of/on “…””），其中 “Leman Laws” 是课程页的拼写，照抄未改。",
  "checked": {
   "date": "2026-11-01",

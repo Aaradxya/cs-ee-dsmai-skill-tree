@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://scipy-lectures.org/"
    ],
-   "why": "节点现有英文资源就是这份讲义；它的目录按“生态与环境 → Python 语言（含脚本/模块/标准库） → NumPy → Scipy → pandas 统计”组织，正好覆盖脚本、数组与数据框、科学计算三块，且是 EuroSciPy 长期维护的免费教材。"
+   "why": "These lecture notes are the node's existing English learning resource; their TOC is organized as \"ecosystem and environment -> Python language (including scripts/modules/standard library) -> NumPy -> Scipy -> pandas statistics,\" covering the three blocks of scripting, arrays and data frames, and scientific computing, and serving as a long-maintained free textbook from EuroSciPy."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://packaging.python.org/en/latest/"
    ],
-   "why": "补“环境管理”：讲义只在 1.1.3 一节里说“装一个 Anaconda 就行”，不讲虚拟环境与依赖声明；PyPA 官方指南的 Tutorials/Guides 讲 venv、pip、requirements 与依赖解析，是本主题的权威文档。"
+   "why": "Supplements \"environment management\": the lecture notes only say \"just install Anaconda\" in Section 1.1.3 without covering virtual environments or dependency declarations; the Tutorials/Guides in the official PyPA guide cover venv, pip, requirements, and dependency resolution as the authoritative documentation for this topic."
   }
  ],
  "outline": [
@@ -280,14 +280,14 @@
  ],
  "coverage": [
   {
-   "topic": "脚本",
+   "topic": "Scripting",
    "refs": [
     "A:1.2.1",
     "A:1.2.5"
    ]
   },
   {
-   "topic": "数组与数据框",
+   "topic": "Arrays and DataFrames",
    "refs": [
     "A:1.4.1",
     "A:1.4.2",
@@ -295,7 +295,7 @@
    ]
   },
   {
-   "topic": "科学计算",
+   "topic": "Scientific Computing",
    "refs": [
     "A:1.6",
     "A:1.6.3",
@@ -304,7 +304,7 @@
    ]
   },
   {
-   "topic": "环境管理",
+   "topic": "Environment Management",
    "refs": [
     "A:1.1.3",
     "B:#1",
@@ -312,14 +312,14 @@
    ]
   },
   {
-   "topic": "自动化",
+   "topic": "Automation",
    "refs": [
     "A:1.2.5",
     "A:1.2.7"
    ]
   }
  ],
- "omitted": "讲义中没收录的部分：1.3（Python 2 与 Python 3 迁移）、1.5（Matplotlib 绘图）、1.7（查找文档）、2.x 全部进阶主题（生成器与装饰器、进阶 NumPy、调试、优化、稀疏矩阵、图像处理、优化算法、C 接口）、3.2–3.6 各专题包（SymPy、scikit-image、Traits、Mayavi、scikit-learn），以及各章练习与“Full code examples”小节——都不在“脚本、数组与数据框、科学计算、环境管理、自动化”这五个知识点内。",
+ "omitted": "Omitted parts of the lecture notes: 1.3 (Python 2 to Python 3 migration), 1.5 (Matplotlib plotting), 1.7 (finding documentation), all 2.x advanced topics (generators and decorators, advanced NumPy, debugging, optimization, sparse matrices, image processing, optimization algorithms, C interfacing), 3.2-3.6 specialized packages (SymPy, scikit-image, Traits, Mayavi, scikit-learn), as well as chapter exercises and \"Full code examples\" subsections -- none fall within the five topics of \"scripting, arrays and DataFrames, scientific computing, environment management, automation\".",
  "notes": "目录页 scipy-lectures.org 把全书标题都列在一页（含小节），因此只用一个 toc_url。节点简介的“自动化”在讲义里对应 1.2.5（把代码写成脚本/模块）和 1.2.7（os/shutil/glob：调用外部命令、遍历目录、环境变量），没有专门的“工作流引擎”章节，未另找来源硬凑。",
  "checked": {
   "date": "2026-11-01",

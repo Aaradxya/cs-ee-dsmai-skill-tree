@@ -20,7 +20,7 @@
     "https://openstax.org/books/university-physics-volume-1/pages/10-introduction",
     "https://openstax.org/books/university-physics-volume-1/pages/11-introduction"
    ],
-   "why": "OpenStax 开放获取的本科微积分物理教材，第一卷正好覆盖本节点的力学主线，章→节两层结构完整，国内高校大学物理课程普遍按此结构讲授"
+   "why": "OpenStax's open-access undergraduate calculus-based physics textbook; Volume 1 covers this node's mechanics backbone with a complete two-level chapter -> section structure, matching how university physics courses are commonly taught."
   },
   {
    "key": "B",
@@ -35,7 +35,7 @@
     "https://openstax.org/books/university-physics-volume-2/pages/3-introduction",
     "https://openstax.org/books/university-physics-volume-2/pages/4-introduction"
    ],
-   "why": "补主来源不含的热学：气体动理论与热力学第一、第二定律同属一本教材的第二卷，术语和记号与第一卷一致"
+   "why": "Supplements thermal physics excluded from the primary source: kinetic theory of gases and the first and second laws of thermodynamics belong to Volume 2 of the same textbook series, with terminology and notation consistent with Volume 1."
   }
  ],
  "outline": [
@@ -476,7 +476,7 @@
  ],
  "coverage": [
   {
-   "topic": "质点运动学",
+   "topic": "Particle Kinematics",
    "refs": [
     "A:3",
     "A:3.4",
@@ -485,7 +485,7 @@
    ]
   },
   {
-   "topic": "牛顿定律",
+   "topic": "Newton's Laws",
    "refs": [
     "A:5",
     "A:5.3",
@@ -493,21 +493,21 @@
    ]
   },
   {
-   "topic": "动量守恒",
+   "topic": "Conservation of Momentum",
    "refs": [
     "A:9",
     "A:9.3"
    ]
   },
   {
-   "topic": "角动量守恒",
+   "topic": "Conservation of Angular Momentum",
    "refs": [
     "A:11",
     "A:11.3"
    ]
   },
   {
-   "topic": "功与能量",
+   "topic": "Work and Energy",
    "refs": [
     "A:7",
     "A:7.3",
@@ -516,7 +516,7 @@
    ]
   },
   {
-   "topic": "刚体转动",
+   "topic": "Rigid Body Rotation",
    "refs": [
     "A:10",
     "A:10.4",
@@ -525,7 +525,7 @@
    ]
   },
   {
-   "topic": "热力学定律",
+   "topic": "Laws of Thermodynamics",
    "refs": [
     "B:3",
     "B:3.3",
@@ -533,7 +533,7 @@
    ]
   },
   {
-   "topic": "气体动理论",
+   "topic": "Kinetic Theory of Gases",
    "refs": [
     "B:2",
     "B:2.1",
@@ -541,7 +541,7 @@
    ]
   }
  ],
- "omitted": "第一卷未收第1章（单位与测量）、第2章（矢量，属数学先修）、第12章（静力平衡与弹性）、第13章（万有引力）、第14章（流体力学）、第17章（声）——本节点简介未涉及；第二卷只取第2–4章（热学），第1章（温度与热）偏概念性、第5章起的电磁学不属于本节点。",
+ "omitted": "From Volume 1, omitted were Chapter 1 (units and measurement), Chapter 2 (vectors, math prerequisite), Chapter 12 (static equilibrium and elasticity), Chapter 13 (gravitation), Chapter 14 (fluid mechanics), and Chapter 17 (sound) -- not mentioned in this node summary; from Volume 2, only Chapters 2-4 (thermodynamics) were taken, as Chapter 1 (temperature and heat) is conceptual and Chapters 5 onward cover electromagnetism outside this node.",
  "notes": "节点“现有英文学习资源”是 Open Yale Courses 的 PHYS 200（Shankar）：课程页只有 24 讲平铺列表（含狭义相对论、万有引力、波等本节点范围外的内容，且没有讲内小节），按说明第 2 轮“目录太平”的标准不合格，因此主来源换成 OpenStax《University Physics》第一卷+第二卷（开放教材官网，章→节两层）。Yale PHYS 200 可作为第二轮补充来源，其热学与力学讲次另有对应视频。卷一、卷二的章节目录取自 openstax.org 各章 Introduction 页的 Chapter Outline（保留原书节的编号），章名取自 LibreTexts 的书目录页；LibreTexts 镜像的节号比原书多一个 Prelude 小节，故以 openstax.org 原始编号为准。",
  "checked": {
   "date": "2026-11-22",

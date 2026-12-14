@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://fpcv.cs.columbia.edu/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课（哥伦比亚大学 Shree Nayar 的免费公开讲座系列，站点自述面向零基础），它的“讲座清单”本身按模块→讲座组织、标题就是具体主题，正好当导览图：成像、图像处理 I/II（滤波与傅里叶变换）、特征（边缘/角点/Hough/SIFT/拼接/人脸检测）、重建 I/II（辐射度、光度立体、离焦深度、标定、双目、光流、SfM）、感知（跟踪、分割）、外观匹配与 PCA、神经网络。"
+   "why": "This is the node's \"existing English learning resource\" (Columbia University Shree Nayar's free public lecture series, described on the site as aimed at beginners); its \"lecture list\" is itself organized by module -> lecture with titles that are concrete topics, working well as a guide map: image formation, image processing I/II (filtering and Fourier transforms), features (edges/corners/Hough/SIFT/stitching/face detection), reconstruction I/II (radiometry, photometric stereo, depth from defocus, calibration, stereo, optical flow, SfM), perception (tracking, segmentation), appearance matching and PCA, and neural networks."
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "https://link.springer.com/content/pdf/bfm:978-3-030-34372-9/1"
    ],
-   "why": "补现代“识别/检测/分割”：主来源 A 的识别部分只有人脸检测、外观匹配与入门神经网络，没有图像分类、通用目标检测、语义/实例/全景分割的体系。这里抄出版社公开的前置页（Springer front matter）里第 6 章 Recognition 的完整目录（章到小节）。"
+   "why": "Supplements modern \"recognition/detection/segmentation\": primary source A's recognition part only covers face detection, appearance matching, and introductory neural networks, lacking a systematic treatment of image classification, general object detection, and semantic/instance/panoptic segmentation. Here the complete TOC of Chapter 6 Recognition (chapter down to subsections) is transcribed from the publisher's public Springer front matter."
   }
  ],
  "outline": [
@@ -401,28 +401,28 @@
  ],
  "coverage": [
   {
-   "topic": "滤波",
+   "topic": "Filtering",
    "refs": [
     "A:#2",
     "A:#3"
    ]
   },
   {
-   "topic": "变换",
+   "topic": "Transforms",
    "refs": [
     "A:#3",
     "A:#4"
    ]
   },
   {
-   "topic": "重建",
+   "topic": "Reconstruction",
    "refs": [
     "A:#5",
     "A:#6"
    ]
   },
   {
-   "topic": "识别",
+   "topic": "Recognition / Identification",
    "refs": [
     "A:#8",
     "A:#9",
@@ -431,33 +431,33 @@
    ]
   },
   {
-   "topic": "检测",
+   "topic": "Detection",
    "refs": [
     "A:#4",
     "B:6.3"
    ]
   },
   {
-   "topic": "分割",
+   "topic": "Segmentation / Partitioning",
    "refs": [
     "A:#7",
     "B:6.4"
    ]
   },
   {
-   "topic": "三维理解",
+   "topic": "3D Understanding",
    "refs": [
     "A:#6",
     "A:#5"
    ]
   },
   {
-   "topic": "视觉评估",
+   "topic": "Visual Evaluation",
    "refs": [],
-   "note": "两个来源都没有独立的“评估”章：A（First Principles of Computer Vision）只在 Neural Networks 模块末尾的“When to Use Machine Learning?”谈选型；B（Szeliski）把 IoU、mAP、PR 曲线这类指标写在 6.3.3 General object detection 与 6.4 Semantic segmentation 的正文里，目录上没有单独的评估章，故不挂 ref，避免硬凑。"
+   "note": "Neither source has a standalone \"evaluation\" chapter: A (First Principles of Computer Vision) only discusses model selection in \"When to Use Machine Learning?\" at the end of the Neural Networks module; B (Szeliski) places metrics such as IoU, mAP, and PR curves in the body text of 6.3.3 General object detection and 6.4 Semantic segmentation, with no standalone evaluation chapter in the TOC, so no ref is attached to avoid forcing a match."
   }
  ],
- "omitted": "主来源 A 的 Introduction 模块（What is Computer Vision? / What is Vision Used For? / How Do Humans Do it? / Topics Covered / About the Lecture Series / References and Credits）属于课程引言与致谢，未收；A 各模块下每讲内部的“Overview”小节，以及 Features / Reconstruction 模块中各子主题（Edge Detection、Boundary Detection、SIFT Detector、Image Stitching、Face Detection、Radiometry and Reflectance、Photometric Stereo、Shape from Shading、Depth from Defocus、Active Illumination Methods、Camera Calibration、Uncalibrated Stereo、Optical Flow、Structure from Motion、Object Tracking、Image Segmentation、Appearance Matching）的逐条讲题，为了控制篇幅只保留到子主题一层，未再往下抄。补充分支 B 只取第 6 章 Recognition，Szeliski 其余各章（图像形成、图像处理、模型拟合、深度学习、特征检测与匹配、对齐与拼接、运动估计、计算摄影、SfM 与 SLAM、三维重建、基于图像的渲染等）与 A 重复或超出本节点简介，未收。",
+ "omitted": "The Introduction module of primary source A (What is Computer Vision? / What is Vision Used For? / How Do Humans Do it? / Topics Covered / About the Lecture Series / References and Credits) is course intro and acknowledgements and was omitted; \"Overview\" subsections within each lecture of A's modules, as well as individual lecture titles under subtopics in the Features / Reconstruction modules (Edge Detection, Boundary Detection, SIFT Detector, Image Stitching, Face Detection, Radiometry and Reflectance, Photometric Stereo, Shape from Shading, Depth from Defocus, Active Illumination Methods, Camera Calibration, Uncalibrated Stereo, Optical Flow, Structure from Motion, Object Tracking, Image Segmentation, Appearance Matching), were kept only to the subtopic level to control length. From supplementary branch B, only Chapter 6 Recognition was taken; remaining chapters of Szeliski (image formation, image processing, model fitting, deep learning, feature detection and matching, alignment and stitching, motion estimation, computational photography, SfM and SLAM, 3D reconstruction, image-based rendering, etc.) duplicate A or exceed this node summary and were omitted.",
  "notes": "A 站没有标注出版年份，source 里省略 year。B 的目录抄自 Springer 为该书公开的前置页 PDF（Contents 详细目录，含小节）；作者主页 https://szeliski.org/Book/ 也提供全书电子版。",
  "checked": {
   "date": "2026-11-01",

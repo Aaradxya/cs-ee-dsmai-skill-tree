@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf"
    ],
-   "why": "节点现有英文资源（Texas Tech 的 Digital Forensics 课程仓库）只有 README 级的主题罗列，没有章→节的目录，所以按优先级换成这门学科的标准文献：NIST 800-86 用“取证流程（收集—检验—分析—报告）＋ 数据来源（文件/操作系统/网络/应用）”两级结构，把证据保全、磁盘、内存、网络取证全部按目录编好，是取证与事件响应衔接的公认指南。"
+   "why": "The node's existing English learning resource (Texas Tech's Digital Forensics course repository) only has a README-level topic listing without a chapter -> section TOC, so per priority it is replaced with the standard literature of this discipline: NIST 800-86 uses a two-level structure of \"forensic process (collection - examination - analysis - reporting) + data sources (files/OS/network/applications),\" organizing evidence preservation, disk, memory, and network forensics in a structured TOC as the recognized guide bridging forensics and incident response."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.cisa.gov/sites/default/files/publications/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf"
    ],
-   "why": "补“响应、恢复与复盘”：A 讲取证本身，只在 3.1.3 顺带提事件响应，全书没有“清除（eradication）”“经验教训”这类章节；CISA 的响应手册把处置流程按步骤编成号（1 宣布事件 … 10 事后活动，含 10i 经验教训分析），正好补上响应闭环与复盘。"
+   "why": "Supplements \"response, recovery, and post-incident review\": A covers forensics itself and only mentions incident response in passing in 3.1.3, with no chapters on \"eradication\" or \"lessons learned\"; CISA's response playbook numbers the handling workflow step-by-step (1 Declare Incident ... 10 Post-Incident Activities, including 10i Lessons Learned Analysis), completing the response loop and post-incident review."
   }
  ],
  "outline": [
@@ -400,7 +400,7 @@
  ],
  "coverage": [
   {
-   "topic": "证据保全",
+   "topic": "Evidence Preservation",
    "refs": [
     "A:3.1.2",
     "A:4.2.2",
@@ -408,10 +408,10 @@
     "A:3.1.1",
     "B:3b"
    ],
-   "note": "A 把保全写进取证流程本身：3.1.1 先穷举可能的数据来源，3.1.2 讲获取数据的方法与顺序（易失优先、写保护、镜像），4.2.2 讲复制后如何校验数据文件完整性，2.5 要求组织有成文的证据准则与规程；B 的 3b 给出处置现场的登记要求（怎么取、何时取、谁取）。"
+   "note": "A builds preservation into the forensics workflow itself: 3.1.1 enumerates possible data sources, 3.1.2 covers methods and order of data acquisition (volatile first, write-blocking, imaging), 4.2.2 covers verifying data file integrity after copying, and 2.5 requires organizations to have documented evidence policies and procedures; 3b of B gives incident-scene logging requirements (how, when, and by whom evidence is collected)."
   },
   {
-   "topic": "磁盘/内存/网络取证",
+   "topic": "Disk / Memory / Network Forensics",
    "refs": [
     "A:4",
     "A:4.2.1",
@@ -423,20 +423,20 @@
     "A:6.2",
     "A:6.4.2"
    ],
-   "note": "三类来源在 A 里各占一章：磁盘看第 4 章 Using Data from Data Files（介质与文件系统 4.1、复制 4.2.1、用取证工具套件检验 4.3.3）；内存看第 5 章 Using Data from Operating Systems（易失/非易失数据之分 5.1、易失数据必须先抓 5.2.1）；网络看第 6 章 Using Data From Network Traffic（流量数据来源 6.2、检验数据来源 6.4.2）。"
+   "note": "Each of the three source types has its own chapter in A: for disk, see Chapter 4 Using Data from Data Files (media and file systems 4.1, copying 4.2.1, examining with forensic toolkits 4.3.3); for memory, see Chapter 5 Using Data from Operating Systems (volatile vs. non-volatile data 5.1, volatile data must be captured first 5.2.1); for network, see Chapter 6 Using Data From Network Traffic (traffic data sources 6.2, examining data sources 6.4.2)."
   },
   {
-   "topic": "时间线",
+   "topic": "Timelines",
    "refs": [
     "A:4.2.3",
     "A:3.3",
     "A:8",
     "B:4f"
    ],
-   "note": "A 没有以“时间线”为题的章节，时间线是散在流程里的：4.2.3 讲文件 MAC 时间（修改/访问/创建）如何被采集方式破坏、怎么记录，3.3 分析阶段要求把各来源事件按时间对齐，第 8 章用两个案例演示多来源时间关联；B 的 4f 明确要求建立含 UTC 时间、事件描述、影响与数据来源的事件时间线并持续更新。"
+   "note": "A has no chapter titled \"timeline\", as timelines are woven into the workflow: 4.2.3 covers how file MAC times (modified/accessed/created) can be altered by acquisition methods and how to record them, 3.3 analysis phase requires aligning events from all sources chronologically, and Chapter 8 demonstrates multi-source temporal correlation in two case studies; 4f of B explicitly requires building and continuously updating an event timeline with UTC timestamps, event descriptions, impact, and data sources."
   },
   {
-   "topic": "响应",
+   "topic": "Response",
    "refs": [
     "A:3.1.3",
     "B:#1",
@@ -444,20 +444,20 @@
     "B:2",
     "B:7"
    ],
-   "note": "A 只有 3.1.3 Incident Response Considerations 讲取证如何嵌进响应流程；完整响应链看 B：准备阶段（政策、监测、人员）→ 1 宣布事件 → 2 确定调查范围 → 7 遏制活动。"
+   "note": "A only has 3.1.3 Incident Response Considerations covering how forensics fits into the response workflow; for the complete response chain see B: preparation phase (policy, monitoring, personnel) -> 1 declare incident -> 2 determine investigation scope -> 7 containment activities."
   },
   {
-   "topic": "恢复与复盘",
+   "topic": "Recovery and Postmortems",
    "refs": [
     "B:8",
     "B:9",
     "B:10f",
     "B:10i"
    ],
-   "note": "A 全书没有“清除/恢复/经验教训”章节，这一块完全由 B 补：8 执行清除计划（清除持久化、重装、扫描），9 恢复（还原数据、重置口令、装补丁、收紧边界、验证），10f 发布事后报告，10i 与所有参与方做经验教训分析。注意 B 的第 9 步标题与第 8 步字面相同（原文如此），内容才是恢复。"
+   "note": "Book A has no \"eradication/recovery/lessons learned\" chapter, which is supplemented entirely by B: 8 execute eradication plan (remove persistence, reinstall, scan), 9 recovery (restore data, reset passwords, patch, tighten perimeter, verify), 10f publish post-incident report, 10i conduct lessons-learned analysis with all participants. Note that B's Step 9 title is literally identical to Step 8 (sic in the original), while its content covers recovery."
   }
  ],
- "omitted": "A 只收第 2、3、4、5、6、8 章。未收：1 Introduction（目的与读者）、第 2 章其余小节（2.2 Forensic Staffing、2.3 Interactions with Other Teams、2.4.3 Supporting Forensics in the Information System Life Cycle）、第 3 章 3.5 Recommendations 与各章末的 Recommendations、第 4 章的 4.4 Analysis 与 4.1.3 Other Data on Media/4.2.4 Technical Issues、第 5 章 5.4、第 6 章 6.1 TCP/IP Basics（属网络基础）与 6.5、第 7 章 Using Data from Applications（应用日志、邮件、Web 使用等应用层数据，与本节点简介的磁盘/内存/网络三类不对应）。B 只收 Preparation Phase 的三项准备工作与响应手册第 1–4、7–10 步；未收漏洞响应手册（Vulnerability Response Playbook）全篇、第 5 步 Third-Party Analysis Support、第 6 步 Adjust Tools、第 11 步 Coordination with CISA（美国联邦机构专用报送流程），以及 7a–7n、8a–8m、9a–9l、10a–10r 等操作细则。",
+ "omitted": "From A, only Chapters 2, 3, 4, 5, 6, and 8 were included. Omitted: 1 Introduction (purpose and audience), remaining subsections of Chapter 2 (2.2 Forensic Staffing, 2.3 Interactions with Other Teams, 2.4.3 Supporting Forensics in the Information System Life Cycle), 3.5 Recommendations and end-of-chapter Recommendations, 4.4 Analysis and 4.1.3 Other Data on Media/4.2.4 Technical Issues in Chapter 4, 5.4 in Chapter 5, 6.1 TCP/IP Basics (networking fundamentals) and 6.5 in Chapter 6, and Chapter 7 Using Data from Applications (application-layer data such as app logs, email, Web usage, which do not match the disk/memory/network trio in the node summary). From B, only the three preparation items in Preparation Phase and Steps 1-4 and 7-10 of the Incident Response Playbook were included; omitted were the entire Vulnerability Response Playbook, Step 5 Third-Party Analysis Support, Step 6 Adjust Tools, Step 11 Coordination with CISA (US federal agency-specific reporting workflow), and detailed operational sub-steps 7a-7n, 8a-8m, 9a-9l, 10a-10r.",
  "notes": "节点现有英文资源是 Texas Tech 的 A-Course-on-Digital-Forensics（GitHub）——我打开确认过，README 只列了 Reverse Engineering / Disk Forensics / Memory Forensics / Network Forensics / Malware Analysis / Mobile Forensics 六个方向和一串工具名，并给出各方向所用教材，没有章→节目录，所以没有把它当主来源（如需，可把它的六个方向作为该节点的补充阅读，但不符合“目录”要求）。A 是 NIST SP 800-86（2006）PDF，分支 ref 用原文章号，三级条目用 4.1.1 这类原编号。B 是 CISA 2021 年 11 月的联邦事件响应/漏洞响应手册 PDF，响应手册内部各步骤用原文编号（1、2、3、7、8、9、10 及其 3b/4f/10f/10i 子步），分支本身没有编号所以 ref 留空，coverage 里用 B:#1（准备阶段）、B:#2（事件响应手册）指代。B 的第 8、9 步在原文里标题都写作 Execute Eradication Plan，第九步实际是恢复，已按原样抄录并在中文里注明。",
  "checked": {
   "date": "2026-11-01",

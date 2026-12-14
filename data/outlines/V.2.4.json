@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://lavalle.pl/vr/vrbook.pdf"
    ],
-   "why": "节点现有英文资源就是作者主页上的这本开放获取教材（Cambridge University Press 2023，作者免费提供全文与配套 NPTEL 讲座）；目录页只有章级概览，整书 PDF 的 Contents 给出到节，追踪（第 9 章）、交互与社交交互（第 10 章）、VR 评估与实验（第 12 章）正对节点知识点。"
+   "why": "The node's existing English learning resource is this open-access textbook on the author's homepage (Cambridge University Press 2023, full text and accompanying NPTEL lectures freely provided by the author); the TOC web page only has a chapter-level overview, while the Contents of the full-book PDF goes down to sections, with tracking (Chapter 9), interaction and social interaction (Chapter 10), and VR evaluation and experiments (Chapter 12) directly matching the node's knowledge points."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ptgmedia.pearsoncmg.com/images/9780321883575/samplepages/9780321883575.pdf"
    ],
-   "why": "补“虚实融合、协作”：LaValle 的 VR 教材只在 1.2、7.5 点到虚实融合、只在 10.4 一节讲社会性交互；本书是 AR 的标准教材，第 1 章把 VR/AR/MR 放在混合现实连续体上讨论，第 6 章讲配准、遮挡与光照一致性（虚实融合的核心技术），第 12 章整章讲共处与远程协作，正好补齐这两点。"
+   "why": "Supplements \"virtual-real fusion and collaboration\": LaValle's VR textbook only touches on virtual-real fusion in 1.2 and 7.5 and covers social interaction in a single section 10.4; this book is the standard textbook for AR, where Chapter 1 discusses VR/AR/MR on the mixed-reality continuum, Chapter 6 covers registration, occlusion, and photometric consistency (the core technologies of virtual-real fusion), and Chapter 12 is devoted to co-located and remote collaboration, filling both gaps."
   }
  ],
  "outline": [
@@ -447,17 +447,17 @@
  ],
  "coverage": [
   {
-   "topic": "虚实融合",
+   "topic": "Virtual-Physical Integration",
    "refs": [
     "B:#1",
     "B:#2",
     "A:1.2",
     "A:7.5"
    ],
-   "note": "B:#1 用混合现实连续体把 VR/AR/MR 放在一条轴上；B:#2 讲配准、遮挡与光度配准，即把虚拟物体“贴”进真实画面而不穿帮的关键技术；A:1.2 与 A:7.5 是 VR 教材里顺带提到的 AR/视频透视式显示内容。"
+   "note": "B:#1 places VR/AR/MR on a single axis via the mixed-reality continuum; B:#2 covers registration, occlusion, and photometric registration—the key techniques for \"sticking\" virtual objects into real scenes seamlessly; A:1.2 and A:7.5 cover AR/video see-through display content mentioned incidentally in the VR textbook."
   },
   {
-   "topic": "追踪",
+   "topic": "Tracking",
    "refs": [
     "A:9",
     "A:9.1",
@@ -468,7 +468,7 @@
    ]
   },
   {
-   "topic": "空间界面",
+   "topic": "Spatial Interfaces",
    "refs": [
     "A:10",
     "A:10.1",
@@ -479,15 +479,15 @@
    ]
   },
   {
-   "topic": "协作",
+   "topic": "Collaboration",
    "refs": [
     "B:#3",
     "A:10.4"
    ],
-   "note": "B:#3 整章讲协作：协作系统特性、同地协作（个体显示与视角、视线感知、共享空间中的敏捷协作）与远程协作（视频共享、指点与手势）；A:10.4 是 VR 教材里的一节 Social Interaction，可作对照。"
+   "note": "B:#3 is devoted to collaboration: characteristics of collaborative systems, co-located collaboration (personal displays and perspectives, gaze awareness, agile collaboration in shared spaces), and remote collaboration (video sharing, pointing and gestures); A:10.4 is a Social Interaction section in the VR textbook that serves as a useful contrast."
   },
   {
-   "topic": "沉浸与交互研究",
+   "topic": "Immersion and Interaction Studies",
    "refs": [
     "A:12",
     "A:12.1",
@@ -498,7 +498,7 @@
    ]
   }
  ],
- "omitted": "A 里未收的章：3（虚拟世界的几何：模型、旋转表示、观察变换）、4（光与光学：透镜、像差、人眼、相机、显示）、5（人视觉生理：感光细胞、眼动、分辨率）、11（音频：声传播、听觉定位、HRTF 渲染）——它们是为渲染与追踪服务的底层数学/光学/生理/声学铺垫，不在节点简介的“虚实融合、追踪、空间界面、协作、沉浸与交互研究”这条线上。B 里只取了第 1、6、12 章；第 2 章（显示）、第 3 章（追踪）、第 4 章（面向 AR 的计算机视觉）、第 5 章（标定与配准）、第 7 章（情境化可视化）、第 8 章（交互）、第 9 章（建模与标注）、第 10 章（创作工具）、第 11 章（导航）、第 13 章（软件架构）与第 14 章（研究议程）未收——追踪与交互已由 A 的第 9、10 章覆盖，其余偏 AR 系统实现。两本书的 Bibliography / Index / Preface 也不收。",
+ "omitted": "Omitted chapters in A: 3 (geometry of virtual worlds: models, rotation representations, viewing transforms), 4 (light and optics: lenses, aberrations, human eye, cameras, displays), 5 (physiology of human vision: photoreceptors, eye movements, resolution), and 11 (audio: sound propagation, auditory localization, HRTF rendering) -- these are underlying mathematical/optical/physiological/acoustic foundations for rendering and tracking, off the node summary's line of \"mixed reality, tracking, spatial interfaces, collaboration, immersion and interaction research\". From B, only Chapters 1, 6, and 12 were taken; Chapter 2 (displays), Chapter 3 (tracking), Chapter 4 (computer vision for AR), Chapter 5 (calibration and registration), Chapter 7 (situated visualization), Chapter 8 (interaction), Chapter 9 (modeling and annotation), Chapter 10 (authoring tools), Chapter 11 (navigation), Chapter 13 (software architecture), and Chapter 14 (research agenda) were omitted -- tracking and interaction are already covered by Chapters 9 and 10 of A, and the rest lean toward AR system implementation. Bibliography / Index / Preface of both books were also omitted.",
  "notes": "主来源是节点列出的那本书，但目录抄自作者免费公开的整书 PDF（lavalle.pl/vr/vrbook.pdf，2020 年草稿版）的 Contents 页：作者主页 https://lavalle.pl/vr/ 只有章级概览（每章一句话主题），没有到节的目录，PDF 里才有 1.1–13.4 的完整分节。草稿版与 CUP 2023 版章节一致（13 章、编号相同）。补充来源 B 的目录抄自 Pearson 官方 sample pages PDF（前十六页含完整 Contents），原文用缩进表示层级、没有章号节号，所以 B 的 ref 一律留空，coverage 用 B:#1..#3 指到分支。另：CMU 05-332 与 UCSC CSE 168 的课程页只有课程简介，没有逐讲主题，不能当目录用；节点要求的“空间界面”主要由 A:10（交互：重映射、移动、操作、其他交互机制）与 A:2.1（硬件/显示）承担。",
  "checked": {
   "date": "2026-11-01",

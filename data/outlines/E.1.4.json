@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/mit6_013_s09_coursetextbook.pdf"
    ],
-   "why": "MIT 开放教材的光通信章，是能找到的唯一把“光波导—光纤—激光器—探测器/复用器”写成章→节→小节三层、且与节点逐条对得上的权威来源（节点现有课程只有逐讲主题）。"
+   "why": "The optical communications chapter of the MIT open textbook is the only authoritative source found that organizes \"optical waveguides - optical fibers - lasers - detectors/multiplexers\" into three levels (chapter -> section -> subsection) and aligns point-by-point with the node (the node's existing course only has lecture-by-lecture topics)."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/pages/lecture-notes/"
    ],
-   "why": "节点现有英文资源；补光纤中的色散/损耗、光放大器与激光器增益、电光与声光调制这三块 A 章里没有的内容。"
+   "why": "Existing English learning resource for the node; supplements three topics absent from Chapter A: dispersion/loss in optical fibers, optical amplifiers and laser gain, and electro-optic and acousto-optic modulation."
   }
  ],
  "outline": [
@@ -163,7 +163,7 @@
  ],
  "coverage": [
   {
-   "topic": "光波导与光纤模式",
+   "topic": "Optical Waveguides and Fiber Modes",
    "refs": [
     "A:12.2",
     "A:12.2.1",
@@ -172,45 +172,45 @@
    ]
   },
   {
-   "topic": "色散与损耗",
+   "topic": "Dispersion and Attenuation",
    "refs": [
     "B:2-12",
     "B:20-22"
    ],
-   "note": "6.013 第 12 章只讲光纤结构与链路，没有单列色散/损耗小节；6.974 的 Optical Fibers 与 Rate Equations, Dispersion, Absorption and Gain 两讲覆盖光纤损耗、色散与增益介质，但课程页只有讲次标题、没有讲内小节。"
+   "note": "Chapter 12 of 6.013 only covers optical fiber structure and links, without dedicated subsections on dispersion or loss; the two lectures Optical Fibers and Rate Equations, Dispersion, Absorption and Gain in 6.974 cover fiber loss, dispersion, and gain media, but the course page only lists lecture titles with no subsections."
   },
   {
-   "topic": "半导体激光器与LED",
+   "topic": "Semiconductor Lasers and LEDs",
    "refs": [
     "A:12.3.1",
     "A:12.3.2",
     "B:#3"
    ],
-   "note": "两个来源都只到激光器/受激辐射原理层面，没有半导体激光器与 LED 的器件结构与材料章节。"
+   "note": "Both sources only go up to the level of laser / stimulated emission principles, with no chapters on device structures or materials for semiconductor lasers and LEDs."
   },
   {
-   "topic": "光电探测器",
+   "topic": "Photodetectors",
    "refs": [
     "A:12.4.1",
     "A:12.4.2"
    ]
   },
   {
-   "topic": "光调制器",
+   "topic": "Optical Modulators",
    "refs": [
     "B:#4",
     "A:12.4.5"
    ]
   },
   {
-   "topic": "光放大器",
+   "topic": "Optical Amplifiers",
    "refs": [
     "A:12.3.1",
     "B:#3"
    ]
   },
   {
-   "topic": "光纤通信系统与波分复用",
+   "topic": "Optical Fiber Communication Systems and WDM",
    "refs": [
     "A:12.1",
     "A:12.1.4",
@@ -218,7 +218,7 @@
    ]
   }
  ],
- "omitted": "A 只收第 12 章；同书的静场、传输线、天线等章与本节点无关，第 9 章（电磁波与波导）留给 E.1.1。B 只收与节点相关的四讲；量子力学、Rabi 振荡、锁模、光孤子等讲次不在节点范围内。",
+ "omitted": "From A, only Chapter 12 was included; chapters on electrostatics/magnetostatics, transmission lines, antennas, etc. are unrelated to this node, and Chapter 9 (electromagnetic waves and waveguides) is left to E.1.1. From B, only four lectures relevant to the node were included; lectures on quantum mechanics, Rabi oscillations, mode-locking, optical solitons, etc. are outside the node scope.",
  "notes": "两次尝试用 Agrawal《Fiber-Optic Communication Systems》作主来源都失败：Wiley 产品页的目录在页面里是转义后的 JS 字符串（research_tool 的文本抽取读不到），官方样章 PDF 是扫描图（无文字层），Wiley Online Library 直接 403；6.974 的章 PDF 里小节是量子理论（二能级原子、Bloch 方程），对器件/系统层面没用。因此主来源改用 6.013 教材第 12 章，6.974 作补充。半导体激光器/LED 与光纤色散/损耗两块只有原理级覆盖，已在 coverage 里注明。",
  "checked": {
   "date": "2026-11-22",

@@ -22,7 +22,7 @@
     "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/44f1db513a6a17d655abe0b6ff7748fc_MIT18_04S18_topic11.pdf",
     "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/af8c9c78c3915aaf3fd1695f8d32a3b3_MIT18_04S18_topic13.pdf"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 官方开放课程，Lecture Notes 页给出 Topic 1–13 的主题顺序，每个 Topic 的讲义 PDF 内部有编号小节（1.1–1.14、2.1–2.10 …），所以导览图和“去哪学”是同一份材料，且能细到节。"
+   "why": "This is the node's \"existing English learning resource\": MIT's official open course, where the Lecture Notes page gives the topic order for Topics 1-13 and each Topic's lecture note PDF has numbered subsections inside (1.1-1.14, 2.1-2.10...), so the guide map and \"where to learn\" are the same material and can go down to the section level."
   }
  ],
  "outline": [
@@ -507,7 +507,7 @@
  ],
  "coverage": [
   {
-   "topic": "解析函数",
+   "topic": "Analytic Functions",
    "refs": [
     "A:2.6",
     "A:2.7",
@@ -516,10 +516,10 @@
     "A:2.10",
     "A:1.11"
    ],
-   "note": "Topic 2 讲复可导（2.6）、Cauchy–Riemann 方程（2.7–2.8）与常见复函数（2.9–2.10）；1.11 先把复函数看作映射。"
+   "note": "Topic 2 covers complex differentiability (2.6), Cauchy–Riemann equations (2.7–2.8), and elementary complex functions (2.9–2.10); 1.11 first introduces complex functions as mappings."
   },
   {
-   "topic": "Cauchy理论",
+   "topic": "Cauchy Theory",
    "refs": [
     "A:3.2",
     "A:3.3",
@@ -531,10 +531,10 @@
     "A:4.6",
     "A:7.4"
    ],
-   "note": "Topic 3 先铺垫复线积分与路径无关（3.2–3.4）再给 Cauchy 定理及其推广（3.6–3.7）；Topic 4 给 Cauchy 积分公式、导数公式与推论（4.2–4.6）；7.4 的泰勒定理是它的直接应用。"
+   "note": "Topic 3 first lays out complex line integrals and path independence (3.2–3.4) before giving Cauchy's theorem and its generalizations (3.6–3.7); Topic 4 gives Cauchy's integral formula, derivative formula, and corollaries (4.2–4.6); Taylor's theorem in 7.4 is a direct application."
   },
   {
-   "topic": "留数",
+   "topic": "Residues",
    "refs": [
     "A:7.6",
     "A:7.7",
@@ -547,10 +547,10 @@
     "A:9.6",
     "A:11.2"
    ],
-   "note": "7.6–7.9 给奇点、洛朗级数与极点，8.4–8.6 给留数与留数定理（含无穷远处留数），9.2–9.7 是留数算积分的各种套路，11.2 辐角原理是留数定理的推论。"
+   "note": "7.6–7.9 give singularities, Laurent series, and poles; 8.4–8.6 give residues and the residue theorem (including residues at infinity); 9.2–9.7 cover various techniques for evaluating integrals via residues; 11.2 the argument principle is a corollary of the residue theorem."
   },
   {
-   "topic": "保角映射",
+   "topic": "Conformal Mapping",
    "refs": [
     "A:10.2",
     "A:10.4",
@@ -559,10 +559,10 @@
     "A:10.8",
     "A:10.9"
    ],
-   "note": "10.2–10.4 给保角性的几何定义与“解析⇒保角”，10.6–10.9 给 Riemann 映射定理、分式线性变换、反射对称与 Dirichlet 问题。"
+   "note": "10.2–10.4 give the geometric definition of conformality and \"analytic => conformal\"; 10.6–10.9 give the Riemann mapping theorem, fractional linear transformations, reflection symmetry, and the Dirichlet problem."
   }
  ],
- "omitted": "Topic 6（Two-Dimensional Hydrodynamics and Complex Potentials，二维流体力学与复势）与 Topic 12（Laplace Transform）是工程应用专题，未收；各 Topic 内的 1.1 Motivation、1.9 矩阵乘法表示、3.5 Examples、7.8 Digression to differential equations、9.9 Solving DEs、10.10 Flows around cylinders、10.11 例题、13.5 证明等例题/应用小节未收；2.11 与 7.10 是 Appendix（附录），未收；Course Introduction、Review of 18.02 Multivariable Calculus、Recitations、Problem Sets、Exams、MATLAB Tutorials 未收。",
+ "omitted": "Topic 6 (Two-Dimensional Hydrodynamics and Complex Potentials) and Topic 12 (Laplace Transform) are engineering application topics and were omitted; example/application subsections within Topics such as 1.1 Motivation, 1.9 matrix multiplication representation, 3.5 Examples, 7.8 Digression to differential equations, 9.9 Solving DEs, 10.10 Flows around cylinders, 10.11 examples, and 13.5 proofs were omitted; 2.11 and 7.10 are Appendices and were omitted; Course Introduction, Review of 18.02 Multivariable Calculus, Recitations, Problem Sets, Exams, and MATLAB Tutorials were omitted.",
  "notes": "第一轮只抄到 Topic 一级（11 个分支、0 小节）。本轮按 deepen 办法 1 打开这门课每个 Topic 的官方讲义 PDF（研究工具对这批 PDF 用 fetch 会因字体产生未配对代理字符而写不进缓存，改用 extract 读，正文与编号小节标题都能读全），把每讲的编号小节作为该分支的 items。个别小节标题在 PDF 文字层里数学符号丢失：1.10/1.12/1.14 印的是 arg(z)/log(z)，这里按原文可读部分写成 “The function arg”“The function log”；5.4 印的是 “A second proof that u and v are harmonic”（u、v 为数学字体，文字层只剩 “and are”），这里写回变量；9.3 标题主体是两个带上下限的积分号，这里只抄可读的词 “Integrals”；13.4 原文为 “Connection to Laplace Γ(s)” 一类，文字层只剩 “Connection to Laplace”。",
  "checked": {
   "date": "2026-11-01",

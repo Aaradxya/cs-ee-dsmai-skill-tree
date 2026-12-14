@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.idahofallshighered.org/vakanski/Courses/Adversarial_Machine_Learning.html"
    ],
-   "why": "节点“现有英文学习资源”就是这门课（Spring 2026，15 讲讲稿 ppt/pdf 全公开）。课程页的 Topics 就是逐讲清单：对抗机器学习导论、白盒/黑盒规避攻击、大模型对抗攻击、规避攻击防御、投毒攻击与防御、隐私攻击与防御，以及三讲“对抗机器学习在网络安全中的应用”，正好对上简介的攻击面、对抗样本、投毒、防护与网络安全交叉。"
+   "why": "This is the node's \"existing English learning resource\" (Spring 2026, all 15 lecture slide decks in ppt/pdf are public). The Topics on the course page form a lecture-by-lecture list: introduction to adversarial ML, white-box/black-box evasion attacks, adversarial attacks on LLMs, evasion defenses, poisoning attacks and defenses, privacy attacks and defenses, plus three lectures on \"adversarial ML in cybersecurity,\" directly matching the overview's attack surfaces, adversarial examples, poisoning, defenses, and intersection with cybersecurity."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
    ],
-   "why": "补主来源没有的两块：一是系统化的攻击面/威胁建模维度（学习阶段、攻击者目标、能力、知识、数据模态），二是生成式 AI 的攻击分类与缓解（供应链、直接提示与越狱、间接提示注入、智能体安全、评测基准）与滥用（misuse 作为攻击者目标）、风险评估；这些是课程讲稿里没有成章处理的。"
+   "why": "Supplements two blocks absent from the primary source: first, systematic attack-surface/threat-modeling dimensions (learning phase, attacker goal, capability, knowledge, data modality); second, the taxonomy and mitigation of attacks on generative AI (supply chain, direct prompting and jailbreaking, indirect prompt injection, agent security, evaluation benchmarks), misuse (as an attacker goal), and risk assessment—topics not treated in dedicated chapters in the course slides."
   }
  ],
  "outline": [
@@ -185,57 +185,57 @@
  ],
  "coverage": [
   {
-   "topic": "攻击面",
+   "topic": "Attack Surface",
    "refs": [
     "A:#1",
     "B:2.1"
    ],
-   "note": "课程的 Intro to Adversarial Machine Learning 讲脆弱性，B 的 2.1/3.1 给出学习阶段、攻击者目标与能力、知识、数据模态等维度"
+   "note": "The course's Intro to Adversarial Machine Learning covers vulnerabilities, while B's 2.1/3.1 provide dimensions including learning phase, attacker goals and capabilities, knowledge, and data modalities."
   },
   {
-   "topic": "对抗样本",
+   "topic": "Adversarial Examples",
    "refs": [
     "A:#1",
     "B:2.2"
    ],
-   "note": "课程分白盒/黑盒两讲讲规避攻击，B 的 2.2 另有可迁移性与真实世界案例"
+   "note": "The course covers evasion attacks in two lectures (white-box and black-box), and B's 2.2 adds transferability and real-world cases."
   },
   {
-   "topic": "数据/模型投毒",
+   "topic": "Data / Model Poisoning",
    "refs": [
     "A:#1",
     "B:2.3"
    ],
-   "note": "课程只有一讲 Poisoning Attacks and Defenses；B 的 2.3.4 Model Poisoning 专门讲模型投毒，3.2 讲生成式 AI 的供应链投毒"
+   "note": "The course has only one lecture on Poisoning Attacks and Defenses; B's 2.3.4 Model Poisoning specifically covers model poisoning, and 3.2 covers supply-chain poisoning for generative AI."
   },
   {
-   "topic": "滥用评估",
+   "topic": "Abuse Evaluation",
    "refs": [
     "B:2.1",
     "B:3.6",
     "B:4.1.3"
    ],
-   "note": "NIST 把 misuse 作为攻击者目标之一（2.1.2），并有对抗漏洞评测基准（3.6）与评估章节（4.1.3）；课程本身没有专门的滥用评估内容"
+   "note": "NIST lists misuse as one of the adversary goals (2.1.2) and has adversarial vulnerability evaluation benchmarks (3.6) and an evaluation section (4.1.3); the course itself has no dedicated misuse evaluation content."
   },
   {
-   "topic": "模型应用防护",
+   "topic": "Model Application Guardrails",
    "refs": [
     "A:#1",
     "B:2.2",
     "B:3.3",
     "B:3.4"
    ],
-   "note": "课程有 Defenses Against Evasion Attacks 与大模型攻击的缓解；B 的 2.2.5、3.3.3、3.4.4 分别是规避、直接提示、间接提示注入的缓解措施，3.5 覆盖智能体防护"
+   "note": "The course includes Defenses Against Evasion Attacks and mitigations for LLM attacks; B's 2.2.5, 3.3.3, and 3.4.4 cover mitigations for evasion, direct prompt injection, and indirect prompt injection respectively, and 3.5 covers agent defenses."
   },
   {
-   "topic": "与网络空间安全交叉",
+   "topic": "Intersection with Cybersecurity",
    "refs": [
     "A:#1"
    ],
-   "note": "课程用三讲讲网络入侵检测、恶意软件检测与分类、垃圾邮件过滤/URL 检测/信息物理系统；B 只在风险管理章节间接涉及"
+   "note": "The course devotes three lectures to network intrusion detection, malware detection and classification, and spam filtering / URL detection / cyber-physical systems; B only touches on this indirectly in its risk management chapter."
   }
  ],
- "omitted": "主来源 A 的 Topics 里未收 Deep Learning Overview、Mathematics for Machine Learning、Introduction to Large Language Models（属前置基础），以及 Explainability in Machine Learning、Bias and Fairness in Machine Learning（属可信 AI/公平性节点 A.4.2）。B 只收了 2、3、4 章的相关小节，1. Introduction、4.1/4.2 的其余小节、附录 Glossary 未收。",
+ "omitted": "In primary source A's Topics, Deep Learning Overview, Mathematics for Machine Learning, and Introduction to Large Language Models (prerequisites), as well as Explainability in Machine Learning and Bias and Fairness in Machine Learning (trustworthy AI/fairness node A.4.2), were omitted. From B, only relevant subsections of Chapters 2, 3, and 4 were included, omitting 1. Introduction, remaining subsections of 4.1/4.2, and Appendix Glossary.",
  "notes": "A 的 Topics 在原文里是一个平铺清单（没有分章），所以只有一个分支，条目顺序照原样；没有编号，ref 留空，覆盖关系用 A:#1 指整个分支。B 的章号/节号取自其 Table of Contents，标题去掉了前导编号（编号写在 ref 里）。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://crypto.stanford.edu/~dabo/cs255/syllabus.html"
    ],
-   "why": "节点现有英文资源就是这个课程；作者本人维护的 syllabus 按单元（对称加密、消息完整性、公钥、签名、协议）列出每讲主题，正好覆盖简介里的全部知识点，从一次性密码本到零知识证明逐讲递进到 D4。"
+   "why": "This course is the node's existing English learning resource; the syllabus maintained by the author lists each lecture's topics by unit (symmetric encryption, message integrity, public key, signatures, protocols), covering all knowledge points in the overview and progressing lecture-by-lecture from the one-time pad to zero-knowledge proofs up to D4."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
    ],
-   "why": "补“密钥管理”：CS255 没有密钥管理单元，只在识别协议与 TLS 会话里顺带讲口令和会话密钥；NIST 这份推荐做法按密钥类型、用途、密码周期、状态转移、生命周期阶段组织，是这一块的标准参考。"
+   "why": "Supplements \"key management\": CS255 has no key management unit, mentioning passwords and session keys only in passing under identification protocols and TLS sessions; this NIST recommendation is organized by key type, usage, cryptoperiod, state transitions, and lifecycle phases, serving as the standard reference for this topic."
   }
  ],
  "outline": [
@@ -213,21 +213,21 @@
  ],
  "coverage": [
   {
-   "topic": "对称",
+   "topic": "Symmetry",
    "refs": [
     "A:#2"
    ],
-   "note": "单元 Basic symmetric-key encryption 从一次性密码本、分组密码到 CPA 安全性与攻击。"
+   "note": "The Basic symmetric-key encryption unit progresses from one-time pads and block ciphers to CPA security and attacks."
   },
   {
-   "topic": "公钥",
+   "topic": "Public Key",
    "refs": [
     "A:#4"
    ],
-   "note": "单元 Public key cryptography：有限循环群、Diffie-Hellman、ElGamal、RSA 陷门置换。"
+   "note": "Public key cryptography unit: finite cyclic groups, Diffie–Hellman, ElGamal, and the RSA trapdoor permutation."
   },
   {
-   "topic": "哈希",
+   "topic": "Hashing",
    "refs": [
     "A:#3"
    ],
@@ -238,37 +238,37 @@
    "refs": [
     "A:#3"
    ],
-   "note": "Lecture 6 消息完整性里的 CBC-MAC/PMAC，Lecture 7 由抗碰撞哈希构造 MAC。"
+   "note": "Lecture 6 CBC-MAC/PMAC in message integrity, Lecture 7 constructing MACs from collision-resistant hashing."
   },
   {
-   "topic": "签名",
+   "topic": "Signatures",
    "refs": [
     "A:#5"
    ],
-   "note": "单元 Digital signatures：RSA 签名、基于哈希的签名、证书与证书透明度。"
+   "note": "Digital signatures unit: RSA signatures, hash-based signatures, certificates, and Certificate Transparency."
   },
   {
-   "topic": "密钥管理",
+   "topic": "Key Management",
    "refs": [
     "B:#1",
     "B:#2",
     "B:#3",
     "A:#6"
    ],
-   "note": "CS255 没有密钥管理单元，只有 Lecture 15 的口令/salt 与 Lecture 16 的会话密钥；密钥类型/用途/密码周期、状态机与生命周期阶段由 B 补。"
+   "note": "CS255 has no key management unit, only Lecture 15 on passwords/salts and Lecture 16 on session keys; key types/usages/cryptoperiods, state machines, and lifecycle phases are supplemented by B."
   },
   {
-   "topic": "协议与安全定义",
+   "topic": "Protocols and Security Definitions",
    "refs": [
     "A:#1",
     "A:#6",
     "A:#2",
     "A:#3"
    ],
-   "note": "A:#6 是协议单元（识别协议、认证密钥交换、TLS、后量子、零知识）；安全定义分布在 Lecture 2（完美保密/语义安全）、5（CPA）、8（认证加密）、11（CCA）。"
+   "note": "A:#6 is the protocols unit (identification protocols, authenticated key exchange, TLS, post-quantum, zero-knowledge); security definitions are distributed across Lectures 2 (perfect secrecy/semantic security), 5 (CPA), 8 (authenticated encryption), and 11 (CCA)."
   }
  ],
- "omitted": "syllabus 里的作业（Homework #1-4、Project #1-2 密码管理器与聊天客户端）、往年期末试卷、讲义 pdf/pptx 链接、参考教材章节号（AC/KL）与假期安排属于课程行政与练习，不是知识主题，未收。B 只收第 5、7、8 章，第 1 章引言、第 2 章术语表与缩略语、第 3 章安全服务、第 4 章算法、第 6 章密钥信息的保护要求、第 9 章其他考虑（访问控制、清单管理、密钥恢复等）与附录未收，因为它们要么已在 A 里讲得更系统，要么偏政策合规。",
+ "omitted": "Items in the syllabus such as assignments (Homework #1-4, Project #1-2 password manager and chat client), past final exams, lecture pdf/pptx links, reference textbook chapter numbers (AC/KL), and holiday schedules are course logistics and exercises rather than knowledge topics, and were omitted. From B, only Chapters 5, 7, and 8 were included; Chapter 1 Introduction, Chapter 2 Glossary and Acronyms, Chapter 3 Security Services, Chapter 4 Algorithms, Chapter 6 Protection Requirements for Keying Information, Chapter 9 Other Considerations (access control, inventory management, key recovery, etc.), and appendices were omitted because they are either covered more systematically in A or lean toward policy compliance.",
  "notes": "CS255 的单元标题（Basic symmetric-key encryption、Message integrity、Public key cryptography、Digital signatures、Protocols）在 syllabus 页里没有编号，所以分支 ref 留空、讲次用 Lecture N 作 ref；coverage 里 A:#1..#6 指本 outline 里 A 的第 1..6 个分支。B 的 8.2、8.3（运营阶段、运行后阶段）在两个提取窗口里没出现确切标题，故 8 章只列 8.1、8.4 两个小节。",
  "checked": {
   "date": "2026-11-01",

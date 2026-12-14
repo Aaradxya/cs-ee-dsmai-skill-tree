@@ -14,7 +14,7 @@
     "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/8ce9fad08080bbdfc3ea4bff3d62aac0_MIT6_851S12_L8.pdf",
     "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/fcd6508d9ef036a1257f02c74442fb15_MIT6_851S12_L9.pdf"
    ],
-   "why": "“通信与 I/O 复杂度”的主来源（也是本节点先修证据里列出的课）：第 7–9 讲专讲内存层级，教授讲义是带编号的正文（External Memory Model 2.1–2.5、Cache Oblivious Model 3.1–3.5、Cache Oblivious B-Trees 4.1–4.2），I/O 复杂度与 cache-oblivious 的界都在这里。"
+   "why": "Primary source for \"Communication and I/O Complexity\" (and a course listed in this node's prerequisite evidence): Lectures 7-9 focus on memory hierarchies, and the professor's lecture notes are numbered text (External Memory Model 2.1-2.5, Cache Oblivious Model 3.1-3.5, Cache Oblivious B-Trees 4.1-4.2), containing the bounds for I/O complexity and cache-oblivious algorithms."
   },
   {
    "key": "B",
@@ -28,7 +28,7 @@
     "https://www.cs.cmu.edu/~15210/notes/01-introduction.pdf",
     "https://www.cs.cmu.edu/~15210/notes/04-scan.pdf"
    ],
-   "why": "补“工作量/跨度”：6.851 只算 I/O 传输次数，不讲 work/span；CMU 15-210 的讲义第 3 章给出 work、span、parallelism 的形式定义与并行代价模型，第 4 份讲义把 contraction/scan 的 work 与 span 算到底。"
+   "why": "Supplements \"work/span\": 6.851 only counts I/O transfers without covering work/span; Chapter 3 of CMU 15-210's lecture notes gives formal definitions of work, span, and parallelism along with the parallel cost model, and the 4th note works out the work and span of contraction/scan in full."
   },
   {
    "key": "C",
@@ -40,7 +40,7 @@
    "toc_urls": [
     "https://www.cs.cornell.edu/jeh/book.pdf"
    ],
-   "why": "补“草图和流式摘要”：作者主页公开的整书 PDF，第 6 章 “Algorithms for Massive Data Problems: Streaming, Sketching, and Sampling” 按频率矩、不同元素计数、二阶矩、矩阵采样、文档 sketch 分节，正是流式摘要的经典内容。"
+   "why": "Supplements \"sketching and streaming summaries\": full-book PDF made public on the authors' homepage, where Chapter 6 \"Algorithms for Massive Data Problems: Streaming, Sketching, and Sampling\" is sectioned by frequency moments, distinct element counting, second moments, matrix sampling, and document sketching—the classic content of streaming summaries."
   },
   {
    "key": "D",
@@ -52,7 +52,7 @@
    "toc_urls": [
     "https://www.comp.nus.edu.sg/~gilbert/CS5234/"
    ],
-   "why": "补“工作量/跨度”与“通信”的工程侧口径：这是节点现有英文资源，其 Part 4（多核与 MPC 并行算法）把 work/span 与 MPC 每轮通信量当作代价度量来讲，是 A/B 之外唯一直接讲大规模并行通信的官方材料。"
+   "why": "Supplements the engineering-side treatment of \"work/span\" and \"communication\": this is an existing English resource for the node, whose Part 4 (multicore and MPC parallel algorithms) treats work/span and per-round MPC communication volume as cost metrics, making it the only official material outside A/B that directly covers large-scale parallel communication."
   }
  ],
  "outline": [
@@ -414,16 +414,16 @@
  ],
  "coverage": [
   {
-   "topic": "工作量/跨度",
+   "topic": "Work / Span",
    "refs": [
     "B:#1",
     "B:#2",
     "D:10"
    ],
-   "note": "B 的第 3 章给 work、span、parallelism 的形式定义与串行/并行代价模型（3.1–3.4），第 4 份讲义把 contraction/scan/reduce 的 work 与 span 算到底；D 的第 10 讲是多核模型下的同一套度量。"
+   "note": "Chapter 3 of B gives formal definitions of work, span, and parallelism along with serial/parallel cost models (3.1–3.4), and Lecture Note 4 works out the work and span of contraction/scan/reduce; Lecture 10 of D covers the same metrics under the multicore model."
   },
   {
-   "topic": "通信与I/O复杂度",
+   "topic": "Communication and I/O Complexity",
    "refs": [
     "A:7",
     "A:8",
@@ -431,26 +431,26 @@
     "D:11",
     "D:12"
    ],
-   "note": "A 把 I/O 复杂度讲成内存转移次数：第 7 讲给 External Memory Model 与 Cache Oblivious Model 各自的扫描/查找/排序/置换界，第 8 讲讲有序文件维护与缓存无关优先队列的摊还界，第 9 讲讲分布扫描与范围查询；D 的第 11–12 讲换到 MPC，代价是每轮通信量。"
+   "note": "A frames I/O complexity as memory transfer counts: Lecture 7 gives scanning/searching/sorting/permutation bounds for the External Memory Model and Cache Oblivious Model, Lecture 8 covers amortized bounds for ordered file maintenance and cache-oblivious priority queues, and Lecture 9 covers distribution sweeping and range queries; Lectures 11–12 of D switch to MPC, where the cost is per-round communication volume."
   },
   {
-   "topic": "草图和流式摘要",
+   "topic": "Sketches and Streaming Summaries",
    "refs": [
     "C:6.2",
     "C:6.4",
     "C:6.3.3"
    ],
-   "note": "C 第 6 章：频率矩（不同元素个数、出现次数、二阶矩）是流式摘要的核心，文档 sketch 与“大矩阵的草图”给草图技术的另外两支。"
+   "note": "Chapter 6 of C: frequency moments (number of distinct elements, occurrence counts, second moment) are at the core of streaming summaries, while document sketching and \"sketching large matrices\" provide the other two branches of sketching techniques."
   },
   {
-   "topic": "性质测试",
+   "topic": "Property-Based Testing",
    "refs": [
     "D:3"
    ],
-   "note": "CS 5234 第 3 讲：性质测试、有序性检测与 Yao 原理（从原 F.1.6 移来）。"
+   "note": "CS 5234 Lecture 3: property testing, monotonicity testing, and Yao's principle (moved here from the former F.1.6)."
   }
  ],
- "omitted": "A（6.851）只取第 7–9 讲的内存层级部分，其余讲次（Temporal 持久化、Geometric 范围查询、Dynamic optimality、Dictionaries、Integer 结构与下界、Static trees、Succinct 结构等）与本节点三块内容不对应；A 第 8 讲的第 1 节“From Last Lectures...”、第 9 讲的“Overview”是过渡性小节，未收。B（15-210）只取讲代价模型的第 3 章与“Contraction and Scan”一份讲义，其余讲义（序列、排序、哈希、平衡树、DP、概率）属别的节点。C 只取第 6 章，其余章节（高维空间、SVD、随机游走、学习、聚类）未收；C 的 6.5 Bibliographic Notes 与 6.6 Exercises 也不收。D 只取第 10–12 讲（并行/MPC），其余讲次（性质测试、流式采样、图流、流式聚类、缓存）已由 A/C 或 F.1.6 覆盖。",
+ "omitted": "From A (6.851), only Lectures 7-9 on the memory hierarchy were taken, as other lectures (Temporal persistence, Geometric range queries, Dynamic optimality, Dictionaries, Integer structures and lower bounds, Static trees, Succinct structures, etc.) do not correspond to the three parts of this node; Section 1 \"From Last Lectures...\" in Lecture 8 and \"Overview\" in Lecture 9 are transitional subsections and were omitted. From B (15-210), only Chapter 3 on cost models and the \"Contraction and Scan\" lecture note were taken, as other notes (sequences, sorting, hashing, balanced trees, DP, probability) belong to other nodes. From C, only Chapter 6 was taken, omitting remaining chapters (high-dimensional spaces, SVD, random walks, learning, clustering) as well as 6.5 Bibliographic Notes and 6.6 Exercises. From D, only Lectures 10-12 (parallel/MPC) were taken; remaining lectures (property testing, streaming sampling, graph streaming, streaming clustering, caching) are already covered by A/C or F.1.6.",
  "notes": "本轮按“换源”处理：原主来源 CS5234 的 11 条讲次没有小节，而它的讲义是手写白板扫描（PDF 文本层只有页码，例如“10.Parallelism1.pdf”全文只有 page 1–16），无法逐讲补节，因此把 CS5234 降为补充分支 D（只保留并行/MPC 三讲），主来源换成先修证据里列出的 MIT 6.851（内存层级三讲，教授讲义有 2.1–4.2 的编号小节），并行代价模型换成 CMU 15-210 的讲义，流式摘要换成 FODS 第 6 章。D 的三条分支仍是平坦的：手写讲义提不出节标题；2019 年另有一份打字版幻灯片（如 10.Parallel1_slides.pdf）能读出文字，但只有“Summary / Today: Parallelism / Models of Parallelism”这类零散幻灯片标题，凑不出可信的节级结构，因此没有硬凑。；从 F.1.6 移入来源 B→D 的分支：性质测试、有序性与 Yao 原理。",
  "checked": {
   "date": "2026-11-01",

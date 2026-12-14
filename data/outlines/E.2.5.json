@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.pearson.de/media/muster/toc/toc_9780273775720.pdf"
    ],
-   "why": "自适应滤波的标准教材（Pearson 官方公开的第 5 版国际版目录 PDF，列到节）；维纳滤波与正交原理、最速下降、LMS 与收敛性、归一化 LMS、RLS、格型/最小二乘格型、系统辨识与回声消除逐条对应，深度符合 D3/D4。"
+   "why": "Standard textbook on adaptive filtering (Pearson's publicly available 5th International Edition TOC PDF, listed down to sections); Wiener filtering and the orthogonality principle, steepest descent, LMS and convergence, normalized LMS, RLS, lattice/least-squares lattice filters, and system identification and echo cancellation correspond point-by-point at a depth fitting D3/D4."
   }
  ],
  "outline": [
@@ -442,7 +442,7 @@
  ],
  "coverage": [
   {
-   "topic": "维纳滤波与正交原理",
+   "topic": "Wiener Filtering and the Orthogonality Principle",
    "refs": [
     "A:2",
     "A:2.1",
@@ -451,7 +451,7 @@
    ]
   },
   {
-   "topic": "最速下降法",
+   "topic": "Steepest Descent Method",
    "refs": [
     "A:4",
     "A:4.1",
@@ -459,7 +459,7 @@
    ]
   },
   {
-   "topic": "LMS算法及其收敛性",
+   "topic": "LMS Algorithm and Its Convergence",
    "refs": [
     "A:5.2",
     "A:6",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "topic": "归一化LMS",
+   "topic": "Normalized LMS",
    "refs": [
     "A:7",
     "A:7.1",
@@ -475,14 +475,14 @@
    ]
   },
   {
-   "topic": "RLS算法",
+   "topic": "RLS Algorithm",
    "refs": [
     "A:10",
     "A:10.3"
    ]
   },
   {
-   "topic": "格型滤波器",
+   "topic": "Lattice Filters",
    "refs": [
     "A:3.8",
     "A:3.9",
@@ -490,7 +490,7 @@
    ]
   },
   {
-   "topic": "自适应噪声对消与均衡",
+   "topic": "Adaptive Noise Cancellation and Equalization",
    "refs": [
     "A:6.3",
     "A:6.8",
@@ -498,14 +498,14 @@
    ]
   },
   {
-   "topic": "系统辨识与回声消除",
+   "topic": "System Identification and Echo Cancellation",
    "refs": [
     "A:13.2",
     "A:7.3"
    ]
   }
  ],
- "omitted": "未收第 1 章（随机过程与模型，属先修）、第 8 章（块自适应与频域自适应）、第 9 章（最小二乘方法本身的推导）、第 11 章（鲁棒性）、第 12 章（有限字长效应）、第 14 章（卡尔曼滤波，属另一节点）、第 15–17 章（平方根算法、阶递推/最小二乘格型深入、盲反卷积），以及各章 Problems 与附录 A–H。",
+ "omitted": "Omitted were Chapter 1 (stochastic processes and models, prerequisite), Chapter 8 (block and frequency-domain adaptive filters), Chapter 9 (derivation of least-squares methods), Chapter 11 (robustness), Chapter 12 (finite-wordlength effects), Chapter 14 (Kalman filtering, another node), Chapters 15-17 (square-root algorithms, order-recursive/LS lattice in depth, blind deconvolution), as well as chapter Problems and Appendices A-H.",
  "notes": "目录取自 Pearson 官方公开的第 5 版国际版目录 PDF（pearson.de/media/muster/toc，页 3–9，逐节）。PDF 里个别词被连写（LevinsonDurbin、WienerHopf、SchurCohn）已按正确拼写录入。节点现有英文资源 NPTEL《Introduction to Adaptive Signal Processing》课程页是 JS 渲染、只有课程标题，没有可抄的讲次主题；先修证据里 UCAS 两门课的中文大纲第五章—第十四章虽覆盖 LMS/RLS/格型，但属课程大纲而非教材目录，故未用。",
  "checked": {
   "date": "2026-11-22",

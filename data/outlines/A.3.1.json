@@ -20,7 +20,7 @@
     "https://web.stanford.edu/~jurafsky/slp3/20.pdf",
     "https://web.stanford.edu/~jurafsky/slp3/21.pdf"
    ],
-   "why": "节点“现有英文学习资源”就是这本教材（作者在斯坦福主页免费公开第三版草稿，2026-08-19 版）；这里按节点简介挑出文本表示（2、5 章）、语言建模（3、7 章）、结构预测（18 章序列标注、19 章短语结构句法、20 章依存句法）、信息抽取（21 章）、检索与评测（11 章，及 3.2/3.3、18.6、19.8、20.4 各类评测小节）相关章节，逐节抄录。"
+   "why": "This is the node's \"existing English learning resource,\" this textbook (3rd edition draft freely published by the authors on the Stanford homepage, 2026-08-19 version); here, relevant chapters are selected per the node overview—text representation (Chapters 2, 5), language modeling (Chapters 3, 7), structured prediction (Chapter 18 sequence labeling, Chapter 19 constituency parsing, Chapter 20 dependency parsing), information extraction (Chapter 21), and retrieval and evaluation (Chapter 11, plus evaluation subsections 3.2/3.3, 18.6, 19.8, 20.4)—and transcribed section-by-section."
   }
  ],
  "outline": [
@@ -399,7 +399,7 @@
  ],
  "coverage": [
   {
-   "topic": "文本表示",
+   "topic": "Text Representation",
    "refs": [
     "A:2",
     "A:2.1",
@@ -411,7 +411,7 @@
    ]
   },
   {
-   "topic": "语言建模",
+   "topic": "Language Modeling",
    "refs": [
     "A:3",
     "A:3.1",
@@ -422,7 +422,7 @@
    ]
   },
   {
-   "topic": "结构预测",
+   "topic": "Structured Prediction",
    "refs": [
     "A:18",
     "A:18.4",
@@ -433,7 +433,7 @@
    ]
   },
   {
-   "topic": "信息抽取",
+   "topic": "Information Extraction",
    "refs": [
     "A:21",
     "A:21.1",
@@ -443,7 +443,7 @@
    ]
   },
   {
-   "topic": "检索",
+   "topic": "Retrieval",
    "refs": [
     "A:11",
     "A:11.1",
@@ -452,7 +452,7 @@
    ]
   },
   {
-   "topic": "语言评测",
+   "topic": "Language Evaluation",
    "refs": [
     "A:3.2",
     "A:3.3",
@@ -465,7 +465,7 @@
    ]
   }
  ],
- "omitted": "主来源全书还有第 1 章（导论）、第 4 章（逻辑回归与文本分类）、第 6 章（神经网络）、第 8 章（后训练）、第 9 章（掩码语言模型）、第 10 章（可解释性）、第 12 章（智能体）、第 13 章（机器翻译）、第 14 章（RNN 与 LSTM）、第 15–17 章（语音）、第 22–26 章（语义角色标注、情感词典、指代消解、篇章、会话）与附录，与本节点简介的知识点关系较远或属于相邻节点（语音、机器翻译、大模型训练）的内容，未收；第 2、3、5、7、18、19、20、21、11 章内的 Summary 小节也未收。",
+ "omitted": "Other chapters in the primary source -- Chapter 1 (introduction), Chapter 4 (logistic regression and text classification), Chapter 6 (neural networks), Chapter 8 (post-training), Chapter 9 (masked language models), Chapter 10 (interpretability), Chapter 12 (agents), Chapter 13 (machine translation), Chapter 14 (RNNs and LSTMs), Chapters 15-17 (speech), Chapters 22-26 (semantic role labeling, sentiment lexicons, coreference resolution, discourse, dialogue), and appendices -- are tangential to the node summary's topics or belong to adjacent nodes (speech, machine translation, LLM training) and were omitted; Summary subsections in Chapters 2, 3, 5, 7, 18, 19, 20, 21, and 11 were also omitted.",
  "notes": "SLP3 是连载草稿，章号逐年变动（本版第 1 章为新写，原第 7 章已拆分为第 7 章 Transformers and Pretraining 与第 8 章 Post-training）。章节标题抄自 https://web.stanford.edu/~jurafsky/slp3/ 的章节目录页与各章 PDF 正文标题（每章 PDF 只在正文里列小节标题，没有单独的目录页）。",
  "checked": {
   "date": "2026-11-01",

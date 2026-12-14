@@ -15,7 +15,7 @@
     "https://sre.google/workbook/alerting-on-slos/",
     "https://sre.google/workbook/canarying-releases/"
    ],
-   "why": "节点“现有英文学习资源”就是这本 Google 官方免费在线版；21 章按 Foundations/Practices/Processes 编排，SLO、监控与告警、值班、事件响应与复盘、负载管理、配置设计、金丝雀发布各有专著式章节，正好对上可观测性、SLO、发布策略、故障恢复与容量。"
+   "why": "This is the node's \"existing English learning resource,\" Google's official free online edition; its 21 chapters are arranged into Foundations/Practices/Processes, with dedicated monograph-style chapters on SLOs, monitoring and alerting, on-call, incident response and postmortems, load management, configuration design, and canarying, matching observability, SLOs, release strategies, fault recovery, and capacity."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
    "toc_urls": [
     "https://learn.microsoft.com/en-us/devops/"
    ],
-   "why": "补 A 完全缺失的 CI/CD 流水线：A 只在第 1 章讲 SRE 与 DevOps 的分工，没有持续集成/持续交付的章节；这个资源中心的 Develop / Deliver / Operate 三节给出 CI、持续交付、IaC、feature flag、无停机版本切换的条目（节点 zhAlt 引的中文版就是同一套内容的译本）。"
+   "why": "Supplements CI/CD pipelines, completely absent from A: A only discusses the division of labor between SRE and DevOps in Chapter 1, with no chapters on continuous integration/continuous delivery; the Develop / Deliver / Operate sections of this resource center provide entries for CI, continuous delivery, IaC, feature flags, and zero-downtime release switching (the Chinese version cited in node zhAlt is a translation of this same content)."
   },
   {
    "key": "C",
@@ -47,7 +47,7 @@
     "https://slsa.dev/spec/v1.2/build-provenance",
     "https://slsa.dev/spec/v1.2/threats"
    ],
-   "why": "补主资源未讲的发布制品与构建溯源；仅选入门页与生产要求。"
+   "why": "Supplements release artifacts and build provenance not covered in the primary resource; selects only the getting-started page and production requirements."
   },
   {
    "key": "D",
@@ -59,7 +59,7 @@
    "toc_urls": [
     "https://reproducible-builds.org/docs/"
    ],
-   "why": "补“可复现构建”与“依赖锁定”：SLSA 只要求可溯源，不解释什么算可复现，这个项目官方文档按 Introduction / Achieve deterministic builds / Managing variance / Define a build environment / Distribute the environment / Verification 六组组织页面，给出定义、不可复现的成因与固定/记录构建环境的做法。"
+   "why": "Supplements \"reproducible builds\" and \"dependency locking\": SLSA only requires provenance without explaining what counts as reproducible, whereas this project's official documentation organizes pages into six groups—Introduction / Achieve deterministic builds / Managing variance / Define a build environment / Distribute the environment / Verification—giving definitions, causes of non-reproducibility, and practices for pinning and recording build environments."
   },
   {
    "key": "E",
@@ -71,7 +71,7 @@
    "toc_urls": [
     "https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-SBOM-en.pdf"
    ],
-   "why": "补“软件物料”：SLSA 规范里没有 SBOM 专门的章节，这份 OWASP 项目的权威指南讲清了 SBOM 的对象模型、覆盖度/成熟度（NTIA 最低要素）与使用场景。"
+   "why": "Supplements \"software bill of materials\": the SLSA specification has no dedicated SBOM chapter, whereas this authoritative OWASP project guide explains SBOM object models, coverage/maturity (NTIA minimum elements), and use cases."
   }
  ],
  "outline": [
@@ -762,24 +762,24 @@
     "B:#1",
     "B:#2"
    ],
-   "note": "A 全书没有持续集成/持续交付的章节（第 1 章只讲 SRE 与 DevOps 的分工，第 16 章讲发布工程与金丝雀）；B 的 Develop/Deliver 两节给 CI、持续交付、部署流水线与左移/右移测试的概念。"
+   "note": "Book A has no CI/CD chapter (Chapter 1 only covers the division of labor between SRE and DevOps, and Chapter 16 covers release engineering and canaries); the Develop/Deliver sections of B provide concepts of CI, continuous delivery, deployment pipelines, and shift-left/shift-right testing."
   },
   {
-   "topic": "配置",
+   "topic": "Configuration",
    "refs": [
     "A:#9",
     "B:#2"
    ],
-   "note": "A:#9 是第 14 章 Configuration Design and Best Practices（同书第 15 章 Configuration Specifics 未收）；B:#2 的 IaC 一节补基础设施即代码。具体的配置语言/模板语法两源都没有到小节的粒度。"
+   "note": "A:#9 is Chapter 14 Configuration Design and Best Practices (Chapter 15 Configuration Specifics of the same book is not included); the IaC section of B:#2 supplements with Infrastructure as Code. Neither source reaches subsection granularity for specific configuration languages or template syntax."
   },
   {
-   "topic": "可观测性",
+   "topic": "Observability",
    "refs": [
     "A:#3",
     "A:#4",
     "B:#3"
    ],
-   "note": "A:#3 第 4 章 Monitoring（监控数据来源、有目的的指标：预期变更/依赖/饱和度/流量状态），A:#4 第 5 章把 SLO 变成告警；A 没有“日志、指标、链路追踪三支柱”这种命名法，B:#3 的 What is monitoring? 给入门概念。"
+   "note": "Chapter 4 Monitoring of A:#3 (monitoring data sources, purposeful metrics: expected changes/dependencies/saturation/traffic state), and Chapter 5 of A:#4 turns SLOs into alerts; A does not use the \"three pillars: logs, metrics, traces\" naming convention, while What is monitoring? in B:#3 gives introductory concepts."
   },
   {
    "topic": "SLO",
@@ -787,67 +787,67 @@
     "A:#2",
     "A:#4"
    ],
-   "note": "A:#2 第 2 章从 SLI 定义、计算到错误预算政策，A:#4 第 5 章讲告警的精确率/召回率与燃烧速率多窗口告警。"
+   "note": "Chapter 2 of A:#2 progresses from SLI definition and calculation to error budget policies, and Chapter 5 of A:#4 covers alert precision/recall and multi-window burn-rate alerting."
   },
   {
-   "topic": "发布策略",
+   "topic": "Release Strategies",
    "refs": [
     "A:#10",
     "B:#3"
    ],
-   "note": "A:#10 第 16 章金丝雀发布（含 Blue/Green Deployment、Traffic Teeing、Artificial Load Generation 三个相关概念）；B:#3 补功能开关渐进实验与带版本的服务更新。"
+   "note": "Chapter 16 of A:#10 covers canary releases (including three related concepts: Blue/Green Deployment, Traffic Teeing, Artificial Load Generation); B:#3 supplements with feature-flag progressive experiments and versioned service updates."
   },
   {
-   "topic": "故障恢复",
+   "topic": "Fault Recovery",
    "refs": [
     "A:#6",
     "A:#7",
     "A:#11"
    ],
-   "note": "A:#6 第 9 章 Incident Response、A:#7 第 10 章复盘文化、A:#11 第 17 章过载的识别与恢复；无责复盘的具体模板见附录 B/附录 C（未收）。"
+   "note": "A:#6 Chapter 9 Incident Response, A:#7 Chapter 10 postmortem culture, A:#11 Chapter 17 identifying and recovering from overload; specific blameless postmortem templates are in Appendix B/Appendix C (not included)."
   },
   {
-   "topic": "容量",
+   "topic": "Capacity",
    "refs": [
     "A:#8",
     "A:#11"
    ],
-   "note": "A:#8 第 11 章 Managing Load（负载均衡、自动扩缩容、有状态系统、保守配置），A:#11 第 17 章讲容量被打穿后的过载识别与恢复；第 12 章 NALSD 讲容量设计的系统方法，未收。"
+   "note": "A:#8 Chapter 11 Managing Load (load balancing, autoscaling, stateful systems, conservative configuration), A:#11 Chapter 17 identifying and recovering from overload once capacity is breached; Chapter 12 NALSD covers systematic capacity design and is not included."
   },
   {
-   "topic": "制品",
+   "topic": "Artifacts",
    "refs": [
     "C:#2",
     "C:#1"
    ],
-   "note": "介绍制品与可信构建。"
+   "note": "Introduces artifacts and trusted builds."
   },
   {
-   "topic": "依赖锁定",
+   "topic": "Dependency Pinning / Locking",
    "refs": [
     "D:#2",
     "D:#1"
    ],
-   "note": "通过固定版本与构建环境说明原则，具体锁文件语法查包管理器文档。"
+   "note": "Explains principles via pinned versions and build environments; consult package manager documentation for specific lockfile syntax."
   },
   {
-   "topic": "构建溯源",
+   "topic": "Build Provenance",
    "refs": [
     "C:#3",
     "C:#2"
    ],
-   "note": "构建来源的记录、生成与分发；字段规范作为选读。"
+   "note": "Recording, generating, and distributing build provenance; field specifications are optional reading."
   },
   {
-   "topic": "软件物料清单",
+   "topic": "Software Bill of Materials",
    "refs": [
     "E:#1",
     "E:#2"
    ],
-   "note": "介绍 SBOM 应记录的信息与质量要求，不要求掌握整份规范。"
+   "note": "Introduces the information an SBOM should record and quality requirements, without requiring mastery of the entire specification."
   }
  ],
- "omitted": "A 未收的章：3 SLO Engineering Case Studies、6 Eliminating Toil、7 Simplicity、12 Introducing Non-Abstract Large System Design、13 Data Processing Pipelines、15 Configuration Specifics、18 SRE Engagement Model、19 SRE: Reaching Beyond Your Walls、20 SRE Team Lifecycles、21 Organizational Change Management in SRE，以及 Conclusion、Appendix A/B/C、Index、About the Editors；第 2/4/5/16 章内的图表标题、示例小节与每章末尾的 Conclusion 小节也未收。B 未收 Concept 与 Plan 两节（What is DevOps?、SecDevOps、Agile/scrum/Kanban 等，属于别的节点）以及 “Governance in Azure when using CI/CD”。；A 里没收的页面：What's new、Use cases、Guiding principles、FAQ、Future directions（版本与问答性质）、Supply chain threats（面向新手的概览）、Tracks、Distributing provenance、Assessing build platforms、Producing source、Verifying source、Assessing source control systems、Example controls、Verified Properties、General model、Verification Summary（Source 轨道与其余 attestation 格式，与本节点的五个知识点关系较远）；Build Provenance 页里的 Index of build types、Migrating from 0.2、Change history（各构建类型的索引与版本迁移）以及 Threats 页里每条威胁下的具体子项（(A) Producer 到 (I) Usage 等）留作 D3/D4 深入时再展开。B 里没收的组与页：History、Why reproducible builds?、Making plans、Academic publications（项目史与计划）、Value initialization 与 Rust/JVM/Helm（具体语言生态的差异页）、Specifications 组（SOURCE_DATE_EPOCH 标准与 BUILD_PATH_PREFIX_MAP 仍在 WIP）；这些是可复现构建的工程细节，与本节点五个知识点关系较远。C 里没收的章：PREFACE、THE INNOVATIVE HISTORY OF OWASP CYCLONEDX、INTRODUCTION 的其余小节（Design Philosophy、The Role of SBOM in Software Transparency、High-Level SBOM Use Cases、xBOM Capabilities）、LIFECYCLE PHASES、USE CASES 里的其余场景（Vulnerability Management、CMDB、License Compliance、Outdated Component Analysis、Pedigree、FOCI、Export Compliance、Procurement、Vendor Risk Management、Supply Chain Management、Composition Completeness、“Known Unknowns”、Version Ranges、Formulation Assurance、密码学资产相关的几节）、GENERATING CYCLONEDX BOMS 及其后的实践章节。",
+ "omitted": "Omitted chapters from A: 3 SLO Engineering Case Studies, 6 Eliminating Toil, 7 Simplicity, 12 Introducing Non-Abstract Large System Design, 13 Data Processing Pipelines, 15 Configuration Specifics, 18 SRE Engagement Model, 19 SRE: Reaching Beyond Your Walls, 20 SRE Team Lifecycles, 21 Organizational Change Management in SRE, as well as Conclusion, Appendix A/B/C, Index, and About the Editors; figure captions, example subsections, and end-of-chapter Conclusion subsections in Chapters 2/4/5/16 were also omitted. From B, the Concept and Plan sections (What is DevOps?, SecDevOps, Agile/scrum/Kanban, etc., belonging to other nodes) and \"Governance in Azure when using CI/CD\" were omitted. From A (second source), omitted pages: What's new, Use cases, Guiding principles, FAQ, Future directions (versioning and Q&A), Supply chain threats (beginner overview), Tracks, Distributing provenance, Assessing build platforms, Producing source, Verifying source, Assessing source control systems, Example controls, Verified Properties, General model, Verification Summary (Source track and other attestation formats, tangential to the node's five topics); Index of build types, Migrating from 0.2, and Change history on the Build Provenance page, as well as specific sub-items (A) Producer through (I) Usage on the Threats page, are deferred to D3/D4 depth. From B (second source), omitted groups and pages: History, Why reproducible builds?, Making plans, Academic publications (project history and plans), Value initialization and Rust/JVM/Helm (language-ecosystem-specific pages), and Specifications group (SOURCE_DATE_EPOCH standard and BUILD_PATH_PREFIX_MAP still WIP) -- engineering details of reproducible builds tangential to the five topics. From C, omitted chapters: PREFACE, THE INNOVATIVE HISTORY OF OWASP CYCLONEDX, remaining subsections of INTRODUCTION (Design Philosophy, The Role of SBOM in Software Transparency, High-Level SBOM Use Cases, xBOM Capabilities), LIFECYCLE PHASES, remaining scenarios in USE CASES (Vulnerability Management, CMDB, License Compliance, Outdated Component Analysis, Pedigree, FOCI, Export Compliance, Procurement, Vendor Risk Management, Supply Chain Management, Composition Completeness, \"Known Unknowns\", Version Ranges, Formulation Assurance, cryptography-asset sections), and GENERATING CYCLONEDX BOMS and subsequent practical chapters.",
  "notes": "DevOps/SRE 为共同主线。供应链只要求发布流程中的依赖、制品、溯源和 SBOM 入门；深入攻击模型与字段级规范不作为本技能点亮门槛。",
  "checked": {
   "date": "2026-11-01",

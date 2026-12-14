@@ -12,7 +12,7 @@
     "https://web.mit.edu/15.053/www/AMP-Chapter-08.pdf",
     "https://web.mit.edu/15.053/www/AMP-Chapter-09.pdf"
    ],
-   "why": "节点现有英文资源 15.053 的官方参考书（OCW 逐讲 L10–L17 就对应这两章）：第 9 章整数规划给出建模、分支定界、隐枚举、割平面，第 8 章网络模型给出组合结构（网络流、运输、指派、关键路径）。"
+   "why": "Official reference book for the node's existing English resource 15.053 (OCW lectures L10-L17 correspond directly to these two chapters): Chapter 9 Integer Programming covers modeling, branch-and-bound, implicit enumeration, and cutting planes, while Chapter 8 Network Models covers combinatorial structures (network flows, transportation, assignment, critical path)."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://link.springer.com/book/10.1007/978-3-319-91086-4"
    ],
-   "why": "补“启发式方法”：AMP 第 9 章只有精确的隐枚举与割平面，没有模拟退火、禁忌搜索、遗传算法、蚁群等元启发式；这本 Springer 手册是元启发式的标准参考。"
+   "why": "Supplements \"heuristic methods\": AMP Chapter 9 only covers exact implicit enumeration and cutting planes without metaheuristics such as simulated annealing, tabu search, genetic algorithms, or ant colony optimization; this Springer handbook is the standard reference for metaheuristics."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://www.designofapproxalgs.com/book.pdf"
    ],
-   "why": "补“近似”：AMP 与元启发式手册都不讲近似比与近似算法设计；这本教材由作者主页在剑桥大学出版社许可下免费公开，第 1–2 章正好是近似算法导论与贪心/局部搜索。"
+   "why": "Supplements \"approximation\": neither AMP nor the metaheuristics handbook covers approximation ratios or approximation algorithm design; this textbook is freely available on the authors' homepage by Cambridge University Press permission, and Chapters 1-2 serve as an introduction to approximation algorithms and greedy/local search."
   }
  ],
  "outline": [
@@ -259,7 +259,7 @@
  ],
  "coverage": [
   {
-   "topic": "整数规划",
+   "topic": "Integer Programming",
    "refs": [
     "A:9",
     "A:9.1",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "topic": "分支定界",
+   "topic": "Branch and Bound",
    "refs": [
     "A:9.5",
     "A:9.6",
@@ -277,7 +277,7 @@
    ]
   },
   {
-   "topic": "组合结构",
+   "topic": "Combinatorial Structures",
    "refs": [
     "A:8",
     "A:8.1",
@@ -285,18 +285,18 @@
     "A:8.5",
     "A:8.7"
    ],
-   "note": "网络流、运输、指派、关键路径是 AMP 第 8 章的组合问题原型；C:2 的调度、k-中心、TSP、生成树、边着色再补一批经典组合结构。"
+   "note": "Network flow, transportation, assignment, and critical path are the combinatorial problem prototypes in AMP Chapter 8; C:2 adds scheduling, k-center, TSP, spanning trees, and edge coloring as another set of classic combinatorial structures."
   },
   {
-   "topic": "近似",
+   "topic": "Approximation",
    "refs": [
     "C:1",
     "C:2"
    ],
-   "note": "近似比、确定性/随机舍入、原始-对偶、贪心与局部搜索的近似保证。"
+   "note": "Approximation ratio, deterministic/randomized rounding, primal-dual, and approximation guarantees for greedy and local search."
   },
   {
-   "topic": "启发式方法",
+   "topic": "Heuristic Methods",
    "refs": [
     "B:#1",
     "B:#2",
@@ -304,10 +304,10 @@
     "B:#4",
     "C:2"
    ],
-   "note": "元启发式看 B（模拟退火、禁忌搜索、遗传算法、蚁群优化）；局部搜索的近似分析看 C 第 2 章。"
+   "note": "For metaheuristics see B (simulated annealing, tabu search, genetic algorithms, ant colony optimization); for approximation analysis of local search see Chapter 2 of C."
   }
  ],
- "omitted": "AMP 第 1–5 章（线性规划基础，属 M.7.1）、第 11 章动态规划与第 12 章大规模系统（与离散优化的四个知识点关系较弱）、第 6/7/10/14 章行业案例、附录与习题未收；W&S 第 3 章以后的舍入/LP 对偶/网络设计/设施选址等章节（与节点简介超出范围，只取导论与贪心+局部搜索两章）；元启发式手册的其余 15 章（分散搜索、变邻域、大邻域、超启发式等）未收。",
+ "omitted": "AMP Chapters 1-5 (linear programming basics, assigned to M.7.1), Chapter 11 dynamic programming, Chapter 12 large-scale systems (weakly related to the four discrete optimization topics), Chapters 6/7/10/14 industry case studies, appendices, and exercises were omitted; chapters in W&S after Chapter 3 on rounding/LP duality/network design/facility location exceed the node summary (only introduction and greedy + local search chapters were taken); the remaining 15 chapters of the Handbook of Metaheuristics (scatter search, variable neighborhood, large neighborhood, hyper-heuristics, etc.) were omitted.",
  "notes": "本节点的现有英文资源是 OCW 15.053 的逐讲清单，但 OCW 的讲义页只有 21 条平铺讲次、没有章-节结构，故按“同一批相邻节点共用一本书”的做法改用该课的官方参考书 AMP 的第 8、9 章（与讲次 L10–L17 一一对应），节标题逐字抄自分章 PDF；OCW 讲次清单可作进度对照。启发式与近似两个知识点 AMP 没有，分别用 B、C 补。",
  "checked": {
   "date": "2026-11-01",

@@ -12,7 +12,7 @@
     "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/pages/syllabus/",
     "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014/pages/lecture-summaries/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 本科偏微分方程课，syllabus 的 Calendar 按 L1–L38 逐讲列出主题，Poisson/热/波方程、Dirichlet 与 Neumann 边界条件、变分与 Galerkin（弱形式）、时间推进的稳定性都有对应讲次。"
+   "why": "This is the node's \"existing English learning resource\": MIT's undergraduate PDE course, whose syllabus Calendar lists topics lecture-by-lecture for L1-L38, with dedicated lectures on Poisson/heat/wave equations, Dirichlet and Neumann boundary conditions, variational and Galerkin (weak) formulations, and stability of time-stepping."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://www-users.cse.umn.edu/~olver/book_/pdetc.pdf"
    ],
-   "why": "补 18.303 只在一句讲义标题里带过、没有专门讲次的内容：线性二阶方程的分类（§4.4，椭圆/抛物/双曲）、初值与边界条件的系统讨论（第 1 章）、弱解（§10.4）。Springer UTM 本科教材，作者主页放目录 PDF，18.303 自己就把这本书列为推荐读物。"
+   "why": "Supplements content that 18.303 mentions only in passing in a lecture title without dedicated lectures: classification of second-order linear equations (Section 4.4, elliptic/parabolic/hyperbolic), systematic discussion of initial and boundary conditions (Chapter 1), and weak solutions (Section 10.4). Springer UTM undergraduate textbook with TOC PDF on the author's homepage, and 18.303 itself lists this book as recommended reading."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://www.math.utoronto.ca/ivrii/PDE-textbook/PDE-textbook.pdf"
    ],
-   "why": "补“适定性”：18.303 与 Olver 的目录里都没有以 well-posedness 命名的章或节；多伦多大学 Ivrii 的免费教材 §1.2.2 “Notion of well-posedness” 正面讲 Hadamard 意义下的适定性。"
+   "why": "Supplements \"well-posedness\": neither 18.303 nor Olver's TOC has a chapter or section named well-posedness; Ivrii's (University of Toronto) free textbook Section 1.2.2 \"Notion of well-posedness\" directly addresses well-posedness in the sense of Hadamard."
   }
  ],
  "outline": [
@@ -283,67 +283,67 @@
  ],
  "coverage": [
   {
-   "topic": "椭圆型方程",
+   "topic": "Elliptic Equations",
    "refs": [
     "A:L2",
     "A:L14",
     "B:4.3"
    ],
-   "note": "A:L2 Poisson 方程与一维特征函数（傅里叶正弦级数）；A:L14 Dirichlet 边界下的格林函数；B:4.3 平面 Laplace/Poisson 方程（分离变量、极坐标、平均值性质与最大值原理）。"
+   "note": "A:L2 Poisson equation and 1D eigenfunctions (Fourier sine series); A:L14 Green's functions under Dirichlet boundary conditions; B:4.3 planar Laplace/Poisson equations (separation of variables, polar coordinates, mean-value property, and maximum principle)."
   },
   {
-   "topic": "抛物型方程",
+   "topic": "Parabolic Equations",
    "refs": [
     "A:L22",
     "B:4.1"
    ],
-   "note": "A:L22 von Neumann 分析与热方程（含稳定性）；B:4.1 扩散方程与热方程：热方程、光滑性与长时间行为、非齐次边界条件、Robin 边界条件。"
+   "note": "A:L22 von Neumann analysis and the heat equation (including stability); B:4.1 diffusion and heat equations: heat equation, smoothness and long-time behavior, inhomogeneous boundary conditions, Robin boundary conditions."
   },
   {
-   "topic": "双曲型方程",
+   "topic": "Hyperbolic Equations",
    "refs": [
     "A:L8",
     "A:L23",
     "A:L25",
     "B:4.2"
    ],
-   "note": "A:L8 音乐与波方程（时、空两个方向的分离变量），A:L23 波方程的代数性质与酉时间演化、弦的能量守恒，A:L25 行波与 d’Alembert 解；B:4.2 波方程的分离变量与傅里叶级数解、有界区间上的 d’Alembert 公式。"
+   "note": "A:L8 music and the wave equation (separation of variables in time and space), A:L23 algebraic properties of the wave equation, unitary time evolution, and energy conservation on a string, A:L25 traveling waves and d'Alembert's solution; B:4.2 separation of variables and Fourier series solutions for the wave equation, and d'Alembert's formula on bounded intervals."
   },
   {
-   "topic": "椭圆/抛物/双曲型方程的分类",
+   "topic": "Classification of Elliptic / Parabolic / Hyperbolic Equations",
    "refs": [
     "B:4.4"
    ],
-   "note": "由 B §4.4 Classification of Linear Partial Differential Equations（含 Characteristics and the Cauchy Problem）补：这是三个类型（椭圆/抛物/双曲）的统一分类，A 里没有对应的专门讲次。"
+   "note": "Supplemented by B §4.4 Classification of Linear Partial Differential Equations (including Characteristics and the Cauchy Problem): this is the unified classification into the three types (elliptic/parabolic/hyperbolic), for which A has no corresponding dedicated lecture."
   },
   {
-   "topic": "边界条件",
+   "topic": "Boundary Conditions",
    "refs": [
     "A:L10",
     "A:L36",
     "B:1",
     "B:4.1"
    ],
-   "note": "A:L10 一般 Dirichlet 与 Neumann 边界条件，A:L36 有限元中的边界条件；B 第 1 章的 Initial Conditions and Boundary Conditions 给出初始/边界条件的系统讨论，B:4.1 补非齐次与 Robin 边界条件。"
+   "note": "A:L10 general Dirichlet and Neumann boundary conditions, A:L36 boundary conditions in finite elements; Initial Conditions and Boundary Conditions in Chapter 1 of B gives a systematic discussion of initial/boundary conditions, and B:4.1 supplements with inhomogeneous and Robin boundary conditions."
   },
   {
-   "topic": "弱解",
+   "topic": "Weak Solutions",
    "refs": [
     "B:10.4",
     "A:L35",
     "A:L36"
    ],
-   "note": "B §10.4 Weak Solutions 正面讲弱形式（Weak Formulations of Linear Systems、基于弱解的有限元、激波作为弱解）；A:L35 Galerkin 离散、A:L36 有限元收敛性证明给出弱形式的离散与收敛一侧。"
+   "note": "B §10.4 Weak Solutions directly covers weak forms (Weak Formulations of Linear Systems, finite elements based on weak solutions, shock waves as weak solutions); A:L35 Galerkin discretization and A:L36 finite element convergence proofs give the discretization and convergence sides of weak forms."
   },
   {
-   "topic": "适定性",
+   "topic": "Well-Posedness",
    "refs": [
     "C:1.2"
    ],
-   "note": "C §1.2（Initial and boundary value problems）下的 1.2.2 Notion of “well-posedness” 讲 Hadamard 意义下的适定性（存在、唯一、连续依赖）。A 侧只有 L21 的 “Time-stepping and stability … Lax equivalence” 与 L23 的能量守恒，属于数值稳定与能量方法，不等于适定性定义，故未作为主要出处。"
+   "note": "1.2.2 Notion of \"well-posedness\" under C §1.2 (Initial and boundary value problems) covers well-posedness in the sense of Hadamard (existence, uniqueness, continuous dependence). On the A side, only \"Time-stepping and stability ... Lax equivalence\" in L21 and energy conservation in L23 appear, which belong to numerical stability and energy methods rather than the definition of well-posedness, so they are not used as primary sources."
   }
  ],
- "omitted": "A（18.303）只收与节点知识点相关的 15 讲：未收 L3–L6（有限差分与离散 Laplacian、有限维近似）、L9（柱坐标与 Bessel 函数）、L11–L12（多维有限差分、Kronecker 积）、L15（格林函数的互易性与正性）、L17–L19（三维格林函数、镜像法、非均匀介质）、L24（波方程的交错离散）、L26–L33（色散、波导、PML、微扰）、L37–L38（有限元软件、对称性），这些是数值方法与具体解析技巧，超出本节点的四个知识点。B（Olver）只收第 1、4、10 章的相关小节：第 2 章（线性与非线性波、激波）、第 3 章（傅里叶级数）、第 5 章（有限差分）、第 6 章（广义函数与格林函数）、第 7 章（傅里叶变换）、第 8 章（线性与非线性发展方程）、第 9 章（线性 PDE 的一般框架）、第 11–12 章（平面与空间中的介质、球谐函数、Huygens 原理）以及附录未收，因为节点只要求方程类型、边界条件、弱解与适定性；各章习题与小节内的例题也未收。C（Ivrii）只收 §1.2 的 1.2.2，其余章节未收。",
+ "omitted": "From A (18.303), only 15 lectures relevant to the node's topics were included: omitted were L3-L6 (finite differences and discrete Laplacian, finite-dimensional approximations), L9 (cylindrical coordinates and Bessel functions), L11-L12 (multidimensional finite differences, Kronecker products), L15 (reciprocity and positivity of Green's functions), L17-L19 (3D Green's functions, method of images, inhomogeneous media), L24 (staggered discretization of the wave equation), L26-L33 (dispersion, waveguides, PML, perturbation), and L37-L38 (FEM software, symmetry), which are numerical methods and specific analytical techniques beyond the node's four topics. From B (Olver), only relevant subsections of Chapters 1, 4, and 10 were included: Chapter 2 (linear and nonlinear waves, shock waves), Chapter 3 (Fourier series), Chapter 5 (finite differences), Chapter 6 (generalized functions and Green's functions), Chapter 7 (Fourier transforms), Chapter 8 (linear and nonlinear evolution equations), Chapter 9 (general framework for linear PDEs), Chapters 11-12 (media in plane and space, spherical harmonics, Huygens' principle), and appendices were omitted because the node only requires equation types, boundary conditions, weak solutions, and well-posedness; chapter exercises and in-section examples were also omitted. From C (Ivrii), only 1.2.2 of §1.2 was included; remaining chapters were omitted.",
  "notes": "18.303 没有单元划分，syllabus 的 Calendar 是一张 L1–L38 的逐讲表，所以 A 只有一个分支（分支标题就是页面上的 “Calendar”），讲次编号 L1…L36 就是原文编号，coverage 可以精确到讲次。A 的讲次标题照 Calendar 抄（与 Lecture Summaries 页个别措辞不同，例如 L26、L27 两页写法不一致，本节点用到的那几讲两页一致或只差标点）。B 的第 1 章在目录里没有节号，只有三行无编号小节名，所以那三条 ref 留空。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ptgmedia.pearsoncmg.com/images/9780137134731/samplepages/0137134738.pdf"
    ],
-   "why": "射频集成电路设计的标准研究生教材；出版社官方样章 PDF 的目录逐章列到节，收发机架构、LNA、混频器、VCO 与相位噪声、PLL/综合器、功放、无源器件、非线性指标八块与节点简介逐一对应，MIT 6.6020 的课程范围也是按这些章组织的。"
+   "why": "The standard graduate textbook for RF integrated circuit design; the TOC in the publisher's official sample chapter PDF lists every chapter down to sections, with the eight blocks—transceiver architecture, LNA, mixers, VCO and phase noise, PLL/synthesizers, power amplifiers, passive devices, and nonlinearity metrics—matching the node overview one-to-one, and MIT 6.6020's course scope is organized around these same chapters."
   }
  ],
  "outline": [
@@ -410,7 +410,7 @@
  ],
  "coverage": [
   {
-   "topic": "射频收发机架构",
+   "topic": "RF Transceiver Architectures",
    "refs": [
     "A:4",
     "A:4.1",
@@ -419,7 +419,7 @@
    ]
   },
   {
-   "topic": "低噪声放大器",
+   "topic": "Low-Noise Amplifiers",
    "refs": [
     "A:5",
     "A:5.2",
@@ -427,7 +427,7 @@
    ]
   },
   {
-   "topic": "混频器",
+   "topic": "Mixers",
    "refs": [
     "A:6",
     "A:6.2",
@@ -435,14 +435,14 @@
    ]
   },
   {
-   "topic": "压控振荡器与相位噪声",
+   "topic": "Voltage-Controlled Oscillators and Phase Noise",
    "refs": [
     "A:8.5",
     "A:8.7"
    ]
   },
   {
-   "topic": "锁相环频率综合器",
+   "topic": "PLL Frequency Synthesizers",
    "refs": [
     "A:9",
     "A:9.3",
@@ -450,7 +450,7 @@
    ]
   },
   {
-   "topic": "射频功率放大器",
+   "topic": "RF Power Amplifiers",
    "refs": [
     "A:12",
     "A:12.2",
@@ -458,7 +458,7 @@
    ]
   },
   {
-   "topic": "阻抗匹配与片上无源器件",
+   "topic": "Impedance Matching and On-Chip Passive Devices",
    "refs": [
     "A:2.5",
     "A:2.6",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "topic": "非线性与线性度指标",
+   "topic": "Nonlinearity and Linearity Metrics",
    "refs": [
     "A:2.2",
     "A:5.7",
@@ -475,7 +475,7 @@
    ]
   }
  ],
- "omitted": "只收与节点简介对应的第 2、4、5、6、7、8、9、10、12 章及其节。未收：第 1 章（无线技术概述）、第 3 章（通信概念：调制、多址、无线标准，属通信原理节点）、第 11 章（分数分频综合器，属更专门的锁相环进阶）、第 13 章（整机设计实例，是前几章的综合应用）；各章的参考文献与习题、8.12 附录（正交振荡器仿真）也未收。",
+ "omitted": "Only Chapters 2, 4, 5, 6, 7, 8, 9, 10, and 12 and their sections corresponding to the node summary were included. Omitted: Chapter 1 (overview of wireless technology), Chapter 3 (communications concepts: modulation, multiple access, wireless standards -- belongs to communication principles node), Chapter 11 (fractional-N synthesizers -- specialized advanced PLL), Chapter 13 (complete transceiver design examples -- synthesis of earlier chapters); chapter references and exercises, and 8.12 appendix (quadrature oscillator simulation) were also omitted.",
  "notes": "目录来自 Pearson 官方公开的样章 PDF（含完整 CONTENTS，页 7–14），Pearson 产品页本身的目录是 JS 渲染读不出。原文里的 PDF 连字与断词（Classiﬁcation、Efﬁciency、V oltage、V aractors、V olterra）已按正确拼写录入；“High-IP 2 LNAs”原排版把下标拆开，录为 High-IP2 LNAs。第 8、9 章的节较多，未再往下抄小节。",
  "checked": {
   "date": "2026-11-22",

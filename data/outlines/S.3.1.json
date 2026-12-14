@@ -15,7 +15,7 @@
     "https://portswigger.net/web-security/access-control",
     "https://portswigger.net/web-security/api-testing"
    ],
-   "why": "节点现有英文资源就是它；免费在线，每个主题页自带一条分节目录（导航栏按“主题 → 子主题”逐条列出），覆盖注入、XSS、认证、访问控制、API 测试，正是 D2 层要掌握的四类边界问题。"
+   "why": "This is the node's existing English learning resource; free online, where each topic page carries a section-level TOC (the navigation bar lists \"topic -> subtopic\" item-by-item), covering injection, XSS, authentication, access control, and API testing—the exact four classes of boundary issues to master at D2."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
    "toc_urls": [
     "https://web.stanford.edu/class/cs253/"
    ],
-   "why": "补“会话”这一块：A 全书没有独立的会话管理主题，只在认证与访问控制两章顺带提到会话标识；CS 253 用一整讲 Cookies and Sessions 加一讲 Session attacks / CSRF，按“状态怎么保持、怎么被劫持”讲清楚。"
+   "why": "Supplements the \"sessions\" block: A has no standalone session management topic, mentioning session identifiers only in passing in the authentication and access control chapters; CS 253 devotes a full lecture to Cookies and Sessions plus a lecture on Session attacks / CSRF, clearly explaining \"how state is maintained and how it is hijacked.\""
   }
  ],
  "outline": [
@@ -574,40 +574,40 @@
  ],
  "coverage": [
   {
-   "topic": "输入输出边界",
+   "topic": "I/O Boundaries",
    "refs": [
     "A:#1",
     "A:#2"
    ],
-   "note": "A 的 SQL 注入章从输入端讲：Detecting SQL injection vulnerabilities 下面分 In different parts of the query 与 In different contexts，说明同一段不可信输入落在不同语法位置就要不同的处理，How to prevent SQL injection 给参数化查询；XSS 章的 Preventing XSS attacks 直接给出输出编码（Encode data on output）与入口校验（Validate input on arrival）这对边界原则，并用 XSS contexts（HTML 标签之间、HTML 标签属性内、JavaScript）说明输出上下文决定编码方式。"
+   "note": "The SQL injection chapter in A approaches from the input side: Detecting SQL injection vulnerabilities is split into In different parts of the query and In different contexts, showing that the same untrusted input landing in different syntactic positions requires different handling, and How to prevent SQL injection gives parameterized queries; Preventing XSS attacks in the XSS chapter directly states the boundary principle pair of Encode data on output and Validate input on arrival, and uses XSS contexts (between HTML tags, within HTML tag attributes, JavaScript) to show that output context determines the encoding method."
   },
   {
-   "topic": "认证会话",
+   "topic": "Authenticated Sessions",
    "refs": [
     "A:#3",
     "B:Sep 30",
     "B:Oct 05"
    ],
-   "note": "认证看 A 的 Authentication vulnerabilities 章（口令、多因素、其他认证机制、OAuth、加固措施）；会话状态本身 A 没有独立主题，只在 Keeping users logged in、Access control 章开头“Session management identifies which subsequent HTTP requests are being made by that same user”里点到，所以会话机制与会话攻击用 B 的两讲补齐。"
+   "note": "For authentication, see A's Authentication vulnerabilities chapter (passwords, MFA, other authentication mechanisms, OAuth, hardening measures); A has no standalone topic for session state itself, mentioning it only in 'Keeping users logged in' and at the start of the Access control chapter ('Session management identifies which subsequent HTTP requests are being made by that same user'), so session mechanisms and session attacks are supplemented by two lectures from B."
   },
   {
-   "topic": "访问控制",
+   "topic": "Access Control",
    "refs": [
     "A:#4"
    ],
-   "note": "A 的 Access control 章先给 What is access control?（纵向、横向、依赖上下文三类控制），再讲纵向/横向权限提升、IDOR、多步流程与基于 Referer 的控制缺陷，末节 Preventing 给防御。"
+   "note": "The Access control chapter of A begins with What is access control? (vertical, horizontal, and context-dependent controls), then covers vertical/horizontal privilege escalation, IDOR, multi-step processes, and Referer-based control flaws, ending with Preventing for defenses."
   },
   {
-   "topic": "服务端/客户端与接口安全",
+   "topic": "Server / Client and API Security",
    "refs": [
     "A:#2",
     "A:#5",
     "B:Sep 28"
    ],
-   "note": "客户端一侧看 A 的 XSS 章（DOM-based XSS 与其 HTML/JavaScript 执行汇聚点、CSP）以及 B 的同源策略一讲；接口一侧看 A 的 API testing 章（API recon、API documentation、识别端点与隐藏参数、mass assignment、server-side parameter pollution，并对应 OWASP API 安全十大风险）；服务端一侧由 A 的 SQL 注入章（注入落在服务端查询）与 Access control 章承担。"
+   "note": "On the client side, see A's XSS chapter (DOM-based XSS and its HTML/JavaScript execution sinks, CSP) and B's Same-Origin Policy lecture; on the API side, see A's API testing chapter (API recon, API documentation, identifying endpoints and hidden parameters, mass assignment, server-side parameter pollution, mapped to the OWASP API Security Top 10); on the server side, coverage comes from A's SQL injection chapter (injection landing in server-side queries) and Access control chapter."
   }
  ],
- "omitted": "A 只收 5 个主题（SQL injection、Cross-site scripting、Authentication、Access control、API testing），并各只抄其分节目录：其余主题（Path traversal、Command injection、Business logic vulnerabilities、Information disclosure、File upload vulnerabilities、Race conditions、SSRF、XXE injection、NoSQL injection、Web cache deception、CSRF、CORS、Clickjacking、DOM-based vulnerabilities、WebSockets、Insecure deserialization、Web LLM attacks、GraphQL API vulnerabilities、Server-side template injection、Web cache poisoning、HTTP Host header attacks、HTTP request smuggling、OAuth authentication、JWT attacks、Prototype pollution、Essential skills）属于同一目录下的其他分支，多数与 S.4.1、S.2.x 相邻节点重叠，未收；各主题页里的 labs 列表、cheat sheet 页也不收。B 只收与会话、同源策略相关的 3 讲，CS 253 其余各讲（Web 安全概览、DNS/HTTP、XSS 与防御、拒绝服务与钓鱼、在线追踪、HTTPS、WebAuthn、DNS rebinding、浏览器架构等）与 S.2.x 网络/浏览器安全节点重叠，未收。",
+ "omitted": "From A, only 5 topics (SQL injection, Cross-site scripting, Authentication, Access control, API testing) and their subsection tables of contents were included: remaining topics (Path traversal, Command injection, Business logic vulnerabilities, Information disclosure, File upload vulnerabilities, Race conditions, SSRF, XXE injection, NoSQL injection, Web cache deception, CSRF, CORS, Clickjacking, DOM-based vulnerabilities, WebSockets, Insecure deserialization, Web LLM attacks, GraphQL API vulnerabilities, Server-side template injection, Web cache poisoning, HTTP Host header attacks, HTTP request smuggling, OAuth authentication, JWT attacks, Prototype pollution, Essential skills) are other branches in the same directory, mostly overlapping adjacent nodes S.4.1 and S.2.x, and were omitted; lab lists and cheat sheet pages inside each topic page were also omitted. From B, only 3 lectures related to sessions and the same-origin policy were included; other lectures in CS 253 (Web security overview, DNS/HTTP, XSS and defenses, DoS and phishing, online tracking, HTTPS, WebAuthn, DNS rebinding, browser architecture, etc.) overlap network/browser security nodes in S.2.x and were omitted.",
  "notes": "A 是在线课程/文档型资源，站点持续更新、页面上没有出版年，所以 year 留空。A 的每个主题页没有章节编号，分支的 ref 只能留空，coverage 里用 A:#1–A:#5 指第几个分支（顺序：SQL injection、Cross-site scripting、Authentication、Access control、API testing）。子条目全部取自各主题页导航栏的分节标题（“Back to all topics”后面那一串），三级条目只用到主题页里真正的下层小节（如 Examples of SQL injection 下的 Retrieving hidden data），未自行编造层级；主题页正文里的 lab 名与 cheat sheet 没收。B 的 ref 用课程表上的日期（如 Sep 30），因为 CS 253 的课表按日期逐讲列出，没有讲次编号。",
  "checked": {
   "date": "2026-11-01",

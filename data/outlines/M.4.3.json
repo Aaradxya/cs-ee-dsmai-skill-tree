@@ -11,19 +11,19 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/calendar/"
    ],
-   "why": "节点现有英文资源，由 Munkres 本人讲授的点集拓扑课；日历页逐次课给出具体主题（Ses 1–26），拓扑空间、连续性、紧致性、连通性都能对上。"
+   "why": "Existing English learning resource for the node, a point-set topology course taught by Munkres himself; the Calendar page gives specific topics class-by-class (Ses 1-26), matching topological spaces, continuity, compactness, and connectedness."
   },
   {
    "key": "B",
    "kind": "book",
    "title": "Algebraic Topology",
-   "by": "Allen Hatcher (Cambridge University Press; 作者主页免费电子版)",
+   "by": "Allen Hatcher (Cambridge University Press; free electronic edition on author's homepage)",
    "year": 2002,
    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
    "toc_urls": [
     "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf"
    ],
-   "why": "补的是“基本群”与“同调初步”：MIT 18.901 只讲一般拓扑，代数拓扑部分完全没涉及；Hatcher 这本是标准教材，第 1、2 章正好是基本群与同调。"
+   "why": "Supplements \"fundamental group\" and \"introductory homology\": MIT 18.901 only covers general topology without touching algebraic topology at all; Hatcher is the standard textbook, whose Chapters 1 and 2 cover the fundamental group and homology."
   }
  ],
  "outline": [
@@ -161,7 +161,7 @@
  ],
  "coverage": [
   {
-   "topic": "拓扑空间",
+   "topic": "Topological Spaces",
    "refs": [
     "A:Ses 4-5",
     "A:Ses 8-9",
@@ -169,14 +169,14 @@
    ]
   },
   {
-   "topic": "连续性",
+   "topic": "Continuity",
    "refs": [
     "A:Ses 6-7",
     "A:Ses 10"
    ]
   },
   {
-   "topic": "紧致性",
+   "topic": "Compactness",
    "refs": [
     "A:Ses 11-12",
     "A:Ses 13-14",
@@ -184,13 +184,13 @@
    ]
   },
   {
-   "topic": "连通性",
+   "topic": "Connectivity",
    "refs": [
     "A:Ses 11-12"
    ]
   },
   {
-   "topic": "基本群与同调初步",
+   "topic": "Fundamental Group and Introduction to Homology",
    "refs": [
     "B:1",
     "B:1.1",
@@ -200,7 +200,7 @@
    ]
   }
  ],
- "omitted": "18.901 的日历里 Ses 16 是期中考试、没有主题，未收；Hatcher 只收了第 1、2 章（基本群、同调），第 0 章（几何准备）、第 3 章（上同调）以及第 4 章及以后超出“同调初步”的范围。",
+ "omitted": "In the 18.901 calendar, Ses 16 is a midterm exam with no topic and was omitted; from Hatcher only Chapters 1 and 2 (fundamental group, homology) were included, as Chapter 0 (geometric preliminaries), Chapter 3 (cohomology), and Chapters 4 onward exceed the scope of introductory homology.",
  "notes": "18.901 的目录在 Calendar 页（按“第几次课”编号，原文写作 “Ses 4-5: Topologies, Closed Sets”），所以分支 ref 留空、条目 ref 用原文的 Ses 编号。Hatcher 的目录摘自其官网免费电子版 PDF 的 Contents 页，PDF 提取把 “Van Kampen’s” 的撇号、连字符拆开过，已按原书写法拼回。",
  "checked": {
   "date": "2026-11-01",

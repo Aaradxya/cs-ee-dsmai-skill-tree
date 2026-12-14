@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://link.springer.com/content/pdf/10.1007/978-3-030-33143-6.pdf"
    ],
-   "why": "Springer 开放获取（GTM 282）的测度论标准教材，目录按 2A–2E（外测度、可测空间与可测函数、测度、勒贝格测度、可测函数的收敛）、3A–3B（积分、收敛定理）、5A–5B（乘积测度、累次积分）分节，小节标题就是 σ 代数、测度、可测函数、收敛定理、乘积测度，与节点简介逐条对应。"
+   "why": "Springer's open-access (GTM 282) standard measure theory textbook; the TOC is sectioned as 2A-2E (outer measure, measurable spaces and measurable functions, measures, Lebesgue measure, convergence of measurable functions), 3A-3B (integration, convergence theorems), and 5A-5B (product measures, iterated integrals), where subsection titles directly match sigma-algebras, measures, measurable functions, convergence theorems, and product measures in the node overview."
   }
  ],
  "outline": [
@@ -250,47 +250,47 @@
  ],
  "coverage": [
   {
-   "topic": "σ代数",
+   "topic": "sigma-Algebras",
    "refs": [
     "A:2B"
    ],
-   "note": "2B 的 “σ-Algebras” 小节定义 σ 代数，并在 “Borel Subsets of R” 里给出实数上的博雷尔 σ 代数；2A 的“外测度不可加”是引入 σ 代数的动机。"
+   "note": "The \"σ-Algebras\" subsection of 2B defines σ-algebras, and \"Borel Subsets of R\" gives the Borel σ-algebra on the real numbers; \"non-additivity of outer measure\" in 2A motivates introducing σ-algebras."
   },
   {
-   "topic": "测度",
+   "topic": "Measure",
    "refs": [
     "A:2C",
     "A:2D"
    ],
-   "note": "2C 给抽象测度的定义（含计数测度、狄拉克测度等例子）与基本性质；2D 构造勒贝格测度（外测度在博雷尔集上的可加性 → 勒贝格可测集）。"
+   "note": "2C gives the definition of abstract measures (including examples such as counting measure and Dirac measure) and basic properties; 2D constructs Lebesgue measure (additivity of outer measure on Borel sets -> Lebesgue measurable sets)."
   },
   {
-   "topic": "可测函数",
+   "topic": "Measurable Functions",
    "refs": [
     "A:2B",
     "A:2E"
    ],
-   "note": "2B 的 “Measurable Functions”/“Inverse Images” 给定义（原像可测），2E 讨论它的收敛性与简单函数逼近。"
+   "note": "2B's \"Measurable Functions\"/\"Inverse Images\" gives the definition (measurable preimages), and 2E discusses its convergence modes and simple function approximation."
   },
   {
-   "topic": "收敛定理",
+   "topic": "Convergence Theorems",
    "refs": [
     "A:2E",
     "A:3A",
     "A:3B"
    ],
-   "note": "2E 是收敛方式（逐点/一致、叶戈罗夫）；3A 的单调收敛定理、3B 的有界收敛定理与控制收敛定理是积分与极限交换的三个基本定理。"
+   "note": "2E covers modes of convergence (pointwise/uniform, Egorov); the Monotone Convergence Theorem in 3A and the Bounded Convergence Theorem and Dominated Convergence Theorem in 3B are the three fundamental theorems for interchanging integration and limits."
   },
   {
-   "topic": "乘积测度",
+   "topic": "Product Measures",
    "refs": [
     "A:5A",
     "A:5B"
    ],
-   "note": "5A 构造乘积 σ 代数与乘积测度（含单调类定理），5B 给 Tonelli/Fubini 定理与图像下方面积的应用。"
+   "note": "5A constructs product σ-algebras and product measures (including the monotone class theorem), and 5B gives Tonelli's/Fubini's theorems and applications to area under a graph."
   }
  ],
- "omitted": "Axler 第 1 章（Riemann Integration，黎曼积分复习与不足）作为动机未收；第 4 章（Differentiation：Hardy–Littlewood 极大函数、Lebesgue 微分定理）超出节点简介的五个知识点，未收；第 6–12 章（Banach 空间、Lp 空间、Hilbert 空间、实复测度、Hilbert 空间上的线性映射、Fourier 分析、概率测度）属于泛函分析/傅里叶节点，未收；各节 Exercises 与 Index 未收。",
+ "omitted": "Axler Chapter 1 (Riemann Integration, review and shortcomings) was omitted as motivational background; Chapter 4 (Differentiation: Hardy-Littlewood maximal function, Lebesgue differentiation theorem) exceeds the five topics in the node summary and was omitted; Chapters 6-12 (Banach spaces, Lp spaces, Hilbert spaces, real/complex measures, linear maps on Hilbert spaces, Fourier analysis, probability measures) belong to functional analysis/Fourier nodes and were omitted; section Exercises and Index were omitted.",
  "notes": "节点“现有英文学习资源”是 MIT 18.125，其 Calendar/Lecture Notes 页只有“第 N 讲 + 若干要点 bullet”，没有章/节层级，故导览图用该课内容对应的标准教材 Axler（GTM 282，Springer 开放获取）的目录；18.125 的额外内容（Radon–Nikodym、Hausdorff 测度、Area/Coarea 公式）不在节点简介里，未收。PDF 提取把 σ 显示成 “s”（“s-Algebras”），本文件按正确写法写作 “σ-Algebras”/“Products of σ-Algebras”。",
  "checked": {
   "date": "2026-11-01",

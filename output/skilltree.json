@@ -2604,10 +2604,10 @@
      "Tangent Planes and Linear Approximations",
      "The Chain Rule",
      "Directional Derivatives and the Gradient",
-     "子流形的坐标表示，反函数定理",
-     "隐函数定理，子流形的判定",
+     "Coordinate Representations of Submanifolds and the Inverse Function Theorem",
+     "Implicit Function Theorem and Characterization of Submanifolds",
      "Change of Variables in Multiple Integrals",
-     "高维的微分学：高维函数的微分"
+     "Higher-Dimensional Differential Calculus: Differentiation of Functions in Higher Dimensions"
     ]
    },
    "droppedOriginal": [],
@@ -8391,8 +8391,8 @@
    "guide": {
     "source": {
      "kind": "notes",
-     "title": "抽象代数",
-     "by": "于品（清华大学数学科学系）",
+     "title": "Abstract Algebra",
+     "by": "Yu Pin (Department of Mathematical Sciences, Tsinghua University)",
      "year": 2024
     },
     "sources": 2,
@@ -8400,11 +8400,11 @@
     "points": 37,
     "fills": 2,
     "preview": [
-     "域扩张与经典几何问题",
-     "群、环和模的定义",
-     "群作用",
-     "环与模",
-     "域的扩张",
+     "Field Extensions and Classical Geometric Problems",
+     "Definitions of Groups, Rings, and Modules",
+     "Group Actions",
+     "Rings and Modules",
+     "Extensions of Fields",
      "Basic Notions of Representation Theory",
      "Representations of Finite Groups: Basic Results"
     ]
@@ -86381,7 +86381,7 @@
     "source": {
      "kind": "course",
      "title": "CS 251: Blockchain Technologies",
-     "by": "Stanford University (Dan Boneh 组)",
+     "by": "Stanford University (Dan Boneh's group)",
      "year": 2026
     },
     "sources": 1,
@@ -92259,8 +92259,8 @@
    "guide": {
     "source": {
      "kind": "course",
-     "title": "现代电子测量技术及仪器（课程编号 0004938）课程教学大纲",
-     "by": "北京工业大学 信息学部（2020 版本科课程教学大纲，制定者见大纲）",
+     "title": "Course Syllabus for Modern Electronic Measurement Technology and Instruments (Course No. 0004938)",
+     "by": "Faculty of Information Technology, Beijing University of Technology (2020 undergraduate course syllabus; authors listed in syllabus)",
      "year": 2020
     },
     "sources": 2,
@@ -92268,14 +92268,14 @@
     "points": 29,
     "fills": 1,
     "preview": [
-     "绪论",
-     "测量结果的表示方法",
-     "示波测试和测量技术",
-     "信号源",
-     "时间、频率测量及调制域分析",
-     "电压测量技术",
-     "频域测试",
-     "数据域测试"
+     "Introduction",
+     "Methods for Expressing Measurement Results",
+     "Oscilloscope Testing and Measurement Techniques",
+     "Signal Sources",
+     "Time and Frequency Measurement and Modulation-Domain Analysis",
+     "Voltage Measurement Techniques",
+     "Frequency-Domain Testing",
+     "Data-Domain Testing"
     ]
    },
    "droppedOriginal": [],
@@ -103981,7 +103981,7 @@
      "Non-destructive insulation test techniques",
      "Overvoltages, testing procedures and insulation coordination",
      "Design and testing of external insulation",
-     "气体的绝缘强度"
+     "Dielectric Strength of Gases"
     ]
    },
    "droppedOriginal": [],
@@ -104485,8 +104485,8 @@
    "guide": {
     "source": {
      "kind": "course",
-     "title": "《电力系统继电保护原理》课程教学大纲（山东科技大学电气工程系，课程代码 230021011004）",
-     "by": "姚福强（课程负责人）",
+     "title": "Course Syllabus for \"Principles of Power System Relay Protection\" (Department of Electrical Engineering, Shandong University of Science and Technology, Course Code 230021011004)",
+     "by": "Yao Fuqiang (Course Lead)",
      "year": null
     },
     "sources": 2,
@@ -104494,13 +104494,13 @@
     "points": 32,
     "fills": 3,
     "preview": [
-     "绪论",
-     "电网的电流保护",
-     "电网的距离保护",
-     "输电线路纵联保护",
-     "输电线路自动重合闸",
-     "电力变压器保护",
-     "母线保护",
+     "Introduction",
+     "Current Protection of Power Grids",
+     "Distance Protection of Power Grids",
+     "Pilot Protection of Transmission Lines",
+     "Automatic Reclosing of Transmission Lines",
+     "Power Transformer Protection",
+     "Busbar Protection",
      "Relay Input Sources"
     ]
    },

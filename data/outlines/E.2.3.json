@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://couch.ece.ufl.edu/Book-8Ed/BookContentsPreface-Couch8thEd.pdf"
    ],
-   "why": "作者本人在佛罗里达大学的个人主页上公开的官方目录+前言 PDF（Pearson 出版），本科通信原理的标准教材：从通信系统框图、信号与谱、基带与 ISI/奈奎斯特、带通调制、随机过程与匹配滤波到误码率与同步，章节目录细到节和小节，正好覆盖节点简介的十项知识点"
+   "why": "Official TOC + preface PDF published by the author on his University of Florida personal homepage (published by Pearson), a standard undergraduate textbook on communication principles: from communication system block diagrams, signals and spectra, baseband and ISI/Nyquist, bandpass modulation, and random processes and matched filtering to bit error rate and synchronization, the TOC goes down to sections and subsections and covers all ten knowledge points in the node overview."
   }
  ],
  "outline": [
@@ -354,7 +354,7 @@
  ],
  "coverage": [
   {
-   "topic": "通信系统模型",
+   "topic": "Communication System Models",
    "refs": [
     "A:1",
     "A:1–2",
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "topic": "模拟调制",
+   "topic": "Analog Modulation",
    "refs": [
     "A:5–1",
     "A:5–3",
@@ -374,7 +374,7 @@
    ]
   },
   {
-   "topic": "信道与噪声",
+   "topic": "Channels and Noise",
    "refs": [
     "A:2–1",
     "A:6–1",
@@ -384,7 +384,7 @@
    ]
   },
   {
-   "topic": "基带传输与码间干扰",
+   "topic": "Baseband Transmission and Intersymbol Interference",
    "refs": [
     "A:3–4",
     "A:3–5",
@@ -392,13 +392,13 @@
    ]
   },
   {
-   "topic": "奈奎斯特准则",
+   "topic": "Nyquist Criterion",
    "refs": [
     "A:3–6"
    ]
   },
   {
-   "topic": "数字调制",
+   "topic": "Digital Modulation",
    "refs": [
     "A:5–9",
     "A:5–10",
@@ -407,7 +407,7 @@
    ]
   },
   {
-   "topic": "最佳接收与匹配滤波",
+   "topic": "Optimal Reception and Matched Filtering",
    "refs": [
     "A:6–8",
     "A:7–1",
@@ -415,7 +415,7 @@
    ]
   },
   {
-   "topic": "误码率分析",
+   "topic": "Bit Error Rate Analysis",
    "refs": [
     "A:7–1",
     "A:7–2",
@@ -425,7 +425,7 @@
    ]
   },
   {
-   "topic": "同步",
+   "topic": "Synchronization",
    "refs": [
     "A:4–14",
     "A:7–6",
@@ -433,14 +433,14 @@
    ]
   },
   {
-   "topic": "信道编码初步",
+   "topic": "Introduction to Channel Coding",
    "refs": [
     "A:1–11",
     "A:1–10"
    ]
   }
  ],
- "omitted": "A 的第 8 章（WIRE AND WIRELESS COMMUNICATION APPLICATIONS，电话网/卫星/链路预算等应用）与节点简介的十项知识点不对应，未收；各章的 Summary、Study-Aid Examples、Problems 以及附录按规则未收。",
+ "omitted": "Chapter 8 of A (WIRE AND WIRELESS COMMUNICATION APPLICATIONS: telephone networks, satellites, link budgets, etc.) does not correspond to the ten topics in the node summary and was omitted; Summary, Study-Aid Examples, Problems, and Appendices in each chapter were omitted per rules.",
  "notes": "节点现有的英文资源 MIT 6.02 是“数字通信与网络”入门课，官方目录（Readings 里的开放教材 Bits, Signals, and Packets 共 19 章）没有模拟调制（AM/FM）这一块，凑不齐节点简介的“模拟调制”，故按规则换用本科通信原理的标准教材 Couch（作者主页的官方目录 PDF，不是整书 PDF，只有目录和前言）。章标题在书上是大写印刷，照原文抄。第六章 6–8 是匹配滤波器、7–1 含“Results for White Gaussian Noise and Matched-Filter Reception”，正好补“最佳接收与匹配滤波”。",
  "checked": {
   "date": "2026-11-22",

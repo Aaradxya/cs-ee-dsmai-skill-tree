@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cl.cam.ac.uk/~rja14/Papers/SEv3.pdf"
    ],
-   "why": "节点现有英文资源就是这本；作者主页公开了全书 PDF（含完整章节目录，到小节），第 8 章安全经济学、第 21 章网络攻击与防御（含拓扑测量）、第 27 章安全系统开发（漏洞生命周期、CVE、协调披露）、第 28 章保障与可持续性（评价、可靠性度量）正好对应节点的成因—缓解—度量—经济学链条。"
+   "why": "This book is the node's existing English learning resource; the author's homepage publishes the full-book PDF (with a complete chapter TOC down to subsections), where Chapter 8 economics of security, Chapter 21 network attack and defense (including topology measurement), Chapter 27 developing secure systems (vulnerability lifecycle, CVE, coordinated disclosure), and Chapter 28 assurance and sustainability (evaluation, reliability metrics) directly match the node's chain of causes - mitigation - metrics - economics."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://css.csail.mit.edu/6.858/2022/schedule.html"
    ],
-   "why": "补“漏洞成因 / 缓解设计 / 可复现实验”这三块的具体技术：课表逐讲列出 buffer overflows、buffer overflow defenses、privilege separation、software fault isolation、symbolic execution，并配套 Lab 1–3（溢出、权限分离、符号执行），是把缓解措施放到真实代码上复现实验的材料；Anderson 的书只讲设计原则，不带你动手做实验。"
+   "why": "Supplements concrete techniques for the three blocks \"vulnerability causes / mitigation design / reproducible experiments\": the schedule lists buffer overflows, buffer overflow defenses, privilege separation, software fault isolation, and symbolic execution lecture-by-lecture, paired with Labs 1-3 (overflows, privilege separation, symbolic execution) to turn mitigations into reproducible experiments on real code; Anderson's book only teaches design principles without hands-on labs."
   }
  ],
  "outline": [
@@ -354,7 +354,7 @@
  ],
  "coverage": [
   {
-   "topic": "漏洞成因",
+   "topic": "Root Causes of Vulnerabilities",
    "refs": [
     "A:27.5.7",
     "A:27.5.7.1",
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "topic": "缓解设计",
+   "topic": "Mitigation Design",
    "refs": [
     "A:21.4",
     "A:27.5",
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "topic": "可复现实验",
+   "topic": "Reproducible Experiments",
    "refs": [
     "B:Lab 1",
     "B:Lab 2",
@@ -385,15 +385,15 @@
    ]
   },
   {
-   "topic": "网络测量",
+   "topic": "Network Measurement",
    "refs": [
     "A:21.7",
     "A:28.3"
    ],
-   "note": "两个来源都没有专门讲网络测量方法（抽样、探针、流量统计、测量伦理）的章节：Anderson 只有 21.7 拓扑（拓扑发现与推断）和 28.3 可信性度量（可靠性增长、指标），6.858 没有测量课。只能算沾边，未硬凑。"
+   "note": "Neither source has a dedicated chapter on network measurement methods (sampling, probing, traffic statistics, measurement ethics): Anderson only has 21.7 Topology (topology discovery and inference) and 28.3 Dependability metrics (reliability growth, metrics), and 6.858 has no measurement lecture. These are only tangential, so nothing is forced."
   },
   {
-   "topic": "安全经济学",
+   "topic": "Economics of Security",
    "refs": [
     "A:8",
     "A:8.6",
@@ -404,7 +404,7 @@
    ]
   }
  ],
- "omitted": "A（Anderson 第 3 版）只收与节点直接相关的第 8、21、27、28 章；其余章（1–7 的策略/心理学/协议/密码/访问控制/分布式系统，9–20 的多级安全、边界、推断控制、银行、物理防护、生物识别、侧信道，22–26 的电话、信息战、DRM、监控）属于别的节点（如协议、密码、取证、隐私），不在本节点展开。B（6.858）只收与成因/缓解/实验相关的 5 讲与 3 个 lab，其余讲次（用户认证、OS 与 VM 隔离、Android、Web 安全模型、网络与信道安全、证书、Tor 等）留给相邻节点。",
+ "omitted": "From A (Anderson 3rd ed.), only Chapters 8, 21, 27, and 28 directly related to the node were included; remaining chapters (1-7 on policy/psychology/protocols/crypto/access control/distributed systems, 9-20 on multilevel security, boundaries, inference control, banking, physical protection, biometrics, side channels, 22-26 on telephony, information warfare, DRM, surveillance) belong to other nodes (protocols, cryptography, forensics, privacy) and are not expanded here. From B (6.858), only 5 lectures and 3 labs related to causes/mitigations/experiments were included; remaining lectures (user authentication, OS and VM isolation, Android, Web security model, network and channel security, certificates, Tor, etc.) are left to adjacent nodes.",
  "notes": "1) 6.858 课表里的讲次标签原文是“LEC 1 (nz): …”“Lab 1: …”，ref 取“LEC 1”“Lab 1”。2) 节点简介里的“网络测量”确实没有专门章节，coverage 已写 note；若要做成完整导览，下一轮可以补一门测量课（如 Internet measurement 类课程）或 CAIDA/IMC 的测量方法材料。3) Anderson 全书 PDF 是作者本人在 cl.cam.ac.uk 上公开的版本，不是课程网站或镜像。",
  "checked": {
   "date": "2026-11-01",

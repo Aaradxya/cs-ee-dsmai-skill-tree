@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/17/11192859/1119285917-27.pdf"
    ],
-   "why": "Wiley 出版的过程控制标准教材（Seborg/Edgar/Mellichamp/Doyle）第 4 版；出版社公开的目录 PDF 有章→节→小节三层，过程建模与阶跃响应辨识、PID 与整定、串级/前馈/比值、时滞补偿、多回路与解耦、控制阀与仪表、附录 A 的 DCS 硬件与软件，逐条对上节点简介"
+   "why": "The standard process control textbook (Seborg/Edgar/Mellichamp/Doyle), 4th edition, published by Wiley; the publisher's public TOC PDF has three levels (chapter -> section -> subsection) covering process modeling and step-response identification, PID and tuning, cascade/feedforward/ratio control, dead-time compensation, multiloop and decoupling control, control valves and instrumentation, and DCS hardware and software in Appendix A, matching the node overview point-by-point."
   }
  ],
  "outline": [
@@ -280,7 +280,7 @@
  ],
  "coverage": [
   {
-   "topic": "过程建模与阶跃响应辨识",
+   "topic": "Process Modeling and Step-Response Identification",
    "refs": [
     "A:2",
     "A:2.2",
@@ -291,7 +291,7 @@
    ]
   },
   {
-   "topic": "PID控制与参数整定",
+   "topic": "PID Control and Parameter Tuning",
    "refs": [
     "A:8",
     "A:8.2",
@@ -305,14 +305,14 @@
    ]
   },
   {
-   "topic": "串级控制",
+   "topic": "Cascade Control",
    "refs": [
     "A:16",
     "A:16.1"
    ]
   },
   {
-   "topic": "前馈与比值控制",
+   "topic": "Feedforward and Ratio Control",
    "refs": [
     "A:15",
     "A:15.1",
@@ -323,13 +323,13 @@
    ]
   },
   {
-   "topic": "时滞补偿",
+   "topic": "Time-Delay Compensation",
    "refs": [
     "A:16.2"
    ]
   },
   {
-   "topic": "多回路控制与解耦",
+   "topic": "Multiloop Control and Decoupling",
    "refs": [
     "A:18",
     "A:18.1",
@@ -340,7 +340,7 @@
    ]
   },
   {
-   "topic": "DCS与控制系统结构",
+   "topic": "DCS and Control System Architectures",
    "refs": [
     "A:Appendix A",
     "A:A.1",
@@ -350,7 +350,7 @@
    ]
   },
   {
-   "topic": "控制阀与过程检测仪表",
+   "topic": "Control Valves and Process Instrumentation",
    "refs": [
     "A:9",
     "A:9.1",
@@ -359,7 +359,7 @@
    ]
   }
  ],
- "omitted": "A 只收了与节点相关的第 2、7、8、9、12、15、16、18 章与附录 A：第 1 章过程控制引论、第 3-6 章拉普拉斯变换与一/二阶动态、第 10 章过程安全、第 11 章闭环稳定性与根轨迹、第 13 章单元级控制策略、第 14 章频域分析、第 17 章数字采样与数字控制、第 19 章实时优化、第 20 章模型预测控制、第 21 章过程监控、第 22 章间歇过程控制、第 23-24 章生物系统控制，以及附录 B-F（热力学复习、仿真软件、仪表符号、概率统计）均超出节点简介范围，未收；每节末尾 Problems 未收。",
+ "omitted": "From A, only Chapters 2, 7, 8, 9, 12, 15, 16, 18 and Appendix A relevant to the node were included: Chapter 1 introduction to process control, Chapters 3-6 Laplace transforms and first/second-order dynamics, Chapter 10 process safety, Chapter 11 closed-loop stability and root locus, Chapter 13 unit-level control strategies, Chapter 14 frequency-domain analysis, Chapter 17 digital sampling and digital control, Chapter 19 real-time optimization, Chapter 20 model predictive control, Chapter 21 process monitoring, Chapter 22 batch process control, Chapters 23-24 biological system control, and Appendices B-F (thermodynamics review, simulation software, instrumentation symbols, probability and statistics) all exceed the node summary scope and were omitted; end-of-section Problems were omitted.",
  "notes": "A 的目录来自 Wiley 出版社 Contents PDF（media.wiley.com product_data/excerpt），PDF 里 “annth-Order”等排版问题不在所收条目内。DCS 在本书是附录 A（A.1 Distributed Digital Control Systems），不是正文章，已按原书层级作为独立分支。节点讲的“阶跃响应辨识”对应 7.2；本书另有第 6 章时滞/高阶近似、第 11 章稳定性，因节点简介未要求而略。",
  "checked": {
   "date": "2026-11-22",

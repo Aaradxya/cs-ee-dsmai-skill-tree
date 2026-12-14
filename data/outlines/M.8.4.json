@@ -12,7 +12,7 @@
     "https://gi1242.codeberg.page/cmu-math-cs-mcm/",
     "https://www.math.cmu.edu/~gautam/c/2024-387/notes/index.html"
    ],
-   "why": "节点“现有英文学习资源”就是这门课；课程页 Schedule 逐次（带日期、讲题与要点）列出抽样算法、蒙特卡洛积分与收敛、方差缩减 I/II（控制变量、分层、重要性抽样、拟蒙特卡洛）、马尔可夫链、MCMC/Metropolis-Hastings、模拟退火、Langevin 蒙特卡洛，配套讲义目录（Brief lecture notes）给出章节名，正好覆盖节点的抽样、方差缩减、重要性抽样、MCMC 与误差评估。"
+   "why": "This is the node's \"existing English learning resource\"; the course Schedule page lists session-by-session (with dates, titles, and key points) sampling algorithms, Monte Carlo integration and convergence, variance reduction I/II (control variates, stratification, importance sampling, quasi-Monte Carlo), Markov chains, MCMC/Metropolis-Hastings, simulated annealing, and Langevin Monte Carlo, while the Brief lecture notes TOC gives chapter names, covering the node's sampling, variance reduction, importance sampling, MCMC, and error assessment."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://sites.stat.columbia.edu/gelman/book/contents3.pdf"
    ],
-   "why": "补“与贝叶斯统计交叉”：CMU 这门课不设贝叶斯推断的章节，BDA3 第 10–11 章（Advanced Computation 部分）把蒙特卡洛积分、拒绝抽样、重要性抽样、Gibbs 与 Metropolis-Hastings 放在贝叶斯后验推断的语境里讲，并有“需要多少抽样次数”“收敛诊断与有效样本量”两节，正对节点的误差评估与 D2 验收里的链混合监测。目录取自作者主页公开的 contents3.pdf。"
+   "why": "Supplements the \"intersection with Bayesian statistics\": CMU's course has no chapters on Bayesian inference, whereas BDA3 Chapters 10-11 (Advanced Computation) present Monte Carlo integration, rejection sampling, importance sampling, Gibbs, and Metropolis-Hastings in the context of Bayesian posterior inference, with two sections on \"how many draws are needed\" and \"convergence diagnostics and effective sample size\" matching the node's error assessment and D2 chain-mixing monitoring. TOC taken from contents3.pdf on the authors' homepage."
   }
  ],
  "outline": [
@@ -215,30 +215,30 @@
  ],
  "coverage": [
   {
-   "topic": "随机抽样",
+   "topic": "Random Sampling",
    "refs": [
     "A:#1",
     "B:10.3"
    ],
-   "note": "A 第一组（Basic Sampling Algorithms）连讲逆变换、拒绝抽样与样本生成两讲；B 10.3 在贝叶斯计算语境里重讲直接模拟与拒绝抽样。"
+   "note": "Group 1 of A (Basic Sampling Algorithms) covers inverse transform, rejection sampling, and sample generation across two lectures; B 10.3 revisits direct simulation and rejection sampling in the context of Bayesian computation."
   },
   {
-   "topic": "方差缩减",
+   "topic": "Variance Reduction",
    "refs": [
     "A:#3"
    ],
-   "note": "A 的 Variance Reduction I：效率的定义、控制变量法、分层抽样；Variance Reduction II 接着讲重要性抽样与拟蒙特卡洛（见下一条）。"
+   "note": "Variance Reduction I in A: definition of efficiency, control variates, stratified sampling; Variance Reduction II continues with importance sampling and quasi-Monte Carlo (see next item)."
   },
   {
-   "topic": "重要性抽样",
+   "topic": "Importance Sampling",
    "refs": [
     "A:#4",
     "B:10.4"
    ],
-   "note": "A 的 Variance Reduction II 与 B 的 10.4 Importance sampling 都专讲。"
+   "note": "Both Variance Reduction II in A and 10.4 Importance sampling in B cover it specifically."
   },
   {
-   "topic": "MCMC与误差评估",
+   "topic": "MCMC and Error Assessment",
    "refs": [
     "A:#2",
     "A:#5",
@@ -246,18 +246,18 @@
     "B:11.4",
     "B:11.5"
    ],
-   "note": "A 第二组（基本蒙特卡洛积分 + 收敛性：样本方差、收敛速率、尾界）给误差估计的语言；A 第五组（马尔可夫链、Metropolis-Hastings、预热期）与第六组（遍历性、混合）给链的诊断；B 11.4–11.5 给贝叶斯语境下的收敛评估与有效样本量。"
+   "note": "Group 2 of A (basic Monte Carlo integration + convergence: sample variance, convergence rate, tail bounds) provides the language of error estimation; Group 5 (Markov chains, Metropolis-Hastings, burn-in) and Group 6 (ergodicity, mixing) of A provide chain diagnostics; B 11.4–11.5 provide convergence assessment and effective sample size in the Bayesian context."
   },
   {
-   "topic": "与贝叶斯统计交叉",
+   "topic": "Intersection with Bayesian Statistics",
    "refs": [
     "B:10",
     "B:11"
    ],
-   "note": "CMU 这门课（A）目录里没有贝叶斯推断章节，故用 BDA3 第 10–11 章补：贝叶斯后验的模拟计算、Gibbs/MH、收敛诊断。B 的目录页第 10 章标题在 PDF 里字母间被拆开（1P r o b…），第 10、11 章及其节标题是正常可读的，所以补充分支取自这两章。"
+   "note": "Course A (CMU) has no Bayesian inference chapter in its syllabus, so Chapters 10–11 of BDA3 are used to supplement: simulation-based computation of Bayesian posteriors, Gibbs/MH, and convergence diagnostics. On B's TOC page, the Chapter 10 title in the PDF has spaces split between letters (1P r o b...), while the titles of Chapters 10 and 11 and their sections are normally readable, so the supplemental branch is drawn from those two chapters."
   }
  ],
- "omitted": "A 未收：Introduction / Introduction to Numerical Python / Numerics and Random Numbers（浮点、并行、随机数生成器的质量——与 M.8.1 重复）、Diffusion Models（生成模型应用）、Ordinary Differential Equations 与 Stochastic Differential Equations（SDE 数值积分，属 M.8.3）、Langevin Monte Carlo（MCMC 的高级变体，节点只要求 MCMC 与误差评估）、Adding lists of floating point numbers in Python（附注）。B 未收：第 1–9 章（贝叶斯模型、层次模型、模型检验、决策分析）与第 12 章之后（更高效的 MCMC 变体），只取与“计算/抽样”直接相关的两章。",
+ "omitted": "From A, omitted: Introduction / Introduction to Numerical Python / Numerics and Random Numbers (floating-point, parallelism, RNG quality -- duplicates M.8.1), Diffusion Models (generative modeling application), Ordinary Differential Equations and Stochastic Differential Equations (numerical integration of SDEs, belongs to M.8.3), Langevin Monte Carlo (advanced MCMC variant; node only requires MCMC and error assessment), and Adding lists of floating point numbers in Python (note). From B, Chapters 1-9 (Bayesian models, hierarchical models, model checking, decision analysis) and Chapters 12 onward (more efficient MCMC variants) were omitted, keeping only the two chapters directly related to computation/sampling.",
  "notes": "A 的课程页是逐次课的讲题表而不是章节表，所以分支标题取自作者配套讲义目录（Brief lecture notes）里的章节名，子条目取自课程页的讲题/要点行；两页都在 toc_urls 里。A 的目录没有编号，故 ref 全部留空，coverage 用 A:#n 指分支序号。B 的 chapter 11 里 “Eﬀective” 原样含 ff 连字，已按正确拼写写成 Effective。",
  "checked": {
   "date": "2026-11-01",

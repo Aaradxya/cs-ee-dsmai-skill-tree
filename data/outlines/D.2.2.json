@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://datatalksclub.github.io/docs/courses/data-engineering-zoomcamp/curriculum/"
    ],
-   "why": "就是节点“现有英文学习资源”里的这门免费公开课：课程表逐模块列出主题（数仓与分区聚类、dbt 建模、Spark 批处理、Kafka/Flink 流处理），覆盖分布式数据处理、数仓、批与流两条处理路线以及成本权衡；免费公开、逐模块有视频与作业，符合 D2 入门层。"
+   "why": "This is the free open course in the node's \"existing English learning resources\": the course schedule lists topics module-by-module (data warehouse and partitioning/clustering, dbt modeling, Spark batch processing, Kafka/Flink stream processing), covering distributed data processing, data warehousing, both batch and stream processing paths, and cost trade-offs; freely available with videos and assignments per module, fitting entry depth D2."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://15445.courses.cs.cmu.edu/fall2026/schedule.html"
    ],
-   "why": "补“存储布局”：A 只讲数仓里的分区/聚簇，不讲行存/列存与压缩编码这类物理布局，CMU 15-445 的第 5、6 讲正好讲 Database Storage II 与 Storage Models & Compression。"
+   "why": "Supplements \"storage layout\": A only covers partitioning/clustering in data warehouses without physical layouts like row/columnar storage and compression encoding; Lectures 5 and 6 of CMU 15-445 cover Database Storage II and Storage Models & Compression."
   },
   {
    "key": "C",
@@ -37,7 +37,7 @@
     "https://data101.org/notes/data-pipelines/data-pipelines/",
     "https://data101.org/notes/data-prep/"
    ],
-   "why": "就是节点“现有英文学习资源”里的这份公开课程讲义：第 10 章 Data Operations and Pipelines 从“数据怎么到达（push/pull）→到达后做什么→如何自动化→如何维持质量与处理异常”讲管线，并用 dbt 演示转换与测试；第 5 章 Data Preparation 讲清洗（结构、粒度、异常值、填补）。本科课程，符合 D2 入门层。"
+   "why": "This is the public course lecture note in the node's \"existing English learning resources\": Chapter 10 Data Operations and Pipelines covers pipelines from \"how data arrives (push/pull) -> what to do after arrival -> how to automate -> how to maintain quality and handle anomalies,\" demonstrating transformation and testing with dbt; Chapter 5 Data Preparation covers cleaning (structure, granularity, outliers, imputation). It is an undergraduate course, fitting entry depth D2."
   },
   {
    "key": "D",
@@ -48,7 +48,7 @@
    "toc_urls": [
     "https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html"
    ],
-   "why": "补主教材没有直接说明的幂等重试；Creating a task明确要求重跑结果保持一致，并给出UPSERT与固定分区的具体实践。"
+   "why": "Supplements idempotent retries not directly stated in the primary textbook; \"Creating a task\" explicitly requires re-runs to preserve consistent results and gives concrete practices using UPSERT and fixed partitioning."
   },
   {
    "key": "E",
@@ -66,7 +66,7 @@
     "https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/state/savepoints/",
     "https://nightlies.apache.org/flink/flink-docs-stable/docs/ops/monitoring/back_pressure/"
    ],
-   "why": "节点现有英文学习资源。Flink 官方文档的 Concepts、Learn Flink 与 Operations 三处小节标题正好按“有状态流处理 / 时间语义 / 集群架构 / 快照容错 / 保存点 / 背压”组织，和节点的消息语义、事件时间、状态、重放、背压、端到端保证一一对应。"
+   "why": "Existing English learning resource for the node. The subsection titles in three parts of the official Flink documentation—Concepts, Learn Flink, and Operations—are organized around \"stateful stream processing / time semantics / cluster architecture / snapshot fault tolerance / savepoints / backpressure,\" matching one-to-one with the node's message semantics, event time, state, replay, backpressure, and end-to-end guarantees."
   }
  ],
  "outline": [
@@ -453,133 +453,133 @@
  ],
  "coverage": [
   {
-   "topic": "分布式数据处理",
+   "topic": "Distributed Data Processing",
    "refs": [
     "A:#3"
    ],
-   "note": "模块 5：Apache Spark 基础、用 PySpark 处理纽约出租车数据集、提交到 Google Dataproc 上跑（把作业分发到托管集群）。模块 6 的 Kafka/Flink 是分布式的流式数据处理路线。"
+   "note": "Module 5: Apache Spark fundamentals, processing the NYC taxi dataset with PySpark, and submitting jobs to run on Google Dataproc (distributing jobs to managed clusters). Kafka/Flink in Module 6 is the distributed stream-processing route."
   },
   {
-   "topic": "存储布局",
+   "topic": "Storage Layout",
    "refs": [
     "B:#1",
     "B:#2",
     "A:#1"
    ],
-   "note": "A（Zoomcamp）只到“数仓里按分区/聚簇组织数据”这一层（模块 3 的 partitioning and clustering 是 BigQuery 的物理布局），不讲行存/列存与压缩；物理布局用 CMU 15-445 第 5 讲 Database Storage II 与第 6 讲 Storage Models & Compression 补。"
+   "note": "A (Zoomcamp) only goes as far as \"organizing data by partitioning/clustering in a data warehouse\" (partitioning and clustering in Module 3 are BigQuery physical layout), without covering row/columnar storage and compression; physical layout is supplemented by CMU 15-445 Lecture 5 Database Storage II and Lecture 6 Storage Models & Compression."
   },
   {
-   "topic": "数据湖/仓",
+   "topic": "Data Lakes / Warehouses",
    "refs": [
     "A:#1"
    ],
-   "note": "模块 3 Data Warehouse 用 BigQuery 讲数据仓库；湖（对象存储上的原始文件）只在模块 2 的 “Loading data to Google Cloud Storage and BigQuery” 里一笔带过，没有湖仓一体的专门模块，故这个知识点只到数仓这一半。"
+   "note": "Module 3 Data Warehouse uses BigQuery to cover data warehousing; the lake (raw files on object storage) is only touched upon briefly in Module 2 \"Loading data to Google Cloud Storage and BigQuery\", with no dedicated lakehouse module, so this knowledge item only covers the data warehouse half."
   },
   {
-   "topic": "批流一体",
+   "topic": "Unified Batch and Stream Processing",
    "refs": [
     "A:#3",
     "A:#4"
    ],
-   "note": "模块 5 批处理（Spark）与模块 6 流处理（Kafka + Flink）分别给出批与流两条路线，并在模块 6 讲模式注册表与序列化，是“批流用同一套数据模型/接入层”的基础；课程没有直接命名为“批流一体”的统一引擎章节。"
+   "note": "Module 5 batch processing (Spark) and Module 6 stream processing (Kafka + Flink) present the batch and streaming routes separately, and Module 6 covers schema registries and serialization, forming the foundation for \"batch and streaming sharing the same data model/ingestion layer\"; the course has no chapter directly named \"unified batch-stream engine\"."
   },
   {
-   "topic": "资源权衡",
+   "topic": "Resource Trade-offs",
    "refs": [
     "A:#1"
    ],
-   "note": "模块 3 的 Partitioning and clustering for performance 与 Cost optimization 讲数仓里“性能 vs 扫描量/费用”的权衡；模块 5 把 Spark 跑在 Dataproc 上也涉及集群资源，但课程表没有逐条列资源调度参数。"
+   "note": "Partitioning and clustering for performance and Cost optimization in Module 3 cover the \"performance vs. bytes scanned / cost\" trade-off in a data warehouse; Module 5 running Spark on Dataproc also involves cluster resources, but the course syllabus does not itemize resource scheduling parameters."
   },
   {
-   "topic": "采集",
+   "topic": "Acquisition / Collection",
    "refs": [
     "C:10"
    ],
-   "note": "第 10 章 Data Arrival 一节把数据到达分成 push（文件落到 staging 目录、数仓表被填充、API/pub-sub 推送）与 pull（调度软件拉取、事件触发）两类，并列出到达后要做的动作（跑 DQ 测试、装载、转换、记元数据/血缘、必要时通知人）。"
+   "note": "Chapter 10 Data Arrival section divides data arrival into push (files landing in a staging directory, warehouse tables being populated, API/pub-sub pushes) and pull (scheduled software pulls, event triggers), and lists post-arrival actions (running DQ tests, loading, transforming, recording metadata/lineage, and notifying people when necessary)."
   },
   {
-   "topic": "清洗",
+   "topic": "Data Cleaning",
    "refs": [
     "C:5"
    ],
-   "note": "第 5 章 Data Preparation：结构问题（unboxing、记录/字典/union/自然语言等形态）、粒度问题、异常值处理、缺失值填补与实体消解。"
+   "note": "Chapter 5 (Data Preparation): structural issues (unboxing, records/dictionaries/unions/natural language, etc.), granularity issues, outlier handling, missing-value imputation, and entity resolution."
   },
   {
-   "topic": "转换",
+   "topic": "Conversion / Transformation",
    "refs": [
     "C:10"
    ],
-   "note": "第 10 章用 dbt 演示 ELT 里的 T：Models in dbt（SQL 模型）、模型的物化方式（view / table / incremental）、source 与 ref 组成依赖链。"
+   "note": "Chapter 10 demonstrates the T in ELT using dbt: Models in dbt (SQL models), model materialization modes (view / table / incremental), and dependency chains formed by source and ref."
   },
   {
-   "topic": "调度",
+   "topic": "Scheduling",
    "refs": [
     "C:10"
    ],
-   "note": "第 10 章 Automating the Work 一节：用 workflow 系统管流程、dataflow 系统管数据流动、消息/队列/事件系统在系统之间可靠传递，并说明实践中常常组合使用；Data Arrival 的 pull 也提到“via scheduling software”。本节点没有更细的调度器（cron/DAG/依赖管理）专章。"
+   "note": "Chapter 10 Automating the Work section: using workflow systems to manage processes, dataflow systems to manage data movement, and messaging/queueing/event systems for reliable delivery between systems, noting that they are often combined in practice; pull under Data Arrival also mentions \"via scheduling software\". This node has no finer-grained dedicated chapter on schedulers (cron/DAG/dependency management)."
   },
   {
-   "topic": "幂等",
+   "topic": "Idempotence",
    "refs": [
     "D:creating-a-task"
    ],
-   "note": "Airflow官方Best Practices的Creating a task直接说明任务重跑应产生相同结果，并提出UPSERT、固定分区和避免用当前时间做关键计算。它有实际对应内容，即使标题未使用idempotent一词。"
+   "note": "Creating a task in Airflow's official Best Practices directly states that rerunning a task should produce the same result, and recommends UPSERT, fixed partitions, and avoiding using the current time for critical computations. It has concrete corresponding content even though the title does not use the word idempotent."
   },
   {
-   "topic": "数据验证",
+   "topic": "Data Validation",
    "refs": [
     "C:10"
    ],
-   "note": "第 10 章 Maintaining Quality and Handling Exceptions：数据中心的“测试”分逻辑类（模式、约束）与统计类（异常值、分布漂移），并用 dbt 的内置测试（唯一性、空值、可接受取值、关系）与返回 0 行即通过的自定义 SQL 测试落地。"
+   "note": "Chapter 10 Maintaining Quality and Handling Exceptions: data-centric \"testing\" is split into logical (schema, constraints) and statistical (outliers, distribution drift) categories, and is implemented via dbt's built-in tests (uniqueness, not-null, accepted values, relationships) and custom SQL tests that pass when returning 0 rows."
   },
   {
-   "topic": "管线可靠性",
+   "topic": "Pipeline Reliability",
    "refs": [
     "C:10"
    ],
-   "note": "同一章里：workflow/dataflow/messaging 三类系统组合来保证可靠传递，数据到达后要记血缘、出错要能转人工审批（beeper message），再用 DQ 测试和 DevOps 式的 test-driven 做法守住质量。"
+   "note": "In the same chapter: workflow/dataflow/messaging systems combine to guarantee reliable delivery; upon data arrival, lineage is recorded, errors can be routed to manual approval (beeper message), and quality is guarded with DQ tests and DevOps-style test-driven practices."
   },
   {
-   "topic": "消息语义",
+   "topic": "Message Semantics",
    "refs": [
     "E:1",
     "E:4"
    ]
   },
   {
-   "topic": "事件时间",
+   "topic": "Event Time",
    "refs": [
     "E:2"
    ]
   },
   {
-   "topic": "状态",
+   "topic": "State",
    "refs": [
     "E:1",
     "E:3"
    ]
   },
   {
-   "topic": "重放",
+   "topic": "Replay",
    "refs": [
     "E:5",
     "E:1"
    ]
   },
   {
-   "topic": "背压",
+   "topic": "Backpressure",
    "refs": [
     "E:6"
    ]
   },
   {
-   "topic": "端到端保证",
+   "topic": "End-to-End Guarantees",
    "refs": [
     "E:4"
    ]
   }
  ],
- "omitted": "A（Zoomcamp）未收：模块 1（Docker/Postgres/Terraform 环境搭建）、模块 2（Kestra 编排、schedule/retry/backfill，属 D.2.1 管线调度）、dlt 摄取工作坊（属采集环节）；Final Project 只作为收尾分支保留，没有子条目。B（CMU 15-445 schedule）只取第 5、6 两讲，其余讲次（索引、查询执行、并发控制、恢复等）属 D.1.2 数据库内核节点。；A（Data 101 讲义）只收第 5 章 Data Preparation 与第 10 章 Data Operations and Pipelines 两章；其余章（1 SQL、2 Relational Algebra、3 Query Performance、4 Data Modeling、6 Semistructured Data、7 Sampling、8 Transactions、9 Parallel/Distributed Computing、11 Business Intelligence、12 Graph Databases、Spreadsheets、Appendix）属 SQL/模型/并行/BI/图数据库等其它节点主题，未收。第 10 章内部的“dbt in a High Level”、物化类型与 source/ref 的逐条代码示例属实现细节，未拆成独立条目；第 5 章导航里 “Numerical, Granularity” 是同一导航项里并列的两个主题，我只收了 Granularity（Numerical 一项在讲义里没有独立页面标题）。；A 只收了 Concepts 下的“有状态流处理 / 及时流处理 / 集群架构”，Learn Flink 的“Fault Tolerance”，以及 Savepoints 与 Monitoring Back Pressure 两个运维页；未收 Concepts 里的 Streaming SQL & Table Concepts 分支（Dynamic Tables、Time Attributes、Versioned Tables、Temporal Table Function、Determinism in Continuous Queries）、Getting Started 下的教程、Flink SQL / Table API / Connectors / Deployment / Internals 等目录，这些是 SQL 语义、连接器配置和部署话题，与节点的六个知识点关系较远。",
+ "omitted": "Omitted from A (Zoomcamp): Module 1 (Docker/Postgres/Terraform environment setup), Module 2 (Kestra orchestration, schedule/retry/backfill, belongs to D.2.1 pipeline scheduling), dlt ingestion workshop (belongs to ingestion); Final Project was kept only as a closing branch without sub-entries. From B (CMU 15-445 schedule), only Lectures 5 and 6 were taken; remaining lectures (indexes, query execution, concurrency control, recovery, etc.) belong to node D.1.2 database internals. From A (Data 101 notes), only Chapter 5 Data Preparation and Chapter 10 Data Operations and Pipelines were included; remaining chapters (1 SQL, 2 Relational Algebra, 3 Query Performance, 4 Data Modeling, 6 Semistructured Data, 7 Sampling, 8 Transactions, 9 Parallel/Distributed Computing, 11 Business Intelligence, 12 Graph Databases, Spreadsheets, Appendix) belong to SQL/models/parallelism/BI/graph databases and other node topics and were omitted. Within Chapter 10, \"dbt in a High Level\", materialization types, and line-by-line source/ref code examples are implementation details and were not split into separate entries; in Chapter 5 navigation, \"Numerical, Granularity\" lists two topics in one nav item, and only Granularity was included (Numerical has no standalone page title in the notes). From A (Flink), only \"Stateful Stream Processing / Timely Stream Processing / Cluster Architecture\" under Concepts, \"Fault Tolerance\" under Learn Flink, and the two operational pages Savepoints and Monitoring Back Pressure were included; omitted were the Streaming SQL & Table Concepts branch under Concepts (Dynamic Tables, Time Attributes, Versioned Tables, Temporal Table Function, Determinism in Continuous Queries), tutorials under Getting Started, and Flink SQL / Table API / Connectors / Deployment / Internals directories, which cover SQL semantics, connector config, and deployment topics tangential to the node's six topics.",
  "notes": "目录取自课程官网 Curriculum 页，页面是按模块列 bullet 主题，所以分支=模块、条目=bullet 主题，标题照抄（模块名带 “Module 3:” 这样的前缀，编号即 ref）。这门课每个模块还有视频、作业与仓库代码，但那些不是目录条目，未收。存储布局一项 A 确实没有，用 CMU 15-445 的两讲补，故 B 是补充来源。；并入 D.2.1 的导览图；并入 C.4.4 的导览图：A 的 toc_urls 覆盖三个位置：Concepts 概览页（侧栏就是整站目录，分支 1–3 抄自它下属三页的小节标题）、Learn Flink 的容错一讲（分支 4）、Operations 下的 Savepoints 与 Monitoring Back Pressure（分支 5、6）。节点简介里的“消息系统模型”（Kafka 的 topic/partition/offset/consumer group）在 Flink 文档中没有对应章节——Flink 从处理引擎一侧讲消息队列，broker 侧的分区与位移要另读 Kafka 官方文档 https://kafka.apache.org/intro/ 的 Main Concepts and Terminology（该页只有一段正文，没有可抄的分节目录）。Kafka 官网的 documentation / streams 页面现在全是 JS 跳转页（fetch 只拿到“Documentation Redirect”外壳，research_tool extract 也报 Failed to fetch url），拿不到可抄目录，所以没有把 Kafka 作为第二个来源。Flink 文档另有 Fault Tolerance Guarantees of Data Sources and Sinks 一页（https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/datastream/guarantees/），但全文只有一级标题，内容按连接器列表展开，没有可抄的章节，端到端保证改由分支 4 的“Exactly Once End-to-end”承担。",
  "checked": {
   "date": "2026-11-01",

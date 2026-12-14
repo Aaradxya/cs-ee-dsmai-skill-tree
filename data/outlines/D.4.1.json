@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://kgbook.org/"
    ],
-   "why": "节点现有英文资源本身：Springer 开放获取的 Knowledge Graphs 全书 HTML 在 kgbook.org，作者在前言里说明这本书就是给“刚接触知识图谱”的读者写的导论；目录逐节覆盖节要求的知识点——数据图模型与查询（第 2 章）、模式/标识/语境即本体与语义约束（第 3 章）、本体与规则（第 4 章）、知识创建与融合（第 6 章）、发布与访问协议（第 9 章）。"
+   "why": "The node's existing English learning resource itself: Springer's open-access Knowledge Graphs full-book HTML at kgbook.org, where the authors state in the preface that the book is written as an introduction for readers \"new to knowledge graphs\"; the TOC covers the required knowledge points section-by-section—data graph models and querying (Chapter 2), schemas/identity/context i.e. ontologies and semantic constraints (Chapter 3), ontologies and rules (Chapter 4), knowledge creation and fusion (Chapter 6), and publishing and access protocols (Chapter 9)."
   }
  ],
  "outline": [
@@ -404,7 +404,7 @@
  ],
  "coverage": [
   {
-   "topic": "实体关系",
+   "topic": "Entity-Relationship",
    "refs": [
     "A:2.1.1",
     "A:2.1.2",
@@ -412,10 +412,10 @@
     "A:2.1.4",
     "A:2.1.6"
    ],
-   "note": "第 2 章的 2.1 把“实体—关系”落到三种主流数据模型上：有向边标记图（RDF 式三元组）、异构图、属性图（节点/边带属性），以及图数据集与图存储；2.2 的图模式则说明实体与关系怎么被查询。"
+   "note": "Section 2.1 of Chapter 2 maps entity–relationship modeling onto three mainstream data models: directed edge-labeled graphs (RDF-style triples), heterogeneous graphs, and property graphs (nodes/edges with attributes), as well as graph datasets and graph storage; Section 2.2 on graph patterns explains how entities and relationships are queried."
   },
   {
-   "topic": "本体",
+   "topic": "Ontologies",
    "refs": [
     "A:3.1.1",
     "A:3.1.3",
@@ -424,26 +424,26 @@
     "A:6.5.1",
     "A:6.5.2"
    ],
-   "note": "3.1.1 语义模式即用 RDFS/OWL 这类词表声明类与属性（本体的轻量形态），3.1.3 涌现模式；4.1 从模型论角度给本体的语义（解释与模型、本体特性、蕴涵、if–then 与 iff 语义）；6.5 讲本体怎么建（本体工程）与怎么学（本体学习）。"
+   "note": "3.1.1 Semantic schemata declares classes and properties using vocabularies such as RDFS/OWL (a lightweight form of ontology), and 3.1.3 covers emergent schemata; 4.1 gives ontology semantics from a model-theoretic perspective (interpretations and models, ontology features, entailment, if–then and iff semantics); 6.5 covers how ontologies are built (ontology engineering) and learned (ontology learning)."
   },
   {
-   "topic": "规则",
+   "topic": "Rules",
    "refs": [
     "A:4.2.1"
    ],
-   "note": "4.2.1 Rules 是全书唯一专门讲规则的一节（Datalog 式规则、规则与本体公理的关系）；规则的执行与推理后果属于节点 D.4.2 的演绎推理主线。"
+   "note": "4.2.1 Rules is the only section in the book dedicated to rules (Datalog-style rules, relationship between rules and ontology axioms); rule execution and inference consequences belong to the deductive reasoning thread of node D.4.2."
   },
   {
-   "topic": "语义约束",
+   "topic": "Semantic Constraints",
    "refs": [
     "A:3.1.2",
     "A:4.1.3",
     "A:4.1.4"
    ],
-   "note": "3.1.2 校验模式（用 SHACL/OWL 约束检查数据是否合法）是“语义约束”最直接的一节；4.1.3 蕴涵与 4.1.4 if–then / iff 语义说明约束与公理在逻辑上如何起作用。"
+   "note": "3.1.2 Validating schemata (checking whether data is valid using SHACL/OWL constraints) is the most direct section on \"semantic constraints\"; entailment in 4.1.3 and if–then / iff semantics in 4.1.4 explain how constraints and axioms work logically."
   },
   {
-   "topic": "知识融合",
+   "topic": "Knowledge Fusion",
    "refs": [
     "A:3.2.1",
     "A:3.2.2",
@@ -451,10 +451,10 @@
     "A:6.4.3",
     "A:6.1"
    ],
-   "note": "融合的三条路径：实体层用 3.2.1 持久标识符与 3.2.2 外部标识链接（sameAs 一类）对齐不同源的同一实体，抽取阶段用 6.2.3 实体链接把文本提到已有实体，跨图谱用 6.4.3 从其他知识图谱映射；6.1 人工协作是众包对齐。"
+   "note": "Three fusion pathways: at the entity layer, 3.2.1 persistent identifiers and 3.2.2 external identity links (such as sameAs) align the same entity across sources; at the extraction stage, 6.2.3 entity linking maps text mentions to existing entities; across graphs, 6.4.3 maps from other knowledge graphs; 6.1 human collaboration covers crowdsourced alignment."
   },
   {
-   "topic": "图谱查询",
+   "topic": "Graph Querying",
    "refs": [
     "A:2.2.1",
     "A:2.2.2",
@@ -466,10 +466,10 @@
     "A:9.2.3",
     "A:9.2.4"
    ],
-   "note": "2.2 是查询语言的抽象层：基本图模式（三元组模式）、复合图模式（AND/OPTIONAL/UNION/FILTER 等）、导航式图模式（正则路径查询）、其他特性与查询接口；9.2 讲实际怎么把查询发出去（转储下载、节点查询、边模式、复合图模式等访问协议）。"
+   "note": "2.2 is the abstraction layer of query languages: basic graph patterns (triple patterns), complex graph patterns (AND/OPTIONAL/UNION/FILTER, etc.), navigational graph patterns (regular path queries), other features, and query interfaces; 9.2 covers how queries are actually issued (dump download, node lookup, edge patterns, complex graph patterns, and other access protocols)."
   }
  ],
- "omitted": "A（Knowledge Graphs）未收：第 1 章 Introduction（章节下没有小节，且内容是对全书的总览）、第 5 章 Inductive Knowledge（图分析、嵌入、GNN、符号学习，属节点 D.4.2 的归纳一侧与机器学习）、第 7 章 Quality Assessment、第 8 章 Refinement（其 8.1.3 Identity-link prediction 与知识融合相关，但归入 D.4.2 的推理/精化主线）、第 10 章 Knowledge Graphs in Practice（DBpedia/Wikidata 与企业应用案例）、第 11 章 Summary and Conclusion、附录 A Background（知识图谱的历史沿革）；第 9 章的 9.3 Usage Control（许可、加密、匿名化）未收，那是数据治理话题；Preface、Acknowledgements、Bibliography、Authors' Biographies 不算目录条目。",
+ "omitted": "Omitted from A (Knowledge Graphs): Chapter 1 Introduction (no subsections, high-level book overview), Chapter 5 Inductive Knowledge (graph analytics, embeddings, GNNs, symbolic learning -- belongs to the inductive side of D.4.2 and machine learning), Chapter 7 Quality Assessment, Chapter 8 Refinement (8.1.3 Identity-link prediction relates to knowledge fusion, but is grouped under the reasoning/refinement line of D.4.2), Chapter 10 Knowledge Graphs in Practice (DBpedia/Wikidata and enterprise case studies), Chapter 11 Summary and Conclusion, Appendix A Background (history of knowledge graphs); 9.3 Usage Control in Chapter 9 (licensing, encryption, anonymization) is a data governance topic and was omitted; Preface, Acknowledgements, Bibliography, and Authors' Biographies are not TOC entries.",
  "notes": "kgbook.org 的目录页本身带章节编号（“2.1.1 Directed edge-labelled graphs”这种形式），所以 ref 直接抄原文编号，title 抄编号后的原文；节点较窄，所以细到小节（第三层）。本书是 Springer 开放获取（Synthesis Lectures on Data, Semantics, and Knowledge No. 22），HTML 全文免费，无补充来源需求：简介里的六个知识点在第 2、3、4、6、9 章都有专门小节。",
  "checked": {
   "date": "2026-11-01",

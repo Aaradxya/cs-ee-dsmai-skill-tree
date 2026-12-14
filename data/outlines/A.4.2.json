@@ -12,7 +12,7 @@
     "https://cis5270.engineering.upenn.edu/",
     "https://cis5270.engineering.upenn.edu/schedule.html"
    ],
-   "why": "节点“现有英文学习资源”就是这门课（宾大 Spring 2026，slides 全公开）。课程 syllabus 把内容分成四个主题 (i) adversarial and distributional robustness、(ii) uncertainty quantification、(iii) interpretability and explainability、(iv) AI alignment，公开的 schedule 又逐讲写明主题（Lecture 1–27），正好对上简介里的鲁棒性、校准、解释三块，并且覆盖到 D4 的形式化验证、共形预测、数据归因、RLHF/DPO。"
+   "why": "This is the node's \"existing English learning resource\" (UPenn Spring 2026, all slides public). The course syllabus organizes content into four themes: (i) adversarial and distributional robustness, (ii) uncertainty quantification, (iii) interpretability and explainability, and (iv) AI alignment, while the public schedule lists specific topics for Lectures 1-27, matching the overview's three blocks (robustness, calibration, explanation) and extending to D4 topics such as formal verification, conformal prediction, data attribution, and RLHF/DPO."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
     "https://mlip-cmu.github.io/book/28-security-and-privacy.html",
     "https://mlip-cmu.github.io/book/29-transparency-and-accountability.html"
    ],
-   "why": "补主来源完全没有的两块：公平性（ch. 26，从危害、偏见来源、法律到群体公平/均衡几率等度量与系统级缓解）和隐私（ch. 28 的数据隐私、机器学习带来的隐私威胁、隐私政策与控制），以及社会影响与问责（ch. 26 的 Fairness Beyond Model Predictions、ch. 29 的透明性与问责）。"
+   "why": "Supplements two blocks completely absent from the primary source: fairness (ch. 26, from harms, sources of bias, and law to group fairness/equalized odds metrics and system-level mitigation) and privacy (ch. 28 on data privacy, privacy threats from machine learning, and privacy policies and controls), as well as societal impact and accountability (Fairness Beyond Model Predictions in ch. 26, and transparency and accountability in ch. 29)."
   }
  ],
  "outline": [
@@ -328,7 +328,7 @@
  ],
  "coverage": [
   {
-   "topic": "鲁棒性",
+   "topic": "Robustness",
    "refs": [
     "A:Lecture 3",
     "A:Lecture 4",
@@ -339,16 +339,16 @@
    ]
   },
   {
-   "topic": "校准",
+   "topic": "Calibration",
    "refs": [
     "A:Lecture 9",
     "A:Lecture 10",
     "A:Lecture 11"
    ],
-   "note": "校准在 Lecture 10，前后两讲分别是共形预测与大模型不确定性量化"
+   "note": "Calibration is in Lecture 10, flanked by conformal prediction and LLM uncertainty quantification in the adjacent lectures."
   },
   {
-   "topic": "解释",
+   "topic": "Interpretation / Explanation",
    "refs": [
     "A:Lecture 14",
     "A:Lecture 15",
@@ -358,27 +358,27 @@
    ]
   },
   {
-   "topic": "公平",
+   "topic": "Fairness",
    "refs": [
     "B:26"
    ]
   },
   {
-   "topic": "隐私",
+   "topic": "Privacy",
    "refs": [
     "B:28"
    ]
   },
   {
-   "topic": "社会影响的测量与分析",
+   "topic": "Measurement and Analysis of Social Impact",
    "refs": [
     "B:26",
     "B:29"
    ],
-   "note": "ch. 26 的 Fairness Beyond Model Predictions 之下有 Societal implications 小节，讲公平之外的系统与社会后果；ch. 29 讲透明、监督、申诉与问责这类社会影响的可操作测量。"
+   "note": "Under ch. 26 Fairness Beyond Model Predictions there is a Societal implications subsection covering systemic and societal consequences beyond fairness; ch. 29 covers operationalizable measurements of societal impact such as transparency, oversight, recourse, and accountability."
   }
  ],
- "omitted": "主来源 A 里未收：Lecture 1 Course Overview、Lecture 2 Review of ML Models、Lecture 12/22 Review、Lecture 13/23 Midterm、Lecture 24/25 Neurosymbolic Learning（属于多智能体/神经符号节点 A.4.4）、Lecture 26/27 Project Presentations。B 的 ch. 28 只收了数据隐私部分，攻击与防御章节留给 A.4.3；ch. 25 Explainability、ch. 27 Safety 未收（解释已由 A 的 4 讲覆盖）。",
+ "omitted": "Omitted from primary source A: Lecture 1 Course Overview, Lecture 2 Review of ML Models, Lecture 12/22 Review, Lecture 13/23 Midterm, Lecture 24/25 Neurosymbolic Learning (belongs to multi-agent/neurosymbolic node A.4.4), and Lecture 26/27 Project Presentations. From ch. 28 of B, only the data privacy part was included, leaving attacks and defenses to A.4.3; ch. 25 Explainability and ch. 27 Safety were omitted (explanation is already covered by 4 lectures in A).",
  "notes": "A 的四个分支标题逐字取自 syllabus 的 topics 列表（(i)-(iv)），每讲归入哪个分支是按讲题内容做的归类，不是原文自带的分组。B 的章节在书里没有小节编号，所以 items 的 ref 留空，覆盖关系用 B:26 / B:28 / B:29（章号）指代。",
  "checked": {
   "date": "2026-11-01",

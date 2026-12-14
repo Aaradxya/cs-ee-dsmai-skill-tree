@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://library.oapen.org/bitstream/id/5f31db6d-5945-49ad-ac3a-78cb2037af5b/978-3-031-12310-8.pdf"
    ],
-   "why": "Springer《Health Informatics》丛书里的标准教材第三版，作者团队同时是国际医学信息学联合会（IMIA）推荐教材的作者；OAPEN 开放获取（CC-BY），官方 PDF 的目录带完整编号（章→节→小节），临床数据的层级、信息系统架构与集成标准、管理与质量评价各有专章，正对节点的临床数据、医疗信息系统、决策支持与评价。"
+   "why": "The 3rd edition of the standard textbook in Springer's Health Informatics series, whose author team also authored the textbook recommended by the International Medical Informatics Association (IMIA); open-access via OAPEN (CC-BY), with the official PDF TOC carrying full numbering (chapter -> section -> subsection) and dedicated chapters on clinical data hierarchies, information system architecture and integration standards, and management and quality evaluation, directly matching the node's clinical data, healthcare information systems, decision support, and evaluation."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/hst-951j-medical-decision-support-spring-2003/pages/calendar/"
    ],
-   "why": "补“决策支持”的方法层：主来源只在应用系统类型里带过决策支持，这门课按讲次给出贝叶斯推理、分类树、人工神经网络、预测模型评价等主题。"
+   "why": "Supplements the methodology layer of \"decision support\": the primary source only mentions decision support in passing under application system types, whereas this course gives lecture-by-lecture topics such as Bayesian reasoning, classification trees, artificial neural networks, and predictive model evaluation."
   }
  ],
  "outline": [
@@ -314,7 +314,7 @@
  ],
  "coverage": [
   {
-   "topic": "临床数据",
+   "topic": "Clinical Data",
    "refs": [
     "A:3",
     "A:3.2",
@@ -323,7 +323,7 @@
    ]
   },
   {
-   "topic": "医疗信息系统",
+   "topic": "Healthcare Information Systems",
    "refs": [
     "A:2",
     "A:2.6",
@@ -334,7 +334,7 @@
    ]
   },
   {
-   "topic": "决策支持",
+   "topic": "Decision Support",
    "refs": [
     "A:3.4",
     "B:#1",
@@ -343,7 +343,7 @@
    ]
   },
   {
-   "topic": "评价",
+   "topic": "Evaluation",
    "refs": [
     "A:5",
     "A:5.3",
@@ -353,15 +353,15 @@
    ]
   },
   {
-   "topic": "外部前置（医学与临床流程）",
+   "topic": "External Prerequisite (Medicine and Clinical Workflows)",
    "refs": [
     "A:2.3",
     "A:2.8"
    ],
-   "note": "本书第 2 章给出医疗机构的功能、过程与生活情境，可作为“医学与临床流程”这类外部前置的最小背景；系统的医学知识本身不在本节点范围内。"
+   "note": "Chapter 2 of this book presents the functions, processes, and living contexts of healthcare institutions, serving as minimal background for external prerequisites such as \"medicine and clinical workflows\"; systematic medical knowledge itself is outside the scope of this node."
   }
  ],
- "omitted": "主来源未收的章与节：第 1 章（导论：生活情境与利益相关者需求）、第 2.13–2.14 节（信息系统建模与 3LGM2 元模型）、第 3.11 节与第 4.8、5.5、6.11 节的示例、各章末的 Exercises（2.15/2.16、3.12、4.9、5.6、6.12）、参考文献与索引；第 6.1 节 Introduction 与各节的 x.1 小节（如 6.2.1 医院特征）也略去，只保留该层的主干小节。MIT HST.951J 只收了 8 个讲次，课程页上的 Readings、Assignments、Projects 不是目录内容。",
+ "omitted": "Omitted chapters and sections in the primary source: Chapter 1 (Introduction: life situations and stakeholder needs), Sections 2.13-2.14 (information system modeling and the 3LGM2 metamodel), examples in 3.11, 4.8, 5.5, and 6.11, end-of-chapter Exercises (2.15/2.16, 3.12, 4.9, 5.6, 6.12), References, and Index; Section 6.1 Introduction and x.1 subsections (e.g., 6.2.1 hospital characteristics) were also skipped, keeping only the backbone subsections at that level. From MIT HST.951J, only 8 lectures were included; Readings, Assignments, and Projects on the course page are not TOC content.",
  "notes": "第二轮按 deepen 说明第 2 种做法处理：主来源从 Biomedical Informatics（第 5 版，只有章名、出版社公开的前置页也没有节标题）换成同样出自 Springer《Health Informatics》丛书、但开放获取且目录带编号的《Health Information Systems》第三版，这样每个分支都有节。原主来源的章级目录不再保留（它的话题已被新主来源与 HST.951J 覆盖）；若主代理还需要那本书，可作为“进一步阅读”单独列在技能树资源里。HST.951J 的讲次标题照课程 Calendar 页抄，该页讲次没有讲内小节，故这 8 条是课程级的主题而非节标题；若要求这一支也到节一层，需要改用有讲义的来源。",
  "checked": {
   "date": "2026-11-01",

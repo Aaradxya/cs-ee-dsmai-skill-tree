@@ -11,7 +11,7 @@
    "toc_urls": [
     "http://neuralnetworksanddeeplearning.com/"
    ],
-   "why": "节点“现有英文学习资源”就是这本免费在线教材，首页即完整目录（6 章 + 每章小节，可逐节阅读，带可运行代码）。内容与节点逐项对应：第 1 章感知机/Sigmoid 神经元/网络架构/梯度下降训练，第 2 章反向传播（四个基本方程到实现），第 3 章训练与正则化（交叉熵、过拟合与正则化、权重初始化、超参数），第 4 章“网络能逼近任意函数”的可视化证明（表达能力），第 5 章深层网络难训（梯度消失），第 6 章深度学习（卷积网络与实践）。"
+   "why": "This is the node's \"existing English learning resource,\" a free online textbook whose homepage is the complete TOC (6 chapters + subsections per chapter, readable section-by-section with runnable code). The content matches the node item-by-item: Chapter 1 perceptrons/sigmoid neurons/network architecture/gradient descent training, Chapter 2 backpropagation (four fundamental equations to implementation), Chapter 3 training and regularization (cross-entropy, overfitting and regularization, weight initialization, hyperparameters), Chapter 4 a visual proof that neural nets can compute any function (expressive power), Chapter 5 why deep neural networks are hard to train (vanishing gradients), and Chapter 6 deep learning (convolutional networks and practice)."
   }
  ],
  "outline": [
@@ -251,46 +251,46 @@
  ],
  "coverage": [
   {
-   "topic": "神经网络",
+   "topic": "Neural Networks",
    "refs": [
     "A:#1"
    ],
-   "note": "第 1 章：从感知机到 Sigmoid 神经元、网络架构（层与权重/偏置）、一个具体的手写数字分类网络，以及“走向深度学习”的引言。"
+   "note": "Chapter 1: from perceptrons to sigmoid neurons, network architecture (layers and weights/biases), a concrete handwritten-digit classification network, and an introduction \"toward deep learning\"."
   },
   {
-   "topic": "反向传播",
+   "topic": "Backpropagation",
    "refs": [
     "A:#2"
    ],
-   "note": "第 2 章整章：矩阵形式的前向计算、代价函数的两个假设、Hadamard 积、四个基本方程及其证明、算法流程、代码实现、复杂度（为什么比逐参数求导快）、以及反向传播的误差“反向流动”图景。"
+   "note": "All of Chapter 2: matrix-form forward pass, two assumptions on the cost function, Hadamard product, the four fundamental equations and their proofs, algorithm flow, code implementation, complexity (why it is faster than per-parameter differentiation), and the picture of error 'flowing backward' in backpropagation."
   },
   {
-   "topic": "训练",
+   "topic": "Training",
    "refs": [
     "A:#1",
     "A:#3",
     "A:#5"
    ],
-   "note": "A:#1 的 Learning with gradient descent 讲损失、梯度下降与小批量；A:#3 讲训练技巧（交叉熵代价、权重初始化、超参数选择、其他技巧）；A:#5 讲深层网络训练困难（梯度消失、不稳定梯度）。"
+   "note": "Learning with gradient descent in A:#1 covers loss, gradient descent, and mini-batches; A:#3 covers training techniques (cross-entropy cost, weight initialization, hyperparameter selection, other techniques); A:#5 covers difficulties in training deep networks (vanishing gradients, unstable gradients)."
   },
   {
-   "topic": "正则化",
+   "topic": "Regularization",
    "refs": [
     "A:#3"
    ],
-   "note": "第 3 章的 Overfitting and regularization 一节讲 L2 权重衰减、dropout 等正则手段；同章的交叉熵代价与权重初始化也属于“让训练更稳”的手段。"
+   "note": "The 'Overfitting and regularization' section in Chapter 3 covers L2 weight decay, dropout, and other regularization techniques; cross-entropy cost and weight initialization in the same chapter also serve to stabilize training."
   },
   {
-   "topic": "深层表示",
+   "topic": "Deep Representations",
    "refs": [
     "A:#4",
     "A:#5",
     "A:#6"
    ],
-   "note": "A:#4 用可视化证明网络可逼近任意函数（表示能力）；A:#5 说明深层表示为什么难训练；A:#6 讲卷积网络（局部连接、权值共享得到的层次化表示）、实践与近年图像识别进展。"
+   "note": "A:#4 visually proves that networks can approximate any function (expressive power); A:#5 explains why deep representations are hard to train; A:#6 covers convolutional networks (hierarchical representations from local connectivity and weight sharing), practice, and recent advances in image recognition."
   }
  ],
- "omitted": "A 未收：首页的 “What this book is about”“On the exercises and problems”（前言性说明）、Appendix: Is there a simple algorithm for intelligence?（附录随想）、Acknowledgements、Frequently Asked Questions。六章的全部小节都收了。",
+ "omitted": "From A, omitted: \"What this book is about\" and \"On the exercises and problems\" on the home page (prefatory notes), Appendix: Is there a simple algorithm for intelligence? (essay appendix), Acknowledgements, and Frequently Asked Questions. All subsections of all six chapters were included.",
  "notes": "这本书的章与小节都没有编号，因此所有 ref 留空，coverage 用 A:#序号 指到章（#1–#6 按 outline 顺序）。第 2 章有一节标题在页面源码里写成 LaTeX 片段 “The Hadamard product, $s \\odot t$”，这里按渲染后的写法抄成 “The Hadamard product, s ⊙ t”（核对脚本会把这一条判成 fuzzy，因为原文里是 TeX 记法）。这本书 2015 年出版，讲的是 MLP/CNN 时代的深度学习；Transformer、注意力、现代大模型不在其范围（节点简介只要求神经网络、反向传播、训练、正则化与深层表示，已覆盖）。",
  "checked": {
   "date": "2026-11-01",

@@ -14,7 +14,7 @@
     "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/9e33e6db99205dce7216547e44fddde7_MIT6_890F14_Lec14.pdf",
     "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/0f54b0ee1f3f47108c3bafaec54fd553_MIT6_890F14_Lec21.pdf"
    ],
-   "why": "节点现有英文资源；OCW 课表给出“参数化复杂度 I/II”“3SUM & APSP”等精细复杂度讲次，而且每讲的 scribe notes 是带编号小节的正文（1 / 2.1 / 3.3 …），可以把每讲拆到节。"
+   "why": "Existing English learning resource for the node; the OCW schedule gives fine-grained complexity lectures such as \"Parameterized Complexity I/II\" and \"3SUM & APSP,\" and each lecture's scribe notes are written with numbered subsections (1 / 2.1 / 3.3 ...), allowing each lecture to be broken down to sections."
   }
  ],
  "outline": [
@@ -190,30 +190,30 @@
  ],
  "coverage": [
   {
-   "topic": "固定参数可解性与核化",
+   "topic": "Fixed-Parameter Tractability and Kernelization",
    "refs": [
     "A:13"
    ],
-   "note": "第 13 讲的基本思想与 k-顶点覆盖例子讲 FPT；核化（kernelization）没有单列的节标题。"
+   "note": "Lecture 13 covers the basic idea and the k-vertex cover example for FPT; kernelization does not have a standalone section heading."
   },
   {
-   "topic": "W 层级与 ETH 下界",
+   "topic": "W Hierarchy and ETH Lower Bounds",
    "refs": [
     "A:13",
     "A:14"
    ],
-   "note": "第 13 讲的参数化归约与 W[1]、W[2]；第 14 讲的指数时间假设（ETH、SETH）及其参数化推论。"
+   "note": "Lecture 13 covers parameterized reductions and W[1], W[2]; Lecture 14 covers the Exponential Time Hypothesis (ETH, SETH) and its parameterized consequences."
   },
   {
-   "topic": "条件性复杂度界（SETH、3SUM、APSP）与细粒度归约",
+   "topic": "Conditional Complexity Bounds (SETH, 3SUM, APSP) and Fine-Grained Reductions",
    "refs": [
     "A:14",
     "A:21"
    ],
-   "note": "SETH 在第 14 讲；3SUM 与全源最短路径的困难性、归约与由此得到的下界在第 21 讲。"
+   "note": "SETH is in Lecture 14; hardness of 3SUM and All-Pairs Shortest Paths, reductions, and resulting lower bounds are in Lecture 21."
   }
  ],
- "omitted": "6.890 的其他各讲未收：1–9（3-partition、SAT、Circuit SAT、Planar SAT、Hamiltonicity、Graph Problems）是 NP 完全性归约的准备工作；10–12 不可近似性属 F.1.4；15–20、22–23（P/ASP、视频游戏、NCL、PPAD 等）与本节点三个知识点无关。13 讲里未收 1 Overview（过渡性小节）与 3.5 Partial Vertex Cover（原文标题带截断的冒号）；14 讲未收 1 Overview 与 4.1 “Stronger …”（原文标题被截断）。CS 5234 只取了 1、3 两讲，其余流算法/缓存/并行部分属 F.1.5。",
+ "omitted": "Other lectures from 6.890 were omitted: 1-9 (3-partition, SAT, Circuit SAT, Planar SAT, Hamiltonicity, Graph Problems) are preparatory work for NP-completeness reductions; 10-12 on inapproximability belong to F.1.4; 15-20 and 22-23 (P/ASP, video games, NCL, PPAD, etc.) are unrelated to the three topics of this node. In Lecture 13, 1 Overview (transitional subsection) and 3.5 Partial Vertex Cover (truncated colon in original title) were omitted; in Lecture 14, 1 Overview and 4.1 \"Stronger ...\" (truncated original title) were omitted. From CS 5234 only Lectures 1 and 3 were included; the remaining streaming/caching/parallel parts belong to F.1.5.",
  "notes": "本轮按做法 1 加深：6.890 的三份 scribe notes 都是带编号小节（1 / 2.1 / 3.3 …）的正文，已把 13、14、21 三讲的节标题抄成 items（三份 PDF 放进 A 的 toc_urls）。B（CS5234）的两条分支没法加深：该课的手写讲义是白板扫描，PDF 文本层只有页码（例如 10.Parallelism1.pdf 全文只有 page 1–16）；2019 年的打字版幻灯片（如 10.Parallel1_slides.pdf）能读出文字，但只有“Summary / Today: Parallelism / PRAM / Work / Span”这类零散幻灯片标题，凑不出可信的节级结构，故两条分支保留原样。；2026-11-01 收窄：次线性性质测试（原 B，CS 5234）移到 F.1.5。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/ecip0718/2007021144.html"
    ],
-   "why": "信号与系统课的标准本科教材（第 4 版，Pearson），目录是完整的章→节两层：连续时间信号与系统 → 连续时间 LTI 与卷积 → 傅里叶级数/变换 → 采样与重建/滤波器 → 离散时间信号与系统 → 离散时间 LTI → z 变换 → DTFT/DFT/FFT，正好对上节点简介的 LTI、采样、卷积、频域四块。"
+   "why": "Standard undergraduate textbook for Signals and Systems (4th edition, Pearson), with a complete two-level chapter -> section TOC: continuous-time signals and systems -> continuous-time LTI and convolution -> Fourier series/transforms -> sampling and reconstruction/filters -> discrete-time signals and systems -> discrete-time LTI -> z-transform -> DTFT/DFT/FFT, matching the four blocks—LTI, sampling, convolution, and frequency domain—in the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/ecip0420/2004016994.html"
    ],
-   "why": "补“数字滤波与实现”：A 只到 DFT/FFT，滤波器结构与 FIR/IIR 设计、有限字长与定点实现是 Mitra 第 5–9 章的内容。"
+   "why": "Supplements \"digital filtering and implementation\": A only goes up to DFT/FFT; filter structures, FIR/IIR design, and finite-word-length and fixed-point implementation are covered in Mitra Chapters 5-9."
   }
  ],
  "outline": [
@@ -488,7 +488,7 @@
    ]
   },
   {
-   "topic": "采样",
+   "topic": "Sampling",
    "refs": [
     "A:5.4",
     "A:6.4",
@@ -496,7 +496,7 @@
    ]
   },
   {
-   "topic": "卷积",
+   "topic": "Convolution",
    "refs": [
     "A:3.2",
     "A:3.3",
@@ -504,7 +504,7 @@
    ]
   },
   {
-   "topic": "频域",
+   "topic": "Frequency Domain",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -514,25 +514,25 @@
    ]
   },
   {
-   "topic": "数字滤波基本模型与可选工程延伸",
+   "topic": "Basic Digital Filtering Models and Optional Engineering Extensions",
    "refs": [
     "B:6",
     "B:7",
     "B:8",
     "B:9"
    ],
-   "note": "基本滤波/极点模型属于信号与系统，独立 DSP 算法设计与定点实现是选读。"
+   "note": "Basic filtering/pole models belong to signals and systems; standalone DSP algorithm design and fixed-point implementation are optional reading."
   },
   {
-   "topic": "语音/图像的传统方法共享这些基础",
+   "topic": "Traditional speech and image methods share these foundations",
    "refs": [
     "A:12.4",
     "B:6"
    ],
-   "note": "导览图只到公共基础这一层：DFT/FFT 与滤波器结构是语音、图像传统处理流程（分帧谱分析、MFCC 前的频带滤波、图像卷积/变换）共用的部分；具体的语音与图像处理流程分别属于后续节点，两份来源都没有对应章。"
+   "note": "The guide only goes up to the shared foundation layer: DFT/FFT and filter structures are the parts shared by traditional speech and image processing pipelines (framed spectral analysis, filterbanks before MFCC, image convolution/transforms); specific speech and image processing pipelines belong to subsequent nodes, and neither source has corresponding chapters."
   }
  ],
- "omitted": "A 未收的章：1（导论）、4（傅里叶级数）、7（拉普拉斯变换）、8 与 13（状态变量）、以及第 6 章的调制部分（6.5–6.6）——傅里叶级数与拉普拉斯变换对本节点“LTI-采样-卷积-频域-数字滤波”主线是旁支，状态变量与调制属控制/通信节点的范围。B 只收第 5–9 章，多速率处理（第 10 章）与应用实例（第 11 章）未收。",
+ "omitted": "Omitted chapters from A: 1 (introduction), 4 (Fourier series), 7 (Laplace transform), 8 and 13 (state variables), and the modulation part of Chapter 6 (6.5-6.6) -- Fourier series and Laplace transforms are side branches relative to this node's main line of \"LTI - sampling - convolution - frequency domain - digital filtering\", while state variables and modulation belong to control/communication nodes. From B, only Chapters 5-9 were included; multirate processing (Chapter 10) and application examples (Chapter 11) were omitted.",
  "notes": "收窄为信号与系统一门课。数字滤波器设计、FFT 优化与定点 DSP 工程是可选延伸；导览中的 DSP 补充分支不作为点亮门槛。",
  "checked": {
   "date": "2026-11-01",

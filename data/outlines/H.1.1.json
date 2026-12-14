@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/enhancements/fy0636/2003066178-t.html"
    ],
-   "why": "模拟电子学的标准本科教材（第 5 版），出版社提供的详目细到三级：第 1 章讲信号、放大器模型与频率响应（含单时间常数网络，即 RC/RL），第 2 章讲运放，第 7 章讲差分与多级放大器，第 9 章讲运放内部与 A/D、D/A 转换器，第 12 章讲滤波器，正好对上节点简介的放大器、运放、滤波、ADC/DAC 四块，且是章→节两层结构。"
+   "why": "Standard undergraduate textbook for analog electronics (5th edition); the publisher's detailed TOC goes down to three levels: Chapter 1 covers signals, amplifier models, and frequency response (including single-time-constant networks, i.e., RC/RL), Chapter 2 covers op-amps, Chapter 7 covers differential and multistage amplifiers, Chapter 9 covers op-amp internals and A/D and D/A converters, and Chapter 12 covers filters, matching the four blocks (amplifiers, op-amps, filtering, ADC/DAC) in the node overview with a two-level chapter -> section structure."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/video_galleries/lecture-videos/"
    ],
-   "why": "补 Sedra 不讲的基础电路分析：集总抽象、KVL/KCL 节点法、叠加与戴维南/诺顿等效，以及电容与一阶系统。"
+   "why": "Supplements foundational circuit analysis not covered by Sedra: lumped abstraction, KVL/KCL node method, superposition and Thevenin/Norton equivalents, and capacitors and first-order systems."
   }
  ],
  "outline": [
@@ -294,7 +294,7 @@
  ],
  "coverage": [
   {
-   "topic": "电路定律",
+   "topic": "Circuit Laws",
    "refs": [
     "B:Lecture 1",
     "B:Lecture 2",
@@ -309,7 +309,7 @@
    ]
   },
   {
-   "topic": "放大器",
+   "topic": "Amplifiers",
    "refs": [
     "A:1.4",
     "A:1.5",
@@ -318,7 +318,7 @@
    ]
   },
   {
-   "topic": "运放",
+   "topic": "Operational Amplifiers",
    "refs": [
     "A:2.1",
     "A:2.2",
@@ -327,7 +327,7 @@
    ]
   },
   {
-   "topic": "滤波",
+   "topic": "Filtering",
    "refs": [
     "A:12.1",
     "A:12.3",
@@ -336,12 +336,12 @@
    ]
   },
   {
-   "topic": "噪声",
+   "topic": "Noise",
    "refs": [],
-   "note": "Sedra & Smith 只在第 8 章 8.2.3“Noise Reduction”里讲负反馈降噪，没有器件噪声（热噪声、散粒噪声、噪声系数、噪声预算）的专门章节；本轮查过的 Agarwal & Lang（6.002 的教材）与 6.002 讲义都没有噪声专章，故不硬凑。"
+   "note": "Sedra & Smith only covers noise reduction via negative feedback in Chapter 8 (8.2.3 \"Noise Reduction\"), with no dedicated chapter on device noise (thermal noise, shot noise, noise figure, noise budget); neither Agarwal & Lang (the 6.002 textbook) nor the 6.002 lecture notes checked in this round have a dedicated noise chapter, so nothing is forced."
   },
   {
-   "topic": "ADC/DAC接口",
+   "topic": "ADC/DAC Interfaces",
    "refs": [
     "A:9.7",
     "A:9.8",
@@ -349,7 +349,7 @@
    ]
   }
  ],
- "omitted": "主来源 A 未收的章：3（二极管）、4（MOSFET）、5（BJT）、6（单级集成电路放大器）、8（反馈）、10（CMOS 数字逻辑电路）、11（存储器与先进数字电路）——器件物理与数字侧分别属于 H.2.5、H.2.2 与 H.1.2 的范围；第 12 章的 12.11（调谐放大器）与 12.8（单运放双二次滤波器）是射频/实现细节，未收。B 只收第 1–3 讲与第 12 讲，其余讲次（受控源、MOSFET 放大器、正弦稳态、阻抗、滤波器、运放电路、能量与功率等）与 A 重复，删掉。",
+ "omitted": "Omitted chapters in primary source A: 3 (diodes), 4 (MOSFETs), 5 (BJTs), 6 (single-stage IC amplifiers), 8 (feedback), 10 (CMOS digital logic circuits), 11 (memory and advanced digital circuits) -- device physics and digital circuits belong to H.2.5, H.2.2, and H.1.2 respectively; 12.11 (tuned amplifiers) and 12.8 (single-op-amp biquad filters) in Chapter 12 are RF/implementation details and were omitted. From B, only Lectures 1-3 and Lecture 12 were included; remaining lectures (dependent sources, MOSFET amplifiers, sinusoidal steady state, impedance, filters, op-amp circuits, energy and power, etc.) duplicate A and were removed.",
  "notes": "本轮换源：6.002 的讲义页没有分节标题（Lecture Notes 页只有 LEC/TOPICS 两列，每讲一行），所以按“换一本标准教材”的做法把主来源换成 Sedra & Smith。A 的目录抄自 Library of Congress 书目页上的“DETAILED TABLE OF CONTENTS”，该页注明目录数据由出版社提供，是 Sedra & Smith 第 5 版的完整三级目录（章→节→小节）。B 的逐讲标题仍取自 OCW 6.002 的 Lecture Videos 页（第一轮已核对），这 4 讲在 OCW 页面上没有讲内小节，只能是单层分支。",
  "checked": {
   "date": "2026-11-01",

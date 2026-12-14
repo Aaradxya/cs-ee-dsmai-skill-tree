@@ -23,7 +23,7 @@
     "https://www.cs.cmu.edu/~15414/f18/lectures/21-ctl.pdf",
     "https://www.cs.cmu.edu/~15414/f18/lectures/22-ctl-checking.pdf"
    ],
-   "why": "节点现有英文资源；Schedule 页逐讲讲契约（Contracts）、动态逻辑与循环不变量、谓词变换器，再一路到 LTL/CTL 模型检查与有界模型检查，正好覆盖契约、Hoare 逻辑、不变式、时序逻辑与状态空间几条线。本轮把每次课的 Lecture Notes（逐节写本，每讲 3–9 个编号小节）的节标题抄成分支的 items；Fall 2026 的 LTL / LTL 模型检查 / 分支时间 / CTL / 软件与有界模型检查几次课没有挂讲义，改用同一门课 Fall 2017、Fall 2018 的对应讲次讲义。"
+   "why": "Existing English learning resource for the node; the Schedule page progresses lecture-by-lecture through Contracts, dynamic logic and loop invariants, and predicate transformers, and then through LTL/CTL model checking and bounded model checking, covering contracts, Hoare logic, invariants, temporal logic, and state spaces. In this round, section titles from each lecture's Lecture Notes (written section-by-section, 3-9 numbered subsections per lecture) are transcribed as branch items; Fall 2026 lacks posted notes for LTL / LTL model checking / branching time / CTL / software and bounded model checking, so the corresponding lecture notes from Fall 2017 and Fall 2018 of the same course are used instead."
   },
   {
    "key": "B",
@@ -38,7 +38,7 @@
     "https://www.cs.cmu.edu/~aldrich/courses/17-355/notes/notes04-dataflow-examples.pdf",
     "https://www.cs.cmu.edu/~aldrich/courses/17-355/notes/notes06-widening-collecting.pdf"
    ],
-   "why": "补抽象解释：A 只到谓词变换器，没有抽象解释。CMU 的程序分析课把抽象解释当作整门课的理论主线（数据流分析框架、收集语义、区间抽象域、拓宽），讲义是分节写本。"
+   "why": "Supplements abstract interpretation: A stops at predicate transformers without abstract interpretation. CMU's program analysis course uses abstract interpretation as the theoretical backbone of the entire course (dataflow analysis framework, collecting semantics, interval abstract domain, widening), with lecture notes written in sections."
   }
  ],
  "outline": [
@@ -579,14 +579,14 @@
  ],
  "coverage": [
   {
-   "topic": "契约",
+   "topic": "Contracts",
    "refs": [
     "A:#1",
     "A:#2"
    ]
   },
   {
-   "topic": "Hoare逻辑",
+   "topic": "Hoare Logic",
    "refs": [
     "A:#3",
     "A:#4",
@@ -594,7 +594,7 @@
    ]
   },
   {
-   "topic": "不变式",
+   "topic": "Invariants",
    "refs": [
     "A:#4",
     "A:#5",
@@ -602,7 +602,7 @@
    ]
   },
   {
-   "topic": "抽象解释",
+   "topic": "Abstract Interpretation",
    "refs": [
     "B:#1",
     "B:#2",
@@ -610,7 +610,7 @@
    ]
   },
   {
-   "topic": "时序逻辑与状态空间",
+   "topic": "Temporal Logic and State Spaces",
    "refs": [
     "A:#8",
     "A:#9",
@@ -620,7 +620,7 @@
    ]
   }
  ],
- "omitted": "主来源 Fall 2026 共 22 个主题，只收了 12 讲：Introduction、Data Structures、Arrays and Ghosts、Arrays、Semantics in Why3、Project Day、Real World Verification、Final Review 是工具、作业与复习课；Sequent Calculus、Certificates、Resolution、Equality and Uninterpreted Functions、Theory Combination 属 F.2.4（自动定理证明）。补充来源 17-355 只取抽象解释相关的三份讲义（数据流分析框架、收集语义/区间分析、拓宽），其余（表示、过程间分析、别名分析、符号执行、动态分析、Soot 工具课）超出本节点。",
+ "omitted": "Out of 22 topics in primary source Fall 2026, only 12 lectures were included: Introduction, Data Structures, Arrays and Ghosts, Arrays, Semantics in Why3, Project Day, Real World Verification, and Final Review are tools, assignments, and review sessions; Sequent Calculus, Certificates, Resolution, Equality and Uninterpreted Functions, and Theory Combination belong to F.2.4 (automated theorem proving). From supplementary source 17-355, only three notes related to abstract interpretation (dataflow analysis framework, collecting semantics/interval analysis, widening) were taken; the rest (representations, interprocedural analysis, alias analysis, symbolic execution, dynamic analysis, Soot tooling) exceed this node.",
  "notes": "A 的 Schedule 页只有日期无讲次号、B 的页面只有日期，故分支与节标题的 ref 留空，coverage 用 A:#n / B:#n。本轮给 12 个 A 分支和 3 个 B 分支都补了讲内编号小节。Fall 2026 的 Linear Temporal Logic、LTL Model Checking、Branching Time Properties、CTL Model Checking、Software and Bounded Model Checking 五次课在 Schedule 上没有 [pdf] 链接，因此这五讲的 items 取自同一门课 Fall 2017（15-temporal、18-ltl、19-software）与 Fall 2018（21-ctl、22-ctl-checking）的对应讲义，都已收进 A 的 toc_urls。A 里没有独立的“Hoare 逻辑”一讲，Hoare 三元组与最弱前置条件分别落在 Dynamic Logic、Loops、Predicate Transformers 三讲（后者的第 2 节就叫 Hoare Triples）。LTL 两讲的原文是 “B ¨ uchi automata”（ä 被 PDF 拆成 ¨+u），已按正确拼写 Büchi 录入，核对结果是 fuzzy。",
  "checked": {
   "date": "2026-11-01",

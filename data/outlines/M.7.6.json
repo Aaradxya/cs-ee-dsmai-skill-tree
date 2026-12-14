@@ -35,7 +35,7 @@
     "https://oyc.yale.edu/economics/econ-159/lecture-23",
     "https://oyc.yale.edu/economics/econ-159/lecture-24"
    ],
-   "why": "节点现有英文资源：耶鲁公开课的 24 讲逐讲主题，覆盖 Nash 均衡、混合策略、逆向归纳、子博弈完美、重复博弈、信号与拍卖；OYC 每一讲的页面还给出讲内分章（Lecture Chapters），可以逐讲抄成节级结构。"
+   "why": "Existing English learning resource for the node: 24 lecture-by-lecture topics of the Yale Open Course covering Nash equilibrium, mixed strategies, backward induction, subgame perfection, repeated games, signaling, and auctions; each OYC lecture page also lists Lecture Chapters within the lecture, which can be transcribed lecture-by-lecture into a section-level structure."
   },
   {
    "key": "B",
@@ -47,7 +47,7 @@
    "toc_urls": [
     "https://web.stanford.edu/~jacksonm/mechtheo.pdf"
    ],
-   "why": "补“机制设计”：ECON 159 只有最后一讲讲拍卖，没有揭示原理、Gibbard-Satterthwaite、Groves 机制等机制设计主干；这是作者主页公开的 EOLSS 综述，章节结构完整。"
+   "why": "Supplements \"mechanism design\": ECON 159 only covers auctions in its final lecture without covering the revelation principle, Gibbard-Satterthwaite, Groves mechanisms, or the rest of the mechanism design backbone; this is an EOLSS survey publicly available on the author's homepage with a complete chapter structure."
   }
  ],
  "outline": [
@@ -912,7 +912,7 @@
  ],
  "coverage": [
   {
-   "topic": "均衡",
+   "topic": "Equalization",
    "refs": [
     "A:Lecture 5",
     "A:Lecture 9",
@@ -920,17 +920,17 @@
    ]
   },
   {
-   "topic": "机制设计入门",
+   "topic": "Introduction to Mechanism Design",
    "refs": [
     "A:Lecture 13",
     "A:Lecture 24",
     "B:3.1",
     "B:3.6"
    ],
-   "note": "先掌握激励与二价拍卖；完整实施理论为 D4 选读。"
+   "note": "First master incentives and second-price auctions; full implementation theory is optional reading in D4."
   },
   {
-   "topic": "博弈中的效用与逆向归纳",
+   "topic": "Utility and Backward Induction in Games",
    "refs": [
     "A:Lecture 1",
     "A:Lecture 4",
@@ -940,7 +940,7 @@
    ]
   },
   {
-   "topic": "重复与不完全信息博弈",
+   "topic": "Repeated and Incomplete-Information Games",
    "refs": [
     "A:Lecture 21",
     "A:Lecture 22",
@@ -949,7 +949,7 @@
    ]
   }
  ],
- "omitted": "ECON 159 不收每讲的行政与回顾性分章（L1 的“(Administrative Issues)”与“Lesson Recap”）以及两次考试（Midterm/Final）与作业；B（Jackson 综述）只收第 3–5 节，第 1–2 节（导论与一般机制设计设定）与 3.8–3.10、4.6–4.7 的专门小节（大数近似效率、Groves 机制缺乏个体理性、低效决策、相关类型、相互依赖估值）以及 Bibliography/Glossary 未收；C（SEP 条目）只收效用、实际决策与序贯决策三章，第 1 章（偏好与前景）、第 4 章（EU 的更广意义）、第 5 章（对 EU 的挑战：风险与后悔、完备性、灾难性风险、无意识）与第 7 章结论未收。",
+ "omitted": "From ECON 159, administrative and review sub-parts of each lecture (\"(Administrative Issues)\" and \"Lesson Recap\" in L1), the two exams (Midterm/Final), and homework were omitted; from B (Jackson survey), only Sections 3-5 were included, omitting Sections 1-2 (introduction and general mechanism design setting), specialized subsections 3.8-3.10 and 4.6-4.7 (large-population approximate efficiency, lack of individual rationality in Groves mechanisms, inefficient decisions, correlated types, interdependent valuations), and Bibliography/Glossary; from C (SEP entry), only three chapters on utility, actual decision-making, and sequential decision-making were included, omitting Chapter 1 (preferences and prospects), Chapter 4 (broader significance of EU), Chapter 5 (challenges to EU: risk and regret, completeness, catastrophic risk, unawareness), and Chapter 7 conclusion.",
  "notes": "博弈论的统一主线是策略互动。效用与序贯选择限定于博弈，不包含单人决策理论的完整公理体系。",
  "checked": {
   "date": "2026-11-01",

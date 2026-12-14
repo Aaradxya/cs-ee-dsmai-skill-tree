@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ptgmedia.pearsoncmg.com/images/9780321399526/samplepages/0321399528.pdf"
    ],
-   "why": "本科图形学标准教材，Pearson 官方公开的样章 PDF 里带完整目录（章→节→小节三层），按本节点的六个知识点取章：几何表示（样条与网格）、变换（二维/三维变换、相机）、光栅化（光线投射与光栅化、可见性判定）、光照（光、材质与散射）、渲染（光传输、实践中的渲染）、动画与物理仿真（Motion 的动力学），每个知识点都能落到具体小节。"
+   "why": "Standard undergraduate graphics textbook; Pearson's publicly available sample chapter PDF includes the complete TOC (three levels: chapter -> section -> subsection). Chapters are selected according to this node's six knowledge points: geometric representation (splines and meshes), transformations (2D/3D transformations, cameras), rasterization (ray casting and rasterization, visibility determination), lighting (light, materials, and scattering), rendering (light transport, rendering in practice), and animation and physical simulation (dynamics of Motion), mapping each knowledge point to specific subsections."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://cs184.eecs.berkeley.edu/sp24"
    ],
-   "why": "节点现有的英文课程，保留为上课、作业与项目的入口：它的 15 讲主题（Transforms、Rasterization、Bezier、Ray Tracing、Radiometry、Monte Carlo、Path Tracing、Material、Simulation、Animation）与 A 的章一一对应，讲内没有可抄的节标题，故不再单独列分支。"
+   "why": "The node's existing English course, kept as the entry point for lectures, assignments, and projects: its 15 lecture topics (Transforms, Rasterization, Bezier, Ray Tracing, Radiometry, Monte Carlo, Path Tracing, Material, Simulation, Animation) correspond one-to-one with A's chapters, and there are no transcribable section titles inside the lectures, so no separate branch is listed."
   }
  ],
  "outline": [
@@ -482,7 +482,7 @@
  ],
  "coverage": [
   {
-   "topic": "几何表示",
+   "topic": "Geometric Representation",
    "refs": [
     "A:22",
     "A:22.2",
@@ -494,7 +494,7 @@
    ]
   },
   {
-   "topic": "变换",
+   "topic": "Transforms",
    "refs": [
     "A:10.3",
     "A:10.4",
@@ -506,7 +506,7 @@
    ]
   },
   {
-   "topic": "光栅化",
+   "topic": "Rasterization",
    "refs": [
     "A:15.6",
     "A:15.7",
@@ -517,7 +517,7 @@
    ]
   },
   {
-   "topic": "光照",
+   "topic": "Illumination / Lighting",
    "refs": [
     "A:26.2",
     "A:26.7",
@@ -527,7 +527,7 @@
    ]
   },
   {
-   "topic": "渲染",
+   "topic": "Rendering",
    "refs": [
     "A:29.4",
     "A:29.7",
@@ -537,7 +537,7 @@
    ]
   },
   {
-   "topic": "动画与物理仿真",
+   "topic": "Animation and Physics Simulation",
    "refs": [
     "A:35.4",
     "A:35.5",
@@ -547,7 +547,7 @@
    ]
   }
  ],
- "omitted": "A 共 38 章，只取与节点六个知识点直接对应的 14 章。未收：1–6 章（导论、WPF 二维绘图、Dürer 渲染器、二维测试框架、视觉感知、固定功能三维与层次建模——多为平台/API 或感知基础）、7–9 章（二维/三维几何数学、图形形状描述、网格上的函数）、12 章（变换库）、14 章（标准近似与表示）、16 章（实时三维平台综述）、17 章（图像表示与合成）、19 章（图像缩放）、21 章（交互技术）、23–24 章（细分曲面、隐式形状表示）、28 章（颜色）、30–31 章（概率与蒙特卡洛积分、渲染方程的理论解法）、33–34 章（着色器、表现型渲染）、37–38 章（空间数据结构、现代图形硬件）；各章 Exercises、Discussion and Further Reading 与书末 List of Principles、Bibliography 亦未收。",
+ "omitted": "Out of 38 chapters in A, only 14 chapters directly corresponding to the node's six topics were included. Omitted: Chapters 1-6 (introduction, 2D drawing in WPF, Durer renderer, 2D testbed, visual perception, fixed-function 3D and hierarchical modeling -- mostly platform/API or perceptual foundations), Chapters 7-9 (2D/3D geometric math, shape descriptions, functions on meshes), Chapter 12 (transformation library), Chapter 14 (standard approximations and representations), Chapter 16 (overview of real-time 3D platforms), Chapter 17 (image representation and compositing), Chapter 19 (image scaling), Chapter 21 (interaction techniques), Chapters 23-24 (subdivision surfaces, implicit shape representations), Chapter 28 (color), Chapters 30-31 (probability and Monte Carlo integration, theoretical solutions to the rendering equation), Chapters 33-34 (shaders, expressive rendering), Chapters 37-38 (spatial data structures, modern graphics hardware); end-of-chapter Exercises, Discussion and Further Reading, and the back-matter List of Principles and Bibliography were also omitted.",
  "notes": "本轮按“目录太平”的第 2 种做法换主来源：CS184 的讲页只有讲次主题，幻灯片 PDF 虽有少量分节页，但没有可成体系照抄的节标题，因此换成同主题的本科标准教材（Pearson 官方公开样章 PDF 内含完整三层目录，不是盗版镜像）。原 15 个 CS184 分支没有保留为分支：其主题（Transforms/Rasterization/Bezier/Ray Tracing/Radiometry/Monte Carlo/Path Tracing/Material/Simulation/Animation）全部被 A 更细的节覆盖（Transforms→10–13、Rasterization→15/36、Bezier→22、Mesh→25、Radiometry→26、Monte Carlo→29.7/29.8、Path Tracing→32.5、Material→27、Simulation/Animation→35），重复列出会翻倍；CS184 仍留在 sources 里作为上课与作业入口。A 的 ref 用书内节号；第 30 章（概率与蒙特卡洛积分）未单列分支，其内容并入 29.7“求解渲染方程”的说明。",
  "checked": {
   "date": "2026-11-01",

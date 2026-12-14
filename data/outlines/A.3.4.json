@@ -12,7 +12,7 @@
     "https://cseweb.ucsd.edu/~jmcauley/pml/",
     "https://cseweb.ucsd.edu/~jmcauley/pml/pml_book.pdf"
    ],
-   "why": "节点“现有英文学习资源”CSE 158/258 的指定教材就是这本（作者 Julian McAuley 在 UCSD 主页上公开整本草稿 PDF）；课程主页的课表把每个主题直接对到本书章节（ch.4–6 推荐系统、ch.7 时序）。这里抄作者公开 PDF 里的详细目录，取第 4 章（协同过滤与图方法）、第 5 章（矩阵分解、隐式反馈与排序、检索、离线评测）、第 6 章（因子分解机、冷启动、上下文特征）。"
+   "why": "The assigned textbook for the node's \"existing English learning resource\" CSE 158/258 is this book (author Julian McAuley publishes the full draft PDF on his UCSD homepage); the course schedule maps each topic directly to book chapters (ch. 4-6 recommender systems, ch. 7 time series). Here the detailed TOC from the author's public PDF is transcribed for Chapter 4 (collaborative filtering and graph methods), Chapter 5 (matrix factorization, implicit feedback and ranking, retrieval, offline evaluation), and Chapter 6 (factorization machines, cold start, contextual features)."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://link.springer.com/content/pdf/bfm:978-3-319-29659-3/1"
    ],
-   "why": "补“多目标与在线实验”：主来源 A 只在 5.4.4 提一句“准确率之外的指标”，没有在线评测（在线实验/A-B）与多目标评价体系的章。补充分支取出版社公开前置页里第 7 章 Evaluating Recommender Systems 的在线评测小节（7.2.2 Online Evaluation）与“评测设计目标”一节（覆盖、新颖性、多样性、鲁棒性等准确率之外的多个目标）。"
+   "why": "Supplements \"multi-objective and online experiments\": primary source A only mentions \"metrics beyond accuracy\" briefly in 5.4.4, with no chapters on online evaluation (online experiments/A-B) or multi-objective evaluation frameworks. The supplementary branch takes the online evaluation subsection (7.2.2 Online Evaluation) and the \"Evaluation Design Goals\" section (coverage, novelty, diversity, robustness, and other objectives beyond accuracy) from Chapter 7 Evaluating Recommender Systems in the publisher's public front matter."
   }
  ],
  "outline": [
@@ -329,7 +329,7 @@
  ],
  "coverage": [
   {
-   "topic": "召回/排序",
+   "topic": "Retrieval / Ranking",
    "refs": [
     "A:5.6",
     "A:5.2",
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "topic": "协同过滤",
+   "topic": "Collaborative Filtering",
    "refs": [
     "A:4.3",
     "A:4.3.1",
@@ -348,7 +348,7 @@
    ]
   },
   {
-   "topic": "上下文",
+   "topic": "Context",
    "refs": [
     "A:6.1",
     "A:6.6",
@@ -357,12 +357,12 @@
    ]
   },
   {
-   "topic": "反馈偏差",
+   "topic": "Feedback Bias",
    "refs": [],
-   "note": "两个来源都没有专门讲位置偏差/曝光偏差的小节：A 的 5.2 讲隐式反馈（点击日志）与排序模型、5.2.1 讲样本重加权，B 的 7.6 讲评测指标会被“做局”（evaluation gaming），都只是相关而非专门章节；纠偏方法（逆倾向加权、随机曝光）需另找资料，故不挂 ref。"
+   "note": "Neither source has a dedicated subsection on position bias or exposure bias: 5.2 of A covers implicit feedback (click logs) and ranking models with sample reweighting in 5.2.1, and 7.6 of B covers evaluation gaming, both of which are only related rather than dedicated sections; debiasing methods (inverse propensity weighting, randomized exposure) require external sources, so no ref is attached."
   },
   {
-   "topic": "多目标",
+   "topic": "Multi-Objective",
    "refs": [
     "B:7.3",
     "B:7.3.2",
@@ -372,14 +372,14 @@
    ]
   },
   {
-   "topic": "在线实验",
+   "topic": "Online Experiments",
    "refs": [
     "B:7.2.2",
     "B:7.2.1"
    ]
   }
  ],
- "omitted": "主来源 A（PML）只收第 4–6 章：第 1 章（导论与课程规划）、第 2–3 章（回归、分类与学习流水线，属机器学习基础）、第 7 章及以后（时序模型、文本、视觉、部署风险）与其它节点或本节点简介关系较远；第 5、6 章里偏工程/库操作的小节（5.8 Recommender Systems in Python with Surprise and Implicit 及其子节）、6.3 多边平台推荐、6.4 群体与社会化推荐、6.5 价格动态、6.7 在线广告，以及各章的 Exercises、Bibliographic Notes、Summary 未收。补充来源 B（Aggarwal）只取第 7 章，其余章（邻域/模型/内容/知识/集成/上下文/时序/网络/社交/抗攻击等推荐方法）与 A 重叠或超出本节点简介；7.4、7.5、7.7–7.9（离线评测设计与准确率指标、小结、文献注记、习题）未收。",
+ "omitted": "From primary source A (PML), only Chapters 4-6 were included: Chapter 1 (introduction and course plan), Chapters 2-3 (regression, classification, and learning pipelines -- ML basics), and Chapters 7 onward (time-series models, text, vision, deployment risks) belong to other nodes or are tangential to this node summary; engineering/library-focused subsections in Chapters 5-6 (5.8 Recommender Systems in Python with Surprise and Implicit and its subsections), 6.3 multisided platform recommendation, 6.4 group and social recommendation, 6.5 price dynamics, 6.7 online advertising, as well as chapter Exercises, Bibliographic Notes, and Summary were omitted. From supplementary source B (Aggarwal), only Chapter 7 was taken, as remaining chapters (neighborhood/model/content/knowledge/ensemble/context/temporal/network/social/attack-resistant recommendation methods) overlap A or exceed this node summary; 7.4, 7.5, and 7.7-7.9 (offline evaluation design and accuracy metrics, summary, bibliographic notes, exercises) were omitted.",
  "notes": "A 的 PDF 是 Cambridge 出版前的作者公开草稿，目录里的“Deﬁnition”“Classiﬁcation”等连字已按正常拼写抄写；5.3.3 原文标题把 Approaches 拼成 Apporaches，为避免误抄已略去该条。B 是研究生层次教材，仅用作“在线实验/多目标评测”这一补充分支，主来源仍是课程指定的本科/研究生共用教材 PML。",
  "checked": {
   "date": "2026-11-01",

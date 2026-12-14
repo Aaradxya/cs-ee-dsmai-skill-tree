@@ -15,7 +15,7 @@
     "https://otexts.com/fpp3/expsmooth.html",
     "https://otexts.com/fpp3/arima.html"
    ],
-   "why": "节点“现有英文学习资源”本身：OTexts 免费在线的预测学标准教材，自相关、预测流程与评价、指数平滑的 innovations 状态空间、ARIMA 四块合起来正好是节点的时间序列半边。"
+   "why": "The node's \"existing English learning resource\" itself: the standard forecasting textbook freely online on OTexts, where autocorrelation, forecasting workflow and evaluation, innovations state space for exponential smoothing, and ARIMA together form the time-series half of the node."
   }
  ],
  "outline": [
@@ -234,7 +234,7 @@
  ],
  "coverage": [
   {
-   "topic": "自相关与平稳性",
+   "topic": "Autocorrelation and Stationarity",
    "refs": [
     "A:2.8",
     "A:2.7",
@@ -242,7 +242,7 @@
    ]
   },
   {
-   "topic": "预测方法与评价",
+   "topic": "Forecasting Methods and Evaluation",
    "refs": [
     "A:5",
     "A:5.2",
@@ -250,28 +250,28 @@
    ]
   },
   {
-   "topic": "指数平滑",
+   "topic": "Exponential Smoothing",
    "refs": [
     "A:8"
    ]
   },
   {
-   "topic": "ARIMA 模型",
+   "topic": "ARIMA Models",
    "refs": [
     "A:9"
    ]
   },
   {
-   "topic": "状态空间形式的预测",
+   "topic": "State-Space Forecasting",
    "refs": [
     "A:8.5",
     "A:8.6",
     "A:9.10"
    ],
-   "note": "A 讲的是指数平滑的 innovations 状态空间形式，没有 Kalman 滤波/动态线性模型那一套一般状态空间方法。"
+   "note": "A covers the innovations state-space formulation of exponential smoothing, not general state-space methods such as Kalman filtering or dynamic linear models."
   }
  ],
- "omitted": "A 只收了第 2、5、8、9 章。第 1 章（入门）、第 3 章（时序分解）、第 4 章（时序特征）、第 6 章（判断预测）、第 7 章（时序回归）、第 10 章（动态回归）、第 11 章（分层预测）、第 12 章（复杂季节性、Prophet、VAR、神经网络）、第 13 章（实践问题）与各附录未收；各章末尾的 Exercises 与 Further reading 小节也未收。",
+ "omitted": "From A, only Chapters 2, 5, 8, and 9 were included. Chapter 1 (getting started), Chapter 3 (time series decomposition), Chapter 4 (time series features), Chapter 6 (judgmental forecasts), Chapter 7 (time series regression), Chapter 10 (dynamic regression), Chapter 11 (hierarchical forecasting), Chapter 12 (complex seasonality, Prophet, VAR, neural networks), Chapter 13 (practical issues), and all appendices were omitted; end-of-chapter Exercises and Further reading subsections were also omitted.",
  "notes": "A 的目录只在每章页面侧栏给出，本导览图的分支标题取自首页目录、小节标题取自各章页面（toc_urls 里四个章节 URL）。 2026-11-01 排队论部分拆到新技能 M.6.6。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://docs.nvidia.com/cuda/archive/12.0.0/cuda-c-programming-guide/index.html"
    ],
-   "why": "主来源换成厂商官方编程指南（章 → 节两层）：第 2 章编程模型（核函数、线程层次、存储层次）、第 4 章硬件实现（SIMT 与硬件多线程）、第 5 章性能准则（总体优化策略、最大化利用率、最大化存储器吞吐、最大化指令吞吐、减少内存抖动），核函数、访存、同步、带宽四个知识点都能落到节级；这是 GPU 编程唯一有官方权威目录的来源。"
+   "why": "Switched primary source to the vendor's official programming guide (two levels: chapter -> section): Chapter 2 Programming Model (kernels, thread hierarchy, memory hierarchy), Chapter 4 Hardware Implementation (SIMT and hardware multithreading), and Chapter 5 Performance Guidelines (overall optimization strategy, maximize utilization, maximize memory throughput, maximize instruction throughput, minimize memory thrashing). All four knowledge points—kernels, memory access, synchronization, and bandwidth—map to the section level; this is the only GPU programming source with an authoritative official TOC."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://gfxcourses.stanford.edu/cs149/fall25"
    ],
-   "why": "节点现有英文学习资源，保留它补官方指南不讲的算法层优化：DNN 算子在 GPU 上的高效评测（层融合、算子融合）与三次 CUDA 作业（渲染器、融合 Conv+MaxPool、最快 kernel）。"
+   "why": "Existing English learning resource for the node, retained to supplement algorithm-level optimizations not covered by the official guide: efficient evaluation of DNN operators on GPUs (layer fusion, operator fusion) and three CUDA assignments (renderer, fused Conv+MaxPool, fastest kernel)."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://link.springer.com/content/pdf/bfm:978-3-642-37801-0/1"
    ],
-   "why": "补教材视角的 GPU 章：第 7 章按“GPU 体系结构 → CUDA 入门 → 同步与共享内存 → 线程调度 → 高效访存与分块 → OpenCL”排列，把官方指南里散落在各节的分块（tiling）与调度讲成一条线。"
+   "why": "Supplements a textbook-perspective GPU chapter: Chapter 7 is arranged as \"GPU architecture -> CUDA intro -> synchronization and shared memory -> thread scheduling -> efficient memory access and tiling -> OpenCL,\" pulling together tiling and scheduling—which are scattered across sections in the official guide—into a single line."
   }
  ],
  "outline": [
@@ -210,7 +210,7 @@
  ],
  "coverage": [
   {
-   "topic": "核函数",
+   "topic": "Kernel Functions",
    "refs": [
     "A:2.1",
     "A:2.2",
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "topic": "访存",
+   "topic": "Memory Access",
    "refs": [
     "A:2.3",
     "A:5.3",
@@ -230,23 +230,23 @@
    ]
   },
   {
-   "topic": "同步",
+   "topic": "Synchronization",
    "refs": [
     "A:2.2",
     "A:5.4",
     "C:7.3"
    ],
-   "note": "A 把同步拆在 2.2 线程层次（__syncthreads 与块内同步）和 5.4.3 Synchronization Instruction（未收的三级小节）里，没有独立的“同步”一节；教材 C:7.3 专讲同步与共享内存。"
+   "note": "A splits synchronization across 2.2 thread hierarchy (__syncthreads and intra-block synchronization) and 5.4.3 Synchronization Instruction (an uncollected level-3 subsection), with no standalone \"synchronization\" section; Textbook C:7.3 is dedicated to synchronization and shared memory."
   },
   {
-   "topic": "算子融合",
+   "topic": "Operator Fusion",
    "refs": [
     "B:#2"
    ],
-   "note": "官方指南只讲单个 kernel 的写法与优化，不涉及算子融合；这一项由 CS149 的 DNN 专题与作业 4（Fused Conv+MaxPool）承担。"
+   "note": "The official guide only covers writing and optimizing individual kernels and does not address operator fusion; this topic is handled by the DNN special topic and Assignment 4 (Fused Conv+MaxPool) in CS149."
   },
   {
-   "topic": "带宽与性能剖析",
+   "topic": "Bandwidth and Performance Profiling",
    "refs": [
     "A:5.1",
     "A:5.2",
@@ -258,7 +258,7 @@
    ]
   }
  ],
- "omitted": "A 只收第 2、4、5 章：第 1 章（GPU 与 CUDA 简介）、第 3 章（编程接口：NVCC 编译流程、运行时 API、共享内存与 L2 缓存管理）、第 6 章（支持 CUDA 的 GPU 型号）、第 7 章（C++ 语言扩展）与其后的数学函数、纹理、协作组、CUDA 动态并行等章属于接口参考与扩展特性，不属节点简介里的五个知识点；各节的四级小节（2.2.1 线程块簇、5.2.x、5.3.x、5.4.x）只在必要时参考，未逐条抄。C 只收第 7 章 GPU 部分，第 1–6、8 章见 C.5.1 与 C.5.3 的导览图。B 里没收：Why Parallelism、多核架构、ISPC、数据并行思维、局部性与通信、缓存一致性、同步与内存一致性、细粒度加锁、硬件专用化、数据中心级 AI 应用等讲次（归 C.5.1 或其他节点）。",
+ "omitted": "From A, only Chapters 2, 4, and 5 were included: Chapter 1 (introduction to GPUs and CUDA), Chapter 3 (programming interface: NVCC compilation flow, runtime API, shared memory and L2 cache management), Chapter 6 (CUDA-capable GPU models), Chapter 7 (C++ language extensions), and subsequent chapters on math functions, textures, cooperative groups, CUDA dynamic parallelism, etc. are API references and extended features outside the five topics in the node summary; fourth-level subsections (2.2.1 thread block clusters, 5.2.x, 5.3.x, 5.4.x) were referenced only as needed and not copied verbatim. From C, only Chapter 7 (GPU) was included; Chapters 1-6 and 8 are covered in C.5.1 and C.5.3. From B, omitted were lectures on Why Parallelism, multicore architecture, ISPC, data-parallel thinking, locality and communication, cache coherence, synchronization and memory consistency, fine-grained locking, hardware specialization, datacenter-scale AI applications, etc. (assigned to C.5.1 or other nodes).",
  "notes": "本轮按第二轮第 2 条做法换源。先试第 1 条：CS149 的每讲讲义页（gfxcourses.stanford.edu/cs149/fall25/lecture/*/）只给一行标题加一个 PDF 链接，PDF 里是幻灯片而非分节讲义，读不出可当节标题的结构；15-418 的讲义链接现在跳 CMU 统一身份认证，也读不到。于是把主来源换成 NVIDIA 官方编程指南（官方文档目录，章 → 节），并把同批 C.5.1 用过的教材第 7 章作为补充分支。B 的日程没有讲次编号，分支 ref 留空，coverage 用 B:#1–#3 指分支序号。指南用的是 12.0 归档版：13.x 改版后把性能准则并入了各章，12.0 版仍有完整的第 5 章 Performance Guidelines，节标题更适合做导览。",
  "checked": {
   "date": "2026-11-01",

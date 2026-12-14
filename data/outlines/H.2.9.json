@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/66/04706433/0470643366-91.pdf"
    ],
-   "why": "Wiley 出版（斯坦福 Flynn 与帝国理工 Luk），也是多伦多都会大学 COE838 课程列的第一本教材；出版社公开的目录 PDF 有章→节→小节三层，按系统架构、处理器、存储、互连（含 AMBA 与 NoC）、定制与可重构、应用研究组织，正好对应节点的架构/IP 复用、处理器集成、片上总线、NoC、存储子系统"
+   "why": "Published by Wiley (Flynn at Stanford and Luk at Imperial College), and also the first textbook listed for Toronto Metropolitan University's COE838 course; the publisher's public TOC PDF has three levels (chapter -> section -> subsection) organized by system architecture, processors, memory, interconnects (including AMBA and NoC), custom and reconfigurable logic, and application studies, directly matching the node's architecture/IP reuse, processor integration, on-chip buses, NoC, and memory subsystems."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "http://www.ecb.torontomu.ca/~courses/coe838/lecture-notes.html"
    ],
-   "why": "补主来源没有的 SoC 验证、UVM 方法与 FPGA 原型：课程讲次目录里第 13 讲是 SoC Verification 与 UVM Basics，第 6 讲是 SoC-Platforms and DE1-SoC Design Methods；这是节点“现有英文学习资源”本人的课程站，公开可访问"
+   "why": "Supplements SoC verification, UVM methodology, and FPGA prototyping absent from the primary source: Lecture 13 in the course lecture TOC is SoC Verification and UVM Basics, and Lecture 6 is SoC-Platforms and DE1-SoC Design Methods; this is the course site of the node's own \"existing English learning resource,\" publicly accessible."
   }
  ],
  "outline": [
@@ -389,7 +389,7 @@
  ],
  "coverage": [
   {
-   "topic": "片上系统架构与IP复用",
+   "topic": "SoC Architecture and IP Reuse",
    "refs": [
     "A:1",
     "A:1.7",
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "topic": "处理器与加速器集成",
+   "topic": "Processor and Accelerator Integration",
    "refs": [
     "A:3",
     "A:3.2",
@@ -413,7 +413,7 @@
    ]
   },
   {
-   "topic": "片上总线与AXI协议",
+   "topic": "On-Chip Buses and AXI Protocol",
    "refs": [
     "A:5.3",
     "A:5.3.1",
@@ -421,10 +421,10 @@
     "A:5.4.1",
     "A:5.4.3"
    ],
-   "note": "A 的 AMBA 一节覆盖 AHB/ASB 等标准总线，目录里没有单独列 AXI；AXI 是该节所属 AMBA 家族内的协议，具体到 AXI 的时序细节需要看 B 课程第 10 讲 On-Chip Bus-Interconnection Structures 的讲义"
+   "note": "The AMBA section in A covers standard buses such as AHB/ASB, without listing AXI separately in the TOC; AXI is a protocol within that section's AMBA family, and specific AXI timing details require reading the lecture notes for Lecture 10 On-Chip Bus-Interconnection Structures in course B."
   },
   {
-   "topic": "片上网络",
+   "topic": "Networks-on-Chip",
    "refs": [
     "A:1.6.2",
     "A:5.6",
@@ -439,7 +439,7 @@
    ]
   },
   {
-   "topic": "存储子系统与DMA",
+   "topic": "Storage Subsystems and DMA",
    "refs": [
     "A:4",
     "A:4.3",
@@ -447,18 +447,18 @@
     "A:4.14",
     "A:4.16"
    ],
-   "note": "A 第 4 章讲片上/片外存储子系统、cache 与处理器-存储交互，DMA 没有单独小节，只在 5.3.1 总线仲裁与协议里涉及主设备直接访存"
+   "note": "Chapter 4 of A covers on-chip/off-chip memory subsystems, caches, and processor-memory interaction; DMA has no standalone subsection and only appears in 5.3.1 bus arbitration and protocols regarding master direct memory access."
   },
   {
-   "topic": "时钟与电源域",
+   "topic": "Clock and Power Domains",
    "refs": [
     "A:2.5",
     "A:2.6"
    ],
-   "note": "A 有功耗专节（2.5 Power）与面积-时间-功耗折中，但没有“时钟域/电源域（clock/power domain）”的独立章节；该主题在 B 课程里也没有独立讲次"
+   "note": "A has a dedicated power section (2.5 Power) and area-time-power trade-offs, but no independent chapter on \"clock/power domains\"; this topic also has no standalone lecture in course B."
   },
   {
-   "topic": "软硬件协同设计",
+   "topic": "Hardware-Software Co-Design",
    "refs": [
     "A:1.3",
     "A:1.7.2",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "topic": "SoC验证与原型",
+   "topic": "SoC Verification and Prototyping",
    "refs": [
     "B:#1",
     "B:#2",
@@ -475,7 +475,7 @@
    ]
   }
  ],
- "omitted": "A 只收了与节点相关的 1、2（仅 2.5/2.6）、3、4、5、6、7 章；第 1 章的历史与产品经济学（1.9）、第 2 章的周期时间/面积/缩放/可靠性各节、第 3 章的微架构细节（指令译码、分支预测、超标量）、第 4 章的 cache 组织与 DRAM 细节、第 6 章的实例细节、第 8 章 Autonomous SoC（自主系统）以及各章 Problem Set 未收。B 只收了补缺的三讲。",
+ "omitted": "From A, only Chapters 1, 2 (2.5/2.6 only), 3, 4, 5, 6, and 7 relevant to the node were included; Chapter 1 history and product economics (1.9), Chapter 2 sections on cycle time/area/scaling/reliability, Chapter 3 microarchitecture details (instruction decode, branch prediction, superscalar), Chapter 4 cache organization and DRAM details, Chapter 6 case-study details, Chapter 8 Autonomous SoC, and all chapter Problem Sets were omitted. From B, only three gap-filling lectures were included.",
  "notes": "A 的目录来自 Wiley 出版社的 Contents PDF（media.wiley.com 上 product_data/excerpt 链接），PDF 中的连字（Conﬁ gurability、Speciﬁ cations）与换行已按正确拼写抄写。B 的讲次页只有 13 条讲次、没有讲内小节，所以补充分支只到讲次。",
  "checked": {
   "date": "2026-11-22",

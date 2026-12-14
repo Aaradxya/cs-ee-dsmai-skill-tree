@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://link.springer.com/content/pdf/bfm:978-1-4419-1302-9/1"
    ],
-   "why": "激光原理的经典研究生/高年级教材（Springer 官方前置页 PDF 有章→节→小节完整目录）；受激辐射与粒子数反转、谐振腔与模式、高斯光束、速率方程与增益饱和、调Q与锁模、各类激光器逐条对应，深度符合 D3/D4。"
+   "why": "Classic graduate/senior-undergraduate textbook on laser principles (Springer's official front-matter PDF has a complete chapter -> section -> subsection TOC); stimulated emission and population inversion, resonators and modes, Gaussian beams, rate equations and gain saturation, Q-switching and mode locking, and various laser types correspond point-by-point at a depth fitting D3/D4."
   }
  ],
  "outline": [
@@ -280,7 +280,7 @@
  ],
  "coverage": [
   {
-   "topic": "受激辐射与粒子数反转",
+   "topic": "Stimulated Emission and Population Inversion",
    "refs": [
     "A:1.1",
     "A:2.4",
@@ -288,7 +288,7 @@
    ]
   },
   {
-   "topic": "光学谐振腔与模式",
+   "topic": "Optical Resonators and Modes",
    "refs": [
     "A:5",
     "A:5.2",
@@ -297,14 +297,14 @@
    ]
   },
   {
-   "topic": "高斯光束",
+   "topic": "Gaussian Beams",
    "refs": [
     "A:4.6",
     "A:4.7"
    ]
   },
   {
-   "topic": "增益饱和与激光器速率方程",
+   "topic": "Gain Saturation and Laser Rate Equations",
    "refs": [
     "A:2.8",
     "A:7.2",
@@ -312,14 +312,14 @@
    ]
   },
   {
-   "topic": "调Q与锁模",
+   "topic": "Q-Switching and Mode-Locking",
    "refs": [
     "A:8.4",
     "A:8.6"
    ]
   },
   {
-   "topic": "典型激光器",
+   "topic": "Typical Lasers",
    "refs": [
     "A:9.2",
     "A:9.4",
@@ -327,19 +327,19 @@
    ]
   },
   {
-   "topic": "激光调制与偏转",
+   "topic": "Laser Modulation and Deflection",
    "refs": [],
-   "note": "Svelto 没有电光/声光调制器与光束偏转的专门章节，只在 8.4.2.1 Electro-Optical Q-Switching、8.4.2.3 Acousto-Optic Q-Switches 用到电光/声光效应（属调 Q 方法）；节点现有资源 NPTEL《Introduction to LASER》的 12 周大纲也没有调制与偏转内容，故留空。"
+   "note": "Svelto has no dedicated chapter on electro-optic/acousto-optic modulators and beam deflection, using electro-optic/acousto-optic effects only in 8.4.2.1 Electro-Optical Q-Switching and 8.4.2.3 Acousto-Optic Q-Switches (as Q-switching methods); the 12-week syllabus of the existing node resource NPTEL \"Introduction to LASER\" also lacks modulation and deflection content, so it is left blank."
   },
   {
-   "topic": "激光应用概述",
+   "topic": "Overview of Laser Applications",
    "refs": [
     "A:9.4"
    ],
-   "note": "本书没有独立的应用章，只有 9.4.8 Applications of Semiconductor Lasers 一小节（半导体激光器应用），其余应用散在各章举例中。"
+   "note": "The book has no standalone applications chapter, only a single subsection 9.4.8 Applications of Semiconductor Lasers, with other applications scattered across examples in various chapters."
   }
  ],
- "omitted": "未收第 3 章（分子与半导体的能级与跃迁理论，属发光物理）、第 6 章（泵浦过程：灯泵、放电泵浦细节）、第 11 章（激光束的相干性、方向性、亮度等光束质量专题）、第 12.2 节（多模光束传输）以及各章 Problems、References 和附录 A–I。第 2 章只收与节点相关的节，2.1、2.2、2.6、2.7、2.9、2.10（黑体辐射、非辐射跃迁、简并、光学厚介质衰减）未收。",
+ "omitted": "Omitted were Chapter 3 (energy level and transition theory of molecules and semiconductors, luminescence physics), Chapter 6 (pumping processes: lamp pumping, discharge pumping details), Chapter 11 (beam quality topics: coherence, directionality, brightness of laser beams), Section 12.2 (multimode beam propagation), and chapter Problems, References, and Appendices A-I. From Chapter 2, only sections relevant to the node were included, omitting 2.1, 2.2, 2.6, 2.7, 2.9, and 2.10 (blackbody radiation, non-radiative transitions, degeneracy, attenuation in optically thick media).",
  "notes": "目录取自 Springer 官方 book front matter PDF（Contents 在页 8–15，逐节到小节）；PDF 里的连字与断词（ﬁ/ﬀ、“Hypothesi s”“Gain Saturati on”）已按正确拼写录入。为补“激光调制与偏转”另找过：Cambridge《Lasers and Electro-optics》（assets.cambridge.org 的目录 PDF 猜了两个 ISBN 都是 403）、Wiley《Understanding Lasers》（搜索未找到目录页），均未拿到可打开的目录页；NPTEL 现有课程大纲也不含这部分，故在 coverage 里注明空缺。",
  "checked": {
   "date": "2026-11-22",

@@ -12,7 +12,7 @@
     "https://work.caltech.edu/telecourse",
     "https://work.caltech.edu/library/"
    ],
-   "why": "节点“现有英文学习资源”就是这门 Caltech 公开课。课程主页给出 18 讲的讲题与每讲内容摘要，官方“Topic-by-topic video library”页把同一批视频按主题重排（Bin Model、VC Dimension、Bias-Variance Tradeoff、Learning Curves、Overfitting、Regularization、Validation、Data Snooping、Occam's Razor、Sampling Bias…），每个主题下列出具体视频片段标题，正好当章→节用；其中 Hoeffding/PAC、VC 维与增长函数、偏差-方差分解就是本节点的核心。"
+   "why": "The node's \"existing English learning resource\" is this Caltech open course. The course homepage gives titles and content summaries for all 18 lectures, and the official \"Topic-by-topic video library\" page reorganizes the same videos by topic (Bin Model, VC Dimension, Bias-Variance Tradeoff, Learning Curves, Overfitting, Regularization, Validation, Data Snooping, Occam's Razor, Sampling Bias...), listing specific video segment titles under each topic, which works cleanly as chapter -> section; Hoeffding/PAC, VC dimension and growth functions, and bias-variance decomposition form the core of this node."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
    ],
-   "why": "补两个知识点：经验风险最小化（第 2 章给 ERM 的正式定义与过拟合）与算法稳定性（第 13 章 Regularization and Stability 讲“稳定的学习规则不会过拟合”、Tikhonov 正则作为稳定器）。这本书是作者官方免费发布的教材（剑桥大学出版社授权），入门层 D3 用它合适。"
+   "why": "Supplements two knowledge points: empirical risk minimization (Chapter 2 gives the formal definition of ERM and overfitting) and algorithmic stability (Chapter 13 Regularization and Stability explains \"stable learning rules do not overfit\" and Tikhonov regularization as a stabilizer). This book is freely released by the authors (with Cambridge University Press permission) and fits entry depth D3."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://raw.githubusercontent.com/probml/pml2-book/main/toc2-long-2023-01-19.pdf"
    ],
-   "why": "补分布外泛化：前两个来源都只讲 i.i.d. 情形。本书第 19 章 Beyond the iid assumption 系统讲分布漂移（四种类型）、漂移的检测、对漂移的鲁棒性（数据增广、分布鲁棒优化）、适应漂移（协变量漂移下的加权 ERM、无监督域适应、标签漂移）、多分布学习（域泛化、不变风险最小化）。作者官方站点提供长目录 PDF（MIT Press，CC BY-NC-ND），可核对。"
+   "why": "Supplements out-of-distribution generalization: both previous sources only cover the i.i.d. setting. Chapter 19 Beyond the iid assumption of this book systematically covers distribution shift (four types), shift detection, robustness to shift (data augmentation, distributionally robust optimization), adapting to shift (weighted ERM under covariate shift, unsupervised domain adaptation, label shift), and multi-distribution learning (domain generalization, invariant risk minimization). The authors' official site provides a long TOC PDF (MIT Press, CC BY-NC-ND) for verification."
   }
  ],
  "outline": [
@@ -418,13 +418,13 @@
  ],
  "coverage": [
   {
-   "topic": "经验风险",
+   "topic": "Empirical Risk",
    "refs": [
     "A:#1",
     "A:#2",
     "B:#1"
    ],
-   "note": "A:#1 Learning Diagram 的 Error measure 片段讲误差度量在学习算法里的作用（样本内误差 Ein，即经验风险）；A:#2 Error Measures 讲误差函数由用户指定；B:#1 的 2.2 是经验风险最小化 ERM 的正式定义，2.1 给出统计学习框架（风险的定义），2.2.1 讲 ERM 为什么会过拟合。"
+   "note": "The Error measure segment of A:#1 Learning Diagram explains the role of error measures in learning algorithms (in-sample error Ein, i.e., empirical risk); A:#2 Error Measures states that the error function is specified by the user; 2.2 of B:#1 gives the formal definition of empirical risk minimization (ERM), and 2.1 gives the statistical learning framework."
   },
   {
    "topic": "PAC/VC",
@@ -432,33 +432,33 @@
     "A:#3",
     "A:#4"
    ],
-   "note": "A:#3 桶模型：Hoeffding 不等式（含 PAC 的表述）、从桶到假设、有限假设集与联合界；A:#4 VC 维：增长函数、断点、增长函数的多项式上界、VC 维定义（打散、与分布无关）、感知机的 VC 维、以及“自由度/样本数”的解释。"
+   "note": "A:#3 bin model: Hoeffding's inequality (including PAC formulation), from bins to hypotheses, finite hypothesis sets and union bound; A:#4 VC dimension: growth function, break points, polynomial upper bound on growth function, definition of VC dimension (shattering, distribution-free), VC dimension of perceptrons, and interpretation as \"degrees of freedom / sample complexity\"."
   },
   {
-   "topic": "稳定性",
+   "topic": "Stability",
    "refs": [
     "B:#2"
    ],
-   "note": "A 这门课不讲算法稳定性。B（Understanding Machine Learning）第 13 章：正则化损失最小化、稳定的规则不会过拟合、Tikhonov 正则化作为稳定器、拟合与稳定性的权衡。"
+   "note": "Course A does not cover algorithmic stability. Chapter 13 of B (Understanding Machine Learning): regularized loss minimization, stable rules do not overfit, Tikhonov regularization as a stabilizer, and the trade-off between fitting and stability."
   },
   {
-   "topic": "偏差方差",
+   "topic": "Bias-Variance Tradeoff",
    "refs": [
     "A:#5",
     "A:#6",
     "A:#7"
    ],
-   "note": "A:#5 偏差-方差权衡（基本推导、正弦目标例子、偏差-方差-噪声分解）；A:#6 学习曲线把偏差与方差随样本数的变化画出来；A:#7 过拟合是方差一侧的极端情形（含确定性噪声与随机噪声的区分）。"
+   "note": "A:#5 bias-variance trade-off (basic derivation, sinusoidal target example, bias-variance-noise decomposition); A:#6 learning curves plot bias and variance as a function of sample size; A:#7 overfitting is the extreme on the variance side (including the distinction between deterministic noise and stochastic noise)."
   },
   {
-   "topic": "分布外泛化",
+   "topic": "Out-of-Distribution Generalization",
    "refs": [
     "C:#1"
    ],
-   "note": "A 与 B 都只处理 i.i.d. 假设下的泛化。C（PML2 Advanced Topics）第 19 章 Beyond the iid assumption：19.2 分布漂移的四种类型（含选择偏差）、19.3 检测（两样本检验、OOD 检测、选择性预测、开集识别）、19.4 鲁棒性（数据增广、分布鲁棒优化）、19.5 适应（迁移学习、协变量漂移下的加权 ERM、无监督域适应、标签漂移、测试时适应）、19.6 多分布学习（多任务、域泛化、不变风险最小化）、19.7 持续学习与漂移。第三层小节没展开，需要更细时看该章目录。"
+   "note": "Both A and B only handle generalization under the i.i.d. assumption. C (PML2 Advanced Topics) Chapter 19 Beyond the iid assumption: 19.2 four types of distribution shift (including selection bias), 19.3 detection (two-sample testing, OOD detection, selective prediction, open-set recognition), 19.4 robustness (data augmentation, distributionally robust optimization), 19.5 adaptation (transfer learning, weighted ERM under covariate shift, unsupervised domain adaptation, label shift, test-time adaptation), 19.6 multi-distribution learning (multi-task, domain generalization, invariant risk minimization), 19.7 continual learning and drift. Third-level subsections are not expanded; consult the chapter TOC if finer detail is needed."
   }
  ],
- "omitted": "A（Caltech 课程）未收的主题：Aggregation、Bayesian Learning、Gradient Descent、Learning Paradigms、Linear Classification、Linear Regression、Logistic Regression、Netflix Competition、Neural Networks、Nonlinear Transformation、Radial Basis Functions、Support Vector Machines —— 这些是具体模型与优化算法（属节点 A.2.1/A.2.3），不是学习理论；课程主页另外 18 讲的讲题列表也没有单独成支（视频库已按主题覆盖同样的内容）。B（UML）只收第 2 章与第 13 章：第 3–8 章（PAC、一致收敛、偏差-复杂度权衡、VC 维、非一致可学性、学习的运行时）与 A 的桶模型/VC 维主题重叠，故不重复收；其余各章属于具体算法（线性预测器、boosting、凸学习、SGD、SVM、核方法、多类与结构化预测、在线学习、聚类、降维、生成模型、特征选择、Rademacher 复杂度、覆盖数、压缩界、PAC-Bayes 等）。C（PML2）只收第 19 章，其第 2–18、20–36 章（概率、统计、图模型、推断、生成模型、表示学习等）与本节点的泛化主题无关。",
+ "omitted": "Omitted topics from A (Caltech course): Aggregation, Bayesian Learning, Gradient Descent, Learning Paradigms, Linear Classification, Linear Regression, Logistic Regression, Netflix Competition, Neural Networks, Nonlinear Transformation, Radial Basis Functions, Support Vector Machines -- these are specific models and optimization algorithms (nodes A.2.1/A.2.3) rather than learning theory; the separate 18-lecture list on the course homepage was not branched separately since the video library already covers the same content by topic. From B (UML), only Chapters 2 and 13 were included: Chapters 3-8 (PAC, uniform convergence, bias-complexity trade-off, VC dimension, non-uniform learnability, runtime of learning) overlap with A's bin model/VC dimension topics and were not duplicated; remaining chapters cover specific algorithms (linear predictors, boosting, convex learning, SGD, SVM, kernel methods, multiclass/structured prediction, online learning, clustering, dimensionality reduction, generative models, feature selection, Rademacher complexity, covering numbers, compression bounds, PAC-Bayes, etc.). From C (PML2), only Chapter 19 was included; Chapters 2-18 and 20-36 (probability, statistics, graphical models, inference, generative models, representation learning, etc.) are unrelated to this node's generalization topic.",
  "notes": "结构说明：A 的视频库把同一批视频按主题重排，主题与其下的片段标题都没有编号，因此 A 的所有 ref 留空，coverage 用 A:#序号（#1–#12 按 outline 顺序）。B、C 的章有编号，照抄。B 的书是整书 PDF（约 88 万字符），plain fetch 因网络到不了 huji.ac.il，用 research_tool extract 抓的（已缓存，可核对）。B 的目录里连字被抽成真连字（Overﬁtting、Tradeoﬀ），按正确拼写抄写，核对脚本按 NFKC 归一后能对上。层次上 B、C 都是研究生教材，本节点入门层是 D3，符合“D3/D4 可用研究生教材”。",
  "checked": {
   "date": "2026-11-01",

@@ -22,7 +22,7 @@
     "https://online.stat.psu.edu/stat462/node/89/",
     "https://online.stat.psu.edu/stat462/node/90/"
    ],
-   "why": "宾州州立统计系的回归分析开放课程讲义（CC BY-NC），一课一页、每页列出本课全部分节，线性模型、假设检查、残差诊断、影响点、多重共线性、模型选择到 logistic/泊松/GLM 全覆盖，比节点原有教材 ISLP 的章级目录细。"
+   "why": "Penn State Statistics Department's open regression analysis course notes (CC BY-NC), one page per lesson listing all sections in that lesson, covering linear models, assumption checking, residual diagnostics, influential points, multicollinearity, model selection, and logistic/Poisson/GLMs in finer detail than the chapter-level TOC of the node's existing textbook ISLP."
   },
   {
    "key": "B",
@@ -34,7 +34,7 @@
    "toc_urls": [
     "https://link.springer.com/book/10.1007/978-3-031-38747-0"
    ],
-   "why": "补正则化：STAT 462 只讲逐步回归、最优子集与信息准则，没有岭回归、lasso、降维；ISLP 第 6 章正是这一块，同时它也是节点原有的英文资源。"
+   "why": "Supplements regularization: STAT 462 only covers stepwise regression, best subset selection, and information criteria without ridge regression, lasso, or dimension reduction; ISLP Chapter 6 covers this exact block and is also an existing English resource for the node."
   }
  ],
  "outline": [
@@ -457,7 +457,7 @@
  ],
  "coverage": [
   {
-   "topic": "线性模型",
+   "topic": "Linear Models",
    "refs": [
     "A:2",
     "A:2.3",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "topic": "广义线性模型",
+   "topic": "Generalized Linear Models",
    "refs": [
     "A:12",
     "A:12.1",
@@ -476,14 +476,14 @@
    ]
   },
   {
-   "topic": "正则化",
+   "topic": "Regularization",
    "refs": [
     "B:#1"
    ],
-   "note": "A 的模型选择只到逐步回归/最优子集/信息准则，正则化由 ISLP 第 6 章补；该章在出版社目录页只有章级标题，没有再往下分节。"
+   "note": "Model selection in A only goes up to stepwise regression/best subset/information criteria, while regularization is supplemented by Chapter 6 of ISLP; on the publisher's TOC page, this chapter only has a chapter-level title with no further section breakdown."
   },
   {
-   "topic": "残差诊断",
+   "topic": "Residual Diagnostics",
    "refs": [
     "A:4",
     "A:4.1",
@@ -495,7 +495,7 @@
    ]
   },
   {
-   "topic": "不确定性",
+   "topic": "Uncertainty",
    "refs": [
     "A:3.1",
     "A:4.10",
@@ -506,7 +506,7 @@
    ]
   },
   {
-   "topic": "D2 验收：拟合模型，检查假设，报告效应与不确定性",
+   "topic": "D2 Verification: Fit a model, check assumptions, and report effects and uncertainty",
    "refs": [
     "A:5.8",
     "A:6.2",
@@ -517,7 +517,7 @@
    ]
   },
   {
-   "topic": "D3 验收：模型选择与推断的理论依据",
+   "topic": "D3 Verification: Theoretical foundations of model selection and inference",
    "refs": [
     "A:5.6",
     "A:11.2",
@@ -525,10 +525,10 @@
     "A:11.5",
     "A:11.7"
    ],
-   "note": "讲义给的是 F 检验、子集选择准则与交叉验证的操作与理由；更深的模型选择理论（如高维惩罚的相合性）不在本课范围内。"
+   "note": "The lecture notes give the procedures and rationales for F-tests, subset selection criteria, and cross-validation; deeper model selection theory (such as consistency of high-dimensional penalties) is outside the scope of this course."
   }
  ],
- "omitted": "A 的第 1 课（统计推断复习：抽样、区间估计、假设检验）是先修内容，未收。为把叶子数控制在规模内，各课里纯例题与重复示例的小节没有收：2.6、2.7、2.9（相关系数例题）、3.2、3.6（斜率推断例题）、3.7（有重复时误差分解）、4.7、4.8、4.12（残差图与区间例题）、5.1、5.2、5.9（数据例题）、7.8（多项式例题）、8.1、8.3、8.8（示性变量例题）、9.6（影响点例题）、10.3、10.5、10.6、10.9（自回归与共线性例题）、11.1、11.4、11.6、11.9（“选错预测变量”与自动化选择例题）、12.2、12.6、12.7（logistic 与增长曲线例题）。B 只取第 6 章，ISLP 其余 12 章（分类、树、SVM、深度学习、生存分析、无监督、多重检验）不在本节点范围。",
+ "omitted": "Lesson 1 of A (review of statistical inference: sampling, interval estimation, hypothesis testing) is prerequisite material and was omitted. To keep the leaf count bounded, subsections consisting solely of worked examples or repeated illustrations were omitted: 2.6, 2.7, 2.9 (correlation examples), 3.2, 3.6 (slope inference examples), 3.7 (error decomposition with replication), 4.7, 4.8, 4.12 (residual plot and interval examples), 5.1, 5.2, 5.9 (data examples), 7.8 (polynomial examples), 8.1, 8.3, 8.8 (indicator variable examples), 9.6 (influential point examples), 10.3, 10.5, 10.6, 10.9 (autoregression and collinearity examples), 11.1, 11.4, 11.6, 11.9 (\"selecting wrong predictors\" and automated selection examples), 12.2, 12.6, 12.7 (logistic and growth curve examples). From B, only Chapter 6 was taken; the remaining 12 chapters of ISLP (classification, trees, SVM, deep learning, survival analysis, unsupervised learning, multiple testing) are outside this node's scope.",
  "notes": "STAT 462 站点是旧版 Drupal，章级标题在课程首页，节标题在每课第一页（node/79–node/90）的侧栏里，本导览图逐课抄自该侧栏。ISLP 官方 PDF（statlearning.com 指向 Google Drive）超过抓取上限、读不出目录，所以 B 只能用到出版社（Springer）目录页的章级标题。",
  "checked": {
   "date": "2026-11-01",

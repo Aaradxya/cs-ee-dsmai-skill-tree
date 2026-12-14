@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://www.whitman.edu/mathematics/cgt_online/book/"
    ],
-   "why": "节点现有英文资源：作者放在 Whitman College 的开放教材，第 4、5 章正好是匹配（相异代表系、SDR）与图论主干（基本概念、Euler/Hamilton、二部图、树、生成树、连通性、着色、平面图、有向图）。"
+   "why": "Existing English learning resource for the node: open textbook hosted by the author at Whitman College, whose Chapters 4 and 5 cover matching (systems of distinct representatives, SDR) and the graph theory backbone (basic concepts, Euler/Hamilton, bipartite graphs, trees, spanning trees, connectivity, coloring, planar graphs, directed graphs)."
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "https://diestel-graph-theory.com/Contents.pdf"
    ],
-   "why": "补“网络流”：A 没有流与割的内容，B 第 6 章 Flows 的 6.1 Circulations、6.2 Flows in networks 给出网络流与最大流-最小割的图论处理。"
+   "why": "Supplements \"network flows\": A has no content on flows and cuts, whereas B Chapter 6 Flows—specifically 6.1 Circulations and 6.2 Flows in networks—gives the graph-theoretic treatment of network flows and max-flow min-cut."
   },
   {
    "key": "C",
@@ -34,7 +34,7 @@
    "toc_urls": [
     "https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf"
    ],
-   "why": "补“谱图理论”：A、B 都不讲图谱，C 第 I 部分给出 Laplacian、邻接矩阵、Rayleigh 商（Courant-Fischer）与特征值交错这些入门必备内容。"
+   "why": "Supplements \"spectral graph theory\": neither A nor B covers graph spectra, whereas C Part I provides essential introductory material including the Laplacian, adjacency matrix, Rayleigh quotients (Courant-Fischer), and eigenvalue interlacing."
   }
  ],
  "outline": [
@@ -175,7 +175,7 @@
  ],
  "coverage": [
   {
-   "topic": "图",
+   "topic": "Graphs",
    "refs": [
     "A:5",
     "A:5.1",
@@ -183,20 +183,20 @@
    ]
   },
   {
-   "topic": "树",
+   "topic": "Trees",
    "refs": [
     "A:5.5",
     "A:5.6"
    ]
   },
   {
-   "topic": "连通性",
+   "topic": "Connectivity",
    "refs": [
     "A:5.7"
    ]
   },
   {
-   "topic": "匹配",
+   "topic": "Matching",
    "refs": [
     "A:4",
     "A:4.1",
@@ -205,7 +205,7 @@
    ]
   },
   {
-   "topic": "着色",
+   "topic": "Shading / Coloring",
    "refs": [
     "A:5.8",
     "A:5.9",
@@ -213,26 +213,26 @@
    ]
   },
   {
-   "topic": "网络流",
+   "topic": "Network Flows",
    "refs": [
     "B:6",
     "B:6.1",
     "B:6.2"
    ],
-   "note": "B 第 6 章剩下的 6.3–6.6（群值流、k-流、流-着色对偶、Tutte 流猜想）讲的是无处为零流，与算法意义上的网络流不是同一套东西，未收。"
+   "note": "The remaining sections 6.3–6.6 of Chapter 6 of B (group-valued flows, k-flows, flow-coloring duality, Tutte's flow conjectures) cover nowhere-zero flows, which are not the same thing as network flows in the algorithmic sense, and are omitted."
   },
   {
-   "topic": "谱图理论",
+   "topic": "Spectral Graph Theory",
    "refs": [
     "C:#1",
     "C:2",
     "C:3",
     "C:4"
    ],
-   "note": "C 只收第 I 部分：再往后的随机游走、电阻网络、扩张图、谱划分与谱算法虽属谱图理论，但超出入门所需。"
+   "note": "C only includes Part I: subsequent topics such as random walks, electrical networks, expander graphs, spectral partitioning, and spectral algorithms belong to spectral graph theory but go beyond introductory needs."
   }
  ],
- "omitted": "A 里未收的章：1 Fundamentals、2 Inclusion-Exclusion、3 Generating Functions（属 M.5.4）、6 Pólya–Redfield Counting（对称下的计数，属 M.5.4）；第 4 章的 4.3 Latin Squares（拉丁方）与 4.4 Introduction to Graph Theory（与第 5 章重复）也未收。B 只收第 6 章，其余章（Matching、Connectivity、Planar Graphs、Colouring、Extremal Graph Theory、Infinite Graphs 等）与 A 重复或超出节点。C 只收第 I 部分。",
+ "omitted": "Omitted chapters in A: 1 Fundamentals, 2 Inclusion-Exclusion, 3 Generating Functions (belongs to M.5.4), 6 Polya-Redfield Counting (counting under symmetry, belongs to M.5.4); 4.3 Latin Squares and 4.4 Introduction to Graph Theory (duplicating Chapter 5) in Chapter 4 were also omitted. From B, only Chapter 6 was included; remaining chapters (Matching, Connectivity, Planar Graphs, Colouring, Extremal Graph Theory, Infinite Graphs, etc.) duplicate A or exceed the node. From C, only Part I was included.",
  "notes": "A 的网页目录里章节编号是“章号 + 每章从 1 重新编号的小节”，所以 ref 写成 5.1 这种“章.节”形式以便区分（原文只在章标题旁印章号，节标题旁印“1.”“2.”）。B 是 Diestel《Graph Theory》第 6 版（GTM 173, 2025），目录抄自作者站的 Contents.pdf。C 是 Spielman 的在写讲稿（2025-04-02 版），只有“部分 → 章”两级。",
  "checked": {
   "date": "2026-11-01",

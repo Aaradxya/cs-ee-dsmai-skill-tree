@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://github.com/RPISEC/Malware"
    ],
-   "why": "节点现有英文资源本身就是这门课；README 里有成体系的 Lecture Breakdown（12 讲讲义标题 + 每讲主题）、Lab Breakdown 与 Project Breakdown，讲次正好覆盖静态/动态分析、x86 反汇编与 IDA、恶意行为、反分析、加壳与内核，属于课程逐讲目录。"
+   "why": "The node's existing English learning resource is itself this course; the README contains a structured Lecture Breakdown (12 lecture note titles + topics per lecture), Lab Breakdown, and Project Breakdown, with lectures covering static/dynamic analysis, x86 disassembly and IDA, malicious behavior, anti-analysis, packing, and kernel topics as a lecture-by-lecture course TOC."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nostarch.com/download/samples/practical-malware-analysis_toc.pdf"
    ],
-   "why": "补两处课程只带过的地方：PE 文件结构（第 1 章 Portable Executable File Format / The PE File Headers and Sections，逐节讲 DOS 头、NT 头、节表、导入表、资源节）与检测特征（第 14 章 Malware-Focused Network Signatures，讲 Snort 规则与如何从样本里提炼签名）。这门课本来就是围绕这本书组织的，两者章节一一对得上。"
+   "why": "Supplements two areas the course only touches on briefly: PE file structure (Chapter 1 Portable Executable File Format / The PE File Headers and Sections, covering DOS headers, NT headers, section tables, import tables, and resource sections section-by-section) and detection signatures (Chapter 14 Malware-Focused Network Signatures, covering Snort rules and how to extract signatures from samples). The course was originally organized around this book, so the chapters align one-to-one."
   }
  ],
  "outline": [
@@ -500,14 +500,14 @@
  ],
  "coverage": [
   {
-   "topic": "二进制结构",
+   "topic": "Binary Structures",
    "refs": [
     "B:1",
     "A:01"
    ]
   },
   {
-   "topic": "行为分析",
+   "topic": "Behavioral Analysis",
    "refs": [
     "A:05",
     "A:03",
@@ -515,14 +515,14 @@
    ]
   },
   {
-   "topic": "反汇编",
+   "topic": "Disassembly",
    "refs": [
     "A:02",
     "A:08"
    ]
   },
   {
-   "topic": "动态观测与检测特征",
+   "topic": "Dynamic Observation and Detection Features",
    "refs": [
     "A:04",
     "A:01",
@@ -530,7 +530,7 @@
    ]
   }
  ],
- "omitted": "A（课程）的 12 讲、10 个实验全部收录；B（Practical Malware Analysis）只收第 1 章（PE 格式与静态分析）和第 14 章（网络签名），其余章（第 2–13 章虚拟机与基础动态分析、x86 速成与 IDA、调试与 OllyDbg/WinDbg、恶意行为、隐蔽启动、数据编码、第 15–21 章反汇编/反调试/反虚拟机/加壳/shellcode/C++/64 位）与课程讲次重复，避免同一主题抄两遍。",
+ "omitted": "All 12 lectures and 10 labs of A (course) were included; from B (Practical Malware Analysis), only Chapter 1 (PE format and static analysis) and Chapter 14 (network signatures) were included, omitting remaining chapters (Chapters 2-13 on VMs and basic dynamic analysis, x86 crash course and IDA, debugging with OllyDbg/WinDbg, malicious behavior, covert launching, data encoding, and Chapters 15-21 on disassembly/anti-debugging/anti-VM/packing/shellcode/C++/64-bit) which duplicate course lectures, to avoid copying the same topics twice.",
  "notes": "课程 README 的讲次表只有“讲次 | 标题 | 主题”三列，主题是一行逗号分隔的关键词，我按逗号拆成 items；讲次编号（01–12）取自原表第一列。补充来源 B 的章标题在 PDF 里是大写，照抄未改。",
  "checked": {
   "date": "2026-11-01",

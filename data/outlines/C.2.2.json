@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://csapp.cs.cmu.edu/3e/pieces/preface3e.pdf"
    ],
-   "why": "CSE333 的 syllabus 只给“Approximate Topic List”级别的粗目录，而 CSAPP 是其 syllabus 里点名的配套读物，作者官网公布带节号的目录/前言 PDF。第 8 章异常控制流（系统调用、进程、信号）、10 章系统级 I/O、11 章网络编程（socket 即 IPC）、12 章并发编程，正好覆盖系统调用、锁、内存模型、IPC 与竞态。"
+   "why": "The CSE333 syllabus only gives a coarse \"Approximate Topic List\", whereas CSAPP is the companion text explicitly named in its syllabus and has a section-numbered TOC/preface PDF published on the authors' official site. Chapter 8 exceptional control flow (syscalls, processes, signals), Chapter 10 system-level I/O, Chapter 11 network programming (sockets as IPC), and Chapter 12 concurrent programming directly cover syscalls, locks, memory models, IPC, and race conditions."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://pages.cs.wisc.edu/~remzi/OSTEP/toc.pdf"
    ],
-   "why": "补原子操作：CSAPP 只讲到信号量，第 28 章的 28.7–28.11 给出 test-and-set、compare-and-swap、load-linked/store-conditional、fetch-and-add 这些原子指令及其锁实现。"
+   "why": "Supplements atomic operations: CSAPP only goes up to semaphores, whereas Sections 28.7-28.11 of Chapter 28 present atomic instructions such as test-and-set, compare-and-swap, load-linked/store-conditional, and fetch-and-add along with their lock implementations."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://web.mit.edu/6.033/www/"
    ],
-   "why": "补竞态检测：6.033 的 REC 5 以 Eraser（动态竞争检测器）为讨论课主题，是“竞态检测”这一知识点的直接入口。"
+   "why": "Supplements race detection: REC 5 of 6.033 uses Eraser (a dynamic data race detector) as its recitation topic, serving as a direct entry point for the \"race detection\" knowledge point."
   }
  ],
  "outline": [
@@ -288,7 +288,7 @@
  ],
  "coverage": [
   {
-   "topic": "系统调用",
+   "topic": "System Calls",
    "refs": [
     "A:8.2",
     "A:8.3",
@@ -298,7 +298,7 @@
    ]
   },
   {
-   "topic": "锁",
+   "topic": "Locks",
    "refs": [
     "A:12.5",
     "B:28.7",
@@ -306,24 +306,24 @@
    ]
   },
   {
-   "topic": "原子操作",
+   "topic": "Atomic Operations",
    "refs": [
     "B:28.7",
     "B:28.9",
     "B:28.10",
     "B:28.11"
    ],
-   "note": "CSAPP 没有原子指令专节，B 组给到硬件原子原语；C11/C++11 的原子类型与内存序不在两本书里。"
+   "note": "CSAPP has no dedicated section on atomic instructions, so Group B provides hardware atomic primitives; C11/C++11 atomic types and memory orderings are not in either book."
   },
   {
-   "topic": "内存模型",
+   "topic": "Memory Models",
    "refs": [
     "A:12.4"
    ],
-   "note": "这里只到“线程内存模型/共享变量”这一层；正式的内存一致性模型（TSO、放松序）见 C.1.2 导览图 B 组的 CS152 Memory Consistency。"
+   "note": "Coverage here stops at 'thread memory model / shared variables'; formal memory consistency models (TSO, relaxed ordering) are in CS152 Memory Consistency under Group B of the C.1.2 roadmap."
   },
   {
-   "topic": "IPC与竞态检测",
+   "topic": "IPC and Race Detection",
    "refs": [
     "A:12.1",
     "A:12.2",
@@ -332,10 +332,10 @@
     "A:12.7.4",
     "C:REC 5"
    ],
-   "note": "IPC 侧 CSAPP 给进程并发、I/O 多路复用、信号与 socket；竞态检测由 C 组的 Eraser 讨论课承担，A 侧 12.7.4 只讲竞态本身。"
+   "note": "On the IPC side, CSAPP covers process concurrency, I/O multiplexing, signals, and sockets; race detection is handled by the Eraser seminar in Group C, while 12.7.4 on the A side only covers races themselves."
   }
  ],
- "omitted": "CSAPP 第 1–7 章（数据表示、机器级编程、处理器、优化、存储层次、链接）、第 9 章（虚拟内存：属 C.2.1）、附录 A（错误处理）与各章习题/参考文献未收；OSTEP 只收第 28 章中与原子指令相关的 4 节，28.1/28.3 已被 CSAPP 12.5 覆盖，28.13/28.15/28.16/28.17 为让出 CPU、平台差异、两阶段锁与小结；6.033 只收 REC 5。",
+ "omitted": "Omitted from CSAPP: Chapters 1-7 (data representation, machine-level programming, processor, optimization, memory hierarchy, linking), Chapter 9 (virtual memory: belongs to C.2.1), Appendix A (error handling), and chapter exercises/references; from OSTEP, only 4 sections in Chapter 28 related to atomic instructions were included, as 28.1/28.3 are already covered by CSAPP 12.5, and 28.13/28.15/28.16/28.17 cover yielding the CPU, platform differences, two-phase locks, and summary; from 6.033, only REC 5 was included.",
  "notes": "A 的目录来自作者官网的 TOC/前言 PDF（含节号），修正了 PDF 的拆字（如“Deﬁnition”→“Definition”）。CSE333（节点现有英文资源）的 syllabus 只列“Approximate Topic List”，到不了节级，故以它推荐的 CSAPP 为主来源；CSE333 自己的网络与并发周可与 A:11/A:12 对照。",
  "checked": {
   "date": "2026-11-01",

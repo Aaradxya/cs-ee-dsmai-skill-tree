@@ -15,7 +15,7 @@
     "https://dlsyscourse.org/slides/15-training-large-models.pdf",
     "https://dlsyscourse.org/slides/23-model-deployment.pdf"
    ],
-   "why": "就是节点“现有英文学习资源”（dlsyscourse.org 公开讲义与视频），逐讲 lecture 列表里正好有 Optimization、Hardware Acceleration + GPUs、Training Large Models、Model Deployment 四讲，是训练/部署系统的骨架；这四讲的官方 slides PDF 都在课程站上能打开，讲义自己带 Outline 分节（如 GPU 编程 / 矩阵乘法案例 / 通用加速技术），故用它们把分支拆到节；混合精度、压缩、量化、蒸馏在课程里没有专讲，用 B、C 补。"
+   "why": "This is the node's \"existing English learning resource\" (dlsyscourse.org public lecture notes and videos); the lecture list includes Optimization, Hardware Acceleration + GPUs, Training Large Models, and Model Deployment, forming the skeleton of training/deployment systems. The official slides PDFs for these four lectures are all accessible on the course site and include their own Outline sections (e.g., GPU Programming / Matrix Multiplication Case Study / General Acceleration Techniques), so they are used to split branches down to sections; mixed precision, compression, quantization, and distillation do not have dedicated lectures in the course and are supplemented by B and C."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
    "toc_urls": [
     "https://hanlab.mit.edu/courses/2024-fall-65940"
    ],
-   "why": "补主来源 A 缺失的四块：压缩（剪枝与稀疏化）、量化、蒸馏、分布式训练，以及推理侧的 LLM 高效部署；课程主页的逐讲列表（Efficient Inference / Efficient Training 两个 chapter 加各讲主题）是最细的一份公开目录。注意这是研究生课，只用于这几个专门主题。"
+   "why": "Supplements four blocks missing from primary source A: compression (pruning and sparsity), quantization, distillation, distributed training, plus efficient LLM deployment on the inference side; the lecture-by-lecture list on the course homepage (the two chapters Efficient Inference / Efficient Training plus each lecture's topics) is the most detailed public TOC available. Note that this is a graduate course and is used only for these specific topics."
   },
   {
    "key": "C",
@@ -39,7 +39,7 @@
    "toc_urls": [
     "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html"
    ],
-   "why": "补“混合精度”：A、B 都把它当成量化/低精度训练的一小节，没有单独章节；这份厂商官方指南按节讲半精度格式、Tensor Core 运算、何时该用混合精度、损失缩放与缩放因子、自动混合精度，是这一主题的标准参考文档。"
+   "why": "Supplements \"mixed precision\": both A and B treat it as a minor subsection under quantization/low-precision training without a standalone chapter; this official vendor guide covers half-precision formats, Tensor Core operations, when to use mixed precision, loss scaling and scaling factors, and automatic mixed precision section-by-section, serving as the standard reference documentation for this topic."
   }
  ],
  "outline": [
@@ -363,14 +363,14 @@
  ],
  "coverage": [
   {
-   "topic": "优化器",
+   "topic": "Optimizers",
    "refs": [
     "A:Lecture 6"
    ],
-   "note": "A 第 6 讲 Optimize：SGD 及其变体、动量、自适应步长等优化算法在系统里的实现；A:Lecture 19 Training Large Models 讲大模型训练时的显存/吞吐约束（批量、梯度累积）。更细的优化器算法谱系（Adagrad/RMSProp/Adam、学习率调度）在教材 d2l 第 12 章，属节点 A.2.3.1 的资源，没有在这里重复展开。"
+   "note": "Lecture 6 Optimize in A: system-level implementation of optimization algorithms such as SGD and its variants, momentum, and adaptive step sizes; A:Lecture 19 Training Large Models covers GPU memory/throughput constraints when training large models (batch size, gradient accumulation). A finer-grained taxonomy of optimizers (Adagrad/RMSProp/Adam, learning rate schedules) is in Chapter 12 of textbook d2l, which belongs to node A.2.3.1 and is not duplicated here."
   },
   {
-   "topic": "混合精度",
+   "topic": "Mixed Precision",
    "refs": [
     "C:1",
     "C:2",
@@ -382,55 +382,55 @@
     "B:Lecture 5",
     "B:Lecture 6"
    ],
-   "note": "C:2.1 半精度格式（位宽、指数范围、动态范围）；C:2.2 Tensor Core 运算；C:2.3 何时该用混合精度；C:3 自动混合精度（AMP）；C:4 针对 Tensor Core 的算子/维度对齐；B 的两讲量化从低比特训练侧再讲一遍（训练后量化与量化感知训练），其中也涉及混合精度训练。"
+   "note": "C:2.1 half-precision formats (bit width, exponent range, dynamic range); C:2.2 Tensor Core operations; C:2.3 when to use mixed precision; C:3 Automatic Mixed Precision (AMP); C:4 operator/dimension alignment for Tensor Cores; the two quantization lectures in B revisit this from the low-bit training side (post-training quantization and quantization-aware training), which also touches on mixed-precision training."
   },
   {
-   "topic": "分布式训练",
+   "topic": "Distributed Training",
    "refs": [
     "B:Lecture 19",
     "B:Lecture 20",
     "A:Lecture 19",
     "C:5"
    ],
-   "note": "B:Lecture 19/20 是分布式训练上下两讲（数据/模型/流水线并行、通信与梯度压缩）；A:Lecture 19 从训练大模型的系统角度讲显存与并行；C:5 讲多 GPU 下梯度聚合的精度选择。"
+   "note": "B:Lecture 19/20 are a two-part lecture on distributed training (data/model/pipeline parallelism, communication, and gradient compression); A:Lecture 19 covers GPU memory and parallelism from the systems perspective of training large models; C:5 covers precision choices for gradient aggregation across multiple GPUs."
   },
   {
-   "topic": "压缩",
+   "topic": "Compression",
    "refs": [
     "B:#1",
     "B:Lecture 3",
     "B:Lecture 4",
     "B:Lecture 13"
    ],
-   "note": "B:#1 是高效推理chapter的总览（为什么推理侧要压模型）；B:Lecture 3/4 剪枝与稀疏化（含稀疏训练与硬件支持）；B:Lecture 13 讲大模型压缩后在部署时的取舍（含低秩分解/权重量化等组合手段）。"
+   "note": "B:#1 is the overview of the efficient inference chapter (why models must be compressed on the inference side); B:Lecture 3/4 pruning and sparsity (including sparse training and hardware support); B:Lecture 13 covers deployment trade-offs after compressing LLMs (including combined techniques such as low-rank decomposition/weight quantization)."
   },
   {
-   "topic": "量化",
+   "topic": "Quantization",
    "refs": [
     "B:Lecture 5",
     "B:Lecture 6",
     "C:2.1"
    ],
-   "note": "B:Lecture 5 量化基础（数值格式、粒度、量化感知训练）；B:Lecture 6 训练后量化与低比特工程问题；C:2.1 给半精度/低精度数值格式本身的位级说明。"
+   "note": "B:Lecture 5 quantization fundamentals (number formats, granularity, quantization-aware training); B:Lecture 6 post-training quantization and low-bit engineering issues; C:2.1 gives bit-level specifications of half-precision/low-precision number formats themselves."
   },
   {
-   "topic": "蒸馏",
+   "topic": "Distillation",
    "refs": [
     "B:Lecture 9"
    ],
-   "note": "知识蒸馏单独一讲：教师-学生框架、软标签与温度、特征/关系蒸馏等。"
+   "note": "A dedicated lecture on knowledge distillation: teacher-student framework, soft labels and temperature, feature/relation distillation, etc."
   },
   {
-   "topic": "推理服务",
+   "topic": "Inference Serving",
    "refs": [
     "A:Lecture 23",
     "B:#1",
     "B:Lecture 13"
    ],
-   "note": "A:Lecture 23 Model Deployment 讲把训练好的模型部署出去要处理的系统问题；B:#1 是高效推理的总览；B:Lecture 13 落到大模型的线上部署（显存驻留、批处理、吞吐/时延权衡）。真正的服务框架（如 Triton、vLLM 的调度与 KV cache 管理）在这两份目录里没有专章，见 note。"
+   "note": "A:Lecture 23 Model Deployment covers system issues in deploying trained models; B:#1 is an overview of efficient inference; B:Lecture 13 focuses on online deployment of LLMs (GPU memory residency, batching, throughput/latency trade-offs). Actual serving frameworks (such as scheduling and KV cache management in Triton or vLLM) have no dedicated chapters in either TOC; see note."
   }
  ],
- "omitted": "A（dlsyscourse 10-414/714）只收与“训练/推理系统”直接相关的四讲：未收第 1–5 讲（导论、softmax 回归、手写神经网络与反向传播、自动微分及其实现）、第 7、9 讲（神经网络库抽象与实现）、第 8 讲（归一化、Dropout）、第 11、14、16、18 讲（卷积网络及其实现、序列建模与 RNN、Transformer 及其实现，属节点 A.2.3.1 的架构内容）、第 20、21 讲（生成模型）、第 22 讲 Customize Pretrained Models（微调，接近节点 A.2.5 的迁移学习）、第 25 讲（未来方向与答疑）以及作业页面。B（6.5940）未收：Lecture 1 Introduction、Lecture 2 Basics of Deep Learning（导论）、Lecture 7/8 Neural Architecture Search（网络结构搜索，属架构设计而非训练/推理系统）、Lecture 10 MCUNet: TinyML on Microcontrollers 与 Lecture 11 TinyEngine and Parallel Processing（端侧推理引擎，偏嵌入式实现）、Lecture 12 Chapter II/Transformer and LLM、Lecture 14 LLM Post Training、Lecture 15 Long Context LLM、Lecture 16 Vision Transformer、Lecture 17 GAN, Video, and Point Cloud、Lecture 18 Diffusion Model（大模型与生成模型的专题应用）、Lecture 21 On-Device Training and Transfer Learning（端侧训练，与 A.2.5 迁移学习重叠）、Lecture 22/23 量子机器学习与课程总结，以及各次 Lab 与 Final Project。C（NVIDIA 混合精度指南）未收第 6 节 Prerequisites（软硬件环境要求）、第 7 节 Frameworks（各框架改写示例）、第 8 节 Deploying DNNs（只是指向 TensorRT 的链接）、第 9 节 FAQs。",
+ "omitted": "From A (dlsyscourse 10-414/714), only four lectures directly related to \"training/inference systems\" were included: omitted were Lectures 1-5 (introduction, softmax regression, manual neural nets and backprop, autodiff and its implementation), Lectures 7 and 9 (neural network library abstraction and implementation), Lecture 8 (normalization, Dropout), Lectures 11, 14, 16, 18 (CNNs and implementation, sequence modeling and RNNs, Transformers and implementation -- architecture content in node A.2.3.1), Lectures 20-21 (generative models), Lecture 22 Customize Pretrained Models (fine-tuning, close to transfer learning in A.2.5), Lecture 25 (future directions and Q&A), and homework pages. From B (6.5940), omitted were Lecture 1 Introduction, Lecture 2 Basics of Deep Learning, Lecture 7/8 Neural Architecture Search (architecture design rather than training/inference systems), Lecture 10 MCUNet: TinyML on Microcontrollers and Lecture 11 TinyEngine and Parallel Processing (edge inference engines, embedded implementation), Lecture 12 Chapter II/Transformer and LLM, Lecture 14 LLM Post Training, Lecture 15 Long Context LLM, Lecture 16 Vision Transformer, Lecture 17 GAN, Video, and Point Cloud, Lecture 18 Diffusion Model (special-topic applications of LLMs and generative models), Lecture 21 On-Device Training and Transfer Learning (overlaps A.2.5 transfer learning), Lecture 22/23 quantum ML and course wrap-up, as well as Labs and Final Project. From C (NVIDIA Mixed Precision Guide), omitted were Section 6 Prerequisites (hardware/software requirements), Section 7 Frameworks (framework rewrite examples), Section 8 Deploying DNNs (just a link to TensorRT), and Section 9 FAQs.",
  "notes": "四点说明：(1) 主来源 A 是课程逐讲列表，本轮（deepen-6）用课程站上这四讲的官方 slides PDF（fc_init_opt.pdf、12-gpu-acceleration.pdf、15-training-large-models.pdf、23-model-deployment.pdf）把 A 的四个分支拆到节，节标题取自讲义自己的 Outline / 幻灯片标题；其中 Training Large Models 与 Model Deployment 两讲在 Fall 2026 课表上没有挂 slides，用的是课程站同一门课早一版的讲义（15-training-large-models.pdf 为 Fall 2025 版、23-model-deployment.pdf 为 Fall 2025 版），内容与本讲一致。(2) 补充分支 B（MIT 6.5940）的 11 讲仍是讲级、没有小节：这门课的每讲 slides 在课程页上指向 Dropbox 网盘（www.dropbox.com/scl/fi/...Lec03-Pruning-I.pdf 一类），按“不用网盘/镜像上的材料”的规则没有采用，课程站本身只有逐讲题目、没有节标题，B 也没有公开的讲义正文可抄，所以 B 保持原样；同理 C（NVIDIA 混合精度指南）的第 1、3、4、5 节在原文档里就是不分子节的一节到底。(3) dlsyscourse.org 主页当前标注的是 “Course information, Fall 2026”，讲义与录像多为 2022 版，因此 year 按页面标注写 2026。(4) B 是 MIT 研究生课（PhD level，页面原文），按节点说明“入门层 D2 用本科教材/课程”的要求，它只用于压缩、量化、蒸馏、分布式训练这几个本科教材一般不单列的专门主题；若读者是入门层，可先只读 B:#1 与 B:Lecture 9。B 的课程表里有重复的讲次编号（两讲都写 Lecture 2、Lecture 18、Lecture 21），所以 Chapter I: Efficient Inference 这条分支的 ref 留空（coverage 里写作 B:#1）。推理服务这一块缺少服务框架层面的权威目录（Triton / vLLM / TensorRT-LLM 的调度与批处理机制），A:Lecture 23（现拆成“模型部署概览 / 机器学习编译”两节）与 B:Lecture 13 只到部署取舍的层面。",
  "checked": {
   "date": "2026-11-01",

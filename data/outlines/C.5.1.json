@@ -12,7 +12,7 @@
     "https://link.springer.com/book/10.1007/978-3-642-37801-0",
     "https://link.springer.com/content/pdf/bfm:978-3-642-37801-0/1"
    ],
-   "why": "主来源换成本科/研究生教材（出版社在书前页公开的完整目录，章 → 节 → 小节）：第 3 章并行编程模型（向量/SIMD、数组的数据分布、信息交换、进程与线程）、第 4 章并行程序性能分析（加速比与效率、可扩展性、全局通信的渐近时间、循环调度与分块）、第 5 章消息传递编程（MPI 点对点、集合通信、进程组）、第 6 章线程编程（Pthreads、OpenMP），正好把线程任务、向量化、消息传递、负载均衡、数据划分五个知识点落到节级。"
+   "why": "Switched primary source to an undergraduate/graduate textbook (complete TOC publicly available in the publisher's front matter, chapter -> section -> subsection): Chapter 3 parallel programming models (vector/SIMD, array data distribution, information exchange, processes and threads), Chapter 4 parallel program performance analysis (speedup and efficiency, scalability, asymptotic time of global communication, loop scheduling and tiling), Chapter 5 message-passing programming (MPI point-to-point, collective communication, process groups), and Chapter 6 thread programming (Pthreads, OpenMP). This maps all five knowledge points—thread tasks, vectorization, message passing, load balancing, and data partitioning—to the section level."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://www.cs.cmu.edu/~418/schedule.html"
    ],
-   "why": "节点现有英文学习资源，保留它补教材里没有单独成节的工程内容：性能优化两讲、性能分析与剖析（profiling 工具）、细粒度同步与无锁编程、异构并行与硬件专用化。"
+   "why": "Existing English learning resource for the node, retained to supplement engineering topics not given dedicated sections in the textbook: two lectures on performance optimization, performance analysis and profiling (profiling tools), fine-grained synchronization and lock-free programming, and heterogeneous parallelism and hardware specialization."
   }
  ],
  "outline": [
@@ -208,7 +208,7 @@
  ],
  "coverage": [
   {
-   "topic": "线程任务",
+   "topic": "Threads and Tasks",
    "refs": [
     "A:3.8",
     "A:6",
@@ -219,7 +219,7 @@
    ]
   },
   {
-   "topic": "向量化",
+   "topic": "Vectorization",
    "refs": [
     "A:3.4",
     "A:3.3",
@@ -229,7 +229,7 @@
    ]
   },
   {
-   "topic": "消息传递",
+   "topic": "Message Passing",
    "refs": [
     "A:5",
     "A:5.1",
@@ -241,7 +241,7 @@
    ]
   },
   {
-   "topic": "负载均衡",
+   "topic": "Load Balancing",
    "refs": [
     "A:4.6",
     "A:4.2",
@@ -252,7 +252,7 @@
    ]
   },
   {
-   "topic": "数据划分",
+   "topic": "Data Partitioning",
    "refs": [
     "A:3.5",
     "A:3.7",
@@ -261,7 +261,7 @@
    ]
   }
  ],
- "omitted": "A 只收第 3–6 章：第 1 章（导论）、第 2 章（并行计算机体系结构：存储组织、互连网络、路由与交换、缓存一致性）、第 7 章（GPU 与 OpenCL，见 C.5.2）、第 8 章（线性方程组算法，见 C.5.3）不在本节点的知识点里；各章的习题节（3.10、4.7、5.5、6.4）未收。B 里没收：Why Parallelism、乱序流水线与多核处理器、GPU 两讲、互连网络、缓存一致性三讲、事务内存、虚拟内存、并行深度学习、客座讲与 wrap-up（属体系结构或 GPU 专题）。原先作为补充分支的 Eijkhout《Parallel Programming for Science and Engineering》已删掉：主来源第 5、6 章已把 MPI 与 OpenMP 讲到节一级，它不再补任何缺口。",
+ "omitted": "From A, only Chapters 3-6 were included: Chapter 1 (introduction), Chapter 2 (parallel computer architecture: memory organization, interconnection networks, routing and switching, cache coherence), Chapter 7 (GPU and OpenCL, see C.5.2), and Chapter 8 (linear system algorithms, see C.5.3) are outside this node's topics; end-of-chapter exercise sections (3.10, 4.7, 5.5, 6.4) were omitted. From B, omitted were Why Parallelism, out-of-order pipelines and multicore processors, two GPU lectures, interconnection networks, three cache coherence lectures, transactional memory, virtual memory, parallel deep learning, guest lectures, and wrap-up (assigned to architecture or GPU topics). Eijkhout's Parallel Programming for Science and Engineering, previously a supplementary branch, was removed: Chapters 5 and 6 of the primary source already cover MPI and OpenMP down to the section level, leaving no gaps to fill.",
  "notes": "本轮按第二轮第 2 条做法换源。先试第 1 条：15-418 课表上的讲义链接（www.cs.cmu.edu/afs/cs/academic/class/15418-*/public/lectures/*.pdf）现在会跳到 CMU 统一身份认证，读不到正文，无法从中抄节标题，故改用教材做主来源，课程保留为补充分支。A 的目录来自 Springer 公开的书前页 PDF（bfm），原文节标题里的编号与页码已按规则去掉。B 的 ref 用 15-418 schedule 上的讲次编号。",
  "checked": {
   "date": "2026-11-01",

@@ -22,7 +22,7 @@
     "https://online.stat.psu.edu/stat415/Lesson10.html",
     "https://online.stat.psu.edu/stat415/Lesson11.html"
    ],
-   "why": "节点“现有英文学习资源”本身，宾州州立统计系的开放课程讲义（CC BY-NC），每课带“In this lesson”分节目录，覆盖面从估计量性质、充分性、MLE、置信区间、MLE 渐近到假设检验与贝叶斯方法，正好对上节点的六个知识点。"
+   "why": "The node's \"existing English learning resource\" itself, open course notes from Penn State's Statistics Department (CC BY-NC), where each lesson has an \"In this lesson\" section TOC covering estimator properties, sufficiency, MLE, confidence intervals, MLE asymptotics, hypothesis testing, and Bayesian methods, matching the node's six knowledge points."
   }
  ],
  "outline": [
@@ -540,16 +540,16 @@
  ],
  "coverage": [
   {
-   "topic": "抽样分布",
+   "topic": "Sampling Distributions",
    "refs": [
     "A:1",
     "A:1.1",
     "A:1.2"
    ],
-   "note": "STAT 415 只用第 1 课的次序统计量讲“样本统计量的分布”；样本均值、卡方、t、F 等基础抽样分布在先修课 STAT 414 的复习课（第 0 课）里，本导览图按先修处理未收。"
+   "note": "STAT 415 only uses order statistics in Lesson 1 to cover \"distributions of sample statistics\"; basic sampling distributions such as sample mean, chi-squared, t, and F are in the prerequisite review lesson (Lesson 0) of STAT 414, which this guide treats as a prerequisite and omits."
   },
   {
-   "topic": "估计",
+   "topic": "Estimation",
    "refs": [
     "A:2",
     "A:2.1",
@@ -560,7 +560,7 @@
    ]
   },
   {
-   "topic": "检验",
+   "topic": "Hypothesis Testing",
    "refs": [
     "A:9",
     "A:9.1",
@@ -572,7 +572,7 @@
    ]
   },
   {
-   "topic": "似然",
+   "topic": "Likelihood",
    "refs": [
     "A:4",
     "A:4.1",
@@ -584,7 +584,7 @@
    ]
   },
   {
-   "topic": "置信区间",
+   "topic": "Confidence Intervals",
    "refs": [
     "A:6",
     "A:6.1",
@@ -595,7 +595,7 @@
    ]
   },
   {
-   "topic": "渐近理论",
+   "topic": "Asymptotic Theory",
    "refs": [
     "A:7",
     "A:7.1",
@@ -605,34 +605,34 @@
    ]
   },
   {
-   "topic": "决策",
+   "topic": "Decision Making",
    "refs": [
     "A:9.3",
     "A:10.3"
    ],
-   "note": "STAT 415 没有损失函数/风险函数的决策论章节；决策只以“可能犯的错误（第一类、第二类）”和“功效与样本量”的形式出现。若要系统学统计决策论，需要另找教材（如 Casella & Berger 的决策论章节）。"
+   "note": "STAT 415 has no decision-theory chapter with loss/risk functions; decisions appear only as \"possible errors (Type I, Type II)\" and \"power and sample size\". To study statistical decision theory systematically, another textbook is needed (e.g., the decision theory chapter in Casella & Berger)."
   },
   {
-   "topic": "D1 验收：区分估计、检验、置信区间与预测",
+   "topic": "D1 Verification: Distinguish estimation, hypothesis testing, confidence intervals, and prediction",
    "refs": [
     "A:2.1",
     "A:6.1",
     "A:9.1",
     "A:10.2"
    ],
-   "note": "课程把“预测”放在回归一课（第 12 课，属 M.6.2.2），这里用 10.2 置信区间与检验的对应关系来区分三类推断。"
+   "note": "The course places 'prediction' in the regression lesson (Lesson 12, under M.6.2.2); here Section 10.2's correspondence between confidence intervals and hypothesis tests is used to distinguish the three types of inference."
   },
   {
-   "topic": "D2 验收：拟合模型，检查假设，报告效应与不确定性",
+   "topic": "D2 Verification: Fit a model, check assumptions, and report effects and uncertainty",
    "refs": [
     "A:5.2",
     "A:6.1",
     "A:8.1"
    ],
-   "note": "课程负责“拟合（数值 MLE）与不确定性（区间、自助法）”；模型假设检查属于 M.6.2.2 的内容，本课没有对应的分节。"
+   "note": "The course covers 'fitting (numerical MLE) and uncertainty (intervals, bootstrap)'; checking model assumptions belongs to M.6.2.2, and this course has no corresponding subsection."
   },
   {
-   "topic": "D3 验收：推导估计量性质、似然和渐近分布",
+   "topic": "D3 Verification: Derive estimator properties, likelihood, and asymptotic distributions",
    "refs": [
     "A:2.2",
     "A:3.1.1",
@@ -643,16 +643,16 @@
    ]
   },
   {
-   "topic": "D4 验收：研究新估计方法、效率界或高维推断并复核证明",
+   "topic": "D4 Verification: Study new estimation methods, efficiency bounds, or high-dimensional inference and verify proofs",
    "refs": [
     "A:3.1",
     "A:8.1",
     "A:8.2"
    ],
-   "note": "课程给到充分性、Bootstrap、Delta 方法这类“可动手的新估计方法”，但没有 Cramér-Rao 效率界与高维推断的专门分节，这两项需要另找来源（本批未补）。"
+   "note": "The course covers practical estimation tools such as sufficiency, Bootstrap, and the Delta method, but lacks dedicated subsections for Cramér-Rao efficiency bounds and high-dimensional inference; those two require other sources (not supplemented in this batch)."
   }
  ],
- "omitted": "第 0 课（STAT 414 复习：概率、分布、期望、二元分布）是先修内容，与 M.6.1 重复，未收；第 12 课（简单线性回归）属于节点 M.6.2.2 的范围，未收。各课的 Summary/小结小节保留了原样（它们是目录的一部分），实际学习时可跳过。",
+ "omitted": "Lesson 0 (STAT 414 review: probability, distributions, expectation, bivariate distributions) is prerequisite content duplicating M.6.1 and was omitted; Lesson 12 (simple linear regression) belongs to node M.6.2.2 and was omitted. Summary subsections in each lesson were kept as-is (they are part of the TOC) and may be skipped during study.",
  "notes": "站点改版后课程正文是 Quarto 页面（Lesson01.html–Lesson12.html），每页左侧有“In this lesson”分节目录，本导览图逐课抄自该目录。第 5 课的 5.1 是 R 语言入门，只保留节标题、未展开 5.1.1–5.1.8；第 9 课 9.5 下的“Variance Known / Variance Unknown”原文没有编号，ref 留空。",
  "checked": {
   "date": "2026-11-01",

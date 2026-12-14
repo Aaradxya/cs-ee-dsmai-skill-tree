@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-086-mathematical-methods-for-engineers-ii-spring-2006/pages/calendar/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课；Calendar 页把 13 周分成“Initial Value Problems”（时间步进的稳定性、精度与收敛、波动/热/Maxwell 方程、非线性流动、谱方法）与“Solving Large Linear Systems”两组，逐周有具体题目，正对节点的时间步进、有限差分与科学计算。"
+   "why": "This is the node's \"existing English learning resource\"; the Calendar page divides 13 weeks into two groups—\"Initial Value Problems\" (stability, accuracy, and convergence of time-stepping; wave/heat/Maxwell equations; nonlinear flows; spectral methods) and \"Solving Large Linear Systems\"—with specific topics each week, matching the node's time-stepping, finite differences, and scientific computing."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-336-numerical-methods-for-partial-differential-equations-spring-2009/pages/calendar/"
    ],
-   "why": "补 18.086 目录里没有的两块：收敛性理论（Lax 等价定理、误差与稳定性分析）与守恒律的数值方法（通量形式即有限体积法，含高分辨率格式），以及多物理耦合（算子分裂、Navier–Stokes、水平集、粒子法）。25 个 session 逐题列出。"
+   "why": "Supplements two blocks missing from 18.086's TOC: convergence theory (Lax equivalence theorem, error and stability analysis) and numerical methods for conservation laws (flux form i.e. finite volume methods, including high-resolution schemes), as well as multiphysics coupling (operator splitting, Navier-Stokes, level sets, particle methods). All 25 sessions are listed topic-by-topic."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://link.springer.com/book/10.1007/978-3-642-33287-6"
    ],
-   "why": "补 18.086 与 18.336 都没有的“有限元”：出版社页面给出全书 14 章目录，前四章正好是 1D/2D 的分片多项式逼近与有限元方法，只依赖微积分与线性代数，适合作为本科层次的有限元入口。"
+   "why": "Supplements \"finite elements,\" which is absent from both 18.086 and 18.336: the publisher's page gives the 14-chapter TOC of the entire book, and the first four chapters cover 1D/2D piecewise polynomial approximation and finite element methods, requiring only calculus and linear algebra and serving well as an undergraduate-level entry into finite elements."
   }
  ],
  "outline": [
@@ -211,7 +211,7 @@
  ],
  "coverage": [
   {
-   "topic": "时间步进",
+   "topic": "Time Stepping",
    "refs": [
     "A:1",
     "A:3",
@@ -219,10 +219,10 @@
     "A:5",
     "B:21"
    ],
-   "note": "A 第 1 周稳定的差分方法、第 3 周波动方程与 von Neumann 稳定性、第 4 周热方程（显/隐格式的稳定域）、第 5 周交错蛙跳；B:21 补一阶方程组的蛙跳与交错网格。"
+   "note": "A Week 1 stable difference methods, Week 3 wave equation and von Neumann stability, Week 4 heat equation (stability regions of explicit/implicit schemes), Week 5 staggered leapfrog; B:21 supplements with leapfrog and staggered grids for first-order systems."
   },
   {
-   "topic": "有限差分",
+   "topic": "Finite Difference",
    "refs": [
     "A:2",
     "A:4",
@@ -230,37 +230,37 @@
     "A:7",
     "B:23"
    ],
-   "note": "A 第 2 周“有限差分：精度、稳定性、收敛性”，第 4 周对流–扩散，第 6 周非线性流动方程，第 7 周谱方法（与差分对照）；B:23 是 Navier–Stokes 的有限差分解法。"
+   "note": "A Week 2 \"Finite differences: accuracy, stability, convergence\", Week 4 advection–diffusion, Week 6 nonlinear flow equations, Week 7 spectral methods (contrasted with finite differences); B:23 covers finite-difference methods for Navier–Stokes."
   },
   {
-   "topic": "有限元",
+   "topic": "Finite Element",
    "refs": [
     "C:1",
     "C:2",
     "C:3",
     "C:4"
    ],
-   "note": "18.086（A）与 18.336（B）的目录里都没有有限元，故用 Larson & Bengzon 的前四章：1D/2D 分片多项式逼近 + 1D/2D 有限元方法。"
+   "note": "Neither 18.086 (A) nor 18.336 (B) has finite elements in its syllabus, so the first four chapters of Larson & Bengzon are used: 1D/2D piecewise polynomial approximation + 1D/2D finite element methods."
   },
   {
-   "topic": "有限体积",
+   "topic": "Finite Volume",
    "refs": [
     "B:17",
     "B:18",
     "B:19"
    ],
-   "note": "B 第 17–19 个 session：守恒律的通量形式（有限体积的出发点）、守恒律的数值方法、高分辨率格式。A 没有守恒律/有限体积的题目。"
+   "note": "Sessions 17–19 of B: flux form of conservation laws (the starting point for finite volume methods), numerical methods for conservation laws, and high-resolution schemes. A has no topics on conservation laws or finite volume methods."
   },
   {
-   "topic": "收敛",
+   "topic": "Convergence",
    "refs": [
     "A:2",
     "B:6"
    ],
-   "note": "A 第 2 周把 accuracy/stability/convergence 放在一个题目里讲；B:6 的 Lax 等价定理把相容性 + 稳定性 ⇒ 收敛讲成定理。"
+   "note": "Week 2 of A groups accuracy/stability/convergence under one topic; the Lax equivalence theorem in B:6 formalizes consistency + stability => convergence as a theorem."
   },
   {
-   "topic": "多物理仿真",
+   "topic": "Multiphysics Simulation",
    "refs": [
     "B:20",
     "B:21",
@@ -269,10 +269,10 @@
     "B:24",
     "B:25"
    ],
-   "note": "B:20 算子分裂/分数步法是多物理耦合的标准做法，其下再收一阶方程组与波动、水平集、Navier–Stokes（差分与伪谱两种）与粒子法。A 的“Solving Large Linear Systems”（鞍点与 Stokes 问题）也可看作耦合系统求解的一部分。"
+   "note": "Operator splitting / fractional step methods in B:20 are the standard approach for multiphysics coupling, under which first-order systems and waves, level sets, Navier–Stokes (both finite difference and pseudospectral), and particle methods are grouped. \"Solving Large Linear Systems\" in A (saddle-point and Stokes problems) can also be viewed as part of solving coupled systems."
   }
  ],
- "omitted": "A 未收：第 13 周 Optimization（优化，属别的节点）。B 未收：第 1–5 讲（PDE 基础、模型方程、Poisson 及一般有限差分方法，A 已覆盖）、第 7–9 讲（谱方法与 FFT）、第 10–12 讲（稀疏线性系统与多重网格/Krylov，与 A 的“Solving Large Linear Systems”重复）、第 13–16 讲（ODE 稳定性与对流方程/ENO-WENO，与 A 和 B:19 的高分辨率格式重叠较多）。C 未收：第 5–14 章（含时问题、稀疏线性系统、抽象有限元分析、非线性问题、输运、固体/流体/电磁、间断 Galerkin），因为时步与稀疏求解已由 A/B 覆盖，其余超出节点范围。",
+ "omitted": "From A, omitted: Week 13 Optimization (belongs to another node). From B, omitted: Lectures 1-5 (PDE basics, model equations, Poisson and general finite difference methods, already covered by A), Lectures 7-9 (spectral methods and FFT), Lectures 10-12 (sparse linear systems and multigrid/Krylov, duplicating A's \"Solving Large Linear Systems\"), Lectures 13-16 (ODE stability and advection equations/ENO-WENO, largely overlapping A and B:19 high-resolution schemes). From C, omitted: Chapters 5-14 (time-dependent problems, sparse linear systems, abstract FEM analysis, nonlinear problems, transport, solids/fluids/electromagnetics, discontinuous Galerkin), as time-stepping and sparse solvers are already covered by A/B and the rest exceed the node scope.",
  "notes": "三个来源的分工：A 是节点自带的课，给时间步进与科学计算的骨架；B 补收敛理论与守恒律/有限体积、多物理；C 补有限元。A/B 的条目标题就是 Calendar 的周次题目，ref 用同一页的 Week # （A）与 SES # （B）。C 的章标题来自出版社页面的 Table of contents，章号按顺序。注意 OCW 把 A 标为 Graduate，但 A 讲的是面向工科研究生的 PDE 数值方法入门，节点入门层是 D2，仍在可接受范围；有限元入口（C）刻意选了只要求微积分与线性代数的那本。",
  "checked": {
   "date": "2026-11-01",

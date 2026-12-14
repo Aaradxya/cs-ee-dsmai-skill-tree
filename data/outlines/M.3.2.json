@@ -12,7 +12,7 @@
     "http://math.mit.edu/~gs/learningfromdata/dsla_toc.pdf",
     "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/readings/"
    ],
-   "why": "节点现有英文资源 MIT 18.065 的指定教材，作者主页给出的完整目录（Part I–III 覆盖范数、谱与 SVD、正定性、低秩扰动与降维），OCW 的 readings 页把每讲对到具体小节。"
+   "why": "Assigned textbook for the node's existing English resource MIT 18.065, with a complete TOC provided on the author's homepage (Parts I-III cover norms, spectra and SVD, positive definiteness, low-rank perturbations, and dimensionality reduction); OCW's readings page maps each lecture to specific subsections."
   }
  ],
  "outline": [
@@ -161,13 +161,13 @@
  ],
  "coverage": [
   {
-   "topic": "矩阵范数",
+   "topic": "Matrix Norms",
    "refs": [
     "A:I.11"
    ]
   },
   {
-   "topic": "谱与奇异值分解",
+   "topic": "Spectrum and Singular Value Decomposition",
    "refs": [
     "A:I.6",
     "A:I.8",
@@ -177,36 +177,36 @@
    ]
   },
   {
-   "topic": "正定性",
+   "topic": "Positive Definiteness",
    "refs": [
     "A:I.7",
     "A:I.12"
    ]
   },
   {
-   "topic": "扰动",
+   "topic": "Perturbations",
    "refs": [
     "A:III.1",
     "A:III.2",
     "A:III.3"
    ],
-   "note": "III.1 讲 A 的逆对 A 的变化有多敏感，III.2 讲秩一/低秩修改下特征值的交错，III.3 讲奇异值谱的快速衰减；条件数与敏感性的数值侧在 II.1。"
+   "note": "III.1 covers how sensitive A's inverse is to perturbations in A, III.2 covers eigenvalue interlacing under rank-one/low-rank modifications, and III.3 covers rapid decay of singular value spectra; the numerical side of condition numbers and sensitivity is in II.1."
   },
   {
-   "topic": "矩阵函数",
+   "topic": "Matrix Functions",
    "refs": [],
-   "note": "主来源（18.065 的教材 Strang《Linear Algebra and Learning from Data》）没有矩阵函数（exp(A)、log(A)、A 的 p 次根）的专门章节，只有 I.6/I.8 的谱分解可作入口；Higham《Functions of Matrices: Theory and Computation》(SIAM, 2008) 的目录页（nhigham.com / siam epubs）打不开，故不硬凑。"
+   "note": "The primary source (the 18.065 textbook Strang, Linear Algebra and Learning from Data) has no dedicated chapter on matrix functions (exp(A), log(A), p-th roots of A), offering only spectral decomposition in I.6/I.8 as an entry point; the TOC pages for Higham, Functions of Matrices: Theory and Computation (SIAM, 2008) (nhigham.com / siam epubs) fail to open, so nothing is forced."
   },
   {
-   "topic": "不等式",
+   "topic": "Inequalities",
    "refs": [
     "A:I.10",
     "A:III.2"
    ],
-   "note": "教材只有 Rayleigh 商的极值刻画和交错特征值不等式这类谱不等式，没有 Weyl 不等式、Hadamard 不等式、优超（majorization）的系统章节。"
+   "note": "The textbook only has spectral inequalities such as the extremal characterization of the Rayleigh quotient and eigenvalue interlacing inequalities, without systematic chapters on Weyl's inequalities, Hadamard's inequality, or majorization."
   },
   {
-   "topic": "特殊结构矩阵（Fourier、循环、Toeplitz、Kronecker 积）",
+   "topic": "Structured Matrices (Fourier, Circulant, Toeplitz, Kronecker Product)",
    "refs": [
     "A:IV.1",
     "A:IV.2",
@@ -214,10 +214,10 @@
     "A:IV.4",
     "A:IV.5"
    ],
-   "note": "矩阵分析里常把结构（平移不变、卷积、Kronecker 积）和谱一起用；IV.4 的 Kronecker 和给出对角化的显式形式，是矩阵函数（如 exp、sin、cos）在结构矩阵上的入口。"
+   "note": "In matrix analysis, structure (shift-invariance, convolution, Kronecker products) and spectra are often used together; Kronecker sums in IV.4 give explicit diagonalization forms and serve as the entry point to matrix functions (e.g., exp, sin, cos) on structured matrices."
   }
  ],
- "omitted": "I.3 The Four Fundamental Subspaces、I.4 Elimination and A = LU、I.5 Orthogonal Matrices and Subspaces 属线性代数基础，与节点简介不直接相关；III.4 Split Algorithms for ℓ2 + ℓ1 属 ℓ1 优化算法；IV.6–IV.10（图与 Laplacian、谱聚类、秩一矩阵补全、Procrustes 问题、距离矩阵）属图与几何应用；Part V–VII（概率统计、优化、深度学习）不是矩阵分析内容。",
+ "omitted": "I.3 The Four Fundamental Subspaces, I.4 Elimination and A = LU, and I.5 Orthogonal Matrices and Subspaces belong to linear algebra basics and are not directly relevant to the node summary; III.4 Split Algorithms for l2 + l1 belongs to l1 optimization algorithms; IV.6-IV.10 (graphs and Laplacians, spectral clustering, rank-1 matrix completion, Procrustes problem, distance matrices) belong to graph and geometric applications; Parts V-VII (probability/statistics, optimization, deep learning) are not matrix analysis content.",
  "notes": "本节点深度到 D4，主来源是本科高年级偏应用的教材：III.1–III.3 的扰动与交错特征值可作为 D3 谱结构部分的入口，D4 的扰动分析/矩阵不等式专题需要另行补充更专业的研究生材料（Horn & Johnson《Matrix Analysis》等，其目录页在 Cambridge 站点上无法访问，未收录）。",
  "checked": {
   "date": "2026-11-01",

@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://pressbooks.bccampus.ca/technicalwriting/"
    ],
-   "why": "免费开放技术沟通教材，整合技术文档、读者分析、团队沟通、来源评价与引用。"
+   "why": "A free open technical communication textbook integrating technical documentation, audience analysis, team communication, and source evaluation and citation."
   }
  ],
  "outline": [
@@ -256,7 +256,7 @@
  ],
  "coverage": [
   {
-   "topic": "技术表达",
+   "topic": "Technical Expression",
    "refs": [
     "A:1",
     "A:2",
@@ -265,28 +265,28 @@
    ]
   },
   {
-   "topic": "文档审查",
+   "topic": "Document Review",
    "refs": [
     "A:1.5",
     "A:3.5"
    ]
   },
   {
-   "topic": "读者分析",
+   "topic": "Audience Analysis",
    "refs": [
     "A:1.3",
     "A:2.1"
    ]
   },
   {
-   "topic": "写作中的信息检索与批判阅读",
+   "topic": "Information Retrieval and Critical Reading in Writing",
    "refs": [
     "A:5.2",
     "A:6"
    ]
   },
   {
-   "topic": "团队沟通",
+   "topic": "Team Communication",
    "refs": [
     "A:4",
     "A:4.3",

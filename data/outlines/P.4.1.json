@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://faculty.washington.edu/ajko/books/cooperative-software-development/"
    ],
-   "why": "节点“现有英文学习资源”就是这本华盛顿大学的免费在线教材；全书 14 章按主题分章，Process 章讲瀑布、螺旋、敏捷（XP/Scrum/Kanban）与过程改进，Organizations / Communication / Productivity / Quality 章讲团队协作、沟通与质量观，正好对应节点的生命周期、迭代/敏捷、协作、工程原则与方法取舍。"
+   "why": "This is the node's \"existing English learning resource,\" a free online textbook from the University of Washington; all 14 chapters are organized by topic, with the Process chapter covering waterfall, spiral, agile (XP/Scrum/Kanban), and process improvement, and the Organizations / Communication / Productivity / Quality chapters covering team collaboration, communication, and quality perspectives, directly matching the node's lifecycle, iterative/agile, collaboration, engineering principles, and method trade-offs."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf"
    ],
-   "why": "换源后补节级细节：上一版补来源是 Sommerville《Software Engineering》9th ed. 的整书 PDF（挂在 CMU Qatar 课程站上），不是作者或出版社公开的地址，按本轮要求删掉。SWEBOK Guide 是 IEEE Computer Society 官方免费公开的软件工程知识体系，第 10 章（软件工程过程）讲生命周期与方法裁剪，第 11 章（模型与方法）讲启发式/形式化/原型/敏捷四类方法，第 14 章（职业实践）讲团队动态与沟通，第 18 章（工程基础）讲工程过程、抽象与封装，正好补上节点缺的节级细节。"
+   "why": "Supplementing section-level detail after replacing the source: the previous supplementary source was a full-book PDF of Sommerville's Software Engineering 9th ed. (hosted on a CMU Qatar course site), which is not an author- or publisher-published URL and was removed per this round's rules. The SWEBOK Guide is the official freely available Software Engineering Body of Knowledge from the IEEE Computer Society: Chapter 10 (Software Engineering Process) covers lifecycles and method tailoring, Chapter 11 (Models and Methods) covers heuristic/formal/prototyping/agile methods, Chapter 14 (Professional Practice) covers team dynamics and communication, and Chapter 18 (Engineering Foundations) covers engineering processes, abstraction, and encapsulation, filling in the section-level details missing from the node."
   }
  ],
  "outline": [
@@ -236,7 +236,7 @@
  ],
  "coverage": [
   {
-   "topic": "生命周期",
+   "topic": "Lifecycle",
    "refs": [
     "A:9",
     "B:10",
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "topic": "迭代/敏捷",
+   "topic": "Iterative / Agile",
    "refs": [
     "A:9",
     "B:11",
@@ -254,7 +254,7 @@
    ]
   },
   {
-   "topic": "工程原则",
+   "topic": "Engineering Principles",
    "refs": [
     "A:4",
     "A:5",
@@ -264,7 +264,7 @@
    ]
   },
   {
-   "topic": "协作",
+   "topic": "Collaboration",
    "refs": [
     "A:2",
     "A:3",
@@ -273,7 +273,7 @@
    ]
   },
   {
-   "topic": "方法选择",
+   "topic": "Method Selection",
    "refs": [
     "A:9",
     "B:10",
@@ -282,7 +282,7 @@
    ]
   }
  ],
- "omitted": "A 未收 History、Requirements、Architecture、Specifications、Comprehension、Verification、Monitoring、Evolution、Debugging 九章（分别在需求、架构、验证、演化等节点讲）；B 只收第 10、11、14、18 章：第 1–9 章是需求、架构、设计、构造、测试、运行、维护、配置管理与项目管理（属其他节点），第 12、13 章是质量与安全，第 15–17 章是经济学、计算基础与数学基础。",
+ "omitted": "From A, nine chapters -- History, Requirements, Architecture, Specifications, Comprehension, Verification, Monitoring, Evolution, Debugging -- were omitted (covered in nodes on requirements, architecture, verification, evolution, etc.). From B, only Chapters 10, 11, 14, and 18 were included: Chapters 1-9 cover requirements, architecture, design, construction, testing, operations, maintenance, configuration management, and project management (other nodes), Chapters 12-13 cover quality and security, and Chapters 15-17 cover economics, computing foundations, and mathematical foundations.",
  "notes": "本轮按要求删掉了 Sommerville《Software Engineering》9th ed. 的来源（web2.qatar.cmu.edu/cs/17313/...pdf 是课程站上的整书副本，不是作者或出版社公开的），它原先补的生命周期（第 2 章）、敏捷（第 3 章）、团队（第 22 章）、过程改进（第 26 章）改由 IEEE Computer Society 的 SWEBOK Guide v4.0a 补，官方免费地址 https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf（computer.org/swebok 页面分发）。A 的章内是连续正文、没有小节标题（首页只列 Chapter 1–14），所以 A 的 5 个分支仍只有章、没有叶子；节级细节全部来自 B，B 的 4 个分支共 27 个叶子。B 的章节号沿用 SWEBOK 原书编号（第 10、11、14、18 章），节号如 2.1 表示该章第 2 节下的第 1 小节；coverage 里的 B:2.1 指第 10 章 2.1 节（同一 ref 在第 14 章也出现，指向时以分支为准）。",
  "checked": {
   "date": "2026-11-01",

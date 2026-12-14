@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.accellera.org/images/downloads/standards/uvm/uvm_users_guide_1.2.pdf"
    ],
-   "why": "标准维护组织正式免费指南；从 testbench 到组件、激励、检查与覆盖，直接对齐验证主线。属于 UVM 1.2 教学资料，现代 IEEE 1800.2 差异另查最新版。"
+   "why": "Official free guide from the standards organization; from testbench to components, stimulus, checking, and coverage, it aligns directly with the verification backbone. This is UVM 1.2 instructional material; check the latest IEEE 1800.2 standard separately for differences."
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "https://yosyshq.readthedocs.io/projects/sby/en/latest/quickstart.html"
    ],
-   "why": "开发者官方的可运行形式验证入门，补断言、反例与证明的区别。"
+   "why": "Official runnable introduction to formal verification from the developers, supplementing the distinction between assertions, counterexamples, and proofs."
   },
   {
    "key": "C",
@@ -34,7 +34,7 @@
    "toc_urls": [
     "https://courses.grainger.illinois.edu/ECE519/sp2021/syllabus.html"
    ],
-   "why": "补“形式验证与等价性”：课程表把等价性检查拆成组合等价性、基于 BDD、基于 SAT、时序等价性几讲，后面接属性/断言检查、时序逻辑与模型检查。"
+   "why": "Supplements \"formal verification and equivalence\": the course schedule breaks equivalence checking into combinational equivalence, BDD-based, SAT-based, and sequential equivalence lectures, followed by property/assertion checking, temporal logic, and model checking."
   }
  ],
  "outline": [
@@ -268,7 +268,7 @@
  ],
  "coverage": [
   {
-   "topic": "仿真与测试平台",
+   "topic": "Simulation and Testing Platforms",
    "refs": [
     "A:1.1",
     "A:3.3",
@@ -277,14 +277,14 @@
    ]
   },
   {
-   "topic": "受约束随机激励",
+   "topic": "Constrained Random Stimulus",
    "refs": [
     "A:3.1",
     "A:4.6"
    ]
   },
   {
-   "topic": "断言与覆盖率",
+   "topic": "Assertions and Coverage",
    "refs": [
     "A:3.12",
     "A:4.10",
@@ -293,7 +293,7 @@
    ]
   },
   {
-   "topic": "UVM 验证流程",
+   "topic": "UVM Verification Flow",
    "refs": [
     "A:2",
     "A:3",
@@ -301,7 +301,7 @@
    ]
   },
   {
-   "topic": "形式验证与等价性检查入门",
+   "topic": "Introduction to Formal Verification and Equivalence Checking",
    "refs": [
     "B:getting-started",
     "C:Lecture 2",
@@ -311,7 +311,7 @@
   }
  ],
  "notes": "UMBC HDV 仅课表公开，多份讲义为密码页，不作为免费正文入口。主线读 Accellera 的 UVM 指南，形式方法用 SBY 实例与 ECE 519 课表补；设计综合与布局布线归 VLSI。",
- "omitted": "UVM 高级寄存器层、工厂/配置等深度 API 只在实际项目需要时进一步查阅；指南为 1.2 版本，现代工具需对照 IEEE 1800.2。",
+ "omitted": "Advanced UVM register layer, factory/configuration, and other deep APIs are consulted only when needed in actual projects; the guide is version 1.2, and modern tools should be cross-referenced with IEEE 1800.2.",
  "checked": {
   "date": "2026-11-01",
   "exact": 38,

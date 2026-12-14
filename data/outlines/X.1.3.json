@@ -11,7 +11,7 @@
     "https://www.coursera.org/specializations/self-driving-cars",
     "https://www.coursera.org/learn/intro-self-driving-cars"
    ],
-   "why": "节点“现有英文学习资源”就是多伦多大学这门四课系列，Coursera 课程页按 Module 逐条列出模块与其下 Lesson 的主题；第 1 门课正好覆盖节点的“需求定义、硬件/软件架构、安全评估、车辆动力学与纵横向控制”。"
+   "why": "The node's \"existing English learning resource\" is this four-course specialization from the University of Toronto; the Coursera course page lists modules and their lesson topics item-by-item, with Course 1 covering the node's \"requirements definition, hardware/software architecture, safety assessment, vehicle dynamics, and longitudinal/lateral control.\""
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "https://www.coursera.org/learn/state-estimation-localization-self-driving-cars"
    ],
-   "why": "补节点的“定位”：最小二乘、卡尔曼滤波、GNSS/INS 与 LiDAR 传感。"
+   "why": "Supplements the node's \"localization\": least squares, Kalman filtering, and GNSS/INS and LiDAR sensing."
   },
   {
    "key": "C",
@@ -33,7 +33,7 @@
    "toc_urls": [
     "https://www.coursera.org/learn/visual-perception-self-driving-cars"
    ],
-   "why": "补节点的“感知”：三维视觉、特征匹配、目标检测与语义分割。"
+   "why": "Supplements the node's \"perception\": 3D vision, feature matching, object detection, and semantic segmentation."
   },
   {
    "key": "D",
@@ -44,7 +44,7 @@
    "toc_urls": [
     "https://www.coursera.org/learn/motion-planning-self-driving-cars"
    ],
-   "why": "补节点的“规划”与“预测”：建图、任务规划、动态目标交互、行为规划、反应式规划与局部规划。"
+   "why": "Supplements the node's \"planning\" and \"prediction\": mapping, mission planning, dynamic object interaction, behavioral planning, reactive planning, and local planning."
   }
  ],
  "outline": [
@@ -355,7 +355,7 @@
  ],
  "coverage": [
   {
-   "topic": "感知",
+   "topic": "Perception",
    "refs": [
     "C:#1",
     "C:Module 1",
@@ -364,10 +364,10 @@
     "C:Module 5",
     "A:Module 1"
    ],
-   "note": "Course 3 整门是感知：三维视觉基础、特征检测/描述/匹配、二维目标检测、语义分割；Course 1 的 Module 1 讲感知在驾驶任务里的需求。"
+   "note": "All of Course 3 is perception: 3D vision fundamentals, feature detection/description/matching, 2D object detection, and semantic segmentation; Course 1 Module 1 covers perception requirements in the driving task."
   },
   {
-   "topic": "定位",
+   "topic": "Localization / Positioning",
    "refs": [
     "B:#1",
     "B:Module 1",
@@ -377,17 +377,17 @@
     "C:Module 2",
     "D:Module 2"
    ],
-   "note": "Course 2 整门是定位与状态估计（最小二乘 → 卡尔曼滤波 → GNSS/INS → LiDAR），Course 3 的 Module 2 用视觉里程计做定位，Course 4 的 Module 2 是面向规划的建图。"
+   "note": "All of Course 2 is localization and state estimation (least squares -> Kalman filtering -> GNSS/INS -> LiDAR), Course 3 Module 2 uses visual odometry for localization, and Course 4 Module 2 is mapping for planning."
   },
   {
-   "topic": "预测",
+   "topic": "Forecasting",
    "refs": [
     "D:Module 4"
    ],
-   "note": "课程没有独立的“轨迹预测”模块，预测与其他车辆的交互合在 Course 4 的 Module 4 Dynamic Object Interactions 里讲。"
+   "note": "The course has no standalone 'Trajectory Prediction' module; prediction is combined with interactions with other vehicles in Course 4, Module 4 (Dynamic Object Interactions)."
   },
   {
-   "topic": "规划",
+   "topic": "Planning",
    "refs": [
     "D:#1",
     "D:Module 1",
@@ -396,40 +396,40 @@
     "D:Module 6",
     "D:Module 7"
    ],
-   "note": "Course 4 整门是规划：规划问题的表述、任务规划、行为规划原理、静态环境中的反应式规划、平滑局部规划。"
+   "note": "All of Course 4 is planning: formulation of planning problems, mission planning, principles of behavioral planning, reactive planning in static environments, and smooth local planning."
   },
   {
-   "topic": "控制",
+   "topic": "Control",
    "refs": [
     "A:Module 4",
     "A:Module 5",
     "A:Module 6"
    ],
-   "note": "Course 1 的 Module 4 建车辆动力学模型，Module 5 纵向前馈+PID 速度控制，Module 6 横向控制（纯追踪、Stanley、MPC）。"
+   "note": "Course 1 Module 4 builds vehicle dynamics models, Module 5 covers longitudinal feedforward + PID speed control, and Module 6 covers lateral control (pure pursuit, Stanley, MPC)."
   },
   {
-   "topic": "实时",
+   "topic": "Real-Time",
    "refs": [],
-   "note": "这门系列以算法为主，没有实时系统的专章；实时性只作为设计约束散见于架构与规划器的叙述，没有可指的章/节。实时系统本身属于本项目其它节点。"
+   "note": "This course series focuses on algorithms and has no dedicated chapter on real-time systems; real-time requirements appear only as design constraints scattered in architecture and planner descriptions, with no specific chapter/section to reference. Real-time systems themselves belong to other nodes in this project."
   },
   {
-   "topic": "安全评估",
+   "topic": "Security Assessment",
    "refs": [
     "A:Module 3"
    ],
-   "note": "Course 1 的 Module 3 Safety Assurance for Autonomous Vehicles 三讲：安全保障方法、业界测试方法、安全框架。"
+   "note": "Three lectures in Course 1 Module 3 Safety Assurance for Autonomous Vehicles: safety assurance methods, industry testing methods, and safety frameworks."
   },
   {
-   "topic": "领域工程基础",
+   "topic": "Fundamentals of Domain Engineering",
    "refs": [
     "A:Module 4",
     "A:Module 5",
     "A:Module 6"
    ],
-   "note": "车辆工程侧的基础（二维运动学/动力学、自行车模型、轮胎滑移、执行机构、纵向与横向控制）在 Course 1 的 Module 4–6；机械/汽车工程本身不在课程范围内。"
+   "note": "Vehicle-engineering fundamentals (2D kinematics/dynamics, bicycle model, tire slip, actuators, longitudinal and lateral control) are in Course 1, Modules 4–6; mechanical/automotive engineering itself is outside the course scope."
   }
  ],
- "omitted": "A 未收 Module 0: Welcome to the Self-Driving Cars Specialization!（课程导向）；B 未收 Module 0: Welcome to Course 2: State Estimation and Localization for Self-Driving Cars（课程导向）。两个来源的 Coursera 页面里还列了各模块的视频时长、阅读材料、Practice/Graded Quiz 与 notebook 作业，这些是作业与排期，不是目录内容，未收。",
+ "omitted": "From A, Module 0: Welcome to the Self-Driving Cars Specialization! (course orientation) was omitted; from B, Module 0: Welcome to Course 2: State Estimation and Localization for Self-Driving Cars (course orientation) was omitted. The Coursera pages for both sources also list video durations, readings, Practice/Graded Quizzes, and notebook assignments per module, which are coursework and schedules rather than syllabus content and were omitted.",
  "notes": "四个来源其实是同一门 University of Toronto Self-Driving Cars Specialization 的四门课，每门课在 Coursera 上各自编号 Module 1..N，为了 ref 不冲突把四门课拆成 A–D 四个来源（A 是主来源，B/C/D 分别补定位、感知、规划）。Coursera 页面没有给出上线年份，故 sources 里没有 year。Coursera 标注该系列为 Advanced level（要求线性代数、概率、Python），对节点入门层 D2 而言前 1 门课最容易上手。",
  "checked": {
   "date": "2026-11-01",

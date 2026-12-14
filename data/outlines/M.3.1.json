@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://math.mit.edu/~gs/linearalgebra/ila5/linearalgebra5_TOC.pdf"
    ],
-   "why": "MIT 18.06（节点现有英文资源）的指定教材，作者本人主页给出的完整目录；章节结构比 OCW 的逐讲清单更细，六个知识点全覆盖。"
+   "why": "The assigned textbook for MIT 18.06 (the node's existing English resource), with a complete TOC provided on the author's homepage; its chapter-section structure is finer-grained than the OCW lecture-by-lecture list and covers all six knowledge points."
   }
  ],
  "outline": [
@@ -275,7 +275,7 @@
  ],
  "coverage": [
   {
-   "topic": "向量空间",
+   "topic": "Vector Spaces",
    "refs": [
     "A:3",
     "A:3.1",
@@ -283,7 +283,7 @@
    ]
   },
   {
-   "topic": "线性映射",
+   "topic": "Linear Maps",
    "refs": [
     "A:8",
     "A:8.1",
@@ -291,7 +291,7 @@
    ]
   },
   {
-   "topic": "线性方程组",
+   "topic": "Systems of Linear Equations",
    "refs": [
     "A:2",
     "A:2.2",
@@ -300,7 +300,7 @@
    ]
   },
   {
-   "topic": "矩阵",
+   "topic": "Matrices",
    "refs": [
     "A:1.3",
     "A:2.4",
@@ -309,7 +309,7 @@
    ]
   },
   {
-   "topic": "特征值",
+   "topic": "Eigenvalues",
    "refs": [
     "A:6",
     "A:6.1",
@@ -317,7 +317,7 @@
    ]
   },
   {
-   "topic": "内积与正交分解",
+   "topic": "Inner Product and Orthogonal Decomposition",
    "refs": [
     "A:4",
     "A:4.1",
@@ -328,17 +328,17 @@
    ]
   },
   {
-   "topic": "D2 验收：用分解实现最小二乘、降维或线性系统求解并验证结果",
+   "topic": "D2 Verification: Implement least squares, dimensionality reduction, or linear system solving via decompositions and verify results",
    "refs": [
     "A:2.6",
     "A:4.3",
     "A:7.3",
     "A:11.2"
    ],
-   "note": "LU/QR/SVD 三种分解加最小二乘与 PCA；验证结果看 11.2 范数与条件数。"
+   "note": "LU/QR/SVD decompositions plus least squares and PCA; for verifying results see 11.2 norms and condition numbers."
   },
   {
-   "topic": "D3 验收：从线性映射推导分解、谱结构与解的唯一性条件",
+   "topic": "D3 Verification: Derive decompositions, spectral structure, and solution uniqueness conditions from linear maps",
    "refs": [
     "A:8.2",
     "A:6.4",
@@ -348,7 +348,7 @@
    ]
   }
  ],
- "omitted": "第 9 章（复数向量与矩阵）、第 10 章（图与网络、工程、马尔可夫、线性规划、傅里叶级数、图形学、密码学等应用）、第 12 章（概率统计；其中 12.3 的加权最小二乘也已由 4.3 覆盖）、书末 Matrix Factorizations、Index、Six Great Theorems（附录与索引性质）与简介的六个知识点关系较远，未收。",
+ "omitted": "Chapter 9 (complex vectors and matrices), Chapter 10 (applications: graphs and networks, engineering, Markov, linear programming, Fourier series, graphics, cryptography, etc.), Chapter 12 (probability and statistics, where 12.3 weighted least squares is already covered by 4.3), and back-matter Matrix Factorizations, Index, and Six Great Theorems (appendices and index) are tangential to the six topics in the summary and were omitted.",
  "notes": "目录从作者主页的 TOC PDF 逐字抄录。MIT 18.06 OCW 的 calendar 逐讲主题（如 Session 6 Vector spaces and subspaces、Session 33 Linear transformations、Session 29 Matrices in engineering、Session 31 Singular value decomposition）与这些章节一一对应，可直接用课程视频配合本导览图。",
  "checked": {
   "date": "2026-11-01",

@@ -12,7 +12,7 @@
     "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/calendar/",
     "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 官方开放课程，Calendar 是逐讲清单（每讲一个具体主题），Lecture Notes and Readings 页给出每讲的 2–3 个要点；赋范/Banach 空间、有界线性算子、对偶（Hahn-Banach、Riesz 表示）、Hilbert 空间、紧算子与谱定理依次排开，导览图和“去哪学”是同一份材料。"
+   "why": "This is the node's \"existing English learning resource\": MIT's official open course, where Calendar is a lecture-by-lecture list (one specific topic per lecture) and Lecture Notes and Readings gives 2-3 key points per lecture; normed/Banach spaces, bounded linear operators, duality (Hahn-Banach, Riesz representation), Hilbert spaces, and compact operators and the spectral theorem are arranged in order, so the guide map and \"where to learn\" are the same material."
   }
  ],
  "outline": [
@@ -316,14 +316,14 @@
  ],
  "coverage": [
   {
-   "topic": "赋范空间",
+   "topic": "Normed Spaces",
    "refs": [
     "A:Lecture 1"
    ],
-   "note": "Lecture 1 从有限维/无限维向量空间讲到范数、赋范空间，并给出 little lp、有界连续函数空间等例子。"
+   "note": "Lecture 1 progresses from finite/infinite-dimensional vector spaces to norms and normed spaces, giving examples such as little lp and spaces of bounded continuous functions."
   },
   {
-   "topic": "Banach空间",
+   "topic": "Banach Spaces",
    "refs": [
     "A:Lecture 1",
     "A:Lecture 2",
@@ -331,46 +331,46 @@
     "A:Lecture 4",
     "A:Lecture 5"
    ],
-   "note": "Lecture 1 给 Banach 空间定义与例子；Lecture 2 给出“绝对可和级数必收敛”的完备性判据；Lecture 3–5 是 Banach 空间三大基本定理（一致有界、开映射/闭图像、Hahn-Banach）。"
+   "note": "Lecture 1 gives the definition and examples of Banach spaces; Lecture 2 gives the completeness criterion \"absolutely summable series must converge\"; Lectures 3–5 cover the three fundamental theorems of Banach spaces (Uniform Boundedness, Open Mapping/Closed Graph, Hahn–Banach)."
   },
   {
-   "topic": "Hilbert空间",
+   "topic": "Hilbert Spaces",
    "refs": [
     "A:Lecture 14",
     "A:Lecture 15",
     "A:Lecture 17"
    ],
-   "note": "Lecture 14 内积诱导范数、Hilbert 空间与正交子集，Lecture 15 正交基与傅里叶级数，Lecture 17 正交补、极小元与 Riesz 表示定理。"
+   "note": "Lecture 14 inner-product-induced norms, Hilbert spaces, and orthogonal subsets; Lecture 15 orthonormal bases and Fourier series; Lecture 17 orthogonal complements, minimal elements, and the Riesz representation theorem."
   },
   {
-   "topic": "线性算子",
+   "topic": "Linear Operators",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 18",
     "A:Lecture 19"
    ],
-   "note": "Lecture 2 有界（连续）线性算子与算子范数，Lecture 18 伴随算子，Lecture 19 有限秩算子与紧算子。"
+   "note": "Lecture 2 bounded (continuous) linear operators and operator norms, Lecture 18 adjoint operators, Lecture 19 finite-rank operators and compact operators."
   },
   {
-   "topic": "对偶",
+   "topic": "Duality",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 5",
     "A:Lecture 17"
    ],
-   "note": "Lecture 2 定义对偶空间并讨论二次对偶（Lecture 6 继续讲二次对偶，本节点未收）；Lecture 5 用 Hahn-Banach 定理保证对偶空间足够大；Lecture 17 在 Hilbert 空间给出对偶的具体实现（Riesz 表示）。"
+   "note": "Lecture 2 defines dual spaces and discusses the bidual (Lecture 6 continues with the bidual, omitted in this node); Lecture 5 uses the Hahn–Banach theorem to guarantee that the dual space is sufficiently large; Lecture 17 gives the concrete realization of the dual in Hilbert spaces (Riesz representation)."
   },
   {
-   "topic": "谱理论",
+   "topic": "Spectral Theory",
    "refs": [
     "A:Lecture 20",
     "A:Lecture 21",
     "A:Lecture 22"
    ],
-   "note": "Lecture 20 紧算子与有界算子的预解集/谱，Lecture 21 自伴算子的谱与紧自伴算子的特征空间，Lecture 22 紧自伴算子的谱定理。"
+   "note": "Lecture 20 resolvent set/spectrum of compact and bounded operators, Lecture 21 spectrum of self-adjoint operators and eigenspaces of compact self-adjoint operators, Lecture 22 spectral theorem for compact self-adjoint operators."
   }
  ],
- "omitted": "Lecture 6–12（外测度、σ 代数、Lebesgue 测度与积分、收敛定理）是测度论内容（对应 M.1.6.1），本节点未收；Lecture 16（Fejer 定理与傅里叶级数收敛）偏傅里叶分析，未收；Lecture 23（The Dirichlet Problem on an Interval）是谱定理在微分方程上的应用，未收；Assignments、Exams、Midterm/Final 页面未收。",
+ "omitted": "Lectures 6-12 (outer measure, sigma-algebras, Lebesgue measure and integration, convergence theorems) are measure theory content (corresponding to M.1.6.1) and were omitted here; Lecture 16 (Fejer's theorem and convergence of Fourier series) leans toward Fourier analysis and was omitted; Lecture 23 (The Dirichlet Problem on an Interval) is an application of the spectral theorem to differential equations and was omitted; Assignments, Exams, and Midterm/Final pages were omitted.",
  "notes": "18.102 没有指定教材（syllabus 说明按 Melrose 的讲义与课堂笔记），Calendar 给出逐讲标题，Lecture Notes and Readings 页给出每讲的 2–3 个要点，两者合起来构成 讲→要点 的两层目录；要点原文是课程页上的 bullet，照抄，第三层没有编号因此 ref 留空。Lecture 13 的标题在 Lecture Notes 页里被模板语法污染成 “L{{< sup “p” >}} Space Theory”，Calendar 页是干净的 “Lp Space Theory”，标题取 Calendar、要点取 Lecture Notes 页。",
  "checked": {
   "date": "2026-11-01",

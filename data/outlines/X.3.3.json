@@ -19,7 +19,7 @@
     "https://book.sciml.ai/notes/17-Global_Sensitivity_Analysis/",
     "https://book.sciml.ai/notes/19-Uncertainty_Programming-Generalized_Uncertainty_Quantification/"
    ],
-   "why": "节点现有英文资源（MIT 18.337J 的在线教材），作者本人公开的整书；讲次结构直接对应物理信息学习、反问题、可微求解与不确定性量化，每讲带小节标题。"
+   "why": "Existing English learning resource for the node (online textbook for MIT 18.337J), full book made public by the author; the lecture structure corresponds directly to physics-informed learning, inverse problems, differentiable solving, and uncertainty quantification, with subsection titles in each lecture."
   },
   {
    "key": "B",
@@ -31,7 +31,7 @@
    "toc_urls": [
     "https://neuraloperator.github.io/dev/theory_guide/index.html"
    ],
-   "why": "补“神经算子”：主来源没有算子学习（FNO/DeepONet）的专门讲次；这份官方理论指南给出算子学习的数学基础、傅里叶神经算子与离散无关性。"
+   "why": "Supplements \"neural operators\": the primary source has no dedicated lectures on operator learning (FNO/DeepONet); this official theoretical guide presents the mathematical foundations of operator learning, Fourier neural operators, and discretization invariance."
   }
  ],
  "outline": [
@@ -404,49 +404,49 @@
  ],
  "coverage": [
   {
-   "topic": "物理约束学习",
+   "topic": "Physics-Constrained Learning",
    "refs": [
     "A:03",
     "A:15"
    ],
-   "note": "第 3 讲从 PINN 切入（损失里加入方程残差与初边值条件），第 15 讲给增广神经 ODE、通用 ODE 与深度 BSDE 等把物理结构写进模型的变形。"
+   "note": "Lecture 3 starts with PINNs (adding equation residuals and initial/boundary conditions to the loss); Lecture 15 covers augmented neural ODEs, universal ODEs, deep BSDEs, and other variants that embed physical structure into models."
   },
   {
-   "topic": "神经算子",
+   "topic": "Neural Operators",
    "refs": [
     "B:#1"
    ],
-   "note": "主来源没有算子学习的讲次，故单列补充来源：算子学习的基本设定、FNO、离散无关与通用逼近。"
+   "note": "The primary source has no lecture on operator learning, so a supplemental source is listed separately: basic setup of operator learning, FNO, discretization invariance, and universal approximation."
   },
   {
-   "topic": "反问题",
+   "topic": "Inverse Problems",
    "refs": [
     "A:10",
     "A:16"
    ],
-   "note": "第 10 讲把参数估计写成打靶法/优化并用伴随或反向模式求梯度；第 16 讲给贝叶斯反问题（MCMC、HMC、变分推断）。"
+   "note": "Lecture 10 formulates parameter estimation as a shooting method / optimization and computes gradients via adjoint or reverse mode; Lecture 16 covers Bayesian inverse problems (MCMC, HMC, variational inference)."
   },
   {
-   "topic": "可微求解",
+   "topic": "Differentiable Solving",
    "refs": [
     "A:07",
     "A:10",
     "A:11",
     "A:14"
    ],
-   "note": "第 7 讲给微分方程的离散与稳定性，第 10、11 讲给反向模式 AD 与伴随（线性求解、非线性求解、ODE 的伴随），第 14 讲把 PDE 的模板离散与卷积对应起来。"
+   "note": "Lecture 7 covers discretization and stability of differential equations; Lectures 10 and 11 cover reverse-mode AD and adjoints (linear solves, nonlinear solves, ODE adjoints); Lecture 14 connects PDE stencil discretization to convolutions."
   },
   {
-   "topic": "科学验证",
+   "topic": "Scientific Verification",
    "refs": [
     "A:14",
     "A:17",
     "A:19"
    ],
-   "note": "第 17 讲的全局敏感性分析与第 19 讲的不确定性量化构成验证手段（参数影响、数值误差、可信区间），第 14 讲从数值分析的稳定性角度审视学习模型。"
+   "note": "Global sensitivity analysis in Lecture 17 and uncertainty quantification in Lecture 19 form the verification toolkit (parameter influence, numerical error, credible intervals); Lecture 14 examines learning models from the perspective of numerical analysis stability."
   }
  ],
- "omitted": "A 只收与“科学机器学习”直接相关的讲次；未收 02（串行代码优化）、04（循环与离散动力学）、05、06（并行计算基础与类型）、08（前向模式 AD 的高维代数实现）、09（刚性 ODE）、12（MPI）、13（GPU）、18（性能剖析与优化）这些以高性能计算工程为主的讲次，以及各讲的 YouTube 链接与参考文献。B 只收 Theory Guide 的四节，未收 Install、User Guide、API、Examples、Developer's Guide。",
+ "omitted": "From A, only lectures directly related to scientific machine learning were included; omitted were 02 (serial code optimization), 04 (loops and discrete dynamics), 05, 06 (parallel computing basics and types), 08 (high-dimensional algebraic implementation of forward-mode AD), 09 (stiff ODEs), 12 (MPI), 13 (GPU), and 18 (profiling and optimization), which focus primarily on HPC engineering, as well as YouTube links and references for each lecture. From B, only the four sections of the Theory Guide were included; Install, User Guide, API, Examples, and Developer's Guide were omitted.",
  "notes": "A 的分支标题取自各讲网页的一级标题，ref 用课程站侧栏的讲次编号（03、07、10…）；各讲在侧栏的短名是 SciML Intro、ODEs、Reverse AD、δP、PDEs、Physics Informed Learning、Probabilistic Programming、Global Sensitivity Analysis、Uncertainty Programming。第 14 讲有个标题原文就是“What ML can learning from SciComp…”，照原文抄录。",
  "checked": {
   "date": "2026-11-01",

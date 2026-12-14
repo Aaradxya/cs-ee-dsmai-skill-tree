@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/47/11194043/1119404347-57.pdf"
    ],
-   "why": "EMC 领域最标准的本科/研究生教材（Paul 原著，第 3 版由 Scully、Steffka 修订）；出版社官网的目录 PDF 列到节，法规与测试、传导/辐射发射、滤波、屏蔽、串扰、接地与 PCB 电源分配、传输线端接七块与节点简介逐条对应。"
+   "why": "The most standard undergraduate/graduate textbook in EMC (originally by Paul, 3rd edition revised by Scully and Steffka); the publisher's official TOC PDF goes down to the section level, and its seven parts—regulations and testing, conducted/radiated emissions, filtering, shielding, crosstalk, grounding and PCB power distribution, and transmission line termination—correspond point-by-point to the node overview."
   }
  ],
  "outline": [
@@ -338,7 +338,7 @@
  ],
  "coverage": [
   {
-   "topic": "电磁干扰的来源与耦合途径",
+   "topic": "Sources and Coupling Paths of Electromagnetic Interference",
    "refs": [
     "A:1.1",
     "A:9.4",
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "topic": "传导与辐射发射",
+   "topic": "Conducted and Radiated Emissions",
    "refs": [
     "A:6",
     "A:6.1",
@@ -354,7 +354,7 @@
    ]
   },
   {
-   "topic": "屏蔽与滤波",
+   "topic": "Shielding and Filtering",
    "refs": [
     "A:10",
     "A:10.1",
@@ -362,22 +362,22 @@
    ]
   },
   {
-   "topic": "接地与电源分配网络",
+   "topic": "Grounding and Power Distribution Networks",
    "refs": [
     "A:11.2",
     "A:11.3"
    ],
-   "note": "电源分配网络与去耦电容在 11.3.5 Power Distribution and Decoupling Capacitors（本导览图只抄到节一层，该小节在 11.3 下）。"
+   "note": "Power distribution networks and decoupling capacitors are in 11.3.5 Power Distribution and Decoupling Capacitors (this guide only copies down to the section level; this subsection is under 11.3)."
   },
   {
-   "topic": "传输线反射与端接",
+   "topic": "Transmission Line Reflections and Termination",
    "refs": [
     "A:4.3",
     "A:4.4"
    ]
   },
   {
-   "topic": "串扰",
+   "topic": "Crosstalk",
    "refs": [
     "A:9",
     "A:9.1",
@@ -385,12 +385,12 @@
    ]
   },
   {
-   "topic": "高速信号的时序与眼图",
+   "topic": "Timing and Eye Diagrams of High-Speed Signals",
    "refs": [],
-   "note": "Paul 这本教材只讲到端接、不连续性与损耗对波形的影响（4.4.4 Effects of Line Discontinuities、4.5.4 Effect of Losses on Signal Integrity），没有眼图（eye diagram）与抖动分解的专门章节；故此处留空。"
+   "note": "Paul's textbook only goes as far as the effects of termination, discontinuities, and losses on waveforms (4.4.4 Effects of Line Discontinuities, 4.5.4 Effect of Losses on Signal Integrity), with no dedicated chapter on eye diagrams or jitter decomposition; hence left blank here."
   },
   {
-   "topic": "EMC标准与测试",
+   "topic": "EMC Standards and Testing",
    "refs": [
     "A:2",
     "A:2.1",
@@ -399,7 +399,7 @@
    ]
   }
  ],
- "omitted": "未收第 7 章 Antennas（天线理论与天线系数，属天线节点）和第 5 章中的电机、开关等器件小节（5.7、5.10、5.12、5.13），以及各章 Problems/References、附录 A–E（相量法、场方程、单位长度参数计算程序、SPICE 教程、EMC 简史）。",
+ "omitted": "Omitted were Chapter 7 Antennas (antenna theory and antenna factor, belongs to the antennas node), device subsections in Chapter 5 such as motors and switches (5.7, 5.10, 5.12, 5.13), and chapter Problems/References and Appendices A-E (phasors, field equations, per-unit-length parameter calculation programs, SPICE tutorial, brief history of EMC).",
  "notes": "目录取自 Wiley 官网产品页链接的官方“Table of Contents (PDF)”（media.wiley.com，第 3 版 2022）。为找眼图/抖动内容另试过：Pearson 的 Bogatin《Signal Integrity – Simplified》《Signal and Power Integrity – Simplified》样章页（只有第 2 章正文，无目录）、Wiley《Advanced Signal Integrity for High-Speed Digital Designs》（官网只有第 1 章样章与索引 PDF，没有目录页），都没拿到可抄的章节表，故眼图这一点留空并在 coverage 里注明。",
  "checked": {
   "date": "2026-11-22",

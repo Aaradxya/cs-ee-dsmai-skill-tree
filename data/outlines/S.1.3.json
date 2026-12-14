@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://cs355.stanford.edu/"
    ],
-   "why": "节点现有英文资源就是这门课；课程页按 6 个专题段列出 L1–L18 每一讲的具体主题，正好覆盖简介里的可证明安全（OWF/PRG/PRF/承诺）、零知识、安全多方计算、同态加密，并给出格基这一后量子主线，粒度到研究生层。"
+   "why": "This course is the node's existing English learning resource; the course page lists specific topics for L1-L18 across 6 thematic blocks, covering provable security (OWF/PRG/PRF/commitments), zero-knowledge, secure multiparty computation, and homomorphic encryption in the overview, as well as lattice-based post-quantum cryptography at a graduate-level granularity."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://crypto.stanford.edu/~dabo/cs255/syllabus.html"
    ],
-   "why": "补“后量子密码”：CS355 把后量子只体现在格基两讲（L17 LWE、L18 FHE）里，没有单独讲量子威胁与后量子迁移；CS255 第 17 讲以 Post-quantum Cryptography 为题专门讲这一块。"
+   "why": "Supplements \"post-quantum cryptography\": CS355 only reflects post-quantum topics in two lattice lectures (L17 LWE, L18 FHE) without separately covering quantum threats and post-quantum migration; Lecture 17 of CS255 is dedicated to this topic under the title Post-quantum Cryptography."
   }
  ],
  "outline": [
@@ -140,7 +140,7 @@
  ],
  "coverage": [
   {
-   "topic": "可证明安全",
+   "topic": "Provable Security",
    "refs": [
     "A:#1",
     "A:L1",
@@ -148,10 +148,10 @@
     "A:L3",
     "A:L4"
    ],
-   "note": "CS355 开篇 Foundations of Cryptography 用四讲把可证明安全的地基铺开：L1 由单向函数造伪随机生成器与硬核谓词，L2 到伪随机函数，L3 用 PRF 造 PRP，L4 承诺方案；每一讲都是以归约到计算困难假设为骨架。"
+   "note": "The opening Foundations of Cryptography section of CS355 lays the groundwork for provable security in four lectures: L1 builds pseudorandom generators and hardcore predicates from one-way functions, L2 moves to pseudorandom functions, L3 builds PRPs from PRFs, and L4 covers commitment schemes; every lecture is structured around reductions to computational hardness assumptions."
   },
   {
-   "topic": "零知识",
+   "topic": "Zero-Knowledge",
    "refs": [
     "A:#2",
     "A:L9",
@@ -160,37 +160,37 @@
     "A:L12",
     "A:L13"
    ],
-   "note": "Zero Knowledge Proofs 段：L9 交互式证明与零知识定义，L10 Sigma 协议，L11 Fiat-Shamir 去交互，L12 多项式承诺，L13（多项式）IOP，直达 zk-SNARK 式构造。"
+   "note": "Zero Knowledge Proofs section: L9 interactive proofs and definition of zero knowledge, L10 Sigma protocols, L11 Fiat–Shamir non-interactivity, L12 polynomial commitments, L13 (polynomial) IOPs, leading directly to zk-SNARK constructions."
   },
   {
-   "topic": "安全多方计算",
+   "topic": "Secure Multi-Party Computation",
    "refs": [
     "A:#3",
     "A:L14",
     "A:L15",
     "A:L16"
    ],
-   "note": "Multi-Party Computation 段：L14 不经意传输与混淆电路（两方安全计算的经典路线），L15 秘密共享，L16 私有信息检索。"
+   "note": "Multi-Party Computation section: L14 oblivious transfer and garbled circuits (the classic route for two-party secure computation), L15 secret sharing, L16 private information retrieval."
   },
   {
-   "topic": "同态加密",
+   "topic": "Homomorphic Encryption",
    "refs": [
     "A:L18",
     "A:#4"
    ],
-   "note": "L18 Fully Homomorphic Encryption (FHE) 放在 Lattice-based 段里，紧接 L17 的 LWE；课程页面没有单独的 FHE 段。"
+   "note": "L18 Fully Homomorphic Encryption (FHE) is placed in the Lattice-based section right after LWE in L17; the course page has no separate FHE section."
   },
   {
-   "topic": "后量子密码",
+   "topic": "Post-Quantum Cryptography",
    "refs": [
     "A:L17",
     "A:#4",
     "B:Lecture 17"
    ],
-   "note": "A 侧只有格基这条线（L17 LWE 与 Regev 加密，本身即后量子假设）；量子威胁、后量子签名与迁移由 B 的 Post-quantum Cryptography 一讲补齐。"
+   "note": "A only has the lattice-based thread (L17 LWE and Regev encryption, which itself is a post-quantum assumption); quantum threats, post-quantum signatures, and migration are supplemented by the Post-quantum Cryptography lecture in B."
   }
  ],
- "omitted": "CS355 页面上的 Cryptanalysis 段（L5 Infineon attack、L6 Attacks on Groups）与 Elliptic curve-based 段（L7 Introduction to Elliptic Curves、L8 Pairings）未收：节点简介只列可证明安全、零知识、安全多方计算、同态加密和后量子，不含密码分析与椭圆曲线/配对专题。Last class 的 Amit Behera 客座讲座、Problem Sets、课程行政信息也未收。",
+ "omitted": "The Cryptanalysis section (L5 Infineon attack, L6 Attacks on Groups) and Elliptic curve-based section (L7 Introduction to Elliptic Curves, L8 Pairings) on the CS355 page were omitted: the node summary only lists provable security, zero-knowledge, secure multi-party computation, homomorphic encryption, and post-quantum cryptography, excluding cryptanalysis and elliptic-curve/pairing topics. The guest lecture by Amit Behera in the last class, Problem Sets, and course administrative info were also omitted.",
  "notes": "CS355 是单页站点，日程分 6 个没有编号的小标题（Foundations of Cryptography、Cryptanalysis、Elliptic curve-based、Zero Knowledge Proofs、Multi-Party Computing、Lattice-based），讲次写作 L1–L18，所以分支 ref 留空、小节 ref 用 L1…L18；coverage 里的 A:#1..#4 指本 outline 里 A 的第 1..4 个分支。课程页未写授课教师，故 by 只写 Stanford University。B 只用 CS255 syllabus 的一讲（Lecture 17 Post-quantum Cryptography），同一个 syllabus 在 S.1.2 里是主来源，可共用缓存。",
  "checked": {
   "date": "2026-11-01",

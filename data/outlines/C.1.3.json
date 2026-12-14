@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://diveintosystems.org/book/"
    ],
-   "why": "节点现有英文资源，免费在线教材。第 9 章 ARMv8 Assembly 逐节给出汇编基础、常用指令、算术指令、条件控制与循环、函数与递归、数组/矩阵/结构体，正好对应 ARM 指令集与 ABI/汇编；第 7 章 x86-64 汇编用作其他 ISA 的对照，第 5 章给出 von Neumann 结构下的指令执行模型。"
+   "why": "Existing English learning resource for the node, free online textbook. Chapter 9 ARMv8 Assembly gives section-by-section coverage of assembly basics, common instructions, arithmetic instructions, conditional control and loops, functions and recursion, and arrays/matrices/structs, matching the ARM ISA and ABI/assembly; Chapter 7 x86-64 assembly serves as a contrast with other ISAs, and Chapter 5 gives the instruction execution model under the von Neumann architecture."
   }
  ],
  "outline": [
@@ -164,7 +164,7 @@
  ],
  "coverage": [
   {
-   "topic": "ARM指令集",
+   "topic": "ARM Instruction Set",
    "refs": [
     "A:9",
     "A:9.1",
@@ -175,21 +175,21 @@
    ]
   },
   {
-   "topic": "异常级",
+   "topic": "Exception Levels",
    "refs": [],
-   "note": "Dive into Systems 只在 13.1 Booting and Running 讲 trap/异常进入内核，没有 ARMv8 异常级（EL0–EL3）的专门章节；Arm 官方文档站（developer.arm.com）对本机抓取返回 403，research_tool fetch 与 Tavily extract 都取不到可核对的目录页，因此没有硬凑来源。要补这一块需直接读 Arm Architecture Reference Manual 的 Exception model 章。"
+   "note": "Dive into Systems only covers traps/exceptions entering the kernel in 13.1 Booting and Running, with no dedicated chapter on ARMv8 exception levels (EL0–EL3); Arm's official documentation site (developer.arm.com) returns 403 to local scraping, and neither research_tool fetch nor Tavily extract can retrieve a verifiable TOC page, so no source was forced. To cover this, consult the Exception model chapter of the Arm Architecture Reference Manual directly."
   },
   {
-   "topic": "RISC思想",
+   "topic": "RISC Philosophy",
    "refs": [
     "A:9",
     "A:10",
     "A:7"
    ],
-   "note": "ARMv8 章导言说明 ARM 是 RISC 处理器、并解释为何精简指令集利于流水线与功耗；书里没有“RISC vs CISC”专节，与 x86-64（A:7，CISC 风格）逐节对照即可。"
+   "note": "The ARMv8 chapter introduction explains that ARM is a RISC processor and why a reduced instruction set benefits pipelining and power consumption; the book has no dedicated \"RISC vs CISC\" section, so it can be compared section by section against x86-64 (A:7, CISC style)."
   },
   {
-   "topic": "ABI与汇编",
+   "topic": "ABI and Assembly",
    "refs": [
     "A:9.5",
     "A:9.6",
@@ -200,7 +200,7 @@
    ]
   },
   {
-   "topic": "其他ISA可作比较",
+   "topic": "Other ISAs for Comparison",
    "refs": [
     "A:7",
     "A:5.2",
@@ -208,7 +208,7 @@
    ]
   }
  ],
- "omitted": "第 1–4 章（C 语言、调试工具、二进制与数据表示）属程序设计与组成原理基础；第 8 章 32 位 x86 汇编与第 7 章内容重复（32 位已较少用），未收；第 11 章存储层次、12 章代码优化、13 章操作系统、14 章多核共享内存、15 章其他并行系统分别属于 C.1.2/C.2 节点；16–17 章为附录。",
+ "omitted": "Chapters 1-4 (C language, debugging tools, binary and data representation) belong to programming and computer organization fundamentals; Chapter 8 on 32-bit x86 assembly duplicates Chapter 7 (32-bit is rarely used now) and was omitted; Chapter 11 memory hierarchy, Chapter 12 code optimization, Chapter 13 operating systems, Chapter 14 multicore shared memory, and Chapter 15 other parallel systems belong to C.1.2/C.2 nodes; Chapters 16-17 are appendices.",
  "notes": "目录从图书官网首页的完整目录逐条抄录，标题保留原编号。第 10 章 Key Assembly Takeaways 在书里按“Common Features / Security”等小标题组织、不再编号到节，故作为无子项的分支。ARMv8 章只讲 AArch64 用户态汇编（含调用约定），特权级/异常级与系统寄存器不在书里。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "http://www.cds.caltech.edu/~murray/books/AM08/pdf/fbs-public_24Jul2020.pdf"
    ],
-   "why": "本科层次的反馈控制标准教材，作者主页公开的电子版，目录是章→节两层，正好把本节点的六个知识点各落在一节上：反馈（1.x、2.x）、稳定性（5.3、5.4、10.2、10.3）、状态空间（3.2、6.x）、可控/可观（7.1 Reachability、8.1 Observability）、Kalman 滤波（8.4）。“Feedback Systems”也正是节点现有资源（MIT 6.302）的课程名，导览图与“去哪学”指向同一套内容。"
+   "why": "Standard undergraduate-level textbook on feedback control, digital edition publicly available on the authors' homepage, with a two-level chapter -> section TOC that maps each of this node's six knowledge points to a section: feedback (1.x, 2.x), stability (5.3, 5.4, 10.2, 10.3), state space (3.2, 6.x), controllability/observability (7.1 Reachability, 8.1 Observability), and Kalman filtering (8.4). \"Feedback Systems\" is also the exact title of the node's existing resource (MIT 6.302), so the guide map and \"where to learn\" point to the same body of material."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://sites.engineering.ucsb.edu/~jbraw/mpc/MPC-book-2nd-edition-6th-printing.pdf"
    ],
-   "why": "补“模型预测控制”：A（Feedback Systems）没有 MPC 专章，只有 LQR；这本由作者主页免费公开整书的 MPC 标准教材第 1 章从 LQ 问题讲到状态估计（线性最优估计、滚动时域估计、可观性），第 2 章讲 MPC 的调节问题与稳定性。"
+   "why": "Supplements \"model predictive control\": A (Feedback Systems) has no dedicated MPC chapter, only LQR; Chapter 1 of this standard MPC textbook (freely published in full on the authors' homepage) progresses from the LQ problem to state estimation (linear optimal estimation, moving-horizon estimation, observability), and Chapter 2 covers MPC regulation and stability."
   }
  ],
  "outline": [
@@ -324,7 +324,7 @@
  ],
  "coverage": [
   {
-   "topic": "反馈",
+   "topic": "Feedback",
    "refs": [
     "A:1.1",
     "A:1.5",
@@ -334,7 +334,7 @@
    ]
   },
   {
-   "topic": "稳定性",
+   "topic": "Stability",
    "refs": [
     "A:5.3",
     "A:5.4",
@@ -343,7 +343,7 @@
    ]
   },
   {
-   "topic": "状态空间",
+   "topic": "State Spaces",
    "refs": [
     "A:3.2",
     "A:6.1",
@@ -352,21 +352,21 @@
    ]
   },
   {
-   "topic": "可控",
+   "topic": "Controllability",
    "refs": [
     "A:7.1",
     "B:1.3.5"
    ]
   },
   {
-   "topic": "可观",
+   "topic": "Observability (Control)",
    "refs": [
     "A:8.1",
     "B:1.4.5"
    ]
   },
   {
-   "topic": "Kalman滤波",
+   "topic": "Kalman Filtering",
    "refs": [
     "A:8.4",
     "A:8.2",
@@ -374,7 +374,7 @@
    ]
   },
   {
-   "topic": "模型预测控制",
+   "topic": "Model Predictive Control",
    "refs": [
     "B:2.2",
     "B:1.3",
@@ -382,7 +382,7 @@
    ]
   }
  ],
- "omitted": "A（Feedback Systems）收了第 1、2、3、5、6、7、8、9、10 章的相关节，未收：第 4 章（巡航控制、自行车、运放、基因网络等具体建模实例）、第 3 章的 3.1/3.3/3.4（建模概念与方法论）、第 5 章 5.1–5.2（微分方程求解与相图）、第 6 章 6.4（线性化）、第 11 章（PID 整定与实现）、第 12–13 章（鲁棒性能与性能极限），以及各章 Further Reading 与习题。B（Rawlings MPC）只收第 1 章的模型/MPC 调节器/状态估计/跟踪与 2.2、2.4，其余小节与第 3 章以后的输出反馈、移动地平线、分布式与显式 MPC 属进阶内容未收。",
+ "omitted": "From A (Feedback Systems), relevant sections of Chapters 1, 2, 3, 5, 6, 7, 8, 9, and 10 were included; omitted were Chapter 4 (specific modeling examples such as cruise control, bicycle, op-amp, gene networks), 3.1/3.3/3.4 (modeling concepts and methodology), 5.1-5.2 (solving DEs and phase portraits), 6.4 (linearization), Chapter 11 (PID tuning and implementation), Chapters 12-13 (robust performance and fundamental limits), and chapter Further Reading and exercises. From B (Rawlings MPC), only Chapter 1 (models/MPC regulator/state estimation/tracking) and 2.2, 2.4 were included; remaining subsections and Chapters 3 onward (output feedback, moving horizon, distributed and explicit MPC) are advanced content and were omitted.",
  "notes": "本轮按“目录太平”的第 2 种做法换主来源：原主来源 MIT 16.30 的 OCW 日程只有每讲一主题（讲页 PDF 多为幻灯片与手写要点，无可抄的节标题），所以换成同主题的本科教材 Åström & Murray《Feedback Systems》第 2 版（作者 Murray 在 Caltech 主页公开的电子版，非盗版镜像；https 证书链在本机 urllib 下校验失败，故 toc_urls 记 http 地址，内容同一文件），从章→节两层重排。原 16.30 讲次列表与 6.302 讲次列表覆盖的内容已被 A 的对应节完全包含（LQR→7.5、LQG/Kalman→8.4、根轨迹与 Bode 设计→9.6/10.x、可控性→7.1），保留会重复，故删除；MPC 仍由 B 补。第 11 章 PID 未收：节点简介未列 PID 整定。A 的 ref 用书内节号（1.1、8.4…）。",
  "checked": {
   "date": "2026-11-01",

@@ -17,7 +17,7 @@
     "https://safari.ethz.ch/digitaltechnik/spring2024/lib/exe/fetch.php?media=ddca-2024-lecture25a-caches-in-multi-core-systems-beforelecture.pdf",
     "https://safari.ethz.ch/digitaltechnik/spring2024/lib/exe/fetch.php?media=onur-digitaldesign_comparch-2024-lecture26-virtual-memory-afterlecture.pdf"
    ],
-   "why": "节点现有英文资源。课程日程逐讲给出主题（L12 MIPS Assembly、L16 Single-Cycle Microarchitecture、L18 Pipelined Processor Architecture、L24 Memory Hierarchy & Caches、L25a Caches in Multi-Core Systems、L26 Virtual Memory），覆盖指令集、流水线、缓存与多核缓存四块；本轮把能下载的讲义 PDF 里“In This Lecture / Agenda for Today”页的节标题抄成每讲的小节。"
+   "why": "Existing English learning resource for the node. The course schedule gives lecture-by-lecture topics (L12 MIPS Assembly, L16 Single-Cycle Microarchitecture, L18 Pipelined Processor Architecture, L24 Memory Hierarchy & Caches, L25a Caches in Multi-Core Systems, L26 Virtual Memory), covering the four blocks of ISA, pipelining, caches, and multicore caches; in this round, section titles from the \"In This Lecture / Agenda for Today\" slide in downloadable lecture note PDFs are transcribed as subsections for each lecture."
   },
   {
    "key": "B",
@@ -29,7 +29,7 @@
    "toc_urls": [
     "https://cs152.org/"
    ],
-   "why": "补分支预测（12、13 讲）、内存一致性模型（17 讲）和乱序执行下的性能工程（18 讲）：这三块在 A 的日程里没有专门讲次，而 CS152 的逐讲主题正好落在节级。"
+   "why": "Supplements branch prediction (Lectures 12, 13), memory consistency models (Lecture 17), and performance engineering under out-of-order execution (Lecture 18): these three blocks have no dedicated lectures in A's schedule, whereas CS152's lecture-by-lecture topics land cleanly at the section level."
   }
  ],
  "outline": [
@@ -373,58 +373,58 @@
  ],
  "coverage": [
   {
-   "topic": "指令集",
+   "topic": "Instruction Sets",
    "refs": [
     "A:L12",
     "A:L13a",
     "A:L16"
    ],
-   "note": "A:L12 的小节（Assembly Language、指令类型、数据存放）就是指令集层面的展开；A:L13a 在课程站上没有可下载的讲义 PDF，因此仍是讲级条目。"
+   "note": "Subsections of A:L12 (Assembly Language, instruction types, data layout) are the ISA-level expansion; A:L13a has no downloadable lecture-note PDF on the course site and thus remains a lecture-level entry."
   },
   {
-   "topic": "流水线",
+   "topic": "Pipelines",
    "refs": [
     "A:L18",
     "A:L19",
     "A:L20"
    ],
-   "note": "A:L18 的小节按讲义目录页分成 Pipelining / 单周期与流水线对比 / 流水线 MIPS 结构 / 冒险（数据、控制）/ 流水线性能；A:L19 没有可下载的讲义 PDF（讲级）。"
+   "note": "Subsections of A:L18 follow the lecture-note TOC: Pipelining / single-cycle vs. pipelined comparison / pipelined MIPS datapath / hazards (data, control) / pipeline performance; A:L19 has no downloadable lecture-note PDF (lecture-level)."
   },
   {
-   "topic": "缓存",
+   "topic": "Caching",
    "refs": [
     "A:L24",
     "A:L25a"
    ],
-   "note": "A:L24 讲义按“存储层次 → 缓存基础与工作方式 → 缓存性能 → 多核缓存问题 → 缓存一致性”分节（本轮抄成分支下的节与小节），A:L25a 讲多核场景下的共享/划分与一致性简介。"
+   "note": "A:L24 lecture notes are sectioned as \"memory hierarchy -> cache basics and operation -> cache performance -> multicore cache issues -> cache coherence\" (copied here as sections and subsections under the branch), and A:L25a covers sharing/partitioning and an introduction to coherence in multicore settings."
   },
   {
-   "topic": "多核一致性",
+   "topic": "Multicore Coherence",
    "refs": [
     "A:L25a",
     "B:17"
    ],
-   "note": "A:L25a 的小节给出“多核缓存问题 → 共享/划分 → 缓存一致性简介”，正式的一致性模型在 B:17。"
+   "note": "Subsections of A:L25a give \"multicore cache issues -> sharing/partitioning -> introduction to cache coherence\"; formal consistency models are in B:17."
   },
   {
-   "topic": "分支预测",
+   "topic": "Branch Prediction",
    "refs": [
     "B:12",
     "B:13"
    ]
   },
   {
-   "topic": "性能模型",
+   "topic": "Performance Models",
    "refs": [
     "A:L16",
     "A:L18",
     "A:L20",
     "B:18"
    ],
-   "note": "A:L16 的 Performance Analysis 与 A:L18 的 Performance of the Pipelined architecture 是小节级的性能分析，A:L20 讲乱序执行带来的性能问题；乱序执行下的性能工程由 B:18 承担。能耗/面积等设计权衡见 C.1.1 导览图第 8 章。"
+   "note": "Performance Analysis in A:L16 and Performance of the Pipelined architecture in A:L18 are subsection-level performance analyses, and A:L20 covers performance issues introduced by out-of-order execution; performance engineering under out-of-order execution is handled by B:18. Design trade-offs such as energy and area are in Chapter 8 of the C.1.1 guide."
   }
  ],
- "omitted": "第 1–11 讲（数字电路、组合/时序电路、Verilog、数字系统设计）和第 23a/23b 讲（存储器件技术与鲁棒性）属 C.1.1 或更底层电路内容；第 21/22 讲（SIMD/GPU 架构）属 C.1.4；第 25b 讲（预取）未收，A:L25a 讲义里“Part 2: Prefetching”那一半也因此没有收进小节；第 27 讲为习题课。",
+ "omitted": "Lectures 1-11 (digital circuits, combinational/sequential circuits, Verilog, digital system design) and Lectures 23a/23b (memory device technology and robustness) belong to C.1.1 or lower-level circuit content; Lectures 21/22 (SIMD/GPU architecture) belong to C.1.4; Lecture 25b (prefetching) was omitted, and thus \"Part 2: Prefetching\" in the A:L25a lecture notes was not included in subsections; Lecture 27 is a recitation.",
  "notes": "本轮（第二轮加深）的做法：对课程站上能下载的讲义 PDF，抄每讲自己的节标题作为该分支的 items —— 有议程页的（L12、L16、L18、L20、L25a）用其“In This Lecture / Agenda for Today”页的条目；没有议程页的 Mutlu/SAFARI 讲义（L24、L26）用章节分隔页（section divider）作二级小节，再从每节里挑 2–6 张主题片的标题作三级小节。没能加深的分支及原因：L13a（MIPS Assembly II）、L17（Single-Cycle Microarchitecture II）、L19（Pipelined Processor Architecture II）在三处课程页（schedule / materials / lectures）都没有对应的讲义 PDF 链接（PDF 与 PPT 都缺），保持讲级；B（Berkeley CS152）的 12/13/17/18 讲同样只有讲级标题：cs152.org 的 schedule 每讲只写一个主题名并链到 Slides，slides 不是静态 PDF（页面里没有 /assets/lectures 的直链），无法逐讲打开抄节标题，故保持讲级并在此说明。另外 6.004（C.1.1 的主来源）第 15 章 Basic 5-Stage Pipeline、Data Hazards、Control Hazards 可作为 A:L18/L19 的配套细讲。",
  "checked": {
   "date": "2026-11-01",

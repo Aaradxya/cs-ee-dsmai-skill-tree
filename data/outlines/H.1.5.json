@@ -4,52 +4,52 @@
   {
    "key": "A",
    "kind": "course",
-   "title": "现代电子测量技术及仪器（课程编号 0004938）课程教学大纲",
-   "by": "北京工业大学 信息学部（2020 版本科课程教学大纲，制定者见大纲）",
+   "title": "Course Syllabus for Modern Electronic Measurement Technology and Instruments (Course No. 0004938)",
+   "by": "Faculty of Information Technology, Beijing University of Technology (2020 undergraduate course syllabus; authors listed in syllabus)",
    "year": 2020,
    "url": "https://undergrad.bjut.edu.cn/__local/3/22/0C/A7E8DCAC980BD7E28F429708FA0_04E5543F_36DAFD.pdf",
    "toc_urls": [
     "https://undergrad.bjut.edu.cn/__local/3/22/0C/A7E8DCAC980BD7E28F429708FA0_04E5543F_36DAFD.pdf"
    ],
-   "why": "官方公布的本科教学大纲，9 章 25 节的章节目录与节点简介几乎一一对应（绪论/误差与不确定度/示波测试/信号源/时间频率/电压测量/频域测试/数据域与逻辑分析仪/自动测试系统），且这本课程本身就是节点先修证据里的课程"
+   "why": "Officially published undergraduate syllabus whose 9-chapter, 25-section TOC matches the node overview almost one-to-one (introduction/error and uncertainty/oscilloscope testing/signal sources/time and frequency/voltage measurement/frequency-domain testing/data-domain and logic analyzers/automated test systems), and this course itself is listed in the node's prerequisite evidence."
   },
   {
    "key": "B",
    "kind": "course",
-   "title": "电子信息工程专业课程模块《电子测量技术》课程教学大纲",
-   "by": "广州华商学院（华宇）电子信息工程专业",
+   "title": "Course Syllabus for Electronic Information Engineering Module \"Electronic Measurement Technology\"",
+   "by": "Electronic Information Engineering Program, Guangzhou Huashang College (Huayu)",
    "year": 0,
    "url": "https://dianxin.huayu.edu.cn/__local/E/0C/60/53D6B12E677E16E2337A0E21B50_2B795F7A_15C6D6.pdf",
    "toc_urls": [
     "https://dianxin.huayu.edu.cn/__local/E/0C/60/53D6B12E677E16E2337A0E21B50_2B795F7A_15C6D6.pdf"
    ],
-   "why": "补阻抗与LCR测量：主来源（北工大大纲）没有阻抗测量章，这份《电子测量技术》大纲专设“阻抗测量”一章，明确要求掌握电阻测量方法以及电感、电容测量的电桥法与谐振法"
+   "why": "Supplements impedance and LCR measurement: the primary source (BJUT syllabus) has no impedance measurement chapter, whereas this Electronic Measurement Technology syllabus devotes a dedicated \"Impedance Measurement\" chapter explicitly requiring mastery of resistance measurement methods as well as bridge and resonance methods for inductance and capacitance measurement."
   }
  ],
  "outline": [
   {
    "src": "A",
    "ref": "第一章",
-   "title": "绪论",
+   "title": "Introduction",
    "items": [
     {
      "ref": "1.1",
-     "title": "测量和计量",
+     "title": "Measurement and Metrology",
      "zh": ""
     },
     {
      "ref": "1.2",
-     "title": "电子测量的内容、特点",
+     "title": "Scope and Characteristics of Electronic Measurement",
      "zh": ""
     },
     {
      "ref": "1.3",
-     "title": "电子测量仪器",
+     "title": "Electronic Measuring Instruments",
      "zh": ""
     },
     {
      "ref": "1.4",
-     "title": "本课程的任务",
+     "title": "Objectives of This Course",
      "zh": ""
     }
    ]
@@ -57,26 +57,26 @@
   {
    "src": "A",
    "ref": "第二章",
-   "title": "测量结果的表示方法",
+   "title": "Methods for Expressing Measurement Results",
    "items": [
     {
      "ref": "2.1",
-     "title": "统计学基本知识",
+     "title": "Fundamentals of Statistics",
      "zh": ""
     },
     {
      "ref": "2.2",
-     "title": "测量误差理论",
+     "title": "Theory of Measurement Error",
      "zh": ""
     },
     {
      "ref": "2.3",
-     "title": "测量不确定度",
+     "title": "Measurement Uncertainty",
      "zh": ""
     },
     {
      "ref": "2.4",
-     "title": "测量数据的处理",
+     "title": "Processing of Measurement Data",
      "zh": ""
     }
    ]
@@ -84,26 +84,26 @@
   {
    "src": "A",
    "ref": "第三章",
-   "title": "示波测试和测量技术",
+   "title": "Oscilloscope Testing and Measurement Techniques",
    "items": [
     {
      "ref": "3.1",
-     "title": "示波器概述",
+     "title": "Overview of Oscilloscopes",
      "zh": ""
     },
     {
      "ref": "3.2",
-     "title": "示波测试的基本原理",
+     "title": "Basic Principles of Oscilloscope Testing",
      "zh": ""
     },
     {
      "ref": "3.3",
-     "title": "模拟示波器",
+     "title": "Analog Oscilloscopes",
      "zh": ""
     },
     {
      "ref": "3.4",
-     "title": "数字取样示波器",
+     "title": "Digital Sampling Oscilloscopes",
      "zh": ""
     }
    ]
@@ -111,21 +111,21 @@
   {
    "src": "A",
    "ref": "第四章",
-   "title": "信号源",
+   "title": "Signal Sources",
    "items": [
     {
      "ref": "4.1",
-     "title": "信号源概述",
+     "title": "Overview of Signal Sources",
      "zh": ""
     },
     {
      "ref": "4.2",
-     "title": "频率合成器概述及锁相式频率合成器",
+     "title": "Overview of Frequency Synthesizers and Phase-Locked Frequency Synthesizers",
      "zh": ""
     },
     {
      "ref": "4.2",
-     "title": "直接数字频率合成及任意波形发生器",
+     "title": "Direct Digital Frequency Synthesis and Arbitrary Waveform Generators",
      "zh": ""
     }
    ]
@@ -133,16 +133,16 @@
   {
    "src": "A",
    "ref": "第五章",
-   "title": "时间、频率测量及调制域分析",
+   "title": "Time and Frequency Measurement and Modulation-Domain Analysis",
    "items": [
     {
      "ref": "5.1",
-     "title": "时间的原始基准和标准",
+     "title": "Primary References and Standards for Time",
      "zh": ""
     },
     {
      "ref": "5.2",
-     "title": "通用电子计数器",
+     "title": "Universal Electronic Counters",
      "zh": ""
     }
    ]
@@ -150,26 +150,26 @@
   {
    "src": "A",
    "ref": "第六章",
-   "title": "电压测量技术",
+   "title": "Voltage Measurement Techniques",
    "items": [
     {
      "ref": "6.1",
-     "title": "概述",
+     "title": "Overview",
      "zh": ""
     },
     {
      "ref": "6.2",
-     "title": "电压测量中的模-数变换",
+     "title": "Analog-to-Digital Conversion in Voltage Measurement",
      "zh": ""
     },
     {
      "ref": "6.3",
-     "title": "交流电压的测量",
+     "title": "Measurement of AC Voltage",
      "zh": ""
     },
     {
      "ref": "6.4",
-     "title": "以电压测量为基础的其他测量",
+     "title": "Other Measurements Based on Voltage Measurement",
      "zh": ""
     }
    ]
@@ -177,16 +177,16 @@
   {
    "src": "A",
    "ref": "第七章",
-   "title": "频域测试",
+   "title": "Frequency-Domain Testing",
    "items": [
     {
      "ref": "7.1",
-     "title": "信号的频域分析",
+     "title": "Frequency-Domain Analysis of Signals",
      "zh": ""
     },
     {
      "ref": "7.2",
-     "title": "线性系统频率特性的测量",
+     "title": "Measurement of Linear System Frequency Characteristics",
      "zh": ""
     }
    ]
@@ -194,16 +194,16 @@
   {
    "src": "A",
    "ref": "第八章",
-   "title": "数据域测试",
+   "title": "Data-Domain Testing",
    "items": [
     {
      "ref": "8.1",
-     "title": "数据域分析和数据域测试仪器",
+     "title": "Data-Domain Analysis and Data-Domain Test Instruments",
      "zh": ""
     },
     {
      "ref": "8.2",
-     "title": "逻辑分析仪",
+     "title": "Logic Analyzers",
      "zh": ""
     }
    ]
@@ -211,21 +211,21 @@
   {
    "src": "A",
    "ref": "第九章",
-   "title": "自动测试系统",
+   "title": "Automated Test Systems",
    "items": [
     {
      "ref": "9.1",
-     "title": "自动测试系统的基本组成和发展概况",
+     "title": "Basic Composition and Development Overview of Automated Test Systems",
      "zh": ""
     },
     {
      "ref": "9.2",
-     "title": "虚拟仪器",
+     "title": "Virtual Instruments",
      "zh": ""
     },
     {
      "ref": "9.3",
-     "title": "自动测试系统的集成",
+     "title": "Integration of Automated Test Systems",
      "zh": ""
     }
    ]
@@ -233,7 +233,7 @@
   {
    "src": "B",
    "ref": "七",
-   "title": "阻抗测量",
+   "title": "Impedance Measurement",
    "zh": "",
    "fill": "阻抗与LCR测量：主来源九章里没有阻抗测量章",
    "items": []
@@ -241,7 +241,7 @@
  ],
  "coverage": [
   {
-   "topic": "测量误差与不确定度",
+   "topic": "Measurement Error and Uncertainty",
    "refs": [
     "A:第二章",
     "A:2.2",
@@ -250,63 +250,63 @@
    ]
   },
   {
-   "topic": "万用表与电压电流测量",
+   "topic": "Multimeters and Voltage/Current Measurement",
    "refs": [
     "A:第六章",
     "A:6.2",
     "A:6.3",
     "A:6.4"
    ],
-   "note": "大纲只按“电压测量技术”列章（6.2 模-数变换对应数字电压表/DMM，6.3 交流电压测量含表定度与波形误差），万用表、电流表没有单列节"
+   "note": "The syllabus only organizes chapters by \"voltage measurement techniques\" (6.2 A/D conversion corresponds to digital voltmeters/DMMs, 6.3 AC voltage measurement includes meter calibration and waveform errors); multimeters and ammeters have no standalone sections."
   },
   {
-   "topic": "示波器与触发",
+   "topic": "Oscilloscopes and Triggering",
    "refs": [
     "A:第三章",
     "A:3.2",
     "A:3.3"
    ],
-   "note": "触发（trigger）是大纲 3.2“示波测试的基本原理”的组成内容，未单列节"
+   "note": "Triggering is part of syllabus Section 3.2 'Basic principles of oscilloscope testing' and does not have a separate section."
   },
   {
-   "topic": "信号发生器",
+   "topic": "Signal Generators",
    "refs": [
     "A:第四章",
     "A:4.1"
    ]
   },
   {
-   "topic": "逻辑分析仪",
+   "topic": "Logic Analyzers",
    "refs": [
     "A:8.2"
    ]
   },
   {
-   "topic": "频谱分析仪",
+   "topic": "Spectrum Analyzer",
    "refs": [
     "A:第七章",
     "A:7.1"
    ],
-   "note": "大纲只列到“频域测试/信号的频域分析”一层，频谱分析仪作为该类仪器在 7.1 内讲，没有单列节"
+   "note": "The syllabus only lists down to \"frequency-domain testing / frequency-domain analysis of signals\", with spectrum analyzers covered as instruments of that category within 7.1 rather than in a standalone section."
   },
   {
-   "topic": "阻抗与LCR测量",
+   "topic": "Impedance and LCR Measurement",
    "refs": [
     "B:七"
    ],
-   "note": "主来源（北工大《现代电子测量技术及仪器》大纲）没有阻抗测量章；补充分支 B 的“阻抗测量”一章给出电阻测量法与电感/电容的电桥法、谐振法（大纲正文只写教学方法，无节级编号）。Keysight《Impedance Measurement Handbook》官方页面只发布为 HTML 资源页（正文有定义与误差补偿说明，但没有可抄的章节目录），其 PDF 无法直接取到目录，故未用作来源。"
+   "note": "The primary source (BJUT \"Modern Electronic Measurement Technology and Instruments\" syllabus) has no impedance measurement chapter; the \"Impedance Measurement\" chapter of supplemental branch B gives resistance measurement methods and bridge/resonance methods for inductance/capacitance (the syllabus text only lists teaching methods without section numbers). Keysight's Impedance Measurement Handbook official page is published only as an HTML resource page (its body text has definitions and error compensation notes, but no copyable chapter TOC), and its PDF TOC cannot be retrieved directly, so it is not used as a source."
   },
   {
-   "topic": "自动测试与仪器总线",
+   "topic": "Automated Testing and Instrument Buses",
    "refs": [
     "A:第九章",
     "A:9.1",
     "A:9.3"
    ],
-   "note": "自动测试系统与集成为独立一章，但大纲正文没有点名 GPIB/IEEE-488、LXI、SCPI 等总线标准，只到“自动测试系统的集成”这一层"
+   "note": "Automated test systems and integration form a standalone chapter, but the syllabus text does not name bus standards such as GPIB/IEEE-488, LXI, or SCPI, stopping at the level of 'integration of automated test systems'."
   }
  ],
- "omitted": "无：该大纲的九章（含绪论）全部与节点简介相关，故整份章节都收进来；大纲里的表 3 学时分配、考核与成绩评定等非目录内容未收。",
+ "omitted": "None: all nine chapters (including the introduction) of this syllabus are relevant to the node summary, so the entire chapter list was included; non-TOC content in the syllabus such as Table 3 credit-hour allocation, assessment, and grading was omitted.",
  "notes": "现有英文资源 MIT 6.071J 的讲义目录是电路基础课（KVL/KCL、阻抗法、滤波器……）加少量传感器内容，只覆盖“测量”的方法层面，不含示波器、信号源、逻辑/频谱分析仪与测试总线，故未用它作主来源。本节点最终只用一个来源（北京工业大学课程大纲），原因：节点简介里的 8 项都是仪器与测量技术，中文教学大纲的章节切分比英文教材更贴合；英文教材（Morris & Langari、Northrop、Kalsi 等）的出版社目录页要么 403，要么只列到章不带节，未能抄出两层目录。另：大纲表格里“第四章 信号源”的两个小节都编号 4.2（原文如此），照抄保留；学时表把第五章写成“时间频率测量”，正文表格写“时间、频率测量及调制域分析”，此处取正文写法。本轮补了阻抗测量：新增来源 B（广州华商学院《电子测量技术》课程教学大纲中的“阻抗测量”章），该校为本科院校、文件是学院官网公布的教学大纲，权威性弱于北工大，但它是检索到的唯一一份把“阻抗测量”单列一章且给出电桥法/谐振法的官方大纲；万用表、频谱分析仪、触发与仪器总线仍只在主来源的上一层章节里出现，未再补第三条来源。",
  "checked": {
   "date": "2026-11-22",

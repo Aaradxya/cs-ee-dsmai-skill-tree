@@ -12,7 +12,7 @@
     "https://csse6400.uqcloud.net/schedule/",
     "https://csse6400.uqcloud.net/handouts/architecture.pdf"
    ],
-   "why": "节点“现有英文学习资源”就是这门课。它的 schedule 把每讲拆成具体主题（架构定义与质量属性、架构视图与 C4、ADR、分层/管道/微内核/服务式/事件驱动/微服务/无服务器等风格、部署策略、拆解单体），配套讲义 PDF 第 2 章按小节讲质量属性与文档化，正好覆盖组件与边界、架构风格、质量属性与架构决策。"
+   "why": "This is the node's \"existing English learning resource.\" Its schedule breaks each lecture into specific topics (architecture definition and quality attributes, architectural views and C4, ADRs, layered/pipeline/microkernel/service-based/event-driven/microservices/serverless styles, deployment strategies, decomposing monoliths), and Chapter 2 of the accompanying lecture notes PDF covers quality attributes and documentation by subsection, covering components and boundaries, architectural styles, quality attributes, and architectural decisions."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf"
    ],
-   "why": "补 A 缺的两块：A 的讲义只按“讲”给主题，没有把视图/风格/决策这些概念分节的理论框架，也没有系统演化（B 第 2 章 Software Architecture 的视图与视点、模式与风格、架构即重要决策、架构评审；第 7 章 Software Maintenance 的演化、维护类别、影响分析与再工程）。"
+   "why": "Supplements two blocks missing from A: A's lecture notes only give topics by lecture without a section-structured theoretical framework for views/styles/decisions, and lack system evolution (B Chapter 2 Software Architecture covers views and viewpoints, patterns and styles, architecture as significant decisions, and architecture reviews; Chapter 7 Software Maintenance covers evolution, maintenance categories, impact analysis, and reengineering)."
   }
  ],
  "outline": [
@@ -332,17 +332,17 @@
  ],
  "coverage": [
   {
-   "topic": "组件与边界",
+   "topic": "Components and Boundaries",
    "refs": [
     "A:#3",
     "A:#7",
     "A:#13",
     "B:1.2"
    ],
-   "note": "A:#3 的视图（C4 的容器/组件、4+1）是按边界切系统的方式，A:#7 讲按技术还是按领域划分，A:#13 讲怎么从单体拆出边界，B:1.2 从利益相关者关注点解释边界为什么这么切。"
+   "note": "Views in A:#3 (C4 containers/components, 4+1) are ways to partition a system along boundaries, A:#7 covers partitioning by technical layer vs. domain, A:#13 covers extracting boundaries from a monolith, and B:1.2 explains why boundaries are drawn that way from stakeholder concerns."
   },
   {
-   "topic": "架构风格",
+   "topic": "Architectural Styles",
    "refs": [
     "A:#5",
     "A:#6",
@@ -354,35 +354,35 @@
    ]
   },
   {
-   "topic": "质量属性",
+   "topic": "Quality Attributes",
    "refs": [
     "A:#1",
     "A:#2",
     "A:2.4",
     "B:4.1"
    ],
-   "note": "A:2.4 是讲义里质量属性的一节（含场景式表达），B:4.1 讲架构“好”在哪些可评估的属性上。"
+   "note": "A:2.4 is the lecture section on quality attributes (including scenario-based specification), and B:4.1 covers the assessable attributes that make an architecture \"good\"."
   },
   {
-   "topic": "架构决策",
+   "topic": "Architectural Decisions",
    "refs": [
     "A:#4",
     "A:#1",
     "B:2.4"
    ],
-   "note": "A:#4 是架构决策记录（ADR）这一讲，B:2.4 把架构定义成一组重要决策。"
+   "note": "A:#4 is the lecture on Architecture Decision Records (ADRs), and B:2.4 defines architecture as a set of significant decisions."
   },
   {
-   "topic": "系统演化",
+   "topic": "System Evolution",
    "refs": [
     "A:#12",
     "A:#13",
     "B:#2"
    ],
-   "note": "A 只有部署策略与拆解单体两讲讲“怎么改”，演化的规律与维护类别由 B 第 7 章补（演化、维护类别、影响分析、再工程）。"
+   "note": "A only has two lectures on deployment strategies and breaking up monoliths covering \"how to change\"; laws of evolution and maintenance categories are supplemented by Chapter 7 of B (evolution, maintenance categories, impact analysis, reengineering)."
   }
  ],
- "omitted": "A 的 schedule 还列了 Security Principles、Containers、Infrastructure as Code、Distributed Systems I/II/III、Monitoring & Logging、Soft Skills for Architects、Software Engineering Research、Technical Documentation 等讲，属安全、云基础设施、分布式系统（C.4.1）、运维与研究方法等其他节点；AWS 课程材料、案例研讨与 Practical 工作表也没收。B 的其余章（需求、设计、构造、测试、运维、配置管理、管理、过程、质量、安全）属其他节点，只取了第 2 章的架构核心节与第 7 章的演化相关节。",
+ "omitted": "A's schedule also lists Security Principles, Containers, Infrastructure as Code, Distributed Systems I/II/III, Monitoring & Logging, Soft Skills for Architects, Software Engineering Research, Technical Documentation, etc., which belong to other nodes such as security, cloud infrastructure, distributed systems (C.4.1), operations, and research methods; AWS course materials, case studies, and Practical worksheets were also omitted. The remaining chapters of B (requirements, design, construction, testing, operations, configuration management, management, process, quality, security) belong to other nodes; only core architecture sections from Chapter 2 and evolution-related sections from Chapter 7 were taken.",
  "notes": "A 的 schedule 每讲有 2–4 个主题要点，但页面本身没有编号（只有“Week One/two…”），所以分支与叶子的 ref 多留空；讲义 PDF 里有 2.1–2.5 的节号。coverage 里 A:#1–A:#13 指 A 的 13 个分支、B:#2 指 B 的第 2 个分支（软件维护）。\"High Quality Software\" 同时是第 1 讲的要点和第 2 章标题，因此出现两次：分支 1 收讲内顺序，分支 2 收讲义的分节。B 是 IEEE 计算机学会官方免费公开的 SWEBOK v4.0a（2026 年 8 月版）；第一轮里给 B 用的 Sommerville《Software Engineering》9th ed. 整书 PDF 由 CMU 17-313 课程站托管、非作者或出版社公开，已按第二轮要求删除。",
  "checked": {
   "date": "2026-11-01",

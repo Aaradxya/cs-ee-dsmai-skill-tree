@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://wstg.owasp.org/v4.2/"
    ],
-   "why": "节点现有英文资源就是它；OWASP 旗舰项目、在线全文免费，目录按“2 引言（测试原则/威胁建模/渗透测试/报告）→ 3 测试框架与渗透测试方法论 → 4 各类测试用例 → 5 报告”编号编排，正好覆盖授权后的计划、识别、验证、报告整条链。"
+   "why": "This is the node's existing English learning resource; an OWASP flagship project freely available in full online, whose TOC is numbered as \"2 Introduction (testing principles/threat modeling/penetration testing/reporting) -> 3 Testing framework and penetration testing methodology -> 4 Test cases -> 5 Reporting,\" covering the entire post-authorization chain of planning, identification, validation, and reporting."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf"
    ],
-   "why": "补 WSTG 缺的过程与合规面：WSTG 几乎不谈授权与法律边界、不谈评估现场的组织协调与数据处置，也没有讲评估之后的缓解建议与修复。NIST 800-115 的 6 规划（计划、后勤、法律考量）、7 执行（协调、评估、分析、数据处置）、8 事后（缓解建议、报告、修复）正好补上这三块。"
+   "why": "Supplements the process and compliance aspects missing from WSTG: WSTG barely discusses authorization and legal boundaries, on-site assessment coordination and data handling, or post-assessment mitigation recommendations and remediation. NIST 800-115's Sections 6 Planning (planning, logistics, legal considerations), 7 Execution (coordination, assessment, analysis, data handling), and 8 Post-Execution (mitigation recommendations, reporting, remediation) fill in all three blocks."
   }
  ],
  "outline": [
@@ -386,7 +386,7 @@
  ],
  "coverage": [
   {
-   "topic": "授权测试",
+   "topic": "Authorized Testing",
    "refs": [
     "B:6.5",
     "B:6.6",
@@ -394,10 +394,10 @@
     "A:2.7",
     "B:5.2.2"
    ],
-   "note": "书面授权与范围界定看 B 的 6.5 Assessment Plan Development（评估计划里写清目标、范围、时间窗、规则）与 6.6 Legal Considerations（谁签字授权、越界测试的法律后果），6.1 要求组织先有安全评估政策；A 的 2.7 Penetration Testing 讲渗透测试作为测试技术的定位与边界、3.8 Penetration Testing Methodologies 列方法论；B 的 5.2.2 Penetration Testing Logistics 讲执行期的联络人与应急安排。"
+   "note": "For written authorization and scoping, see 6.5 Assessment Plan Development (specifying targets, scope, time windows, and rules in the assessment plan) and 6.6 Legal Considerations (who signs authorization, legal consequences of out-of-scope testing) in B, while 6.1 requires organizations to first have a security assessment policy; 2.7 Penetration Testing in A covers the positioning and boundaries of penetration testing as a testing technique and 3.8 Penetration Testing Methodologies lists methodologies; 5.2.2 Penetration Testing Logistics in B covers points of contact and contingency arrangements during execution."
   },
   {
-   "topic": "资产/威胁识别",
+   "topic": "Asset / Threat Identification",
    "refs": [
     "A:4.1",
     "A:4.1.1",
@@ -406,10 +406,10 @@
     "A:2.5",
     "B:6.3"
    ],
-   "note": "A 的 Information Gathering 一章就是资产与攻击面清单：搜索引擎侦察（4.1.1）、服务器与应用指纹（4.1.2/4.1.8/4.1.9）、枚举应用（4.1.4）、识别入口点（4.1.6）、绘制执行路径与应用体系结构（4.1.7/4.1.10）；威胁建模（A:2.5）给出“对手是谁、值不值得打”的框架；B 的 6.3 Selecting and Customizing Techniques 按已识别目标选技术。"
+   "note": "The Information Gathering chapter of A serves as an asset and attack-surface inventory: search engine reconnaissance (4.1.1), server and application fingerprinting (4.1.2/4.1.8/4.1.9), enumerating applications (4.1.4), identifying entry points (4.1.6), and mapping execution paths and application architecture (4.1.7/4.1.10); threat modeling (A:2.5) provides the framework for \"who the adversary is and whether it is worth attacking\"; 6.3 Selecting and Customizing Techniques in B selects techniques based on identified targets."
   },
   {
-   "topic": "验证",
+   "topic": "Verification",
    "refs": [
     "B:5",
     "B:5.2",
@@ -418,28 +418,28 @@
     "B:7.2",
     "B:7.3"
    ],
-   "note": "验证分两层：B 的 Target Vulnerability Validation Techniques（渗透测试阶段 5.2.1、口令破解 5.1、社会工程 5.3）讲怎么把疑似漏洞打成真漏洞；A 的 Business Logic Testing 讲业务逻辑类问题只能靠人工构造非法流程来验证（伪造请求、绕过工作流、次数限制、文件上传）。B 的 7.2/7.3 讲执行与结果分析。"
+   "note": "Validation has two layers: B's Target Vulnerability Validation Techniques (penetration testing stage 5.2.1, password cracking 5.1, social engineering 5.3) explains how to turn suspected vulnerabilities into confirmed ones; A's Business Logic Testing explains that business-logic issues can only be verified by manually crafting invalid workflows (forged requests, workflow bypass, rate limits, file uploads). B's 7.2/7.3 cover execution and result analysis."
   },
   {
-   "topic": "报告",
+   "topic": "Reporting",
    "refs": [
     "A:5",
     "A:2.11",
     "B:8.2",
     "B:8.1"
    ],
-   "note": "A 有独立的 5 Reporting 章，2.11 Security Test Data Analysis and Reporting 讲从测试数据到报告的整理；B 的 8.1 Mitigation Recommendations 要求报告里给可执行的缓解建议，8.2 Reporting 讲报告内容与分发。"
+   "note": "A has a standalone Chapter 5 Reporting, and 2.11 Security Test Data Analysis and Reporting covers compiling test data into reports; 8.1 Mitigation Recommendations in B requires actionable mitigation recommendations in reports, and 8.2 Reporting covers report content and distribution."
   },
   {
-   "topic": "修复与复测",
+   "topic": "Remediation and Retesting",
    "refs": [
     "B:8.3",
     "B:6.2"
    ],
-   "note": "两个来源都没有“复测”专章：B 的 8.3 Remediation/Mitigation 讲把发现交回运维去修、并说明修复后需重新评估，6.2 Prioritizing and Scheduling Assessments 讲按周期与优先级安排下一轮评估（复测的排期依据）；A 的报告章只到交付报告为止。复测流程本身没有专门章节，属这一节点的知识缺口。"
+   "note": "Neither source has a dedicated \"retesting\" chapter: 8.3 Remediation/Mitigation in B covers handing findings back to operations to fix and states that re-assessment is needed after remediation, while 6.2 Prioritizing and Scheduling Assessments covers scheduling the next round of assessments by cycle and priority (the scheduling basis for retesting); the reporting chapter in A stops at report delivery. The retesting workflow itself has no dedicated chapter and is a knowledge gap in this node."
   }
  ],
- "omitted": "A 只收 2 引言中的 8 个小节、3 测试框架中的 3.1 与 3.8、4.1 信息收集全 10 个小节、4.10 业务逻辑测试全 10 个小节、5 报告整章。未收：0 Foreword、1 Frontispiece 与 2.1 The OWASP Testing Project、2.8 The Need for a Balanced Approach、2.10 Security Tests Integrated in Development and Testing Workflows；3.2–3.7 的 SDLC 各阶段；4.2–4.9、4.11、4.12 各类具体测试用例（配置管理、身份管理、认证、授权、会话、输入校验、错误处理、弱加密、客户端、API 测试），这些属 S.3.1 应用与 Web/API 安全节点；附录 A–F（工具、延伸阅读、模糊测试向量、编码注入、历史、DevTools）。B 只收 5、6、7、8 四章；未收 1 Introduction、2 Security Testing and Examination Overview（评估方法学与测试/检查的区别）、3 Review Techniques（文档/日志/规则集/配置审查、嗅探、文件完整性检查）、4 Target Identification and Analysis Techniques（网络发现、端口与服务识别、漏洞扫描、无线扫描）、各章 Summary 与附录 A（Live CD 发行版清单）。",
+ "omitted": "From A, only 8 subsections of 2 Introduction, 3.1 and 3.8 of 3 Testing Framework, all 10 subsections of 4.1 Information Gathering, all 10 subsections of 4.10 Business Logic Testing, and all of Chapter 5 Reporting were included. Omitted: 0 Foreword, 1 Frontispiece, and 2.1 The OWASP Testing Project, 2.8 The Need for a Balanced Approach, 2.10 Security Tests Integrated in Development and Testing Workflows; SDLC phases in 3.2-3.7; specific test cases in 4.2-4.9, 4.11, and 4.12 (configuration management, identity management, authentication, authorization, session, input validation, error handling, weak cryptography, client-side, API testing), which belong to node S.3.1 (Application and Web/API Security); Appendices A-F (tools, further reading, fuzz vectors, encoded injection, history, DevTools). From B, only Chapters 5, 6, 7, and 8 were included; omitted were 1 Introduction, 2 Security Testing and Examination Overview (assessment methodology and difference between testing and examination), 3 Review Techniques (document/log/ruleset/configuration review, sniffing, file integrity checking), 4 Target Identification and Analysis Techniques (network discovery, port and service identification, vulnerability scanning, wireless scanning), chapter Summaries, and Appendix A (Live CD distribution list).",
  "notes": "A 的 WSTG v4.2 章号是“2 引言 / 3 测试框架 / 4 Web 应用安全测试 / 5 报告”，4 之下再按 4.1–4.12 分测试类别，所以分支 ref 直接用章节号（2、3、4.1、4.10、5），条目 ref 用 4.1.1 这类原文编号。toc_urls 只有 WSTG v4.2 的首页，因为该页的“WSTG Contents”侧栏就是完整目录（正文各章不在这一页）。B 是 NIST SP 800-115（2008）PDF，分支 ref 用原文章号，三级条目（6.4.1–6.4.3、7.4.1–7.4.4、5.2.1–5.2.2）照原样收在二级下面。“复测”在两个来源里都找不到专门章节，已在 coverage 里注明缺口。",
  "checked": {
   "date": "2026-11-01",

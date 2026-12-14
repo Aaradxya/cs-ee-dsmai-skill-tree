@@ -15,7 +15,7 @@
     "https://geographicdata.science/book/notebooks/08_point_pattern_analysis.html",
     "https://geographicdata.science/book/notebooks/11_regression.html"
    ],
-   "why": "节点现有的免费开放教材（CRC 出版、作者公开全文），是地理数据科学的标准课程式教材；数据表示、空间权重、空间自相关、点模式、空间回归正好构成“地理空间计算”的主干。"
+   "why": "The node's existing free open textbook (published by CRC, full text made public by the authors), a standard course-style textbook for geographic data science; data representation, spatial weights, spatial autocorrelation, point patterns, and spatial regression form the backbone of \"geospatial computing.\""
   },
   {
    "key": "C",
@@ -27,7 +27,7 @@
    "toc_urls": [
     "https://r-spatial.org/book/"
    ],
-   "why": "补“时空”：主来源只讲空间，Pebesma & Bivand 的书用 data cube 组织时空数组，并有一章多变量与时空地统计。"
+   "why": "Supplements \"spatiotemporal\": the primary source only covers spatial data, whereas Pebesma & Bivand's book uses data cubes to organize spatiotemporal arrays and has a chapter on multivariate and spatiotemporal geostatistics."
   }
  ],
  "outline": [
@@ -356,44 +356,44 @@
  ],
  "coverage": [
   {
-   "topic": "空间数据与地图投影",
+   "topic": "Spatial Data and Map Projections",
    "refs": [
     "A:5",
     "C:2",
     "C:4"
    ],
-   "note": "A 第 5 个分支（书中 Spatial Data 一章）讲地理数据结构，投影只在代码里用 to_crs 带过；坐标参考系与投影由 C 第 2 章 Coordinates 补，球面上的距离与面积见 C 第 4 章 Spherical Geometries（两章只到章级，节标题未抄）。"
+   "note": "Branch 5 of A (the Spatial Data chapter in the book) covers geospatial data structures, mentioning projections only in passing via to_crs in code; coordinate reference systems and projections are supplemented by Chapter 2 Coordinates of C, and distances and areas on the sphere are in Chapter 4 Spherical Geometries of C (only chapter titles are recorded for these two chapters; section titles were not copied)."
   },
   {
-   "topic": "空间权重与空间自相关",
+   "topic": "Spatial Weights and Spatial Autocorrelation",
    "refs": [
     "A:6",
     "A:8"
    ],
-   "note": "A 的空间权重（邻接、距离、分块权重）与全局空间自相关两章。"
+   "note": "Two chapters in A: spatial weights (contiguity, distance, block weights) and global spatial autocorrelation."
   },
   {
-   "topic": "点模式分析",
+   "topic": "Point Pattern Analysis",
    "refs": [
     "A:10"
    ]
   },
   {
-   "topic": "空间回归",
+   "topic": "Spatial Regression",
    "refs": [
     "A:13"
    ]
   },
   {
-   "topic": "数据立方体与时空地统计",
+   "topic": "Data Cubes and Spatiotemporal Geostatistics",
    "refs": [
     "C:6",
     "C:13"
    ],
-   "note": "C 第 6 章数据立方体、第 13 章多变量与时空地统计。"
+   "note": "Chapter 6 of C covers data cubes, and Chapter 13 covers multivariate and spatiotemporal geostatistics."
   }
  ],
- "omitted": "A 全 14 章只收与“地理空间计算”直接相关的 5 章；未收 Geographic Thinking for Data Scientists、Computational Tools for Geographic Data Science（地理思维与工具环境，属入门铺垫）、Choropleth Mapping（制图）、Local Spatial Autocorrelation（局部指标）、Spatial Inequality Dynamics、Clustering and Regionalization、Spatial Feature Engineering（专题扩展），以及 References 与 Datasets 附录。B 只收气候系统的物理与模式部分；未收 Observations、Paleoclimate（观测与古气候记录，偏长期重建）、Impacts、Economics、Ethics、Solutions（影响、经济、伦理、对策），它们不是计算对象。C 只收 Data Cubes 与 Multivariate and Spatiotemporal Geostatistics；未收空间数据模型、可视化、插值、面数据与空间计量等其他章。D 只收数字人文领域、计算技术与远读三块；未收历史、二进制与布尔逻辑、Web、项目案例、档案、批评与未来等章。",
+ "omitted": "Of all 14 chapters in A, only 5 chapters directly related to geospatial computing were included; Geographic Thinking for Data Scientists, Computational Tools for Geographic Data Science (geographical thinking and tooling, introductory groundwork), Choropleth Mapping, Local Spatial Autocorrelation, Spatial Inequality Dynamics, Clustering and Regionalization, Spatial Feature Engineering (specialized extensions), and the References and Datasets appendices were omitted. From B, only the physics and modeling of the climate system were included; Observations, Paleoclimate (long-term reconstruction), Impacts, Economics, Ethics, and Solutions were omitted as they are not computational objects. From C, only Data Cubes and Multivariate and Spatiotemporal Geostatistics were included; spatial data models, visualization, interpolation, areal data, and spatial econometrics were omitted. From D, only digital humanities domains, computational techniques, and distant reading were included; history, binary and Boolean logic, Web, project case studies, archives, criticism, and future chapters were omitted.",
  "notes": "A 的章节页码按各章网页顶部的目录抄录（书内统一编号是 5、6、8、10、13，网页侧栏的编号与之相差 2，例如 03_spatial_data.html 是第 5 章）。B 的小节在原书里标 a)/b)/c)/d)，ref 用“章号+字母”。C 的两章只到章级。；2026-11-01 收窄为地理空间数据科学：去掉气候（原 B）和数字人文（原 D）两个来源；补 C 的第 2、4 章覆盖投影与球面距离。",
  "checked": {
   "date": "2026-11-01",

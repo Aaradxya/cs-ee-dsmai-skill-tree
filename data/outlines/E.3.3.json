@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://shop.elsevier.com/books/electrical-power-systems/murty/978-0-08-101124-9"
    ],
-   "why": "Elsevier（Butterworth-Heinemann）官方书页给出完整章目录：线路参数、输电线路运行、网络矩阵、短路与不对称故障、继电保护、电力系统稳定、潮流、经济运行、负荷频率控制、电压与无功控制，一本书覆盖节点简介除新能源并网以外的全部知识点，面向高年级本科与研究生（节点入门层 D3）"
+   "why": "The official Elsevier (Butterworth-Heinemann) book page provides the complete chapter TOC: line parameters, transmission line operation, network matrices, short-circuit and unsymmetrical faults, protective relaying, power system stability, power flow, economic operation, load frequency control, and voltage and reactive power control. A single book covers all topics in the node overview except renewable energy grid integration, aimed at senior undergraduates and graduate students (node entry depth D3)."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/pages/calendar/"
    ],
-   "why": "节点现有的英文学习资源：Calendar 逐讲给出标幺制、电报方程、对称分量、故障与保护、潮流的具体讲次，补主来源只到章一级的粗粒度"
+   "why": "The node's existing English learning resource: the Calendar gives dedicated lectures on per-unit system, telegrapher's equations, symmetrical components, faults and protection, and power flow, supplementing the coarse chapter-only granularity of the primary source."
   }
  ],
  "outline": [
@@ -170,7 +170,7 @@
  ],
  "coverage": [
   {
-   "topic": "电力系统组成与标幺值",
+   "topic": "Power System Components and Per-Unit System",
    "refs": [
     "A:1",
     "B:L1",
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "topic": "输电线路参数与模型",
+   "topic": "Transmission Line Parameters and Models",
    "refs": [
     "A:2",
     "A:6",
@@ -187,7 +187,7 @@
    ]
   },
   {
-   "topic": "潮流计算",
+   "topic": "Power Flow Calculation",
    "refs": [
     "A:18",
     "A:12",
@@ -195,7 +195,7 @@
    ]
   },
   {
-   "topic": "对称与不对称故障分析",
+   "topic": "Symmetrical and Asymmetrical Fault Analysis",
    "refs": [
     "A:13",
     "A:14",
@@ -204,31 +204,31 @@
    ]
   },
   {
-   "topic": "电力系统稳定性",
+   "topic": "Power System Stability",
    "refs": [
     "A:17"
    ]
   },
   {
-   "topic": "频率与电压控制",
+   "topic": "Frequency and Voltage Control",
    "refs": [
     "A:20",
     "A:21"
    ]
   },
   {
-   "topic": "经济调度",
+   "topic": "Economic Dispatch",
    "refs": [
     "A:19"
    ]
   },
   {
-   "topic": "新能源并网概述",
+   "topic": "Overview of Renewable Energy Grid Integration",
    "refs": [],
-   "note": "两个来源都没有专门章：Murty 的目录止于电压与无功控制、负荷频率控制，没有分布式电源/新能源并网章；MIT 6.061 的 24 讲也只到变流器与逆变器，不涉及并网标准。若必须覆盖，可另找专门讲并网的教材（如 IEEE 1547 标准或 Springer 的并网专著），本轮未找到可打开的权威目录。"
+   "note": "Neither source has a dedicated chapter: Murty's TOC stops at voltage/reactive power control and load-frequency control, with no chapter on distributed generation / renewable grid integration; the 24 lectures of MIT 6.061 also stop at converters and inverters, without covering grid-connection standards. If coverage is required, a specialized textbook on grid integration (such as IEEE 1547 or a Springer monograph on grid integration) would be needed; no accessible authoritative TOC was found in this round."
   }
  ],
- "omitted": "A 的第 3 章（Mechanical Design）、第 4 章（Insulators）、第 5 章（Corona and Interference）、第 7 章（Cables）、第 8 章（Substations and Neutral Grounding）、第 9 章（Distribution System）、第 10 章（Over Voltages）、第 11 章（Protection Against Over Voltage）、第 15 章（Circuit Breakers）是线路机械/绝缘/配电/过电压/开关设备等设备与施工内容，与节点简介的八项知识点不对应，未收；B 的其余讲次（变流器、电机原理、HVDC 相控等）已在其他节点或本节点其他分支覆盖，未收。",
+ "omitted": "Chapters 3 (Mechanical Design), 4 (Insulators), 5 (Corona and Interference), 7 (Cables), 8 (Substations and Neutral Grounding), 9 (Distribution System), 10 (Over Voltages), 11 (Protection Against Over Voltage), and 15 (Circuit Breakers) of A cover line mechanics/insulation/distribution/overvoltage/switchgear equipment and construction, which do not match the eight topics in the node summary and were omitted; remaining lectures of B (converters, motor principles, HVDC phase control, etc.) are covered in other nodes or other branches of this node and were omitted.",
  "notes": "两个来源的公开目录都只有一级：Elsevier shop 的官方书页只列到章（21 章），MIT 6.061 的 Calendar 只列 24 讲的题目，本站也没有 lecture notes 页（/pages/lecture-notes/ 返回 404，讲义按章放在 Readings 页，12 章的标题同样只有章名），所以本节点没有叶级条目。先试过 Cengage（Power System Analysis and Design，产品页 404 / 教师页是前端渲染）、McGraw Hill（Power System Analysis 的 slug 猜不中，搜索页是 JS）、LOC catdir（新版目录检索也是 JS），都拿不到可读的目录，最后用 Elsevier shop 的官方书页。",
  "checked": {
   "date": "2026-11-22",

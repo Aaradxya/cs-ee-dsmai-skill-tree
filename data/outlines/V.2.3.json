@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.w3.org/WAI/tutorials/"
    ],
-   "why": "节点现有的英文资源就是这个官方教程集，页面本身就是一份体系化目录：6 个组件教程（页面结构、菜单、图像、表格、表单、轮播），每个教程下再分若干主题页（如 Images 的 Informative/Decorative/Functional…、Forms 的 Labeling Controls/Validating Input…），对应“可感知、可操作”的具体设计做法，权威且免费。"
+   "why": "The node's existing English resource is this official tutorial collection, and the page itself is a systematic TOC: 6 component tutorials (page structure, menus, images, tables, forms, carousels), each subdivided into topic pages (e.g., Informative/Decorative/Functional... under Images; Labeling Controls/Validating Input... under Forms), corresponding to concrete \"perceivable, operable\" design practices, authoritative and free."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.w3.org/WAI/people-use-web/"
    ],
-   "why": "补“多种能力和设备条件、辅助技术”：WAI 教程按网页组件组织，不讲使用者能力差异与辅助技术；这份 WAI 官方资源分 Diverse Abilities and Barriers（听觉、认知与学习、肢体、言语、视觉）与 Tools and Techniques（感知、呈现、输入、交互）两部分，正对这两点。"
+   "why": "Supplements \"diverse abilities, device conditions, and assistive technologies\": the WAI tutorials are organized by web components and do not cover user ability differences or assistive technologies; this official WAI resource is split into Diverse Abilities and Barriers (auditory, cognitive and learning, physical, speech, visual) and Tools and Techniques (perception, presentation, input, interaction), directly matching these two points."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://www.w3.org/WAI/test-evaluate/easy-checks/"
    ],
-   "why": "补“设计评估”：WAI 官方的一线可达性自查清单，按 Common Checks / Audio/Visual Checks / Form Checks 三类列出具体检查项（替代文本、标题、对比度、键盘焦点、字幕、表单标签等），是设计完成后最直接的自评入口。"
+   "why": "Supplements \"design evaluation\": WAI's official frontline accessibility self-check list, listing concrete check items across three categories—Common Checks / Audio/Visual Checks / Form Checks (alt text, headings, contrast, keyboard focus, captions, form labels, etc.)—as the most direct self-evaluation entry point after design completion."
   }
  ],
  "outline": [
@@ -435,50 +435,50 @@
  ],
  "coverage": [
   {
-   "topic": "多种能力和设备条件",
+   "topic": "Diverse Capabilities and Device Conditions",
    "refs": [
     "B:#1",
     "B:#2"
    ],
-   "note": "B 第 1 个分支按听觉/认知与学习/肢体/言语/视觉分述能力差异与常见障碍；设备与输入条件见 B 第 2 个分支的 Presentation 与 Input 两节（屏幕阅读器、 braille 点显器、开关控制、眼动、语音输入、只读小屏等）。"
+   "note": "Branch 1 of B breaks down ability differences and common barriers by auditory, cognitive and learning, physical, speech, and visual categories; device and input conditions are in the Presentation and Input sections of Branch 2 of B (screen readers, braille displays, switch controls, eye tracking, voice input, read-only small screens, etc.)."
   },
   {
-   "topic": "辅助技术",
+   "topic": "Assistive Technology",
    "refs": [
     "B:#2"
    ],
-   "note": "B 的 Tools and Techniques 按 Perception（屏幕阅读器、朗读、放大）、Presentation（ braille、大屏、高对比）、Input（键盘、开关、眼动、语音）、Interaction（一致的操作与反馈）四类讲辅助技术与使用策略。"
+   "note": "Tools and Techniques in B categorizes assistive technologies and usage strategies into four groups: Perception (screen readers, text-to-speech, magnification), Presentation (braille, large displays, high contrast), Input (keyboard, switches, eye tracking, voice), and Interaction (consistent operation and feedback)."
   },
   {
-   "topic": "可感知",
+   "topic": "Perceivable",
    "refs": [
     "A:#1",
     "A:#3",
     "A:#4"
    ],
-   "note": "页面结构（区域/标题）见 A:#1；非文本内容的替代文本见 A:#3 的 Informative/Decorative/Functional/Complex 各节与 alt 判定树；表格表头关联见 A:#4；颜色对比与缩放的自查见 C:#1 的 Color Contrast、Zoom。"
+   "note": "For page structure (regions/headings), see A:#1; for alternative text for non-text content, see the Informative/Decorative/Functional/Complex sections and alt decision tree in A:#3; for table header associations, see A:#4; for self-checks on color contrast and zoom, see Color Contrast and Zoom in C:#1."
   },
   {
-   "topic": "可操作",
+   "topic": "Operable",
    "refs": [
     "A:#2",
     "A:#5",
     "A:#6",
     "C:#1"
    ],
-   "note": "键盘可达的菜单与焦点管理见 A:#2；表单标签、分组、校验与错误提示见 A:#5；可暂停/可操作的轮播见 A:#6；键盘焦点与跳转链接的检查项见 C:#1 的 Visible Keyboard Focus、Skip Link。"
+   "note": "For keyboard-accessible menus and focus management, see A:#2; for form labels, grouping, validation, and error prompts, see A:#5; for pausable/operable carousels, see A:#6; for checklist items on keyboard focus and skip links, see Visible Keyboard Focus and Skip Link in C:#1."
   },
   {
-   "topic": "设计评估",
+   "topic": "Design Evaluation",
    "refs": [
     "C:#1",
     "C:#2",
     "C:#3"
    ],
-   "note": "WAI 的一线自查清单：常见检查（替代文本、页面标题、标题层级、对比度、跳转链接、键盘焦点、页面语言、缩放）、音视频检查（字幕、文字记录、音频描述）、表单检查（标签、必填字段）。深入评估还需 WCAG-EM 与用户参与，见 notes。"
+   "note": "WAI's frontline self-check list: general checks (alt text, page titles, heading hierarchy, contrast, skip links, keyboard focus, page language, zoom), audio/video checks (captions, transcripts, audio descriptions), and form checks (labels, required fields). Deeper evaluation still requires WCAG-EM and user involvement; see notes."
   }
  ],
- "omitted": "A 只收了 WAI Tutorials 一页里的 6 个组件教程；同一导航里 Tutorials 之外的栏目（Accessibility Fundamentals、Planning & Policies、Design & Develop 下的 Tips for Writing/Designing/Developing、Audio & Video Media、User Needs、Test & Evaluate 概览等）与 Tutorials 页正文里的 Relationship to WCAG、Additional Resources 说明文字未收。B 只收了 Diverse Abilities and Barriers 与 Tools and Techniques 两部分；同一资源里的 Stories of Web Users（Ade/Ian/Lakshmi 等 9 个用户故事）、Older Users and Accessibility、How WCAG 2 Applies、Literature Review 未收。C 只收了 Common/Audio-Visual/Form 三类检查，页首的 Introduction 与 Disclaimer、以及 Test & Evaluate 下更深入的 WCAG-EM、评估工具清单未收。",
+ "omitted": "From A, only the 6 component tutorials on the WAI Tutorials page were included; other navigation items outside Tutorials (Accessibility Fundamentals, Planning & Policies, Design & Develop tips for Writing/Designing/Developing, Audio & Video Media, User Needs, Test & Evaluate overview, etc.) and descriptive text on the Tutorials page such as Relationship to WCAG and Additional Resources were omitted. From B, only Diverse Abilities and Barriers and Tools and Techniques were included; Stories of Web Users (9 user stories including Ade/Ian/Lakshmi), Older Users and Accessibility, How WCAG 2 Applies, and Literature Review were omitted. From C, only the three check categories Common/Audio-Visual/Form were included; Introduction and Disclaimer at the top of the page, as well as deeper WCAG-EM and evaluation tool lists under Test & Evaluate, were omitted.",
  "notes": "三份来源都是 W3C WAI 官方文档，原文均无章节编号，所以 ref 一律留空，coverage 用 A:#1…A:#6、B:#1…B:#2、C:#1…C:#3 指到分支。C（Easy Checks）的页面标题带 [Draft] 前缀（W3C 正在改版），内容与旧版 prelimary 检查项一致，若主代理只想引稳定版可换成 https://www.w3.org/WAI/test-evaluate/preliminary/ 。节点的先修课程 CMU 05-332 只有课程简介，没有逐讲主题，没法当目录，故未使用。另：节点简介里的“设计评估”若想上升到方法论，WAI 另有 WCAG-EM（https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/）与“Involving Users in Evaluating Web Accessibility”，本次未展开。 三份 WAI 页面自带的更新时间：Tutorials 为 Updated: 26 August 2026，How People with Disabilities Use the Web 为 25 June 2024，Easy Checks 为 21 March 2024（sources 里的 year 即取自此）。",
  "checked": {
   "date": "2026-11-01",

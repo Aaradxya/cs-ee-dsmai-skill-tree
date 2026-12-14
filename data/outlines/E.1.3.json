@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ptgmedia.pearsoncmg.com/images/9780137134731/samplepages/0137134738.pdf"
    ],
-   "why": "RF 电路领域的标准研究生教材，出版社官方样章 PDF 内含完整目录：调幅/调频、收发机架构、混频器、振荡器、锁相环与频率合成、功率放大器逐章对应节点，正好补足节点现有课程缺的调幅检波、调频鉴频与功放。"
+   "why": "The standard graduate textbook in RF circuits; the publisher's official sample chapter PDF contains the complete TOC: AM/FM modulation, transceiver architectures, mixers, oscillators, phase-locked loops and frequency synthesis, and power amplifiers correspond chapter-by-chapter to the node, filling in AM detection, FM discrimination, and power amplifiers missing from the node's existing course."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-976-high-speed-communication-circuits-and-systems-spring-2003/pages/lecture-notes/"
    ],
-   "why": "节点现有英文资源；补小信号调谐（窄带）放大器：第 6 讲讲宽带放大器的增强与窄带调谐放大器，是 Razavi 书里按 LNA 讲、没有单列的“调谐放大器”内容。"
+   "why": "Existing English learning resource for the node; supplements small-signal tuned (narrowband) amplifiers: Lecture 6 covers broadband amplifier enhancements and narrowband tuned amplifiers, which is \"tuned amplifier\" content not listed separately in Razavi's book where it is taught under LNAs."
   }
  ],
  "outline": [
@@ -315,20 +315,20 @@
  ],
  "coverage": [
   {
-   "topic": "谐振回路与阻抗变换",
+   "topic": "Resonant Circuits and Impedance Transformation",
    "refs": [
     "A:2.5"
    ]
   },
   {
-   "topic": "小信号调谐放大器",
+   "topic": "Small-Signal Tuned Amplifiers",
    "refs": [
     "B:6",
     "A:5.3"
    ]
   },
   {
-   "topic": "高频功率放大器",
+   "topic": "High-Frequency Power Amplifiers",
    "refs": [
     "A:12.1",
     "A:12.2",
@@ -336,7 +336,7 @@
    ]
   },
   {
-   "topic": "正弦波振荡器",
+   "topic": "Sinusoidal Oscillators",
    "refs": [
     "A:8.2",
     "A:8.3",
@@ -344,7 +344,7 @@
    ]
   },
   {
-   "topic": "混频器",
+   "topic": "Mixers",
    "refs": [
     "A:6.1",
     "A:6.2",
@@ -352,21 +352,21 @@
    ]
   },
   {
-   "topic": "调幅与检波",
+   "topic": "Amplitude Modulation and Demodulation",
    "refs": [
     "A:3.2.1",
     "A:4.2"
    ]
   },
   {
-   "topic": "调频与鉴频",
+   "topic": "Frequency Modulation and Discrimination",
    "refs": [
     "A:3.2.2",
     "A:4.2"
    ]
   },
   {
-   "topic": "锁相环与频率合成",
+   "topic": "Phase-Locked Loops and Frequency Synthesis",
    "refs": [
     "A:9.1",
     "A:9.3",
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "topic": "射频收发机结构",
+   "topic": "RF Transceiver Structures",
    "refs": [
     "A:4.1",
     "A:4.2",
@@ -383,7 +383,7 @@
    ]
   }
  ],
- "omitted": "A 卷未收第 1 章（射频与无线技术导论）、第 7 章（无源器件：电感、变压器、传输线、变容管）、第 13 章（收发机设计实例），以及各章的数字调制、无线标准、噪声推导类小节；B 课程未收传输线/S 参数（第 2–4 讲）、噪声建模（7–8 讲）、高速数字与分频器/链路类讲次（13–14、21–26），这些在 A 卷里已有更系统章节。",
+ "omitted": "Volume A omitted Chapter 1 (introduction to RF and wireless technology), Chapter 7 (passive devices: inductors, transformers, transmission lines, varactors), Chapter 13 (transceiver design examples), and subsections on digital modulation, wireless standards, and noise derivations across chapters; Course B omitted transmission lines/S-parameters (Lectures 2-4), noise modeling (Lectures 7-8), and high-speed digital/frequency-divider/link lectures (13-14, 21-26), which are already covered more systematically in Volume A.",
  "notes": "主来源是出版社（Pearson）官方发布的样章 PDF，其前 14 页是完整目录（含第 8–13 章）。节点现有英文资源 MIT 6.976 只有逐讲主题、没有讲内小节，且不覆盖功放与调幅/调频，因此只保留其第 6 讲作补充分支。A 卷的“检波/鉴频”没有单独成节，落在 4.2 接收机架构里（外差、零中频解调）。",
  "checked": {
   "date": "2026-11-22",

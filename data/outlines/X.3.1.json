@@ -16,7 +16,7 @@
     "http://www.preskill.caltech.edu/ph219/chap7_26_6A.pdf",
     "http://www.preskill.caltech.edu/ph219/chap10_6A_2025.pdf"
    ],
-   "why": "节点现有英文资源（Caltech Ph219/CS219 课程站）的核心讲义，作者本人公开；六章正好对应量子态、测量与信道、电路与通用门、算法、纠错、量子信息五个知识点，且每章自带分节目录。"
+   "why": "Core lecture notes of the node's existing English learning resource (Caltech Ph219/CS219 course site), made public by the author; the six chapters correspond to the five knowledge points—quantum states, measurements and channels, circuits and universal gates, algorithms, error correction, and quantum information—and each chapter includes its own section TOC."
   }
  ],
  "outline": [
@@ -436,7 +436,7 @@
  ],
  "coverage": [
   {
-   "topic": "量子态",
+   "topic": "Quantum States",
    "refs": [
     "A:2",
     "A:2.1",
@@ -446,10 +446,10 @@
     "A:2.4.1",
     "A:2.6"
    ],
-   "note": "公理化的态、密度算符（含复合系统与 Bloch 球）、Schmidt 分解与纠缠、态之间的距离。"
+   "note": "Axiomatic states, density operators (including composite systems and the Bloch sphere), Schmidt decomposition and entanglement, and distance measures between states."
   },
   {
-   "topic": "门与测量",
+   "topic": "Gates and Measurement",
    "refs": [
     "A:3.1",
     "A:3.1.1",
@@ -462,10 +462,10 @@
     "A:5.4.3",
     "A:5.4.4"
    ],
-   "note": "测量侧（投影测量、POVM 式广义测量）、演化侧（量子信道、三种典型噪声信道），以及电路模型、可逆门与通用门集。"
+   "note": "The measurement side (projective measurements, POVM generalized measurements), the evolution side (quantum channels, three canonical noise channels), as well as the circuit model, reversible gates, and universal gate sets."
   },
   {
-   "topic": "量子算法",
+   "topic": "Quantum Algorithms",
    "refs": [
     "A:6",
     "A:6.1",
@@ -476,10 +476,10 @@
     "A:6.7",
     "A:6.8"
    ],
-   "note": "QFT 与周期查找、Shor 分解、相位估计、Grover 搜索及其最优性、量子模拟。"
+   "note": "QFT and period finding, Shor's factoring, phase estimation, Grover's search and its optimality, and quantum simulation."
   },
   {
-   "topic": "纠错",
+   "topic": "Error Correction",
    "refs": [
     "A:7",
     "A:7.1",
@@ -491,10 +491,10 @@
     "A:7.17",
     "A:7.18"
    ],
-   "note": "纠错条件、经典线性码与 CSS 码、7 比特码、稳定子码形式、级联码与表面码。"
+   "note": "Error-correction conditions, classical linear codes and CSS codes, the 7-qubit code, stabilizer formalism, concatenated codes, and surface codes."
   },
   {
-   "topic": "量子信息",
+   "topic": "Quantum Information",
    "refs": [
     "A:10",
     "A:10.1",
@@ -504,17 +504,17 @@
     "A:10.6",
     "A:10.7"
    ],
-   "note": "从经典香农理论过渡到冯·诺依曼熵、Schumacher 压缩、纠缠浓缩/稀释、Holevo 界与信道容量。"
+   "note": "Transitions from classical Shannon theory to von Neumann entropy, Schumacher compression, entanglement concentration/dilution, Holevo's bound, and channel capacities."
   },
   {
-   "topic": "量子力学基础",
+   "topic": "Foundations of Quantum Mechanics",
    "refs": [
     "A:2.1"
    ],
-   "note": "节点声明这是外部前置。讲义第 2 章开头的公理小节只是复习级别的重述（态、可观测量、测量、演化、复合系统），不能替代一门量子力学课。"
+   "note": "The node declares this as an external prerequisite. The axiom subsection at the start of Chapter 2 in the lecture notes is only a review-level restatement (states, observables, measurement, evolution, composite systems) and cannot substitute for a quantum mechanics course."
   }
  ],
- "omitted": "讲义本身有第 4、8、9 章（纠缠、容错量子计算、拓扑量子计算），其中第 8 章尚无排版稿、第 9 章属专题，与五个知识点关系较远，未收；各章的 Summary、Exercises、References、Preface 属辅助内容也未收。第 2 章未收 2.2（比特与自旋、光子偏振入门）、2.5（系综解释的歧义）、2.7；第 3 章未收 3.5、3.6（主方程与非马尔可夫噪声）、3.7；第 5 章未收 5.1（经典电路与复杂度）；第 6 章未收 6.9、6.10（经典可模拟性与 QMA 完全性）；第 7 章未收 7.3—7.5、7.9、7.11—7.16、7.19—7.23（细节构造与界）；第 10 章未收 10.5、10.8、10.9（纠缠度量细节、量子协议与解耦不等式证明）。",
+ "omitted": "The lecture notes include Chapters 4, 8, and 9 (entanglement, fault-tolerant quantum computation, topological quantum computation), where Chapter 8 has no typeset draft yet and Chapter 9 is a special topic tangential to the five topics, so they were omitted; chapter Summary, Exercises, References, and Preface are auxiliary content and were omitted. In Chapter 2, 2.2 (bits and spins, intro to photon polarization), 2.5 (ambiguity of ensemble interpretation), and 2.7 were omitted; in Chapter 3, 3.5, 3.6 (master equations and non-Markovian noise), and 3.7 were omitted; in Chapter 5, 5.1 (classical circuits and complexity) was omitted; in Chapter 6, 6.9 and 6.10 (classical simulability and QMA-completeness) were omitted; in Chapter 7, 7.3-7.5, 7.9, 7.11-7.16, and 7.19-7.23 (detailed constructions and bounds) were omitted; in Chapter 10, 10.5, 10.8, and 10.9 (entanglement measure details, quantum protocols, and decoupling inequality proofs) were omitted.",
  "notes": "目录逐条抄自每章 PDF 首页的 Contents。讲义章节更新日期不一（第 2、3、5 章 2015，第 6 章 2020，第 7 章 2026，第 10 章 2025），来源年填 2026。课程站另有 2020 年秋录播视频清单（Lecture 1—18，覆盖第 1—6 章），可配合本导览图使用。",
  "checked": {
   "date": "2026-11-01",

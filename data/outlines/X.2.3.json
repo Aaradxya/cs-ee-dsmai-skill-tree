@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://lamethods.org/book1/"
    ],
-   "why": "节点“现有英文学习资源”lamethods.org 就是这两本开放获取教材的官方站点；第一本的目录按 Getting started / Machine Learning / Temporal methods / Network analysis / Psychometrics 五部分编排（数据处理与 R、预测与聚类、序列/马尔可夫/过程挖掘、社会网络与认知网络、因子分析与结构方程），正对节点的“学习分析”与“测量与教学效果评估”，并且配真实教育数据集与 R 教程。"
+   "why": "The node's \"existing English learning resource\" lamethods.org is the official site for these two open-access textbooks; the first book's TOC is arranged into five parts—Getting started / Machine Learning / Temporal methods / Network analysis / Psychometrics (data processing and R, prediction and clustering, sequence/Markov/process mining, social and epistemic network analysis, factor analysis and structural equation modeling)—matching the node's \"learning analytics\" and \"measurement and instructional effectiveness evaluation,\" paired with real educational datasets and R tutorials."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://lamethods.org/book2/"
    ],
-   "why": "补节点的“智能辅导”与 D4 的研究方法：自动反馈（XAI + LLM）、预测/分类/可解释性，以及个体内分析方法（within-person、三层分析、VAR/uSEM），第一本没讲这些。"
+   "why": "Supplements the node's \"intelligent tutoring\" and D4 research methods: automated feedback (XAI + LLM), prediction/classification/interpretability, and within-person analysis methods (within-person, three-level analysis, VAR/uSEM), which the first book does not cover."
   }
  ],
  "outline": [
@@ -311,14 +311,14 @@
  ],
  "coverage": [
   {
-   "topic": "学习平台",
+   "topic": "Learning Platforms",
    "refs": [
     "A:2"
    ],
-   "note": "两本都是方法向教材，没有学习平台/LMS/ITS 的架构与实现章节；最接近的只有 A 的 Data 一章（讲学习平台日志这类教育数据长什么样、怎么处理）。平台设计（学习目标、交互流程、埋点）在本导览图里没有可指的章/节。"
+   "note": "Both are methodology-oriented textbooks with no chapters on the architecture or implementation of learning platforms/LMS/ITS; the closest is the Data chapter of A (covering what educational data such as learning-platform logs look like and how to process them). Platform design (learning objectives, interaction flows, instrumentation/event tracking) has no addressable chapter or section in this guide."
   },
   {
-   "topic": "学习分析",
+   "topic": "Learning Analytics",
    "refs": [
     "A:#1",
     "A:#2",
@@ -334,10 +334,10 @@
     "B:Complex Systems",
     "B:15"
    ],
-   "note": "A 覆盖数据准备、预测/聚类、序列与马尔可夫/过程挖掘、社会网络与认知网络；B 的复杂系统部分用递归量化与转移网络刻画学习过程。"
+   "note": "A covers data preparation, prediction/clustering, sequence and Markov/process mining, social networks, and epistemic networks; the complex systems portion of B uses recurrence quantification and transition networks to characterize learning processes."
   },
   {
-   "topic": "智能辅导",
+   "topic": "Intelligent Tutoring",
    "refs": [
     "B:Artificial Intelligence",
     "B:3",
@@ -345,10 +345,10 @@
     "B:7",
     "B:11"
    ],
-   "note": "两本书都没有专门的 ITS 章；最近的是 B 的预测/分类/局部可解释性三章与“用 XAI 与大模型做自动反馈”一章——自动反馈是智能辅导的核心环节，但 ITS 的学生模型/领域模型/教学策略没有专章。"
+   "note": "Neither book has a dedicated ITS chapter; the closest content is the three chapters on prediction/classification/local interpretability in B and the chapter \"Using XAI and LLMs for automated feedback\"—automated feedback is a core component of intelligent tutoring, but there is no dedicated chapter on student models, domain models, or pedagogical strategies of an ITS."
   },
   {
-   "topic": "测量与教学效果评估",
+   "topic": "Measurement and Pedagogical Effectiveness Evaluation",
    "refs": [
     "A:Psychometrics",
     "A:20",
@@ -359,10 +359,10 @@
     "B:19",
     "B:20"
    ],
-   "note": "心理测量部分给因子分析、结构方程模型与心理网络（构念效度与测量模型），B 的个体内部分给 within-person 分析、三层分析与 VAR/uSEM（干预效果的个体层面建模）。注意：随机试验、双重差分、断点回归这类因果识别方法不是这两本书的章，D4 的“因果识别”要另找计量/因果推断来源；D3 里“易用性”与“参与度”的区分也只有参与/过程侧的指标（时序、网络、转移），可用性本身没有专章。"
+   "note": "The psychometrics portion covers factor analysis, structural equation modeling, and psychometric networks (construct validity and measurement models), while the within-person portion of B covers within-person analysis, three-level analysis, and VAR/uSEM (individual-level modeling of intervention effects). Note: causal identification methods such as randomized trials, difference-in-differences, and regression discontinuity are not chapters in either book, so \"causal identification\" in D4 requires an econometrics/causal-inference source; for \"usability\" vs. \"engagement\" in D3, there are only engagement/process-side metrics (temporal, network, transition), with no dedicated chapter on usability itself."
   }
  ],
- "omitted": "A 未收：Welcome / Contributors / 两篇 Foreword（前言）、1 Introduction（导论）、22 Future of LA（展望），以及各章的 R 代码附录；B 未收：Welcome、Contributors、1 Introduction。两本书都是 20 章上下，章内没有再分节（站点目录只到章），故只到章一级。站点上的数据集下载、R 包与 tutorial 链接不是目录内容。",
+ "omitted": "From A, omitted: Welcome / Contributors / two Forewords, 1 Introduction, 22 Future of LA, and R code appendices in each chapter; from B, omitted: Welcome, Contributors, 1 Introduction. Both books have around 20 chapters with no subsections (the site TOC only goes to chapter level), so only chapter level was included. Dataset downloads, R packages, and tutorial links on the site are not syllabus content.",
  "notes": "两个来源是同一个站点（lamethods.org）上的两本 Springer 开放获取教材，作者相同；A 是基础方法，B 是 2025 年的进阶方法。分支标题用站点目录里的部分名（Getting started、Machine Learning、Temporal methods、Network analysis、Psychometrics、Artificial Intelligence、Large Language Models、Complex Systems、Idiographic），章号照站点编号。",
  "checked": {
   "date": "2026-11-01",

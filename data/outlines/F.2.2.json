@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.utexas.edu/~ear/cs341/automatabook/AutomataTheoryBook.pdf"
    ],
-   "why": "本轮换源：6.045J 里本节点要用的第 7–10 讲（Nancy Lynch）都是幻灯片，没有章—节结构；第 6 讲虽是分节写本，但只讲图灵机与停机问题。Rich 这本作者主页公开的教材第四部分（第 17–23、25 章）按“图灵机 → 丘奇-图灵论题 → 停机问题 → D/SD 语言 → 归约与 Rice 定理 → PCP 与逻辑理论 → 非限制文法 → 可计算函数与递归定理”逐章逐节展开，正好覆盖本节点的四条知识点，而且和 F.2.1 是同一本书。"
+   "why": "Source replaced in this round: Lectures 7-10 of 6.045J (Nancy Lynch) used for this node are all slides without a chapter-section structure; although Lecture 6 is written in sections, it only covers Turing machines and the halting problem. Part IV of Rich's textbook publicly available on her homepage (Chapters 17-23, 25) unfolds chapter-by-chapter and section-by-section as \"Turing machines -> Church-Turing thesis -> halting problem -> D/SD languages -> reductions and Rice's theorem -> PCP and logical theories -> unrestricted grammars -> computable functions and the recursion theorem,\" covering this node's four knowledge points and using the same book as F.2.1."
   }
  ],
  "outline": [
@@ -257,7 +257,7 @@
  ],
  "coverage": [
   {
-   "topic": "Turing机",
+   "topic": "Turing Machines",
    "refs": [
     "A:17",
     "A:17.1",
@@ -266,7 +266,7 @@
    ]
   },
   {
-   "topic": "可判定与不可判定问题",
+   "topic": "Decidable and Undecidable Problems",
    "refs": [
     "A:19",
     "A:20",
@@ -275,7 +275,7 @@
    ]
   },
   {
-   "topic": "归约",
+   "topic": "Reductions",
    "refs": [
     "A:21.1",
     "A:21.2",
@@ -283,14 +283,14 @@
    ]
   },
   {
-   "topic": "递归理论",
+   "topic": "Recursion Theory",
    "refs": [
     "A:25.2",
     "A:25.3"
    ]
   }
  ],
- "omitted": "Rich 原书第四部分共 10 章，只收了第 17–23、25 章：第 24 章（乔姆斯基层级与上下文相关语言）归 F.2.1；第 26 章是总结与文献。第 17.4 节（模拟“真实”计算机）是工程性插曲，未收。第一至三部分（有限自动机、上下文无关语言）属 F.2.1，第五部分（复杂度）属 F.2.3。原主来源 6.045J 的 23 讲未保留：第 1–5 讲属 F.2.1，第 7–10 讲的内容被本书第 19–21 章覆盖且更系统，第 11–14、18 讲是密码学，第 15–17 讲属 F.2.3，第 19–23 讲是学习理论与量子计算，都不在本节点。",
+ "omitted": "Part IV of Rich's book has 10 chapters, of which only Chapters 17-23 and 25 were included: Chapter 24 (Chomsky hierarchy and context-sensitive languages) belongs to F.2.1; Chapter 26 is summary and references. Section 17.4 (simulating \"real\" computers) is an engineering aside and was omitted. Parts I-III (finite automata, context-free languages) belong to F.2.1, and Part V (complexity) belongs to F.2.3. The 23 lectures of the previous primary source 6.045J were not retained: Lectures 1-5 belong to F.2.1, Lectures 7-10 are covered more systematically by Chapters 19-21 of this book, Lectures 11-14 and 18 are cryptography, Lectures 15-17 belong to F.2.3, and Lectures 19-23 cover learning theory and quantum computing, none of which belong to this node.",
  "notes": "第二轮按办法 2 换了主来源。原主来源 MIT 6.045J 在 OCW 上的 Lecture Notes 里，第 1、2、6 讲是 GITCS 系列的分节写本，第 3–5、7–10 讲（Nancy Lynch）都是幻灯片，标题在页面间重复，抄不成章—节结构；本节点对应的第 6–10 讲正好只有第 6 讲是写本。改用作者 Elaine Rich 在 UT Austin 主页公开的整书 PDF（2007 年 1 月草稿），目录在第 4–6 页。仍未覆盖：图灵归约、相对可计算性与算术层级（这些要研究生教材如 Soare 才有专章，Rich 与 6.045J 都只到映射归约与递归定理）。原补充来源 18.404J 第 11 讲（递归定理与逻辑）已删，书里第 22.4 节逻辑理论与 25.3 节递归定理覆盖了同一块内容。",
  "checked": {
   "date": "2026-11-01",

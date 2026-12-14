@@ -16,7 +16,7 @@
     "https://openstax.org/books/calculus-volume-2/pages/1-5-substitution",
     "https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals"
    ],
-   "why": "节点“现有英文学习资源”就是这本书：OpenStax 官方开放本科微积分教材，第 1 章从面积近似、定积分定义一路讲到微积分基本定理，3.7 是反常积分，页内二级标题可抄到小节。"
+   "why": "This is the node's \"existing English learning resource,\" this book: OpenStax's official open undergraduate calculus textbook, where Chapter 1 progresses from area approximation and the definition of the definite integral to the Fundamental Theorem of Calculus, and 3.7 covers improper integrals, with page-level H2 headings transcribable to subsections."
   },
   {
    "key": "B",
@@ -28,7 +28,7 @@
    "toc_urls": [
     "https://openstax.org/books/calculus-volume-1/pages/4-10-antiderivatives"
    ],
-   "why": "补“不定积分”：同一套教材把原函数与不定积分（含 Indefinite Integrals 小节和积分公式表）放在第一卷 4.10，第二卷直接从定积分讲起。"
+   "why": "Supplements \"indefinite integrals\": the same textbook series places antiderivatives and indefinite integrals (including the Indefinite Integrals subsection and table of integrals) in Volume 1 Section 4.10, while Volume 2 starts directly from definite integrals."
   }
  ],
  "outline": [
@@ -179,43 +179,43 @@
  ],
  "coverage": [
   {
-   "topic": "不定积分",
+   "topic": "Indefinite Integrals",
    "refs": [
     "B:4.10"
    ],
-   "note": "主来源 A（第二卷）第 1 章从面积近似与定积分讲起，不定积分的定义、记号与公式表在第一卷 4.10（Indefinite Integrals、Integration Formulas 两小节）。"
+   "note": "Chapter 1 of primary source A (Volume 2) starts with area approximation and definite integrals; the definition, notation, and table of formulas for indefinite integrals are in Volume 1, 4.10 (the two subsections Indefinite Integrals and Integration Formulas)."
   },
   {
-   "topic": "定积分",
+   "topic": "Definite Integrals",
    "refs": [
     "A:1.2",
     "A:1.1"
    ],
-   "note": "A:1.1 是黎曼和与面积近似（定积分的来处），A:1.2 给出定积分的定义、记号、几何意义（净有向面积/总面积）。"
+   "note": "A:1.1 covers Riemann sums and area approximation (origin of the definite integral), and A:1.2 gives the definition, notation, and geometric meaning (net signed area / total area) of the definite integral."
   },
   {
-   "topic": "微积分基本定理",
+   "topic": "Fundamental Theorem of Calculus",
    "refs": [
     "A:1.3"
    ],
-   "note": "两个部分各占一个小节，外加证明所需的积分中值定理。"
+   "note": "Each of the two parts takes one subsection, plus the Mean Value Theorem for Integrals needed for the proof."
   },
   {
-   "topic": "反常积分",
+   "topic": "Improper Integrals",
    "refs": [
     "A:3.7"
    ],
-   "note": "无穷区间与被积函数无界两种类型，另附比较判别定理。"
+   "note": "Two types—infinite intervals and unbounded integrands—along with the comparison test theorem."
   },
   {
-   "topic": "求积分的换元技巧（节点简介未单列，但计算不定/定积分必需）",
+   "topic": "Integration by Substitution Techniques (omitted from node overview, but essential for indefinite/definite integrals)",
    "refs": [
     "A:1.5"
    ],
-   "note": "A:1.5 只把“定积分的换元”单独列了小节，前面的换元法则写在节首正文里。"
+   "note": "A:1.5 only gives a separate subsection to \"substitution for definite integrals\"; the substitution rule for indefinite integrals is written in the body text at the start of the section."
   }
  ],
- "omitted": "A（Calculus Volume 2）未收 1.4（Integration Formulas and the Net Change Theorem，基本积分表与净变化定理，其“基本积分公式”已由 B:4.10 的 Integration Formulas 覆盖）、1.6（含指数与对数函数的积分）、1.7（导出反三角函数的积分）、第 2 章（积分的应用）与第 3 章其余节（分部积分、三角积分、三角换元、部分分式、其它积分策略、数值积分）、第 4–7 章（级数、微分方程等）；各节习题、Key Equations、Key Concepts、Glossary 未收。B（Calculus Volume 1）只收 4.10，其余章未收。",
+ "omitted": "From A (Calculus Volume 2), omitted were 1.4 (Integration Formulas and the Net Change Theorem, whose basic integration formulas are already covered by B:4.10 Integration Formulas), 1.6 (integrals involving exponential and logarithmic functions), 1.7 (integrals resulting in inverse trigonometric functions), Chapter 2 (applications of integration), remaining sections of Chapter 3 (integration by parts, trigonometric integrals, trigonometric substitution, partial fractions, other integration strategies, numerical integration), and Chapters 4-7 (series, differential equations, etc.); section Exercises, Key Equations, Key Concepts, and Glossary were omitted. From B (Calculus Volume 1), only 4.10 was included; remaining chapters were omitted.",
  "notes": "A 的节内没有编号小节，第三层条目的 ref 留空，coverage 只引到节一级。1.3 两个小节的原标题大小写不一致（“Fundamental Theorem of Calculus Part 1: Integrals and Antiderivatives” 与 “The Fundamental Theorem of Calculus, Part 2”），照原文抄。1.5 页面上除“Substitution for Definite Integrals”外没有其它二级标题，故只有一个子条目。",
  "checked": {
   "date": "2026-11-01",

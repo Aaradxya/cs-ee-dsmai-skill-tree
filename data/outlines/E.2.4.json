@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_chapter1.pdf"
    ],
-   "why": "节点现有的英文学习资源本身：作者（Stanford 的 Tse）主页上按章公开的官方在线版，第 1 章 PDF 开头就是全书带小节的详细目录；内容是无线信道的物理建模、时频相干、分集、OFDM、多址与蜂窝频率复用、MIMO 全系列，正好覆盖节点简介前七项知识点"
+   "why": "The node's existing English learning resource itself: the official online edition hosted chapter-by-chapter on the author's (Tse at Stanford) homepage, where the beginning of the Chapter 1 PDF contains the detailed TOC with subsections for the entire book; the content covers physical modeling of wireless channels, time-frequency coherence, diversity, OFDM, multiple access and cellular frequency reuse, and the full MIMO series, covering the first seven knowledge points in the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://shop.elsevier.com/books/5g-physical-layer/zaidi/978-0-12-814578-4"
    ],
-   "why": "补 4G/5G 物理层概述：主来源 2005 年出版，只讲到 3G（1.2 Wireless systems），没有 LTE/NR；这本是 Elsevier 官方书页给出的 NR 物理层专著章目录"
+   "why": "Supplements an overview of 4G/5G physical layers: the primary source was published in 2005 and only goes up to 3G (1.2 Wireless systems) without LTE/NR; this is the chapter TOC of an NR physical-layer monograph from the official Elsevier book page."
   }
  ],
  "outline": [
@@ -317,14 +317,14 @@
  ],
  "coverage": [
   {
-   "topic": "无线信道与路径损耗",
+   "topic": "Wireless Channels and Path Loss",
    "refs": [
     "A:2.1",
     "A:2.2"
    ]
   },
   {
-   "topic": "多径衰落与多普勒",
+   "topic": "Multipath Fading and Doppler",
    "refs": [
     "A:2.3",
     "A:2.4",
@@ -332,7 +332,7 @@
    ]
   },
   {
-   "topic": "分集技术",
+   "topic": "Diversity Techniques",
    "refs": [
     "A:3.1",
     "A:3.2",
@@ -360,7 +360,7 @@
    ]
   },
   {
-   "topic": "多址接入",
+   "topic": "Multiple Access",
    "refs": [
     "A:4.2",
     "A:4.3",
@@ -370,7 +370,7 @@
    ]
   },
   {
-   "topic": "蜂窝系统与频率复用",
+   "topic": "Cellular Systems and Frequency Reuse",
    "refs": [
     "A:4.1",
     "A:4.2",
@@ -378,15 +378,15 @@
    ]
   },
   {
-   "topic": "4G/5G物理层概述",
+   "topic": "4G/5G Physical Layer Overview",
    "refs": [
     "B:1",
     "B:2"
    ],
-   "note": "主来源 2005 年出版，1.2 只讲到 3G；4G/5G 的物理层由 B（Elsevier 官方书页的章目录）补"
+   "note": "The primary source was published in 2005 and 1.2 only goes up to 3G; the physical layer of 4G/5G is supplemented by B (the chapter TOC from Elsevier's official book page)."
   }
  ],
- "omitted": "A 的第 5 章只收了 5.1/5.3/5.4（5.2 是 AWGN 信道资源，偏信息论基础）；各章的 Bibliographical notes、Exercises 与附录 A（Detection and estimation in additive Gaussian noise）、附录 B（Information theory from first principles）按规则未收；B 的第 3、4、5、8、9 章（传播与信道建模、硬件损伤建模、多载波波形、信道编码、仿真器）与节点简介无关，未收。",
+ "omitted": "From Chapter 5 of A, only 5.1/5.3/5.4 were included (5.2 covers AWGN channel resources, leaning toward information theory basics); Bibliographical notes, Exercises, Appendix A (Detection and estimation in additive Gaussian noise), and Appendix B (Information theory from first principles) were omitted per rules; Chapters 3, 4, 5, 8, and 9 of B (propagation and channel modeling, hardware impairment modeling, multicarrier waveforms, channel coding, simulator) are unrelated to the node summary and were omitted.",
  "notes": "A 的目录从作者主页的 chapter1 PDF 前 7 页（全书 Contents）抄出，章标题第 3 章的 “uncertainity” 是书上的原拼写，照抄。B 的 TOC 来自 Elsevier shop 的官方书页，只到章一级。原先想用 3GPP TS 38.211/38.300 补 5G 物理层，但 3GPP 只提供 docx/zip、ETSI 的对应 PDF 地址猜不中（404），research_tool 也读不了 docx，故改用出版社书页。",
  "checked": {
   "date": "2026-11-22",

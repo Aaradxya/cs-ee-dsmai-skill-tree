@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.purdue.edu/homes/ninghui/courses/Spring22/lectures.html"
    ],
-   "why": "节点现有英文资源就是这门课；课表按周逐讲讲出具体题目，前 4 周讲访问控制模型（UNIX/DAC、Bell-LaPadula、Biba/Clark-Wilson、非干扰、RBAC），第 5 周讲 k-匿名族与重构攻击，第 6–12 周从 ε-差分隐私一路讲到 LDP、直方图与边际查询，第 13–14 周讲隐私计算用的密码学，正好是这一节点技术侧的主干。"
+   "why": "This course is the node's existing English learning resource; the schedule gives specific topics week-by-week and lecture-by-lecture, with Weeks 1-4 covering access control models (UNIX/DAC, Bell-LaPadula, Biba/Clark-Wilson, noninterference, RBAC), Week 5 covering the k-anonymity family and reconstruction attacks, Weeks 6-12 progressing from epsilon-differential privacy to LDP, histograms, and marginal queries, and Weeks 13-14 covering cryptography for privacy-preserving computation—forming the technical backbone of this node."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
    ],
-   "why": "补“数据分类、审计、隐私设计”这三块：A 只讲技术手段（控制模型、去标识、差分隐私、密码学），没有讲数据与其处理动作怎么盘点分类、审计日志怎么定、隐私怎么从政策与流程层面设计进去；NIST 隐私框架的 ID.IM-P / CT.DM-P / CT.DP-P / PR.AC-P / PR.DS-P / GV.PO-P 六个类别把这几件事写成可核查的子类目。"
+   "why": "Supplements three blocks—\"data classification, auditing, and privacy by design\"—where A only covers technical mechanisms (access control models, de-identification, differential privacy, cryptography) without explaining how data and processing actions are inventoried and classified, how audit logs are specified, or how privacy is designed in at the policy and process levels; six categories of the NIST Privacy Framework (ID.IM-P / CT.DM-P / CT.DP-P / PR.AC-P / PR.DS-P / GV.PO-P) turn these into auditable subcategories."
   }
  ],
  "outline": [
@@ -365,16 +365,16 @@
  ],
  "coverage": [
   {
-   "topic": "数据分类",
+   "topic": "Data Classification",
    "refs": [
     "B:ID.IM-P6",
     "B:ID.IM-P8",
     "B:ID.IM-P1"
    ],
-   "note": "A 全课没有讲数据分类：它从访问控制模型讲起，默认数据本身已被组织分好级。B 的 Inventory and Mapping 类别要求盘点处理数据的系统、数据动作涉及的数据元素，并绘出数据处理映射（含敏感元素流向），这是分类的前置工作；B 的另一类别 Media Protection 讲按级别给介质做标记，属 S.4.2/S.2.x 相邻内容，此处未收。"
+   "note": "Course A does not cover data classification: it starts from access control models and assumes data is already classified by the organization. B's Inventory and Mapping category requires inventorying systems that process data, data elements involved in data actions, and mapping data processing (including flows of sensitive elements), which is prerequisite work for classification; another category in B, Media Protection, covers labeling media by classification level, which belongs to adjacent content in S.4.2/S.2.x and is not included here."
   },
   {
-   "topic": "授权",
+   "topic": "Authorization",
    "refs": [
     "A:Week 1",
     "A:Week 2",
@@ -383,29 +383,29 @@
     "B:PR.AC-P1",
     "B:PR.AC-P4"
    ],
-   "note": "A 用四周铺开访问控制理论：UNIX Access Control（Week 1）、DAC 弱点与混淆代理（Week 2）、Bell-LaPadula 与 Biba/Clark-Wilson 完整性模型（Week 3）、非干扰/不可推断与 RBAC（Week 4）。B 从运营角度补身份与凭据的签发吊销审计，以及最小权限与职责分离。"
+   "note": "A lays out access control theory over four weeks: UNIX Access Control (Week 1), DAC weaknesses and confused deputy (Week 2), Bell-LaPadula and Biba/Clark-Wilson integrity models (Week 3), non-interference/non-deducibility and RBAC (Week 4). B supplements from an operational angle with issuance, revocation, and auditing of identities and credentials, as well as least privilege and separation of duties."
   },
   {
-   "topic": "加密",
+   "topic": "Encryption",
    "refs": [
     "A:Week 13",
     "A:Week 14",
     "B:PR.DS-P1",
     "B:PR.DS-P2"
    ],
-   "note": "A 第 13–14 周的四份讲义分别是对称加密、非对称加密、同态加密与安全函数求值，偏密码学原语与隐私计算；B 补“静态数据/传输中数据要加密保护”这条工程要求，以及防数据泄露。"
+   "note": "The four lecture notes from Weeks 13–14 of A cover symmetric encryption, asymmetric encryption, homomorphic encryption, and secure function evaluation, leaning toward cryptographic primitives and privacy-preserving computation; B supplements with the engineering requirement that \"data at rest/in transit must be encrypted\" and data leakage prevention."
   },
   {
-   "topic": "脱敏",
+   "topic": "Data Masking / Anonymization",
    "refs": [
     "A:Week 5",
     "B:CT.DP-P2",
     "B:CT.DP-P5"
    ],
-   "note": "A 第 5 周讲 k-匿名、l-多样性、t-接近性与针对匿名化数据的重构攻击，是被引用最多的去标识化理论；B 的 Disassociated Processing 从工程手段补去标识化/令牌化与属性引用替代属性值。"
+   "note": "Week 5 of A covers k-anonymity, l-diversity, t-closeness, and reconstruction attacks against anonymized data, which is the most cited de-identification theory; Disassociated Processing in B supplements from an engineering perspective with de-identification/tokenization and replacing attribute values with attribute references."
   },
   {
-   "topic": "差分隐私",
+   "topic": "Differential Privacy",
    "refs": [
     "A:Week 6",
     "A:Week 7",
@@ -413,27 +413,27 @@
     "A:Week 11",
     "A:Week 12"
    ],
-   "note": "A 用五周讲差分隐私：ε-DP 定义与入门（Week 6）、本地差分隐私 LDP 的频率预言机与频繁项挖掘（Week 7）、近似 DP 与高斯机制（Week 8）、DP 下的直方图发布（Week 11）与边际查询回答（Week 12）。"
+   "note": "A devotes five weeks to differential privacy: ε-DP definition and introduction (Week 6), frequency oracles and frequent itemset mining in local differential privacy LDP (Week 7), approximate DP and the Gaussian mechanism (Week 8), histogram release under DP (Week 11), and answering marginal queries (Week 12)."
   },
   {
-   "topic": "审计",
+   "topic": "Auditing",
    "refs": [
     "B:CT.DM-P8"
    ],
-   "note": "A 只在访问控制模型里提到审计是控制的一部分，没有专门章节；B 的 CT.DM-P8 明确要求审计/日志记录的确定、文档化、实现与复查，并纳入数据最小化原则。日志技术与取证侧见 S.4.2。"
+   "note": "A only mentions auditing as part of controls within access control models and has no dedicated chapter; B's CT.DM-P8 explicitly requires determining, documenting, implementing, and reviewing auditing/logging, incorporating the data minimization principle. Logging technologies and forensics are in S.4.2."
   },
   {
-   "topic": "隐私设计",
+   "topic": "Privacy by Design",
    "refs": [
     "B:GV.PO-P1",
     "B:GV.PO-P2",
     "B:CT.DP-P",
     "B:CT.DP-P1"
    ],
-   "note": "A 是技术课，不讲组织与流程侧的隐私设计；B 的 GV.PO-P1/P2 要求把隐私价值写成政策并注入系统/产品/服务的开发与运维流程，CT.DP-P 系列则给出“设计上限制可观察性与可关联性”的具体做法（默认本地处理、隐私保护密码学）。"
+   "note": "A is a technical course and does not cover organizational/process-side privacy by design; GV.PO-P1/P2 in B require codifying privacy values into policy and embedding them into system/product/service development and operations workflows, while the CT.DP-P series gives concrete practices for \"limiting observability and linkability by design\" (local processing by default, privacy-preserving cryptography)."
   }
  ],
- "omitted": "A 只收 1–8、11–14 周共 12 个分支的讲课题目：第 1 周只收了 UNIX Access Control（Overview of the course 是课程介绍）；第 9 周（复习与期中）、第 10 周（春假无课）、第 15 周（客座讲座）、第 16 周（期末复习、停课）没有知识主题，未收；每周的 Readings、HW1–HW5、Mock Mid Term、Old HW 等作业与阅读材料条目也未收。B 只收 ID.IM-P、GV.PO-P、CT.DM-P、CT.DP-P、PR.AC-P、PR.DS-P 六个类别里与数据分类、隐私设计、审计、授权、加密直接相关的 16 条子类目；框架其余部分（Business Environment、Risk Assessment、Data Processing Ecosystem Risk Management、Risk Management Strategy、Awareness and Training、Monitoring and Review、Data Processing Policies/Processes/Procedures、Communicate-P 全组、Protection Policies/Maintenance/Protective Technology，以及 Detect/Respond/Recover 三个功能）偏组织治理与事件响应，未收。",
+ "omitted": "From A, only lecture topics across 12 weekly branches (Weeks 1-8 and 11-14) were included: in Week 1 only UNIX Access Control was included (Overview of the course is a course introduction); Week 9 (review and midterm), Week 10 (spring break, no class), Week 15 (guest lecture), and Week 16 (final review, no class) have no knowledge topics and were omitted; weekly Readings, HW1-HW5, Mock Mid Term, Old HW, and similar assignment/reading entries were also omitted. From B, only 16 subcategories across ID.IM-P, GV.PO-P, CT.DM-P, CT.DP-P, PR.AC-P, and PR.DS-P directly related to data classification, privacy by design, auditing, authorization, and encryption were included; the rest of the framework (Business Environment, Risk Assessment, Data Processing Ecosystem Risk Management, Risk Management Strategy, Awareness and Training, Monitoring and Review, Data Processing Policies/Processes/Procedures, all of Communicate-P, Protection Policies/Maintenance/Protective Technology, and the Detect/Respond/Recover functions) leans toward organizational governance and incident response and was omitted.",
  "notes": "A 的课表按“Week N (日期)”分行，每行下面才是讲题，页面没有讲次编号，所以分支 ref 用“Week N”、条目 ref 留空。第 13–14 周页面上只有“Slides on …”形式的讲义链接，没有单独的讲题标题，为忠实抄录保留原样（如 Slides on Symmetric Crypto），译名按讲题理解翻译并在中文后标注“（讲义）”。A 的 url 用课程主页（本批只打开了 lectures.html 作为目录页，toc_urls 记的是它）。B 是 NIST 隐私框架 1.0 版 PDF，分支取 Core 里的类别名（ID.IM-P、GV.PO-P、CT.DM-P、CT.DP-P、PR.AC-P、PR.DS-P），条目取子类目原句，ref 用原文编号（如 ID.IM-P6），子类目原句里的举例括注一并保留。",
  "checked": {
   "date": "2026-11-01",

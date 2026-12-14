@@ -12,7 +12,7 @@
     "https://cseweb.ucsd.edu/~dasgupta/book/toc.pdf",
     "https://cseweb.ucsd.edu/~dasgupta/book/index.html"
    ],
-   "why": "作者主页公开的整书目录（章→节两层，带节号与页码）：0.3 讲渐近记号、第 2 章讲递归式与分治、第 5 章讲贪心、第 6 章讲动态规划，正好覆盖本节点简介的六项；书是作者（Dasgupta/Papadimitriou/Vazirani）主页上免费公开的版本，节号可直接引用。"
+   "why": "Complete book TOC published on the authors' homepage (two levels: chapter -> section, with section numbers and page numbers): 0.3 covers asymptotic notation, Chapter 2 covers recurrences and divide-and-conquer, Chapter 5 covers greedy algorithms, and Chapter 6 covers dynamic programming, covering all six items in this node's overview; the book is the free version published on the authors' (Dasgupta/Papadimitriou/Vazirani) homepage, so section numbers can be cited directly."
   },
   {
    "key": "B",
@@ -27,7 +27,7 @@
     "https://algs4.cs.princeton.edu/44sp/",
     "https://algs4.cs.princeton.edu/64maxflow/"
    ],
-   "why": "补“渐近分析”与“摊还分析”：第 1.4 节按“数学模型—波浪号近似—增长阶分类—最坏情况保证—摊还分析—内存使用”分小节，DPV 没有摊还分析的专门小节。"
+   "why": "Supplements \"asymptotic analysis\" and \"amortized analysis\": Section 1.4 is subdivided into \"mathematical models - tilde approximations - order-of-growth classifications - worst-case guarantees - amortized analysis - memory usage,\" whereas DPV has no dedicated subsection on amortized analysis."
   },
   {
    "key": "C",
@@ -39,7 +39,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/calendar/"
    ],
-   "why": "补“匹配”：Sedgewick 只在 6.4 最大流里把二部图匹配当作应用提一句，没有专门一节；6.046J 的 L14 整讲匹配（含稳定匹配与匈牙利式增广）。"
+   "why": "Supplements \"matching\": Sedgewick only mentions bipartite matching briefly as an application in 6.4 Maximum Flow without a dedicated section; L14 of 6.046J is a full lecture on matching (including stable matching and Hungarian-style augmenting paths)."
   }
  ],
  "outline": [
@@ -292,23 +292,23 @@
  ],
  "coverage": [
   {
-   "topic": "渐近分析",
+   "topic": "Asymptotic Analysis",
    "refs": [
     "A:0.3",
     "B:1.4"
    ],
-   "note": "DPV 0.3 给 O/Ω/Θ 记号的正式定义与常用阶；B 的 1.4 节再给代价模型、波浪号近似、增长阶分类与最坏情况保证。"
+   "note": "DPV 0.3 gives formal definitions of O/Ω/Θ notation and common growth orders; Section 1.4 of B adds cost models, tilde approximations, order-of-growth classifications, and worst-case guarantees."
   },
   {
-   "topic": "递归",
+   "topic": "Recursion",
    "refs": [
     "A:0.2",
     "A:2.2"
    ],
-   "note": "0.2 用 Fibonacci 讲递归写法与归纳证明，2.2 专门讲递归式的求解（展开法、递归树），分治各节的复杂度分析都建立在这一节上。"
+   "note": "0.2 uses Fibonacci to cover recursive implementation and inductive proofs, and 2.2 is dedicated to solving recurrences (unrolling, recursion trees); the complexity analyses in all divide-and-conquer sections build on this section."
   },
   {
-   "topic": "分治",
+   "topic": "Divide and Conquer",
    "refs": [
     "A:2.1",
     "A:2.3",
@@ -318,17 +318,17 @@
    ]
   },
   {
-   "topic": "贪心",
+   "topic": "Greedy Algorithms",
    "refs": [
     "A:5.1",
     "A:5.2",
     "A:5.3",
     "A:5.4"
    ],
-   "note": "5.1 最小生成树与 5.2 Huffman 编码是贪心的两个标准正确性证明，5.3/5.4 给贪心失效（集合覆盖只有近似比）的反面。"
+   "note": "5.1 minimum spanning trees and 5.2 Huffman coding are two standard correctness proofs for greedy algorithms, while 5.3/5.4 give the negative side where greedy fails (set cover only achieves an approximation ratio)."
   },
   {
-   "topic": "动态规划",
+   "topic": "Dynamic Programming",
    "refs": [
     "A:6.1",
     "A:6.2",
@@ -340,81 +340,81 @@
    ]
   },
   {
-   "topic": "摊还分析",
+   "topic": "Amortized Analysis",
    "refs": [
     "B:1.4"
    ],
-   "note": "DPV 全书的目录里没有摊还分析的章节（第 1 章讲的是数论算法），这一类内容由补充来源 B 的 1.4 节“Amortized analysis”小节承担。"
+   "note": "DPV's TOC has no chapter on amortized analysis (Chapter 1 covers number-theoretic algorithms); this content is handled by the \"Amortized analysis\" subsection in Section 1.4 of supplemental source B."
   },
   {
-   "topic": "D2 验收：为给定问题选出正确范式并证明界",
+   "topic": "D2 Verification: Select the right paradigm for a given problem and prove bounds",
    "refs": [
     "A:2.2",
     "A:5.1",
     "A:6.2"
    ],
-   "note": "2.2 的递归式求解给分治的界，5.1 的交换论证给贪心的正确性，6.2 的 DP 递推给最优性证明。"
+   "note": "Solving recurrences in 2.2 gives bounds for divide-and-conquer, exchange arguments in 5.1 give correctness for greedy algorithms, and DP recurrences in 6.2 give optimality proofs."
   },
   {
-   "topic": "D3 验收：独立完成归约、下界或最优性证明",
+   "topic": "D3 Verification: Independently complete reductions, lower bounds, or optimality proofs",
    "refs": [
     "B:1.4"
    ],
-   "note": "本科范围内可完整写出的下界证明是摊还界（势能法/记账法），在 B 的 1.4 节；更强的条件性下界在 F.1.6。"
+   "note": "The lower-bound proofs that can be written out completely at the undergraduate level are amortized bounds (potential method / accounting method) in Section 1.4 of B; stronger conditional lower bounds are in F.1.6."
   },
   {
-   "topic": "遍历",
+   "topic": "Traversal",
    "refs": [
     "B:4.1",
     "B:4.2"
    ],
-   "note": "4.1 讲深度优先与广度优先搜索、连通分量；4.2 讲有向图的拓扑排序与强连通分量。"
+   "note": "4.1 covers depth-first and breadth-first search and connected components; 4.2 covers topological sorting and strongly connected components of directed graphs."
   },
   {
-   "topic": "最短路",
+   "topic": "Shortest Paths",
    "refs": [
     "B:4.4",
     "B:4.3"
    ]
   },
   {
-   "topic": "流",
+   "topic": "Flows / Streams",
    "refs": [
     "B:6.4"
    ]
   },
   {
-   "topic": "匹配",
+   "topic": "Matching",
    "refs": [
     "C:L14",
     "B:6.4"
    ],
-   "note": "algs4 的 6.4 把二部图匹配当作最大流的应用，没有独立小节；6.046J 的 L14 是专门一讲。"
+   "note": "algs4 6.4 treats bipartite matching as an application of max flow with no standalone subsection; L14 of 6.046J is a dedicated lecture."
   },
   {
-   "topic": "字符串匹配",
+   "topic": "String Matching",
    "refs": [
     "B:5.3"
    ]
   },
   {
-   "topic": "索引",
+   "topic": "Indexing",
    "refs": [
     "B:5.2",
     "B:6.3"
    ],
-   "note": "字典树（5.2）与后缀数组（6.3）是文本索引的两条主线。"
+   "note": "Tries (5.2) and suffix arrays (6.3) are the two main threads of text indexing."
   },
   {
-   "topic": "自动机方法",
+   "topic": "Automata-Based Methods",
    "refs": [
     "B:5.3",
     "B:5.4"
    ],
-   "note": "5.3 的 KMP 用确定有限自动机做匹配，5.4 用非确定自动机模拟跑正则表达式。"
+   "note": "KMP in 5.3 uses deterministic finite automata for matching, and 5.4 uses nondeterministic finite automata simulation to run regular expressions."
   }
  ],
- "omitted": "DPV 未收：第 1 章（数论算法）、第 3–4 章（图的分解与最短路径，属其他节点）、第 7 章（线性规划与归约）、第 8–9 章（NP 完全性与应对，属 F.1.5/F.1.6）、第 10 章（量子算法），以及各章末尾的 Exercises 与随机算法虚拟章。B 只取第 1.4 节。；algs4 第 1–3 章（基础、排序、查找）与第 6 章的 6.1 事件驱动模拟、6.2 B 树、6.5 归约、6.6 难解性，以及第 5 章的 5.1 字符串排序与 5.5 数据压缩，都和本节点“遍历/最短路/流/匹配/字符串匹配/索引/自动机”七个知识点不对应，未收。",
+ "omitted": "Omitted from DPV: Chapter 1 (number-theoretic algorithms), Chapters 3-4 (graph decomposition and shortest paths, belonging to other nodes), Chapter 7 (linear programming and reductions), Chapters 8-9 (NP-completeness and coping with it, belonging to F.1.5/F.1.6), Chapter 10 (quantum algorithms), end-of-chapter Exercises, and the virtual chapter on randomized algorithms. From B, only Section 1.4 was taken. From algs4, Chapters 1-3 (fundamentals, sorting, searching), 6.1 event-driven simulation, 6.2 B-trees, 6.5 reductions, and 6.6 intractability in Chapter 6, as well as 5.1 string sorts and 5.5 data compression in Chapter 5, do not match this node's seven topics (traversal/shortest paths/flows/matching/string matching/indexing/automata) and were omitted.",
  "notes": "本轮按“换源”处理：原 A（MIT 6.046J）的 calendar 只有 12 条平铺讲次，课程站上的讲义 PDF 只有非正式的段内小标题（如“Theme of today's lecture”“Aggregate Method”），且 R1/R3/R5/R6 四讲是复习课、没有讲义，无法逐讲补出可信的节级结构，因此改用与这六个知识点最对齐的标准教材 DPV，原 6.046J 的讲次列表已删除；6.046J 的价值在别处：它冠名讲了 Master Theorem（R1）与并查集的摊还界（L5/R3），这两点在本导览图里由 DPV 2.2 的递归式求解与 B 的 1.4 节摊还分析承担，只是没有冠名。；并入 F.1.3 的导览图：目录从 algs4 官方站点的章节目录（40graphs 页侧边栏的完整 1–6 章目录，与 44sp、64maxflow 页一致）逐条抄录。这本书的节内没有编号小节，所以叶子停在“节”一级；若需要更细的下钻，可看各节页内的算法名（如 4.1 的 Depth-first search、5.3 的 Boyer-Moore）。",
  "checked": {
   "date": "2026-11-01",

@@ -12,7 +12,7 @@
     "https://link.springer.com/book/10.1007/978-1-4614-8854-5",
     "https://link.springer.com/content/pdf/bfm%3A978-1-4614-8854-5%2F1.pdf"
    ],
-   "why": "集合论的标准本科/研究生入门教材（Birkhäuser, Springer），出版社免费提供的前置页 PDF 里有完整目录（章 → 节 → 小节）：从集合、关系、函数起步，经基数与 Cantor 定理、序与序型、良序与序数、阿列夫与选择公理、Zorn 引理与秩，直到 ZF 公理系统与独立性问题，正好对上节点的集合运算、关系、映射、基数、序数与公理集合论六条线。"
+   "why": "Standard undergraduate/graduate introductory textbook on set theory (Birkhäuser, Springer), with a complete TOC (chapter -> section -> subsection) in the publisher's free front-matter PDF: starting from sets, relations, and functions, progressing through cardinality and Cantor's theorem, order and order types, well-ordering and ordinals, alephs and the Axiom of Choice, and Zorn's lemma and rank, up to the ZF axiom system and independence problems, matching the node's six lines: set operations, relations, mappings, cardinality, ordinals, and axiomatic set theory."
   }
  ],
  "outline": [
@@ -401,33 +401,33 @@
  ],
  "coverage": [
   {
-   "topic": "集合运算",
+   "topic": "Set Operations",
    "refs": [
     "A:1.2",
     "A:1.3",
     "A:1.6"
    ],
-   "note": "1.2 属于关系与子集（含朴素公理），1.3 幂集与并、交、差等集合运算，1.6 集族（索引族）与划分。"
+   "note": "1.2 membership and subsets (including naive axioms), 1.3 power sets and set operations such as union, intersection, and difference, 1.6 families of sets (indexed families) and partitions."
   },
   {
-   "topic": "关系",
+   "topic": "Relations",
    "refs": [
     "A:1.4",
     "A:1.8",
     "A:7.1"
    ],
-   "note": "1.4 有序对与关系的一般定义，1.8 等价关系与划分，7.1 起把序关系单列成序理论。"
+   "note": "1.4 ordered pairs and general definition of relations, 1.8 equivalence relations and partitions, and from 7.1 onward order relations are treated separately as order theory."
   },
   {
-   "topic": "映射",
+   "topic": "Mapping",
    "refs": [
     "A:1.5",
     "A:1.6"
    ],
-   "note": "1.5 函数（单射、满射、双射、像与原像），1.6 集族上的选择函数与划分。"
+   "note": "1.5 functions (injective, surjective, bijective, image, and preimage), 1.6 choice functions on families of sets and partitions."
   },
   {
-   "topic": "基数",
+   "topic": "Cardinality",
    "refs": [
     "A:5.1",
     "A:5.3",
@@ -438,10 +438,10 @@
     "A:6.4",
     "A:6.8"
    ],
-   "note": "第 5 章：基数、有限与 Dedekind 无限、ℵ0 与可数集、连续统的基数、连续统假设；第 6 章：Cantor–Bernstein 定理、基数算术与 Cantor 对角线定理。"
+   "note": "Chapter 5: cardinality, finite vs. Dedekind-infinite sets, aleph-0 and countable sets, cardinality of the continuum, Continuum Hypothesis; Chapter 6: Cantor-Bernstein theorem, cardinal arithmetic, and Cantor's diagonal theorem."
   },
   {
-   "topic": "序数",
+   "topic": "Ordinals",
    "refs": [
     "A:7",
     "A:9",
@@ -450,10 +450,10 @@
     "A:10.5",
     "A:9.9"
    ],
-   "note": "第 7 章序与序型，第 9 章良序、序数、超限归纳与超限递归、序数算术与 Cantor 范式，第 10 章 ω1、ℵ1、Hartogs 定理与阿列夫。"
+   "note": "Chapter 7 covers orderings and order types; Chapter 9 covers well-orderings, ordinals, transfinite induction and recursion, ordinal arithmetic, and Cantor normal form; Chapter 10 covers omega_1, aleph_1, Hartogs' theorem, and alephs."
   },
   {
-   "topic": "公理集合论",
+   "topic": "Axiomatic Set Theory",
    "refs": [
     "A:1.2",
     "A:21",
@@ -461,10 +461,10 @@
     "A:11.2",
     "A:10.5"
    ],
-   "note": "1.2 朴素公理与悖论的伏笔，第 21 章是 ZF 公理系统（形式语言、六条公理、替换公理、von Neumann 序数、无穷公理、秩与宇宙 V），第 22 章讲可构造性、力迫法与独立性的现代图景；选择公理与 Zorn 引理在 10.5 与 11.2。"
+   "note": "1.2 foreshadows naive axioms and paradoxes; Chapter 21 covers the ZF axiom system (formal language, six axioms, Axiom of Replacement, von Neumann ordinals, Axiom of Infinity, rank, and the universe V); Chapter 22 covers the modern picture of constructibility, forcing, and independence; the Axiom of Choice and Zorn's Lemma are in 10.5 and 11.2."
   }
  ],
- "omitted": "A 的第 2–4 章（Dedekind–Peano 公理、Dedekind 连续统、自然数的哲学后记）与第 3 章实数构造属“从集合论重建数系”，第 8 章（Dense and Complete Orders，稠密与完备序、Dedekind 完备化）、第 12 章（无穷组合的后记）、第 13–15 章（区间树与广义 Cantor 集、实点集与函数、Heine–Borel 与 Baire 纲定理）、第 16–20 章（实数与超限数的等价刻画、悖论与 Zermelo 的公理化前史等）以及附录 A–C（不可数性证明三种、Lebesgue 测度的存在、ZF 公理清单）均未收；各章末的 Further Reading / 习题也未收。此外 6.5–6.9、9.8、10.4 之外的小节、11.6–11.7（König 引理与 Ramsey 定理）、22.3/22.6/22.8 与节点简介关系较远，未收。",
+ "omitted": "Chapters 2-4 of A (Dedekind-Peano axioms, Dedekind continuum, philosophical postscript on natural numbers) and Chapter 3 real number construction belong to \"reconstructing number systems from set theory\"; Chapter 8 (Dense and Complete Orders, Dedekind completion), Chapter 12 (postscript on infinite combinatorics), Chapters 13-15 (interval trees and generalized Cantor sets, real point sets and functions, Heine-Borel and Baire category theorem), Chapters 16-20 (equivalent characterizations of reals and transfinite numbers, paradoxes and pre-axiomatic Zermelo history, etc.), and Appendices A-C (three uncountability proofs, existence of Lebesgue measure, list of ZF axioms) were all omitted; Further Reading / exercises at chapter ends were also omitted. Additionally, subsections outside 6.5-6.9, 9.8, 10.4, plus 11.6-11.7 (Konig's lemma and Ramsey's theorem) and 22.3/22.6/22.8 are tangential to the node summary and were omitted.",
  "notes": "第一轮：A 是 UCLA M114S 的手写讲义逐讲清单（25 讲、无小节），B 是 Hammack《Book of Proof》第 1 章。本轮先试办法 1：该讲义页上的“讲义”全部指向 Google Drive 的手写扫描（114snotes.html 里 25 个 drive.google.com/file/... 链接），研究工具打不开也读不出文字，补不出小节；于是按办法 2 换成 Dasgupta《Set Theory: With an Introduction to Real Point Sets》作为新主来源 A，目录抄自出版社免费的前置页 PDF（章 → 节两层，含小节号）。原 A（UCLA 讲义）的内容已被新 A 覆盖（朴素集合论与 Russell 悖论 → 1.2 与第 20 章；基数 → 第 5–6 章；序数 → 第 9–10 章；累积层级 → 21.7–21.8；选择公理 → 10.5/11.2；独立性证明 → 22.1–22.2），Hammack 第 1 章也被 1.3/1.6 覆盖，两个旧来源都已删除，本节点现在只有一个来源。PDF 文字层里阿列夫 ℵ、ω、上标等符号丢失或被替换（正文印作 “@0”“@1”“!1”“jP.A/jD 2jAj”“fD2c”），凡是能定位的按原文可读部分抄（5.6、5.8、6.7、10.2 照原文写作 “@0 …”“The Cardinal @1”），并把正确符号写进 zh；6.3、10.1 的标题尾部是无法还原的公式碎片，只抄可读前缀（“Cardinal Exponentiation”“Countable Ordinals”）；6.9（原印 “The Cardinal fD2c and Beyond”）无法还原，未收。",
  "checked": {
   "date": "2026-11-01",

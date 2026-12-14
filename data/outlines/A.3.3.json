@@ -18,7 +18,7 @@
     "https://huggingface.co/learn/audio-course/en/chapter6/introduction",
     "https://huggingface.co/learn/audio-course/en/chapter7/introduction"
    ],
-   "why": "节点“现有英文学习资源”就是这门官方课（Hugging Face 免费公开课，2023 年 6–7 月分单元发布）；每个单元的侧栏就是逐节目录，按单元 1–7 抄下来正好覆盖音频表征（Unit 1）、音频应用总览（Unit 2）、声学建模的 CTC / Seq2Seq 架构（Unit 3）、音频分类实战（Unit 4）、语音识别与评测（Unit 5）、语音合成（Unit 6）、语音交互应用（Unit 7）。"
+   "why": "The node's \"existing English learning resource\" is this official course (Hugging Face free open course, released unit-by-unit in June-July 2023); each unit's sidebar serves as a section-by-section TOC, and transcribing Units 1-7 covers audio representation (Unit 1), overview of audio applications (Unit 2), CTC/Seq2Seq architectures for acoustic modeling (Unit 3), practical audio classification (Unit 4), speech recognition and evaluation (Unit 5), text-to-speech (Unit 6), and interactive speech applications (Unit 7)."
   },
   {
    "key": "B",
@@ -33,7 +33,7 @@
     "https://web.stanford.edu/~jurafsky/slp3/16.pdf",
     "https://web.stanford.edu/~jurafsky/slp3/17.pdf"
    ],
-   "why": "补声学与信号层面的基础：A（Hugging Face 课程）是“用预训练 Transformer 做音频任务”的实践课，声学建模只讲到 CTC/Seq2Seq 一层，没有语音的发音学、log Mel 频谱与 MFCC、CNN 声学模型、HuBERT、WER 定义，也没有 TTS 的音频编解码 token 与 MOS 评测。这里用 SLP3 第 15–17 章（语音学与特征提取、自动语音识别、文本转语音）补齐。"
+   "why": "Supplements acoustic and signal-level foundations: A (the Hugging Face course) is a hands-on course on \"using pretrained Transformers for audio tasks\" whose acoustic modeling stops at CTC/Seq2Seq without covering speech articulatory phonetics, log-Mel spectrograms and MFCCs, CNN acoustic models, HuBERT, WER definition, or TTS audio codec tokens and MOS evaluation. Here SLP3 Chapters 15-17 (phonetics and feature extraction, automatic speech recognition, text-to-speech) fill the gap."
   }
  ],
  "outline": [
@@ -348,7 +348,7 @@
  ],
  "coverage": [
   {
-   "topic": "语音识别",
+   "topic": "Speech Recognition",
    "refs": [
     "A:5",
     "A:2",
@@ -358,7 +358,7 @@
    ]
   },
   {
-   "topic": "语音合成",
+   "topic": "Speech Synthesis",
    "refs": [
     "A:6",
     "A:2",
@@ -368,7 +368,7 @@
    ]
   },
   {
-   "topic": "声学建模",
+   "topic": "Acoustic Modeling",
    "refs": [
     "A:3",
     "B:16.2",
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "topic": "音频表征",
+   "topic": "Audio Representation",
    "refs": [
     "A:1",
     "B:15",
@@ -386,7 +386,7 @@
    ]
   },
   {
-   "topic": "语音交互",
+   "topic": "Voice Interaction",
    "refs": [
     "A:7",
     "A:2",
@@ -394,7 +394,7 @@
    ]
   }
  ],
- "omitted": "主来源 A 的 Unit 0（欢迎与课程说明）、Unit 8（结课与证书）以及各单元里的 Quiz、Hands-on exercise、Supplemental reading and resources、“What you'll learn”小节（属练习、参考与导语）未收。补充来源 B（SLP3）只取第 15–17 章，其余章（分词、语言模型、句法、信息抽取、机器翻译、大模型等）属 A.3.1 及其它节点；第 15.7/16.7/17.7 的 Summary 小节也未收。",
+ "omitted": "Unit 0 (welcome and course info), Unit 8 (course completion and certificate), and Quiz, Hands-on exercise, Supplemental reading and resources, and \"What you'll learn\" subsections within each unit of primary source A (exercises, references, and lead-ins) were omitted. From supplementary source B (SLP3), only Chapters 15-17 were taken, as remaining chapters (tokenization, language models, syntax, information extraction, machine translation, LLMs, etc.) belong to A.3.1 and other nodes; Summary subsections 15.7/16.7/17.7 were also omitted.",
  "notes": "A 的单元页面侧栏是逐节目录（英文版路径为 /en/chapterN/…，Unit 1 的页面为 /chapter1/audio_data，两种路径都读到了）；“What you'll learn and what you'll build”“Tour of audio applications”等标题在侧栏里是连排文本，脚本核对按去空格标点后比对即可。B 的 17.6 Spoken Language Models 在原书里标为 TBD（尚未写完）。",
  "checked": {
   "date": "2026-11-01",

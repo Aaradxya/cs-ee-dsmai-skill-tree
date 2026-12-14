@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://forallx.openlogicproject.org/html/"
    ],
-   "why": "节点现有英文资源：开放逻辑教材（Open Logic Project 体系），网页版目录到章，命题逻辑/真值表/自然演绎、一阶逻辑/解释、元理论各成一部，正好覆盖命题与谓词逻辑、推理、形式系统与语义-证明论基础。"
+   "why": "Existing English learning resource for the node: open logic textbook (Open Logic Project), whose web edition TOC goes down to chapters with separate parts for propositional logic/truth tables/natural deduction, first-order logic/interpretations, and metatheory, covering propositional and predicate logic, inference, formal systems, and semantics/proof theory foundations."
   }
  ],
  "outline": [
@@ -307,7 +307,7 @@
  ],
  "coverage": [
   {
-   "topic": "命题逻辑",
+   "topic": "Propositional Logic",
    "refs": [
     "A:II",
     "A:4",
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "topic": "谓词逻辑",
+   "topic": "Predicate Logic",
    "refs": [
     "A:V",
     "A:23",
@@ -330,7 +330,7 @@
    ]
   },
   {
-   "topic": "推理",
+   "topic": "Reasoning / Inference",
    "refs": [
     "A:1",
     "A:18",
@@ -339,7 +339,7 @@
    ]
   },
   {
-   "topic": "形式系统",
+   "topic": "Formal Systems",
    "refs": [
     "A:16",
     "A:17",
@@ -347,10 +347,10 @@
     "A:36",
     "A:VII"
    ],
-   "note": "forallx 展示的自然演绎系统（TFL/FOL 的语法与推理规则）就是形式系统；另一类公理化形式系统只在该书附录 B“Alternative proof systems”里简单提及，附录按约定未收入。"
+   "note": "The natural deduction system shown in forallx (syntax and inference rules of TFL/FOL) is a formal system; the other type, axiomatic formal systems, is only briefly mentioned in Appendix B \"Alternative proof systems\" of the book, and appendices are omitted by convention."
   },
   {
-   "topic": "模型论基础",
+   "topic": "Foundations of Model Theory",
    "refs": [
     "A:12",
     "A:VI",
@@ -359,10 +359,10 @@
     "A:32",
     "A:33"
    ],
-   "note": "只到“解释/赋值即结构”的语义层面（真、有效、可满足、语义后承）；紧致性定理、Löwenheim–Skolem 等更深的模型论内容本书没有专门章节。"
+   "note": "Only goes as far as the semantic level of \"interpretations/assignments as structures\" (truth, validity, satisfiability, semantic entailment); deeper model-theoretic results such as the compactness theorem and Löwenheim–Skolem have no dedicated chapters in this book."
   },
   {
-   "topic": "证明论基础",
+   "topic": "Foundations of Proof Theory",
    "refs": [
     "A:20",
     "A:22",
@@ -374,7 +374,7 @@
    ]
   }
  ],
- "omitted": "Part VIII Modal logic（42 Introducing modal logic、43 Natural deduction for ML、44 Semantics for ML）是模态逻辑，节点简介里没有这项，未收；序言、附录（A 符号表、B 另一种证明系统、C 速查表、D 无障碍说明）与习题解答也未收。",
+ "omitted": "Part VIII Modal logic (42 Introducing modal logic, 43 Natural deduction for ML, 44 Semantics for ML) is modal logic, which is not in the node summary and was omitted; preface, appendices (A notation, B alternative proof system, C cheat sheet, D accessibility statement), and exercise solutions were also omitted.",
  "notes": "网页版目录页 forallx.openlogicproject.org/html/ 一次给出“部 → 章”两级编号（部用罗马数字 I–IX，章用 1–48，模态逻辑的 42–44 与元理论的 45–48 编号不连续，属原书编号，未改动）。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://rdlyons.pages.iu.edu/pdf/StochCalc.pdf"
    ],
-   "why": "节点“现有英文学习资源”本身，也是 Le Gall《Brownian Motion, Martingales, and Stochastic Calculus》的一学期课程讲义：自带带小节的详细目录，第 3 章讲滤过与鞅，第 5 章从零构造 Itô 积分并给 Itô 公式，第 8 章讲随机微分方程，正对节点三个知识点。"
+   "why": "The node's \"existing English learning resource\" itself, also one-semester course lecture notes for Le Gall's Brownian Motion, Martingales, and Stochastic Calculus: comes with a detailed TOC with subsections, where Chapter 3 covers filtrations and martingales, Chapter 5 constructs the Itô integral from scratch and gives Itô's formula, and Chapter 8 covers stochastic differential equations, matching the node's three knowledge points."
   }
  ],
  "outline": [
@@ -160,7 +160,7 @@
  ],
  "coverage": [
   {
-   "topic": "滤过",
+   "topic": "Filtrations",
    "refs": [
     "A:3",
     "A:3.1",
@@ -168,17 +168,17 @@
    ]
   },
   {
-   "topic": "Itô积分",
+   "topic": "Itô Integral",
    "refs": [
     "A:5",
     "A:5.1",
     "A:5.2",
     "A:4.3"
    ],
-   "note": "Itô 积分要先有二次变差与连续半鞅（第 4 章）作准备，所以 4.3、4.5 一并收进来。"
+   "note": "The Itô integral requires quadratic variation and continuous semimartingales (Chapter 4) as prerequisites, so 4.3 and 4.5 are included together."
   },
   {
-   "topic": "随机微分方程",
+   "topic": "Stochastic Differential Equations",
    "refs": [
     "A:8",
     "A:8.1",
@@ -187,12 +187,12 @@
    ]
   },
   {
-   "topic": "适用于部分金融与科学建模路线",
+   "topic": "Applicable to some financial and scientific modeling tracks",
    "refs": [],
-   "note": "这是节点的适用性说明而不是一个知识点：A 里没有 Black–Scholes、风险中性定价等金融建模章节，只有第 7 章“布朗运动与偏微分方程”从 PDE 角度触及科学建模；金融方向要另找教材（如 Le Gall 原书同系列之外的期权定价教材）。"
+   "note": "This is an applicability note for the node rather than a topic: A has no financial modeling chapters such as Black-Scholes or risk-neutral pricing, only touching on scientific modeling from a PDE perspective in Chapter 7 ('Brownian Motion and Partial Differential Equations'); for finance, another textbook is needed (e.g., option pricing texts outside Le Gall's series)."
   }
  ],
- "omitted": "A 的第 1 章（高斯变量、高斯过程、高斯白噪声）是预备知识，第 6 章（一般马尔可夫过程理论、Feller 半群）、第 7 章（布朗运动与热方程、调和函数、平面布朗运动）是专门方向，与节点“滤过、Itô 积分、随机微分方程”三件事不是同一条主线，均未收；各章末尾的 Appendix（Cameron–Martin、Girsanov 等）和习题也未收。",
+ "omitted": "Chapter 1 of A (Gaussian variables, Gaussian processes, Gaussian white noise) is prerequisite material, while Chapter 6 (general Markov process theory, Feller semigroups) and Chapter 7 (Brownian motion and heat equation, harmonic functions, planar Brownian motion) are specialized directions off the node's main line of \"filtrations, Ito integrals, and stochastic differential equations\", and were omitted; end-of-chapter Appendices (Cameron-Martin, Girsanov, etc.) and exercises were also omitted.",
  "notes": "A 的目录里第 8 章排在第七章之前（PDF 排版如此），本导览图按内容顺序排（3→5→8→4→2）。PDF 里的连字和数学字体（Diﬀerential、𝜎、𝐿2）已按正常拼写录入。原讲义正文按 Le Gall 教材的定理编号组织，习题未收录。",
  "checked": {
   "date": "2026-11-01",

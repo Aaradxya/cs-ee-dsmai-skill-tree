@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.idvbook.com/index.html%3Fp=61.html"
    ],
-   "why": "这本书是节点所列 Stony Brook CSE 332 的指定教材（课程主页 Texts 一节 Required），作者官网给出完整的分章分节目录（到节），第 5 章讲三维场数据与动态数据、第 7 章讲时间型数据、第 9 章讲树/图/网络、第 11–12 章讲交互、第 14 章讲可视化评估，四类知识点一一对得上；CSE 332 的 schedule 只是按日期排的讲题清单（且后半学期若干日期没有 topic），不适合当章节目录。"
+   "why": "This book is the assigned textbook for Stony Brook CSE 332 listed in the node (Required under Texts on the course homepage); the author's official site provides a complete chapter-and-section TOC (down to sections), with Chapter 5 covering 3D field data and dynamic data, Chapter 7 covering time-oriented data, Chapter 9 covering trees/graphs/networks, Chapters 11-12 covering interaction, and Chapter 14 covering visualization evaluation—matching all four classes of knowledge points one-to-one. CSE 332's schedule is merely a date-ordered list of lecture topics (with several dates in the second half of the semester missing topics) and is unsuitable as a chapter TOC."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.routledge.com/Visualization-Analysis-and-Design/Munzner/p/book/9781466508910"
    ],
-   "why": "补“多视图”知识点：Ward 等只把协调视图放在交互技巧里泛泛带过，没有专门章节；Munzner 第 12 章 Facet into Multiple Views 专门讲并列/协调、划分与叠加多视图。"
+   "why": "Supplements the \"multiple views\" knowledge point: Ward et al. only mention coordinated views briefly under interaction techniques without a dedicated chapter; Munzner Chapter 12 Facet into Multiple Views is dedicated to juxtaposed/coordinated, partitioned, and superimposed multiple views."
   }
  ],
  "outline": [
@@ -333,7 +333,7 @@
  ],
  "coverage": [
   {
-   "topic": "场/体数据",
+   "topic": "Field / Volume Data",
    "refs": [
     "A:5",
     "A:5.3",
@@ -342,7 +342,7 @@
    ]
   },
   {
-   "topic": "时空与图可视化",
+   "topic": "Spatiotemporal and Graph Visualization",
    "refs": [
     "A:7",
     "A:7.2",
@@ -355,13 +355,13 @@
    ]
   },
   {
-   "topic": "多视图",
+   "topic": "Multi-View",
    "refs": [
     "B:#1"
    ]
   },
   {
-   "topic": "人在回路分析与评估",
+   "topic": "Human-in-the-Loop Analysis and Evaluation",
    "refs": [
     "A:11",
     "A:11.3",
@@ -373,7 +373,7 @@
    ]
   }
  ],
- "omitted": "同一份目录里未收的章：1（可视化导论：定义、历史、可视化过程、散点图的作用）、2（数据基础：数据类型、记录结构、预处理）、3（人的感知与信息加工：生理、感知处理、度量）、4（可视化基础：符号学、八个视觉变量、分类体系）、8（多变量数据：点/线/区域型技术）、10（文本与文档可视化）、15（可视化系统：按数据类型/分析类型的系统、工具包）、16（研究方向），以及各章末尾的 Related Readings / Exercises / Projects 与书末附录 A–C、Bibliography——它们或是其他节点的内容（感知、设计基础），或与“场/体数据、时空与图、多视图、人在回路评估”这条线无关。B 来源只取了第 12 章，Munzner 其余 14 章未收。",
+ "omitted": "Omitted chapters in the same TOC: 1 (Introduction to visualization: definitions, history, visualization process, role of scatter plots), 2 (Data foundations: data types, record structures, preprocessing), 3 (Human perception and information processing: physiology, perceptual processing, metrics), 4 (Visualization foundations: semiotics, eight visual variables, taxonomies), 8 (Multivariate data: point/line/region techniques), 10 (Text and document visualization), 15 (Visualization systems: systems by data/analysis type, toolkits), 16 (Research directions), as well as end-of-chapter Related Readings / Exercises / Projects and back-matter Appendices A-C and Bibliography -- they either belong to other nodes (perception, design foundations) or are unrelated to \"field/volume data, spatiotemporal and graph data, multiple views, human-in-the-loop evaluation\". From source B, only Chapter 12 was taken, omitting Munzner's remaining 14 chapters.",
  "notes": "为什么不直接抄 CSE 332 的 schedule：该页是 Date/Topic 的扁平表，且 11/3–11/24 若干日期只列日期没有 topic，抄下来既不成章节目录也漏内容；它指定的必读书正好是 Ward/Grinstein/Keim（“Required: Interactive Data Visualization ... Second Edition”），用书的目录既与课程一致，又能给出章→节的层次，故以书为主来源。CSE 332 的讲题顺序（视觉设计与美学→高维→交互→可视分析→VA 设计与评估→层次数据→地图与地理参照）可作为学习路线参考，写在 notes 里给主代理。另：Ward 书官方网站在 Routledge 页的“Web Resource”一栏给出（https://www.idvbook.com/），目录页为其 Contents 页。",
  "checked": {
   "date": "2026-11-01",

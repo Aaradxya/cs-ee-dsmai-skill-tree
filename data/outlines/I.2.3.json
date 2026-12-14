@@ -12,7 +12,7 @@
     "https://link.springer.com/content/pdf/bfm%3A978-3-662-69306-3%2F1.pdf",
     "https://link.springer.com/book/10.1007/978-3-662-69306-3"
    ],
-   "why": "软件工程实证方法的标准教材（Springer，第二版），出版社公开的前置页 PDF 带编号目录，章→节完整：研究设计、假设形成、变量与实验设计、效度威胁的四类划分、数据分析与假设检验，正对“假设、基线、实验设计、误差与效度”这几个知识点。"
+   "why": "Standard textbook for empirical methods in software engineering (Springer, 2nd edition), with a numbered TOC in the publisher's public front-matter PDF complete down to chapter -> section: research design, hypothesis formulation, variables and experimental design, the four-category classification of threats to validity, and data analysis and hypothesis testing, matching the knowledge points \"hypotheses, baselines, experimental design, error, and validity.\""
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://book.the-turing-way.org/reproducible-research/reproducible-research"
    ],
-   "why": "补“复现”与“数据/代码”：可复现研究指南逐章讲版本控制、研究数据管理、可复现环境、代码文档/质量/测试/评审、可复用代码与研究汇编，是把复现落成具体做法的手册。"
+   "why": "Supplements \"reproducibility\" and \"data/code\": the guide to reproducible research covers version control, research data management, reproducible environments, code documentation/quality/testing/review, reusable code, and research compendia chapter-by-chapter, turning reproducibility into concrete practices."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://allea.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf"
    ],
-   "why": "补“学术诚信”：全欧科学院联盟的官方行为准则，编号到小节（2.1–2.8、3.1–3.2），给出良好研究实践的八个场景与违规行为的界定，比任何教材章节都更适合当规范依据。"
+   "why": "Supplements \"academic integrity\": the official code of conduct from ALLEA (All European Academies), numbered down to subsections (2.1-2.8, 3.1-3.2), setting out eight contexts of good research practice and definitions of misconduct—more suitable as a normative reference than any textbook chapter."
   }
  ],
  "outline": [
@@ -440,7 +440,7 @@
  ],
  "coverage": [
   {
-   "topic": "假设",
+   "topic": "Hypotheses / Assumptions",
    "refs": [
     "A:9",
     "A:9.2",
@@ -448,7 +448,7 @@
    ]
   },
   {
-   "topic": "基线",
+   "topic": "Baselines",
    "refs": [
     "A:6",
     "A:6.2",
@@ -456,7 +456,7 @@
    ]
   },
   {
-   "topic": "实验设计",
+   "topic": "Experimental Design",
    "refs": [
     "A:2",
     "A:6",
@@ -465,7 +465,7 @@
    ]
   },
   {
-   "topic": "误差与效度",
+   "topic": "Error and Validity",
    "refs": [
     "A:9.7",
     "A:9.8",
@@ -474,20 +474,20 @@
    ]
   },
   {
-   "topic": "复现",
+   "topic": "Reproduction / Reproducibility",
    "refs": [
     "B:#1",
     "A:3.2"
    ]
   },
   {
-   "topic": "数据与代码",
+   "topic": "Data and Code",
    "refs": [
     "B:#1"
    ]
   },
   {
-   "topic": "学术诚信",
+   "topic": "Academic Integrity",
    "refs": [
     "C:1",
     "C:2",
@@ -495,7 +495,7 @@
    ]
   }
  ],
- "omitted": "Wohlin 未收的章：第 1 章（语境）、第 4 章（系统文献研究）、第 5 章（问卷）、第 7 章（案例研究）、第 12 章（报告与打包，只有 12.1 一节）、第 13–14 章（完整示例与后续），属其他研究策略与举例；正文里的 Exercises 小节一律不当作节收。Turing Way 只收了“可复现研究指南”一章，其下的开放研究许可、BinderHub、持续集成、Make、风险评估、案例研究等节未收（太细）；“研究伦理”指南与项目设计/沟通/协作指南未收，因为伦理部分改由 ALLEA 准则覆盖。ALLEA 只收正文三节，Preamble 与四个 Annex 未收。",
+ "omitted": "Omitted chapters from Wohlin: Chapter 1 (context), Chapter 4 (systematic literature studies), Chapter 5 (surveys), Chapter 7 (case studies), Chapter 12 (reporting and packaging, having only 12.1), Chapters 13-14 (worked example and follow-up), which belong to other research strategies and examples; Exercises subsections in the text were never included as sections. From Turing Way, only the \"Guide for Reproducible Research\" chapter was included, omitting sub-sections such as open research licensing, BinderHub, continuous integration, Make, risk assessment, case studies (too granular); \"Research Ethics\" and project design/communication/collaboration guides were omitted because ethics is covered by the ALLEA code instead. From ALLEA, only the three main body sections were included, omitting the Preamble and four Annexes.",
  "notes": "第二轮按 deepen 说明第 2 种做法处理：主来源换成有编号章节的 Wohlin 教材（原来它只是补充分支、且只有章名），Turing Way 从主来源降为补充分支（把 11 个平铺的章节收成“可复现研究指南”一个分支下的 12 个节，指南页的侧栏目录就是这些章的页标题），ALLEA 准则补上小节标题（2.1–2.8、3.1–3.2 在 PDF 里带编号，故 ref 按原文；第 1 节的四项原则在原文是项目符号而非标题，用作文档自列的四项原则）。Turing Way 的页面在网页上没有编号，故该分支条目的 ref 用 #序号 表示它在指南页目录里的次序。若要求按地区核验，美国一侧对应 ORI 的 Responsible Conduct of Research，中国一侧对应《科研诚信案件调查处理规则》。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://pages.uoregon.edu/dlevin/MARKOV/mcmt2e.pdf"
    ],
-   "why": "节点“现有英文学习资源”本身：作者主页提供 AMS 出版的全书 PDF，前 12 章正好是把马尔可夫链从转移矩阵、平稳分布讲到混合时间与特征值方法的完整链条，附录 C 给遍历定理。"
+   "why": "The node's \"existing English learning resource\" itself: the authors' homepage provides the full AMS-published book PDF, whose first 12 chapters form a complete chain taking Markov chains from transition matrices and stationary distributions to mixing times and eigenvalue methods, with Appendix C giving the ergodic theorem."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.stat.berkeley.edu/~aldous/150/"
    ],
-   "why": "补连续时间马尔可夫链：A 只讲有限状态离散时间链，没有连续时间链（生成矩阵、嵌入链、爆炸）的章节，B 的连续时间链三次课是标准本科讲法。"
+   "why": "Supplements continuous-time Markov chains: A only covers finite-state discrete-time chains without a chapter on continuous-time chains (generator matrices, embedded chains, explosion), whereas B's three lectures on continuous-time chains represent the standard undergraduate treatment."
   }
  ],
  "outline": [
@@ -237,7 +237,7 @@
  ],
  "coverage": [
   {
-   "topic": "离散时间链",
+   "topic": "Discrete-Time Markov Chains",
    "refs": [
     "A:1",
     "A:1.1",
@@ -245,14 +245,14 @@
    ]
   },
   {
-   "topic": "连续时间链",
+   "topic": "Continuous-Time Markov Chains",
    "refs": [
     "B:Weeks 8-9"
    ],
-   "note": "A 全书只处理有限状态离散时间链，连续时间链完全靠 B 补。"
+   "note": "Book A only handles finite-state discrete-time chains; continuous-time chains are supplemented entirely by B."
   },
   {
-   "topic": "转移（转移矩阵、t 步转移）",
+   "topic": "Transitions (transition matrices, t-step transitions)",
    "refs": [
     "A:1.1",
     "A:1.2",
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "topic": "平稳分布",
+   "topic": "Stationary Distributions",
    "refs": [
     "A:1.5",
     "A:4.4",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "topic": "混合",
+   "topic": "Mixing / Hybrid",
    "refs": [
     "A:4.1",
     "A:4.5",
@@ -277,16 +277,16 @@
    ]
   },
   {
-   "topic": "遍历性",
+   "topic": "Ergodicity",
    "refs": [
     "A:C.1",
     "A:4.3",
     "A:12.7"
    ],
-   "note": "A 把遍历定理放在附录 C；正文的收敛定理（4.3）与时间平均（12.7）是它的具体化。"
+   "note": "A places the ergodic theorem in Appendix C; the convergence theorem (4.3) and time averages (12.7) in the main text are its concrete realizations."
   }
  ],
- "omitted": "A 只收了讲一般理论的第 1、4、5、7、12 章与附录 C。第 2 章（赌徒破产、优惠券收集、Ehrenfest 瓮、Pólya 瓮等具体链）、第 3 章（MCMC）、第 6 章（强平稳时间）、第 10 章（命中时间）、第 8、9、11 章（洗牌、网络上的随机游走、覆盖时间）是例子与专门技巧；第 13–26 章（Ising 模型、切割现象、lamplighter、排除过程、CFTP 等）是研究生专题，与节点简介的四个知识点不是同一条主线，均未收；各章的 Exercises 与 Notes 也未收。",
+ "omitted": "From A, only Chapters 1, 4, 5, 7, 12 and Appendix C covering general theory were included. Chapter 2 (specific chains such as gambler's ruin, coupon collector, Ehrenfest urn, Polya urn), Chapter 3 (MCMC), Chapter 6 (strong stationary times), Chapter 10 (hitting times), Chapters 8, 9, 11 (card shuffling, random walks on networks, cover times) are examples and specialized techniques; Chapters 13-26 (Ising model, cutoff phenomenon, lamplighter, exclusion process, CFTP, etc.) are graduate-level special topics not on the same main line as the node summary's four topics, and were all omitted; chapter Exercises and Notes were also omitted.",
  "notes": "A 的章节号在 PDF 里带尾点（“1.1.”），这里去掉尾点按 “1.1” 录。A 的 4.7 一节原题是 l_p 距离（PDF 里是花体 l 的下标 p，提取成 “lp”），这里按 “lp Distance and Mixing” 录，核对会是 fuzzy。B 只用来补连续时间链，其余课次（Poisson、鞅、布朗运动）属 M.6.3 节点。",
  "checked": {
   "date": "2026-11-01",

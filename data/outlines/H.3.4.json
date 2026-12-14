@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ptolemy.berkeley.edu/books/leeseshia/releases/LeeSeshia_DigitalV2_3.pdf"
    ],
-   "why": "节点“现有英文学习资源”就是这本书（MIT Press 第二版，作者主页免费公开 PDF，研究生/高年级本科教材）。它把实时系统的“时限—可分析性—验证”做成一条主线：多任务与线程（11）、调度与可调度性分析 RMS/EDF（12）、不变式与时序逻辑（13）、等价与精化（14）、可达性分析与模型检验（15）、执行时间与最坏执行时间的量化分析（16），正好覆盖本节点的调度可分析性、最坏执行时间与验证。"
+   "why": "This is the node's \"existing English learning resource,\" this book (MIT Press 2nd edition, free PDF on the authors' homepage, graduate/senior-undergraduate textbook). It builds a single backbone of \"timing constraints - analyzability - verification\" for real-time systems: multitasking and threads (11), scheduling and schedulability analysis RMS/EDF (12), invariants and temporal logic (13), equivalence and refinement (14), reachability analysis and model checking (15), and quantitative analysis of execution time and worst-case execution time (16), covering this node's schedulability analysis, WCET, and verification."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/calendar/"
    ],
-   "why": "补“失效安全”：A 只讲调度分析与形式验证，没有危害分析与安全设计。这是 MIT 研究生课 System Safety 的官方课表，逐讲列出事故模型/CAST、传统危害分析与量化、STPA（含危害、约束、HCS 等基本成分）、怎么做 STPA、Design for Safety、运行与监管、SUBSAFE 管理，正是安全关键系统里“失效安全”那一套方法论。"
+   "why": "Supplements \"fail-safe\": A only covers scheduling analysis and formal verification without hazard analysis or safety design. This is the official schedule of MIT's graduate course System Safety, listing accident models/CAST, traditional hazard analysis and quantification, STPA (including hazards, constraints, HCS, and other core components), how to perform STPA, Design for Safety, operations and oversight, and SUBSAFE management lecture-by-lecture—the exact methodology of \"fail-safe\" in safety-critical systems."
   }
  ],
  "outline": [
@@ -272,7 +272,7 @@
  ],
  "coverage": [
   {
-   "topic": "时限",
+   "topic": "Deadlines",
    "refs": [
     "A:12.1",
     "A:12.2",
@@ -281,7 +281,7 @@
    ]
   },
   {
-   "topic": "调度可分析性",
+   "topic": "Schedulability Analysis",
    "refs": [
     "A:12",
     "A:12.1",
@@ -292,7 +292,7 @@
    ]
   },
   {
-   "topic": "最坏执行时间",
+   "topic": "Worst-Case Execution Time",
    "refs": [
     "A:16",
     "A:16.3",
@@ -301,7 +301,7 @@
    ]
   },
   {
-   "topic": "可选：安全关键应用",
+   "topic": "Optional: Safety-Critical Applications",
    "refs": [
     "B:3",
     "B:4",
@@ -311,10 +311,10 @@
     "B:10",
     "B:12"
    ],
-   "note": "B 为危害分析与系统安全选读；不把它当成实时调度分析的第二门必学课，也不声称列出了所有失效安全实现机制。"
+   "note": "B is optional reading on hazard analysis and system safety; it is not treated as a second required course on real-time scheduling analysis, nor does it claim to list all fail-safe implementation mechanisms."
   },
   {
-   "topic": "验证",
+   "topic": "Verification",
    "refs": [
     "A:13",
     "A:13.2",
@@ -326,7 +326,7 @@
    ]
   }
  ],
- "omitted": "A 里没收的：第 1 章（导论与设计流程）、第 2–6 章（连续动态、离散动态、混合系统、状态机组合、并发计算模型）、第 7 章（传感器与执行器，属 H.3.3）、第 8 章（嵌入式处理器）、第 9 章（存储体系）、第 17 章（安全与隐私）、附录 A/B，以及各章习题与总结小节。前两部分是建模语言，与“时限/调度/验证”这个节点无关。B 里没收第 1、2、8、9、11、13 讲（课程导论、STAMP 理论问答与伦理讨论、人因、网络安全、客座讲座、课程项目汇报）。",
+ "omitted": "Omitted from A: Chapter 1 (introduction and design flow), Chapters 2-6 (continuous dynamics, discrete dynamics, hybrid systems, composition of state machines, concurrent models of computation), Chapter 7 (sensors and actuators, belongs to H.3.3), Chapter 8 (embedded processors), Chapter 9 (memory architectures), Chapter 17 (security and privacy), Appendices A/B, and chapter exercises and summary subsections. The first two parts are modeling languages unrelated to this \"timing/scheduling/verification\" node. From B, Lectures 1, 2, 8, 9, 11, and 13 were omitted (course intro, STAMP theory Q&A and ethics discussion, human factors, cybersecurity, guest lecture, course project presentations).",
  "notes": "收窄为实时系统。失效安全、危害分析和行业认证属于可选应用延伸；调度正确不能替代系统安全论证，MIT System Safety 不作为第二门必学课程。",
  "checked": {
   "date": "2026-11-01",

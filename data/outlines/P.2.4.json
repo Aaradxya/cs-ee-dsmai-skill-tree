@@ -18,7 +18,7 @@
     "https://missing.csail.mit.edu/2026/shipping-code/",
     "https://missing.csail.mit.edu/2026/code-quality/"
    ],
-   "why": "节点现有英文资源就是这门课；2026 版九讲里“Version Control and Git”“Debugging and Profiling”“Packaging and Shipping Code”“Code Quality”四讲的节标题，正好对应 Git、调试器、包管理/依赖、自动化工作流（提交前钩子、CI/CD），是 MIT 的正式课程，不是网课广告。"
+   "why": "This course is the node's existing English learning resource; in the 2026 edition's nine lectures, the section titles of \"Version Control and Git,\" \"Debugging and Profiling,\" \"Packaging and Shipping Code,\" and \"Code Quality\" directly correspond to Git, debuggers, package/dependency management, and automated workflows (pre-commit hooks, CI/CD), and it is an official MIT course rather than a commercial online ad."
   },
   {
    "key": "B",
@@ -30,7 +30,7 @@
    "toc_urls": [
     "https://www.cs.cmu.edu/~15131/f17/"
    ],
-   "why": "补“构建”：Missing Semester 只在 Packaging 一讲里顺带提到 Bazel/Nix 和容器构建，没有讲最基础的 Makefile；CMU 15-131 的 Makefiles 主题有两讲（Makefile 入门、用 Makefile 编译代码），是本科工具课的标准讲法。"
+   "why": "Supplements \"build\": Missing Semester only mentions Bazel/Nix and container builds in passing in its Packaging lecture without covering basic Makefiles; CMU 15-131's Makefiles topic has two lectures (introduction to Makefiles, compiling code with Makefiles), representing the standard undergraduate tools-course treatment."
   }
  ],
  "outline": [
@@ -438,39 +438,39 @@
    ]
   },
   {
-   "topic": "调试器",
+   "topic": "Debuggers",
    "refs": [
     "A:1/15/26"
    ]
   },
   {
-   "topic": "构建",
+   "topic": "Build",
    "refs": [
     "A:1/20/26",
     "B:#1"
    ]
   },
   {
-   "topic": "包管理",
+   "topic": "Package Management",
    "refs": [
     "A:1/20/26"
    ]
   },
   {
-   "topic": "依赖",
+   "topic": "Dependencies",
    "refs": [
     "A:1/20/26"
    ]
   },
   {
-   "topic": "自动化工作流",
+   "topic": "Automated Workflows",
    "refs": [
     "A:1/23/26",
     "A:1/13/26"
    ]
   }
  ],
- "omitted": "2026 版其余两讲（1/21 Agentic Coding、1/22 Beyond the Code）讲 AI 辅助编程与职业伦理，不在本节点知识点内；往年的选修专题（Data Wrangling、Security、Potpourri 等）同样未收。CMU 15-131 的 Terminal Usage、Vim、Bash、LaTeX、Terminal Configuration 等主题与 Git/构建无关，未收。",
+ "omitted": "The remaining two lectures of the 2026 edition (1/21 Agentic Coding, 1/22 Beyond the Code) cover AI-assisted programming and professional ethics, which are outside this node's topics; optional topics from earlier years (Data Wrangling, Security, Potpourri, etc.) were likewise omitted. Topics in CMU 15-131 such as Terminal Usage, Vim, Bash, LaTeX, and Terminal Configuration are unrelated to Git/build systems and were omitted.",
  "notes": "2026 版把课程拆成九讲，主页面只给讲名，讲内的节标题在各自页面，所以 toc_urls 列了 8 个页面（1/21、1/22 两讲未收）。这些节标题原文没有编号，故 items 的 ref 都为空、coverage 只能指到讲这一层。中文译文另有官方社区译本《计算机教育中缺失的一课》，已作为节点的中文资源。",
  "checked": {
   "date": "2026-11-01",

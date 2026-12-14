@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.umd.edu/class/fall2023/cmsc754/lectures.html"
    ],
-   "why": "节点现有英文资源：UMD 计算几何研究生课，逐讲给出具体主题（凸包、线段求交、多边形三角剖分、半平面交与点线对偶、线性规划、梯形图与点定位、Voronoi 图与 Delaunay 三角剖分、直线排列、范围搜索与 kd 树、WSPD、coreset、VC 维、运动规划），覆盖节点的凸包、空间划分与几何算法。"
+   "why": "Existing English learning resource for the node: UMD graduate computational geometry course, giving specific topics lecture-by-lecture (convex hulls, line segment intersection, polygon triangulation, half-plane intersection and point-line duality, linear programming, trapezoidal maps and point location, Voronoi diagrams and Delaunay triangulations, line arrangements, range searching and kd-trees, WSPD, coresets, VC dimension, motion planning), covering the node's convex hulls, spatial partitioning, and geometric algorithms."
   }
  ],
  "outline": [
@@ -126,15 +126,15 @@
  ],
  "coverage": [
   {
-   "topic": "凸包",
+   "topic": "Convex Hulls",
    "refs": [
     "A:02",
     "A:03"
    ],
-   "note": "02 讲 Graham 扫描/分治等凸包算法，03 讲 Chan 算法与凸包的下界。"
+   "note": "02 covers convex hull algorithms such as Graham scan and divide-and-conquer, and 03 covers Chan's algorithm and lower bounds for convex hulls."
   },
   {
-   "topic": "空间划分",
+   "topic": "Spatial Partitioning",
    "refs": [
     "A:08",
     "A:09",
@@ -146,10 +146,10 @@
     "A:11",
     "A:12"
    ],
-   "note": "梯形图与点定位（08–09）、直线排列（13）、kd 树与正交范围树（14–15）、良分离点对分解（16–17）都是空间划分结构；Delaunay 三角剖分（11–12）本身也是网格化的空间划分。"
+   "note": "Trapezoidal maps and point location (08–09), line arrangements (13), kd-trees and orthogonal range trees (14–15), and well-separated pair decompositions (16–17) are all spatial partitioning structures; Delaunay triangulation (11–12) is itself a mesh-based spatial partitioning."
   },
   {
-   "topic": "几何算法",
+   "topic": "Geometric Algorithms",
    "refs": [
     "A:04",
     "A:06",
@@ -158,19 +158,19 @@
     "A:19",
     "A:20"
    ],
-   "note": "线段求交（04）、半平面交与对偶（06）、线性规划（07）、coreset 与核（18）、采样与 VC 维（19）、运动规划（20）。"
+   "note": "Line segment intersection (04), half-plane intersection and duality (06), linear programming (07), coresets and kernels (18), sampling and VC dimension (19), and motion planning (20)."
   },
   {
-   "topic": "Voronoi 与 Delaunay 结构",
+   "topic": "Voronoi and Delaunay Structures",
    "refs": [
     "A:10",
     "A:11",
     "A:12"
    ],
-   "note": "离散几何结构与构造算法，区别于曲面光顺/参数化的几何处理。"
+   "note": "Discrete geometric structures and construction algorithms, distinct from geometry processing such as surface fairing or parameterization."
   }
  ],
- "omitted": "A（CMSC 754）日历里的 Review/Midterm Exam、Thanksgiving break 等没有讲号的条目未收。B（Polygon Mesh Processing）的每章末尾 “Summary and Further Reading”、附录 A（Numerics，讲线性求解器等数值基础）、Preface、Bibliography、Index 未收。",
+ "omitted": "Calendar items without lecture numbers in A (CMSC 754) such as Review/Midterm Exam and Thanksgiving break were omitted. End-of-chapter \"Summary and Further Reading\", Appendix A (Numerics, covering linear solvers and numerical basics), Preface, Bibliography, and Index of B (Polygon Mesh Processing) were omitted.",
  "notes": "以 CMSC 754 的离散几何算法为界；曲面光顺、参数化、重网格化移作图形学的可选进阶材料。",
  "checked": {
   "date": "2026-11-01",

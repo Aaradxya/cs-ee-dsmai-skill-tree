@@ -12,7 +12,7 @@
     "https://bootlin.com/docs/",
     "https://bootlin.com/doc/training/embedded-linux/embedded-linux-agenda.pdf"
    ],
-   "why": "节点“现有英文学习资源”就是这份 Bootlin 免费培训资料（CC BY-SA 3.0，嵌入式 Linux 内核与驱动工程界的权威厂商）。其中“Embedded Linux system development”课的 agenda 逐讲讲启动流程/固件/U-Boot、硬件访问（总线、Device Tree、内核模块、/dev 与 /sys），补上了启动链与硬件软件协同这两个知识点。"
+   "why": "This is the node's \"existing English learning resource,\" Bootlin's free training materials (CC BY-SA 3.0, an authoritative vendor in embedded Linux kernel and driver engineering). The agenda of its \"Embedded Linux system development\" course covers boot flow/firmware/U-Boot and hardware access (buses, Device Tree, kernel modules, /dev and /sys) lecture-by-lecture, filling in the two knowledge points of boot chain and hardware-software co-design."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://bootlin.com/doc/training/linux-kernel/linux-kernel-agenda.pdf"
    ],
-   "why": "补“驱动”“中断”“资源（内存/锁/功耗）”“可靠性（驱动调试）”：同一套 Bootlin 资料里的内核与驱动课 agenda，按讲列出内核模块、pinctrl、设备模型、驱动里的中断处理与延迟工作、锁原语、内存管理、驱动调试手段、电源管理。"
+   "why": "Supplements \"drivers,\" \"interrupts,\" \"resources (memory/locks/power),\" and \"reliability (driver debugging)\": the kernel and driver course agenda in the same Bootlin material lists kernel modules, pinctrl, the device model, interrupt handling and deferred work in drivers, locking primitives, memory management, driver debugging techniques, and power management lecture-by-lecture."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://bootlin.com/doc/training/preempt-rt/preempt-rt-agenda.pdf"
    ],
-   "why": "补“实时调度”（本节点的 RTOS 部分）：A、B 只讲通用 Linux 驱动与调度，没有实时性分析。这是 Bootlin 的实时 Linux 课 agenda：实时与确定性定义、PREEMPT_RT 内部机制、硬件对实时性的限制、SCHED_FIFO/RR/DEADLINE 与 CPU/IRQ 亲和性、POSIX 实时 API 与优先级继承。"
+   "why": "Supplements \"real-time scheduling\" (the RTOS part of this node): A and B only cover general-purpose Linux drivers and scheduling without real-time analysis. This is Bootlin's Real-Time Linux course agenda: definitions of real-time and determinism, PREEMPT_RT internals, hardware limitations on real-time behavior, SCHED_FIFO/RR/DEADLINE and CPU/IRQ affinity, and POSIX real-time APIs and priority inheritance."
   }
  ],
  "outline": [
@@ -526,13 +526,13 @@
  ],
  "coverage": [
   {
-   "topic": "启动链",
+   "topic": "Boot Chain",
    "refs": [
     "A:#1"
    ]
   },
   {
-   "topic": "驱动",
+   "topic": "Drivers",
    "refs": [
     "A:#2",
     "B:#1",
@@ -540,7 +540,7 @@
    ]
   },
   {
-   "topic": "实时调度",
+   "topic": "Real-Time Scheduling",
    "refs": [
     "C:#1",
     "C:#4",
@@ -549,7 +549,7 @@
    ]
   },
   {
-   "topic": "中断",
+   "topic": "Interrupts",
    "refs": [
     "B:#4",
     "C:#2",
@@ -557,7 +557,7 @@
    ]
   },
   {
-   "topic": "资源",
+   "topic": "Resources",
    "refs": [
     "B:#7",
     "B:#8",
@@ -565,7 +565,7 @@
    ]
   },
   {
-   "topic": "可靠性",
+   "topic": "Reliability",
    "refs": [
     "B:#6",
     "C:#1",
@@ -573,7 +573,7 @@
    ]
   },
   {
-   "topic": "硬件软件协同",
+   "topic": "Hardware-Software Co-Design",
    "refs": [
     "A:#2",
     "B:#2",
@@ -582,7 +582,7 @@
    ]
   }
  ],
- "omitted": "三个课程 agenda 里与节点无关的课时没收录：A 中的交叉编译工具链与 C 库、根文件系统与 BusyBox、块/闪存文件系统、交叉编译用户态库、Buildroot 构建系统、开源许可证、主流软件栈、常用资源；B 中的内核介绍与源码、配置编译与启动、I2C API、input 子系统、I/O 内存、misc 子系统、DMA、mmap；C 中的实验（Lab）课时。三个 agenda 里的 Lab 条目一律不收，只保留 Lecture。",
+ "omitted": "Sessions across the three course agendas unrelated to the node were omitted: in A, cross-compilation toolchains and C libraries, root filesystems and BusyBox, block/flash filesystems, cross-compiling user-space libraries, Buildroot build system, open-source licenses, mainstream software stacks, common resources; in B, kernel intro and source code, configuring/building/booting, I2C API, input subsystem, I/O memory, misc subsystem, DMA, mmap; in C, Lab sessions. All Lab entries across the three agendas were omitted, keeping only Lectures.",
  "notes": "Bootlin 的 agenda 用“Day 1 - Morning / Lecture 标题 + 要点”的形式，正文没有章号，所以 ref 留空、coverage 用 A:#n 编号引用。PDF 提取有换行连字符（bootload-ers、be-haviour、limi-tations、program-ming），标题按正确拼写写。",
  "checked": {
   "date": "2026-11-01",

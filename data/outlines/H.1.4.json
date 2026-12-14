@@ -11,19 +11,19 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/enhancements/fy1006/2009042633-t.html"
    ],
-   "why": "美国国会图书馆编目页（目录数据由出版社 Oxford University Press 提供）上的完整三级目录：二极管 → MOSFET/BJT 与放大电路 → 集成电路放大器单元（电流源/电流镜/有源负载）→ 差分与多级放大 → 频率响应 → 反馈 → 输出级与功率放大 → 信号发生器与波形整形（振荡器），与节点简介逐条对应"
+   "why": "Complete three-level TOC on the Library of Congress catalog page (TOC data provided by publisher Oxford University Press): diodes -> MOSFET/BJT and amplifier circuits -> IC amplifier building blocks (current sources/current mirrors/active loads) -> differential and multistage amplification -> frequency response -> feedback -> output stages and power amplification -> signal generators and waveform shaping (oscillators), corresponding point-by-point to the node overview."
   },
   {
    "key": "B",
    "kind": "course",
-   "title": "“模拟电子技术”课程教学大纲（北京工业大学 2020 版本科课程教学大纲）",
-   "by": "北京工业大学 信息学部",
+   "title": "Course Syllabus for \"Analog Electronic Technology\" (2020 Undergraduate Course Syllabus, Beijing University of Technology)",
+   "by": "Faculty of Information Technology, Beijing University of Technology",
    "year": 2020,
    "url": "https://undergrad.bjut.edu.cn/__local/3/22/0C/A7E8DCAC980BD7E28F429708FA0_04E5543F_36DAFD.pdf",
    "toc_urls": [
     "https://undergrad.bjut.edu.cn/__local/3/22/0C/A7E8DCAC980BD7E28F429708FA0_04E5543F_36DAFD.pdf"
    ],
-   "why": "补稳压电源：主来源只在二极管章讲齐纳稳压，没有整章的稳压电源；北工大模电大纲第九章把整流、滤波、并联稳压、串联稳压、开关稳压列全，是国内模电课的标准切分"
+   "why": "Supplements regulated power supplies: the primary source only covers Zener regulation in the diode chapter without a full chapter on regulated power supplies; Chapter 9 of the BJUT analog electronics syllabus lists rectification, filtering, shunt regulation, series regulation, and switching regulation in full, representing the standard domestic breakdown of analog electronics courses."
   }
  ],
  "outline": [
@@ -482,33 +482,33 @@
   {
    "src": "B",
    "ref": "第九章",
-   "title": "直流稳压电源",
+   "title": "DC Regulated Power Supplies",
    "zh": "",
    "fill": "稳压电源：主来源只讲齐纳二极管稳压，没有整流-滤波-串联/开关稳压的完整章节",
    "items": [
     {
      "ref": "",
-     "title": "整流电路",
+     "title": "Rectifier Circuits",
      "zh": ""
     },
     {
      "ref": "",
-     "title": "滤波电路",
+     "title": "Filter Circuits",
      "zh": ""
     },
     {
      "ref": "",
-     "title": "并联稳压电路",
+     "title": "Shunt Voltage Regulator Circuits",
      "zh": ""
     },
     {
      "ref": "",
-     "title": "串联稳压电路",
+     "title": "Series Voltage Regulator Circuits",
      "zh": ""
     },
     {
      "ref": "",
-     "title": "开关稳压电路",
+     "title": "Switching Voltage Regulator Circuits",
      "zh": ""
     }
    ]
@@ -516,7 +516,7 @@
  ],
  "coverage": [
   {
-   "topic": "二极管电路",
+   "topic": "Diode Circuits",
    "refs": [
     "A:4",
     "A:4.1",
@@ -526,7 +526,7 @@
    ]
   },
   {
-   "topic": "BJT 与 MOSFET 放大电路",
+   "topic": "BJT and MOSFET Amplifier Circuits",
    "refs": [
     "A:5",
     "A:6",
@@ -535,7 +535,7 @@
    ]
   },
   {
-   "topic": "差分放大器",
+   "topic": "Differential Amplifiers",
    "refs": [
     "A:8",
     "A:8.1",
@@ -544,7 +544,7 @@
    ]
   },
   {
-   "topic": "电流源与有源负载",
+   "topic": "Current Sources and Active Loads",
    "refs": [
     "A:7.4",
     "A:7.5",
@@ -553,7 +553,7 @@
    ]
   },
   {
-   "topic": "频率响应",
+   "topic": "Frequency Response",
    "refs": [
     "A:9",
     "A:9.2",
@@ -562,7 +562,7 @@
    ]
   },
   {
-   "topic": "负反馈",
+   "topic": "Negative Feedback",
    "refs": [
     "A:10",
     "A:10.1",
@@ -572,7 +572,7 @@
    ]
   },
   {
-   "topic": "功率放大器",
+   "topic": "Power Amplifiers",
    "refs": [
     "A:11",
     "A:11.2",
@@ -582,7 +582,7 @@
    ]
   },
   {
-   "topic": "振荡器",
+   "topic": "Oscillators",
    "refs": [
     "A:17",
     "A:17.1",
@@ -591,15 +591,15 @@
    ]
   },
   {
-   "topic": "稳压电源",
+   "topic": "Regulated Power Supplies",
    "refs": [
     "B:第九章",
     "A:4.4"
    ],
-   "note": "主来源里稳压只见于二极管章（4.3.8 用二极管正向压降稳压、4.4.2 齐纳管作并联稳压器），整流与滤波在 4.5；完整的整流-滤波-并联稳压-串联稳压-开关稳压序列由补充分支 B（北工大模电大纲第九章）给出"
+   "note": "In the primary source, voltage regulation only appears in the diode chapter (4.3.8 voltage regulation using diode forward voltage drop, 4.4.2 Zener diode as a shunt regulator), with rectification and filtering in 4.5; the complete sequence of rectification -> filtering -> shunt regulation -> series regulation -> switching regulation is provided by supplemental branch B (Chapter 9 of the BJUT Analog Electronics syllabus)."
   }
  ],
- "omitted": "A 第 1 章（Signals and Amplifiers）、第 2 章（Operational Amplifiers）是放大器与理想运放的前置内容，第 3 章（Semiconductors）是半导体物理，第 12 章（Operational Amplifier Circuits）讲运放内部电路，第 13-15 章是数字集成电路与存储器，第 16 章（Filters and Tuned Amplifiers）是滤波器，与节点简介的九项知识点不对应，未收；4.7 Special Diode Types（肖特基、变容管、光电二极管、LED）也略去；各章习题、附录、索引未收。",
+ "omitted": "Chapter 1 (Signals and Amplifiers) and Chapter 2 (Operational Amplifiers) of A are prerequisites on amplifiers and ideal op-amps, Chapter 3 (Semiconductors) covers semiconductor physics, Chapter 12 (Operational Amplifier Circuits) covers internal op-amp circuitry, Chapters 13-15 cover digital integrated circuits and memory, and Chapter 16 (Filters and Tuned Amplifiers) covers filters, none of which match the nine topics in the node summary and were omitted; 4.7 Special Diode Types (Schottky, varactor, photodiode, LED) was also skipped; chapter exercises, appendices, and index were omitted.",
  "notes": "上一版用了 OUP 前置页目录 PDF、但它托管在行业杂志站（img.electronicdesign.com），按要求换成美国国会图书馆编目页 catdir.loc.gov（页面自述“目录数据由出版社提供”），条目是第 6 版（LCCN 2009042633），章号与第 7 版不同（如第 7 版把 BJT 放大电路单列为第 7 章，第 6 版仍在第 6.4-6.8 节内）。目录页没有页码，故不存在去页码问题；原页有实体符号（如 vDS、iD）显示成问号，这些都在小节号之后的标题里不涉及。补齐稳压电源用 B：北工大《模拟电子技术》教学大纲第九章，五个小节原文无编号，ref 留空。",
  "checked": {
   "date": "2026-11-22",

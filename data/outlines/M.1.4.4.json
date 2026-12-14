@@ -17,7 +17,7 @@
     "https://openstax.org/books/calculus-volume-3/pages/5-5-triple-integrals-in-cylindrical-and-spherical-coordinates",
     "https://openstax.org/books/calculus-volume-3/pages/5-7-change-of-variables-in-multiple-integrals"
    ],
-   "why": "节点“现有英文学习资源”就是这本书第 5 章：OpenStax 官方开放本科多元微积分教材，二重积分（矩形/一般区域/极坐标）、三重积分（含柱坐标与球坐标）、换元与雅可比行列式一章一章排好，页内二级标题可抄到小节；无需补充来源。"
+   "why": "This is the node's \"existing English learning resource,\" Chapter 5 of this book: OpenStax's official open undergraduate multivariable calculus textbook, arranging double integrals (rectangular/general regions/polar coordinates), triple integrals (including cylindrical and spherical coordinates), and change of variables with the Jacobian chapter-by-chapter, with page-level H2 headings transcribable to subsections; no supplementary source needed."
   },
   {
    "key": "B",
@@ -32,7 +32,7 @@
     "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/4.-triple-integrals-and-surface-integrals-in-3-space/part-b-flux-and-the-divergence-theorem/",
     "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/4.-triple-integrals-and-surface-integrals-in-3-space/part-c-line-integrals-and-stokes-theorem/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 官方开放课程按 Part → Session 给出每一讲的具体主题，线积分、通量与曲面积分、散度定理、旋度与斯托克斯定理正好集中在 Unit 3 Part B/C 与 Unit 4 Part B/C 四处，导览图和“去哪学”是同一份材料。"
+   "why": "This is the node's \"existing English learning resource\": MIT's official open course gives specific topics for each lecture by Part -> Session, with line integrals, flux and surface integrals, the divergence theorem, and curl and Stokes' theorem concentrated in Unit 3 Part B/C and Unit 4 Part B/C, so the guide map and \"where to learn\" are the same material."
   }
  ],
  "outline": [
@@ -383,119 +383,119 @@
  ],
  "coverage": [
   {
-   "topic": "二重积分",
+   "topic": "Double Integrals",
    "refs": [
     "A:5.1",
     "A:5.2",
     "A:5.3"
    ],
-   "note": "5.1 从体积/Riemann 和给定义与累次积分，5.2 推广到一般区域，5.3 是极坐标下的算法。"
+   "note": "5.1 gives definitions and iterated integrals from volume/Riemann sums, 5.2 extends to general regions, and 5.3 covers algorithms in polar coordinates."
   },
   {
-   "topic": "三重积分",
+   "topic": "Triple Integrals",
    "refs": [
     "A:5.4",
     "A:5.5"
    ],
-   "note": "5.4 给定义与一般有界区域上的算法（含交换积分次序），5.5 是柱坐标与球坐标两种常用坐标变换。"
+   "note": "5.4 gives definitions and algorithms over general bounded regions (including changing the order of integration), and 5.5 covers two common coordinate transformations: cylindrical and spherical coordinates."
   },
   {
-   "topic": "区域分割",
+   "topic": "Region Segmentation",
    "refs": [
     "A:5.2"
    ],
-   "note": "“Decomposing Regions”小节讲把一个区域拆成若干 Type I/II 区域再分别积分；5.2 的 General Regions of Integration 先给 Type I/Type II 的判别。"
+   "note": "The \"Decomposing Regions\" subsection covers splitting a region into several Type I/II regions and integrating each separately; General Regions of Integration in 5.2 first gives the Type I/Type II classification."
   },
   {
-   "topic": "换元",
+   "topic": "Substitution (Change of Variables)",
    "refs": [
     "A:5.7",
     "A:5.3",
     "A:5.5"
    ],
-   "note": "一般换元在 5.7（Planar Transformations → Jacobians → 二重/三重积分的换元）；极坐标、柱坐标、球坐标三个特例分别见 5.3 与 5.5。"
+   "note": "General change of variables is in 5.7 (Planar Transformations -> Jacobians -> change of variables in double/triple integrals); the three special cases of polar, cylindrical, and spherical coordinates are in 5.3 and 5.5, respectively."
   },
   {
-   "topic": "雅可比行列式",
+   "topic": "Jacobian Determinant",
    "refs": [
     "A:5.7"
    ],
-   "note": "Jacobians 小节给定义 ∂(x,y)/∂(u,v)，并用它给出换元公式 dx dy=|∂(x,y)/∂(u,v)|du dv。"
+   "note": "The Jacobians subsection gives the definition ∂(x,y)/∂(u,v) and uses it to state the change-of-variables formula dx dy=|∂(x,y)/∂(u,v)|du dv."
   },
   {
-   "topic": "曲线积分",
+   "topic": "Line Integrals",
    "refs": [
     "B:Session 57",
     "B:Session 58",
     "B:Session 59",
     "B:Session 88"
    ],
-   "note": "平面曲线上的功积分在 Unit 3 Part B（Session 57 定义、58 几何解释、59 例题），空间曲线积分在 Unit 4 Part C 的 Session 88。"
+   "note": "Work integrals over planar curves are in Unit 3 Part B (Session 57 definition, 58 geometric interpretation, 59 examples), and line integrals over space curves are in Session 88 of Unit 4 Part C."
   },
   {
-   "topic": "曲面积分",
+   "topic": "Surface Integrals",
    "refs": [
     "B:Session 80",
     "B:Session 81",
     "B:Session 82",
     "B:Session 83"
    ],
-   "note": "课里以“通过曲面的通量”形式讲曲面积分：Session 80 给 ∫∫ F·n dS 的定义，81–83 讲怎么求 n dS（含 z = f(x, y) 与参数曲面）。标量曲面积分 ∫∫ f dS 没有单列。"
+   "note": "The course teaches surface integrals as 'flux through a surface': Session 80 defines double integral of F·n dS, and 81–83 show how to compute n dS (including z = f(x, y) and parametric surfaces). Scalar surface integrals (double integral of f dS) are not listed separately."
   },
   {
-   "topic": "梯度",
+   "topic": "Gradients",
    "refs": [
     "B:Session 62",
     "B:Session 85",
     "B:Session 89"
    ],
-   "note": "Session 62 讲梯度场与 ∇f，Session 85 把 grad/div/curl 统一成 ∇ 记号，Session 89 在三维里复习梯度场与势函数。"
+   "note": "Session 62 covers gradient fields and ∇f, Session 85 unifies grad/div/curl into ∇ notation, and Session 89 reviews gradient fields and potential functions in 3D."
   },
   {
-   "topic": "散度",
+   "topic": "Divergence",
    "refs": [
     "B:Session 69",
     "B:Session 70",
     "B:Session 84",
     "B:Session 85"
    ],
-   "note": "二维散度随 Green 定理的法向形式引入（69 通量、70 法向形式），三维散度在 Session 84/85。"
+   "note": "2D divergence is introduced alongside the normal form of Green's theorem (69 flux, 70 normal form), and 3D divergence is in Sessions 84/85."
   },
   {
-   "topic": "旋度",
+   "topic": "Curl",
    "refs": [
     "B:Session 64",
     "B:Session 66",
     "B:Session 90"
    ],
-   "note": "Session 64 给平面旋度，Session 66 证明“旋度为零 ⇒ 保守”，Session 90 讲三维旋度。"
+   "note": "Session 64 gives planar curl, Session 66 proves \"zero curl => conservative\", and Session 90 covers 3D curl."
   },
   {
-   "topic": "Green定理",
+   "topic": "Green's Theorem",
    "refs": [
     "B:#2"
    ],
-   "note": "A:#2 = Unit 3 Part C 整块：Session 65 给定理（做功形式）、67 证明、69–71 法向形式与多段边界、68 用它求面积。"
+   "note": "A:#2 = all of Unit 3 Part C: Session 65 gives the theorem (work form), 67 the proof, 69–71 normal form and multiply-connected boundaries, and 68 using it to find area."
   },
   {
-   "topic": "Gauss定理",
+   "topic": "Gauss's Theorem",
    "refs": [
     "B:#3",
     "B:Session 86"
    ],
-   "note": "A:#3 = Unit 4 Part B，Session 84 给散度（Gauss）定理，Session 86 是证明；Session 69/70 的二维版本是它的先导。"
+   "note": "A:#3 = Unit 4 Part B, where Session 84 gives the divergence (Gauss) theorem and Session 86 gives the proof; the 2D version in Session 69/70 is its precursor."
   },
   {
-   "topic": "Stokes定理",
+   "topic": "Stokes' Theorem",
    "refs": [
     "B:#4",
     "B:Session 91",
     "B:Session 92"
    ],
-   "note": "A:#4 = Unit 4 Part C：Session 91 给斯托克斯定理、92 证明、93 例题、95 曲面无关性。"
+   "note": "A:#4 = Unit 4 Part C: Session 91 gives Stokes' theorem, 92 the proof, 93 worked examples, and 95 surface independence."
   }
  ],
- "omitted": "5.6（Calculating Centers of Mass and Moments of Inertia，质心与转动惯量）与本节点的“积分计算本身”关系较远，未收；第 1–4 章（参数方程与极坐标、空间向量、向量值函数、多元微分）与第 6–7 章（向量场、二阶微分方程）未收；各节的习题、Key Equations、Key Concepts、Glossary 未收。；Unit 3 Part A（二重积分）已在 M.1.4.4 里收过，本节点未收；Unit 1、Unit 2（向量、矩阵、偏导、梯度与方向导数）属于更前面的节点，未收。Unit 4 Part B 的 Session 87（Diffusion Equation，扩散方程）是物理应用，未收；Unit 4 Part C 的 Session 96（Summary of Multiple Integration）是总复习，未收。各 Problem Set、Exam、Review、Physics Applications 页面也未收。",
+ "omitted": "Section 5.6 (Calculating Centers of Mass and Moments of Inertia) is tangential to integration computation itself and was omitted; Chapters 1-4 (parametric equations and polar coordinates, vectors in space, vector-valued functions, multivariable differentiation) and Chapters 6-7 (vector fields, second-order differential equations) were omitted; Exercises, Key Equations, Key Concepts, and Glossary for each section were omitted. Unit 3 Part A (double integrals) was already covered in M.1.4.4 and omitted here; Unit 1 and Unit 2 (vectors, matrices, partial derivatives, gradient and directional derivatives) belong to earlier nodes and were omitted. Session 87 of Unit 4 Part B (Diffusion Equation) is a physics application and was omitted; Session 96 of Unit 4 Part C (Summary of Multiple Integration) is a review and was omitted. All Problem Set, Exam, Review, and Physics Applications pages were also omitted.",
  "notes": "A 的节内没有编号小节，第三层条目的 ref 留空。5.2 与 5.4 都各有一个“Changing the Order of Integration”小节（二重、三重各一份），标题相同但属于不同分支，已按各自 src 的 ref 分开。节点简介里的“换元与雅可比行列式”在 5.7 已经讲全，所以本节点只需一个来源。；并入 M.1.4.5 的导览图：OCW 页内导航会把 Part 标题截断（如“Part C: Mean Value Theorem…”），本文件的分支标题取自单元页/Part 页正文里完整的那一行。Unit 3 与 Unit 4 都有 Part B/Part C，所以 ref 有重名，coverage 里用 A:#n（本节点 outline 的第 n 个分支）区分：A:#1=Unit3 Part B，A:#2=Unit3 Part C，A:#3=Unit4 Part B，A:#4=Unit4 Part C。Session 58 的原标题只有“Geometric Approach”、Session 93 只有“Example”，按原文照抄未改写。",
  "checked": {
   "date": "2026-11-01",

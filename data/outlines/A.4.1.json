@@ -13,7 +13,7 @@
     "https://madewithml.com/courses/mlops/feature-store/",
     "https://madewithml.com/courses/mlops/orchestration/"
    ],
-   "why": "节点“现有英文学习资源”就是这门免费公开课，课程首页按 8 个模块（Design / Data / Model / Develop / Utilities / Test / Reproducibility / Production）列出全部课时，模块→课时的组织正好对上简介的版本管理、特征服务、训练管线、部署、监控与漂移；每课时都带 notebook 和代码仓库，属于工程实践类可以当目录用的课程。"
+   "why": "The node's \"existing English learning resource\" is this free open course; the course homepage lists all lessons across 8 modules (Design / Data / Model / Develop / Utilities / Test / Reproducibility / Production), and this module -> lesson organization directly matches versioning, feature serving, training pipelines, deployment, monitoring, and drift in the overview; every lesson includes notebooks and code repositories, making it an engineering-practice course suitable as a TOC."
   }
  ],
  "outline": [
@@ -224,54 +224,54 @@
  ],
  "coverage": [
   {
-   "topic": "数据版本",
+   "topic": "Data Versioning",
    "refs": [
     "A:7"
    ]
   },
   {
-   "topic": "模型版本",
+   "topic": "Model Versioning",
    "refs": [
     "A:7"
    ]
   },
   {
-   "topic": "特征服务",
+   "topic": "Feature Serving",
    "refs": [
     "A:2"
    ]
   },
   {
-   "topic": "训练管线",
+   "topic": "Training Pipelines",
    "refs": [
     "A:3",
     "A:8"
    ],
-   "note": "管线编排（Airflow DAG / Kubeflow）在 Production 模块的 Orchestration 课时，作业化执行在 Jobs & Services 课时"
+   "note": "Pipeline orchestration (Airflow DAG / Kubeflow) is in the Orchestration lesson of the Production module, and job-based execution is in the Jobs & Services lesson."
   },
   {
-   "topic": "部署",
+   "topic": "Deployment",
    "refs": [
     "A:8",
     "A:3"
    ],
-   "note": "在线/批量推理在 Model 模块 Serving 课时，作业与服务化、CI/CD 上线在 Production 模块"
+   "note": "Online/batch inference is in the Serving lesson of the Model module, while jobs, serving infrastructure, and CI/CD rollout are in the Production module."
   },
   {
-   "topic": "监测",
+   "topic": "Monitoring",
    "refs": [
     "A:8"
    ]
   },
   {
-   "topic": "漂移",
+   "topic": "Drift",
    "refs": [
     "A:8"
    ],
-   "note": "Monitoring 课时把漂移拆到数据漂移、目标漂移、概念漂移、漂移定位与度量、告警与处置"
+   "note": "The Monitoring lesson breaks drift down into data drift, target drift, concept drift, drift localization and metrics, and alerting and remediation."
   }
  ],
- "omitted": "本课程按工程生命周期组织，没有与节点无关的章；Foundations 部分（Python/NumPy/Pandas/PyTorch 与线性回归、逻辑回归、神经网络、CNN、RNN、Transformer 等基础课）是前置基础而非 MLOps 内容，未收。",
+ "omitted": "This course is organized by engineering lifecycle with no chapters unrelated to the node; the Foundations part (Python/NumPy/Pandas/PyTorch and basic lessons on linear regression, logistic regression, neural networks, CNNs, RNNs, Transformers, etc.) is prerequisite groundwork rather than MLOps content and was omitted.",
  "notes": "课程首页导航列了 26 个课时（8 个模块），Feature Store 与 Orchestration 两个课时存在于站内并有完整内容，但没出现在首页导航里，分别收在 Data 与 Production 模块下（toc_urls 已包含这两页）。站内另有 labeling、augmentation、splitting、docker、git、makefile、api、dashboard、data-stack 等课时，属旧版/零散内容，未收。课程首页标注 year 2023（站点引用信息）。",
  "checked": {
   "date": "2026-11-01",

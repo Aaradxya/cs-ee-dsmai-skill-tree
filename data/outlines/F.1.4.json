@@ -14,7 +14,7 @@
     "https://bowaggoner.com/courses/gradalg/notes/lect07-online.pdf",
     "https://bowaggoner.com/courses/gradalg/notes/lect08-rand.pdf"
    ],
-   "why": "节点现有英文资源；它的 Module 2 就叫“Approximation, Online, and Randomized Algorithms”，三讲的讲义 PDF 里各有带编号的节标题（如“Competitive Analysis”“Max-3SAT”），可以把每讲拆成节。"
+   "why": "Existing English learning resource for the node; its Module 2 is titled \"Approximation, Online, and Randomized Algorithms,\" and the lecture note PDFs for the three lectures each contain numbered section titles (such as \"Competitive Analysis\" and \"Max-3SAT\"), allowing each lecture to be split into sections."
   },
   {
    "key": "B",
@@ -29,7 +29,7 @@
     "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/44ae977ae570cc94200756e774c7edc8_MIT6_890F14_Lec11.pdf",
     "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/6c51eb5f928ea1091337b8fe3adbe0be_MIT6_890F14_Lec12.pdf"
    ],
-   "why": "补“下界”：Waggoner 的课讲怎么设计近似/在线/随机算法，不讲不可近似性与下界证明；6.890 的 Session 10–12 专门给近似比下界，且每讲的 scribe notes 有带编号的节。"
+   "why": "Supplements \"lower bounds\": Waggoner's course teaches how to design approximation/online/randomized algorithms without covering inapproximability and lower-bound proofs; Sessions 10-12 of 6.890 are dedicated to approximation-ratio lower bounds, and each lecture's scribe notes have numbered sections."
   }
  ],
  "outline": [
@@ -317,39 +317,39 @@
  ],
  "coverage": [
   {
-   "topic": "随机化保证",
+   "topic": "Randomized Guarantees",
    "refs": [
     "A:Lecture 8"
    ],
-   "note": "Lecture 8 的“概率复习/随机变量 → 随机算法 → 随机优化算法 → Max-3SAT 及其去随机化 → 最小权顶点覆盖 → 最小割收缩”一条线，给的正是期望与高概率保证，以及把随机保证转成确定性的方法。"
+   "note": "The progression in Lecture 8—\"probability review/random variables -> randomized algorithms -> randomized optimization algorithms -> Max-3SAT and its derandomization -> minimum-weight vertex cover -> min-cut contraction\"—provides expectation and high-probability guarantees as well as methods to convert randomized guarantees into deterministic ones."
   },
   {
-   "topic": "近似比",
+   "topic": "Approximation Ratio",
    "refs": [
     "A:Lecture 6",
     "B:10"
    ],
-   "note": "A 的第 6 讲用二分图匹配、最大权匹配与负载均衡给贪心近似比；B 的第 10 讲给近似比、PTAS/APX 类与保近似归约的正式定义（近似比的下界一侧）。"
+   "note": "Lecture 6 of A gives greedy approximation ratios using bipartite matching, maximum-weight matching, and load balancing; Lecture 10 of B gives formal definitions of approximation ratio, PTAS/APX classes, and approximation-preserving reductions (the lower-bound side of approximation ratios)."
   },
   {
-   "topic": "竞争分析",
+   "topic": "Competitive Analysis",
    "refs": [
     "A:Lecture 7"
    ],
-   "note": "从滑雪板租赁问题引入竞争比，再给竞争分析的形式定义、在线二分图匹配（正反两面结果）与在线装箱。"
+   "note": "Introduces competitive ratio via the ski rental problem, followed by the formal definition of competitive analysis, online bipartite matching (both positive and negative results), and online bin packing."
   },
   {
-   "topic": "下界",
+   "topic": "Lower Bounds",
    "refs": [
     "B:10",
     "B:11",
     "B:12",
     "A:Lecture 7"
    ],
-   "note": "B 给近似比下界的三种证明路线：保近似归约（第 10 讲）、APX 类逐级的不可近似问题（第 11 讲）、gap 归约与 PCP/Unique Games 假设（第 12 讲）。竞争比与随机化的下界两源都没有单独一节，只能从 A 第 7 讲“反面（不可能性）结果”与第 8 讲的分析里引申。"
+   "note": "B gives three proof routes for lower bounds on approximation ratios: approximation-preserving reductions (Lecture 10), APX-hierarchy inapproximable problems (Lecture 11), and gap reductions with PCP/Unique Games assumptions (Lecture 12). Neither source has a dedicated section on competitive-ratio or randomized lower bounds; these can only be extrapolated from \"negative (impossibility) results\" in Lecture 7 of A and the analysis in Lecture 8."
   }
  ],
- "omitted": "Waggoner 的其余各讲未收：Lecture 1–5（Word-RAM、DFS、最短路、DP、最大流）属 F.1.2/F.1.3，Lecture 10 流算法属 F.1.5，Lecture 11–16（随机游走、JL 变换、SVD、无遗憾学习、零和博弈、线性规划）与本节点三个知识点不对应。6.890 只取 Session 10–12，其余（3-partition、SAT、图问题、参数化、博弈、PPAD 等）属 F.1.6 或无关；第 10 讲笔记里的“Examples”“Max E3-SAT-E5”等零散小标题未收。",
+ "omitted": "Remaining lectures of Waggoner were omitted: Lectures 1-5 (Word-RAM, DFS, shortest paths, DP, max flow) belong to F.1.2/F.1.3, Lecture 10 streaming algorithms belongs to F.1.5, and Lectures 11-16 (random walks, JL transform, SVD, no-regret learning, zero-sum games, linear programming) do not correspond to this node's three topics. From 6.890, only Sessions 10-12 were taken; the rest (3-partition, SAT, graph problems, parameterized, games, PPAD, etc.) belong to F.1.6 or are unrelated; scattered subheadings in Lecture 10 notes such as \"Examples\" and \"Max E3-SAT-E5\" were omitted.",
  "notes": "本轮按做法 1 加深：三门/两份材料的讲义 PDF 都能直接打开，节标题是带编号的正文标题，已抄成分支的 items（4 份 PDF 全部放进 A、B 的 toc_urls）。第 10 讲（Inapproximability Introduction）的 scribe notes 用的是不带编号的段内标题，只能取到“Optimization Problems”“Approximation Algorithms”“Max 3SAT-3”三个干净的一级标题，因此该分支只有 3 个叶子。",
  "checked": {
   "date": "2026-11-01",

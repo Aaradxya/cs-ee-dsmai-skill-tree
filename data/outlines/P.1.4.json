@@ -23,7 +23,7 @@
     "https://web.mit.edu/6.102/www/sp25/classes/16-mutual-exclusion/",
     "https://web.mit.edu/6.102/www/sp25/classes/18-message-passing-networking/"
    ],
-   "why": "节点现有英文资源就是这门课的公开网站；19 篇 readings 每篇自带小节目录，前 8 篇讲规格、抽象数据类型、不变式、接口与泛型（工程化抽象），后 5 篇讲并发、promise、互斥与消息传递（异步/并发），与节点简介逐条对应。"
+   "why": "This course's public website is the node's existing English learning resource; each of the 19 readings has its own section TOC, with the first 8 covering specifications, ADTs, invariants, interfaces, and generics (engineered abstraction) and the last 5 covering concurrency, promises, mutual exclusion, and message passing (asynchrony/concurrency), matching the node overview point-by-point."
   },
   {
    "key": "B",
@@ -38,7 +38,7 @@
     "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
     "https://doc.rust-lang.org/book/ch04-03-slices.html"
    ],
-   "why": "补“资源管理”：6.102 讲抽象与并发，但不讲资源（内存、句柄）归谁所有、何时释放；Rust 官方书第 4 章把所有权、借用、切片作为类型系统的一部分讲透，是资源管理最系统的入门材料。"
+   "why": "Supplements \"resource management\": 6.102 covers abstraction and concurrency, but not who owns resources (memory, handles) or when they are released; Chapter 4 of the official Rust book explains ownership, borrowing, and slices thoroughly as part of the type system, making it the most systematic introductory material on resource management."
   },
   {
    "key": "C",
@@ -50,7 +50,7 @@
    "toc_urls": [
     "https://sourceware.org/binutils/docs/gprof/"
    ],
-   "why": "补“性能剖析”：6.102 没有性能分析的内容；gprof 官方手册按“采样/插桩 → 平坦剖面 → 调用图 → 逐行 → 误差来源”组织，正好是性能剖析的概念目录。"
+   "why": "Supplements \"performance profiling\": 6.102 has no content on performance profiling; the official gprof manual is organized as \"sampling/instrumentation -> flat profile -> call graph -> line-by-line -> sources of inaccuracy,\" serving as a conceptual TOC for performance profiling."
   }
  ],
  "outline": [
@@ -516,7 +516,7 @@
  ],
  "coverage": [
   {
-   "topic": "资源管理",
+   "topic": "Resource Management",
    "refs": [
     "B:4",
     "B:4.1",
@@ -524,15 +524,15 @@
    ]
   },
   {
-   "topic": "泛型元编程",
+   "topic": "Generic Metaprogramming",
    "refs": [
     "A:8",
     "A:11"
    ],
-   "note": "“泛型”由 A:8 的 Generic types 覆盖，“元编程”只到 A:11 的动态类型检查；宏/反射式的元编程两家都没有专门章节"
+   "note": "\"Generics\" is covered by Generic types in A:8, while \"metaprogramming\" only goes as far as dynamic type checking in A:11; neither source has a dedicated chapter on macro- or reflection-based metaprogramming."
   },
   {
-   "topic": "异步/并发",
+   "topic": "Asynchrony / Concurrency",
    "refs": [
     "A:14",
     "A:15",
@@ -541,7 +541,7 @@
    ]
   },
   {
-   "topic": "性能剖析",
+   "topic": "Performance Profiling",
    "refs": [
     "C:#1",
     "C:5",
@@ -551,7 +551,7 @@
    ]
   },
   {
-   "topic": "工程化抽象",
+   "topic": "Engineering Abstractions",
    "refs": [
     "A:1",
     "A:2",
@@ -562,7 +562,7 @@
    ]
   }
  ],
- "omitted": "6.102 未收的 materials：03 Code Review、05 Designing Specifications、09 Functional Programming（函数式属节点 P.1.3）、10 Equality、12 Grammars & Parsing、17 Callbacks & Graphical User Interfaces、19 Little Languages，以及 tools（Git、TypeScript 基础）、problem sets 与期末项目；reading 的 Praxis 练习也没收。Rust 书只取第 4 章（其余章节属语言入门/进阶细节）；gprof 手册未收命令行选项章（第 4 章）、FAQ 与附录。",
+ "omitted": "Omitted materials from 6.102: 03 Code Review, 05 Designing Specifications, 09 Functional Programming (covered in node P.1.3), 10 Equality, 12 Grammars & Parsing, 17 Callbacks & Graphical User Interfaces, 19 Little Languages, as well as tools (Git, TypeScript basics), problem sets, and the final project; Praxis exercises in the readings were also omitted. From the Rust book only Chapter 4 was included (other chapters cover introductory/advanced language details); from the gprof manual, the command-line options chapter (Chapter 4), FAQ, and appendices were omitted.",
  "notes": "6.102 用 TypeScript 讲，readings 里“泛型”“可变性”等术语是语言无关的通用概念，不影响导览图；它的每篇 reading 小节没有编号，故 items 的 ref 留空、只能按分支引用。“资源管理”只覆盖了内存所有权这一面（文件、连接、锁等资源在 A:18 的网络与 A:16 的互斥里顺带出现，没有专门章节）。",
  "checked": {
   "date": "2026-11-01",

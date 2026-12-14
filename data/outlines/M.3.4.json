@@ -4,14 +4,14 @@
   {
    "key": "A",
    "kind": "notes",
-   "title": "抽象代数",
-   "by": "于品（清华大学数学科学系）",
+   "title": "Abstract Algebra",
+   "by": "Yu Pin (Department of Mathematical Sciences, Tsinghua University)",
    "year": 2024,
    "url": "https://www.bananaspace.org/books/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/",
    "toc_urls": [
     "https://www.bananaspace.org/books/%E6%8A%BD%E8%B1%A1%E4%BB%A3%E6%95%B0/"
    ],
-   "why": "节点现有中文资源，清华本科《抽象代数》2024 秋季讲义，香蕉空间上有完整章-节目录：域扩张 → 群/环/模 → 群作用 → 环与模 → 域的扩张，群、环、域、同态、商结构五个知识点都有专节；节点列出的英文资源 18.703 只有扁平的 24 讲清单、且不涉及域扩张与有限域，故用它作主来源。"
+   "why": "The node's existing Chinese resource, Tsinghua's undergraduate Abstract Algebra Fall 2024 lecture notes, with a complete chapter-section TOC on Banana Space: field extensions -> groups/rings/modules -> group actions -> rings and modules -> field extensions, with dedicated sections for all five knowledge points (groups, rings, fields, homomorphisms, quotient structures); the node's listed English resource 18.703 only has a flat 24-lecture list and does not cover field extensions or finite fields, so this is used as the primary source."
   },
   {
    "key": "B",
@@ -23,142 +23,142 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/18-712-introduction-to-representation-theory-fall-2010/pages/lecture-notes/"
    ],
-   "why": "补“高阶可进入表示论”：MIT 18.712 的讲义页给出 Etingof 教材的完整章-节目录（表示、代数、Maschke 定理、特征标），主来源完全不讲表示论。"
+   "why": "Supplements \"advanced entry into representation theory\": MIT 18.712's lecture notes page provides the complete chapter-section TOC of Etingof's textbook (representations, algebras, Maschke's theorem, characters); the primary source does not cover representation theory at all."
   }
  ],
  "outline": [
   {
    "src": "A",
    "ref": "1",
-   "title": "域扩张与经典几何问题",
+   "title": "Field Extensions and Classical Geometric Problems",
    "items": [
     {
      "ref": "1.1",
-     "title": "域与线性空间"
+     "title": "Fields and Vector Spaces"
     },
     {
      "ref": "1.2",
-     "title": "域扩张"
+     "title": "Field Extensions"
     },
     {
      "ref": "1.3",
-     "title": "应用：三等分已知角"
+     "title": "Application: Trisecting a Given Angle"
     }
    ]
   },
   {
    "src": "A",
    "ref": "2",
-   "title": "群、环和模的定义",
+   "title": "Definitions of Groups, Rings, and Modules",
    "items": [
     {
      "ref": "2.1",
-     "title": "群的定义和例子"
+     "title": "Definition and Examples of Groups"
     },
     {
      "ref": "2.2",
-     "title": "群同态"
+     "title": "Group Homomorphisms"
     },
     {
      "ref": "2.3",
-     "title": "正规子群与商群"
+     "title": "Normal Subgroups and Quotient Groups"
     },
     {
      "ref": "2.4",
-     "title": "环的定义"
+     "title": "Definition of Rings"
     },
     {
      "ref": "2.5",
-     "title": "模的定义"
+     "title": "Definition of Modules"
     },
     {
      "ref": "2.6",
-     "title": "对称群 S_n"
+     "title": "Symmetric Group S_n"
     }
    ]
   },
   {
    "src": "A",
    "ref": "3",
-   "title": "群作用",
+   "title": "Group Actions",
    "items": [
     {
      "ref": "3.1",
-     "title": "基本定义"
+     "title": "Basic Definitions"
     },
     {
      "ref": "3.2",
-     "title": "群作用的基本例子"
+     "title": "Basic Examples of Group Actions"
     },
     {
      "ref": "3.3",
-     "title": "群作用的应用举例"
+     "title": "Examples of Applications of Group Actions"
     },
     {
      "ref": "3.4",
-     "title": "群的半直积"
+     "title": "Semidirect Products of Groups"
     },
     {
      "ref": "3.5",
-     "title": "有限生成交换群的分类"
+     "title": "Classification of Finitely Generated Abelian Groups"
     }
    ]
   },
   {
    "src": "A",
    "ref": "4",
-   "title": "环与模",
+   "title": "Rings and Modules",
    "items": [
     {
      "ref": "4.1",
-     "title": "环论的一些基本概念"
+     "title": "Basic Concepts in Ring Theory"
     },
     {
      "ref": "4.2",
-     "title": "关于理想的一些操作"
+     "title": "Operations on Ideals"
     },
     {
      "ref": "4.3",
-     "title": "与整除相关的几类环"
+     "title": "Classes of Rings Related to Divisibility"
     },
     {
      "ref": "4.4",
-     "title": "多项式环"
+     "title": "Polynomial Rings"
     },
     {
      "ref": "4.5",
-     "title": "主理想整环上的有限生成模"
+     "title": "Finitely Generated Modules over a Principal Ideal Domain"
     }
    ]
   },
   {
    "src": "A",
    "ref": "5",
-   "title": "域的扩张",
+   "title": "Extensions of Fields",
    "items": [
     {
      "ref": "5.1",
-     "title": "代数扩张"
+     "title": "Algebraic Extensions"
     },
     {
      "ref": "5.2",
-     "title": "代数闭包"
+     "title": "Algebraic Closure"
     },
     {
      "ref": "5.4",
-     "title": "分裂域与正规扩张"
+     "title": "Splitting Fields and Normal Extensions"
     },
     {
      "ref": "5.5",
-     "title": "可分扩张"
+     "title": "Separable Extensions"
     },
     {
      "ref": "5.6",
-     "title": "Galois 理论"
+     "title": "Galois Theory"
     },
     {
      "ref": "5.9",
-     "title": "mod p 的理论"
+     "title": "Theory mod p"
     }
    ]
   },
@@ -243,56 +243,56 @@
  ],
  "coverage": [
   {
-   "topic": "群",
+   "topic": "Groups",
    "refs": [
     "A:2",
     "A:3"
    ]
   },
   {
-   "topic": "环",
+   "topic": "Rings",
    "refs": [
     "A:2",
     "A:4"
    ]
   },
   {
-   "topic": "域",
+   "topic": "Fields (Algebra)",
    "refs": [
     "A:1",
     "A:5"
    ]
   },
   {
-   "topic": "同态",
+   "topic": "Homomorphisms",
    "refs": [
     "A:2"
    ]
   },
   {
-   "topic": "商结构",
+   "topic": "Quotient Structures",
    "refs": [
     "A:2",
     "A:4"
    ],
-   "note": "2.3 正规子群与商群是商群，4.1/4.2 的环论基本概念与理想运算给出商环。"
+   "note": "2.3 normal subgroups and quotient groups cover quotient groups, while basic ring theory concepts and ideal operations in 4.1/4.2 yield quotient rings."
   },
   {
-   "topic": "有限域",
+   "topic": "Finite Fields",
    "refs": [
     "A:5"
    ],
-   "note": "讲义没有独立的“有限域”一章：5.9 mod p 的理论与 5.6 Galois 理论里的有限域例子（F_p 及其有限扩张）是最接近的内容，构造与分类需另查教材（如 Artin《Algebra》或 18.702）。"
+   "note": "The lecture notes have no standalone 'Finite Fields' chapter: 5.9 (theory mod p) and finite-field examples in 5.6 Galois theory (F_p and its finite extensions) are the closest content; full construction and classification require another textbook (e.g., Artin's Algebra or 18.702)."
   },
   {
-   "topic": "表示论（高阶）",
+   "topic": "Representation Theory (Advanced)",
    "refs": [
     "B:Chapter 1",
     "B:Chapter 3"
    ]
   }
  ],
- "omitted": "A 中 前言、引子 为导言，各章末尾的“习题”、附录“有关集合的回顾”不是知识点；5.3 环的整扩张、5.7 群论的补充：可解群、5.8/5.10 Galois 理论的经典应用与计算举例属专门的 Galois 理论训练，2.5/4.5 的模论与主理想整环上有限生成模超出本节点简介。B 中 Chapter 1 的 1.7–1.15（举例、quiver、李代数、sl(2)、Hilbert 第三问题）与 2（一般结果）、4（进一步结果）、5–7（quiver、范畴、有限维代数结构）属研究生专题。",
+ "omitted": "In A, the Preface and Introduction are introductory, end-of-chapter Exercises and the Appendix review of sets are not knowledge topics; 5.3 integral extensions of rings, 5.7 supplement to group theory: solvable groups, and 5.8/5.10 classical applications and computational examples of Galois theory are specialized Galois theory training, while 2.5/4.5 module theory and finitely generated modules over PIDs exceed this node's summary. In B, Chapter 1 sections 1.7-1.15 (examples, quivers, Lie algebras, sl(2), Hilbert's third problem), 2 (general results), 4 (further results), and 5-7 (quivers, categories, structure of finite-dimensional algebras) are graduate-level special topics.",
  "notes": "节点列出的英文资源 18.703 Modern Algebra（OCW，24 讲逐讲清单，含 Groups/Subgroups/Quotients/Rings/Field of Fractions/Prime and Maximal Ideals）与这份讲义内容重叠，但目录扁平且缺域扩张与有限域，故只作英文对照，未收进 outline。D1 入门按讲义第 1–2 章走即可，D3 看第 3–4 章，D4 的表示论走 B。",
  "checked": {
   "date": "2026-11-01",

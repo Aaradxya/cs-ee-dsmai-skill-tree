@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.ifte.de/books/eda/index.html"
    ],
-   "why": "Springer 出版、作者之一 Jens Lienig（德累斯顿工业大学）在个人主页公开的完整章节目录：EDA 术语与设计流程 → 电路划分 → 芯片规划 → 布局 → 全局/详细布线 → 专用布线 → 时序收敛，章→节两层齐全，正好是节点“物理设计类算法”的主干"
+   "why": "Published by Springer, with the complete chapter TOC made publicly available on co-author Jens Lienig's (TU Dresden) personal homepage: EDA terminology and design flow -> circuit partitioning -> chip floorplanning -> placement -> global/detailed routing -> specialized routing -> timing closure. Both chapter and section levels are complete, forming the backbone of the node's \"physical design algorithms.\""
   },
   {
    "key": "B",
@@ -23,12 +23,12 @@
    "toc_urls": [
     "https://shop.elsevier.com/books/electronic-design-automation/wang/978-0-12-374364-0"
    ],
-   "why": "补主来源不讲的逻辑综合与布尔优化（第 6 章 Logic Synthesis in a Nutshell，含技术映射）、电路仿真算法（第 8 章 Logic and Circuit Simulation）与功能验证（第 9 章）；Morgan Kaufmann 的 EDA 标准手册，编者是 SynTest / 台大 / 伯克利的 EDA 教授"
+   "why": "Supplements logic synthesis and Boolean optimization (Chapter 6 Logic Synthesis in a Nutshell, including technology mapping), circuit simulation algorithms (Chapter 8 Logic and Circuit Simulation), and functional verification (Chapter 9) not covered by the primary source; standard Morgan Kaufmann EDA handbook edited by EDA professors from SynTest / NTU / UC Berkeley."
   },
   {
    "key": "C",
    "kind": "docs",
-   "title": "KLayout User Manual（DRC / LVS 章节）",
+   "title": "KLayout User Manual (DRC / LVS Chapters)",
    "by": "KLayout Project（Matthias Köfferlein）",
    "year": 2024,
    "url": "https://www.klayout.de/doc.html",
@@ -36,7 +36,7 @@
     "https://www.klayout.de/doc/manual/drc.html",
     "https://www.klayout.de/doc/manual/lvs.html"
    ],
-   "why": "补物理验证（DRC/LVS）：主来源与 B 都只把物理验证限制在版图设计规则层面，KLayout 是开源版图工具，其官方手册的 DRC 与 LVS 章节目录给出设计规则检查与版图-原理图一致性比对的实际流程"
+   "why": "Supplements physical verification (DRC/LVS): both the primary source and B restrict physical verification to layout design rules, whereas KLayout is an open-source layout tool whose official manual's DRC and LVS chapter TOCs present the practical workflow of design rule checking and layout-versus-schematic verification."
   }
  ],
  "outline": [
@@ -441,21 +441,21 @@
  ],
  "coverage": [
   {
-   "topic": "逻辑综合与布尔优化",
+   "topic": "Logic Synthesis and Boolean Optimization",
    "refs": [
     "B:6"
    ],
-   "note": "在 B 的第 6 章 Logic Synthesis in a Nutshell 内（含两级/多级优化、BDD、SAT）；该章在上架页只列章名，没有节级目录"
+   "note": "Included in Chapter 6 Logic Synthesis in a Nutshell of B (including two-level/multi-level optimization, BDDs, SAT); the listing page for this chapter only shows the chapter title with no section-level TOC."
   },
   {
-   "topic": "技术映射",
+   "topic": "Technology Mapping",
    "refs": [
     "B:6"
    ],
-   "note": "技术映射是 B 第 6 章的组成内容，同样只有章级标题可抄"
+   "note": "Technology mapping is part of Chapter 6 of B, and likewise only has a chapter-level title available to copy."
   },
   {
-   "topic": "电路划分",
+   "topic": "Circuit Partitioning",
    "refs": [
     "A:2",
     "A:2.4",
@@ -463,7 +463,7 @@
    ]
   },
   {
-   "topic": "布局",
+   "topic": "Layout / Placement",
    "refs": [
     "A:3",
     "A:3.5",
@@ -473,7 +473,7 @@
    ]
   },
   {
-   "topic": "布线",
+   "topic": "Routing (VLSI)",
    "refs": [
     "A:5",
     "A:6",
@@ -483,31 +483,31 @@
    ]
   },
   {
-   "topic": "静态时序分析",
+   "topic": "Static Timing Analysis",
    "refs": [
     "A:8.2",
     "A:8"
    ],
-   "note": "本书 8.2 Timing Analysis and Performance Constraints 讲静态时序分析与性能约束，第 8 章其余节讲时序驱动的布局/布线与物理综合"
+   "note": "8.2 Timing Analysis and Performance Constraints of this book covers static timing analysis and performance constraints, while the remaining sections of Chapter 8 cover timing-driven placement/routing and physical synthesis."
   },
   {
-   "topic": "电路仿真算法",
+   "topic": "Circuit Simulation Algorithms",
    "refs": [
     "B:8"
    ]
   },
   {
-   "topic": "物理验证",
+   "topic": "Physical Verification",
    "refs": [
     "A:1.4",
     "A:6.6",
     "C:Design Rule Check (DRC)",
     "C:Layout vs. Schematic (LVS)"
    ],
-   "note": "教材来源只在设计规则层面涉及（A 的 1.4 版图层与设计规则、6.6 现代详细布线要满足的制造规则）；DRC/LVS 的实际检查与比对流程由 C（KLayout 官方手册）补"
+   "note": "Textbook sources only touch on design rules (1.4 layout layers and design rules in A, 6.6 manufacturing rules that modern detailed routing must satisfy); actual DRC/LVS checking and comparison workflows are supplemented by C (KLayout official manual)."
   }
  ],
- "omitted": "主来源 A 第 9 章是附录（机器学习在物理设计中的应用、习题解答、CMOS 单元版图示例），不是正文章节，未收；B 除逻辑综合与仿真两章外的章节（CMOS 设计基础、可测性设计、算法基础、高层次综合、测试综合、功能验证、布图规划、布局、布线、时钟与电源网络、故障仿真与测试生成）与主来源重复或超出节点简介，未收。",
+ "omitted": "Chapter 9 of primary source A is an appendix (ML in physical design, exercise solutions, CMOS cell layout examples) rather than a main chapter and was omitted; chapters of B other than logic synthesis and simulation (CMOS design basics, design for testability, algorithm basics, high-level synthesis, test synthesis, functional verification, floorplanning, placement, routing, clock and power networks, fault simulation and test generation) duplicate the primary source or exceed the node summary and were omitted.",
  "notes": "现有英文资源（上海科技大学 Pingqiang Zhou 的 VLSI Design Automation 课程站）只有按周排的课表，多数周次只有“Computational Boolean Algebra”这类零散标题、没有节级结构，达不到章→节要求，故改用教材。主来源的目录页是作者主页（ifte.de）上按 2nd edition 2022 全文排的 Contents，包含每章摘要句与 x.y 节标题；书本身的 SpringerLink 页（DOI 10.1007/978-3-030-96415-3）未逐个章节点开，若主代理需要更细的小节可去 SpringerLink 抓各章 front matter。节点简介里的“技术映射”“电路仿真算法”“物理验证”在物理设计教材里天然缺失，由 B（Morgan Kaufmann EDA 手册）补前两项，物理验证只在设计规则层面有对应。本轮补了物理验证：新增来源 C（KLayout 官方手册的 DRC / LVS 章节目录，属开源 EDA 工具的官方文档），把 DRC 与 LVS 的实际检查/比对流程补上；技术映射与逻辑综合仍只有 B 的章级标题，电路仿真算法只有 B 第 8 章。",
  "checked": {
   "date": "2026-11-22",

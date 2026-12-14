@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf"
    ],
-   "why": "节点现有英文资源就是 6.042J 的课程讲义，也就是这本书；作者在 MIT 站点放的 2018 年版全书 PDF 有到节的完整目录，直接照抄。"
+   "why": "The node's existing English learning resource is the course notes for 6.042J, which is this book; the 2018 full-book PDF hosted by the authors on the MIT site has a complete TOC down to sections, which is transcribed directly."
   }
  ],
  "outline": [
@@ -264,7 +264,7 @@
  ],
  "coverage": [
   {
-   "topic": "归纳",
+   "topic": "Induction",
    "refs": [
     "A:5",
     "A:5.1",
@@ -273,26 +273,26 @@
    ]
   },
   {
-   "topic": "反证",
+   "topic": "Proof by Contradiction",
    "refs": [
     "A:1.8"
    ]
   },
   {
-   "topic": "不变式",
+   "topic": "Invariants",
    "refs": [
     "A:6.2",
     "A:6.3"
    ]
   },
   {
-   "topic": "等价关系",
+   "topic": "Equivalence Relations",
    "refs": [
     "A:10.10"
    ]
   },
   {
-   "topic": "偏序",
+   "topic": "Partial Orders",
    "refs": [
     "A:10.6",
     "A:10.7",
@@ -302,7 +302,7 @@
    ]
   },
   {
-   "topic": "递推",
+   "topic": "Recurrence Relations",
    "refs": [
     "A:22",
     "A:22.3",
@@ -310,7 +310,7 @@
    ]
   },
   {
-   "topic": "结构化证明",
+   "topic": "Structured Proofs",
    "refs": [
     "A:7",
     "A:7.1",
@@ -318,7 +318,7 @@
    ]
   }
  ],
- "omitted": "同一本书里与节点简介无关的部/章未收：第 3 章 Logical Formulas、第 4 章 Mathematical Data Types（属逻辑与集合/函数节点）、第 8 章 Infinite Sets（属集合论节点）、第 9 章 Number Theory、第 11–13 章 Communication Networks 与 Simple Graphs、第 14–21 章（计数、生成函数、概率、随机游走）。第 10 章只收了 10.6–10.11 的关系部分，10.1–10.5（顶点度、路径、邻接矩阵、有向无环图与调度）与 10.12 References 未收。第 1 章的 1.10 References、其余各章的 References 小节也未收。",
+ "omitted": "Parts/chapters in the same book unrelated to the node summary were omitted: Chapter 3 Logical Formulas and Chapter 4 Mathematical Data Types (belong to logic and sets/functions nodes), Chapter 8 Infinite Sets (belongs to set theory node), Chapter 9 Number Theory, Chapters 11-13 Communication Networks and Simple Graphs, and Chapters 14-21 (counting, generating functions, probability, random walks). From Chapter 10, only 10.6-10.11 on relations were included, omitting 10.1-10.5 (vertex degrees, paths, adjacency matrices, DAGs and scheduling) and 10.12 References. Section 1.10 References in Chapter 1 and References subsections in other chapters were also omitted.",
  "notes": "OCW 6.042J（Fall 2010）的课程讲义与这本书是同一份教材，但 2010 版章节编号与 2018 版不同（例如 2010 版把“Relations and partial orders”排在 Part II 第 7 章），所以目录一律抄自作者在 MIT 站点维护的 2018 年版全书 PDF，url 仍指向节点现有的 OCW 课程页。",
  "checked": {
   "date": "2026-11-01",

@@ -12,7 +12,7 @@
     "https://link.springer.com/book/10.1007/978-3-642-37801-0",
     "https://link.springer.com/content/pdf/bfm:978-3-642-37801-0/1"
    ],
-   "why": "主来源换成本科/研究生教材（出版社公开的书前页目录，章 → 节 → 小节）：第 2 章的存储组织、线程级并行与处理器能耗，第 4 章并行程序性能分析（性能指标、加速比与效率、可扩展性、全局通信的渐近时间、并行计算模型、循环调度与分块），第 8 章线性方程组算法（高斯消元/LU、带状矩阵与 Poisson 离散、迭代法、共轭梯度、稀疏 Cholesky），正好覆盖数值工作负载、并行求解器、可扩展性、通信优化、能耗五个知识点。"
+   "why": "Switched primary source to an undergraduate/graduate textbook (publisher's public front-matter TOC, chapter -> section -> subsection): Chapter 2 on memory organization, thread-level parallelism, and processor energy consumption; Chapter 4 on parallel program performance analysis (performance metrics, speedup and efficiency, scalability, asymptotic time of global communication, parallel computation models, loop scheduling and tiling); Chapter 8 on algorithms for linear systems (Gaussian elimination/LU, banded matrices and Poisson discretization, iterative methods, conjugate gradient, sparse Cholesky). This covers all five knowledge points: numerical workloads, parallel solvers, scalability, communication optimization, and energy consumption."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://people.eecs.berkeley.edu/~demmel/cs267_Spr16/"
    ],
-   "why": "先修证据里的课程，保留它的逐讲表补教材没有的应用视角：模拟中的并行性与局部性、稠密线性代数、图划分、自动性能调优与 SpMV、结构网格、动态负载均衡。"
+   "why": "A course from the prerequisite evidence; its lecture-by-lecture schedule is kept to add application perspectives missing from the textbook: parallelism and locality in simulation, dense linear algebra, graph partitioning, autotuning and SpMV, structured grids, and dynamic load balancing."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
    "toc_urls": [
     "https://faculty.washington.edu/rjl/uwhpsc-coursera/"
    ],
-   "why": "节点现有英文学习资源（UW AMath 483/583 的公开讲义），保留它补“并行求解器”的可运行代码路径：OpenMP 与 MPI 的归约、收发、主从模式，以及 Poisson 问题、Jacobi 迭代与蒙特卡洛三个应用。"
+   "why": "Existing English learning resource for the node (public lecture notes for UW AMath 483/583), retained to supplement runnable code paths for \"parallel solvers\": OpenMP and MPI reductions, send/receive, master-worker patterns, and three applications (Poisson problem, Jacobi iteration, and Monte Carlo)."
   }
  ],
  "outline": [
@@ -277,7 +277,7 @@
  ],
  "coverage": [
   {
-   "topic": "数值工作负载",
+   "topic": "Numerical Workloads",
    "refs": [
     "A:8",
     "A:8.1",
@@ -289,7 +289,7 @@
    ]
   },
   {
-   "topic": "并行求解器",
+   "topic": "Parallel Solvers",
    "refs": [
     "A:8.3",
     "A:8.4",
@@ -301,7 +301,7 @@
    ]
   },
   {
-   "topic": "可扩展性",
+   "topic": "Scalability",
    "refs": [
     "A:4.2",
     "A:4.4",
@@ -311,7 +311,7 @@
    ]
   },
   {
-   "topic": "通信优化",
+   "topic": "Communication Optimization",
    "refs": [
     "A:4.3",
     "A:4.4",
@@ -320,15 +320,15 @@
    ]
   },
   {
-   "topic": "能耗",
+   "topic": "Energy Consumption",
    "refs": [
     "A:2.4",
     "A:2.4.2"
    ],
-   "note": "能耗只有教材里的一节（2.4.2 Energy Consumption of Processors，讲处理器的功耗与多核设计的关系）；CS267（2016）的讲次表和 LeVeque 的讲义目录里都没有能耗或能效的章节，所以这一项只能到节级，没有再往下的算法层内容。"
+   "note": "Energy consumption has only one section in the textbook (2.4.2 Energy Consumption of Processors, covering processor power and its relation to multicore design); neither the CS267 (2016) lecture schedule nor LeVeque's lecture notes TOC has chapters on energy or power efficiency, so this item can only go down to the section level without further algorithmic-level content."
   }
  ],
- "omitted": "A 只收第 2、4、8 章：第 1、3 章（导论与编程模型）、第 5–6 章（MPI 与线程编程，见 C.5.1）、第 7 章（GPU，见 C.5.2）；第 2 章的互连网络、路由与交换、缓存一致性等节，以及第 4 章的 PRAM/BSP/LogP 三级小节未收。B 里没收：第 1 讲 Introduction、第 8 讲 UPC、第 9–11 讲（云计算与大数据、NERSC 与 Knights Landing、CUDA/OpenCL 入门）、第 14 讲 Graph Partitioning、第 18–22 讲（并行图算法、模式架构并行软件、FFT、气候建模、科学软件生态）、第 25 讲 N 体层次方法与第 24、27、28 讲的应用领域专题。C 里只收“并行计算”与“应用”两节，未收 Python、Fortran、Shell、版本控制、虚拟机与调试等语言与工具章节，也没有再收“杂项”（计时、BLAS/LAPACK）一节。",
+ "omitted": "From A, only Chapters 2, 4, and 8 were included: Chapters 1 and 3 (introduction and programming models), Chapters 5-6 (MPI and threaded programming, see C.5.1), and Chapter 7 (GPU, see C.5.2); sections in Chapter 2 on interconnection networks, routing and switching, cache coherence, and third-level subsections in Chapter 4 on PRAM/BSP/LogP were omitted. From B, omitted were Lecture 1 Introduction, Lecture 8 UPC, Lectures 9-11 (cloud computing and big data, NERSC and Knights Landing, intro to CUDA/OpenCL), Lecture 14 Graph Partitioning, Lectures 18-22 (parallel graph algorithms, pattern-based parallel software architecture, FFT, climate modeling, scientific software ecosystem), Lecture 25 N-body hierarchical methods, and domain-specific application lectures 24, 27, 28. From C, only \"Parallel Computing\" and \"Applications\" were included; language and tooling chapters (Python, Fortran, Shell, version control, VMs, debugging) and \"Miscellaneous\" (timing, BLAS/LAPACK) were omitted.",
  "notes": "本轮按第二轮第 2 条做法换源。先试第 1 条：CS267 的讲次页只给幻灯片链接（Lectures/*_4pp.pdf，是 PPT 导出的幻灯片），LeVeque 的讲义目录页是 Sphinx 生成的整站目录、把每一小节标题平铺，两者都没有可当“节标题”的稳定层级；于是把主来源换成教材第 2/4/8 章，两个原有来源降为补充分支。C 的分支标题是 LeVeque 目录页上的小节名，其下条目按原目录层次照抄，最内层没有编号，ref 留空，coverage 用 C:#1、C:#2 指分支序号；原目录里的拼写错误 paralellism 按原文保留。",
  "checked": {
   "date": "2026-11-01",

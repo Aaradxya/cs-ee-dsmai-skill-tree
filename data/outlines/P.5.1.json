@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://developer.mozilla.org/en-US/docs/Learn_web_development"
    ],
-   "why": "节点“现有英文学习资源”就是它；整页带完整模块目录（Getting started / Core / Extension modules），从浏览器如何加载页面、HTML/CSS/JS、客户端 API、表单、工具链一直到服务端（Django/Express）和可访问性，正好对上 HTTP 应用、前后端、API、浏览器、服务端与可访问性。"
+   "why": "This is the node's \"existing English learning resource\"; the full page carries a complete module TOC (Getting started / Core / Extension modules) running from how browsers load pages, HTML/CSS/JS, client-side APIs, forms, and toolchains through server-side development (Django/Express) and accessibility, matching HTTP applications, frontend/backend, APIs, browsers, servers, and accessibility."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
     "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
     "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
    ],
-   "why": "补“认证集成”：A 的 Learn 路径只在 Django 教程里带一节 Sessions framework、一节 Authentication and permissions，HTTP 层的认证方案、Cookie 与会话、跨源请求与 CORS 都没有独立章节，用 MDN 自己的 HTTP 指南补齐（同一家官方文档，页面有 In this article 小节可照抄）。"
+   "why": "Supplements \"authentication integration\": A's Learn path only includes one section on Sessions framework and one on Authentication and permissions inside the Django tutorial, without standalone chapters on HTTP authentication schemes, cookies and sessions, or cross-origin requests and CORS; MDN's own HTTP guide is used to fill the gap (same official documentation, with \"In this article\" subsections directly transcribable)."
   }
  ],
  "outline": [
@@ -558,23 +558,23 @@
  ],
  "coverage": [
   {
-   "topic": "HTTP应用",
+   "topic": "HTTP Applications",
    "refs": [
     "A:#1",
     "A:#5",
     "A:#10",
     "A:#12"
    ],
-   "note": "A:#1 的 How the web works / How browsers load websites 讲从请求到渲染的全过程；A:#5 的 Network requests、JSON 讲用 fetch 取数据；A:#10 的 Sending form data 讲表单提交；A:#12 的 Client-server overview 讲请求-响应模型。"
+   "note": "How the web works / How browsers load websites in A:#1 covers the full process from request to rendering; Network requests and JSON in A:#5 cover fetching data with fetch; Sending form data in A:#10 covers form submission; Client-server overview in A:#12 covers the request-response model."
   },
   {
-   "topic": "前后端",
+   "topic": "Frontend and Backend",
    "refs": [
     "A:#5",
     "A:#11",
     "A:#12"
    ],
-   "note": "A:#5 JavaScript 是浏览器端；A:#11 客户端工具链与部署；A:#12 服务端（Django/Express）与路由、控制器。"
+   "note": "A:#5 JavaScript is browser-side; A:#11 is client-side tooling and deployment; A:#12 is server-side (Django/Express) with routing and controllers."
   },
   {
    "topic": "API",
@@ -583,42 +583,42 @@
     "A:#9",
     "A:#12"
    ],
-   "note": "A:#8 客户端 Web API（第三方 API、客户端存储），A:#9 异步 JavaScript（Promise、Worker）是调用 API 的基础，A:#12 的服务端路由即自己写 API。"
+   "note": "A:#8 client-side Web APIs (third-party APIs, client-side storage), A:#9 asynchronous JavaScript (Promises, Workers) as the foundation for calling APIs, and server-side routing in A:#12 for building APIs oneself."
   },
   {
-   "topic": "浏览器",
+   "topic": "Browsers",
    "refs": [
     "A:#1",
     "A:#7",
     "A:#4"
    ],
-   "note": "A:#1 How browsers load websites 讲解析与渲染；A:#7 可访问性工具（含开发者工具中的可访问性检查）；A:#4 响应式设计与媒体查询是浏览器视口相关。"
+   "note": "A:#1 How browsers load websites covers parsing and rendering; A:#7 accessibility tools (including accessibility inspection in developer tools); A:#4 responsive design and media queries relate to browser viewports."
   },
   {
-   "topic": "服务端",
+   "topic": "Server Side",
    "refs": [
     "A:#12"
    ]
   },
   {
-   "topic": "认证集成",
+   "topic": "Authentication Integration",
    "refs": [
     "B:#1",
     "B:#2",
     "B:#3",
     "A:#12"
    ],
-   "note": "A 的 Learn 路径只有 Django 教程里的 Sessions framework、Authentication and permissions、Django security；HTTP 认证方案、Cookie 与会话、同源策略/CORS 由 B 补（B 是 MDN 的 HTTP 指南单页，不属于 Learn 学习路径）。JWT 这类令牌方案在 A、B 里都没有独立章节，只在 B 的认证方案表里以 Bearer/OAuth 2.0 一行带过。"
+   "note": "A's Learn path only has Sessions framework, Authentication and permissions, and Django security in the Django tutorial; HTTP authentication schemes, cookies and sessions, and Same-Origin Policy/CORS are supplemented by B (B is MDN's standalone HTTP guide page, not part of the Learn path). Token-based schemes like JWT have no standalone chapter in either A or B, appearing only as a single line for Bearer/OAuth 2.0 in B's authentication scheme table."
   },
   {
-   "topic": "可访问性",
+   "topic": "Accessibility",
    "refs": [
     "A:#7"
    ],
-   "note": "A:#7 整个模块（含 WAI-ARIA、Accessible HTML、Accessible CSS and JS、移动端可访问性）；React 模块里还有一节 React accessibility 未单列。"
+   "note": "All of module A:#7 (including WAI-ARIA, Accessible HTML, Accessible CSS and JS, mobile accessibility); the React module also has a React accessibility section not listed separately."
   }
  ],
- "omitted": "A 未收：Getting started 下的 Environment setup、Your first website、Soft skills 三个模块，Core 下的 CSS text styling、Design for developers、Version control，Extension 下的 Advanced JavaScript objects、Web performance、Testing，以及各模块的 Test: / Challenge: 练习页和 Design for developers。B 未收 HTTP 指南的其它页面（Overview of HTTP、HTTP messages、Status codes、HTTP caching、Content Security Policy、Strict-Transport-Security 等）。",
+ "omitted": "From A, omitted: Environment setup, Your first website, and Soft skills modules under Getting started; CSS text styling, Design for developers, and Version control under Core; Advanced JavaScript objects, Web performance, and Testing under Extension; as well as Test: / Challenge: exercise pages and Design for developers across modules. From B, other pages of the HTTP guide (Overview of HTTP, HTTP messages, Status codes, HTTP caching, Content Security Policy, Strict-Transport-Security, etc.) were omitted.",
  "notes": "A 的目录就是 Learn web development 页面上那棵模块树（页面右侧 Filter sidebar 全量列出模块与每一课），原文没有页码也没有章节编号，只有 Django/Express 教程带 “8:”、“11:” 这种课次编号，所以我只在那几条填了 ref，其余留空，分支/条目层级按 sidebar 的缩进还原（模块 → 课 → 子课）。MDN 现在的 Learn 已改成 Getting started / Core modules / Extension modules 三段式，节点 resource 里描述的老结构（HTML、CSS、JS 核心模块 + Extensions 的 Server-side programming）仍能一一对上：Core 里有 HTML/CSS/JS 三个模块，Extension modules 里有 Server-side websites。B 的三个页面都是 MDN 官方指南页，用它们的 In this article 小节当 items。",
  "checked": {
   "date": "2026-11-01",

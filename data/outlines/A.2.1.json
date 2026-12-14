@@ -12,7 +12,7 @@
     "https://link.springer.com/content/pdf/bfm:978-3-031-38747-0/1",
     "https://link.springer.com/book/10.1007/978-3-031-38747-0"
    ],
-   "why": "节点“现有英文学习资源”就是这本书（作者官方站点 www.statlearning.com 免费提供 R 版与 Python 版全书 PDF）。这里抄的是出版社公开的 Python 版（2023）前置页里的完整目录，章到小节齐全，正好覆盖本节点：第 2 章学习设置与偏差-方差、第 3–4 章回归与分类、第 5–6 章模型评估/选择与正则化、第 7–9 章非线性、树与集成、SVM、第 12 章无监督学习（PCA、矩阵补全、k-means 与层次聚类）。"
+   "why": "This is the node's \"existing English learning resource,\" this book (both R and Python full-book PDFs are freely available on the authors' official site www.statlearning.com). Transcribed here is the complete TOC from the publisher's public front matter of the Python edition (2023), complete from chapters down to subsections, covering this node: Chapter 2 statistical learning setup and bias-variance, Chapters 3-4 regression and classification, Chapters 5-6 model assessment/selection and regularization, Chapters 7-9 nonlinearity, trees and ensembles, SVM, and Chapter 12 unsupervised learning (PCA, matrix completion, k-means, and hierarchical clustering)."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://pages.cs.wisc.edu/~jerryzhu/pub/ssl_survey.pdf"
    ],
-   "why": "补半监督学习：主来源 A（ISLR）只有监督与无监督两分（见 A:2.1.4），完全没有半监督内容。这是半监督领域最常被引用的免费综述（威斯康星大学技术报告 TR 1530，作者本人页面发布的 2008 更新版），开头是概念问答（什么算半监督、什么时候无标注数据才有用），后面按方法家族分类，可作为这个知识点的导览。"
+   "why": "Supplements semi-supervised learning: primary source A (ISLR) only splits into supervised and unsupervised (see A:2.1.4) with no semi-supervised content at all. This is the most widely cited free survey in semi-supervised learning (University of Wisconsin technical report TR 1530, 2008 updated version on the author's own page), opening with conceptual Q&A (what counts as semi-supervised, when unlabeled data actually helps) and then classifying by method family, serving as a guide map for this knowledge point."
   }
  ],
  "outline": [
@@ -535,35 +535,35 @@
  ],
  "coverage": [
   {
-   "topic": "回归",
+   "topic": "Regression",
    "refs": [
     "A:3",
     "A:7",
     "A:6"
    ],
-   "note": "A:3 线性回归（简单/多元、系数估计与显著性、交互项与非线性变换、与 KNN 对比）；A:7 超越线性（多项式、阶梯函数、基函数、样条、局部回归、GAM）；A:6 是回归的模型选择与正则化（子集选择、岭回归/Lasso）。"
+   "note": "A:3 linear regression (simple/multiple, coefficient estimation and significance, interaction terms and nonlinear transformations, comparison with KNN); A:7 moving beyond linearity (polynomials, step functions, basis functions, splines, local regression, GAMs); A:6 covers model selection and regularization for regression (subset selection, ridge/Lasso)."
   },
   {
-   "topic": "分类",
+   "topic": "Classification",
    "refs": [
     "A:4",
     "A:8",
     "A:9"
    ],
-   "note": "A:4 逻辑回归、LDA/QDA、朴素贝叶斯、GLM 与分类方法比较；A:8 树与集成（决策树、bagging、随机森林、提升）；A:9 SVM（最大间隔、软间隔、核）。"
+   "note": "A:4 logistic regression, LDA/QDA, naive Bayes, GLMs, and comparison of classification methods; A:8 trees and ensembles (decision trees, bagging, random forests, boosting); A:9 SVMs (maximal margin, soft margin, kernels)."
   },
   {
-   "topic": "聚类",
+   "topic": "Clustering",
    "refs": [
     "A:12.4",
     "A:12.4.1",
     "A:12.4.2",
     "A:12.4.3"
    ],
-   "note": "K 均值、层次聚类与聚类中的实际问题。"
+   "note": "K-means, hierarchical clustering, and practical issues in clustering."
   },
   {
-   "topic": "降维",
+   "topic": "Dimensionality Reduction",
    "refs": [
     "A:12.2",
     "A:12.2.1",
@@ -572,19 +572,19 @@
     "A:12.2.4",
     "A:6.3"
    ],
-   "note": "A:12.2 主成分分析（主成分是什么、解释、方差解释比例、其它用途）；A:6.3 把降维当作有监督学习的预处理（主成分回归、偏最小二乘）。"
+   "note": "A:12.2 principal component analysis (what principal components are, interpretation, proportion of variance explained, other uses); A:6.3 treats dimensionality reduction as preprocessing for supervised learning (principal components regression, partial least squares)."
   },
   {
-   "topic": "表示",
+   "topic": "Representation",
    "refs": [
     "A:12.2",
     "A:6.3",
     "A:12.3"
    ],
-   "note": "ISLR 讲的“表示”是线性的低维表示：主成分（A:12.2）、主成分回归/偏最小二乘（A:6.3）、矩阵补全得到的隐因子表示（A:12.3）。非线性表示学习（学到的特征、深度表示）不在 ISLR 范围，属节点 A.2.3 的深度学习资源（该书第 10 章也未收，见 omitted）。"
+   "note": "The \"representations\" covered in ISLR are linear low-dimensional representations: principal components (A:12.2), principal components regression / partial least squares (A:6.3), and latent factor representations from matrix completion (A:12.3). Nonlinear representation learning (learned features, deep representations) is outside ISLR's scope and belongs to the deep learning resources in node A.2.3 (Chapter 10 of ISLR is also omitted; see omitted)."
   },
   {
-   "topic": "特征工程",
+   "topic": "Feature Engineering",
    "refs": [
     "A:3.3",
     "A:6.1",
@@ -592,10 +592,10 @@
     "A:7.3",
     "A:7.4"
    ],
-   "note": "ISLR 没有单独讲“特征工程”的章；与特征构造/筛选直接相关的是：A:3.3 类别变量编码（哑变量）、交互项与非线性变换，A:6.1 子集选择与 A:6.2 收缩（变量筛选与正则），A:7.3 基函数与 A:7.4 回归样条（手工构造特征的系统做法）。"
+   "note": "ISLR has no standalone chapter on \"feature engineering\"; directly relevant to feature construction/selection are: A:3.3 encoding categorical variables (dummy variables), interaction terms, and nonlinear transformations; A:6.1 subset selection and A:6.2 shrinkage (variable selection and regularization); A:7.3 basis functions and A:7.4 regression splines (systematic approaches to manual feature construction)."
   },
   {
-   "topic": "学习设置",
+   "topic": "Learning Settings",
    "refs": [
     "A:2.1.4",
     "A:2.1.5",
@@ -603,20 +603,20 @@
     "A:2.2.2",
     "A:5.1"
    ],
-   "note": "A:2.1.4 监督与无监督之分，A:2.1.5 回归与分类问题之分，A:2.2 模型精度的评估（拟合质量、偏差-方差权衡、分类情形），A:5.1 交叉验证作为评估/选择流程。"
+   "note": "A:2.1.4 supervised vs. unsupervised, A:2.1.5 regression vs. classification, A:2.2 assessing model accuracy (quality of fit, bias-variance trade-off, classification setting), A:5.1 cross-validation as an evaluation/selection procedure."
   },
   {
-   "topic": "半监督学习",
+   "topic": "Semi-Supervised Learning",
    "refs": [
     "B:#1",
     "B:#2",
     "B:#3",
     "B:#4"
    ],
-   "note": "节点标题含“半监督”，但简介的知识点清单里没有它，主来源 A 也完全不涉及（A:2.1.4 只有二分）。补充分支 B 给出半监督的概念问答（B:#1）、生成式模型（B:#2）、自训练（B:#3）、协同训练/多视图（B:#4）。B 是研究生层次的文献综述，只用于这一块，入门层若要更轻的读法可先只读 B:#1。"
+   "note": "The node title includes 'semi-supervised', but the overview's topic list omits it and primary source A does not cover it at all (A:2.1.4 only has binary classification). Supplementary branch B provides semi-supervised Q&A (B:#1), generative models (B:#2), self-training (B:#3), and co-training/multi-view (B:#4). B is a graduate-level literature survey used only for this piece; for a lighter introductory reading, start with B:#1."
   }
  ],
- "omitted": "A（ISLP 2nd ed.）未收：第 1 章 Introduction（统计学习领域综述，不含方法）、第 10 章 Deep Learning（讲神经网络、CNN、RNN —— 属节点 A.2.3）、第 11 章 Survival Analysis and Censored Data（生存分析，不在本节点简介内）、第 13 章 Multiple Testing（多重检验，属统计推断节点）；以及各章的 Lab 小节（2.3、3.6、4.7、5.3、6.5、7.8、8.3、9.6、10.9、11.8、12.5）与 Exercises、Index。第 3、4、7、8、9 章的小节没有展开到第三层（第三层只用在 2.1、2.2、5.1、6.1–6.4、12.2、12.4），否则叶子会超过 80。B 只收前四章（FAQ、生成式模型、自训练、协同训练/多视图），其后的避免稠密区域改动、图方法、类别比例、计算学习理论、结构化输出、相关领域等章节都是研究性内容，超出 D1 入门层。",
+ "omitted": "Omitted from A (ISLP 2nd ed.): Chapter 1 Introduction (field overview without methods), Chapter 10 Deep Learning (neural networks, CNNs, RNNs -- node A.2.3), Chapter 11 Survival Analysis and Censored Data (not in node summary), Chapter 13 Multiple Testing (statistical inference node); as well as chapter Lab subsections (2.3, 3.6, 4.7, 5.3, 6.5, 7.8, 8.3, 9.6, 10.9, 11.8, 12.5), Exercises, and Index. Subsections of Chapters 3, 4, 7, 8, and 9 were not expanded to a third level (third level was used only for 2.1, 2.2, 5.1, 6.1-6.4, 12.2, 12.4) to keep leaf count under 80. From B, only the first four chapters (FAQ, generative models, self-training, co-training/multiview) were included; subsequent chapters on avoiding dense regions, graph methods, class proportions, computational learning theory, structured output, and related areas are research-level topics beyond D1 introductory level.",
  "notes": "两个实现细节：(1) 出版社的 R 版前置页 PDF（bfm:978-1-0716-1418-1）目录里 fi/ff/ffi 连字被抽成空字符或 \\x0e（“Classi cation”“Estimating the Coe cients”），核对必然对不上，因此改用同一套书的 Python 版（2023）前置页 PDF，它抽取得干净；两版目录结构一致。(2) 即便如此，第 8、9 章的章标题在 PDF 里抽成 “T ree-Based Methods”“Support V ector Machines”，所以同时把出版社的书目页（book/10.1007/978-3-031-38747-0）放进 toc_urls，章标题以书目页为准。节点原资源写的是 R/Python 两版，这里选 Python 版（2023）作为主来源。",
  "checked": {
   "date": "2026-11-01",

@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://gameenginebook.com/toc.html"
    ],
-   "why": "作者官方站上的完整目录（章→节两层，同时列 3rd/4th edition，这里按 4th 抄）；本书是游戏引擎课程的公认标准教材，章节正好覆盖游戏循环、输入、调试工具、渲染、动画、碰撞与刚体、玩法对象与运行时系统、资源与文件系统。"
+   "why": "Complete TOC on the author's official site (two levels: chapter -> section, listing both 3rd and 4th editions; transcribed here from the 4th edition). This book is the recognized standard textbook for game engine courses, and its chapters cover the game loop, input, debugging tools, rendering, animation, collision and rigid bodies, gameplay objects and runtime systems, and resources and file systems."
   },
   {
    "key": "B",
@@ -22,7 +22,7 @@
    "toc_urls": [
     "http://graphics.cs.cmu.edu/courses/15-466-f25/"
    ],
-   "why": "补两个 A 里没有专门章节的点：ECS（实体-组件-系统）范式，以及试玩测试（playtest）的具体做法；CMU 这门课也是本节点的英文主学习资源（免费课程站）。"
+   "why": "Supplements two points that lack dedicated chapters in A: the ECS (Entity-Component-System) paradigm and concrete playtesting practices; this CMU course is also the node's primary English learning resource (free course site)."
   }
  ],
  "outline": [
@@ -430,7 +430,7 @@
  ],
  "coverage": [
   {
-   "topic": "游戏循环与实时模拟",
+   "topic": "Game Loops and Real-Time Simulation",
    "refs": [
     "A:8",
     "A:8.1",
@@ -440,7 +440,7 @@
    ]
   },
   {
-   "topic": "游戏对象与组件架构",
+   "topic": "Game Object and Component Architectures",
    "refs": [
     "A:16.2",
     "A:17.1",
@@ -449,7 +449,7 @@
    ]
   },
   {
-   "topic": "输入与相机",
+   "topic": "Input and Cameras",
    "refs": [
     "A:9",
     "A:9.1",
@@ -459,7 +459,7 @@
    ]
   },
   {
-   "topic": "碰撞检测与物理",
+   "topic": "Collision Detection and Physics",
    "refs": [
     "A:14",
     "A:14.3",
@@ -468,7 +468,7 @@
    ]
   },
   {
-   "topic": "动画与渲染管线集成",
+   "topic": "Animation and Rendering Pipeline Integration",
    "refs": [
     "A:13",
     "A:13.9",
@@ -478,7 +478,7 @@
    ]
   },
   {
-   "topic": "资源管线与引擎架构",
+   "topic": "Asset Pipelines and Engine Architecture",
    "refs": [
     "A:1.5",
     "A:1.6",
@@ -487,7 +487,7 @@
    ]
   },
   {
-   "topic": "玩法编程与调试工具",
+   "topic": "Gameplay Programming and Debugging Tools",
    "refs": [
     "A:17.6",
     "A:17.8",
@@ -499,7 +499,7 @@
    ]
   }
  ],
- "omitted": "未收：第 2–4 章（版本控制与工具、游戏软件工程基础、并发编程）、第 5 章（游戏用三维数学，属 M.3.1/M.4.1）、第 6 章（引擎支撑系统：内存/容器/字符串）、第 12 章（光照与后处理，偏渲染效果而非管线集成）、第 15 章（音频）、第 18 章（其余系统概述），以及同页列出的 3rd edition 目录（结构重复，只抄 4th）。这些章要么与简介的七个知识点没有直接对应，要么是更底层的系统/数学内容。",
+ "omitted": "Omitted: Chapters 2-4 (version control and tools, game software engineering basics, concurrent programming), Chapter 5 (3D math for games, belongs to M.3.1/M.4.1), Chapter 6 (engine support systems: memory/containers/strings), Chapter 12 (lighting and post-processing, rendering effects rather than pipeline integration), Chapter 15 (audio), Chapter 18 (overview of remaining systems), and the 3rd edition TOC listed on the same page (duplicate structure, only 4th edition copied). These chapters either do not directly map to the seven topics in the summary or are lower-level systems/math content.",
  "notes": "主来源是作者 Jason Gregory 的官方站（gameenginebook.com/toc.html），页面同时给 4th 与 3rd edition 目录，本文件按 4th edition 抄（章号与 3rd 不完全相同，例如 3rd 里 “Tools and the Asset Pipeline” 是 1.7，4th 是 1.6，这里已按 4th 写）。补充分支 B 只取 CMU 15-466/666（Fall 2025）日程里两次课的主题，用来补 ECS 与 playtest 两个 A 没有专门小节的知识点；该课程页本身只有“每次课一个主题”的粒度，不适合做章→节主来源。自查时 check_outlines.py 会额外报 'unknown skill id'：output/skilltree.json 里还没有新增的 P.5.5（目前 201 个技能，P.5.x 只有 P.5.1–P.5.4），这不是导览图的问题，需要主代理重新生成技能表。",
  "checked": {
   "date": "2026-11-01",

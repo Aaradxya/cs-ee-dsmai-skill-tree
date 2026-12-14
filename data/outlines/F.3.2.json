@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cs.utexas.edu/~bornholt/courses/cs345h-24sp/schedule/"
    ],
-   "why": "节点现有英文资源；Schedule 页逐讲列出主题：Semantics via Interpreters、Transition Systems、IMP 的操作语义、公理语义与 Hoare 逻辑、STLC 与类型安全、System F，与“操作/公理语义 + 类型安全”直接对应。"
+   "why": "Existing English learning resource for the node; the Schedule page lists lecture-by-lecture topics: Semantics via Interpreters, Transition Systems, operational semantics of IMP, axiomatic semantics and Hoare logic, STLC and type safety, and System F, directly matching \"operational/axiomatic semantics + type safety.\""
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.cl.cam.ac.uk/teaching/1112/DenotSem/dens-notes-bw.pdf"
    ],
-   "why": "换源后补指称语义：原来源是 Nielson《Semantics with Applications》的课程站镜像 PDF，作者与出版社的官方下载页（daimi.au.dk / cs.au.dk 的 Wiley_book）都已 404，按本轮要求换掉。剑桥 Computer Laboratory 这门课的官方讲义（Pitts 等编写，1997–2012）有完整的章→节目录，从指称语义的基本例子、最小不动点与论域构造一路讲到 PCF 的指称语义与操作/指称语义的对应，比原来的单章更细。"
+   "why": "Supplementing denotational semantics after replacing the source: the previous source was a course-site mirror PDF of Nielson's Semantics with Applications, whose official download pages from the author and publisher (daimi.au.dk / cs.au.dk Wiley_book) both return 404 and were removed per this round's rules. The official lecture notes for this Cambridge Computer Laboratory course (written by Pitts et al., 1997-2012) have a complete chapter -> section TOC running from basic examples of denotational semantics, least fixed points, and domain construction through the denotational semantics of PCF and the correspondence between operational and denotational semantics, in finer detail than the original single chapter."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://eecs390.github.io/notes/"
    ],
-   "why": "补子类型：A 讲到 System F 就停了，没有子类型。EECS 390 的 Formal Type Systems 一节有 Subtyping、Top 类型、函数子类型（协变/逆变）与完整类型规则，层次正合适。"
+   "why": "Supplements subtyping: A stops at System F without subtyping. EECS 390's Formal Type Systems section covers Subtyping, Top type, function subtyping (covariance/contravariance), and complete typing rules at an appropriate level."
   },
   {
    "key": "D",
@@ -47,7 +47,7 @@
    "toc_urls": [
     "http://adam.chlipala.net/cpdt/cpdt.pdf"
    ],
-   "why": "补依赖类型：A、C 都不涉及依赖类型。MIT Press 授权作者长期免费发布的教材，第 6、8 章从子集类型讲到长度索引列表、依赖模式匹配与依赖类型红黑树。"
+   "why": "Supplements dependent types: neither A nor C covers dependent types. Textbook freely distributed long-term by the author with MIT Press permission, whose Chapters 6 and 8 progress from subset types to length-indexed lists, dependent pattern matching, and dependently typed red-black trees."
   }
  ],
  "outline": [
@@ -366,7 +366,7 @@
  ],
  "coverage": [
   {
-   "topic": "操作语义",
+   "topic": "Operational Semantics",
    "refs": [
     "A:#2",
     "A:#3",
@@ -374,7 +374,7 @@
    ]
   },
   {
-   "topic": "指称语义",
+   "topic": "Denotational Semantics",
    "refs": [
     "B:1",
     "B:1.1",
@@ -385,26 +385,26 @@
    ]
   },
   {
-   "topic": "公理语义",
+   "topic": "Axiomatic Semantics",
    "refs": [
     "A:#4"
    ]
   },
   {
-   "topic": "类型安全",
+   "topic": "Type Safety",
    "refs": [
     "A:#5",
     "A:#6"
    ]
   },
   {
-   "topic": "子类型",
+   "topic": "Subtyping",
    "refs": [
     "C:#1"
    ]
   },
   {
-   "topic": "依赖类型",
+   "topic": "Dependent Types",
    "refs": [
     "D:6",
     "D:8",
@@ -413,7 +413,7 @@
    ]
   }
  ],
- "omitted": "主来源 CS 345H 共 24 次课，只收了 7 讲：Functional Programming/ADTs、Rosette、Dafny、线性类型与 Rust 属实现工具与 F.3.1 范围，CompCert 与“Trusting trust”是阅读讨论（形式化验证与可信计算基，属 F.3.4），项目与习题课未收。补充来源 B（剑桥讲义）只取第 1、2、3、6、7 章：第 4 章 Scott 归纳、第 8 章完全抽象（full abstraction）是研究生层次的进阶专题，第 5 章 PCF 只是第 6 章的语法预备。补充来源 D 只取第 6、8 章。",
+ "omitted": "Out of 24 classes in primary source CS 345H, only 7 lectures were included: Functional Programming/ADTs, Rosette, Dafny, linear types and Rust belong to implementation tools and F.3.1 scope, while CompCert and \"Trusting trust\" are reading discussions (formal verification and trusted computing base, belonging to F.3.4); projects and exercise sessions were omitted. From supplementary source B (Cambridge notes), only Chapters 1, 2, 3, 6, and 7 were taken: Chapter 4 Scott induction and Chapter 8 full abstraction are graduate-level advanced topics, and Chapter 5 PCF is merely syntactic preparation for Chapter 6. From supplementary source D, only Chapters 6 and 8 were taken.",
  "notes": "本轮按要求换掉了 Nielson《Semantics with Applications》的镜像 PDF（faculty.sist.shanghaitech.edu.cn 上的课程站副本）：作者与出版社的官方下载页 daimi.au.dk/~bra8130/Wiley_book/wiley.html、cs.au.dk/~bra8130/ 都已 404，Springer 的书籍页（link.springer.com/book/10.1007/978-1-84628-692-6）只有章级目录、章页也不列小节，无法给到 5.1–5.4 这一层，因此换成剑桥 Computer Laboratory 的官方课程讲义（目录在第 3–4 页，章节细到 2.1.1 三级）。B 的第 2 章按原文保留 2.1.1/2.1.2、2.3.1/2.3.2 第三层小节。CS 345H 的 schedule 页只有日期与主题、无讲次号，A 的分支 ref 留空；C 是 Sphinx 讲义、无编号，coverage 用 C:#1；D 用 CPDT 原章号。",
  "checked": {
   "date": "2026-11-01",

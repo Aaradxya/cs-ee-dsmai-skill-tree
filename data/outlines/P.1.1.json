@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://docs.python.org/3/tutorial/"
    ],
-   "why": "节点现有中文资源（Python 官方中文教程）就是它的译本；官方教程按变量/数据类型、控制流、函数、模块、输入输出、异常分章分节，正好覆盖简介里的知识点，且语言权威、持续维护。"
+   "why": "The node's existing Chinese resource (the official Chinese Python tutorial) is a translation of this; the official tutorial organizes chapters and sections by variables/data types, control flow, functions, modules, I/O, and exceptions, covering the knowledge points in the overview with authoritative, continuously maintained language."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://cs50.harvard.edu/x/2025/shorts/"
    ],
-   "why": "补“调试”：官方教程只讲语法错误、异常与清理动作，不讲断点、单步执行和调用栈；节点现有英文资源 CS50x 的短片正是一套逐主题的调试演示。"
+   "why": "Supplements \"debugging\": the official tutorial only covers syntax errors, exceptions, and clean-up actions without breakpoints, single-stepping, or call stacks; the short videos of the node's existing English resource CS50x provide a topic-by-topic debugging demonstration."
   }
  ],
  "outline": [
@@ -287,14 +287,14 @@
  ],
  "coverage": [
   {
-   "topic": "变量",
+   "topic": "Variables",
    "refs": [
     "A:3.1",
     "A:3.1.1"
    ]
   },
   {
-   "topic": "控制流",
+   "topic": "Control Flow",
    "refs": [
     "A:4",
     "A:4.1",
@@ -306,14 +306,14 @@
    ]
   },
   {
-   "topic": "函数",
+   "topic": "Functions",
    "refs": [
     "A:4.8",
     "A:4.9"
    ]
   },
   {
-   "topic": "模块",
+   "topic": "Modules",
    "refs": [
     "A:6",
     "A:6.1",
@@ -323,7 +323,7 @@
    ]
   },
   {
-   "topic": "基本数据类型",
+   "topic": "Primitive Data Types",
    "refs": [
     "A:3.1.1",
     "A:3.1.2",
@@ -335,7 +335,7 @@
    ]
   },
   {
-   "topic": "输入输出",
+   "topic": "Input / Output",
    "refs": [
     "A:7",
     "A:7.1",
@@ -343,7 +343,7 @@
    ]
   },
   {
-   "topic": "调试",
+   "topic": "Debugging",
    "refs": [
     "A:8",
     "A:8.1",
@@ -354,7 +354,7 @@
    ]
   }
  ],
- "omitted": "官方教程里与节点无关的章没收：1. Whetting Your Appetite（导语）、2. Using the Python Interpreter（装解释器与交互模式）、9. Classes（属节点 P.1.2 面向对象程序设计）、10. Brief Tour of the Standard Library、11. Virtual Environments and Packages、12. What Now?，以及各章末尾的习题与术语表。",
+ "omitted": "Chapters in the official tutorial unrelated to the node were omitted: 1. Whetting Your Appetite (intro), 2. Using the Python Interpreter (installation and interactive mode), 9. Classes (belongs to node P.1.2 Object-Oriented Programming), 10. Brief Tour of the Standard Library, 11. Virtual Environments and Packages, 12. What Now?, as well as end-of-chapter exercises and glossary.",
  "notes": "CS50x 的调试短片只演示调试器操作，不讲“如何设计可调试的程序”，所以“调试”同时引了官方教程第 8 章（语法错误、异常与清理动作）。教程第 2 章（解释器/交互模式）没收，但零基础读者第一天就要用到，主代理可考虑在节点资源里保留。",
  "checked": {
   "date": "2026-11-01",

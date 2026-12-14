@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://textbook.cs161.org/principles/principles.html"
    ],
-   "why": "节点现有英文资源就是这本教材；第 1 章 Security Principles 按 1.1–1.13 逐条列出安全设计原则，从威胁模型、安全经济学一路到最小权限、完全中介与 TCB，正是 D1 层要背下来的“安全原理”清单。"
+   "why": "This textbook is the node's existing English learning resource; Chapter 1 Security Principles lists security design principles item-by-item in 1.1-1.13, running from threat models and security economics through least privilege, complete mediation, and TCB—the exact \"security principles\" checklist to memorize at D1."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
     "https://www.cl.cam.ac.uk/~rja14/Papers/SE-03.pdf",
     "https://www.cl.cam.ac.uk/~rja14/Papers/SE-04.pdf"
    ],
-   "why": "补 CS161 第 1 章没有的语义基础：1.5 Definitions 给出机密性/完整性/可用性等术语的定义，第 3 章 Passwords 讲认证，第 4 章 Access Controls 讲授权与访问控制模型。作者把整书免费公开在剑桥主页，是这门课公认的教科书。"
+   "why": "Supplements semantic foundations absent from CS161 Chapter 1: 1.5 Definitions defines confidentiality/integrity/availability and related terms, Chapter 3 Passwords covers authentication, and Chapter 4 Access Controls covers authorization and access control models. The author makes the entire book freely public on his Cambridge homepage, and it is a recognized textbook for this course."
   }
  ],
  "outline": [
@@ -206,14 +206,14 @@
  ],
  "coverage": [
   {
-   "topic": "机密性/完整性/可用性",
+   "topic": "Confidentiality / Integrity / Availability",
    "refs": [
     "B:1.5"
    ],
-   "note": "B 第 1.5 节 Definitions 逐一定义机密性、完整性、可用性等术语；CS161 全书的 CIA 讨论散在密码学与网络各章，第 1 章没有定义。"
+   "note": "Section 1.5 Definitions of B defines confidentiality, integrity, availability, and related terms one by one; throughout CS161, discussions of CIA are scattered across the cryptography and networking chapters, with no definitions in Chapter 1."
   },
   {
-   "topic": "认证授权",
+   "topic": "Authentication and Authorization",
    "refs": [
     "B:3",
     "B:3.1",
@@ -221,40 +221,40 @@
     "B:4.1",
     "B:4.2"
    ],
-   "note": "认证看 B 第 3 章 Passwords（3.1 Basics 讲客户机/服务器如何互相认证）；授权看 B 第 4 章 Access Controls（4.1 说访问控制是整个计算机安全的重心，4.2 讲操作系统如何认证主体再中介访问）。"
+   "note": "For authentication, see B Chapter 3 Passwords (3.1 Basics explains how client and server mutually authenticate); for authorization, see B Chapter 4 Access Controls (4.1 states access control is the core of computer security, and 4.2 explains how the OS authenticates subjects before mediating access)."
   },
   {
-   "topic": "最小权限",
+   "topic": "Least Privilege",
    "refs": [
     "A:1.6"
    ],
-   "note": "CS161 1.6 Least privilege：只给程序完成本职工件所需的最小权限，可降低失败后的期望损失。"
+   "note": "CS161 1.6 Least privilege: grant a program only the minimum privileges needed to perform its intended job, reducing expected loss upon failure."
   },
   {
-   "topic": "攻击面",
+   "topic": "Attack Surface",
    "refs": [
     "A:1.1",
     "A:1.3"
    ],
-   "note": "两个来源都没有以“攻击面”为题的章节；CS161 1.1 Know your threat model 讲攻击者是谁、拥有什么资源、系统哪些部分可被接触，1.3 讲攻击者走最薄弱环节，这就是攻击面思想的落点。"
+   "note": "Neither source has a chapter titled \"attack surface\"; CS161 1.1 Know your threat model covers who the adversary is, what resources they have, and which parts of the system are exposed, while 1.3 states that adversaries take the weakest link—which is where the attack-surface concept lands."
   },
   {
-   "topic": "风险管理",
+   "topic": "Risk Management",
    "refs": [
     "A:1.3",
     "A:1.4"
    ],
-   "note": "CS161 用“安全是经济学”给风险定价（投入与期望损失成比例、按最可信的最坏失败做保守设计），再用 1.4 的预防—检测—响应做风险处置；没有 NIST 那样的正式风险评估流程。"
+   "note": "CS161 prices risk via \"security is economics\" (investment proportional to expected loss, conservative design based on the most credible worst-case failure), and uses prevention-detection-response in 1.4 for risk treatment; it does not have a formal risk assessment workflow like NIST."
   },
   {
-   "topic": "威胁建模",
+   "topic": "Threat Modeling",
    "refs": [
     "A:1.1"
    ],
-   "note": "CS161 1.1 Know your threat model 给出威胁模型的定义与一组攻击者假设（可静默接触系统、有系统常识、有耐心且愿意投入、能跨系统组合攻击、任何系统都可能是目标）。"
+   "note": "CS161 1.1 Know your threat model gives the definition of a threat model and a set of attacker assumptions (can silently access the system, has system knowledge, is patient and willing to invest effort, can combine attacks across systems, any system can be a target)."
   }
  ],
- "omitted": "A 只收第 1 章 Security Principles；同书其余 38 章（x86 与内存安全、密码学、Web 安全、网络安全）分属 S.1.2、S.2.1、S.2.2 等节点，未收。B 只收 1.5 Definitions、第 3 章 Passwords、第 4 章 Access Controls；同书第 1 章其余小节（1.1–1.4 的银行/空军基地/医院/家庭案例、1.6 Summary）、第 2 章 Protocols、第 5 章 Cryptography 及后面的分布式系统、经济学、多级安全、物理安全等章节未收，因为它们分别属于密码学、协议与其他专题节点。",
+ "omitted": "From A, only Chapter 1 Security Principles was included; the remaining 38 chapters (x86 and memory safety, cryptography, Web security, network security) belong to nodes S.1.2, S.2.1, S.2.2, etc., and were omitted. From B, only 1.5 Definitions, Chapter 3 Passwords, and Chapter 4 Access Controls were included; remaining subsections of Chapter 1 (1.1-1.4 bank/air-force-base/hospital/home case studies, 1.6 Summary), Chapter 2 Protocols, Chapter 5 Cryptography, and later chapters on distributed systems, economics, multilevel security, physical security, etc., were omitted as they belong to cryptography, protocols, and other specialized nodes.",
  "notes": "A 是 Berkeley CS 161 的在线教材，第 1 章在站内是 principles/principles.html，站点目录页（textbook.cs161.org）只列章名，所以分支与节号都取自 principles.html 里的页内标题。B 是 Anderson《Security Engineering》第 3 版，剑桥主页按章放单个 PDF，我实际打开的是 SE-01.pdf（第 1 章）、SE-03.pdf（第 3 章 Passwords）、SE-04.pdf（第 4 章 Access Controls），所以 toc_urls 是三个 PDF；B 的分支 ref 用原书章号（1.5、3、4）。B 第 3、4 章各只抄了到二级/部分三级小节（4.2.3、4.2.4、4.2.6、4.2.9 等平台细节与 4.3.1–4.3.4、4.4.1–4.4.6 更细的三级条目未列，避免与 S.2.1 系统安全节点重复）。",
  "checked": {
   "date": "2026-11-01",

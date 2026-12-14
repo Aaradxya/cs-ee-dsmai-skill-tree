@@ -17,19 +17,19 @@
     "https://openstax.org/books/calculus-volume-3/pages/5-7-change-of-variables-in-multiple-integrals",
     "https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems"
    ],
-   "why": "节点“现有英文学习资源”就是这本书第 4 章：OpenStax 官方开放本科多元微积分教材，4.3 偏导数、4.4 切平面与线性近似（全微分）、4.5 链式法则与隐函数求导、4.6 方向导数与梯度，页内二级标题可抄到小节。"
+   "why": "This is the node's \"existing English learning resource,\" Chapter 4 of this book: OpenStax's official open undergraduate multivariable calculus textbook, with 4.3 partial derivatives, 4.4 tangent planes and linear approximations (total differential), 4.5 chain rule and implicit differentiation, and 4.6 directional derivatives and the gradient, with page-level H2 headings transcribable to subsections."
   },
   {
    "key": "B",
    "kind": "notes",
-   "title": "数学分析（讲义）",
-   "by": "于品，清华大学",
+   "title": "Mathematical Analysis (Lecture Notes)",
+   "by": "Yu Pin, Tsinghua University",
    "year": 2018,
    "url": "https://www.bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/",
    "toc_urls": [
     "https://www.bananaspace.org/books/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/"
    ],
-   "why": "补“隐函数与逆函数定理”：OpenStax 只到隐函数求导，定理本身要更强的分析课；这份讲义（也是节点现有中文学习资源）第 33、34 讲正是反函数定理与隐函数定理。"
+   "why": "Supplements the \"implicit and inverse function theorems\": OpenStax stops at implicit differentiation, while the theorems themselves require a stronger analysis course; Lectures 33 and 34 of these lecture notes (also an existing Chinese learning resource for the node) are the inverse function theorem and implicit function theorem."
   },
   {
    "key": "C",
@@ -41,7 +41,7 @@
    "toc_urls": [
     "https://mml-book.github.io/book/mml-book.pdf"
    ],
-   "why": "补“二阶偏导矩阵（海森矩阵）”与“二阶近似”：5.7 高阶导数一节给出 Hessian，5.8 讲多元泰勒展开（二阶近似）。"
+   "why": "Supplements the \"second-order partial derivative matrix (Hessian)\" and \"second-order approximation\": Section 5.7 Higher-Order Derivatives introduces the Hessian, and 5.8 covers multivariable Taylor expansion (second-order approximation)."
   },
   {
    "key": "D",
@@ -53,7 +53,7 @@
    "toc_urls": [
     "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
    ],
-   "why": "补“连接二阶优化”：3.1 用海森矩阵的半正定性表述二阶条件，9.1/9.5 是无约束极小化与牛顿法（二阶模型）。"
+   "why": "Supplements \"connecting to second-order optimization\": 3.1 formulates second-order conditions using positive semidefiniteness of the Hessian, while 9.1/9.5 cover unconstrained minimization and Newton's method (second-order models)."
   }
  ],
  "outline": [
@@ -177,14 +177,14 @@
   {
    "src": "B",
    "ref": "33",
-   "title": "子流形的坐标表示，反函数定理",
+   "title": "Coordinate Representations of Submanifolds and the Inverse Function Theorem",
    "fill": "补“逆函数定理”：局部坐标表示与反函数定理",
    "items": []
   },
   {
    "src": "B",
    "ref": "34",
-   "title": "隐函数定理，子流形的判定",
+   "title": "Implicit Function Theorem and Characterization of Submanifolds",
    "fill": "补“隐函数定理”：由一个方程确定隐函数的条件",
    "items": []
   },
@@ -219,14 +219,14 @@
   {
    "src": "B",
    "ref": "30",
-   "title": "高维的微分学：高维函数的微分",
+   "title": "Higher-Dimensional Differential Calculus: Differentiation of Functions in Higher Dimensions",
    "fill": "补“标量场梯度”的严格版本：把 f:Rⁿ→R 的微分讲成线性映射，梯度是它的矩阵表示",
    "items": []
   },
   {
    "src": "B",
    "ref": "31",
-   "title": "映射的微分",
+   "title": "Differential of a Map",
    "fill": "补“向量映射导数”：F:Rⁿ→Rᵐ 的导数是线性映射（雅可比矩阵），并由此给出映射情形的链式法则",
    "items": []
   },
@@ -303,108 +303,108 @@
  ],
  "coverage": [
   {
-   "topic": "偏导数",
+   "topic": "Partial Derivatives",
    "refs": [
     "A:4.3"
    ],
-   "note": "二元/多元函数的偏导数、高阶偏导数、混合偏导数相等（Clairaut 定理）。"
+   "note": "Partial derivatives of functions of two/several variables, higher-order partial derivatives, and equality of mixed partials (Clairaut's theorem)."
   },
   {
-   "topic": "全微分",
+   "topic": "Total Differential",
    "refs": [
     "A:4.4"
    ],
-   "note": "Differentials 小节给 dz=fx dx+fy dy；可微性（Differentiability）与切平面、线性近似在同一节。"
+   "note": "The Differentials subsection gives dz=fx dx+fy dy; Differentiability, tangent planes, and linear approximations are in the same section."
   },
   {
-   "topic": "方向导数",
+   "topic": "Directional Derivatives",
    "refs": [
     "A:4.6"
    ],
-   "note": "A:4.6 讲方向导数与梯度、梯度与等值线、三维情形；与 M.1.4.2 有一处重叠（那边聚焦梯度与雅可比矩阵）。"
+   "note": "A:4.6 covers directional derivatives and gradients, gradients and level sets, and the 3D case; there is one overlap with M.1.4.2 (which focuses on gradients and Jacobian matrices)."
   },
   {
-   "topic": "隐函数",
+   "topic": "Implicit Functions",
    "refs": [
     "A:4.5",
     "B:34"
    ],
-   "note": "A:4.5 的 Implicit Differentiation 只给求导公式（dy/dx=−Fx/Fy），隐函数定理本身在 B:34。"
+   "note": "Implicit Differentiation in A:4.5 only gives the differentiation formula (dy/dx=−Fx/Fy); the implicit function theorem itself is in B:34."
   },
   {
-   "topic": "逆函数定理",
+   "topic": "Inverse Function Theorem",
    "refs": [
     "B:33"
    ],
-   "note": "A（OpenStax）没有逆函数定理；B:33 在局部坐标/微分同胚的语境下证明反函数定理。"
+   "note": "A (OpenStax) does not cover the inverse function theorem; B:33 proves the inverse function theorem in the context of local coordinates/diffeomorphisms."
   },
   {
-   "topic": "标量场梯度",
+   "topic": "Gradient of a Scalar Field",
    "refs": [
     "A:4.6",
     "B:30"
    ],
-   "note": "A:4.6 给出 ∇f、方向导数 D_uf=∇f·u、梯度垂直于等值线、最速上升方向；B:30 把它写成微分的矩阵表示（严格版）。"
+   "note": "A:4.6 gives ∇f, directional derivative D_uf=∇f·u, gradient perpendicular to level sets, and direction of steepest ascent; B:30 writes it as the matrix representation of the differential (rigorous version)."
   },
   {
-   "topic": "向量映射导数",
+   "topic": "Derivatives of Vector-Valued Maps",
    "refs": [
     "B:31",
     "A:5.7"
    ],
-   "note": "A:5.7 的 Jacobians 小节只把雅可比当作换元时的行列式（∂(x,y)/∂(u,v)），没有讲向量值映射的导数；B:31 的“映射的微分”才是 F:Rⁿ→Rᵐ 的导数=雅可比矩阵。"
+   "note": "The Jacobians subsection of A:5.7 only treats the Jacobian as a determinant in change of variables (∂(x,y)/∂(u,v)), without covering derivatives of vector-valued mappings; \"differentiation of mappings\" in B:31 is where the derivative of F:Rⁿ->Rᵐ equals the Jacobian matrix."
   },
   {
-   "topic": "链式法则",
+   "topic": "Chain Rule",
    "refs": [
     "A:4.5",
     "B:31"
    ],
-   "note": "A:4.5 的 Chain Rule for One/Two Independent Variables 与 Generalized Chain Rule 是标量情形的树状图公式；映射情形的链式法则（雅可比矩阵相乘）在 B:31。"
+   "note": "Chain Rule for One/Two Independent Variables and Generalized Chain Rule in A:4.5 are tree-diagram formulas for the scalar case; the chain rule for mappings (multiplying Jacobian matrices) is in B:31."
   },
   {
-   "topic": "坐标变换",
+   "topic": "Coordinate Transformations",
    "refs": [
     "A:5.7"
    ],
-   "note": "Planar Transformations → Jacobians → 二重/三重积分换元，正是雅可比行列式在坐标变换里的用处。"
+   "note": "Planar Transformations -> Jacobians -> change of variables in double/triple integrals is precisely the application of the Jacobian determinant to coordinate transformations."
   },
   {
-   "topic": "二阶偏导矩阵",
+   "topic": "Hessian Matrix (Second-Order Partial Derivatives)",
    "refs": [
     "A:4.3",
     "C:5.7",
     "A:4.7"
    ],
-   "note": "OpenStax 只把四个二阶偏导 fxx、fxy、fyx、fyy 写出来并用 D=fxxfyy−fxy² 组织，海森矩阵的矩阵形式在 C:5.7。"
+   "note": "OpenStax only writes out the four second-order partial derivatives fxx, fxy, fyx, fyy and organizes them via D=fxxfyy−fxy²; the matrix form of the Hessian is in C:5.7."
   },
   {
-   "topic": "二阶近似",
+   "topic": "Second-Order Approximation",
    "refs": [
     "C:5.8",
     "A:4.4"
    ],
-   "note": "A:4.4 只到一阶（切平面/线性近似），二阶泰勒近似在 B:5.8。"
+   "note": "A:4.4 only goes up to first order (tangent planes/linear approximation); second-order Taylor approximation is in B:5.8."
   },
   {
-   "topic": "极值判别",
+   "topic": "Extremum Tests",
    "refs": [
     "A:4.7",
     "A:4.8",
     "D:3.1"
    ],
-   "note": "A:4.7 的 Second Derivative Test 用判别式 D 给出极值/鞍点判据；A:4.8 处理约束极值；C:3.1 把它推广成海森矩阵的半正定条件。"
+   "note": "Second Derivative Test in A:4.7 gives extremum/saddle criteria via the discriminant D; A:4.8 handles constrained extrema; C:3.1 generalizes this to positive semidefiniteness conditions on the Hessian matrix."
   },
   {
-   "topic": "连接二阶优化",
+   "topic": "Connecting Second-Order Optimization",
    "refs": [
     "D:9.1",
     "D:9.5"
    ],
-   "note": "牛顿法一步就是最小化二阶近似，海森矩阵在这里直接进入算法。"
+   "note": "One step of Newton's method minimizes the second-order approximation, so the Hessian matrix enters the algorithm directly here."
   }
  ],
- "omitted": "A（Calculus Volume 3）未收 4.1（多元函数、等值线）、4.2（多元极限与连续，属 M.1.1 的推广）、4.7（极值与海森矩阵，见 M.1.4.3）、4.8（拉格朗日乘子法）；第 1–3 章（参数方程与极坐标、空间向量、向量值函数）与第 5–7 章（重积分、向量场、二阶微分方程）也未收；各节的习题、Key Equations、Key Concepts、Glossary 未收。B（于品《数学分析》）只收第 33、34 讲，其余讲未收。；A（Calculus Volume 3）未收 4.3（偏导数，见 M.1.4.1）、4.7（极值，见 M.1.4.3）、4.8（拉格朗日乘子法）、5.1–5.6（重积分的定义与各种坐标系，其中极坐标/柱坐标/球坐标部分见 M.1.4.4）；第 1–3 章与第 6–7 章未收；各节习题、Key Equations、Key Concepts、Glossary 未收。B（于品《数学分析》）只收第 30、31 讲，第 32 讲之后（微分同胚、子流形、反函数与隐函数定理）未收，因为它们属于 M.1.4.1 的知识点。；A 的第 4 章其余节（4.1 多元函数、4.2 极限与连续、4.5 链式法则、4.6 方向导数与梯度）以及第 1–3、5–7 章（参数方程与极坐标、空间向量、向量值函数、重积分、幂级数）与本节点关系较远，未收；各节的习题、Key Equations、Key Concepts、Glossary 也未收。B 只收第 5 章的 5.7、5.8，其余章（线性代数、解析几何、矩阵分解、概率、优化）未收。C 只收第 3 章 3.1 与第 9 章 9.1、9.5，其余章与附录未收。",
+ "omitted": "From A (Calculus Volume 3), omitted were 4.1 (functions of several variables, level curves), 4.2 (multivariable limits and continuity, extension of M.1.1), 4.7 (extrema and Hessian, see M.1.4.3), 4.8 (Lagrange multipliers), Chapters 1-3 (parametric equations and polar coordinates, vectors in space, vector-valued functions), and Chapters 5-7 (multiple integration, vector fields, second-order DEs); section Exercises, Key Equations, Key Concepts, and Glossary were omitted. From B (Yu Pin, Mathematical Analysis), only Lectures 33 and 34 were included. From A (Calculus Volume 3), omitted were 4.3 (partial derivatives, see M.1.4.1), 4.7 (extrema, see M.1.4.3), 4.8 (Lagrange multipliers), 5.1-5.6 (definition of multiple integrals and various coordinate systems, of which polar/cylindrical/spherical parts are in M.1.4.4), Chapters 1-3, and Chapters 6-7; section Exercises, Key Equations, Key Concepts, and Glossary were omitted. From B (Yu Pin, Mathematical Analysis), only Lectures 30 and 31 were included, omitting Lectures 32 onward (diffeomorphisms, submanifolds, inverse and implicit function theorems) as they belong to M.1.4.1. Remaining sections of Chapter 4 in A (4.1 multivariable functions, 4.2 limits and continuity, 4.5 chain rule, 4.6 directional derivatives and gradient) and Chapters 1-3, 5-7 are tangential to this node and were omitted; section Exercises, Key Equations, Key Concepts, and Glossary were also omitted. From B, only 5.7 and 5.8 of Chapter 5 were included; remaining chapters (linear algebra, analytic geometry, matrix decompositions, probability, optimization) were omitted. From C, only 3.1 of Chapter 3 and 9.1, 9.5 of Chapter 9 were included; remaining chapters and appendices were omitted.",
  "notes": "A 的节内没有编号小节，第三层条目的 ref 留空。B 的章节页只有一个总目录，标题照抄（中文原文，故不写 zh），编号 33/34 就是原文的讲次。B 是研究生/英才班水平的分析讲义，只作为隐函数定理与逆函数定理这两个知识点的补充，不作为 D1 入门材料。；并入 M.1.4.2 的导览图：A 的节内没有编号小节，第三层条目的 ref 留空。B 的目录页只有一个总目录，中文标题照抄，不写 zh。雅可比矩阵的严格定义不在 OpenStax 里，故 B 是必要补充；B 属研究生/英才班水平，仅作这两个知识点的补充。；并入 M.1.4.3 的导览图：OpenStax 的节没有编号小节（页内二级标题只有文字标题），所以第三层条目的 ref 留空，coverage 只引到节一级。4.7 页内的 “Problem-Solving Strategy” 是重复出现的排版标题（下面还有副标题），为免歧义未收。",
  "checked": {
   "date": "2026-11-01",

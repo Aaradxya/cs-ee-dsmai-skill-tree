@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/18/04700830/0470083018-1.pdf"
    ],
-   "why": "Wiley 出版、圣何塞州立大学 Hsu 的 MEMS 教材第 2 版；出版社公开的目录 PDF 是章→节→小节三层，缩放规律、MEMS 材料、微加工工艺、体硅/表面微加工与 LIGA、微系统力学、传感器与执行器工作原理、封装与信号检测逐章对应节点简介"
+   "why": "Hsu's (San Jose State University) MEMS textbook, 2nd edition, published by Wiley; the publisher's public TOC PDF has three levels (chapter -> section -> subsection), with scaling laws, MEMS materials, microfabrication processes, bulk/surface micromachining and LIGA, microsystem mechanics, sensor and actuator operating principles, and packaging and signal detection corresponding chapter-by-chapter to the node overview."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/pages/lecture-notes/"
    ],
-   "why": "补主来源没有的读出电路电子学与集中参数建模：课程讲次目录里有 Lumped-element modeling、Feedback、Noise 三讲，正好补传感器读出电路的反馈与噪声分析；这也是节点“现有英文学习资源”本人的 MIT OCW 课程"
+   "why": "Supplements readout circuit electronics and lumped-element modeling absent from the primary source: the course lecture TOC includes three lectures—Lumped-element modeling, Feedback, and Noise—directly supplementing feedback and noise analysis for sensor readout circuits; this is also the MIT OCW course of the node's own \"existing English learning resource.\""
   }
  ],
  "outline": [
@@ -593,7 +593,7 @@
  ],
  "coverage": [
   {
-   "topic": "微尺度效应与缩放规律",
+   "topic": "Microscale Effects and Scaling Laws",
    "refs": [
     "A:6",
     "A:6.1",
@@ -605,7 +605,7 @@
    ]
   },
   {
-   "topic": "体硅与表面微加工",
+   "topic": "Bulk Silicon and Surface Micromachining",
    "refs": [
     "A:9",
     "A:9.2",
@@ -617,7 +617,7 @@
    ]
   },
   {
-   "topic": "MEMS材料",
+   "topic": "MEMS Materials",
    "refs": [
     "A:7",
     "A:7.2",
@@ -631,7 +631,7 @@
    ]
   },
   {
-   "topic": "静电与压阻与电容换能",
+   "topic": "Electrostatic, Piezoresistive, and Capacitive Transduction",
    "refs": [
     "A:2.3.4",
     "A:7.6",
@@ -641,7 +641,7 @@
    ]
   },
   {
-   "topic": "微机械结构力学",
+   "topic": "Mechanics of Micro-Mechanical Structures",
    "refs": [
     "A:4",
     "A:4.2",
@@ -653,7 +653,7 @@
    ]
   },
   {
-   "topic": "加速度计与陀螺仪",
+   "topic": "Accelerometers and Gyroscopes",
    "refs": [
     "A:2.5",
     "A:2.5.1",
@@ -662,14 +662,14 @@
    ]
   },
   {
-   "topic": "压力与麦克风传感器",
+   "topic": "Pressure and Microphone Sensors",
    "refs": [
     "A:2.2.5",
     "A:2.4.2"
    ]
   },
   {
-   "topic": "封装与读出电路",
+   "topic": "Packaging and Readout Circuits",
    "refs": [
     "A:11",
     "A:11.8",
@@ -683,7 +683,7 @@
    ]
   }
  ],
- "omitted": "A 只收了与节点相关的 2、4、6、7、8、9、11 章；第 1 章 MEMS 产业与应用概览、第 3 章原子结构与等离子体物理、第 5 章热流体工程、第 10 章微系统设计流程（流程与有限元部分）、第 12 章纳米工程，以及各章 Problems 未收。7.10 只收了两小节，8.2-8.9 只收光刻与沉积/刻蚀相关节，9.4 只收了描述与电镀。B 只收了补缺的三讲。",
+ "omitted": "From A, only Chapters 2, 4, 6, 7, 8, 9, and 11 relevant to the node were included; Chapter 1 MEMS industry and applications overview, Chapter 3 atomic structure and plasma physics, Chapter 5 thermofluidics engineering, Chapter 10 microsystem design flow (process flow and FEM parts), Chapter 12 nanoengineering, and all chapter Problems were omitted. Only two subsections of 7.10 were included, 8.2-8.9 included only lithography and deposition/etching sections, and 9.4 included only description and electroplating. From B, only three gap-filling lectures were included.",
  "notes": "A 的目录来自 Wiley 出版社 Contents PDF（media.wiley.com product_data/excerpt），PDF 里 “Control V olumes”“rareﬁed”等拆词/连字已按正确拼写处理。B 是课程讲次页，一个讲次一个主题，没有讲内小节，所以补充分支只到讲次层级。节点简介的“读出电路”在 A 里只有 11.19 信号映射与换能（电阻/电容测量），接口电路的反馈与噪声由 B 的 Feedback、Noise 两讲补。",
  "checked": {
   "date": "2026-11-22",

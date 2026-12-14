@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.mccormick.northwestern.edu/electrical-computer/documents/courses/syllabi/ce-395-edge-computing-syllabus.pdf"
    ],
-   "why": "节点“现有英文学习资源”是 Shi 等人的 8 页 vision 论文，没有可分章的目录，按说明改用权威课程：这是西北大学这门课的官方 syllabus（节点先修证据里也列了它），Class Schedule 逐讲给出具体主题——Connected Devices; Edge vs. Cloud、物理计算与数据生成、power/bandwidth/latency/costs 权衡、精度与量化、CPU/GPU/FPGA 计算架构、定点/浮点、边缘深度学习，正是“把计算放到数据源附近”的选型与权衡问题。"
+   "why": "The node's \"existing English learning resource\" is an 8-page vision paper by Shi et al., which has no chapter-structured TOC, so per the instructions an authoritative course is used instead: this is the official syllabus of this Northwestern University course (also listed in the node's prerequisite evidence), whose Class Schedule gives specific lecture topics—Connected Devices; Edge vs. Cloud, physical computing and data generation, power/bandwidth/latency/costs trade-offs, accuracy and quantization, CPU/GPU/FPGA compute architectures, fixed-point/floating-point, and edge deep learning—directly addressing the selection and trade-offs of \"putting computation near the data source.\""
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://quyuanluo.github.io/papers/luo21-SchedulingSurvey.pdf"
    ],
-   "why": "补“调度与资源权衡”：A 是项目课，讲清在哪儿算、用什么算，但不讲调度算法。这篇 IEEE COMST 综述按章给出边缘计算架构（物-边、物-边-云、边-边、边-云四种协同）、统一模型与三大研究问题（计算卸载、资源分配、资源供给）、集中式/分布式调度方法与六项性能指标（时延、能耗、成本、效用、利润、资源利用率），正好补上调度这块。"
+   "why": "Supplements \"scheduling and resource trade-offs\": A is a project course explaining where to compute and what to compute with, without covering scheduling algorithms. This IEEE COMST survey presents chapter-by-chapter edge computing architectures (four collaborations: things-edge, things-edge-cloud, edge-edge, edge-cloud), a unified model and three major research problems (computation offloading, resource allocation, resource provisioning), centralized/distributed scheduling methods, and six performance metrics (latency, energy, cost, utility, profit, resource utilization), filling in the scheduling block."
   }
  ],
  "outline": [
@@ -200,26 +200,26 @@
  ],
  "coverage": [
   {
-   "topic": "时延",
+   "topic": "Latency",
    "refs": [
     "A:Lecture 3",
     "B:IV"
    ]
   },
   {
-   "topic": "带宽",
+   "topic": "Bandwidth",
    "refs": [
     "A:Lecture 3",
     "B:II"
    ]
   },
   {
-   "topic": "离线性",
+   "topic": "Off-Policy / Offline Nature",
    "refs": [],
-   "note": "两个来源都没有专门讲“断网/离线时边缘节点自主运行”的章：A 只在 Lecture 1 讨论计算放在 edge 还是 cloud，B 只在 V 的应用场景里间接涉及连通性问题而没有单列一节。"
+   "note": "Neither source has a dedicated chapter on \"autonomous operation of edge nodes when disconnected/offline\": A only discusses whether to place compute at the edge or in the cloud in Lecture 1, and B only touches on connectivity issues indirectly in the application scenarios of V without a standalone section."
   },
   {
-   "topic": "调度",
+   "topic": "Scheduling",
    "refs": [
     "B:III",
     "B:IV",
@@ -228,7 +228,7 @@
    ]
   },
   {
-   "topic": "资源权衡",
+   "topic": "Resource Trade-offs",
    "refs": [
     "A:Lecture 3",
     "A:Lecture 4",
@@ -239,7 +239,7 @@
    ]
   }
  ],
- "omitted": "A 的 syllabus 里 Lab 1–5（ARM Cortex-A9 开发、Linux 编程与 Wi-Fi/BLE、Azure 与本地图像边缘检测对比、传感器数据汇总上云）与 Week 8–10 的期末项目没收录，只收 Lecture；课程目标、评分、学术诚信等行政条目也不收。B 只收了 II、III、IV、VI 四章的相关小节，I（引言，含云到边的演进与相关工作）、V（视频、智慧城市、智慧医疗、智能家居等应用场景，只与具体行业有关）、VII（结论）没收录，IV 章里各方法的细分类（凸优化、近似算法、启发式、机器学习、博弈论、匹配、拍卖、联邦学习、区块链）也没展开成条目。",
+ "omitted": "In A's syllabus, Lab 1-5 (ARM Cortex-A9 development, Linux programming and Wi-Fi/BLE, Azure vs. local image edge detection, sensor data aggregation to cloud) and Week 8-10 final projects were omitted, keeping only Lectures; administrative items such as course objectives, grading, and academic integrity were also omitted. From B, only relevant subsections of Sections II, III, IV, and VI were included; I (introduction, including cloud-to-edge evolution and related work), V (application scenarios such as video, smart cities, smart healthcare, smart home, which are industry-specific), and VII (conclusion) were omitted, and the sub-classifications of methods in Section IV (convex optimization, approximation algorithms, heuristics, machine learning, game theory, matching, auctions, federated learning, blockchain) were not expanded into separate entries.",
  "notes": "节点给的主来源 Edge Computing: Vision and Challenges 是一篇 vision 论文，没有可分章抄的目录，所以主来源换成西北大学 CE-395 的官方 syllabus（课表逐讲有具体主题），再用 IEEE COMST 的调度综述补调度与资源权衡这两块。综述的分节号是罗马数字（II. Architecture 等），PDF 提取会出现 “A RCHITECTURE” 这种字间空格与 Ofﬂoading 这类连字，标题按正确拼写写。",
  "checked": {
   "date": "2026-11-01",

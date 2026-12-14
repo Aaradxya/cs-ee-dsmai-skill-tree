@@ -24,7 +24,7 @@
     "https://artint.info/3e/html/ArtInt3e.Ch6.S1.html",
     "https://artint.info/3e/html/ArtInt3e.Ch6.S4.html"
    ],
-   "why": "节点“现有英文学习资源”就是这本剑桥大学出版社授权、CC BY-NC-ND 全文在线的本科 AI 教材：第 3 章整章是搜索（状态空间 → 图搜索 → 无信息搜索 → 启发式搜索 → 剪枝），第 4 章整章是约束（变量与约束、搜索求解 CSP、相容性算法、局部搜索、优化），第 6 章整章是确定性规划（状态/动作/目标表示、前向与回归规划、规划转 CSP）。三章正好对上节点的“启发式搜索、局部搜索、规划表示、约束传播和求解”。"
+   "why": "This is the node's \"existing English learning resource,\" an undergraduate AI textbook authorized by Cambridge University Press and available in full online under CC BY-NC-ND: Chapter 3 covers search (state spaces -> graph search -> uninformed search -> heuristic search -> pruning), Chapter 4 covers constraints (variables and constraints, solving CSPs by search, consistency algorithms, local search, optimization), and Chapter 6 covers deterministic planning (state/action/goal representations, forward and regression planning, planning as CSPs). The three chapters directly match the node's \"heuristic search, local search, planning representations, constraint propagation, and solving.\""
   }
  ],
  "outline": [
@@ -320,27 +320,27 @@
  ],
  "coverage": [
   {
-   "topic": "启发式搜索",
+   "topic": "Heuristic Search",
    "refs": [
     "A:3.6",
     "A:3.6.1",
     "A:3.6.3",
     "A:3.8"
    ],
-   "note": "3.6 整节讲启发函数、可采纳性、贪心最佳优先与启发式深度优先；3.6.1 是 A*，3.6.3 讲如何设计可采纳的启发函数；3.8 的搜索方向与动态规划是搜索效率的进一步改进。"
+   "note": "3.6 is devoted to heuristic functions, admissibility, greedy best-first search, and heuristic depth-first search; 3.6.1 covers A*, 3.6.3 covers how to design admissible heuristics, and search direction and dynamic programming in 3.8 are further improvements to search efficiency."
   },
   {
-   "topic": "局部搜索",
+   "topic": "Local Search",
    "refs": [
     "A:4.6",
     "A:4.6.1",
     "A:4.6.2",
     "A:4.8.2"
    ],
-   "note": "4.6 讲局部搜索解 CSP（迭代最优改进、模拟退火等随机化变体），4.8.2 讲把局部搜索用于一般优化。"
+   "note": "4.6 covers local search for solving CSPs (iterative best improvement, randomized variants such as simulated annealing), and 4.8.2 covers applying local search to general optimization."
   },
   {
-   "topic": "规划表示",
+   "topic": "Plan Representation",
    "refs": [
     "A:6.1",
     "A:6.1.1",
@@ -348,10 +348,10 @@
     "A:6.1.3",
     "A:6.1.4"
    ],
-   "note": "6.1 从显式状态空间讲到 STRIPS 与基于特征的动作表示，以及初始状态与目标的表示；随后 6.2–6.5 是规划算法。"
+   "note": "6.1 progresses from explicit state spaces to STRIPS and feature-based action representations, as well as representations of initial states and goals; 6.2–6.5 then cover planning algorithms."
   },
   {
-   "topic": "约束传播和求解",
+   "topic": "Constraint Propagation and Solving",
    "refs": [
     "A:4.1",
     "A:4.2",
@@ -360,10 +360,10 @@
     "A:4.5",
     "A:6.4"
    ],
-   "note": "4.1 定义约束满足问题，4.2 用（回溯）搜索求解，4.3 相容性算法即约束传播（弧相容等），4.4 论域分裂与 4.5 变量消去是求解/传播的其它手段，6.4 把规划转成 CSP 再求解。"
+   "note": "4.1 defines constraint satisfaction problems, 4.2 solves them with (backtracking) search, 4.3 consistency algorithms cover constraint propagation (arc consistency, etc.), 4.4 domain splitting and 4.5 variable elimination are other solving/propagation techniques, and 6.4 converts planning into a CSP to solve it."
   }
  ],
- "omitted": "A 未收：第 3 章的 3.9 Social Impact、3.10 Review、3.11 References and Further Reading、3.12 Exercises；第 4 章的 4.9 Social Impact、4.10 Review、4.11 References and Further Reading、4.12 Exercises；第 6 章的 6.6–6.9 同上。全书其它章未收：第 1–2 章（智能体与架构，属节点 A.1 的其它分支）、第 5 章（命题与推理）、第 7 章（监督学习）、第 8 章（神经网络）、第 9–10 章（不确定性推理与学习，属节点 A.1.2）、第 11 章（因果）、第 12–13 章（不确定条件下的规划与强化学习，属节点 A.1.3/A.2.4）、第 14–19 章（多智能体、个体与关系、知识图谱、社会影响）以及附录。",
+ "omitted": "From A, omitted: 3.9 Social Impact, 3.10 Review, 3.11 References and Further Reading, 3.12 Exercises in Chapter 3; 4.9 Social Impact, 4.10 Review, 4.11 References and Further Reading, 4.12 Exercises in Chapter 4; 6.6-6.9 in Chapter 6 similarly. Other chapters in the book were omitted: Chapters 1-2 (agents and architectures, other branches of A.1), Chapter 5 (propositions and inference), Chapter 7 (supervised learning), Chapter 8 (neural networks), Chapters 9-10 (reasoning and learning under uncertainty, node A.1.2), Chapter 11 (causality), Chapters 12-13 (planning under uncertainty and reinforcement learning, nodes A.1.3/A.2.4), Chapters 14-19 (multi-agent, individuals and relations, knowledge graphs, social impact), and appendices.",
  "notes": "第 3、4、6 章各有一节 Review 与 References/Exercises，未收。4.2、4.4、4.5、4.7、6.2、6.3、6.5 这些节在本版里没有编号小节，故只到节一级；其余收了编号小节（第三层）。3.6.1 的标题原文用 U+2217（A∗ Search），照抄。",
  "checked": {
   "date": "2026-11-01",

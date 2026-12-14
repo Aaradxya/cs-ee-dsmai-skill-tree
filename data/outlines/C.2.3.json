@@ -14,7 +14,7 @@
     "https://kubernetes.io/docs/concepts/scheduling-eviction/",
     "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
    ],
-   "why": "节点现有英文资源里 iximiuz 的容器学习路径是个人博客，按规范不能作为权威来源；容器、镜像与运行时、调度与驱逐、资源请求/限制这四块以项目官方文档的 Concepts 目录最权威，且每节都有明确主题。"
+   "why": "Among the node's existing English learning resources, iximiuz's container learning path is a personal blog and cannot serve as an authoritative source per the guidelines; for the four blocks of containers, images and runtimes, scheduling and eviction, and resource requests/limits, the Concepts TOC of the project's official documentation is the most authoritative, with clear topics in every section."
   },
   {
    "key": "B",
@@ -26,7 +26,7 @@
    "toc_urls": [
     "https://web.mit.edu/6.033/www/"
    ],
-   "why": "补虚拟机：Kubernetes 文档默认容器跑在节点上，不讲 hypervisor 这一层；6.033 的 LEC 6 把 OS 结构与 virtual machine 放在同一讲，是节点“虚拟机”知识点的权威入口。"
+   "why": "Supplements virtual machines: the Kubernetes documentation assumes containers run on nodes and does not cover the hypervisor layer; LEC 6 of 6.033 pairs OS structure and virtual machines in the same lecture, serving as an authoritative entry point for the node's \"virtual machines\" knowledge point."
   },
   {
    "key": "C",
@@ -38,7 +38,7 @@
    "toc_urls": [
     "https://docs.kernel.org/admin-guide/cgroup-v2.html"
    ],
-   "why": "补容器隔离与资源控制的机制层：cgroup v2 是内核官方权威文档，给出权重/上限/保护三种资源分配模型、CPU/内存/IO/PID 控制器和 cgroup 命名空间，正好补上 K8s 文档只讲“声明什么”而不讲“内核怎么限”的缺口。"
+   "why": "Supplements the mechanism layer of container isolation and resource control: cgroup v2 is the authoritative official kernel documentation, specifying the three resource distribution models (weights/limits/protections), CPU/memory/IO/PID controllers, and cgroup namespaces—filling the gap where K8s docs only state \"what to declare\" without explaining \"how the kernel enforces limits.\""
   }
  ],
  "outline": [
@@ -254,46 +254,46 @@
  ],
  "coverage": [
   {
-   "topic": "虚拟机",
+   "topic": "Virtual Machines",
    "refs": [
     "B:LEC 6"
    ],
-   "note": "K8s 文档与 cgroup 文档都不讲 hypervisor；虚拟机这一层由 6.033 的 LEC 6（OS structure, Virtual Machines）承担，想再深入可接 C.2.1 的 OSTEP 导览图（虚拟化那一部分）。"
+   "note": "Neither the K8s docs nor the cgroup docs cover hypervisors; the virtual machine layer is handled by LEC 6 of 6.033 (OS structure, Virtual Machines), and for deeper study one can follow up with the OSTEP guide in C.2.1 (the virtualization portion)."
   },
   {
-   "topic": "容器隔离",
+   "topic": "Container Isolation",
    "refs": [
     "A:#1",
     "C:#1",
     "C:#4"
    ],
-   "note": "A 讲容器是“打包应用+运行时依赖”的单元（镜像、运行时），机制层的隔离由 C 的 cgroup 视图（cgroup namespace）承担；Linux 的 pid/mount/net/user 等 namespace 在本图没有专门来源，需要时读 man 7 namespaces。"
+   "note": "A explains containers as units that \"package the application + runtime dependencies\" (images, runtimes), while mechanism-level isolation is handled by C's cgroup view (cgroup namespace); Linux namespaces such as pid/mount/net/user have no dedicated source in this graph—read man 7 namespaces if needed."
   },
   {
-   "topic": "资源控制",
+   "topic": "Resource Control",
    "refs": [
     "A:#3",
     "C:#2",
     "C:#3"
    ],
-   "note": "A 给声明式的一面（requests/limits、QoS、驱逐阈值），C 给内核实现的一面（权重/上限/保护、CPU/内存/IO/PID 控制器）。"
+   "note": "A provides the declarative side (requests/limits, QoS, eviction thresholds), while C provides the kernel implementation side (weights/limits/protections, CPU/memory/IO/PID controllers)."
   },
   {
-   "topic": "调度",
+   "topic": "Scheduling",
    "refs": [
     "A:#2",
     "A:#3"
    ],
-   "note": "A 的调度章节含调度器、污点与容忍、优先级与抢占、驱逐；A 的资源管理章里的“How Pods with resource requests are scheduled”是调度与资源控制的交叉点。"
+   "note": "The scheduling chapter in A includes the scheduler, taints and tolerations, priority and preemption, and eviction; \"How Pods with resource requests are scheduled\" in A's resource management chapter is the intersection of scheduling and resource control."
   },
   {
-   "topic": "镜像运行",
+   "topic": "Image Runtime",
    "refs": [
     "A:#1"
    ]
   }
  ],
- "omitted": "K8s Concepts 下的 Cluster Architecture、Workloads、Services/Load Balancing/Networking、Storage、Configuration、Security、Policies、Cluster Administration、Windows、Extending Kubernetes 与本节点的五个知识点关系较远，未收；cgroup v2 的 Interface Files、各控制器的具体接口文件、Kernel Programming、Deprecated v1 Core Features 等实现细节未收。",
+ "omitted": "Under K8s Concepts, Cluster Architecture, Workloads, Services/Load Balancing/Networking, Storage, Configuration, Security, Policies, Cluster Administration, Windows, and Extending Kubernetes are tangential to the node's five topics and were omitted; implementation details of cgroup v2 such as Interface Files, specific controller interface files, Kernel Programming, and Deprecated v1 Core Features were omitted.",
  "notes": "A 的章节页没有编号，故分支/条目的 ref 留空，coverage 用“A:#序号”指向第几个分支。cgroup v2 文档的标题带 ¶ 锚点，抄录时已去掉。三份来源分别对应“用起来（K8s）—机制（cgroup）—虚拟机这一层（6.033）”三个层次，读的时候建议按这个顺序。",
  "checked": {
   "date": "2026-11-01",

@@ -18,7 +18,7 @@
     "https://gfxcourses.stanford.edu/cs149/fall25content/media/aidatacenter/12_AI_DatacenterMapping.pdf",
     "https://gfxcourses.stanford.edu/cs149/fall25content/media/cachecoherence/14_coherence.pdf"
    ],
-   "why": "节点现有英文资源。官方 Lectures/Readings 页逐讲给出标题与主题说明（多核/SIMD/多线程、局部性与通信、GPU 架构与 CUDA、DNN 在 GPU 上的映射、硬件专用化、缓存一致性与内存一致性），是同时覆盖 SIMD/SIMT、存储层次、吞吐计算、加速器与异构调度的最贴切课程；本轮把能下载的讲义里“Today / Today’s Theme”页的条目抄成每讲的小节。"
+   "why": "Existing English learning resource for the node. The official Lectures/Readings page gives titles and topic descriptions lecture-by-lecture (multicore/SIMD/multithreading, locality and communication, GPU architecture and CUDA, mapping DNNs onto GPUs, hardware specialization, cache coherence and memory consistency), making it the most fitting course covering SIMD/SIMT, memory hierarchy, throughput computing, accelerators, and heterogeneous scheduling; in this round, items from the \"Today / Today's Theme\" slide in downloadable lecture notes are transcribed as subsections for each lecture."
   }
  ],
  "outline": [
@@ -265,47 +265,47 @@
     "A:Lecture 7",
     "A:Lecture 8"
    ],
-   "note": "Lecture 2/3 在讲次内按“多核、SIMD、多线程”三种并行形式展开（讲义页没有议程页，因此仍是讲级）；Lecture 7 的 GPU 架构小节与 Lecture 8 的 map/filter/reduce/scan 等数据并行原语是小节级的展开。"
+   "note": "Lectures 2/3 expand internally across three forms of parallelism—multicore, SIMD, and multithreading (the slide decks lack agenda pages, so they remain at lecture level); the GPU architecture subsection in Lecture 7 and data-parallel primitives such as map/filter/reduce/scan in Lecture 8 are expanded at subsection level."
   },
   {
-   "topic": "存储层次",
+   "topic": "Memory / Storage Hierarchy",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 6",
     "A:Lecture 14"
    ],
-   "note": "Lecture 6 的小节把“降低通信开销”拆成处理器之间与处理器/内存之间两类，Lecture 14 的小节是内存一致性问题与缓存一致性协议。"
+   "note": "Subsections of Lecture 6 split \"reducing communication overhead\" into inter-processor and processor-memory categories, and subsections of Lecture 14 cover memory consistency issues and cache coherence protocols."
   },
   {
-   "topic": "吞吐计算",
+   "topic": "Throughput Computing",
    "refs": [
     "A:Lecture 1",
     "A:Lecture 5",
     "A:Lecture 6",
     "A:Lecture 9"
    ],
-   "note": "Lecture 5 的小节是工作负载均衡与 Cilk 的工作调度器，Lecture 6 是通信开销与一般优化建议；Lecture 1 的效率论与 Lecture 9 的 DNN 计算仍是讲级（讲义无议程页 / PDF 正文提取失败）。"
+   "note": "Subsections of Lecture 5 are workload balancing and Cilk's work scheduler, and Lecture 6 covers communication costs and general optimization advice; Lecture 1 on efficiency and Lecture 9 on DNN computation remain at lecture level (slides have no agenda page / PDF text extraction failed)."
   },
   {
-   "topic": "专用加速器",
+   "topic": "Domain-Specific Accelerators",
    "refs": [
     "A:Lecture 9",
     "A:Lecture 10",
     "A:Lecture 11"
    ],
-   "note": "Lecture 11 的小节按 TPU（脉动阵列）、H100/B100（异步计算+Thunderkittens DSL）、SambaNova SN40L（数据流架构）三个实例展开；Lecture 9/10 的讲义没有议程页，保持讲级。"
+   "note": "Subsections of Lecture 11 are organized around three concrete examples: TPU (systolic array), H100/B100 (asynchronous compute + Thunderkittens DSL), and SambaNova SN40L (dataflow architecture); the lecture notes for Lectures 9/10 have no agenda slide, so they remain at lecture granularity."
   },
   {
-   "topic": "异构调度",
+   "topic": "Heterogeneous Scheduling",
    "refs": [
     "A:Lecture 5",
     "A:Lecture 12",
     "A:Lecture 15"
    ],
-   "note": "异构调度没有单独一讲：Lecture 5 讲工作分配与调度（work stealing、开销），Lecture 12 的小节讲把 DNN 专用硬件（TPU/H100/SambaNova）映射进数据中心，Lecture 15 讲同步与内存一致性给跨核协作打底。"
+   "note": "Heterogeneous scheduling has no standalone lecture: Lecture 5 covers work assignment and scheduling (work stealing, overhead), subsections of Lecture 12 cover mapping specialized DNN hardware (TPU/H100/SambaNova) into data centers, and Lecture 15 covers synchronization and memory consistency as the foundation for cross-core coordination."
   }
  ],
- "omitted": "第 4 讲（Parallelizing Code: An Example Thought Process）是 L5/L6 的引子；第 13 讲（Domain-Specific Programming Systems and AI-Driven Performance Optimization）、第 16 讲（Fine-Grained Locking and Lock-Free Programming）、第 17/18 讲（Transactional Memory I/II）偏并发编程与编译/系统软件细节，与 GPU、加速器、异构系统这条主线关系较远，未收。",
+ "omitted": "Lecture 4 (Parallelizing Code: An Example Thought Process) is a lead-in to L5/L6; Lecture 13 (Domain-Specific Programming Systems and AI-Driven Performance Optimization), Lecture 16 (Fine-Grained Locking and Lock-Free Programming), and Lectures 17/18 (Transactional Memory I/II) lean toward concurrent programming and compiler/system-software details, tangential to the main line of GPUs, accelerators, and heterogeneous systems, and were omitted.",
  "notes": "目录的主体从 CS149 官方 Lectures/Readings 页逐讲抄录，ref 用原页面的“Lecture N”。本轮（第二轮加深）的做法：从各讲讲义 PDF 里“Today / Today’s Theme”页抄条目作小节 —— 成功的有 Lecture 5（2 节）、6（2 节）、7（3 节）、8（8 个数据并行原语）、11（5 节）、12（5 节）、14（2 节）。没能加深的分支及原因：Lecture 1（Why Parallelism? Why Efficiency?）、Lecture 2（A Modern Multi-Core Processor Part I）、Lecture 3（Modern Multi-Core Architecture Part II + ISPC）、Lecture 10（Hardware Specialization）、Lecture 15（Implementing Synchronization + Memory Consistency）的讲义里没有 “Today/Today’s Theme” 这类议程页，页内也没有像 ETH DDCA 那样的章节分隔页，硬抄只会是随手挑的幻灯片标题，故保持讲级；Lecture 9（DNN on GPUs）的讲义 PDF 有 11 MB，pypdf 正文提取失败（LimitReachedError），读不到文字，也保持讲级。课程无指定教材，架构背景参考 Hennessy & Patterson《Computer Architecture: A Quantitative Approach》第 4 章（Data-Level Parallelism）与第 5 章（Thread-Level Parallelism）。Fall 2025 的视频不对公众开放，2023 版视频在 Stanford 的 YouTube 频道。",
  "checked": {
   "date": "2026-11-01",

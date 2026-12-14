@@ -11,19 +11,19 @@
    "toc_urls": [
     "https://www.mheducation.ca/design-of-analog-cmos-integrated-circuits-9780072524932-can"
    ],
-   "why": "McGraw Hill 官方产品页给出的完整章目录：MOS 器件物理 → 单级/差分放大器 → 电流镜与偏置 → 频率响应 → 噪声 → 反馈 → 运放 → 稳定性与频率补偿 → 带隙基准 → 开关电容电路 → 非线性与失配 → 振荡器，正好覆盖节点简介的九项知识点，是模拟集成电路设计课最通用的研究生教材"
+   "why": "Complete chapter TOC from the official McGraw Hill product page: MOS device physics -> single-stage/differential amplifiers -> current mirrors and biasing -> frequency response -> noise -> feedback -> op-amps -> stability and frequency compensation -> bandgap references -> switched-capacitor circuits -> nonlinearity and mismatch -> oscillators. It covers all nine knowledge points in the node overview and is the most widely used graduate textbook for analog IC design courses."
   },
   {
    "key": "B",
    "kind": "notes",
-   "title": "Analysis and Design of Analog Integrated Circuits（CppSim 公开讲义系列）",
+   "title": "Analysis and Design of Analog Integrated Circuits (CppSim Open Lecture Series)",
    "by": "CppSim / circuit_lectures",
    "year": 0,
    "url": "https://www.cppsim.com/circuit_lectures.html",
    "toc_urls": [
     "https://www.cppsim.com/circuit_lectures.html"
    ],
-   "why": "补数据转换器概述：主来源没有 ADC/DAC 章，该讲义系列有 Sampling、Digital to Analog Conversion、Analog to Digital Conversion 三讲（也是节点现有的英文学习资源）"
+   "why": "Supplements an overview of data converters: the primary source has no ADC/DAC chapter, whereas this lecture-note series has three lectures—Sampling, Digital to Analog Conversion, and Analog to Digital Conversion (also an existing English learning resource for the node)."
   }
  ],
  "outline": [
@@ -145,67 +145,67 @@
  ],
  "coverage": [
   {
-   "topic": "MOS 器件模型与小信号分析",
+   "topic": "MOS Device Models and Small-Signal Analysis",
    "refs": [
     "A:2",
     "A:17"
    ]
   },
   {
-   "topic": "单级与差分放大器",
+   "topic": "Single-Stage and Differential Amplifiers",
    "refs": [
     "A:3",
     "A:4"
    ]
   },
   {
-   "topic": "电流镜与偏置",
+   "topic": "Current Mirrors and Biasing",
    "refs": [
     "A:5"
    ]
   },
   {
-   "topic": "频率响应与稳定性",
+   "topic": "Frequency Response and Stability",
    "refs": [
     "A:6",
     "A:10"
    ]
   },
   {
-   "topic": "运算放大器设计与补偿",
+   "topic": "Operational Amplifier Design and Compensation",
    "refs": [
     "A:9",
     "A:10"
    ]
   },
   {
-   "topic": "噪声分析",
+   "topic": "Noise Analysis",
    "refs": [
     "A:7"
    ]
   },
   {
-   "topic": "带隙基准",
+   "topic": "Bandgap References",
    "refs": [
     "A:12"
    ]
   },
   {
-   "topic": "开关电容",
+   "topic": "Switched-Capacitor Circuits",
    "refs": [
     "A:13",
     "B:Sampling"
    ]
   },
   {
-   "topic": "数据转换器概述",
+   "topic": "Overview of Data Converters",
    "refs": [
     "B:Digital to Analog Conversion",
     "B:Analog to Digital Conversion"
    ]
   }
  ],
- "omitted": "A 的第 11 章（Nanometer Design Studies）、第 14 章（Nonlinearity and Mismatch）、第 15 章（Oscillators）、第 16 章（Phase-Locked Loops）、第 18 章（CMOS Processing Technology）、第 19 章（Layout and Packaging）与节点简介的九项知识点不对应，未收。",
+ "omitted": "Chapter 11 (Nanometer Design Studies), Chapter 14 (Nonlinearity and Mismatch), Chapter 15 (Oscillators), Chapter 16 (Phase-Locked Loops), Chapter 18 (CMOS Processing Technology), and Chapter 19 (Layout and Packaging) of A do not correspond to the nine topics in the node summary and were omitted.",
  "notes": "上一版用了托管在行业杂志站（img.electronicdesign.com）的 Wiley 前置页目录 PDF，不合格，已删除；Wiley 的该书产品页（5th/6th Edition 各种 slug）要么 404，要么目录标签是 JS 渲染、HTML 里也没有 TOC 数据（media.wiley.com 上的 excerpt 只有索引页），LOC catdir 没有这本书的目录页，故改用 McGraw Hill 官方产品页的 Razavi《Design of Analog CMOS Integrated Circuits》2nd ed 作为主来源。代价是 McGraw Hill 上架页只列到章（19 章）、没有节级目录，所以本节点 12 个主分支都是章级（0 叶）；第二轮若需要节级，可去 Springer 的 Sansen《Analog Design Essentials》各章页，或按 Razavi 各章首页的小节标题补。节点简介里的“数据转换器”由 B（CppSim 讲义）补，“开关电容”主来源第 13 章加 B 的 Sampling 讲。",
  "checked": {
   "date": "2026-11-22",

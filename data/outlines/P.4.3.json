@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://refactoring.guru/design-patterns/catalog"
    ],
-   "why": "节点“现有英文学习资源”就是它：目录把 22 个经典模式按创建型/结构型/行为型分组，代码坏味按 6 类分组，重构手法按 6 类分组，正好覆盖模式、重构与（坏味反映出的）设计原则，是这门课的常用参考站。"
+   "why": "This is the node's \"existing English learning resource\": the TOC groups 22 classic patterns into creational/structural/behavioral, code smells into 6 categories, and refactoring techniques into 6 categories, covering patterns, refactoring, and design principles (as reflected by smells); it is a common reference site for this course."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf"
    ],
-   "why": "补 A 缺的部分：SWEBOK 第 3 章 Software Design 按节给出设计原则、高层/详细设计、模型化记录（结构化与行为设计描述）、设计模式与风格、面向对象设计；A 只讲模式本身，没有设计过程、UML 表示与设计原则的章节。"
+   "why": "Supplements what is missing from A: SWEBOK Chapter 3 Software Design gives section-by-section coverage of design principles, high-level/detailed design, modeling notations (structural and behavioral design descriptions), design patterns and styles, and object-oriented design; A only covers patterns themselves, with no chapters on design process, UML notation, or design principles."
   },
   {
    "key": "C",
@@ -36,7 +36,7 @@
     "https://www.cs.cornell.edu/courses/cs5150/2026sp/lecture/lec08-slides-program_design.pdf",
     "https://www.cs.cornell.edu/courses/cs5150/2026sp/lecture/lec09-slides-program_design-2.pdf"
    ],
-   "why": "补职责分配与类设计的课堂切分：讲义的 Program Design 一节按“设计步骤 → UML 模型选择 → 类图与关系 → 类设计（名词识别、应用类与解决方案类）→ 走向最终设计”组织，是 A 和 B 都没有的细化。"
+   "why": "Supplements the classroom breakdown of responsibility assignment and class design: the Program Design section of the lecture notes is organized as \"design steps -> UML model selection -> class diagrams and relationships -> class design (noun identification, application classes vs. solution classes) -> moving toward final design,\" providing refinements absent from both A and B."
   }
  ],
  "outline": [
@@ -418,13 +418,13 @@
  ],
  "coverage": [
   {
-   "topic": "职责分配",
+   "topic": "Responsibility Assignment",
    "refs": [
     "B:2.2",
     "B:1.4",
     "C:#1"
    ],
-   "note": "两份来源都没有专讲 GRASP 的章；职责分配落在 B:2.2 详细设计（把职责分给类与模块）与 C:#1 的类设计（名词识别、应用类与解决方案类），A 的行为型模式分组也以对象之间的职责分配为分类依据。"
+   "note": "Neither source has a dedicated chapter on GRASP; responsibility assignment falls under B:2.2 detailed design (assigning responsibilities to classes and modules) and class design in C:#1 (noun identification, application classes, and solution classes), and behavioral pattern grouping in A is also categorized by how responsibilities are distributed among objects."
   },
   {
    "topic": "UML",
@@ -434,28 +434,28 @@
     "B:4.3",
     "C:#1"
    ],
-   "note": "SWEBOK 讲的是“记录设计”的模型种类（结构描述、行为描述），具体图型（类图、顺序图、状态图）的用法在 C 的 UML models for design 一节。"
+   "note": "SWEBOK covers the types of models for \"documenting design\" (structural descriptions, behavioral descriptions), while usage of specific diagram types (class diagrams, sequence diagrams, state diagrams) is in the UML models for design section of C."
   },
   {
-   "topic": "接口",
+   "topic": "Interfaces",
    "refs": [
     "B:4.2",
     "B:2.1",
     "A:#2"
    ],
-   "note": "B:4.2 的结构化设计描述含类的接口定义，B:2.1 概要设计决定组件之间的接口；A 的结构型模式（适配器、外观、代理）讲的是给既有接口套壳的做法。"
+   "note": "Structured design descriptions in B:4.2 include class interface definitions, and high-level design in B:2.1 determines interfaces between components; structural patterns in A (Adapter, Facade, Proxy) cover wrapping existing interfaces."
   },
   {
-   "topic": "设计原则",
+   "topic": "Design Principles",
    "refs": [
     "B:1.4",
     "B:1.3",
     "A:#4"
    ],
-   "note": "B:1.4 是 SWEBOK 的设计原则一节，B:1.3 列设计中的关键问题；A 讲的是违反原则后的症状（代码坏味）与修法。"
+   "note": "B:1.4 is SWEBOK's design principles section, and B:1.3 lists key issues in design; A covers symptoms when principles are violated (code smells) and how to fix them."
   },
   {
-   "topic": "模式",
+   "topic": "Modes / Patterns",
    "refs": [
     "A:#1",
     "A:#2",
@@ -464,14 +464,14 @@
    ]
   },
   {
-   "topic": "重构",
+   "topic": "Refactoring",
    "refs": [
     "A:#4",
     "A:#5"
    ]
   }
  ],
- "omitted": "A 未收站点上的入门栏目（What's a design pattern、History of patterns、Classification、Criticism）与代码示例的语言分支。B 只收第 3 章的五节：1.5（设计中的依赖关系等子问题）、3（设计质量：并发、持久化、分布、容错等）、5 的其余方法（函数式、数据中心、用户中心、构件、事件驱动、面向方面、约束式设计）、6（设计质量分析与评估）分别属构造、并发与质量等其他节点。C 只收程序设计讲义，其第 9 讲后半的模式实例（Observer/Builder/Factory/Singleton/Composite/Visitor）与 A 重复，未重复收录。",
+ "omitted": "From A, introductory site sections (What's a design pattern, History of patterns, Classification, Criticism) and language-specific branches of code examples were omitted. From B, only five sections of Chapter 3 were included: 1.5 (subproblems such as dependencies in design), 3 (design quality: concurrency, persistence, distribution, fault tolerance, etc.), remaining methods in 5 (functional, data-centered, user-centered, component-based, event-driven, aspect-oriented, constraint-based design), and 6 (design quality analysis and evaluation) belong to construction, concurrency, and quality nodes. From C, only program design lectures were included; the pattern examples in the second half of Lecture 9 (Observer/Builder/Factory/Singleton/Composite/Visitor) duplicate A and were not duplicated.",
  "notes": "A 的目录页是 https://refactoring.guru/design-patterns/catalog（22 个模式的分类目录），代码坏味与重构手法列在同一页的侧栏里，所以只用一个 toc_url。B 是 IEEE 计算机学会官方免费公开的 SWEBOK v4.0a（2026 年 8 月版），ref 用 SWEBOK 自己的节号（1.4、2.2、4.4、5.10…）。第一轮里给 B 用的 Sommerville《Software Engineering》9th ed. 整书 PDF 由 CMU 17-313 课程站托管、非作者或出版社公开，已按第二轮要求删除，其覆盖的 UML 与面向对象设计过程改由 SWEBOK 第 3 章承担。三份来源里 A 与 C 都没有编号，coverage 里用 A:#1–A:#5、C:#1 指分支。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/44/13942154/1394215444-28.pdf"
    ],
-   "why": "本科高年级/MBA 的 IS 战略标准教材，出版社 Wiley 官方公开了整份目录 PDF（章→节两层）。本节点五个知识点各有一章打底：业务对齐（第 1 章 IS Strategy Triangle、第 3 章组织战略与 IS）、组织变革（第 5 章 Gaining Acceptance for IT-Induced Change）、投资组合（第 8 章 IT Portfolio Management/Valuing/Monitoring IT Investments）、IT 治理（第 9 章）、采购（第 10 章 Sourcing Decision Cycle）。"
+   "why": "Standard senior undergraduate/MBA textbook on IS strategy; the publisher Wiley publicly provides the full TOC PDF (two levels: chapter -> section). Each of this node's five knowledge points is backed by a chapter: business alignment (Chapter 1 IS Strategy Triangle, Chapter 3 Organizational Strategy and IS), organizational change (Chapter 5 Gaining Acceptance for IT-Induced Change), portfolio management (Chapter 8 IT Portfolio Management/Valuing/Monitoring IT Investments), IT governance (Chapter 9), and sourcing (Chapter 10 Sourcing Decision Cycle)."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.fitsm.eu/download/1263/"
    ],
-   "why": "补“服务”：A 是总经理视角的战略教材，没有 IT 服务管理的知识地图；FitSM-1（CC-BY，与 ISO/IEC 20000、ITIL 对齐）把服务组合、服务级别、服务报告、供应商关系、事件与服务请求、持续服务改进逐条列为过程条款。"
+   "why": "Supplements \"service\": A is a strategic textbook from a general manager's perspective with no knowledge map of IT service management; FitSM-1 (CC-BY, aligned with ISO/IEC 20000 and ITIL) lists service portfolio, service levels, service reporting, supplier relationships, incidents and service requests, and continual service improvement item-by-item as process requirements."
   },
   {
    "key": "C",
@@ -35,7 +35,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/15-571-generating-business-value-from-information-technology-spring-2009/pages/calendar/"
    ],
-   "why": "节点现有的英文课程，保留为课程与案例入口；它的 24 讲讲次主题（IT 价值、业务对齐、运营模式、IT 决策权、企业架构、变革管理、外包）与 A 的对应章重合，讲内又没有可抄的节标题（讲义是幻灯片要点），故不再单列分支。"
+   "why": "The node's existing English course, kept as the entry point for the course and case studies; its 24 lecture topics (IT value, business alignment, operating models, IT decision rights, enterprise architecture, change management, outsourcing) overlap with the corresponding chapters of A, and there are no transcribable section titles inside the lectures (the notes are slide bullet points), so no separate branch is listed."
   }
  ],
  "outline": [
@@ -280,35 +280,35 @@
  ],
  "coverage": [
   {
-   "topic": "IT治理",
+   "topic": "IT Governance",
    "refs": [
     "A:9",
     "A:8"
    ]
   },
   {
-   "topic": "业务对齐",
+   "topic": "Business Alignment",
    "refs": [
     "A:1",
     "A:3"
    ]
   },
   {
-   "topic": "投资组合",
+   "topic": "Portfolios",
    "refs": [
     "A:8",
     "B:PR1"
    ]
   },
   {
-   "topic": "采购",
+   "topic": "Procurement",
    "refs": [
     "A:10",
     "B:PR8"
    ]
   },
   {
-   "topic": "服务",
+   "topic": "Services",
    "refs": [
     "B:PR2",
     "B:PR3",
@@ -316,7 +316,7 @@
    ]
   },
   {
-   "topic": "组织变革",
+   "topic": "Organizational Change",
    "refs": [
     "A:5",
     "A:3",
@@ -324,7 +324,7 @@
    ]
   }
  ],
- "omitted": "A（Pearlson 8e）收了第 1、3、5、8、9、10 章；未收：前言/Introduction、第 2 章（信息资源的战略运用）、第 4 章（IT 与工作设计）、第 6 章（架构与基础设施）、第 7 章（网络安全）、第 11 章（IT 项目管理）、第 12 章（商务智能与人工智能）、第 13 章（隐私与伦理），以及各章的 Summary、Key Terms、Foundational Readings、Discussion Questions 与 Case Study。B（FitSM-1）只收服务侧五个过程条款，通用要求与事件/问题/配置/发布等其余条款未收。C（15.571）不再列分支。",
+ "omitted": "From A (Pearlson 8e), Chapters 1, 3, 5, 8, 9, and 10 were included; omitted were Preface/Introduction, Chapter 2 (strategic use of information resources), Chapter 4 (IT and work design), Chapter 6 (architecture and infrastructure), Chapter 7 (cybersecurity), Chapter 11 (IT project management), Chapter 12 (business intelligence and AI), Chapter 13 (privacy and ethics), and chapter Summary, Key Terms, Foundational Readings, Discussion Questions, and Case Study. From B (FitSM-1), only the five service-side process clauses were included; general requirements and remaining clauses such as incident/problem/configuration/release were omitted. C (15.571) was not listed as a separate branch.",
  "notes": "本轮按“目录太平”的第 2 种做法换主来源：15.571 的讲义是幻灯片要点（试读 lec01，只有 bullet 标题），没有可成体系的节标题，因此把主来源换成 Wiley 官方公开整份目录 PDF 的 Pearlson《Managing and Using Information Systems》第 8 版（章→节两层，节没有编号，故 ref 留空，coverage 用章级 ref）。原 15.571 的 12 个讲次分支与 A 的第 1、3、5、9、10 章重合（对齐、运营模式、架构、变革、外包），删去分支、保留来源作课程入口；原 FitSM-1 的六个过程条款去掉一条 Incident & Service Request（A 与节点知识点重合度低）后保留五条作服务侧的补充；这几条只能到条款级——FitSM-1 里每个过程下面是 PR1.1、PR1.2 这样的要求条文，不是章节标题，无法再往下抄。",
  "checked": {
   "date": "2026-11-01",

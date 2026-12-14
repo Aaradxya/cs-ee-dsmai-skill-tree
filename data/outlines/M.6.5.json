@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/54/04712419/0471241954-29.pdf"
    ],
-   "why": "信息论的标准教材（本书也是本节点“先修证据”里 Stanford EE 376A 采用的教材），Wiley 官方提供的前置页 PDF 含完整目录（章 → 节 → 小节）：熵/相对熵/互信息、AEP、数据压缩、信道容量与信道编码定理、微分熵、高斯信道、率失真理论，正好覆盖节点简介里的熵、互信息、KL 散度、信源/信道编码、容量与率失真。"
+   "why": "The standard textbook for information theory (also the textbook adopted by Stanford EE 376A in this node's \"prerequisite evidence\"); Wiley's official front-matter PDF contains the complete TOC (chapter -> section -> subsection): entropy/relative entropy/mutual information, AEP, data compression, channel capacity and the channel coding theorem, differential entropy, Gaussian channels, and rate-distortion theory, covering entropy, mutual information, KL divergence, source/channel coding, capacity, and rate-distortion in the node overview."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://www.inference.org.uk/itprnn/book.pdf",
     "https://www.inference.org.uk/itprnn/booktext.txt"
    ],
-   "why": "补 A 没细讲的编码构造：A 只在 7.11 讲 Hamming 码，MacKay 的第 11 章讲真实信道与实用纠错码的能力，第 13 章讲二元码的距离性质、重量枚举函数、完美码、级联与并界；第 1 章则是从二进制对称信道出发的直观入门（节点现有英文资源就是这本书）。"
+   "why": "Supplements code constructions not detailed in A: A only covers Hamming codes in 7.11, whereas MacKay's Chapter 11 covers real channels and the capabilities of practical error-correcting codes, Chapter 13 covers distance properties of binary codes, weight enumerator functions, perfect codes, concatenation, and the union bound, and Chapter 1 gives an intuitive introduction starting from the binary symmetric channel (this book is the node's existing English resource)."
   }
  ],
  "outline": [
@@ -459,7 +459,7 @@
  ],
  "coverage": [
   {
-   "topic": "熵",
+   "topic": "Entropy",
    "refs": [
     "A:2.1",
     "A:2.2",
@@ -467,29 +467,29 @@
     "A:2.6",
     "A:8.1"
    ],
-   "note": "A:2.1 定义熵，2.2 联合熵与条件熵，2.5 链式法则，2.6 Jensen 不等式及其推论；A:8.1 把熵推广到连续情形（微分熵）。"
+   "note": "A:2.1 defines entropy, 2.2 joint and conditional entropy, 2.5 chain rule, 2.6 Jensen's inequality and its corollaries; A:8.1 extends entropy to the continuous case (differential entropy)."
   },
   {
-   "topic": "互信息",
+   "topic": "Mutual Information",
    "refs": [
     "A:2.3",
     "A:2.4",
     "A:2.8",
     "A:8.5"
    ],
-   "note": "A:2.3 定义互信息，2.4 给熵与互信息的关系，2.8 数据处理不等式；A:8.5 是连续情形下的互信息。"
+   "note": "A:2.3 defines mutual information, 2.4 gives the relationship between entropy and mutual information, 2.8 data processing inequality; A:8.5 covers mutual information in the continuous case."
   },
   {
-   "topic": "KL散度",
+   "topic": "KL Divergence",
    "refs": [
     "A:2.3",
     "A:8.5",
     "A:2.7"
    ],
-   "note": "A 称 relative entropy（相对熵，即 KL 散度），2.3 给定义与互信息的关系，2.7 的对数求和不等式用于证明其非负性，8.5 是连续版本。"
+   "note": "A calls it relative entropy (i.e., KL divergence); 2.3 gives its definition and relation to mutual information, the log-sum inequality in 2.7 is used to prove its non-negativity, and 8.5 is the continuous version."
   },
   {
-   "topic": "信源编码",
+   "topic": "Source Coding",
    "refs": [
     "A:3.2",
     "A:5.1",
@@ -498,10 +498,10 @@
     "A:5.6",
     "A:5.8"
    ],
-   "note": "A:3.2 由 AEP 得到信源编码定理的可达方向，第 5 章讲符号码（Kraft 不等式、最优码长界、Huffman 码及其最优性、Shannon–Fano–Elias）。"
+   "note": "A:3.2 derives the achievability direction of the source coding theorem from AEP, and Chapter 5 covers symbol codes (Kraft inequality, bounds on optimal code length, Huffman codes and their optimality, Shannon–Fano–Elias)."
   },
   {
-   "topic": "信道编码",
+   "topic": "Channel Coding",
    "refs": [
     "A:7.7",
     "A:7.9",
@@ -510,10 +510,10 @@
     "B:11",
     "B:13"
    ],
-   "note": "A:7.7 信道编码定理（可达性），7.9 逆定理（Fano 不等式），7.11 Hamming 码，7.13 信源–信道分离定理；B 的第 11、13 章补实用纠错码的能力与二元码的构造性内容（距离、重量枚举、完美码、级联、并界）。"
+   "note": "A:7.7 channel coding theorem (achievability), 7.9 converse (Fano's inequality), 7.11 Hamming codes, 7.13 source–channel separation theorem; Chapters 11 and 13 of B supplement with capabilities of practical error-correcting codes and constructive binary code theory (distance, weight enumerators, perfect codes, concatenation, union bound)."
   },
   {
-   "topic": "容量",
+   "topic": "Capacity",
    "refs": [
     "A:7.1",
     "A:7.2",
@@ -522,10 +522,10 @@
     "A:9.3",
     "A:10.8"
    ],
-   "note": "A 第 7 章：容量的例子（无噪二元信道、BSC、BEC 等）、对称信道、容量的性质与定义；9.3 带限信道的容量；10.8 容量与率失真函数的计算（Blahut–Arimoto 算法）。"
+   "note": "Chapter 7 of A: examples of capacity (noiseless binary channel, BSC, BEC, etc.), symmetric channels, properties and definition of capacity; 9.3 capacity of bandlimited channels; 10.8 computation of channel capacity and rate-distortion functions (Blahut–Arimoto algorithm)."
   },
   {
-   "topic": "率失真",
+   "topic": "Rate-Distortion",
    "refs": [
     "A:10",
     "A:10.3",
@@ -533,10 +533,10 @@
     "A:10.5",
     "A:10.7"
    ],
-   "note": "A 第 10 章整章：量化、定义、率失真函数的计算（二元源、高斯源）、逆定理与可达性、刻画。"
+   "note": "All of Chapter 10 in A: quantization, definitions, computation of the rate-distortion function (binary source, Gaussian source), converse and achievability, characterization."
   }
  ],
- "omitted": "A（Cover & Thomas）未收第 1 章（Introduction and Preview）、第 4 章（Entropy Rates of a Stochastic Process）、第 6 章（Gambling and Data Compression）、第 11 章（Information Theory and Statistics）、第 12 章（Maximum Entropy）、第 13 章（Universal Simulation）、第 14 章（Kolmogorov Complexity）、第 15 章（Network Information Theory）、第 16 章（Portfolio Theory）、第 17 章（Inequalities in Information Theory），以及各章 Summary/Problems/Historical Notes 与 7.1.1–7.1.5、10.3.1–10.3.3 这类小节；未收章与节点简介的六项知识点关系较远或是专题延伸。B（MacKay）只收第 1、11、13 章（其余章属推断/机器学习或与 A 重复），章末 Summary、Further reading、Exercises、Solutions 未收。",
+ "omitted": "Omitted from A (Cover & Thomas): Chapter 1 (Introduction and Preview), Chapter 4 (Entropy Rates of a Stochastic Process), Chapter 6 (Gambling and Data Compression), Chapter 11 (Information Theory and Statistics), Chapter 12 (Maximum Entropy), Chapter 13 (Universal Simulation), Chapter 14 (Kolmogorov Complexity), Chapter 15 (Network Information Theory), Chapter 16 (Portfolio Theory), Chapter 17 (Inequalities in Information Theory), as well as chapter Summary/Problems/Historical Notes and sub-subsections like 7.1.1-7.1.5 and 10.3.1-10.3.3; omitted chapters are tangential to the node summary's six topics or are specialized extensions. From B (MacKay), only Chapters 1, 11, and 13 were included (other chapters belong to inference/machine learning or duplicate A); end-of-chapter Summary, Further reading, Exercises, and Solutions were omitted.",
  "notes": "第一轮：A 是 MacKay 的整书 PDF，按章收录，只有第 1、2 章补到了节；B 是 Stanford EE 376A 的课程目录（两讲补率失真）。本轮先试办法 1：MacKay 的官方整书 PDF 用研究工具只能读到前 60 页（工具对 PDF 有 60 页上限），第 4 章以后的节标题读不到；作者站上的 LaTeX 源码（itprnn/booktext.txt）虽有 \\section 标题但那是 2001 年草稿、章标题与节序列与成书不一致（例如第 1 章第一节源码写作 “Communication over noisy channels”，成书是 “How can we achieve perfect communication…”），无法据此还原节号，不采用。于是走办法 2：把 Cover & Thomas《Elements of Information Theory》(2nd ed) 作为新主来源 A（目录抄自 Wiley 官方前置页 PDF，章 → 节编号完整，也是节点“先修证据”里 EE 376A 用的教材），MacKay 降为 B，只留 A 没有细讲的第 1、11、13 章（编码构造与真实信道，标题抄自作者官方 PDF/文本，原书的节号读不到，故 ref 留空）。原来的 B（EE 376A 的率失真两讲）已被 A 第 10 章整章覆盖，已删。",
  "checked": {
   "date": "2026-11-01",

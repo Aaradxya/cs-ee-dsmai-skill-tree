@@ -14,7 +14,7 @@
     "https://openstax.org/books/university-physics-volume-3/pages/7-introduction",
     "https://openstax.org/books/university-physics-volume-3/pages/8-introduction"
    ],
-   "why": "OpenStax 第三卷“光子与物质波—量子力学—原子结构”三章按波粒二象性、薛定谔方程与一维问题、氢原子与自旋、泡利不相容原理的次序分节，正好是本节点入门层（D2）要的本科层次，没有研究生形式理论负担"
+   "why": "The three chapters in OpenStax Volume 3 (\"Photons and Matter Waves - Quantum Mechanics - Atomic Structure\") are divided into sections following wave-particle duality, the Schrödinger equation and 1D problems, the hydrogen atom and spin, and the Pauli exclusion principle—matching the undergraduate level needed for this node's entry depth (D2) without the burden of graduate-level formalism."
   },
   {
    "key": "B",
@@ -26,7 +26,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/lecture-notes/"
    ],
-   "why": "补 OpenStax 没有单列的“算符与测量”：8.04 讲义第 8、9 讲专门讲算符的期望值、可观测量与厄米算符，也是本节点“现有英文学习资源”"
+   "why": "Supplements \"operators and measurement\" not listed separately in OpenStax: Lectures 8 and 9 of the 8.04 lecture notes specifically cover expectation values of operators, observables, and Hermitian operators, and this is also the node's \"existing English learning resource.\""
   }
  ],
  "outline": [
@@ -166,7 +166,7 @@
  ],
  "coverage": [
   {
-   "topic": "波粒二象性",
+   "topic": "Wave-Particle Duality",
    "refs": [
     "A:6",
     "A:6.5",
@@ -175,34 +175,34 @@
    ]
   },
   {
-   "topic": "薛定谔方程",
+   "topic": "Schrödinger Equation",
    "refs": [
     "A:7.3"
    ]
   },
   {
-   "topic": "一维势阱与隧穿",
+   "topic": "1D Potential Wells and Tunneling",
    "refs": [
     "A:7.4",
     "A:7.6"
    ]
   },
   {
-   "topic": "谐振子",
+   "topic": "Harmonic Oscillators",
    "refs": [
     "A:7.5"
    ]
   },
   {
-   "topic": "算符与测量",
+   "topic": "Operators and Measurement",
    "refs": [
     "B:Part 1/Lecture 8",
     "B:Part 1/Lecture 9"
    ],
-   "note": "OpenStax 只在 7.1 波函数里顺带提期望值，没有独立小节；由 8.04 讲义第 8、9 讲补齐"
+   "note": "OpenStax only mentions expectation values in passing within 7.1 wavefunctions, with no standalone subsection; supplemented by Lectures 8 and 9 of the 8.04 notes."
   },
   {
-   "topic": "角动量与氢原子",
+   "topic": "Angular Momentum and the Hydrogen Atom",
    "refs": [
     "A:8",
     "A:8.1",
@@ -210,19 +210,19 @@
    ]
   },
   {
-   "topic": "自旋",
+   "topic": "Spin",
    "refs": [
     "A:8.3"
    ]
   },
   {
-   "topic": "全同粒子与泡利不相容",
+   "topic": "Identical Particles and Pauli Exclusion",
    "refs": [
     "A:8.4"
    ]
   }
  ],
- "omitted": "OpenStax 第三卷未收第5章（狭义相对论，属现代物理导论而非本节点）、第9章（凝聚态物理，属 N.2.2）、第10–11章（核物理与粒子物理）；8.04 讲义只收了第 8、9 讲（算符与测量），其余讲次在 OpenStax 里已有对应小节，未重复收录。",
+ "omitted": "From OpenStax Volume 3, omitted were Chapter 5 (special relativity, belongs to intro modern physics rather than this node), Chapter 9 (condensed matter physics, belongs to N.2.2), and Chapters 10-11 (nuclear and particle physics); from the 8.04 lecture notes, only Lectures 8 and 9 (operators and measurement) were included, as remaining lectures already have corresponding subsections in OpenStax and were not duplicated.",
  "notes": "主来源是 OpenStax 第三卷第6–8章（本科层次，符合 D2 入门层）。节点“现有英文学习资源”MIT 8.04 的讲义目录是“Part → Lecture”两层，但全课 22 讲平铺在三个 Part 下、讲内无小节，作为主来源深度不足，故只取与节点缺口对应的第 8、9 讲作补充分支。全同粒子、泡利不相容在 8.04 不属主讲内容（在 8.05/8.06），由 OpenStax 8.4 覆盖。7.3 的原标题排版为 “The Schrӧdinger Equation”（ö 为特殊字符），已按原样抄录。",
  "checked": {
   "date": "2026-11-22",

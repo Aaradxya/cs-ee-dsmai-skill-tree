@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-spring-2009/pages/lecture-notes/"
    ],
-   "why": "节点“现有英文学习资源”里的那门课，26 讲从本征半导体、载流子输运、p-n 结、MOS 电容、MOSFET 到小信号模型与单级放大器，每讲的 TOPICS 栏把该讲的几个知识块直接列出来（如“carrier concentration and potential in thermal equilibrium, 60mV rule”），正好对上器件物理与晶体管模型两块。"
+   "why": "The course in the node's \"existing English learning resources\"; 26 lectures progress from intrinsic semiconductors, carrier transport, p-n junctions, MOS capacitors, and MOSFETs to small-signal models and single-stage amplifiers, with the TOPICS column for each lecture directly listing its knowledge blocks (e.g., \"carrier concentration and potential in thermal equilibrium, 60mV rule\"), matching the two blocks of device physics and transistor modeling."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/pages/lecture-notes/"
    ],
-   "why": "补“工艺”：6.012 只在第 1 讲带一句硅集成电路技术，6.374 第 11 讲“Integrated CMOS Processing”是客座讲的一整讲集成 CMOS 工艺。"
+   "why": "Supplements \"fabrication process\": 6.012 only mentions silicon IC technology briefly in Lecture 1, whereas Lecture 11 of 6.374 \"Integrated CMOS Processing\" is a full guest lecture on integrated CMOS fabrication."
   }
  ],
  "outline": [
@@ -299,7 +299,7 @@
  ],
  "coverage": [
   {
-   "topic": "器件物理",
+   "topic": "Device Physics",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 3",
@@ -309,7 +309,7 @@
    ]
   },
   {
-   "topic": "晶体管模型",
+   "topic": "Transistor Models",
    "refs": [
     "A:Lecture 8",
     "A:Lecture 9",
@@ -319,14 +319,14 @@
    ]
   },
   {
-   "topic": "工艺",
+   "topic": "Process / Technology",
    "refs": [
     "B:Lecture 11"
    ],
-   "note": "6.012 的讲义全是器件物理与电路模型，没有制造流程的章；工艺只有 6.374 客座的一讲，深度到“讲内无小节”为止。"
+   "note": "The lecture notes of 6.012 are entirely about device physics and circuit models, with no chapter on fabrication processes; fabrication is only covered in a single guest lecture in 6.374, at the granularity of \"no subsections within the lecture\"."
   },
   {
-   "topic": "电路实现约束",
+   "topic": "Circuit Implementation Constraints",
    "refs": [
     "A:Lecture 11",
     "A:Lecture 13",
@@ -334,7 +334,7 @@
    ]
   }
  ],
- "omitted": "6.012 未收的讲次与上一轮相同：L5（热平衡下的 p-n 结，与 L4 重复）、L12（NMOS/电流源负载与 CMOS 反相器静态分析，与 L11/L13 重叠）、L15（短基近似与扩散方程）、L18（反向有源与 Ebers-Moll）、L20–L26（共栅/共集、频率响应、Miller 近似、多级放大器、电流源、课程总结）偏电路分析而非器件物理主线；习题、复习课与实验页也未收。",
+ "omitted": "Omitted lectures from 6.012 are the same as in the previous round: L5 (p-n junction in thermal equilibrium, duplicating L4), L12 (NMOS/current-source load and static analysis of CMOS inverters, overlapping L11/L13), L15 (short-base approximation and diffusion equation), L18 (reverse active and Ebers-Moll), and L20-L26 (common-gate/common-collector, frequency response, Miller approximation, multistage amplifiers, current sources, course summary), which focus on circuit analysis rather than the main line of device physics; problem sets, recitations, and lab pages were also omitted.",
  "notes": "本轮把每个分支加深了一层：6.012 的 TOPICS 栏原来是把该讲几个知识块逗号连写的一长句（上一轮整句照抄在分支标题里），现在按原文的逗号分界拆成 items，分支标题取第一块。拆分只沿原文已有的逗号/分号边界，没有改写措辞，所以每条 item 都是原页面上的一段连续文字。L10 在原文里只有一个主题，没有可拆的子块，仍是单层分支；B（工艺）只有一讲，同样没有小节。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.mheducation.com/highered/mhp/product/radar-handbook-third-edition.html"
    ],
-   "why": "雷达领域最权威的参考书（Skolnik 主编，McGraw-Hill 官方产品页给出 26 章目录）；动目标显示、脉冲多普勒、脉冲压缩、雷达截面积、杂波、相控阵、合成孔径雷达等节点知识点各有一章对应。"
+   "why": "The most authoritative reference book in the radar field (edited by Skolnik; the official McGraw-Hill product page gives the 26-chapter TOC); moving target indication, pulse Doppler, pulse compression, radar cross section, clutter, phased arrays, and synthetic aperture radar each have a corresponding chapter for the node's knowledge points."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://research.ece.ncsu.edu/ci4r/ece-492-592-intro-to-radar-systems/"
    ],
-   "why": "补 A 只有章名、没有节的内容：雷达方程（点目标与分布式目标）、FMCW 与拉伸处理、雷达测量与发射波形、统计检测这几块，课程页有逐讲编号的具体主题。"
+   "why": "Supplements section-level content where A only has chapter titles: the radar equation (point targets and distributed targets), FMCW and stretch processing, radar measurements and transmitted waveforms, and statistical detection; the course page has specific numbered lecture topics."
   }
  ],
  "outline": [
@@ -215,7 +215,7 @@
  ],
  "coverage": [
   {
-   "topic": "雷达方程",
+   "topic": "Radar Equation",
    "refs": [
     "A:1",
     "A:26",
@@ -223,7 +223,7 @@
    ]
   },
   {
-   "topic": "目标截面积与杂波",
+   "topic": "Radar Cross Section and Clutter",
    "refs": [
     "A:14",
     "A:15",
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "topic": "脉冲雷达与连续波雷达",
+   "topic": "Pulse Radar and Continuous-Wave Radar",
    "refs": [
     "A:1",
     "A:4",
@@ -241,7 +241,7 @@
    ]
   },
   {
-   "topic": "距离与多普勒测量",
+   "topic": "Range and Doppler Measurement",
    "refs": [
     "B:6",
     "B:8",
@@ -249,23 +249,23 @@
    ]
   },
   {
-   "topic": "脉冲压缩",
+   "topic": "Pulse Compression",
    "refs": [
     "A:8",
     "B:6"
    ]
   },
   {
-   "topic": "匹配滤波与检测",
+   "topic": "Matched Filtering and Detection",
    "refs": [
     "A:7",
     "A:25",
     "B:9"
    ],
-   "note": "A 没有以“匹配滤波”为标题的章，匹配滤波在第 8 章脉冲压缩与第 25 章数字信号处理里讲；检测的统计层面由 B 第 9 讲补。"
+   "note": "A has no chapter titled \"matched filtering\"; matched filtering is covered in Chapter 8 pulse compression and Chapter 25 digital signal processing; the statistical aspect of detection is supplemented by Lecture 9 of B."
   },
   {
-   "topic": "动目标显示与脉冲多普勒",
+   "topic": "Moving Target Indication and Pulse Doppler",
    "refs": [
     "A:2",
     "A:3",
@@ -273,7 +273,7 @@
    ]
   },
   {
-   "topic": "相控阵与合成孔径雷达概述",
+   "topic": "Overview of Phased Array and Synthetic Aperture Radar",
    "refs": [
     "A:13",
     "A:17",
@@ -281,7 +281,7 @@
    ]
   }
  ],
- "omitted": "A 只收与节点简介对应的 15 章，未收第 5 章（战斗机多功能雷达）、第 6 章（雷达接收机）、第 11 章（固态发射机）、第 12 章（反射面天线）、第 18–24 章（星载遥感、气象、超视距、探地、船用、双基地、电子反对抗）以及索引。B 未收第 11、12 讲（认知雷达、赛博物理人体系统应用）等与“雷达原理”无关的应用讲次。",
+ "omitted": "From A, only the 15 chapters corresponding to the node summary were included; omitted were Chapter 5 (multifunction fighter radar), Chapter 6 (radar receivers), Chapter 11 (solid-state transmitters), Chapter 12 (reflector antennas), Chapters 18-24 (spaceborne remote sensing, weather, over-the-horizon, ground-penetrating, marine, bistatic, ECCM), and the index. From B, application lectures unrelated to radar principles such as Lectures 11 and 12 (cognitive radar, cyber-physical human system applications) were omitted.",
  "notes": "A 的目录只到章一层：McGraw-Hill 产品页只给章名，没有节；也查过 Skolnik《Introduction to Radar Systems》第 3 版（本节点的标准入门教材），出版社与 catdir.loc.gov 都找不到可打开的目录页（mheducation 只有搜索页，Indian 分站 404），故改用同一作者的《Radar Handbook》并补一门大学课程（B）来补节一层。B 的编号 1–12 是课程页 Topics 的编号。页面上有两处抓取错乱（“Chapter 8 Pulse Compression Adrenals>Chapter 9 Tracking Radar”“Met”），我只收能确认的章名，气象雷达章（原文抓成 MetMeteorologicaldar）未收。",
  "checked": {
   "date": "2026-11-22",

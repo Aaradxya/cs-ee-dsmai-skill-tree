@@ -23,7 +23,7 @@
     "https://textbook.cs161.org/network/abusing-intrusion-detection.html",
     "https://textbook.cs161.org/network/wpa.html"
    ],
-   "why": "这本书的网络部分按协议逐章组织，每章固定“背景—协议—攻击—防护”四段（如 ARP、DHCP、BGP、TCP/UDP、DNS、DNSSEC 均有 Attack/Defenses 小节），正好对上节点要的协议攻击面、防火墙、入侵检测与传输保护，且是节点先修证据里的 UC Berkeley CS 161 官方教材。"
+   "why": "The networking part of this book is organized chapter-by-chapter by protocol, with each chapter following a fixed four-part structure of \"background - protocol - attacks - defenses\" (e.g., ARP, DHCP, BGP, TCP/UDP, DNS, and DNSSEC all have Attack/Defenses subsections), matching the node's required protocol attack surfaces, firewalls, intrusion detection, and transport protection, and it is the official textbook of UC Berkeley CS 161 in the node's prerequisite evidence."
   }
  ],
  "outline": [
@@ -484,7 +484,7 @@
  ],
  "coverage": [
   {
-   "topic": "协议攻击面",
+   "topic": "Protocol Attack Surface",
    "refs": [
     "A:25.6",
     "A:26.4",
@@ -493,19 +493,19 @@
     "A:30.6",
     "A:32.7"
    ],
-   "note": "教材每章把“协议—攻击—防护”拆开：25.6 先给出网络对手模型，随后 ARP 欺骗（26.4）、DHCP 攻击（27.4）、恶意自治系统（29.4）、TCP 报文注入（30.6）、DNS 的 Kaminsky 攻击（32.7）逐个协议列攻击面。"
+   "note": "Each chapter of the textbook separates \"protocol-attack-defense\": 25.6 first gives the network adversary model, followed protocol by protocol with attack surfaces for ARP spoofing (26.4), DHCP attacks (27.4), malicious ASes (29.4), TCP packet injection (30.6), and the Kaminsky DNS attack (32.7)."
   },
   {
-   "topic": "分段",
+   "topic": "Segmentation / Piecewise",
    "refs": [
     "A:29.2",
     "A:27.3",
     "A:35.1"
    ],
-   "note": "教材没有以“网络分段”为题的章；相关材料是 29.2 Subnets（子网划分）、27.3 NAT（内外网地址转换）与 35.1 Introduction to Controlling Network Access（按边界控制访问）。"
+   "note": "The textbook has no chapter titled \"network segmentation\"; related material is in 29.2 Subnets, 27.3 NAT (internal/external address translation), and 35.1 Introduction to Controlling Network Access (controlling access at boundaries)."
   },
   {
-   "topic": "防火墙",
+   "topic": "Firewalls",
    "refs": [
     "A:35",
     "A:35.2",
@@ -513,10 +513,10 @@
     "A:35.4",
     "A:35.5"
    ],
-   "note": "第 35 章整章讲防火墙：安全策略、状态化包过滤与其它类型防火墙、防火墙原则与优缺点。"
+   "note": "Chapter 35 is entirely devoted to firewalls: security policies, stateful packet filtering and other firewall types, firewall principles, and pros and cons."
   },
   {
-   "topic": "入侵检测",
+   "topic": "Intrusion Detection",
    "refs": [
     "A:36",
     "A:36.2",
@@ -525,36 +525,36 @@
     "A:36.8",
     "A:36.9"
    ],
-   "note": "第 36 章讲检测器分类（NIDS/HIDS/日志）、误报漏报与三类检测策略；第 37 章从监听者视角讨论入侵检测被滥用的问题。"
+   "note": "Chapter 36 covers detector taxonomy (NIDS/HIDS/logging), false positives/negatives, and three detection strategies; Chapter 37 examines the abuse of intrusion detection from the perspective of a surveillant."
   },
   {
-   "topic": "传输保护",
+   "topic": "Transport Protection",
    "refs": [
     "A:31",
     "A:31.1",
     "A:31.3",
     "A:30.7"
    ],
-   "note": "第 31 章讲 TLS 握手、重放与部署要点；30.7 把 TLS 作为 TCP 报文注入的防护之一。"
+   "note": "Chapter 31 covers the TLS handshake, replay, and deployment considerations; 30.7 discusses TLS as one defense against TCP packet injection."
   },
   {
-   "topic": "网络监测",
+   "topic": "Network Monitoring",
    "refs": [
     "A:36.4",
     "A:36.2",
     "A:37"
    ],
-   "note": "网络监测在教材里落在 36.2 NIDS（线上流量检测）与 36.4 Logging（日志），第 37 章讲大规模监听（NSA 式的 NIDS＋数据库）及其法律边界。"
+   "note": "Network monitoring in the textbook falls under 36.2 NIDS (online traffic detection) and 36.4 Logging; Chapter 37 covers mass surveillance (NSA-style NIDS + databases) and its legal boundaries."
   },
   {
-   "topic": "无线链路安全",
+   "topic": "Wireless Link Security",
    "refs": [
     "A:28"
    ],
-   "note": "无线协议链路层安全，与移动应用自身的沙箱/权限安全区分。"
+   "note": "Link-layer security of wireless protocols, distinct from the sandboxing/permission security of mobile applications themselves."
   }
  ],
- "omitted": "只收 CS161 网络部分的第 25–27、29–37 章。未收：28 WPA（属无线安全 S.2.3）、38 Malware（恶意软件不在节点简介的知识点内）、39 Anonymity and Tor（匿名通信属隐私专题）；书的内存安全、密码学、Web 安全各章属其它节点。节点“现有英文学习资源”Stanford CS155 的 syllabus 只到讲级（L12 HTTPS、L14 Internet Protocols、L15 Internet Security、L16 DoS Attacks and Network Defenses），没有节级目录，故未作为主来源。",
+ "omitted": "Only Chapters 25-27 and 29-37 of the CS161 networking part were included. Omitted: 28 WPA (belongs to wireless security S.2.3), 38 Malware (not in the node summary's topics), 39 Anonymity and Tor (anonymous communication belongs to privacy); chapters on memory safety, cryptography, and Web security belong to other nodes. The node's \"existing English learning resource\" Stanford CS155 has a syllabus only at the lecture level (L12 HTTPS, L14 Internet Protocols, L15 Internet Security, L16 DoS Attacks and Network Defenses) without a section-level TOC, so it was not used as the primary source.",
  "notes": "节点现有英文资源是 Stanford CS155，但它的 syllabus 每讲只有一行主题，做不出“章→节”的导览图；因此主来源换成同一节点先修证据里的 UC Berkeley CS161 教材网络部分（12 章、65 节，粒度到节）。CS155 的对应关系：L12 HTTPS ↔ 第 31 章 TLS，L14 Internet Protocols ↔ 第 25/26/29/30/32 章，L15 Internet Security ↔ 第 33 章 DNSSEC 与第 35 章 Firewalls，L16 DoS Attacks and Network Defenses ↔ 第 34 章 DoS 与第 35 章。第 37 章没有小节标题，故只有一个分支、没有叶子。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://kgbook.org/"
    ],
-   "why": "节点现有英文资源本身：Springer 开放获取全书，第 4 章 Deductive Knowledge 从模型论讲本体语义、蕴涵，再讲规则与描述逻辑两类推理；第 5 章 Inductive Knowledge 讲图分析与图嵌入、GNN、符号学习（规则/公理挖掘），正是“神经符号结合”；第 7/8 章讲推理结果的一致性校验与修复。入门层 D3，用这本研究生层次的导论合适。"
+   "why": "The node's existing English learning resource itself: a Springer open-access full book where Chapter 4 Deductive Knowledge covers ontology semantics and entailment from model theory before covering rule-based and description-logic reasoning; Chapter 5 Inductive Knowledge covers graph analytics and graph embeddings, GNNs, and symbolic learning (rule/axiom mining), which is \"neuro-symbolic integration\"; and Chapters 7/8 cover consistency checking and repair of reasoning results. With entry depth D3, this graduate-level introduction fits well."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "http://www.meteck.org/teaching/SA/MOWS10OntoEngCouse.html"
    ],
-   "why": "补“语义互操作”：kgbook 讲单个图谱内部怎么推理，没有一门课专门讲“用统一的本体语言做交换、把遗留关系库/自然语言/叙词表这类异构来源映射进本体”。这门课（也是本节点先修证据里的课程）的官方大纲有 OWL/OWL 2 语言与自下而上的本体开发两章，正好补这一块。"
+   "why": "Supplements \"semantic interoperability\": kgbook covers reasoning inside a single graph, with no course dedicated to \"exchanging via a unified ontology language and mapping heterogeneous sources like legacy relational databases, natural language, and thesauri into ontologies.\" This course's (also listed in this node's prerequisite evidence) official syllabus has two chapters on the OWL/OWL 2 language and bottom-up ontology development, directly filling this gap."
   }
  ],
  "outline": [
@@ -295,26 +295,26 @@
  ],
  "coverage": [
   {
-   "topic": "描述逻辑",
+   "topic": "Description Logics",
    "refs": [
     "A:4.2.2",
     "A:4.1.1",
     "A:4.1.3",
     "A:4.1.4"
    ],
-   "note": "4.2.2 Description Logics 一节直接讲 DL 的语法与推理；4.1.1 解释与模型、4.1.3 蕴涵、4.1.4 if–then 与 iff 语义是 DL 语义与推理的模型论基础。"
+   "note": "4.2.2 Description Logics directly covers DL syntax and reasoning; 4.1.1 interpretations and models, 4.1.3 entailment, and 4.1.4 if–then and iff semantics form the model-theoretic foundation for DL semantics and reasoning."
   },
   {
-   "topic": "规则推理",
+   "topic": "Rule-Based Reasoning",
    "refs": [
     "A:4.2.1",
     "A:5.1.5",
     "A:5.4.1"
    ],
-   "note": "4.2.1 Rules 讲规则（Datalog 式）推理；5.1.5 讲带蕴涵的图分析（在推理闭包上做分析）；5.4.1 规则挖掘是从数据里学出规则，属规则的另一侧。"
+   "note": "4.2.1 Rules covers rule-based (Datalog-style) reasoning; 5.1.5 covers graph analytics with entailment (performing analytics over the inference closure); 5.4.1 rule mining learns rules from data, representing the other side of rules."
   },
   {
-   "topic": "语义互操作",
+   "topic": "Semantic Interoperability",
    "refs": [
     "B:2.1",
     "B:2.3",
@@ -323,10 +323,10 @@
     "B:4.3",
     "A:4.1.1"
    ],
-   "note": "互操作需要“共同语言 + 来源映射”：B 的 2.1/2.3 给 OWL 与 OWL 2 这套标准交换语言，4.1–4.3 给把关系数据库、自然语言处理结果、叙词表等异构来源映射进本体的做法；A 的 4.1.1（解释与模型）是“同一套语义下不同系统才有共同含义”的理论根据。"
+   "note": "Interoperability requires \"a common language + source mappings\": 2.1/2.3 of B provide OWL and OWL 2 as standard interchange languages, and 4.1–4.3 cover mapping heterogeneous sources such as relational databases, NLP outputs, and thesauri into ontologies; 4.1.1 of A (interpretations and models) is the theoretical basis for why different systems share common meaning under the same semantics."
   },
   {
-   "topic": "神经符号结合",
+   "topic": "Neuro-Symbolic Integration",
    "refs": [
     "A:5.2",
     "A:5.2.3",
@@ -338,10 +338,10 @@
     "A:5.4.2",
     "A:5.4.3"
    ],
-   "note": "第 5 章整章就是神经符号谱系：5.2 知识图谱嵌入（张量分解、语言模型、5.2.3 考虑蕴涵的嵌入——把逻辑约束注入表示学习）、5.3 图神经网络（递归/非递归）、5.4 符号学习（规则挖掘、公理挖掘、假设挖掘，即从数据学出符号知识）。"
+   "note": "Chapter 5 covers the entire neuro-symbolic spectrum: 5.2 knowledge graph embeddings (tensor factorization, language models, 5.2.3 entailment-aware embeddings—injecting logical constraints into representation learning), 5.3 graph neural networks (recursive/non-recursive), and 5.4 symbolic learning (rule mining, axiom mining, hypothesis mining—learning symbolic knowledge from data)."
   },
   {
-   "topic": "语义约束（推理结果的校验）",
+   "topic": "Semantic Constraints (Validation of Reasoning Outputs)",
    "refs": [
     "A:7.3.1",
     "A:7.3.2",
@@ -350,10 +350,10 @@
     "B:5.1",
     "B:5.2"
    ],
-   "note": "节点简介没单列，但推理必须可校验：A 的 7.3.1 逻辑一致性、7.3.2 有效性是判断推理产物是否自洽的维度，8.2.1 事实校验与 8.2.2 不一致性修复是修的手段；B 的 5.1/5.2 从本体设计参数与调试角度讲约束怎么设计、不一致怎么查。"
+   "note": "The node overview does not list this separately, but reasoning must be verifiable: A's 7.3.1 (logical consistency) and 7.3.2 (validity) are criteria for judging whether reasoning outputs are self-consistent, while 8.2.1 (fact checking) and 8.2.2 (inconsistency repair) are remediation methods; B's 5.1/5.2 discuss how to design constraints and debug inconsistencies from an ontology design-parameter and debugging perspective."
   }
  ],
- "omitted": "A（Knowledge Graphs）未收：第 1 章 Introduction、第 2 章 Data Graphs 与第 3 章 Schema/Identity/Context（数据模型与本体表示，已在节点 D.4.1 收录）、第 6 章 Creation and Enrichment（知识抽取，属 D.4.1 的融合一侧）、第 9 章 Publication、第 10 章 Knowledge Graphs in Practice、第 11 章 Summary；第 5 章的 5.1 只收 5.1.1–5.1.5 的节名（不再展开子节），第 7 章的 7.1 Accuracy/7.2 Coverage/7.4 Succinctness/7.5 与第 8 章的 8.1 Completion/8.3 未收（属数据质量与补全，不是推理主线）；附录 A Background 与 Bibliography 不算目录条目。B（Keet 课程）未收 1. Introduction（什么是本体、成功案例，属 D.4.1）、3. Foundational and Top-down aspects（基础本体、部分-整体关系、本体设计模式）、6. Extra topics（不确定性、时间本体、社会性挑战）与 Bibliography/A-B 参考书目；该页大纲本身缺 2.2 一节（原文直接从 2.1 OWL 跳到 2.3 OWL 2），照原文抄录未补编号。",
+ "omitted": "Omitted from A (Knowledge Graphs): Chapter 1 Introduction, Chapter 2 Data Graphs, and Chapter 3 Schema/Identity/Context (data models and ontology representation, already covered in node D.4.1), Chapter 6 Creation and Enrichment (knowledge extraction, fusion side of D.4.1), Chapter 9 Publication, Chapter 10 Knowledge Graphs in Practice, Chapter 11 Summary; in Chapter 5 only section titles 5.1.1-5.1.5 under 5.1 were included (no further subsection expansion), and 7.1 Accuracy/7.2 Coverage/7.4 Succinctness/7.5 of Chapter 7 and 8.1 Completion/8.3 of Chapter 8 were omitted (data quality and completion, not the reasoning line); Appendix A Background and Bibliography are not TOC entries. From B (Keet course), omitted were 1. Introduction (what is an ontology, success stories, belongs to D.4.1), 3. Foundational and Top-down aspects (foundational ontologies, part-whole relations, ontology design patterns), 6. Extra topics (uncertainty, temporal ontologies, social challenges), and Bibliography/A-B references; the original page outline skips section 2.2 (jumping directly from 2.1 OWL to 2.3 OWL 2) and was transcribed verbatim without adding a number.",
  "notes": "两点说明：(1) A 的 ref 抄 kgbook.org 目录页上的编号，title 抄编号后的原文，节点要求细到描述逻辑/规则/嵌入这些小节，所以用第三层。(2) B 的课程大纲页有 HTML 排版造成的粘连（原文写作 “related'legacy' KR”“andontologies”），按简报要求写成正确拼写 “related 'legacy' KR”“and ontologies”，核对脚本忽略标点与空格，仍能对上原文；该页无年份编号，year 取课程举办年份 2010（页面写明 26-30 July 2010）。B 的课程页是本节点先修证据里列出的同一门课，选它同时保持了“去哪学”与导览图一致。",
  "checked": {
   "date": "2026-11-01",

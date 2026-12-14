@@ -12,7 +12,7 @@
     "https://15316-cmu.github.io/2024/schedule.js",
     "https://15316-cmu.github.io/2024/lectures/notes-15316-f24.pdf"
    ],
-   "why": "节点现有英文资源就是这门课；2026 版课表还没有排讲，但同一门课 2024 版的 schedule.js 是完整的逐讲主题表（30 次课，每次一个具体题目），信息流、去分类、终止敏感非干扰、时序攻击、授权逻辑、信任引导都在里面，正好覆盖非干扰与可信基这一段。"
+   "why": "This course is the node's existing English learning resource; the 2026 edition's schedule has not yet populated its lectures, but the 2024 edition of the same course has a complete lecture-by-lecture topic table in schedule.js (30 sessions, one specific topic each), including information flow, declassification, termination-sensitive noninterference, timing attacks, authorization logic, and bootstrapping trust, covering the noninterference and TCB segment."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://bblanche.gitlabpages.inria.fr/proverif/manual.pdf"
    ],
-   "why": "补 15-316 完全不讲的协议验证：协议怎么建成形式模型（建模、进程、握手例子）、认证性质怎么写（通信断言与事件）、观察等价（非干扰的形式对应物）、Needham-Schroeder 案例，以及工具结论的局限（不完备性来源）。工具作者写的官方手册，分节细，适合当这一段的目录。"
+   "why": "Supplements protocol verification, which 15-316 does not cover at all: how protocols are built into formal models (modeling, processes, handshake examples), how authentication properties are written (correspondence assertions and events), observational equivalence (the formal counterpart of noninterference), the Needham-Schroeder case study, and limitations of tool conclusions (sources of incompleteness). Written by the tool's author, this official manual has fine-grained sections suitable as a TOC for this segment."
   }
  ],
  "outline": [
@@ -371,7 +371,7 @@
  ],
  "coverage": [
   {
-   "topic": "协议模型",
+   "topic": "Protocol Models",
    "refs": [
     "B:3.1",
     "B:3.1.4",
@@ -379,7 +379,7 @@
    ]
   },
   {
-   "topic": "认证性质",
+   "topic": "Authentication Properties",
    "refs": [
     "B:3.2.2",
     "B:5.1",
@@ -388,7 +388,7 @@
    ]
   },
   {
-   "topic": "非干扰",
+   "topic": "Non-Interference",
    "refs": [
     "A:#10",
     "A:#14",
@@ -397,7 +397,7 @@
    ]
   },
   {
-   "topic": "形式验证",
+   "topic": "Formal Verification",
    "refs": [
     "B:3",
     "B:3.3",
@@ -408,15 +408,15 @@
    ]
   },
   {
-   "topic": "可信基",
+   "topic": "Trusted Base",
    "refs": [
     "A:#13",
     "A:#12"
    ],
-   "note": "可信基在 15-316 里散在“信任引导”（Bootstrapping Trust）与“授权逻辑”两讲，课程大纲把 reference monitors 列为主题之一，但没有单独一讲题目就叫可信基；ProVerif 侧不涉及可信基。"
+   "note": "In 15-316, the trusted computing base is scattered across the \"Bootstrapping Trust\" and \"Authorization Logic\" lectures; the course syllabus lists reference monitors as a topic, but no single lecture is titled trusted computing base; the ProVerif side does not address TCBs."
   }
  ],
- "omitted": "A（15-316 2024 秋课表）只收了与节点相关的讲次，导论、期中复习/考试、秋假、项目日、感恩节、民主日、Lab 3 Preview、Intermittent Computing、Differential Privacy 等与“协议验证 + 信息流 + 可信基”关系较远的课没有收（差分隐私只涉及隐私度量，不涉及信息流验证）；B（ProVerif 手册）只收建模、安全性质、观察等价、NS 案例与不完备性几节，安装、交互式模拟器、命令行选项、与 CryptoVerif 的兼容、附录语法不作为知识导览。",
+ "omitted": "From A (15-316 Fall 2024 schedule), only lectures relevant to the node were included; intro, midterm review/exam, fall break, project days, Thanksgiving, Democracy Day, Lab 3 Preview, Intermittent Computing, Differential Privacy, etc. are tangential to \"protocol verification + information flow + trusted computing base\" and were omitted (differential privacy concerns privacy metrics rather than information-flow verification); from B (ProVerif manual), only modeling, security properties, observational equivalence, the NS case study, and incompleteness sections were included, omitting installation, interactive simulator, CLI options, CryptoVerif compatibility, and appendix grammar.",
  "notes": "1) 资源的 2026 版课程主页 https://15316-cmu.github.io/2026/ 的课表为空（“Lecture notes will be posted within a few days after each class meeting”），2025 版不存在，2024 版的 schedule.js 是同一门课最近一份完整逐讲表，因此目录取自 2024 版；2024 课表里的主题列没有讲次编号，ref 留空，coverage 用 A:#N 指第 N 个分支。2) B 的协议验证部分与 15-316 互补：CMU 这门课不覆盖安全协议验证（Needham-Schroeder、Dolev-Yao、ProVerif/Tamarin 一类），所以协议验证整段用 ProVerif 官方手册补。3) 若之后要换成理论教材，Cremers & Mauw《Operational Semantics and Verification of Security Protocols》（Springer 2012，8 章：Operational Semantics / Security Properties / Verification / Multi-protocol Attacks）在出版社页面有完整章目，可作为下一轮替换候选。 4) 本轮（deepen-6）按第 1 种方式加深：课程站的官方讲义 PDF（https://15316-cmu.github.io/2024/lectures/notes-15316-f24.pdf，Frank Pfenning 写的 15-316 lecture notes）里有逐讲带编号小节的正文，前五个分支（命题逻辑与证明、动态逻辑、程序语义、安全性证明、生成验证条件）已按它的小节拆开；这份合集只写到第 7 讲（验证条件），站上 /2024/lectures/ 下只有这一个 notes 文件，2022/2023 版站点没有 notes、2026 版尚未发布讲义，所以信息流/去分类/终止敏感非干扰/时序攻击/授权逻辑/信任引导/符号求值/安全性之外的性质这几讲仍停在讲级，没有更细的来源可抄。",
  "checked": {
   "date": "2026-11-01",

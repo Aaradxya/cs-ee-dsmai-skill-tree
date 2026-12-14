@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.pearson.com/en-us/subject-catalog/p/computer-networking-a-top-down-approach/P200000013385/9780135415603"
    ],
-   "why": "主来源换成本科标准教材第 7 章：出版社官网给出章 → 节 → 小节三层目录，无线信道与调制、无线接入网（802.11、5G RAN、唤醒休眠）、无线核心网、移动性原理与 WiFi/5G 切换、蓝牙与物联网，正好覆盖节点的五个知识点，且是 D2 入门层该用的本科教材。"
+   "why": "Switched primary source to Chapter 7 of a standard undergraduate textbook: the publisher's official site provides a three-level TOC (chapter -> section -> subsection) covering wireless channels and modulation, wireless access networks (802.11, 5G RAN, wake-up/sleep), wireless core networks, mobility principles and WiFi/5G handoff, and Bluetooth and IoT, covering all five knowledge points of the node and serving as the appropriate undergraduate textbook for entry depth D2."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.cs.cmu.edu/~prs/wirelessS24/"
    ],
-   "why": "节点现有英文资源，保留它的逐讲表补教材没有或讲得更细的点：MIMO、1G 蜂窝的由来、WiFi 管理细节、无线对 TCP 的影响、蓝牙/传感器网络/RFID 的具体技术。"
+   "why": "Existing English learning resource for the node; its lecture-by-lecture schedule is retained to supplement points that are missing or covered in more detail than in the textbook: MIMO, origins of 1G cellular, WiFi management details, impact of wireless on TCP, and specific technologies for Bluetooth/sensor networks/RFID."
   }
  ],
  "outline": [
@@ -219,7 +219,7 @@
  ],
  "coverage": [
   {
-   "topic": "无线介质",
+   "topic": "Wireless Media",
    "refs": [
     "A:7.2",
     "A:7.2.1",
@@ -228,7 +228,7 @@
    ]
   },
   {
-   "topic": "移动性",
+   "topic": "Mobility",
    "refs": [
     "A:7.5",
     "A:7.5.1",
@@ -239,7 +239,7 @@
    ]
   },
   {
-   "topic": "蜂窝",
+   "topic": "Cellular",
    "refs": [
     "A:7.3.3",
     "A:7.4",
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "topic": "局域",
+   "topic": "Local",
    "refs": [
     "A:7.3",
     "A:7.3.1",
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "topic": "低功耗通信",
+   "topic": "Low-Power Communication",
    "refs": [
     "A:7.3.6",
     "A:7.6.1",
@@ -269,7 +269,7 @@
    ]
   },
   {
-   "topic": "设备网络",
+   "topic": "Device Networking",
    "refs": [
     "A:7.6",
     "A:7.6.1",
@@ -280,7 +280,7 @@
    ]
   }
  ],
- "omitted": "A 只收第 7 章：第 1–6 章（概览、应用层、传输层、网络层、链路层）与第 8 章（网络安全）不属本节点，见 C.1–C.4 的相邻导览图；7.7 Summary、各节习题与编程作业未收。B 里没收：第 2–4 讲（无线挑战与物理层基础，已由教材 7.2 覆盖）、第 8 讲 LANs（通用链路层，归 C.2.x）、第 9 讲 WiFi basics 与第 15–16 讲 4G/5G（教材 7.3.2–7.4 讲得更系统）、第 18 讲 Wireless and IP（教材 7.5.1 的移动性原理覆盖）、第 23 讲 Localization、第 24 讲 DSA，以及第 25–27 讲的学生 survey 报告（课程事务性内容）。",
+ "omitted": "From A, only Chapter 7 was included: Chapters 1-6 (overview, application layer, transport layer, network layer, link layer) and Chapter 8 (network security) are outside this node and covered in adjacent maps C.1-C.4; 7.7 Summary, section exercises, and programming assignments were omitted. From B, omitted were Lectures 2-4 (wireless challenges and physical layer basics, already covered by textbook 7.2), Lecture 8 LANs (general link layer, assigned to C.2.x), Lecture 9 WiFi basics and Lectures 15-16 4G/5G (covered more systematically in textbook 7.3.2-7.4), Lecture 18 Wireless and IP (covered by mobility principles in textbook 7.5.1), Lecture 23 Localization, Lecture 24 DSA, and Lectures 25-27 student survey presentations (course administration).",
  "notes": "本轮按第二轮第 2 条做法换源。先试第 1 条：CMU 课程站的讲义 PDF（handouts/L2-Challenges.pdf、L9-WiFi-basics.pdf 等）能打开，但内容是幻灯片，开头几页是课程问卷与作业通知，只有一张罗列全课主题的 Outline 页，没有可当“节标题”用的结构，故改用教材。教材目录取自出版社官网的 Table of contents（章 → 节 → 小节三层），第 7 章正好对应节点的五个知识点。B 保留了原导览图里的讲次，ref 沿用课程页原文编号（原文第 18 讲之后直接跳到 29 再回到 20，是课表自身的笔误，此处照抄）。",
  "checked": {
   "date": "2026-11-01",

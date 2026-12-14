@@ -21,7 +21,7 @@
     "https://kubernetes.io/docs/concepts/security/api-server-bypass-risks/",
     "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/"
    ],
-   "why": "节点现有英文资源就是这一节；官方 Security 目录按“云原生安全总览—Pod 安全标准与准入—服务账号与 API 访问控制—Secrets 实践—多租户—API Server 绕过风险—审计”组织，恰好覆盖多租户、身份权限、控制平面、编排、配置与云审计，是这一块的一手权威文档。"
+   "why": "This section is the node's existing English learning resource; the official Security TOC is organized as \"Cloud Native Security overview - Pod Security Standards and admission - Service accounts and API access control - Secrets practices - Multi-tenancy - API Server bypass risks - Auditing,\" covering multi-tenancy, identity and permissions, control plane, orchestration, configuration, and cloud auditing as primary authoritative documentation for this area."
   },
   {
    "key": "B",
@@ -33,7 +33,7 @@
    "toc_urls": [
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf"
    ],
-   "why": "补容器镜像这一层：K8s 文档只在“分发阶段”一段里提到镜像扫描与私有仓库，NIST 这份指南用专门章节把镜像、注册表、编排器、容器、宿主机的风险与对策逐类列开，是镜像与编排安全的权威基线。"
+   "why": "Supplements the container image layer: the K8s docs only mention image scanning and private registries in a brief paragraph under \"distribution stage,\" whereas this NIST guide devotes dedicated chapters to listing risks and countermeasures for images, registries, orchestrators, containers, and hosts—serving as the authoritative baseline for image and orchestration security."
   }
  ],
  "outline": [
@@ -473,33 +473,33 @@
  ],
  "coverage": [
   {
-   "topic": "多租户",
+   "topic": "Multi-Tenancy",
    "refs": [
     "A:#8",
     "A:#1"
    ],
-   "note": "A 有独立的 Multi-tenancy 页（按软/硬多租户列隔离手段与反模式）；A:#1 的“部署阶段”一段讲用 namespace 与容器做隔离。"
+   "note": "A has a standalone Multi-tenancy page (listing isolation mechanisms and anti-patterns for soft/hard multi-tenancy); the \"Deployment Phase\" paragraph in A:#1 covers isolation using namespaces and containers."
   },
   {
-   "topic": "身份权限",
+   "topic": "Identity and Permissions",
    "refs": [
     "A:#4",
     "A:#5",
     "A:#6"
    ],
-   "note": "A 用三项把身份与权限讲全：Service Accounts 给工作负载发身份，Controlling Access to the Kubernetes API 讲认证—授权—准入的链路，RBAC Good Practices 讲角色与绑定怎么最小化。"
+   "note": "A covers identity and permissions in full across three items: Service Accounts issue identities to workloads, Controlling Access to the Kubernetes API covers the authentication-authorization-admission chain, and RBAC Good Practices covers how to minimize roles and bindings."
   },
   {
-   "topic": "控制平面",
+   "topic": "Control Plane",
    "refs": [
     "A:#9",
     "A:#1",
     "A:#10"
    ],
-   "note": "控制平面的风险在 A 的 Kubernetes API Server Bypass Risks 单列（绕过 API Server 直连 kubelet/etcd 等路径），A:#1 的“运行保护：访问”讲 API 必须走 TLS、密钥与 CSR 要收紧。"
+   "note": "Control-plane risks are listed separately in A's Kubernetes API Server Bypass Risks (paths bypassing the API Server to connect directly to kubelet/etcd, etc.), and \"Runtime Protection: Access\" in A:#1 states that the API must use TLS and that keys and CSRs must be tightened."
   },
   {
-   "topic": "镜像",
+   "topic": "Images (Containers)",
    "refs": [
     "B:3.1",
     "B:3.2",
@@ -507,36 +507,36 @@
     "B:4.2",
     "A:#1"
    ],
-   "note": "镜像与镜像仓库的风险/对策由 B 的 3.1、3.2、4.1、4.2 完整覆盖；A 只在“分发阶段”一段提到镜像扫描、私有仓库与供应链签名。"
+   "note": "Risks and countermeasures for images and image registries are fully covered by B's 3.1, 3.2, 4.1, and 4.2; A only mentions image scanning, private registries, and supply-chain signing in a paragraph under the 'distribution phase'."
   },
   {
-   "topic": "编排",
+   "topic": "Orchestration",
    "refs": [
     "A:#2",
     "A:#3",
     "B:3.3",
     "B:4.3"
    ],
-   "note": "编排层在 A 侧是 Pod 安全标准与准入控制器（限制 Pod 能拿到的权限），在 B 侧是编排器风险与对策两节。"
+   "note": "On the A side, the orchestration layer covers Pod Security Standards and admission controllers (restricting privileges a Pod can obtain); on the B side, it covers two sections on orchestrator risks and countermeasures."
   },
   {
-   "topic": "配置",
+   "topic": "Configuration",
    "refs": [
     "A:#7",
     "A:#1"
    ],
-   "note": "配置安全以 Secrets 实践为主（A 单列一页讲 etcd 加密、Secret 的访问与轮换），A:#1 的“运行保护：计算/存储”讲 Pod 安全上下文与存储加密。"
+   "note": "Configuration security focuses on Secrets practices (A devotes a page to etcd encryption and Secret access/rotation), while 'Runtime Protection: Compute/Storage' in A:#1 covers Pod security contexts and storage encryption."
   },
   {
-   "topic": "云审计",
+   "topic": "Cloud Auditing",
    "refs": [
     "A:#10",
     "A:#1"
    ],
-   "note": "A 有独立的 Auditing 页（审计策略、审计级别、日志后端）；A:#1 的“可观测性与运行时安全”讲日志、指标与运行时检测的分工。"
+   "note": "A has a standalone Auditing page (audit policies, audit levels, log backends); \"Observability and Runtime Security\" in A:#1 covers the division of labor among logs, metrics, and runtime detection."
   }
  ],
- "omitted": "A 只收 Security 概念目录下与本节点知识点直接对应的 10 项（Cloud Native Security、Pod Security Standards、Pod Security Admission、Service Accounts、Controlling Access to the Kubernetes API、RBAC Good Practices、Secrets 实践、Multi-tenancy、API Server 绕过风险、Auditing）；未收 Pod Security Policies（已废弃）、Security For Linux Nodes/Windows Nodes、Hardening Guide 系列（认证机制、DRA、调度器）、Linux kernel security constraints、Security Checklist、Application Security Checklist，它们是把上述要求落到具体配置的清单或某一发行版细节。B 只收第 3、4 章（风险与对策），未收第 2 章容器技术导论、第 5 章威胁场景实例、第 6 章生命周期安全与第 7 章结论。",
+ "omitted": "From A, only 10 items under the Security concepts directory directly corresponding to this node's topics were included (Cloud Native Security, Pod Security Standards, Pod Security Admission, Service Accounts, Controlling Access to the Kubernetes API, RBAC Good Practices, Secrets practices, Multi-tenancy, API Server bypass risks, Auditing); Pod Security Policies (deprecated), Security For Linux Nodes/Windows Nodes, Hardening Guide series (authentication mechanisms, DRA, scheduler), Linux kernel security constraints, Security Checklist, and Application Security Checklist were omitted as they are configuration checklists or distribution-specific details implementing those requirements. From B, only Chapters 3 and 4 (risks and countermeasures) were included; Chapter 2 introduction to container technology, Chapter 5 threat scenario examples, Chapter 6 lifecycle security, and Chapter 7 conclusion were omitted.",
  "notes": "A 是官方文档而非教材，分支就是文档页面、item 是该页内的二级标题；K8s 站点导航在每页都有，所以 toc_urls 用 Security 索引页与 Cloud Native Security 页两个就够了（“Auditing”与“Controlling Access to the Kubernetes API”等页面标题都出现在这两页的导航里）。A 的各分支在原文里没有编号（都是文档页面），ref 全部留空，coverage 里一律用分支序号引用：A:#1 Cloud Native Security、#2 Pod Security Standards、#3 Pod Security Admission、#4 Service Accounts、#5 Controlling Access to the Kubernetes API、#6 RBAC Good Practices、#7 Secrets 实践、#8 Multi-tenancy、#9 API Server 绕过风险、#10 Auditing。B 的 3.3/4.3 编排器两节与 A 的 Pod 安全系列互补，故 3、4 两章整章收入而不是只收镜像小节。 另：本轮（deepen-6）按第 1 种方式加深——K8s 官方文档每页自带二级标题，A 的十个分支现在都按各自页面的标题拆到了节（toc_urls 补上了这十个页面的地址），节标题照抄页面原文、ref 留空（文档页面没有编号）。",
  "checked": {
   "date": "2026-11-01",

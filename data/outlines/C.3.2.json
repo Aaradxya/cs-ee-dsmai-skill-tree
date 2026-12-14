@@ -18,7 +18,7 @@
     "https://book.systemsapproach.org/congestion.html",
     "https://book.systemsapproach.org/applications.html"
    ],
-   "why": "节点现有资源 CS144 的官网讲次表只到第 5 周（Fall 2026 页面尚未讲完），不足以照抄整门课；CS144 自己把 Peterson & Davie 的这本书列为可选教材，作者官网提供免费在线版并有章/节/小节三级目录，链路、IP、TCP/UDP、路由、拥塞控制、DNS 与应用协议一条线齐全。"
+   "why": "The official lecture schedule of the node's existing resource CS144 only goes up to Week 5 (the Fall 2026 page is not yet finished), which is insufficient for transcribing the whole course; CS144 itself lists Peterson & Davie's book as an optional textbook, and the authors' official site provides a free online edition with a three-level chapter/section/subsection TOC covering link layer, IP, TCP/UDP, routing, congestion control, DNS, and application protocols in one complete line."
   }
  ],
  "outline": [
@@ -324,7 +324,7 @@
  ],
  "coverage": [
   {
-   "topic": "链路",
+   "topic": "Links",
    "refs": [
     "A:2",
     "A:2.2",
@@ -353,7 +353,7 @@
    ]
   },
   {
-   "topic": "路由",
+   "topic": "Routing",
    "refs": [
     "A:3.4",
     "A:3.4.2",
@@ -362,7 +362,7 @@
    ]
   },
   {
-   "topic": "拥塞控制",
+   "topic": "Congestion Control",
    "refs": [
     "A:6.2",
     "A:6.3",
@@ -370,13 +370,13 @@
    ]
   },
   {
-   "topic": "名称系统",
+   "topic": "Naming Systems",
    "refs": [
     "A:9.3.1"
    ]
   },
   {
-   "topic": "应用协议",
+   "topic": "Application Protocols",
    "refs": [
     "A:9.1.1",
     "A:9.1.2",
@@ -385,7 +385,7 @@
    ]
   }
  ],
- "omitted": "第 7 章 End-to-End Data（表示格式与多媒体压缩）与第 8 章 Network Security 与节点简介无关；第 9.2 节 Multimedia Applications 只保留章级条目，未展开其小节。",
+ "omitted": "Chapter 7 End-to-End Data (presentation formatting and multimedia compression) and Chapter 8 Network Security are unrelated to the node summary; for Section 9.2 Multimedia Applications, only the chapter/section-level entry was kept without expanding its subsections.",
  "notes": "A 的 6.2 版在线目录里，第 4 章的路由小节在 scaling.html，第 3 章的路由小节在 internetworking.html，两章合起来才是完整的路由（域内 DV/LS + 域间 BGP），coverage 里分开引用。CS144 官网（Fall 2026）只贴出前 5 周的讲次，无法作为逐讲目录，故按“课程标准教材”取 Peterson & Davie（CS144 页面上列的可选教材之一）。",
  "checked": {
   "date": "2026-11-01",

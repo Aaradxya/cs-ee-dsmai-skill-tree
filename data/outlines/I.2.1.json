@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://www.pearson.de/media/muster/toc/toc_9781292061900.pdf"
    ],
-   "why": "计算伦理课最常用的标准教材之一，出版社官方目录到“章→节→小节”三层，知识产权、隐私、政府监控、系统可靠性、专业伦理、工作与财富各有一章，正好对应节点简介的知识点；只抄目录，未使用任何非授权整书 PDF。"
+   "why": "One of the most widely used standard textbooks in computing ethics courses; the publisher's official TOC goes down to three levels (chapter -> section -> subsection), with dedicated chapters on intellectual property, privacy, government surveillance, system reliability, professional ethics, and work and wealth, matching the knowledge points in the node overview. Only the TOC was transcribed, without using any unauthorized full-book PDF."
   },
   {
    "key": "B",
@@ -23,20 +23,20 @@
     "https://fairmlbook.org/pdf/fairmlbook.pdf",
     "https://fairmlbook.org/"
    ],
-   "why": "补“偏见”：作者在 MIT Press 出版后免费公开全文，目录列到节，给出自动化决策的正当性、统计非歧视判据（独立/分离/充分）与相对公平观，是伦理教材里最系统的算法偏见部分。"
+   "why": "Supplements \"bias\": published by MIT Press with full text freely online by the authors and a TOC down to sections, covering justification of automated decisions, statistical non-discrimination criteria (independence/separation/sufficiency), and relative notions of fairness—the most systematic treatment of algorithmic bias in ethics textbooks."
   },
   {
    "key": "C",
    "kind": "course",
    "title": "Green Software Practitioner",
-   "by": "Green Software Foundation（Linux Foundation 项目）",
+   "by": "Green Software Foundation (a Linux Foundation project)",
    "year": 2026,
    "url": "https://learn.greensoftware.foundation/",
    "toc_urls": [
     "https://learn.greensoftware.foundation/carbon-efficiency/",
     "https://learn.greensoftware.foundation/carbon-awareness/"
    ],
-   "why": "补“可持续性”：Quinn 的书与 fairmlbook 都没有环境影响的章节，这里用 Green Software Foundation 官方开放课程（CC 授权）里碳排放与碳感知两节的模块小节，补计算的环境外部性。"
+   "why": "Supplements \"sustainability\": neither Quinn's book nor fairmlbook has chapters on environmental impact, so the module subsections from the carbon emissions and carbon awareness sections of the Green Software Foundation's official open course (CC-licensed) are used to supplement the environmental externalities of computing."
   }
  ],
  "outline": [
@@ -526,7 +526,7 @@
  ],
  "coverage": [
   {
-   "topic": "隐私",
+   "topic": "Privacy",
    "refs": [
     "A:5",
     "A:5.2",
@@ -535,7 +535,7 @@
    ]
   },
   {
-   "topic": "知识产权",
+   "topic": "Intellectual Property",
    "refs": [
     "A:4",
     "A:4.3",
@@ -543,7 +543,7 @@
    ]
   },
   {
-   "topic": "偏见",
+   "topic": "Bias",
    "refs": [
     "B:2",
     "B:3",
@@ -551,14 +551,14 @@
    ]
   },
   {
-   "topic": "可持续性",
+   "topic": "Sustainability",
    "refs": [
     "C:#1",
     "C:#2"
    ]
   },
   {
-   "topic": "责任",
+   "topic": "Responsibility / Accountability",
    "refs": [
     "A:8",
     "A:8.8",
@@ -566,7 +566,7 @@
    ]
   },
   {
-   "topic": "公共利益",
+   "topic": "Public Interest",
    "refs": [
     "A:10",
     "A:10.4",
@@ -574,7 +574,7 @@
    ]
   },
   {
-   "topic": "专业责任",
+   "topic": "Professional Responsibility",
    "refs": [
     "A:9",
     "A:9.3",
@@ -582,14 +582,14 @@
    ]
   },
   {
-   "topic": "具体法规依地区和时间核验",
+   "topic": "Verify specific regulations by region and time",
    "refs": [
     "A:6"
    ],
-   "note": "Quinn 第 6 章只给到 2018 年前后的美国法（含爱国者法案、FISA、ECPA），欧盟 GDPR、中国《个人信息保护法》与之后的判例需按地区与时间另行核验；导览图只把它当分析框架。"
+   "note": "Chapter 6 of Quinn only covers U.S. law up to around 2018 (including the USA PATRIOT Act, FISA, ECPA); the EU GDPR, China's Personal Information Protection Law, and subsequent case law must be verified separately by jurisdiction and date; the guide treats it only as an analytical framework."
   }
  ],
- "omitted": "Quinn 未收的章：第 1 章（计算的变迁）、第 2 章（伦理学理论导论）、第 3 章（网络化传播：垃圾邮件、审查、言论自由）、第 7 章（计算机与网络安全），与节点简介的隐私/知识产权/偏见/可持续性/责任与公共利益这条主线关系较远；各章末的 Summary、Review Questions、Discussion Questions、Further Reading、References 属习题与书目，未收；附录 A（抄袭规范）也未收。fairmlbook 只收了讲“偏见”的第 2–4 章，第 5 章（因果）、第 6–8 章（美国反歧视法、歧视检验实务、更广的歧视观）未收。Green Software Practitioner 只收了碳效率与碳感知两个模块，能源效率、硬件效率、测量、行动等模块未收。",
+ "omitted": "Omitted chapters from Quinn: Chapter 1 (catalysts for change), Chapter 2 (introduction to ethics), Chapter 3 (networked communications: spam, censorship, free speech), Chapter 7 (computer and network security), which are tangential to the node summary's main line of privacy/IP/bias/sustainability/responsibility and public interest; end-of-chapter Summary, Review Questions, Discussion Questions, Further Reading, and References are exercises/bibliographies and were omitted; Appendix A (plagiarism guidelines) was also omitted. From fairmlbook, only Chapters 2-4 on \"bias\" were included; Chapter 5 (causality) and Chapters 6-8 (US anti-discrimination law, testing discrimination in practice, broader views of discrimination) were omitted. From Green Software Practitioner, only the two modules on carbon efficiency and carbon awareness were included, omitting energy efficiency, hardware efficiency, measurement, action, etc.",
  "notes": "第二轮按 deepen 说明第 2 种做法处理：主来源换成出版社官方目录齐全的 Quinn 教材（章→节两层），第一轮用的 MIT 6.805/STS.085 讲次列表（无讲内小节，且 OCW 的 Lecture Notes 页在纯 HTTP 下取不到正文，逐讲幻灯片地址不可得）不再作为来源，其美国隐私法案例由 Quinn 第 6 章覆盖。新增两个补充来源：fairmlbook 覆盖“偏见”，Green Software Foundation 的 Green Software Practitioner 覆盖“可持续性”（Quinn 与 fairmlbook 都没有这一块）。fairmlbook 的章内节在 PDF 目录里没有编号，Green Software 模块也没有编号，故这些条目的 ref 留空。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.routledge.com/Nonlinear-Dynamics-and-Chaos-With-Applications-to-Physics-Biology-Chemistry-and-Engineering/Strogatz/p/book/9780367026509"
    ],
-   "why": "节点“现有英文学习资源”18.353J 的指定教材就是这本书（syllabus 里写 “The most important book … Strogatz”），但它自己只有一段散文式的 List of Course Topics、没有逐讲目录，所以按优先级用它这本本科标准教材的出版社目录页：相平面与不动点、分岔、极限环、Lorenz 方程与混沌、一维映射、奇异吸引子逐章递进，正好对上节点的五个知识点。"
+   "why": "The assigned textbook for the node's \"existing English learning resource\" 18.353J is this book (the syllabus states \"The most important book ... Strogatz\"), which itself only has a prose-style List of Course Topics without a lecture-by-lecture TOC; therefore, by priority, this standard undergraduate textbook's publisher TOC page is used: phase plane and fixed points, bifurcations, limit cycles, Lorenz equations and chaos, 1D maps, and strange attractors progress chapter-by-chapter, matching the node's five knowledge points."
   }
  ],
  "outline": [
@@ -375,27 +375,27 @@
  ],
  "coverage": [
   {
-   "topic": "相空间",
+   "topic": "Phase Space",
    "refs": [
     "A:6",
     "A:6.1",
     "A:5.2",
     "A:6.2"
    ],
-   "note": "第 6 章 Phase Plane 整章：6.1 相图、6.2 存在唯一性与拓扑推论（轨线不相交、闭轨判据）；第 5 章 5.2 Classification of Linear Systems 给出二维线性系统的相图分类（结点/鞍点/焦点/中心）。"
+   "note": "All of Chapter 6 (Phase Plane): 6.1 phase portraits, 6.2 existence/uniqueness and topological consequences (non-intersecting trajectories, criteria for closed orbits); Chapter 5, Section 5.2 (Classification of Linear Systems) classifies 2D linear system phase portraits (node/saddle/focus/center)."
   },
   {
-   "topic": "平衡点",
+   "topic": "Equilibrium Points",
    "refs": [
     "A:2",
     "A:2.2",
     "A:2.4",
     "A:6.3"
    ],
-   "note": "一维情形在 2.2 Fixed Points and Stability 与 2.4 Linear Stability Analysis；二维情形在 6.3 Fixed Points and Linearization（不动点处线性化判定稳定性）。"
+   "note": "The 1D case is in 2.2 Fixed Points and Stability and 2.4 Linear Stability Analysis; the 2D case is in 6.3 Fixed Points and Linearization (determining stability by linearizing at fixed points)."
   },
   {
-   "topic": "分岔",
+   "topic": "Bifurcations",
    "refs": [
     "A:3",
     "A:3.1",
@@ -405,10 +405,10 @@
     "A:8.1",
     "A:8.2"
    ],
-   "note": "第 3 章讲一维分岔（鞍结、跨临界、叉式，含不完美分岔与突变），第 8 章 Bifurcations Revisited 讲二维/闭轨分岔（Hopf、闭轨的整体分岔、滞后、Poincaré 映射）。"
+   "note": "Chapter 3 covers 1D bifurcations (saddle-node, transcritical, pitchfork, including imperfect bifurcations and catastrophes); Chapter 8 (Bifurcations Revisited) covers 2D and closed-orbit bifurcations (Hopf, global bifurcations of cycles, hysteresis, Poincaré maps)."
   },
   {
-   "topic": "吸引子",
+   "topic": "Attractors",
    "refs": [
     "A:9.3",
     "A:12",
@@ -416,10 +416,10 @@
     "A:12.2",
     "A:12.3"
    ],
-   "note": "9.3 Chaos on a Strange Attractor 给出 Lorenz 奇异吸引子；第 12 章 Strange Attractors 系统讲 Hénon 映射、Rössler 系统、化学混沌与吸引子重构。周期吸引子（极限环）见第 7 章。"
+   "note": "9.3 Chaos on a Strange Attractor presents the Lorenz strange attractor; Chapter 12 Strange Attractors systematically covers the Hénon map, Rössler system, chemical chaos, and attractor reconstruction. Periodic attractors (limit cycles) are in Chapter 7."
   },
   {
-   "topic": "混沌",
+   "topic": "Chaos",
    "refs": [
     "A:9",
     "A:9.1",
@@ -428,10 +428,10 @@
     "A:10.3",
     "A:10.5"
    ],
-   "note": "第 9 章从混沌水轮讲到 Lorenz 方程的混沌行为；第 10 章用 Logistic 映射讲倍周期通向混沌（10.2 数值、10.3 解析、10.4 周期窗口、10.5 Lyapunov 指数、10.6 普适性）。"
+   "note": "Chapter 9 progresses from the chaotic waterwheel to chaotic behavior in the Lorenz equations; Chapter 10 uses the logistic map to explain period-doubling routes to chaos (10.2 numerical, 10.3 analytical, 10.4 periodic windows, 10.5 Lyapunov exponents, 10.6 universality)."
   }
  ],
- "omitted": "A（Strogatz 3rd ed.）未收：第 1 章 Overview（历史与总体介绍，不含具体知识点）、第 4 章 Flows on the Circle（圆上的流，与本节点五个知识点无关，且振荡器内容第 7、8 章已有）、第 11 章 Fractals（分形维数属另一个技能节点的主题）、第 13 章 Kuramoto Model（同步与网络，属集体行为，不在本节点简介里）；各章 0 号 Introduction 小节、章末 Exercises、Answers to Selected Exercises、References 与两个索引也未收。节点“现有英文学习资源”18.353J 本身（syllabus 只有一段散文式 List of Course Topics、Readings 页只是书单，没有逐讲目录）没有作为来源收进 outline。",
+ "omitted": "Omitted from A (Strogatz 3rd ed.): Chapter 1 Overview (history and general intro without specific topics), Chapter 4 Flows on the Circle (unrelated to the node's five topics, and oscillators are already covered in Chapters 7-8), Chapter 11 Fractals (fractal dimension belongs to another skill node), Chapter 13 Kuramoto Model (synchronization and networks, collective behavior, outside this node summary); section 0 Introductions, end-of-chapter Exercises, Answers to Selected Exercises, References, and the two indexes were also omitted. The node's \"existing English learning resource\" 18.353J itself (whose syllabus is only a prose List of Course Topics and whose Readings page is just a book list, with no lecture-by-lecture TOC) was not included as a source in the outline.",
  "notes": "选源说明：18.353J 的课程页确实没有成体系的逐讲目录（syllabus 的 List of Course Topics 是五段散文，Readings 页只列参考书），按 brief 的优先级退到第 2 类：用这门课指定的标准教材 Strogatz 的出版社目录页。目录取自 Routledge（CRC）3rd edition 页面的 Table of Contents，逐条照抄，章号与节号即原文编号；“Part I–IV”分部标题未收，因为按章作分支更符合“章→节”的要求。Strogatz 的 3rd ed 新增第 13 章 Kuramoto，2nd ed 无此章，主代理若引用时要注意版本差异。",
  "checked": {
   "date": "2026-11-01",

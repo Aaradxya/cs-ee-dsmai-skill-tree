@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://media.wiley.com/product_data/excerpt/9X/11199010/111990109X-4.pdf"
    ],
-   "why": "节点现有英文资源 CSE 440 的 Calendar 是 Next.js 客户端渲染，页面只输出 Week 1–12 的空壳（fetch 与 extract 都读不到讲题），无法照抄；改用 HCI 标准本科教材、出版社公开的完整目录：访谈在 8.4、原型在 12 章、场景与用例在 11.5–11.6、可用性测试与实验在 15 章、检查法与 A/B 在 16 章、迭代流程在 2.2 与 13.2，逐点对得上。"
+   "why": "The Calendar of the node's existing English resource CSE 440 is Next.js client-side rendered, so the page only outputs an empty shell of Week 1-12 (neither fetch nor extract can read lecture topics) and cannot be transcribed; switched to the complete publisher-provided TOC of a standard undergraduate HCI textbook: interviews are in 8.4, prototyping in Chapter 12, scenarios and use cases in 11.5-11.6, usability testing and experiments in Chapter 15, inspection methods and A/B testing in Chapter 16, and iterative process in 2.2 and 13.2, matching point-by-point."
   }
  ],
  "outline": [
@@ -330,7 +330,7 @@
  ],
  "coverage": [
   {
-   "topic": "访谈",
+   "topic": "Interviews",
    "refs": [
     "A:8.2",
     "A:8.3",
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "topic": "原型",
+   "topic": "Prototyping",
    "refs": [
     "A:12.2",
     "A:12.4",
@@ -347,7 +347,7 @@
    ]
   },
   {
-   "topic": "交互流程",
+   "topic": "Interaction Flows",
    "refs": [
     "A:11.5",
     "A:11.6",
@@ -355,14 +355,14 @@
    ]
   },
   {
-   "topic": "可用性实验",
+   "topic": "Usability Testing",
    "refs": [
     "A:15.2",
     "A:15.3"
    ]
   },
   {
-   "topic": "体验评估",
+   "topic": "Experience Evaluation",
    "refs": [
     "A:14.3",
     "A:14.4",
@@ -372,7 +372,7 @@
    ]
   },
   {
-   "topic": "迭代",
+   "topic": "Iteration",
    "refs": [
     "A:2.2",
     "A:2.3",
@@ -380,7 +380,7 @@
    ]
   }
  ],
- "omitted": "同一份目录里未收的章：1（什么是交互设计）、3（概念化交互）、4（认知方面）、5（社会交互）、6（情感交互）、7（界面类型）、10（规模化数据与伦理），以及各章末尾的 Further Reading、Interview with … 与书末 Epilogue、References、Index——它们不在“访谈/原型/交互流程/可用性实验/体验评估/迭代”这条线上（认知方面另由 V.2.1 的 Dix 第 1 章覆盖）。",
+ "omitted": "Omitted chapters in the same TOC: 1 (What is interaction design?), 3 (Conceptualizing interaction), 4 (Cognitive aspects), 5 (Social interaction), 6 (Emotional interaction), 7 (Interfaces), 10 (Data at scale and ethical concerns), as well as end-of-chapter Further Reading, Interview with ..., and back-matter Epilogue, References, Index -- they are not on the line of \"interviews/prototyping/interaction flows/usability experiments/experience evaluation/iteration\" (cognitive aspects are covered by Dix Chapter 1 in V.2.1).",
  "notes": "主来源为何不是节点现有的 UW CSE 440：该课 24au 的 /calendar 页面是 Next.js 客户端渲染，research_tool fetch 只拿到 Week 1–12 的空标题，extract 也只有同样的空壳，没法照抄讲题；讲题实际存在课程官方仓库的 src/data/CalendarData.tsx 里（可通过 https://github.com/uwcse440/web-cse440-24au 核对，12 讲：Introduction and Overview / Design Research / Task Analysis / Storyboarding and Paper Prototyping / Inspection and Usability Testing 等），若主代理更看重“导览图=去哪学”，可后续用它替换本导览图。当前用出版社公开目录，粒度更细（9 章 48 节），且 6 版第 8/11/12/15/16 章正对节点知识点。",
  "checked": {
   "date": "2026-11-01",

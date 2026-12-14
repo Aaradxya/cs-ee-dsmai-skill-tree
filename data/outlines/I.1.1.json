@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://resources.saylor.org/wwwresources/archived/site/textbooks/Information%20Systems%20for%20Business%20and%20Beyond.pdf"
    ],
-   "why": "这就是节点现有英文资源 Saylor BUS206 的官方教材（Saylor 开放获取，CC BY），本轮读到了它的整书 PDF，章内的小节标题可以直接照抄：第 1 章的“信息系统的组成（硬件/软件/数据/人/流程）”与“信息系统在组织中的角色”正对“系统构成—组织角色”，第 4 章数据库与数据仓库对“数据”，第 7 章竞争战略与决策支持系统对“决策”，第 8 章业务流程与 ERP 对“流程/企业应用”，第 9 章逐个人物角色讲“组织中的岗位”。"
+   "why": "This is the official textbook for the node's existing English resource Saylor BUS206 (Saylor open access, CC BY); in this round its full-book PDF was read so subsection titles within chapters can be transcribed directly: Chapter 1's \"components of an information system (hardware/software/data/people/process)\" and \"role of information systems in organizations\" match \"system composition - organizational role,\" Chapter 4 databases and data warehouses matches \"data,\" Chapter 7 competitive strategy and decision support systems matches \"decision-making,\" Chapter 8 business processes and ERP matches \"processes/enterprise applications,\" and Chapter 9 covers \"roles in organizations\" person-by-person."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/information-systems/Laudon-Essentials-of-MIS-14e.html"
    ],
-   "why": "补 A 讲得较薄的两块：企业应用（ERP/CRM/SCM 的企业级整合）与商务智能/决策（数据仓库、数据挖掘、人工智能辅助决策）；出版社官方目录只给到整章，所以这三条仍是整章条目。"
+   "why": "Supplements two blocks where A is relatively thin: enterprise applications (enterprise-wide integration of ERP/CRM/SCM) and business intelligence/decision-making (data warehouses, data mining, AI-assisted decision-making); the publisher's official TOC only goes to the full-chapter level, so these three entries remain chapter-level items."
   }
  ],
  "outline": [
@@ -308,47 +308,47 @@
  ],
  "coverage": [
   {
-   "topic": "系统构成",
+   "topic": "System Composition",
    "refs": [
     "A:1"
    ]
   },
   {
-   "topic": "组织角色",
+   "topic": "Organizational Roles",
    "refs": [
     "A:1",
     "A:9"
    ]
   },
   {
-   "topic": "数据",
+   "topic": "Data",
    "refs": [
     "A:4",
     "B:6"
    ]
   },
   {
-   "topic": "流程",
+   "topic": "Processes / Workflows",
    "refs": [
     "A:8"
    ]
   },
   {
-   "topic": "决策",
+   "topic": "Decision Making",
    "refs": [
     "A:7",
     "B:11"
    ]
   },
   {
-   "topic": "企业应用",
+   "topic": "Enterprise Applications",
    "refs": [
     "A:8",
     "B:9"
    ]
   }
  ],
- "omitted": "A（Bourgeois）13 章只取了第 1、4、7、8、9 章的小节：第 2 章（硬件）、第 3 章（软件）、第 5 章（网络与通信）、第 6 章（信息安全）、第 10 章（信息系统开发）、第 11 章（全球化与数字鸿沟）、第 12 章（伦理与法律）、第 13 章（未来趋势）与节点六个知识点不直接对应，未收；各章的学习目标、学习问题、习题、脚注与参考文献也未收。B（Laudon）只保留企业应用、商务智能/决策、数据库与信息管理三章；原 round-1 的 MIT 15.561 讲次分支（关系数据库、企业系统、跨企业系统、商务智能）已被 A 的第 4、8 章与 B 的三章覆盖，重复，故整条来源删除。",
+ "omitted": "Out of 13 chapters in A (Bourgeois), only subsections of Chapters 1, 4, 7, 8, and 9 were taken: Chapter 2 (hardware), Chapter 3 (software), Chapter 5 (networking and communications), Chapter 6 (information security), Chapter 10 (information systems development), Chapter 11 (globalization and the digital divide), Chapter 12 (ethics and legal issues), and Chapter 13 (future trends) do not directly correspond to the node's six topics and were omitted; learning objectives, study questions, exercises, footnotes, and references in each chapter were also omitted. From B (Laudon), only three chapters on enterprise applications, business intelligence/decision-making, and database and information management were kept; the MIT 15.561 lecture branch from round-1 (relational databases, enterprise systems, inter-organizational systems, business intelligence) is already covered by Chapters 4 and 8 of A and the three chapters of B, so the entire source was removed as redundant.",
  "notes": "本轮按“目录太平”的第 1 种做法加深：节点现有英文资源是 Saylor BUS206，其教材《Information Systems for Business and Beyond》（CC BY，Saylor 官方站点托管整书 PDF）章内有明确的小节标题，逐章照抄成小节（Pressbooks 版本要 Tavily extract 且部分是登录墙，直接用 Saylor 的整书 PDF 更可靠）。A 的小节没有编号，故 ref 留空，coverage 用章级 ref。B 是 round-1 的出版社教材，公开目录只有整章，保留三章作补充。",
  "checked": {
   "date": "2026-11-01",

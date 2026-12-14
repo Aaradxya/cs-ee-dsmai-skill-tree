@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://mas.owasp.org/"
    ],
-   "why": "节点现有英文资源就是这套标准；站点目录把 MASVS 的 8 组控制要求、MASTG 的通用概念与 Android/iOS 两条平台测试线逐条列出，正好对上移动平台、移动应用与设备身份这几块，且是事实上的行业标准。"
+   "why": "This set of standards is the node's existing English learning resource; the site TOC lists the 8 MASVS control groups alongside MASTG's general concepts and the two platform testing tracks for Android and iOS, matching mobile platforms, mobile applications, and device identity while serving as the de facto industry standard."
   }
  ],
  "outline": [
@@ -220,34 +220,34 @@
  ],
  "coverage": [
   {
-   "topic": "移动平台",
+   "topic": "Mobile Platforms",
    "refs": [
     "A:#3",
     "A:#4",
     "A:MASVS-PLATFORM"
    ],
-   "note": "A 的 Android/iOS 两条测试线都以平台概览开篇（沙箱、权限模型、IPC），MASVS-PLATFORM 再给出平台交互的验证要求。"
+   "note": "Both the Android and iOS testing tracks in A open with platform overviews (sandbox, permission model, IPC), and MASVS-PLATFORM then specifies verification requirements for platform interactions."
   },
   {
-   "topic": "设备身份",
+   "topic": "Device Identity",
    "refs": [
     "A:MASVS-AUTH",
     "A:MASVS-CRYPTO"
    ],
-   "note": "移动端的设备身份落在平台密钥库中的设备绑定密钥与密钥证明上：MASVS-AUTH 管认证与授权（含生物识别与设备安全锁），MASVS-CRYPTO 管密钥生成、存储与使用；站点目录里 Key Attestation、Android KeyStore 只是 MASTG Knowledge 下的条目，未单列。"
+   "note": "On mobile, device identity rests on device-bound keys and key attestation in platform keystores: MASVS-AUTH governs authentication and authorization (including biometrics and device security locks), and MASVS-CRYPTO governs key generation, storage, and usage; in the site TOC, Key Attestation and Android KeyStore are only entries under MASTG Knowledge and are not listed separately."
   },
   {
-   "topic": "移动应用",
+   "topic": "Mobile Applications",
    "refs": [
     "A:MASVS",
     "A:#2",
     "A:#3",
     "A:#4"
    ],
-   "note": "A:MASVS 是 8 组控制要求（存储、密码、认证、网络、平台、代码、抗逆向、隐私），A:#2 是通用概念（应用分类、测试方法、篡改与逆向、认证架构），A:#3、A:#4 是 Android/iOS 两侧的测试领域。"
+   "note": "A:MASVS comprises 8 control groups (storage, cryptography, authentication, network, platform, code, resilience, privacy), A:#2 covers general concepts (app classification, testing methodology, tampering and reverse engineering, authentication architecture), and A:#3 and A:#4 are the Android and iOS testing domains."
   }
  ],
- "omitted": "A（mas.owasp.org）的目录很大，我只收了 4 组：MASVS 的 8 个控制族、MASTG 的 General Concepts、Android Security Testing、iOS Security Testing。未收 MASWE 的一百多条弱点条目（它们挂在 MASVS 各控制族下，属细目）、MASTG 的 Best Practices（MASTG-BEST-0001…0074）、Knowledge（MASTG-KNOW-…，按 Android/iOS 技术点罗列）、MAS Profiles、MAS Crackmes、Tools、News/Talks 等，避免导览图变成清单。B 只收第 28 章 WPA，CS161 的其它网络章属 S.2.2。",
+ "omitted": "The directory of A (mas.owasp.org) is large, so only 4 groups were included: the 8 control families of MASVS, plus General Concepts, Android Security Testing, and iOS Security Testing from MASTG. Omitted were over a hundred MASWE weakness entries (nested under MASVS control families as fine-grained items), MASTG Best Practices (MASTG-BEST-0001...0074), Knowledge (MASTG-KNOW-..., listed by Android/iOS technical points), MAS Profiles, MAS Crackmes, Tools, News/Talks, etc., to prevent the guide from turning into a checklist. From B, only Chapter 28 WPA was included; other networking chapters of CS161 belong to S.2.2.",
  "notes": "只覆盖移动平台与应用安全；无线协议安全移至网络安全。中文 CTF Wiki 仅为 Android 部分补充。",
  "checked": {
   "date": "2026-11-01",

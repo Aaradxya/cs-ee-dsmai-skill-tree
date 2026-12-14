@@ -12,7 +12,7 @@
     "https://amuthan.github.io/tensors-intro/inner_product_spaces/",
     "https://amuthan.github.io/tensors-intro/curvilinear_coordinates/"
    ],
-   "why": "节点现有英文资源（IIT Bombay 课程讲义），有完整分节目录：内积空间 → 张量代数（多重线性函数、张量积、基表示、坐标变换、缩并）→ 曲线坐标，正好对上张量积、缩并、坐标变换三个知识点。"
+   "why": "Existing English learning resource for the node (IIT Bombay course notes), with a complete section TOC: inner product spaces -> tensor algebra (multilinear functions, tensor products, basis representations, coordinate transformations, contractions) -> curvilinear coordinates, matching the three knowledge points of tensor products, contraction, and coordinate transformations."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://www.kolda.net/publication/TensorReview.pdf"
    ],
-   "why": "补“张量分解”与“多维数组视角”：作者主页上的 SIAM Review 综述，CP/Tucker 分解的标准入门文献，分节完整；主来源是连续介质力学的欧氏张量分析，不讲分解。"
+   "why": "Supplements \"tensor decompositions\" and the \"multidimensional array perspective\": a SIAM Review survey on the authors' homepage, the standard introductory reference for CP/Tucker decompositions with a complete section structure; the primary source is Euclidean tensor analysis for continuum mechanics and does not cover decompositions."
   }
  ],
  "outline": [
@@ -214,44 +214,44 @@
  ],
  "coverage": [
   {
-   "topic": "张量积",
+   "topic": "Tensor Products",
    "refs": [
     "A:#2"
    ]
   },
   {
-   "topic": "缩并",
+   "topic": "Contraction (Tensors)",
    "refs": [
     "A:#2"
    ]
   },
   {
-   "topic": "坐标变换",
+   "topic": "Coordinate Transformations",
    "refs": [
     "A:#1",
     "A:#2",
     "A:#3"
    ],
-   "note": "A:#1 给向量的坐标变换规则，A:#2 的第 4 节把规则推广到高阶张量，A:#3 把它放到一般曲线坐标（坐标基、互反基）里。"
+   "note": "A:#1 gives coordinate transformation rules for vectors, Section 4 of A:#2 generalizes the rules to higher-order tensors, and A:#3 places them in general curvilinear coordinates (coordinate bases, reciprocal bases)."
   },
   {
-   "topic": "张量分解",
+   "topic": "Tensor Decomposition",
    "refs": [
     "B:3",
     "B:4"
    ],
-   "note": "B 的第 2 章（记号与预备：纤维、矩阵化、n-模积）是理解两章分解的前提。"
+   "note": "Chapter 2 of B (notation and preliminaries: fibers, matricization, n-mode products) is a prerequisite for understanding the decompositions in the two chapters."
   },
   {
-   "topic": "AI 中的多维数组不等同于全部张量理论",
+   "topic": "Multidimensional arrays in AI are not equivalent to the full theory of tensors",
    "refs": [
     "B:2",
     "A:#2"
    ],
-   "note": "B 第 1 章开头明确区分“N 维数组”与物理/工程里的张量场；A 的欧氏张量分析给的是带坐标系变换律的张量，两者对照才能看清“深度学习里的 tensor 只是数组”。"
+   "note": "The beginning of Chapter 1 of B explicitly distinguishes \"N-dimensional arrays\" from tensor fields in physics/engineering; A's Euclidean tensor analysis presents tensors with coordinate transformation laws—comparing the two makes clear that \"a tensor in deep learning is just an array\"."
   }
  ],
- "omitted": "A 中 Linear Maps - I、Linear Maps - II、Linearization of Nonlinear Maps、Euclidean Tensor Analysis 讲线性映射与非线性映射的线性化，属先修或后续连续介质内容；Appendix - Set Theory、Appendix - Matrices 为附录。B 中 1 Introduction 为综述引言，5 Other Decompositions（INDSCAL、PARAFAC2 等）、6 Software for Tensors、7 Discussion 与基础理论关系不大。",
+ "omitted": "In A, Linear Maps - I, Linear Maps - II, Linearization of Nonlinear Maps, and Euclidean Tensor Analysis cover linear maps and linearization of nonlinear maps, which belong to prerequisite or subsequent continuum mechanics material; Appendix - Set Theory and Appendix - Matrices are appendices. In B, 1 Introduction is an overview, and 5 Other Decompositions (INDSCAL, PARAFAC2, etc.), 6 Software for Tensors, and 7 Discussion have little bearing on the foundational theory.",
  "notes": "A 是 MkDocs 站点，没有章节编号（ref 留空），所以 coverage 对它只能引到分支级（A:#1 等）。若需要更细的代数侧讲法（张量代数作为商模、universal property），节点现有中文资源李文威《代数学方法》卷一（作者开放 PDF）里对应章可以补，本批未展开。",
  "checked": {
   "date": "2026-11-01",

@@ -10,7 +10,7 @@
    "toc_urls": [
     "https://ghomi.math.gatech.edu/LectureNotes/index.html"
    ],
-   "why": "节点现有资源 MIT OCW 18.950 的 lecture-notes 页只公布 4 个章标题、没有逐讲题目，粒度不足；Ghomi（Georgia Tech）的讲义目录逐讲列出具体主题，第一卷曲线与曲面、第二卷流形，恰好覆盖节点的曲线曲面、流形、切空间、度量、联络与曲率六个知识点。"
+   "why": "The lecture-notes page of the node's existing resource MIT OCW 18.950 only publishes 4 chapter titles without lecture-by-lecture topics, lacking granularity; Ghomi's (Georgia Tech) lecture-note TOC lists specific topics lecture-by-lecture—Volume 1 on curves and surfaces, Volume 2 on manifolds—covering the node's six knowledge points: curves and surfaces, manifolds, tangent spaces, metrics, connections, and curvature."
   }
  ],
  "outline": [
@@ -163,7 +163,7 @@
  ],
  "coverage": [
   {
-   "topic": "曲线曲面",
+   "topic": "Curves and Surfaces",
    "refs": [
     "A:I.1",
     "A:I.7",
@@ -174,7 +174,7 @@
    ]
   },
   {
-   "topic": "流形",
+   "topic": "Manifolds",
    "refs": [
     "A:II.2",
     "A:II.3",
@@ -183,21 +183,21 @@
    ]
   },
   {
-   "topic": "切空间",
+   "topic": "Tangent Spaces",
    "refs": [
     "A:II.5",
     "A:II.7"
    ]
   },
   {
-   "topic": "度量",
+   "topic": "Metrics",
    "refs": [
     "A:I.11",
     "A:II.12"
    ]
   },
   {
-   "topic": "联络",
+   "topic": "Connections (Differential Geometry)",
    "refs": [
     "A:I.12",
     "A:I.13",
@@ -206,7 +206,7 @@
    ]
   },
   {
-   "topic": "曲率",
+   "topic": "Curvature",
    "refs": [
     "A:I.9",
     "A:I.10",
@@ -214,10 +214,10 @@
     "A:I.14",
     "A:I.16"
    ],
-   "note": "讲义第二卷止于指数映射与测地流，一般流形上的 Riemann 曲率张量没有单独一讲；曲率主要在曲面的讲次（I.9–I.14）里建立，并已在 I.12/I.13 定义曲面的 Riemann 曲率张量。"
+   "note": "Volume 2 of the lecture notes stops at the exponential map and geodesic flow, with no standalone lecture on the Riemann curvature tensor on general manifolds; curvature is primarily developed in the surface lectures (I.9–I.14), where the Riemann curvature tensor for surfaces is defined in I.12/I.13."
   }
  ],
- "omitted": "第二卷的 Lecture 6（反函数定理与秩定理）、8（Whitney 嵌入定理）、9–10（正则值、Sard 定理、带边流形、Brouwer 不动点）、11（可定向性）、13（流形上的积分与体积、单位分解）讲的是分析/拓扑工具，与节点简介的六个知识点无直接对应，未收。",
+ "omitted": "Lectures 6 (inverse function theorem and rank theorem), 8 (Whitney embedding theorem), 9-10 (regular values, Sard's theorem, manifolds with boundary, Brouwer fixed-point theorem), 11 (orientability), and 13 (integration and volume on manifolds, partitions of unity) in Volume 2 cover analytical/topological tools with no direct match to the node summary's six topics and were omitted.",
  "notes": "选源说明：节点“现有英文学习资源” MIT OCW 18.950 的 lecture-notes 页（https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/pages/lecture-notes/，我已打开）只按 4 章列出章标题（Local and global geometry of plane curves / Local geometry of hypersurfaces / Global geometry of hypersurfaces / Geometry of lengths and distances），既无逐讲题目也无小节，做不了细颗粒度导览图，故按优先级 2 换成 Georgia Tech 的同主题课程讲义（每讲都有具体主题）。编号说明：原页面分两卷、各自从 “Lecture Notes 1” 起编号，为避免两卷 ref 冲突，这里写作 I.1…I.16、II.1…II.16，表示第一卷/第二卷第几讲。",
  "checked": {
   "date": "2026-11-01",

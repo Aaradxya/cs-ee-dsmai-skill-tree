@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/"
    ],
-   "why": "就是本节点“现有英文学习资源”，MIT 官方公开课；课程导航本身按“机械振动与波／电磁波／光学”三个 Part 组织、每 Part 下逐讲列出具体主题，与本节点的简谐振动—耦合振动—波动—干涉衍射—偏振主线一一对应"
+   "why": "This is the node's \"existing English learning resource,\" an official MIT open course; the course navigation itself is organized into three Parts—\"Mechanical Vibrations and Waves / Electromagnetic Waves / Optics\"—with specific lecture topics listed under each Part, matching one-to-one with this node's backbone of simple harmonic motion -> coupled oscillations -> waves -> interference and diffraction -> polarization."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)",
     "https://openstax.org/books/university-physics-volume-3/pages/2-introduction"
    ],
-   "why": "补 8.03SC 只讲到 Snell 定律、没有成节讲授的几何光学成像（面镜、折射成像、薄透镜与光学仪器）"
+   "why": "Supplements geometric optics imaging (mirrors, refractive imaging, thin lenses, and optical instruments), which 8.03SC stops at Snell's law without teaching in dedicated sections."
   }
  ],
  "outline": [
@@ -219,7 +219,7 @@
  ],
  "coverage": [
   {
-   "topic": "简谐振动与阻尼受迫振动",
+   "topic": "Simple Harmonic Motion and Damped Forced Oscillations",
    "refs": [
     "A:Part I/Lecture 1",
     "A:Part I/Lecture 2",
@@ -228,7 +228,7 @@
    ]
   },
   {
-   "topic": "耦合振动与简正模式",
+   "topic": "Coupled Oscillations and Normal Modes",
    "refs": [
     "A:Part I/Lecture 4",
     "A:Part I/Lecture 7",
@@ -236,14 +236,14 @@
    ]
   },
   {
-   "topic": "机械波与波动方程",
+   "topic": "Mechanical Waves and Wave Equation",
    "refs": [
     "A:Part I/Lecture 9",
     "A:Part I/Lecture 10"
    ]
   },
   {
-   "topic": "干涉与衍射",
+   "topic": "Interference and Diffraction",
    "refs": [
     "A:Part III/Lecture 20",
     "A:Part III/Lecture 21",
@@ -251,23 +251,23 @@
    ]
   },
   {
-   "topic": "偏振",
+   "topic": "Polarization",
    "refs": [
     "A:Part III/Lecture 17",
     "A:Part III/Lecture 18"
    ]
   },
   {
-   "topic": "几何光学成像",
+   "topic": "Geometric Optics Imaging",
    "refs": [
     "B:2",
     "B:2.2",
     "B:2.4"
    ],
-   "note": "8.03SC 只在 Lecture 16 讲 Snell 定律与折射，成像部分由 OpenStax 第三卷第2章补齐"
+   "note": "8.03SC only covers Snell's law and refraction in Lecture 16; the imaging part is supplemented by Chapter 2 of OpenStax Volume 3."
   }
  ],
- "omitted": "8.03SC 的 Exam 1/2、Final Exam、Review for Final Exam（Lecture 24）、Problem Solving Help Videos、Resource Index 属考试与资源索引，不是知识分支，未收；OpenStax 第三卷第1章（光的本性、反射折射定律）、第3章（干涉）、第4章（衍射）与 8.03SC 的 Part II/III 重复，未再重复收。",
+ "omitted": "Exam 1/2, Final Exam, Review for Final Exam (Lecture 24), Problem Solving Help Videos, and Resource Index from 8.03SC are exams and resource indices rather than knowledge branches and were omitted; OpenStax Volume 3 Chapter 1 (nature of light, laws of reflection and refraction), Chapter 3 (interference), and Chapter 4 (diffraction) duplicate Part II/III of 8.03SC and were not duplicated.",
  "notes": "主来源用的是本节点“现有英文学习资源”MIT OCW 8.03SC 自身的三段式课程导航（Part → Lecture，两层），讲次标题照原文抄。注意该课把干涉/衍射放在 Part III（光学）里讲，全息、量子波等超纲讲次也一并列出，便于学习者取舍。若主代理希望节一级更细，可以第二轮把 OpenStax 第三卷第1–4章作为新的主来源（章→节两层），8.03SC 降为讲次型补充分支。",
  "checked": {
   "date": "2026-11-22",

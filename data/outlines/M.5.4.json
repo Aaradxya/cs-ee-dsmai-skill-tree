@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://appliedcombinatorics.org/book/app-comb-2.html"
    ],
-   "why": "节点现有英文资源就是这本开放教材；书站（PreTeXt 版）的目录到三级小节，计数、容斥、生成函数、极值集合论与概率方法各自成章。"
+   "why": "This open textbook is the node's existing English learning resource; the book site (PreTeXt edition) has a TOC down to third-level subsections, with dedicated chapters on counting, inclusion-exclusion, generating functions, extremal set theory, and the probabilistic method."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://link.springer.com/book/10.1007/b97564"
    ],
-   "why": "补“组合设计”：A 全书没有区组设计、拉丁方、正交阵列的内容，B 是设计理论的标准教材，11 章正好覆盖这部分。"
+   "why": "Supplements \"combinatorial designs\": A has no content on block designs, Latin squares, or orthogonal arrays, whereas B is the standard textbook on design theory whose Chapter 11 covers this material."
   }
  ],
  "outline": [
@@ -320,7 +320,7 @@
  ],
  "coverage": [
   {
-   "topic": "计数",
+   "topic": "Counting",
    "refs": [
     "A:2",
     "A:2.2",
@@ -332,7 +332,7 @@
    ]
   },
   {
-   "topic": "容斥",
+   "topic": "Inclusion-Exclusion",
    "refs": [
     "A:7",
     "A:7.2",
@@ -342,7 +342,7 @@
    ]
   },
   {
-   "topic": "生成函数",
+   "topic": "Generating Functions",
    "refs": [
     "A:8",
     "A:8.1",
@@ -352,14 +352,14 @@
    ]
   },
   {
-   "topic": "组合设计",
+   "topic": "Combinatorial Design",
    "refs": [
     "B:#1"
    ],
-   "note": "A 全书没有设计理论，故整章来自 B；B 的区组设计（BIBD）、拉丁方、正交阵列三块分别对应第 1–2 章、第 6 章、第 10 章。"
+   "note": "Book A has no design theory, so the entire chapter comes from B; B's three blocks—block designs (BIBD), Latin squares, and orthogonal arrays—correspond to Chapters 1–2, Chapter 6, and Chapter 10, respectively."
   },
   {
-   "topic": "极值",
+   "topic": "Extrema",
    "refs": [
     "A:16.2",
     "A:11.5",
@@ -367,7 +367,7 @@
    ]
   },
   {
-   "topic": "概率方法",
+   "topic": "Probabilistic Method",
    "refs": [
     "A:11",
     "A:11.6",
@@ -378,7 +378,7 @@
    ]
   }
  ],
- "omitted": "A 里未收的章：1 An Introduction to Combinatorics（全书导览，含 Sudoku 一节）、3 Induction（属 M.5.3）、5 Graph Theory 与 6 Partially Ordered Sets、12 Graph Algorithms、13 Network Flows、14 Combinatorial Applications of Network Flows（属 M.5.5）、9 Recurrence Equations（递推属 M.5.3）、15 Pólya’s Enumeration Theorem（对称下的计数，偏深）；各章的 Discussion 与 Exercises 小节也未收。B 里未收 Front Matter 与 Back Matter。",
+ "omitted": "Omitted chapters in A: 1 An Introduction to Combinatorics (book overview including Sudoku), 3 Induction (belongs to M.5.3), 5 Graph Theory and 6 Partially Ordered Sets, 12 Graph Algorithms, 13 Network Flows, 14 Combinatorial Applications of Network Flows (belong to M.5.5), 9 Recurrence Equations (belongs to M.5.3), and 15 Polya's Enumeration Theorem (counting under symmetry, too advanced); Discussion and Exercises subsections in each chapter were also omitted. Front Matter and Back Matter of B were omitted.",
  "notes": "A 的目录抄自书站 PreTeXt 版：appliedcombinatorics.org/appcomb/ 是宣传页，“Read online” 指向 appliedcombinatorics.org/book/，该页 meta 跳转到 app-comb-2.html（目录就在这一页）。“Read print” 指旧版 PDF app-comb-2017.pdf，未用于抄目录。B 用 Stinson 的定位是“高年级本科/研究生”教材——A 完全没有组合设计的内容，而设计理论在本科教材里通常也只占一章，所以按补缺规则引入，条目只到章一级（出版社目录页不给章号，ref 留空）。",
  "checked": {
   "date": "2026-11-01",

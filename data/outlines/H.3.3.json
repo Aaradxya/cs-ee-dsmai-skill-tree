@@ -11,7 +11,7 @@
    "toc_urls": [
     "http://users.ece.utexas.edu/~valvano/arm/TOC.pdf"
    ],
-   "why": "节点“现有英文学习资源”是 MIT 6.071J（电子学与测量），主体是线性电路（KVL/KCL、戴维南、BJT），没有总线、执行器与软硬件接口的章节，目录和节点对不上，所以换成这本书：作者主页公开的目录 PDF 细到小节，覆盖硬件软件同步（时序、边沿触发、盲周期、握手）、定时接口（输入捕获、PWM、执行器、电机控制）、串行总线（RS232/RS485、SSI、I2C、USB）、模拟接口（运放、滤波、DAC/ADC）、系统级设计（功耗、容差、可测性）和数据采集（转导器、噪声分析）。"
+   "why": "The node's \"existing English learning resource\" is MIT 6.071J (Electronics and Measurement), whose main focus is linear circuits (KVL/KCL, Thevenin, BJT) without chapters on buses, actuators, and hardware-software interfacing, so its TOC does not match the node. It is replaced with this book: the TOC PDF on the author's homepage goes down to subsections, covering hardware-software synchronization (timing, edge triggering, blind cycles, handshaking), timing interfaces (input capture, PWM, actuators, motor control), serial buses (RS232/RS485, SSI, I2C, USB), analog interfacing (op-amps, filtering, DAC/ADC), system-level design (power, tolerances, testability), and data acquisition (transducers, noise analysis)."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/calendar/"
    ],
-   "why": "补“测量”“采集”“校准”：这就是节点给的现有资源，只用它和测量有关的部分（转导器、采样与混叠、滤波与运放、控制基础），以及唯一涉及标定的那次实验（测电阻温度系数）。"
+   "why": "Supplements \"measurement,\" \"acquisition,\" and \"calibration\": this is the existing resource provided for the node, using only its measurement-related parts (transducers, sampling and aliasing, filtering and op-amps, control basics) and the sole lab involving calibration (measuring the temperature coefficient of resistance)."
   }
  ],
  "outline": [
@@ -341,7 +341,7 @@
  ],
  "coverage": [
   {
-   "topic": "测量",
+   "topic": "Measurement",
    "refs": [
     "A:10.2",
     "A:10.4",
@@ -350,14 +350,14 @@
    ]
   },
   {
-   "topic": "校准",
+   "topic": "Calibration",
    "refs": [
     "B:Lab 7"
    ],
-   "note": "两个来源都没有专门讲“校准”的章节：A 只在 9.3 容差、10.2 传感器里讲器件特性，B 只有 Lab 7 一次标定电阻温度系数的实验（用参考量对比、算偏差），没有校准流程、量值溯源和校准周期的系统讲解。"
+   "note": "Neither source has a dedicated chapter on \"calibration\": A only covers device characteristics in 9.3 tolerances and 10.2 sensors, and B only has Lab 7, a single experiment calibrating the temperature coefficient of resistance (comparing against a reference and computing deviation), without systematic coverage of calibration workflows, metrological traceability, or calibration intervals."
   },
   {
-   "topic": "误差",
+   "topic": "Errors",
    "refs": [
     "A:9.3",
     "A:10.5",
@@ -365,7 +365,7 @@
    ]
   },
   {
-   "topic": "总线",
+   "topic": "Buses",
    "refs": [
     "A:7",
     "A:7.5",
@@ -375,7 +375,7 @@
    ]
   },
   {
-   "topic": "采集",
+   "topic": "Acquisition / Collection",
    "refs": [
     "A:10",
     "A:10.1",
@@ -384,7 +384,7 @@
    ]
   },
   {
-   "topic": "执行器",
+   "topic": "Actuators",
    "refs": [
     "A:6.5",
     "A:6.6",
@@ -392,7 +392,7 @@
    ]
   },
   {
-   "topic": "软硬件接口",
+   "topic": "Hardware-Software Interface",
    "refs": [
     "A:4",
     "A:4.2",
@@ -403,7 +403,7 @@
    ]
   }
  ],
- "omitted": "Vol 2 里没收的：第 1 章（嵌入式系统与设计流程）、第 2 章（Cortex-M 架构与汇编）、第 3 章（软件设计，含 FSM/线程/FIFO/调试）、第 11 章（通信系统与物联网，属 H.4.3 物联网）以及各章习题与实验、附录；节点讲的是传感器与接口，这些章属微控制器基础或通信/IoT 范围。章内也没收 4.3 Petri 网、4.4 Kahn 过程网络、5.9 Debugging Profile、9.1 Design for Manufacturability、9.5 PCB 与机壳。MIT 6.071J 只收了与测量/采集/信号调理有关的 4 讲和 1 个实验，其余 30 多讲是电路分析（KVL/KCL、戴维南、电容电感、BJT 等），与节点无关。",
+ "omitted": "Omitted from Vol 2: Chapter 1 (embedded systems and design flow), Chapter 2 (Cortex-M architecture and assembly), Chapter 3 (software design, including FSM/threads/FIFO/debugging), Chapter 11 (communication systems and IoT, belongs to H.4.3 IoT), and chapter exercises, labs, and appendices; this node covers sensors and interfacing, whereas those chapters belong to microcontroller basics or communications/IoT. Within chapters, 4.3 Petri nets, 4.4 Kahn process networks, 5.9 Debugging Profile, 9.1 Design for Manufacturability, and 9.5 PCB and enclosures were also omitted. From MIT 6.071J, only 4 lectures and 1 lab related to measurement/acquisition/signal conditioning were included; the other 30+ lectures cover circuit analysis (KVL/KCL, Thevenin, capacitors/inductors, BJTs, etc.) unrelated to the node.",
  "notes": "节点给的现有英文资源 MIT 6.071J 主体是电路课，目录对不上“总线/执行器/软硬件接口”，按说明改用 Valvano Volume 2 作主来源（作者主页公开的 Detailed Table of Contents PDF）。Volume 2 的目录是带页码点线的 PDF，标题已去掉点线与页码。",
  "checked": {
   "date": "2026-11-01",

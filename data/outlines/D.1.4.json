@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.postgresql.org/docs/current/admin.html"
    ],
-   "why": "就是节点“现有英文学习资源”里的官方文档 Part III（服务器管理），全文免费、目录逐节编号；备份恢复（第 25 章）、授权（第 20、21 章）、加密（第 18 章）、监控与运维（第 19、24、27、28 章）都对上节点简介，属于“工程实践类节点用权威官方文档目录”的情形。"
+   "why": "This is Part III (Server Administration) of the official documentation in the node's \"existing English learning resources,\" completely free with numbered sections in the TOC; backup and recovery (Chapter 25), authorization (Chapters 20, 21), encryption (Chapter 18), and monitoring and operations (Chapters 19, 24, 27, 28) all match the node overview, representing a case where an engineering-practice node uses an authoritative official documentation TOC."
   }
  ],
  "outline": [
@@ -255,54 +255,54 @@
  ],
  "coverage": [
   {
-   "topic": "备份恢复",
+   "topic": "Backup and Restore",
    "refs": [
     "A:25",
     "A:25.3",
     "A:28",
     "A:28.3"
    ],
-   "note": "第 25 章 Backup and Restore 讲逻辑备份（SQL Dump）、文件系统级备份与基于持续归档的 PITR；第 28 章 Reliability and the Write-Ahead Log 讲 WAL 与异步提交，是崩溃恢复的基础。第 26 章（日志传送、热备、故障切换）是恢复能力的延伸。"
+   "note": "Chapter 25 (Backup and Restore) covers logical backups (SQL Dump), file-system-level backups, and continuous-archiving-based PITR; Chapter 28 (Reliability and the Write-Ahead Log) covers WAL and asynchronous commit, forming the basis of crash recovery. Chapter 26 (log shipping, hot standby, failover) extends recovery capabilities."
   },
   {
-   "topic": "授权",
+   "topic": "Authorization",
    "refs": [
     "A:20",
     "A:21",
     "A:21.3",
     "A:21.5"
    ],
-   "note": "第 20 章讲客户端认证（pg_hba.conf、口令/证书等认证方法），第 21 章讲数据库角色的属性、成员资格（角色即权限组）、预定义角色与函数安全性；具体的 GRANT/REVOKE 语法在 Part VI 参考手册里，本节点只收 Part III。"
+   "note": "Chapter 20 covers client authentication (pg_hba.conf, password/certificate and other authentication methods); Chapter 21 covers database role attributes, membership (roles as permission groups), predefined roles, and function security. Specific GRANT/REVOKE syntax is in the Part VI reference manual; this node only includes Part III."
   },
   {
-   "topic": "审计",
+   "topic": "Auditing",
    "refs": [
     "A:19.8"
    ],
-   "note": "PostgreSQL 官方文档 Part III 没有独立的“审计”章：审计的做法是打开 19.8 Error Reporting and Logging 里的语句日志（log_statement 等）再配合 24.3 Log File Maintenance 的日志轮转；行级审计需要社区的 pgaudit 扩展，官方文档未收录，因此这里只指到日志这一层。"
+   "note": "Part III of the official PostgreSQL documentation has no standalone \"auditing\" chapter: auditing is done by enabling statement logging (log_statement, etc.) in 19.8 Error Reporting and Logging together with log rotation in 24.3 Log File Maintenance; row-level auditing requires the community pgaudit extension, which is not in the official docs, so references here only point to the logging layer."
   },
   {
-   "topic": "加密",
+   "topic": "Encryption",
    "refs": [
     "A:18",
     "A:18.8",
     "A:18.9",
     "A:20.12"
    ],
-   "note": "第 18 章 18.8 Encryption Options 概览传输与存储加密选项，18.9/18.10/18.11 分别讲 SSL、GSSAPI、SSH 隧道三种传输加密；20.12 Certificate Authentication 讲用客户端证书做认证。"
+   "note": "In Chapter 18, 18.8 Encryption Options surveys transport and storage encryption options, while 18.9 / 18.10 / 18.11 cover SSL, GSSAPI, and SSH tunneling for transport encryption respectively; 20.12 Certificate Authentication covers client-certificate authentication."
   },
   {
-   "topic": "监控与数据库运维",
+   "topic": "Monitoring and Database Operations",
    "refs": [
     "A:27",
     "A:27.2",
     "A:24",
     "A:19"
    ],
-   "note": "第 27 章 Monitoring Database Activity 讲统计视图、锁查看、进度报告、磁盘占用；第 24 章讲日常维护（VACUUM、重建索引、日志文件维护）；第 19 章服务器配置是运维调参的入口。"
+   "note": "Chapter 27 (Monitoring Database Activity) covers statistics views, lock inspection, progress reporting, and disk usage; Chapter 24 covers routine maintenance (VACUUM, reindexing, log file maintenance); Chapter 19 on server configuration is the entry point for operational tuning."
   }
  ],
- "omitted": "A（PostgreSQL 18 Part III）未收：第 17 章 Installation from Source Code（编译安装细节）、第 22 章 Managing Databases（建库/模板库/表空间，属 D.1.1 的建模与库管理）、第 23 章 Localization（区域与字符集）、第 29 章 Logical Replication（逻辑复制细节，节点简介未涉及复制形态）、第 30 章 Just-in-Time Compilation、第 31 章 Regression Tests（开发者测试）；第 18–21、24–28 章中与本节点无关的小节也未收，例如 18.1–18.7 的安装与启停、18.12 Windows 事件日志、19 章的多数参数分类、20.4–20.16 的逐种认证方式、21.1/21.4、25 章以外的备份工具、26 章的运维细节只保留到方案比较与故障切换、27.5 Dynamic Tracing、28.5/28.6 WAL 配置与内部结构。",
+ "omitted": "Omitted from A (PostgreSQL 18 Part III): Chapter 17 Installation from Source Code (build/install details), Chapter 22 Managing Databases (creating databases/templates/tablespaces, belongs to D.1.1 modeling and DB management), Chapter 23 Localization (locales and character sets), Chapter 29 Logical Replication (logical replication details; node summary does not cover replication modes), Chapter 30 Just-in-Time Compilation, Chapter 31 Regression Tests (developer tests); subsections in Chapters 18-21 and 24-28 unrelated to this node were also omitted, e.g., 18.1-18.7 installation and startup/shutdown, 18.12 Windows event log, most parameter categories in Chapter 19, individual auth methods in 20.4-20.16, 21.1/21.4, backup tools beyond Chapter 25, operational details in Chapter 26 kept only up to solution comparison and failover, 27.5 Dynamic Tracing, and 28.5/28.6 WAL configuration and internals.",
  "notes": "目录来自官方文档 Part III 的 Table of Contents 页（admin.html 本身就是这一部分的目录页，逐节带编号），标题与节号照抄。整份 Part III 共 15 章（17–31），这里只取与节点简介相关的 9 章。审计一项在 PostgreSQL 官方文档里确实没有专门章节，已在 coverage 里注明只到日志层；如果需要行级审计，主代理可能要另找 pgaudit 文档或安全领域的节点。",
  "checked": {
   "date": "2026-11-01",

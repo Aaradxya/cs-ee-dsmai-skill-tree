@@ -13,7 +13,7 @@
     "https://docs.open-metadata.org/llms.txt",
     "https://docs.open-metadata.org/_llms/v2-0-x.txt"
    ],
-   "why": "就是节点“现有英文学习资源”里的官方文档：它有机器可读的完整文档索引（llms.txt 指向 _llms/v2-0-x.txt，逐节列出全部 1044 页），Data Governance（术语表/分类/本体）、Data Quality and Observability（质量规则与剖析）、Data Lineage（血缘）、Data Marketplace（域与数据产品，对应责任）都对上节点简介，属于“工程实践类节点用项目官方文档目录”的情形。"
+   "why": "This is the official documentation in the node's \"existing English learning resources\": it has a machine-readable complete documentation index (llms.txt pointing to _llms/v2-0-x.txt, listing all 1,044 pages section-by-section), where Data Governance (glossary/classification/ontology), Data Quality and Observability (quality rules and profiling), Data Lineage, and Data Marketplace (domains and data products, corresponding to ownership/accountability) all match the node overview, representing an engineering-practice node using the project's official documentation TOC."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
    "toc_urls": [
     "https://docs.open-metadata.org/_llms/v2-0-x.txt"
    ],
-   "why": "补“模式演化”：数据契约（ODCS）把表的模式与质量规则写成契约，模式变更时以契约校验/告警，这是官方文档里唯一正面讲模式变更约束的地方。"
+   "why": "Supplements \"schema evolution\": data contracts (ODCS) codify table schemas and quality rules as contracts and validate/alert on schema changes against the contract—the only place in the official documentation that directly addresses schema-change constraints."
   }
  ],
  "outline": [
@@ -285,44 +285,44 @@
  ],
  "coverage": [
   {
-   "topic": "血缘",
+   "topic": "Lineage",
    "refs": [
     "A:#3"
    ],
-   "note": "Data Lineage 一节：血缘工作流、跨库血缘、OpenLineage 兼容、血缘视图、列级血缘、手工编辑血缘。"
+   "note": "Data Lineage section: lineage workflows, cross-database lineage, OpenLineage compatibility, lineage views, column-level lineage, and manual lineage editing."
   },
   {
-   "topic": "目录",
+   "topic": "Directories / Table of Contents",
    "refs": [
     "A:#1",
     "A:#4"
    ],
-   "note": "“目录”在 OpenMetadata 里由两部分承担：Data Governance 的 Glossary（业务术语表）与 Classification（分类分级）给资产挂上可检索的语义标签；Data Marketplace 的 Domains / Data Products 把资产组织成可浏览的数据产品目录。"
+   "note": "In OpenMetadata, \"catalog\" is handled by two parts: Glossary (business glossary) and Classification under Data Governance attach searchable semantic tags to assets; Domains / Data Products under Data Marketplace organize assets into a browsable data product catalog."
   },
   {
-   "topic": "模式演化",
+   "topic": "Schema Evolution",
    "refs": [
     "B:#1"
    ],
-   "note": "官方文档没有单独讲 schema evolution 的章节；最接近的是数据契约（Data Contracts，ODCS）这一块：把表的模式与质量规则写成契约，模式变更时按契约校验并通过可观测性告警通知下游。refs 指补充分支 B。"
+   "note": "The official docs have no standalone chapter on schema evolution; the closest is Data Contracts (ODCS): encoding table schemas and quality rules as contracts, validating against the contract upon schema changes, and notifying downstream consumers via observability alerts. Refs point to supplemental branch B."
   },
   {
-   "topic": "质量规则",
+   "topic": "Quality Rules",
    "refs": [
     "A:#2"
    ],
-   "note": "Data Quality and Observability 一节：测试用例（批量导出/批量编辑）、Data Profiler（剖析页签、工作流、指标、自定义指标）、事故管理与告警通知。具体测试定义类型（列值、行数、自定义 SQL 等）在 Test Cases 子页里，本节只收到子页级。"
+   "note": "Data Quality and Observability section: test cases (bulk export/bulk edit), Data Profiler (profiler tabs, workflows, metrics, custom metrics), incident management, and alert notifications. Specific test definition types (column values, row counts, custom SQL, etc.) are on the Test Cases subpage; this section only collects down to the subpage level."
   },
   {
-   "topic": "责任与数据生命周期",
+   "topic": "Accountability and Data Lifecycle",
    "refs": [
     "A:#4",
     "A:#1"
    ],
-   "note": "“责任”指到 Data Marketplace 的 Domains（分配责任人、支持分布式数据所有权）与 Glossary 术语的 owner/reviewer；“数据生命周期”在 OpenMetadata 文档里没有专门章节（保留期/归档属部署与运维侧），未硬凑，主代理如需可另找数据管理知识体系（如 DAMA-DMBOK）的对应章。"
+   "note": "\"Accountability\" points to Domains in Data Marketplace (assigning owners, supporting distributed data ownership) and owners/reviewers on Glossary terms; \"data lifecycle\" has no dedicated chapter in the OpenMetadata docs (retention/archiving belong to deployment and operations), so nothing is forced—if needed, the main agent can consult the corresponding chapter of a data management body of knowledge (such as DAMA-DMBOK)."
   }
  ],
- "omitted": "A（OpenMetadata v2.0.x 文档）未收：Quickstart、Deployment、Connectors（369 页连接器）、MCP、Admin Guide、SDK & APIs 等部署与开发部分；How-to Guides 里与治理无关的 Data Collaboration、Context Center、Data Insights、Data Discovery（资产发现与检索属“目录”的 UI 侧，本节点已用 Glossary/Classification/Marketplace 表达目录含义）也未收；Data Quality 一节里的告警渠道配置（Email/Slack/Teams/Google Chat/Webhook）与 Profiler 的外部工作流只保留代表性子页。各页面的说明句（冒号后的描述）不是标题，未收。",
+ "omitted": "Omitted from A (OpenMetadata v2.0.x docs): deployment and developer sections such as Quickstart, Deployment, Connectors (369 pages of connectors), MCP, Admin Guide, SDK & APIs; non-governance items in How-to Guides such as Data Collaboration, Context Center, Data Insights, and Data Discovery (asset discovery and search belong to the UI side of \"catalogs\", already represented here by Glossary/Classification/Marketplace); alerting channel configurations (Email/Slack/Teams/Google Chat/Webhook) under Data Quality and external Profiler workflows kept only representative subpages. Explanatory sentences (descriptions after colons) on each page are not headings and were omitted.",
  "notes": "目录取自 OpenMetadata 官方给 LLM 用的完整文档索引 _llms/v2-0-x.txt（25 个一级节、逐页列出 1044 个页面标题），它本身就是文档的目录结构，标题照抄、无编号故 ref 留空。因为文档是 v2.0.x，个别页名在不同版本会变，主代理核对时以 _llms/v2-0-x.txt 的文本为准。B 与 A 是同一个站点的不同节（数据契约），单独列 B 只是为了让“模式演化”这个知识点有明确出处；若主代理觉得重复，可把 B 的分支并回 A。",
  "checked": {
   "date": "2026-11-01",

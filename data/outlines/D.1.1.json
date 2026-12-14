@@ -16,7 +16,7 @@
     "https://opentextbc.ca/dbdesign01/chapter/chapter-11-functional-dependencies/",
     "https://opentextbc.ca/dbdesign01/chapter/chapter-12-normalization/"
    ],
-   "why": "就是节点“现有英文学习资源”里的那本开放教材（BCcampus，CC BY 4.0），章目覆盖数据建模、关系模型、ER 模型、完整性约束、函数依赖、规范化与 SQL，正好对上节点简介；目录取官网书页与官方 PDF 的内嵌目录（章级），其中章内小节标题抄自各章网页正文里的标题。"
+   "why": "This is the open textbook in the node's \"existing English learning resources\" (BCcampus, CC BY 4.0); its chapters cover data modeling, the relational model, ER modeling, integrity constraints, functional dependencies, normalization, and SQL, matching the node overview. The TOC is taken from the official book page and the embedded TOC of the official PDF (chapter level), with subsection titles within chapters transcribed from headings in the web text of each chapter."
   },
   {
    "key": "B",
@@ -28,7 +28,7 @@
    "toc_urls": [
     "https://15445.courses.cs.cmu.edu/fall2026/schedule.html"
    ],
-   "why": "补“关系代数”这一点：A 是设计导向的教材，全篇不讲关系代数；CMU 15-445 第 1 讲即 Relational Model & Algebra。"
+   "why": "Supplements \"relational algebra\": A is a design-oriented textbook and never covers relational algebra; Lecture 1 of CMU 15-445 is Relational Model & Algebra."
   }
  ],
  "outline": [
@@ -285,55 +285,55 @@
  ],
  "coverage": [
   {
-   "topic": "实体关系",
+   "topic": "Entity-Relationship",
    "refs": [
     "A:8",
     "A:10",
     "A:9"
    ],
-   "note": "第 8 章 The Entity Relationship Data Model 讲实体、属性、联系与 ERD 记法，第 10 章 ER Modelling 讲从需求到 ERD 的建模步骤；第 9 章里的 Cardinality and connectivity、Relationship Types、Optional/Mandatory relationships 讲 ERD 关系符号的基数与连接性。"
+   "note": "Chapter 8 (The Entity Relationship Data Model) covers entities, attributes, relationships, and ERD notation; Chapter 10 (ER Modelling) covers modeling steps from requirements to ERD; Chapter 9 sections 'Cardinality and connectivity', 'Relationship Types', and 'Optional/Mandatory relationships' cover cardinality and connectivity symbols in ERDs."
   },
   {
-   "topic": "关系代数",
+   "topic": "Relational Algebra",
    "refs": [
     "B:#1"
    ],
-   "note": "主来源 A 是数据库设计向的开放教材，正文里没有 relational algebra 的内容（整书检索无此术语），因此用 CMU 15-445 第 1 讲 Relational Model & Algebra 作补充分支。"
+   "note": "Primary source A is an open textbook oriented toward database design and has no relational algebra in its text (a full-book search finds no such term), so Lecture 1 Relational Model & Algebra of CMU 15-445 is used as a supplemental branch."
   },
   {
-   "topic": "约束",
+   "topic": "Constraints",
    "refs": [
     "A:9"
    ],
-   "note": "第 9 章整章：域完整性、实体完整性（主键）、参照完整性（外键）、外键级联规则、企业级约束与业务规则；第 7 章 Properties of a Table 给出表的原子性等基本限制。"
+   "note": "All of Chapter 9: domain integrity, entity integrity (primary keys), referential integrity (foreign keys), foreign-key cascade rules, enterprise constraints, and business rules; Chapter 7 (Properties of a Table) gives basic restrictions such as table atomicity."
   },
   {
-   "topic": "规范化",
+   "topic": "Normalization",
    "refs": [
     "A:11",
     "A:12"
    ],
-   "note": "第 11 章讲函数依赖与 Armstrong 公理（自反、增广、传递、合并、分解）和依赖图，第 12 章接着讲 1NF、2NF、3NF、BCNF 及分解示例。"
+   "note": "Chapter 11 covers functional dependencies, Armstrong's axioms (reflexivity, augmentation, transitivity, union, decomposition), and dependency graphs; Chapter 12 follows with 1NF, 2NF, 3NF, BCNF, and decomposition examples."
   },
   {
-   "topic": "查询",
+   "topic": "Querying",
    "refs": [
     "A:15",
     "A:16"
    ],
-   "note": "第 15 章 SQL Structured Query Language 讲 DDL/CREATE TABLE 等，第 16 章 SQL Data Manipulation Language 讲 SELECT、DML 与多表查询。"
+   "note": "Chapter 15 (SQL Structured Query Language) covers DDL / CREATE TABLE, etc.; Chapter 16 (SQL Data Manipulation Language) covers SELECT, DML, and multi-table queries."
   },
   {
-   "topic": "数据建模",
+   "topic": "Data Modeling",
    "refs": [
     "A:5",
     "A:8",
     "A:10"
    ],
-   "note": "第 5 章 Data Modelling 讲数据建模的基本概念与模型层次，第 8、10 章讲 ER 建模的完整过程（概念模型→关系模式）。"
+   "note": "Chapter 5 (Data Modelling) covers fundamental concepts of data modeling and model levels; Chapters 8 and 10 cover the complete ER modeling process (conceptual model -> relational schema)."
   }
  ],
- "omitted": "A（Database Design – 2nd Edition）未收：第 1 章 Before the Advent of Database Systems（数据库发展史）、第 2 章 Fundamental Concepts（术语入门）、第 3 章 Characteristics and Benefits of a Database、第 6 章 Classification of Database Management Systems（DBMS 分类）、第 13 章 Database Development Process（开发流程/SDLC）、第 14 章 Database Users，均不在本节点简介的知识点内；附录 A/B/C（注册数据模型示例、ERD 练习、SQL 实验）与各章末的 Key Terms、Exercises 也不收。各章正文中“Figure x.y …”图注不算标题，未收。",
+ "omitted": "Omitted from A (Database Design - 2nd Edition): Chapter 1 Before the Advent of Database Systems (history), Chapter 2 Fundamental Concepts (introductory terminology), Chapter 3 Characteristics and Benefits of a Database, Chapter 6 Classification of Database Management Systems, Chapter 13 Database Development Process (SDLC), and Chapter 14 Database Users, none of which are in the node summary's topics; Appendices A/B/C (sample registration data model, ERD exercises, SQL labs) and end-of-chapter Key Terms and Exercises were also omitted. \"Figure x.y ...\" captions in chapter text are not headings and were omitted.",
  "notes": "选源说明：节点“现有英文学习资源”的这本开放教材目录本身只有章级（官网书页与官方 PDF 目录一致，16 章 + 附录），所以第 7、9、11、12 章的小节标题是逐章打开该章网页、照抄正文里的标题（原文无编号，故 ref 留空）；第 5、8、10、15、16 章只到章级，因为我只按需打开了这四章的页面。第 15、16 章（两章 SQL）与第 8 章（ER 模型）的网页 slug 与常规猜测不同，我只找到第 8 章为 /chapter/chapter-8-entity-relationship-model/，SQL 两章未定位到具体页面，故保持章级。补充分支 B 只取 CMU 15-445 的一讲，未展开其内部小节。",
  "checked": {
   "date": "2026-11-01",

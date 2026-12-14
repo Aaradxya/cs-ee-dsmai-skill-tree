@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://pages.cs.wisc.edu/~remzi/OSTEP/toc.pdf"
    ],
-   "why": "主来源改用它：持久化部分从块设备（硬盘、闪存 SSD、RAID）到文件系统实现、缓存、日志与崩溃一致性，逐章逐节排到底，正好把节点的五个知识点全部落到节级；作者免费公开原书，目录权威且可核对。"
+   "why": "Switched primary source to this book: the persistence part runs chapter-by-chapter and section-by-section from block devices (hard disks, flash SSDs, RAID) to file system implementation, caching, journaling, and crash consistency, mapping all five knowledge points of the node to the section level; the authors make the book freely available, and the TOC is authoritative and verifiable."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://web.mit.edu/6.033/www/"
    ],
-   "why": "补分布式存储接口与可靠性：OSTEP 讲单机持久化，6.033 的 LEC 15/19/20 与 GFS、ZFS、Raft 讨论课讲网络存储接口、复制与容错。"
+   "why": "Supplements distributed storage interfaces and reliability: OSTEP covers single-machine persistence, while 6.033 LEC 15/19/20 and the GFS, ZFS, and Raft recitations cover networked storage interfaces, replication, and fault tolerance."
   }
  ],
  "outline": [
@@ -397,7 +397,7 @@
  ],
  "coverage": [
   {
-   "topic": "块设备",
+   "topic": "Block Devices",
    "refs": [
     "A:37",
     "A:37.1",
@@ -410,7 +410,7 @@
    ]
   },
   {
-   "topic": "日志",
+   "topic": "Logging",
    "refs": [
     "A:42",
     "A:42.3",
@@ -420,7 +420,7 @@
    ]
   },
   {
-   "topic": "崩溃一致性",
+   "topic": "Crash Consistency",
    "refs": [
     "A:42",
     "A:42.1",
@@ -431,15 +431,15 @@
    ]
   },
   {
-   "topic": "缓存",
+   "topic": "Caching",
    "refs": [
     "A:40.7",
     "A:41.3"
    ],
-   "note": "OSTEP 40.7 讲页缓存与写缓冲（含对一致性的影响），41.3 讲 FFS 靠柱面组把相关数据放近以吃到块缓存/预取；分布式缓存另见 B:LEC 20 的复制缓存讨论。"
+   "note": "OSTEP 40.7 covers the page cache and write buffering (including consistency implications), and 41.3 covers how FFS places related data in cylinder groups to benefit from block caching/prefetching; for distributed caching see also the replicated cache discussion in B:LEC 20."
   },
   {
-   "topic": "分布式存储接口与可靠性",
+   "topic": "Distributed Storage Interfaces and Reliability",
    "refs": [
     "B:LEC 15",
     "B:LEC 19",
@@ -447,10 +447,10 @@
     "B:REC 14",
     "B:REC 20"
    ],
-   "note": "OSTEP 只讲单机存储栈，这一块全由 B 承担；B 是课程日程，只有讲次粒度，2022 版的幻灯片与讲纲 PDF 链接已全部 404（见 notes）。"
+   "note": "OSTEP only covers the single-machine storage stack, so this part is handled entirely by B; B is a course schedule at lecture granularity, and the 2022 slide and syllabus PDF links all return 404 (see notes)."
   }
  ],
- "omitted": "OSTEP 只收持久化部分的存储与文件系统章：第 36 章（I/O 设备与驱动，偏硬件协议）、第 45 章（数据完整性校验和，偏端到端校验，部分由 B:REC 17 的 ZFS 讨论课承担）、以及各章的 Summary、References、Homework 未收；虚拟化、并发、安全各章与分布式部分见其他节点的导览图。B 只收与存储可靠性/复制相关的六讲，其余讲次（命名、虚拟内存、网络、安全）与本节点无关。",
+ "omitted": "From OSTEP, only the persistence chapters on storage and file systems were included: Chapter 36 (I/O devices and drivers, hardware-protocol oriented), Chapter 45 (data integrity checksums, end-to-end checks, partially covered by ZFS discussion in B:REC 17), and chapter Summary, References, and Homework were omitted; virtualization, concurrency, security, and distributed chapters appear in other nodes' maps. From B, only six lectures related to storage reliability/replication were included; remaining lectures (naming, virtual memory, networking, security) are unrelated to this node.",
  "notes": "本轮按第二轮第 2 条做法换源：先试第 1 条（6.033 Spring 2022 课程站上每讲的 slides/outline PDF，如 lec/s07.pdf、lec/l07.pdf、s15.pdf…），全部返回 HTTP 404，讲义读不到，于是把主来源换成 OSTEP（章→节两层），6.033 2022 日程降为补充分支 B 并写明 fill。B 侧仍是讲次粒度，没有小节可抄：MIT OCW 上 2018 版的 Lecture Outline 页（例如 https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/lecture-7-outline/）虽有逐条纲要，但那是 2018 年的讲次编号与主题，与 2022 日程的 LEC 15–20 不是同一套编号，硬拼会错位，故未采用。6.033 的作业与讨论课读物（Hands-on logging、GFS/ZFS/Raft 论文）仍是 D3/D4 复现与评价的主要材料。",
  "checked": {
   "date": "2026-11-01",

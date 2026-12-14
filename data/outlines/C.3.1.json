@@ -25,7 +25,7 @@
     "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/2ab9b67e8fccafa520dac8033003b289_MIT6_02F12_chap14.pdf",
     "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/308c589e958e3d073568bde00a63ac76_MIT6_02F12_chap15.pdf"
    ],
-   "why": "节点现有英文资源（MIT 6.02）的官方开放教材，MIT OCW 公布整书与分章 PDF（作者授权）。本轮加深：逐章打开 OCW 上的分章 PDF，把每章的小节标题抄成章下条目，章 → 节两层来自同一份材料。"
+   "why": "Official open textbook of the node's existing English learning resource (MIT 6.02), with the full book and per-chapter PDFs published on MIT OCW (by author permission). Deepened in this round: opened each per-chapter PDF on OCW and transcribed each chapter's subsection titles as sub-items under the chapter, so both chapter -> section levels come from the same material."
   },
   {
    "key": "B",
@@ -37,7 +37,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/lecture-notes/"
    ],
-   "why": "补“采样”：6.02 全书没有取样定理、混叠与量化的专门章节（只在第 4 章讲采样率与每比特样本数），6.003 第 21–22 讲专讲采样、采样与量化，第 23–25 讲从信号侧讲模拟调制与音频 CD。"
+   "why": "Supplements \"sampling\": 6.02 has no dedicated chapters on the sampling theorem, aliasing, and quantization (only discussing sampling rate and samples per bit in Chapter 4); 6.003 Lectures 21-22 focus on sampling and sampling/quantization, and Lectures 23-25 cover analog modulation and audio CDs from the signal side."
   }
  ],
  "outline": [
@@ -526,15 +526,15 @@
  ],
  "coverage": [
   {
-   "topic": "采样",
+   "topic": "Sampling",
    "refs": [
     "B:21",
     "B:22"
    ],
-   "note": "A（6.02 教材）没有取样定理与混叠的专门章节，采样只在第 4 章按采样率讨论；取样定理、混叠与量化由 B 的第 21–22 讲承担。"
+   "note": "A (6.02 textbook) has no dedicated chapter on the sampling theorem and aliasing, discussing sampling only by sampling rate in Chapter 4; the sampling theorem, aliasing, and quantization are covered by Lectures 21–22 of B."
   },
   {
-   "topic": "调制",
+   "topic": "Modulation",
    "refs": [
     "A:14",
     "A:14.2",
@@ -546,7 +546,7 @@
    ]
   },
   {
-   "topic": "编码",
+   "topic": "Encoding / Coding",
    "refs": [
     "A:2",
     "A:2.2",
@@ -562,7 +562,7 @@
    ]
   },
   {
-   "topic": "复用",
+   "topic": "Multiplexing / Reuse",
    "refs": [
     "A:14",
     "A:14.5",
@@ -570,10 +570,10 @@
     "A:15.3",
     "A:15.7"
    ],
-   "note": "频分复用在外差调制一节（14.2 与 14.1 下的 Sharing using Frequency-Division 小节）里讲，时分与其他多址在 15.3–15.7。"
+   "note": "Frequency-division multiplexing is covered in the heterodyne modulation section (14.2 and the 'Sharing using Frequency-Division' subsection under 14.1); time-division and other multiple-access schemes are in 15.3–15.7."
   },
   {
-   "topic": "链路",
+   "topic": "Links",
    "refs": [
     "A:4",
     "A:4.3",
@@ -587,7 +587,7 @@
    ]
   },
   {
-   "topic": "误码",
+   "topic": "Bit Errors",
    "refs": [
     "A:5",
     "A:5.1",
@@ -601,7 +601,7 @@
    ]
   },
   {
-   "topic": "与电子相交（物理层与信号处理）",
+   "topic": "Intersection with Electronics (Physical Layer and Signal Processing)",
    "refs": [
     "A:4",
     "A:4.5",
@@ -616,7 +616,7 @@
    ]
   },
   {
-   "topic": "与信息论相交（熵与信源编码）",
+   "topic": "Intersection with Information Theory (Entropy and Source Coding)",
    "refs": [
     "A:2",
     "A:2.1",
@@ -624,7 +624,7 @@
    ]
   }
  ],
- "omitted": "A 里没收：第 1 章 Introduction（课程导言与全书提纲）；第 16–19 章（Communication Networks: Sharing and Switches、Routing I/II、Reliable Data Transport Protocols）属网络层，归节点 C.3.2；各章的 Summary、习题与致谢小节（如 3.4、6.7、8.8、15.9）未收；三级小节只在原文本身只有一两个大节时作参考，未逐条抄。B 里第 1–20 讲（傅里叶、拉普拉斯与 z 变换、反馈系统）是信号与系统的完整先修链，节点不需要。",
+ "omitted": "Omitted from A: Chapter 1 Introduction (course intro and book outline); Chapters 16-19 (Communication Networks: Sharing and Switches, Routing I/II, Reliable Data Transport Protocols) belong to the network layer (node C.3.2); chapter Summary, exercises, and acknowledgements subsections (e.g., 3.4, 6.7, 8.8, 15.9) were omitted; third-level subsections were only referenced when the original text had only one or two major sections, not copied verbatim. Lectures 1-20 of B (Fourier, Laplace and z-transforms, feedback systems) form the complete prerequisite chain for signals and systems and are not needed in this node.",
  "notes": "本轮按第二轮第 1 条做法加深：A 的分支标题来自 OCW Readings 页（章级），小节标题逐章从 OCW 公布的分章 PDF（MIT6_02F12_chap02…chap15）里抄出，章 → 节两层都是同一份教材。章 9 的正文里小节号前用的是项目符号，原文写作 “9.2 Additive White Gaussian Noise: A Simple but Powerful Model”（PDF 里断成两行），已按正确拼写抄录。第 14 章同时覆盖“频谱复用（外差与频分）”和“调制解调”，第 15 章覆盖信道共享（MAC 协议）。",
  "checked": {
   "date": "2026-11-01",

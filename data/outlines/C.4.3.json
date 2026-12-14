@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/pages/lecture-notes/"
    ],
-   "why": "节点现有英文学习资源。OCW 官方的 Lecture Notes 页按 SES# 逐讲列出主题（同步/异步网络与共享内存模型、故障模型、共识与拜占庭协议、不可能性、原子对象、时序系统），正是“故障模型、共识可解性、不可能性结果”这一套理论。"
+   "why": "Existing English learning resource for the node. OCW's official Lecture Notes page lists topics by SES# (synchronous/asynchronous network and shared-memory models, failure models, consensus and Byzantine agreement, impossibility, atomic objects, timing systems), which is exactly the body of theory on \"failure models, consensus solvability, and impossibility results.\""
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://pdos.csail.mit.edu/6.824/schedule.html"
    ],
-   "why": "补“线性化”与“可用性”：6.852J 的讲次表里线性化只体现在 Atomic objects 一讲的标题上，也没有以可用性为题的讲次；MIT 6.5840 的日程里有一讲专门叫 Consistency and Linearizability，另有 Raft 两讲与 Chain Replication 一讲讲可用的复制协议。"
+   "why": "Supplements \"linearizability\" and \"availability\": 6.852J's lecture table only reflects linearizability in the title of the Atomic objects lecture and has no lecture titled around availability; MIT 6.5840's schedule has a dedicated lecture called Consistency and Linearizability, plus two lectures on Raft and one on Chain Replication covering available replication protocols."
   }
  ],
  "outline": [
@@ -240,7 +240,7 @@
  ],
  "coverage": [
   {
-   "topic": "故障模型",
+   "topic": "Fault Models",
    "refs": [
     "A:4",
     "A:5",
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "topic": "线性化",
+   "topic": "Linearization",
    "refs": [
     "B:LEC 8",
     "A:17",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "topic": "共识可解性",
+   "topic": "Consensus Solvability",
    "refs": [
     "A:4",
     "A:5",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "topic": "可用性",
+   "topic": "Availability / Usability",
    "refs": [
     "B:LEC 6",
     "B:LEC 7",
@@ -278,15 +278,15 @@
    ]
   },
   {
-   "topic": "通信复杂度",
+   "topic": "Communication Complexity",
    "refs": [
     "A:2",
     "A:5"
    ],
-   "note": "6.852J 的讲次表里没有以“通信复杂度”或“消息条数下界”为题的一讲：复杂度分析散在环上选举（第 2 讲）与共识的时间下界（第 5 讲）两讲的标题里，具体到 O(n²) 与 O(n log n) 的消息条数推导无法从讲次标题确认，需要看对应讲义 PDF。B 讲的是系统实现，不涉及下界证明。"
+   "note": "The lecture schedule of 6.852J has no lecture titled \"communication complexity\" or \"message count lower bounds\": complexity analysis appears in the titles of two lectures—leader election on a ring (Lecture 2) and time lower bounds for consensus (Lecture 5)—and whether specific O(n²) and O(n log n) message-count derivations are included cannot be confirmed from lecture titles alone without reading the corresponding lecture note PDFs. B covers system implementation and does not address lower-bound proofs."
   }
  ],
- "omitted": "A 里没收：第 3、9 讲（生成树与最小生成树）、第 8 讲（异步网络上的非容错算法，与第 2 讲重复）、第 10 讲（同步器）、第 12 讲（稳定性质检测、全局快照、死锁检测）、第 13–15 讲（互斥与资源分配、共享内存多处理器与实用互斥）、第 18–22 讲（原子快照、链表算法、事务内存、无等待可计算性），这些是共享内存同步与数据结构专题，与节点简介的五项（故障模型、线性化、共识可解性、可用性、通信复杂度）关系较远；第 24 讲自稳定算法同样未收。B 里只取四讲，未收 MapReduce、GFS、Spanner、Ray、Bitcoin 等系统专题。",
+ "omitted": "Omitted from A: Lectures 3 and 9 (spanning trees and minimum spanning trees), Lecture 8 (non-fault-tolerant algorithms on asynchronous networks, duplicating Lecture 2), Lecture 10 (synchronizers), Lecture 12 (stable property detection, global snapshots, deadlock detection), Lectures 13-15 (mutual exclusion and resource allocation, shared-memory multiprocessors and practical mutual exclusion), Lectures 18-22 (atomic snapshots, linked-list algorithms, transactional memory, wait-free computability) -- these are shared-memory synchronization and data structure topics tangential to the node summary's five items (fault models, linearizability, consensus solvability, availability, communication complexity); Lecture 24 on self-stabilizing algorithms was also omitted. From B, only four lectures were taken, omitting MapReduce, GFS, Spanner, Ray, Bitcoin, and other system topics.",
  "notes": "A 是逐讲清单，分支 ref 用原页面的 SES# 编号；每讲的多个主题句按句拆成子条，句子内容一字未改。B 的 ref 用页面上的讲次记号（原页面写作“LEC 8”“LEC 6”等，括号里的教师缩写已省略）。线性化在 A 里只有“Atomic objects”（第 17 讲）与“State-machine simulation”（第 11 讲）两个相关标题，正式定义与“线性化 vs 顺序一致性”的对比放在 B 的 LEC 8。",
  "checked": {
   "date": "2026-11-01",

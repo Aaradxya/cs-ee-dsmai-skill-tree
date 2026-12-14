@@ -11,7 +11,7 @@
    "toc_urls": [
     "http://www.athenasc.com/nonlincontents.html"
    ],
-   "why": "节点现有英文资源 MIT 6.252J 的讲义就是这本书的幻灯片，作者主页给出完整的“章→节→小节”目录；书本身“focuses primarily on analytical and computational methods for possibly nonconvex differentiable problems”，正对本节点的局部/全局最优、非凸约束与全局方法。"
+   "why": "The lecture slides for the node's existing English resource MIT 6.252J come from this book, and the author's homepage provides a complete \"chapter -> section -> subsection\" TOC; the book itself \"focuses primarily on analytical and computational methods for possibly nonconvex differentiable problems,\" directly matching this node's local/global optimality, nonconvex constraints, and global methods."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://web.stanford.edu/class/ee364b/lectures.html"
    ],
-   "why": "补“鞍点”与“全局方法”：EE364b 的讲义分组里专门有 Nonconvex problems（序列凸规划、分支定界、SDP 松弛、L1 凸基数启发式）与非凸梯度下降、凸-凹博弈/极小极大讲义。"
+   "why": "Supplements \"saddle points\" and \"global methods\": EE364b's lecture note groupings include dedicated notes on Nonconvex problems (sequential convex programming, branch and bound, SDP relaxations, L1 convex cardinality heuristics), nonconvex gradient descent, and convex-concave games/minimax."
   }
  ],
  "outline": [
@@ -531,27 +531,27 @@
  ],
  "coverage": [
   {
-   "topic": "局部与全局最优",
+   "topic": "Local and Global Optima",
    "refs": [
     "A:1.1",
     "A:1.1.2",
     "A:3.1.2",
     "A:4.1.3"
    ],
-   "note": "1.1 最优性条件把局部极小的一阶/二阶条件与非凸情形下的全局最优分开讨论，3.1.2 讲最优解的存在性，4.1.3 的 Lagrange 函数给出把局部条件转成全局结论的途径。"
+   "note": "1.1 Optimality conditions separates first-order/second-order conditions for local minima from global optimality in the nonconvex case; 3.1.2 covers existence of optimal solutions; the Lagrangian in 4.1.3 provides a way to turn local conditions into global conclusions."
   },
   {
-   "topic": "鞍点",
+   "topic": "Saddle Points",
    "refs": [
     "A:6.4.4",
     "A:6.1.2",
     "B:#1",
     "B:#3"
    ],
-   "note": "书的 6.4.4“博弈与极小极大定理”直接讲鞍点；6.1.2 弱对偶用 Lagrange 鞍点解释。B 的第 1 组讲非凸梯度下降的收敛与鞍点规避，第 3 组有专门的凸-凹博弈与极小极大讲义。"
+   "note": "Section 6.4.4 \"Games and minimax theorems\" of the book directly covers saddle points; 6.1.2 weak duality interprets via Lagrange saddle points. Group 1 of B covers convergence of nonconvex gradient descent and saddle-point avoidance, and Group 3 has a dedicated lecture note on convex-concave games and minimax."
   },
   {
-   "topic": "非凸约束",
+   "topic": "Non-Convex Constraints",
    "refs": [
     "A:4.3.1",
     "A:4.3.4",
@@ -559,27 +559,27 @@
     "A:5.3.2",
     "B:#2"
    ],
-   "note": "4.3 不等式约束（KKT、Fritz John、约束品性）是非凸约束的一阶理论，5.3.2 序列二次规划与其在 B 中的“Sequential convex programming”是实用解法。"
+   "note": "4.3 inequality constraints (KKT, Fritz John, constraint qualifications) provide the first-order theory for nonconvex constraints; 5.3.2 sequential quadratic programming and \"Sequential convex programming\" in B are practical solution methods."
   },
   {
-   "topic": "全局方法",
+   "topic": "Global Methods",
    "refs": [
     "A:6.5.2",
     "A:6.5.3",
     "B:#2",
     "B:#3"
    ],
-   "note": "分支定界与 Lagrange 松弛（6.5）是离散/全局优化的经典框架；B 的 Nonconvex problems 分组给 SDP 松弛、凸基数 L1 启发式，补充讲义给非凸 QCQP 的松弛与随机方法。"
+   "note": "Branch-and-bound and Lagrangian relaxation (6.5) are classic frameworks for discrete/global optimization; the Nonconvex problems group in B gives SDP relaxations and convex cardinality L1 heuristics, and supplemental lecture notes give relaxations and randomized methods for nonconvex QCQPs."
   },
   {
-   "topic": "复杂性",
+   "topic": "Complexity",
    "refs": [
     "A:6.5.1"
    ],
-   "note": "只有 6.5.1“离散优化问题的例子”间接涉及难度（NP 难的离散问题为何要松弛/分支定界）；两源都没有复杂度下界的专门章节。系统的复杂性理论在 M.7.5（组合优化）。"
+   "note": "Only 6.5.1 \"Examples of discrete optimization problems\" touches indirectly on hardness (why NP-hard discrete problems require relaxation/branch-and-bound); neither source has a dedicated chapter on complexity lower bounds. Systematic complexity theory is in M.7.5 (combinatorial optimization)."
   }
  ],
- "omitted": "主来源 A 未收：第 2 章 Unconstrained Optimization: Additional Methods（共轭方向、拟 Newton、增量与异步方法，偏实现而非非凸性理论）、第 5 章 5.1（Barrier and Interior Point Methods，凸问题内点法）与 5.4（Lagrangian Methods）、第 6 章 6.2/6.3（凸代价-线性/凸约束）、第 7 章 Dual Methods（对偶上升、ADMM、次梯度与分解），以及每章末尾的 Notes and Sources、四个附录、References 与 Index。B 只取与鞍点和非凸全局方法有关的讲义分组，其余（Localization methods、Decomposition、Proximal splitting、Conjugate gradients、Neural networks、Monte Carlo sampling 等）未收。",
+ "omitted": "Omitted from primary source A: Chapter 2 Unconstrained Optimization: Additional Methods (conjugate directions, quasi-Newton, incremental and asynchronous methods -- implementation rather than non-convexity theory), 5.1 (Barrier and Interior Point Methods, interior-point methods for convex problems) and 5.4 (Lagrangian Methods) in Chapter 5, 6.2/6.3 in Chapter 6 (convex cost with linear/convex constraints), Chapter 7 Dual Methods (dual ascent, ADMM, subgradients and decomposition), as well as end-of-chapter Notes and Sources, four appendices, References, and Index. From B, only lecture-note groupings related to saddle points and global non-convex methods were taken; the rest (Localization methods, Decomposition, Proximal splitting, Conjugate gradients, Neural networks, Monte Carlo sampling, etc.) were omitted.",
  "notes": "本轮按“换源”处理：原 A（MIT 6.252J）的 OCW 讲义页只有 22 条平铺讲次、没有节标题，逐讲补小节需要打开 22 份幻灯片且只能抄到 LECTURE OUTLINE 的项目符号，信息量低。改为该课用的教材本身（同作者 Bertsekas，Athena Scientific 作者主页的目录页给出章→节→小节三层），因此 6.252J 的讲次列表已删除——它讲的章与本书一一对应，见 nonlinbook.html 上“These lecture slides are based on the book: Nonlinear Programming”。作者主页目录页的章节号只在 HTML 锚点里（ch1、ch1.5、ch2…），正文按 1–7 顺序编排，本文件的 ref 已按正文顺序写成 1–7。",
  "checked": {
   "date": "2026-11-01",

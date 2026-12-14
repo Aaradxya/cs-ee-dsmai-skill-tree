@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://statswithr.github.io/book/"
    ],
-   "why": "节点“现有英文学习资源”本身：杜克大学 Statistics with R 专项的配套开放教材，目录从先验/似然/后验讲起，经共轭族、蒙特卡洛与 MCMC、贝叶斯回归，到 BIC、模型不确定性与 BMA，正对节点的四个知识点。"
+   "why": "The node's \"existing English learning resource\" itself: the companion open textbook for Duke University's Statistics with R specialization, whose TOC starts from prior/likelihood/posterior, goes through conjugate families, Monte Carlo and MCMC, and Bayesian regression, and reaches BIC, model uncertainty, and BMA, matching the node's four knowledge points."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.bayesrulesbook.com/"
    ],
-   "why": "补层级模型：A 只讲多参数的共轭模型，没有分层/多水平模型的章节，B 的第四部分专讲 complete pooling、no pooling、partial pooling 与收缩。"
+   "why": "Supplements hierarchical models: A only covers multiparameter conjugate models without a chapter on hierarchical/multilevel models, whereas Part IV of B focuses on complete pooling, no pooling, partial pooling, and shrinkage."
   }
  ],
  "outline": [
@@ -307,7 +307,7 @@
  ],
  "coverage": [
   {
-   "topic": "先验/似然/后验",
+   "topic": "Prior / Likelihood / Posterior",
    "refs": [
     "A:1",
     "A:1.1",
@@ -317,17 +317,17 @@
    ]
   },
   {
-   "topic": "层级模型",
+   "topic": "Hierarchical Models",
    "refs": [
     "B:15",
     "B:15.4",
     "B:16.3",
     "B:16.6"
    ],
-   "note": "A 没有分层模型章节，这一项完全靠补充分支。"
+   "note": "A has no layered models chapter; this item relies entirely on the supplemental branch."
   },
   {
-   "topic": "后验计算",
+   "topic": "Posterior Computation",
    "refs": [
     "A:4.2",
     "A:4.6",
@@ -336,7 +336,7 @@
    ]
   },
   {
-   "topic": "模型比较",
+   "topic": "Model Comparison",
    "refs": [
     "A:5",
     "A:5.1",
@@ -346,7 +346,7 @@
    ]
   }
  ],
- "omitted": "A 各章的 Exercises 与 Summary 小节（1.4、6.4、7.4、8.5 等）是习题与小结，未收；A 的 6–8 章已整章收，其中的贝叶斯回归与 M.6.2.2 有重叠但角度是贝叶斯。B 只收第 15、16 章的层级模型部分，B 的回归、分类、朴素贝叶斯等章（9–14、17–19）与节点无关，未收。",
+ "omitted": "Exercises and Summary subsections in each chapter of A (1.4, 6.4, 7.4, 8.5, etc.) are exercises and summaries and were omitted; Chapters 6-8 of A were included in full, where Bayesian regression overlaps with M.6.2.2 but from a Bayesian perspective. From B, only the hierarchical models parts of Chapters 15 and 16 were included; chapters on regression, classification, naive Bayes, etc. (9-14, 17-19) are unrelated to the node and were omitted.",
  "notes": "A 的目录页把全书章节和三级小节都列在一页上；为了不让叶子数超过上限，本导览图只抄到“节”（章 → 节），三级小节（如 4.1.3 Marginal Distribution for μ: Student t、6.1.5 Marginal Posterior Distribution of β）留在原书里按需展开。节点简介里的“层级模型”是 A 的缺口，用 B 的第四部分补。",
  "checked": {
   "date": "2026-11-01",

@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://clauswilke.com/dataviz/"
    ],
-   "why": "节点现有英文资源就是作者主页上的开放全书（O'Reilly 2019，作者提供完整原稿），首页即分部分、分章、分节的完整目录；2 章讲数据到视觉通道的映射（数据类型），3–5 章讲坐标轴、色标与图表类型目录（编码与图表选择），17–19、26 章专讲常见错误（读图误差），21、23 章讲多面板与图文配比（布局），正好逐点对上节点简介。"
+   "why": "The node's existing English learning resource is the open full book on the author's homepage (O'Reilly 2019, full manuscript provided by the author), whose homepage is a complete TOC by part, chapter, and section: Chapter 2 covers mapping data onto aesthetics (data types), Chapters 3-5 cover coordinate systems, color scales, and a directory of visualizations (encoding and chart selection), Chapters 17-19 and 26 focus on common pitfalls (chart-reading errors), and Chapters 21 and 23 cover multi-panel figures and figure-text balance (layout), matching the node overview point-by-point."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.routledge.com/Visualization-Analysis-and-Design/Munzner/p/book/9781466508910"
    ],
-   "why": "补“交互”知识点：Wilke 的书只讨论静态图表，没有交互章节；Munzner 第 11 章讲改变视图（改变时间、选择元素、导航）与第 12 章讲多视图协调。"
+   "why": "Supplements the \"interaction\" knowledge point: Wilke's book only discusses static charts and has no interaction chapters; Munzner Chapter 11 covers manipulating views (change over time, select elements, navigate) and Chapter 12 covers coordinating multiple views."
   }
  ],
  "outline": [
@@ -361,14 +361,14 @@
  ],
  "coverage": [
   {
-   "topic": "数据类型",
+   "topic": "Data Types",
    "refs": [
     "A:2.1",
     "A:5"
    ]
   },
   {
-   "topic": "视觉编码",
+   "topic": "Visual Encoding",
    "refs": [
     "A:2.2",
     "A:4.1",
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "topic": "图表选择",
+   "topic": "Chart Selection",
    "refs": [
     "A:5",
     "A:5.1",
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "topic": "布局",
+   "topic": "Layout / Placement",
    "refs": [
     "A:21",
     "A:21.1",
@@ -402,14 +402,14 @@
    ]
   },
   {
-   "topic": "交互",
+   "topic": "Interaction",
    "refs": [
     "B:#1",
     "B:#2"
    ]
   },
   {
-   "topic": "读图误差",
+   "topic": "Graph-Reading Errors",
    "refs": [
     "A:17",
     "A:18",
@@ -419,7 +419,7 @@
    ]
   }
  ],
- "omitted": "同一份目录里未收的章：1（导论：丑的、坏的与错的图）、6–11 与 13–16（各类图表的具体画法：数量、分布、占比、嵌套占比、关联、时间序列、趋势、地理、不确定性）、20（冗余编码）、22（标题、图注与表格）、24（放大坐标轴标签）、25（避免线描）、27（图像文件格式）、28（选用可视化软件）、29（讲故事与立论）、30（注释书目）以及技术说明与参考文献——它们要么是同一知识点的重复展开（图表画法），要么是制作与写作细节，不属于节点简介列出的六个知识点；节点要的“图表选择”由第 5 章的目录页承担，不必逐章抄画法。",
+ "omitted": "Omitted chapters in the same TOC: 1 (Introduction: ugly, bad, and wrong figures), 6-11 and 13-16 (specific chart types: amounts, distributions, proportions, nested proportions, associations, time series, trends, geospatial, uncertainty), 20 (redundant coding), 22 (titles, captions, and tables), 24 (larger axis labels), 25 (avoiding line drawings), 27 (image file formats), 28 (choosing visualization software), 29 (telling a story and making a point), 30 (annotated bibliography), as well as technical notes and references -- these are either repeated expansions of the same topic (chart drawing) or production/writing details outside the six topics listed in the node summary; the \"chart selection\" required by the node is handled by Chapter 5's directory page without copying drawing chapters one by one.",
  "notes": "Munzner 的目录抄自 Routledge 的 Table of Contents（作者主页只列到章号，不含节标题），原文没有编号，所以 B 的两章 ref 留空，coverage 用 B:#1、B:#2 指代。Wilke 的书没有交互内容（全书讲静态图），所以“交互”完全靠 B 覆盖；若主代理希望导览图与“去哪学”完全同一份材料，可提醒读者：交互部分不在 Wilke 的在线书里。",
  "checked": {
   "date": "2026-11-01",

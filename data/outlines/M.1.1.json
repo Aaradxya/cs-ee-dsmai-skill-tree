@@ -17,7 +17,7 @@
     "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima",
     "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes"
    ],
-   "why": "节点“现有英文学习资源”就是这本书的第 2 章：OpenStax 官方开放本科微积分教材，第 2 章整章讲极限与连续（直观定义 → 运算法则 → 连续与介值定理 → ε-δ 精确定义），页内二级标题可抄到小节；另外 4.3（最值定理）与 4.6（无穷远处的极限）补齐“紧致区间上的基本性质”和极限的其它类型。"
+   "why": "This is the node's \"existing English learning resource,\" Chapter 2 of this book: OpenStax's official open undergraduate calculus textbook, where Chapter 2 covers limits and continuity (intuitive definition -> limit laws -> continuity and IVT -> precise epsilon-delta definition), with page-level H2 headings transcribable to subsections; additionally, 4.3 (Extreme Value Theorem) and 4.6 (Limits at Infinity) complete \"basic properties on compact intervals\" and other types of limits."
   },
   {
    "key": "B",
@@ -29,7 +29,7 @@
    "toc_urls": [
     "https://openstax.org/books/calculus-volume-2/pages/5-1-sequences"
    ],
-   "why": "补“数列极限”：同一套 OpenStax 微积分的第 5 章 5.1 Sequences 才系统讲数列、数列极限的定义与性质、有界性。"
+   "why": "Supplements \"limits of sequences\": only Chapter 5 Section 5.1 Sequences of the same OpenStax calculus series systematically covers sequences, the definition and properties of sequence limits, and boundedness."
   }
  ],
  "outline": [
@@ -213,46 +213,46 @@
  ],
  "coverage": [
   {
-   "topic": "数列极限",
+   "topic": "Limits of Sequences",
    "refs": [
     "B:5.1"
    ],
-   "note": "主来源 A 是单变量微积分第 2 章，只讲函数极限；数列极限由 B:5.1 补。"
+   "note": "Primary source A is Chapter 2 of single-variable calculus and only covers limits of functions; limits of sequences are supplemented by B:5.1."
   },
   {
-   "topic": "函数极限",
+   "topic": "Limits of Functions",
    "refs": [
     "A:2.2",
     "A:2.3",
     "A:2.5",
     "A:4.6"
    ],
-   "note": "A:2.2 直观定义+单侧+无穷极限，A:2.3 运算法则与夹逼定理，A:2.5 ε-δ 精确定义，A:4.6 自变量趋于无穷时的极限。"
+   "note": "A:2.2 intuitive definition + one-sided + infinite limits, A:2.3 limit laws and squeeze theorem, A:2.5 precise ε-δ definition, A:4.6 limits as the independent variable approaches infinity."
   },
   {
-   "topic": "无穷小",
+   "topic": "Infinitesimals",
    "refs": [
     "A:2.5"
    ],
-   "note": "英文教材不用“无穷小”这个词：A:2.5 的 Quantifying Closeness 把“f(x) 与 L 的距离可以任意小”写成 |f(x)−L|<ε 的 ε-δ 语言，这正是“f(x)−L 为无穷小”的现代说法；A:2.2 的 Infinite Limits 与 A:4.6 讲的是无穷大一侧。"
+   "note": "English textbooks do not use the term 'infinitesimal': A:2.5 (Quantifying Closeness) writes 'the distance between f(x) and L can be made arbitrarily small' in epsilon-delta language |f(x)-L|<epsilon, which is the modern phrasing for 'f(x)-L is infinitesimal'; A:2.2 (Infinite Limits) and A:4.6 cover the infinite-magnitude side."
   },
   {
-   "topic": "连续性",
+   "topic": "Continuity",
    "refs": [
     "A:2.4"
    ],
-   "note": "点处连续性、间断点分类、区间上连续性都在这一节。"
+   "note": "Continuity at a point, classification of discontinuities, and continuity on an interval are all in this section."
   },
   {
-   "topic": "紧致区间上的基本性质",
+   "topic": "Fundamental Properties on Compact Intervals",
    "refs": [
     "A:2.4",
     "A:4.3"
    ],
-   "note": "介值定理在 A:2.4；闭区间上连续函数取到最大最小值的 Extreme Value Theorem 在 A:4.3 的 Absolute Extrema 小节（书里注明其证明属于实分析课程）。"
+   "note": "The Intermediate Value Theorem is in A:2.4; the Extreme Value Theorem—that a continuous function on a closed interval attains its maximum and minimum—is in the Absolute Extrema subsection of A:4.3 (the book notes that its proof belongs to a real analysis course)."
   }
  ],
- "omitted": "A（Calculus Volume 1）未收 2.1（微积分概览，只讲两大类问题，不含极限内容）、第 1 章（函数与图象）、第 3 章（导数）、第 4 章其余各节（相关变化率、线性近似与微分、中值定理、导数与函数图形、优化、洛必达法则、牛顿法、原函数）、第 5–6 章（积分及其应用）；各节的习题、Key Equations、Key Concepts、Glossary 也未收。B（Calculus Volume 2）只收第 5 章 5.1，其余章（积分、积分技巧、级数、微分方程）未收。",
+ "omitted": "From A (Calculus Volume 1), omitted were 2.1 (preview of calculus, covering only two problem classes without limits), Chapter 1 (functions and graphs), Chapter 3 (derivatives), remaining sections of Chapter 4 (related rates, linear approximations and differentials, Mean Value Theorem, derivatives and graph shape, optimization, L'Hopital's rule, Newton's method, antiderivatives), and Chapters 5-6 (integration and applications); Exercises, Key Equations, Key Concepts, and Glossary for each section were also omitted. From B (Calculus Volume 2), only Section 5.1 of Chapter 5 was included; remaining chapters (integration, integration techniques, series, differential equations) were omitted.",
  "notes": "A 的节内没有编号小节，第三层条目的 ref 留空，coverage 只引到节一级。2.5 页面里的 “Definition/Translation/Table 2.9” 是排版盒子标题，未收。4.3 与 M.1.2 有一处重叠，因为“最值定理”在 OpenStax 里只出现在那一节。",
  "checked": {
   "date": "2026-11-01",

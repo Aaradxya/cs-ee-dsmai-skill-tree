@@ -13,7 +13,7 @@
     "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/",
     "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-5-exploring-the-infinite/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 官方开放课程的逐讲清单（Unit → Part → Session 每讲有具体主题），导数、线性/二次近似、微分、中值定理、泰勒级数正好分在 Unit 1、Unit 2 Part A/C、Unit 5 Part B 里，导览图和“去哪学”是同一份材料。"
+   "why": "This is the node's \"existing English learning resource\": MIT's official open course's lecture-by-lecture list (Unit -> Part -> Session, each with a specific topic), with derivatives, linear/quadratic approximations, differentials, the Mean Value Theorem, and Taylor series organized in Unit 1, Unit 2 Part A/C, and Unit 5 Part B, so the guide map and \"where to learn\" are the same material."
   }
  ],
  "outline": [
@@ -185,44 +185,44 @@
  ],
  "coverage": [
   {
-   "topic": "导数",
+   "topic": "Derivatives",
    "refs": [
     "A:#1",
     "A:#2"
    ],
-   "note": "A:#1 = Unit 1 Part A（从导数定义讲到乘积/商/链式法则、高阶导数）；A:#2 = Unit 1 Part B（隐函数微分与指数函数、反函数求导）。"
+   "note": "A:#1 = Unit 1 Part A (from the definition of derivative to product/quotient/chain rules and higher-order derivatives); A:#2 = Unit 1 Part B (implicit differentiation, exponential functions, and derivatives of inverse functions)."
   },
   {
-   "topic": "微分",
+   "topic": "Differentiation",
    "refs": [
     "A:#4"
    ],
-   "note": "A:#4 = Unit 2 Part C，其中 Session 36 Differentials 讲 dy=f′(x)dx 与线性化的关系；Session 23/24 的线性近似是它的几何面。"
+   "note": "A:#4 = Unit 2 Part C, where Session 36 Differentials covers dy=f′(x)dx and its relationship to linearization; linear approximation in Session 23/24 is its geometric counterpart."
   },
   {
-   "topic": "微分中值定理",
+   "topic": "Mean Value Theorem",
    "refs": [
     "A:#4"
    ],
-   "note": "Session 34 引入中值定理，Session 35 用中值定理做估计与证明。"
+   "note": "Session 34 introduces the Mean Value Theorem, and Session 35 uses the Mean Value Theorem for estimates and proofs."
   },
   {
-   "topic": "泰勒公式",
+   "topic": "Taylor's Formula",
    "refs": [
     "A:#5"
    ],
-   "note": "A:#5 = Unit 5 Part B：Session 98/99 给出泰勒级数（含余项），Session 97 的幂级数是它的载体。"
+   "note": "A:#5 = Unit 5 Part B: Sessions 98/99 give Taylor series (including remainder terms), and power series in Session 97 serve as their vehicle."
   },
   {
-   "topic": "局部近似",
+   "topic": "Local Approximation",
    "refs": [
     "A:#3",
     "A:#5"
    ],
-   "note": "A:#3 = Unit 2 Part A 的 Session 23–26（一阶线性近似与二阶二次近似）；A:#5 把二次近似推广成泰勒多项式。"
+   "note": "A:#3 = Sessions 23–26 of Unit 2 Part A (first-order linear approximation and second-order quadratic approximation); A:#5 generalizes quadratic approximation to Taylor polynomials."
   }
  ],
- "omitted": "Unit 1 Part A 的 Session 4（Limits and Continuity）、Session 5（Discontinuity）、Session 8（Limits of Sine and Cosine）属于 M.1.1 的极限与连续，未收；Session 16（The Derivative of a^x）在原页面标题被模板语法污染（“a{{< sup “x” >}}”），未收；Session 19（An Interesting Limit Involving e）、Session 20（Hyperbolic Trig Functions）偏极限与双曲函数，未收。Unit 2 Part A 的 Session 27、28（函数作图）与 Part B 全部分（优化、相关变化率、牛顿法）未收。Unit 2 Part C 的 Session 37–40（原函数、换元积分、微分方程）属于积分学，未收。Unit 5 Part B 的 Session 94–96（无穷级数、级数比较、Stacking Blocks）是级数收敛性，未收；Session 101（Conclusion）是总结，未收。Unit 3、Unit 4（定积分、积分技巧）整个未收。各 Problem Set、Exam、Review 页面也未收。",
+ "omitted": "In Unit 1 Part A, Session 4 (Limits and Continuity), Session 5 (Discontinuity), and Session 8 (Limits of Sine and Cosine) belong to limits and continuity in M.1.1 and were omitted; Session 16 (The Derivative of a^x) had template syntax pollution in the original page title (\"a{{< sup \"x\" >}}\") and was omitted; Session 19 (An Interesting Limit Involving e) and Session 20 (Hyperbolic Trig Functions) lean toward limits and hyperbolic functions and were omitted. Sessions 27-28 (curve sketching) in Unit 2 Part A and all of Part B (optimization, related rates, Newton's method) were omitted. Sessions 37-40 in Unit 2 Part C (antiderivatives, integration by substitution, differential equations) belong to integral calculus and were omitted. Sessions 94-96 in Unit 5 Part B (infinite series, series comparison, Stacking Blocks) cover series convergence and were omitted; Session 101 (Conclusion) is a summary and was omitted. Unit 3 and Unit 4 (definite integrals, integration techniques) were omitted in full. All Problem Set, Exam, and Review pages were also omitted.",
  "notes": "MIT OCW 的页内导航会把 Part 标题按字符截断（如“Part C: Mean Value Theorem, Antiderivatives and Differential Equa”），本文件里的 Part 标题取自单元页正文里完整的那一行。两个单元都用了“Part A/Part B/Part C”编号，所以 ref 里有重名，coverage 用 A:#n（本节点 outline 里的第 n 个分支）区分：A:#1=Unit1 Part A，A:#2=Unit1 Part B，A:#3=Unit2 Part A，A:#4=Unit2 Part C，A:#5=Unit5 Part B。Session 25 的标题在原页面上拼写为 “Appoximation”，照抄未改。",
  "checked": {
   "date": "2026-11-01",

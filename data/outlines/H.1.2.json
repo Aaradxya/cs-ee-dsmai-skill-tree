@@ -17,7 +17,7 @@
     "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/",
     "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/"
    ],
-   "why": "节点“现有英文学习资源”里的那门课，课程主页给出 21 个编号单元，每个单元的 Topic Videos 页再给出 4.2.1 这类编号小节，正好是“章 → 节”的完整目录；数字抽象、CMOS、组合逻辑、时序逻辑、状态机、性能度量覆盖节点简介的全部知识点，本科层级适配 D1。"
+   "why": "The course in the node's \"existing English learning resources,\" whose homepage gives 21 numbered units and each unit's Topic Videos page gives numbered subsections like 4.2.1, forming a complete \"chapter -> section\" TOC; digital abstraction, CMOS, combinational logic, sequential logic, state machines, and performance metrics cover all knowledge points in the node overview at an undergraduate level suited to D1."
   }
  ],
  "outline": [
@@ -302,7 +302,7 @@
  ],
  "coverage": [
   {
-   "topic": "布尔代数",
+   "topic": "Boolean Algebra",
    "refs": [
     "A:4.2.1",
     "A:4.2.3",
@@ -311,7 +311,7 @@
    ]
   },
   {
-   "topic": "组合逻辑",
+   "topic": "Combinational Logic",
    "refs": [
     "A:4",
     "A:4.2.2",
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "topic": "时序逻辑",
+   "topic": "Temporal Logic",
    "refs": [
     "A:5",
     "A:5.2.1",
@@ -328,7 +328,7 @@
    ]
   },
   {
-   "topic": "状态机",
+   "topic": "State Machines",
    "refs": [
     "A:6",
     "A:6.2.2",
@@ -336,14 +336,14 @@
    ]
   },
   {
-   "topic": "时钟",
+   "topic": "Clocks",
    "refs": [
     "A:5.2.4",
     "A:6.2.6"
    ]
   },
   {
-   "topic": "时序",
+   "topic": "Timing",
    "refs": [
     "A:5.2.5",
     "A:5.2.6",
@@ -352,7 +352,7 @@
    ]
   },
   {
-   "topic": "逻辑实现",
+   "topic": "Logic Implementation",
    "refs": [
     "A:3.2.4",
     "A:3.2.5",
@@ -361,7 +361,7 @@
    ]
   }
  ],
- "omitted": "单元 1（Basics of Information，信息度量与编码）、8（Design Tradeoffs，功耗与加法器取舍）、9–21（指令集、汇编、编译、过程调用、Beta 处理器、缓存、流水线、虚拟内存、中断、并发、并行）讲的是体系结构，不在“数字电路与数字逻辑”节点范围内，未收；各单元的 Annotated Slides、Worksheet 是资源类型条目而非知识小节，也未收。",
+ "omitted": "Units 1 (Basics of Information, information measure and encoding), 8 (Design Tradeoffs, power and adder trade-offs), and 9-21 (instruction sets, assembly, compilation, procedure calls, Beta processor, caches, pipelines, virtual memory, interrupts, concurrency, parallelism) cover computer architecture and are outside the \"digital circuits and digital logic\" node scope, so they were omitted; Annotated Slides and Worksheets in each unit are resource-type entries rather than knowledge subsections and were also omitted.",
  "notes": "目录取 OCW 课程主页的单元编号与单元名（2 The Digital Abstraction … 7 Performance Measures），节取各单元 Topic Videos 页面的 4.2.x 编号小节；编号 5.2.7/5.2.8 在原文里只是 “WE5.1”“WE5.2”（worked example 的缩写），照抄。",
  "checked": {
   "date": "2026-11-01",

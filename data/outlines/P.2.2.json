@@ -12,7 +12,7 @@
     "https://web.stanford.edu/class/cs107/",
     "https://web.stanford.edu/class/cs107/calendar.html"
    ],
-   "why": "节点现有英文资源就是这门课；每周的 lecture 列表逐讲给出主题（Unix 与 C、整数与位、字符串、指针、栈与堆、泛型与 void *、x86-64 数据布局与运行时栈、malloc 实现），与“内存布局、指针、生命周期”一一对应，且是本科入门系统课。"
+   "why": "This course is the node's existing English learning resource; the weekly lecture list gives lecture-by-lecture topics (Unix and C, integers and bits, strings, pointers, stack and heap, generics and void *, x86-64 data layout and runtime stack, malloc implementation), matching \"memory layout, pointers, lifetimes\" one-to-one as an introductory undergraduate systems course."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
    "toc_urls": [
     "https://csapp.cs.cmu.edu/3e/pieces/preface3e.pdf"
    ],
-   "why": "补“链接”和“系统接口”：CS107 的 lecture 列表里没有链接器，也没有系统调用层面的 Unix I/O；B&O 正是 CS107 指定的参考书（calendar 里 readings 标注 B&O），第 7 章讲链接、第 10 章讲系统级 I/O。"
+   "why": "Supplements \"linking\" and \"system interfaces\": CS107's lecture list has neither a linker lecture nor system-call-level Unix I/O; B&O is the exact reference book specified by CS107 (readings in the calendar are marked B&O), with Chapter 7 covering linking and Chapter 10 covering system-level I/O."
   }
  ],
  "outline": [
@@ -353,7 +353,7 @@
  ],
  "coverage": [
   {
-   "topic": "内存布局",
+   "topic": "Memory Layout",
    "refs": [
     "A:Lecture 9",
     "A:Lecture 13",
@@ -362,7 +362,7 @@
    ]
   },
   {
-   "topic": "指针",
+   "topic": "Pointers",
    "refs": [
     "A:Lecture 8",
     "A:Lecture 9",
@@ -371,7 +371,7 @@
    ]
   },
   {
-   "topic": "生命周期",
+   "topic": "Lifecycle",
    "refs": [
     "A:Lecture 9",
     "A:Lecture 10",
@@ -380,7 +380,7 @@
    ]
   },
   {
-   "topic": "链接",
+   "topic": "Linking / Links",
    "refs": [
     "B:7",
     "B:7.5",
@@ -389,7 +389,7 @@
    ]
   },
   {
-   "topic": "系统接口",
+   "topic": "System Interfaces",
    "refs": [
     "B:10",
     "B:10.1",
@@ -398,7 +398,7 @@
    ]
   }
  ],
- "omitted": "CS107 第 9–10 周的 Lecture 24–27（优化、缓存与内存层次、课程总结）属于性能优化与收尾，不在本节点的四个知识点内，未收。",
+ "omitted": "Lectures 24-27 in Weeks 9-10 of CS107 (optimization, caching and memory hierarchy, course wrap-up) belong to performance optimization and course closing, outside this node's four topics, and were omitted.",
  "notes": "CS107 的目录页面把 17 个 lecture 挂在 main 页、完整 27 个挂在 calendar 页，两边标题一致（calendar 带日期前缀）；本导览图按 calendar 的周次分组，只收 Week 1–8。CS107 本身不讲链接器与系统调用，故用同一门课指定的参考书 B&O 的第 7、10 章作补充分支。",
  "checked": {
   "date": "2026-11-01",

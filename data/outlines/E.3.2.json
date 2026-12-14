@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.mheducation.com/highered/product/fitzgerald-and-kingsleys-electric-machinery-umans.html"
    ],
-   "why": "McGraw Hill 官方产品页的 Table of Contents：磁路与磁性材料、变压器、机电能量转换、旋转电机、同步电机、感应电机、直流电机、变磁阻与步进电机、单/两相电机、转速与转矩控制，正好对上节点简介的七项知识点，是本科电机学的标准教材（节点入门层是 D2，按规则用本科教材而不是 6.685 的研究生讲义）"
+   "why": "Table of Contents from the official McGraw Hill product page: magnetic circuits and magnetic materials, transformers, electromechanical energy conversion, rotating machines, synchronous machines, induction machines, DC machines, variable-reluctance and stepper motors, single/two-phase motors, and speed and torque control. It matches all seven knowledge points in the node overview and is the standard undergraduate electric machinery textbook (the node entry depth is D2, so an undergraduate textbook is used per the rules rather than 6.685 graduate lecture notes)."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/calendar/"
    ],
-   "why": "补电力拖动与调速的具体内容：主来源的第 10 章只有“转速与转矩控制”一章，6.685 的 Calendar 逐讲给出转矩-转速特性、感应电机驱动与控制、Park 变换、变磁阻与无刷直流电机等专讲"
+   "why": "Supplements concrete content on electric drives and speed control: Chapter 10 of the primary source only has one chapter on \"Speed and Torque Control,\" whereas 6.685's Calendar gives dedicated lectures on torque-speed characteristics, induction motor drives and control, Park transformation, and variable-reluctance and brushless DC motors."
   }
  ],
  "outline": [
@@ -212,7 +212,7 @@
  ],
  "coverage": [
   {
-   "topic": "磁路与变压器",
+   "topic": "Magnetic Circuits and Transformers",
    "refs": [
     "A:1",
     "A:2",
@@ -221,14 +221,14 @@
    ]
   },
   {
-   "topic": "直流电机",
+   "topic": "DC Machines",
    "refs": [
     "A:7",
     "B:L12"
    ]
   },
   {
-   "topic": "感应电机",
+   "topic": "Induction Machines",
    "refs": [
     "A:6",
     "B:L9",
@@ -237,7 +237,7 @@
    ]
   },
   {
-   "topic": "同步电机",
+   "topic": "Synchronous Machines",
    "refs": [
     "A:5",
     "A:4",
@@ -249,7 +249,7 @@
    ]
   },
   {
-   "topic": "永磁与步进电机",
+   "topic": "Permanent Magnet and Stepper Motors",
    "refs": [
     "A:8",
     "B:L13",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "topic": "电力拖动的稳态特性",
+   "topic": "Steady-State Characteristics of Electric Drives",
    "refs": [
     "B:L11",
     "A:10",
@@ -266,7 +266,7 @@
    ]
   },
   {
-   "topic": "变频调速与矢量控制初步",
+   "topic": "Variable-Frequency Drive and Introduction to Vector Control",
    "refs": [
     "A:10",
     "B:L17",
@@ -274,7 +274,7 @@
    ]
   }
  ],
- "omitted": "A 的第 9 章（Single-and Two-Phase Motors）之外的附录（三相电路、分布绕组电压磁场与电感、dq0 变换、实际电机性能的工程问题）按规则未收；B 的 L15（Per-Unit Systems）、L16（Simulation of Synchronous Machines）、L18（Doubly Fed Induction Machines）、L22（MST and Poynting）、L23（Special Topics）、L24（Wrap-up）不是节点简介要求的知识点或在其他分支里已覆盖，未收。",
+ "omitted": "Appendices in A beyond Chapter 9 (Single- and Two-Phase Motors) -- covering three-phase circuits, distributed winding voltage/magnetic fields/inductance, dq0 transformation, and engineering issues of practical motor performance -- were omitted per rules; L15 (Per-Unit Systems), L16 (Simulation of Synchronous Machines), L18 (Doubly Fed Induction Machines), L22 (MST and Poynting), L23 (Special Topics), and L24 (Wrap-up) of B are not required by the node summary or are already covered in other branches and were omitted.",
  "notes": "两个来源都只有一级目录：McGraw Hill 的官方产品页只列到章（10 章），6.685 的 Calendar 只列讲次（没有分节标题），OCW 上的 6.685 Course Notes 也只有 12 个章的标题（https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/），所以本节点没有叶级条目。已核对 Kirtley 的 Class Notes 章节 PDF（第 1 章，/courses/6-685-electric-machines-fall-2013/06deccf046b565a8295e5ada36b252df_MIT6_685F13_chapter1.pdf）确认讲义内部只有“1 Introduction”式粗分节，抄不出完整的节级目录。若第二轮要补节级，可换用 Chapman《Electric Machinery Fundamentals》或 Fitzgerald 的样章，但那两类 PDF 只能从出版社样章页拿到，本轮未找到可打开的官方样章。",
  "checked": {
   "date": "2026-11-22",

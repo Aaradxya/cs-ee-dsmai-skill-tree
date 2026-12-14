@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://catdir.loc.gov/catdir/toc/ecip0617/2006024063.html"
    ],
-   "why": "主来源换成本科/研究生通用的标准教材：美国国会图书馆编目记录里收的是出版社提供的完整目录（章 → 节 → 小节），第 6 章同步（物理时钟、逻辑时钟与向量时钟、互斥、选举）、第 7 章一致性与复制、第 8 章容错（故障模型、共识、原子多播、两阶段/三阶段提交、恢复），正好把时钟、复制、一致性、共识、事务、容错六个知识点落到节级。"
+   "why": "Switched primary source to a standard undergraduate/graduate textbook: the Library of Congress catalog record includes the publisher-supplied complete TOC (chapter -> section -> subsection), with Chapter 6 Synchronization (physical clocks, logical and vector clocks, mutual exclusion, election), Chapter 7 Consistency and Replication, and Chapter 8 Fault Tolerance (failure models, consensus, atomic multicast, two-phase/three-phase commit, recovery), mapping all six knowledge points—clocks, replication, consistency, consensus, transactions, and fault tolerance—to the section level."
   },
   {
    "key": "B",
@@ -25,7 +25,7 @@
     "https://pdos.csail.mit.edu/6.824/notes/l-raft.txt",
     "https://pdos.csail.mit.edu/6.824/notes/l-raft2.txt"
    ],
-   "why": "节点现有英文资源，保留它补教材没有的工程细节与论文级案例：GFS、Paxos 伪代码、Raft 两讲（讲义里有分节的主题）、线性一致性、Zookeeper、分布式事务、Spanner、链式复制、拜占庭容错。"
+   "why": "Existing English learning resource for the node, retained to supplement engineering details and paper-level case studies not in the textbook: GFS, Paxos pseudocode, two lectures on Raft (whose lecture notes contain sectioned topics), linearizability, Zookeeper, distributed transactions, Spanner, chain replication, and Byzantine fault tolerance."
   }
  ],
  "outline": [
@@ -343,7 +343,7 @@
  ],
  "coverage": [
   {
-   "topic": "时钟",
+   "topic": "Clocks",
    "refs": [
     "A:6.1",
     "A:6.1.1",
@@ -356,7 +356,7 @@
    ]
   },
   {
-   "topic": "复制",
+   "topic": "Replication",
    "refs": [
     "A:7.1",
     "A:7.4",
@@ -368,7 +368,7 @@
    ]
   },
   {
-   "topic": "一致性",
+   "topic": "Consistency",
    "refs": [
     "A:7.2",
     "A:7.3",
@@ -378,7 +378,7 @@
    ]
   },
   {
-   "topic": "共识",
+   "topic": "Consensus",
    "refs": [
     "A:8.2.3",
     "A:6.5",
@@ -389,7 +389,7 @@
    ]
   },
   {
-   "topic": "事务",
+   "topic": "Transactions",
    "refs": [
     "A:8.5",
     "A:8.5.1",
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "topic": "容错",
+   "topic": "Fault Tolerance",
    "refs": [
     "A:8.1",
     "A:8.1.2",
@@ -416,12 +416,12 @@
    ]
   },
   {
-   "topic": "分布式调试",
+   "topic": "Distributed Debugging",
    "refs": [],
-   "note": "两个来源都没有专门章节：教材第 8 章讲故障检测与恢复，但没有调试/可观测性方法；6.5840 的相关讲次是 LEC 15 Verification of distributed systems（形式化验证，不是调试），课表里也没有调试专题。不硬凑。"
+   "note": "Neither source has a dedicated chapter: Chapter 8 of the textbook covers fault detection and recovery, but not debugging/observability methods; the related lecture in 6.5840 is LEC 15 Verification of distributed systems (formal verification, not debugging), and the schedule has no debugging topic. Nothing is forced."
   }
  ],
- "omitted": "A 只收第 6–8 章：第 1–5 章（引言、体系结构、进程、通信、命名）与第 9–13 章（安全、分布式对象系统、分布式文件系统、分布式 Web 系统、基于协调的分布式系统）不属节点简介里的知识点；各章 SUMMARY 与 6.4 GLOBAL POSITIONING OF NODES（定位，偏应用）未收。B 里没收：LEC 1 导论、LEC 2 RPC 与线程（语言与工具层）、LEC 10 Lab 答疑、LEC 14 乐观并发控制（教材 8.5 已覆盖并发控制的基本权衡）、LEC 15 形式化验证、LEC 16 缓存一致性（教材 7.5.4 有对应节）、LEC 17–20（AWS Lambda、Ray、Fork Consistency、Bitcoin，属云与点对点专题）、LEC 22 项目展示。",
+ "omitted": "From A, only Chapters 6-8 were included: Chapters 1-5 (introduction, architectures, processes, communication, naming) and Chapters 9-13 (security, distributed object-based systems, distributed file systems, distributed Web-based systems, coordination-based distributed systems) are outside the node summary's topics; chapter SUMMARY sections and 6.4 GLOBAL POSITIONING OF NODES (localization, application-oriented) were omitted. From B, omitted were LEC 1 Introduction, LEC 2 RPC and Threads (language/tooling layer), LEC 10 Lab Q&A, LEC 14 Optimistic Concurrency Control (textbook 8.5 already covers basic concurrency control trade-offs), LEC 15 Formal Verification, LEC 16 Cache Coherence (covered in textbook 7.5.4), LEC 17-20 (AWS Lambda, Ray, Fork Consistency, Bitcoin -- cloud and P2P special topics), and LEC 22 project presentations.",
  "notes": "本轮按第二轮第 2 条做法换源。先试第 1 条：6.5840 的讲义文本（notes/l-raft.txt、l-raft2.txt）能打开，但只有这两讲的讲义用 “*** topic:” 标出了分节主题，其余（l-gfs.txt、l-paxos.txt、l-linearizability.txt、l-2pc.txt、l-spanner.txt、l-cr.txt、l-memcached.txt、l-bft.txt、l-zookeeper.txt、l01.txt）都是问答式笔记，没有可当节标题的层级，故改用教材做主来源，两讲 Raft 讲义的主题作为 B 的分支小节保留。A 的目录来自国会图书馆编目页收录的出版社目录数据（原文全大写，未改大小写）；教材是 2006 年第 2 版，共识部分（8.2.3 Agreement in Faulty Systems）只讲理论界限，Paxos/Raft 的工程实现靠 B。",
  "checked": {
   "date": "2026-11-01",

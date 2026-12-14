@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://cs3110.github.io/textbook/cover.html"
    ],
-   "why": "节点现有英文资源就是这本课程官方开放教材；目录按“数据与类型（变体、模式匹配）→ 高阶编程（map/filter/fold/柯里化）→ 可变性（与不可变数据对照）”组织，正好覆盖函数式部分的知识点。"
+   "why": "This official open course textbook is the node's existing English learning resource; its TOC is organized as \"data and types (variants, pattern matching) -> higher-order programming (map/filter/fold/currying) -> mutability (contrasted with immutable data),\" covering the functional programming knowledge points."
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www.cs.rochester.edu/u/scott/pragmatics/4e/toc.shtml"
    ],
-   "why": "补“规则与查询式表达”：OCaml 教材只讲函数式，这本作者主页公开的经典教材第 12 章专讲逻辑语言，含逻辑编程概念、Prolog、合一与归结、搜索/执行顺序、数据库操作（查询）。"
+   "why": "Supplements \"rule- and query-based expression\": the OCaml textbook only covers functional programming, whereas Chapter 12 of this classic textbook (publicly available on the authors' homepage) focuses on logic languages, including logic programming concepts, Prolog, unification and resolution, search/execution order, and database operations (queries)."
   }
  ],
  "outline": [
@@ -211,7 +211,7 @@
  ],
  "coverage": [
   {
-   "topic": "不可变数据",
+   "topic": "Immutable Data",
    "refs": [
     "A:3",
     "A:3.1",
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "topic": "高阶函数",
+   "topic": "Higher-Order Functions",
    "refs": [
     "A:4",
     "A:4.1",
@@ -231,7 +231,7 @@
    ]
   },
   {
-   "topic": "模式匹配",
+   "topic": "Pattern Matching",
    "refs": [
     "A:3.2",
     "A:3.5",
@@ -240,7 +240,7 @@
    ]
   },
   {
-   "topic": "规则与查询式表达",
+   "topic": "Rule-Based and Query-Based Expressions",
    "refs": [
     "B:12",
     "B:12.1",
@@ -251,7 +251,7 @@
    ]
   }
  ],
- "omitted": "OCaml 教材里没收的章：1. Better Programming Through OCaml（历史与简介）、5. Modular Programming（模块与函子，属工程化抽象）、7. Concurrency、8. Correctness、9. Data Structures、10. Interpreters（语言实现），以及各章 Summary/Exercises。Scott 书只取了第 12 章；第 11 章 Functional Languages 未收，因为函数式已由 OCaml 教材覆盖。",
+ "omitted": "Omitted chapters from the OCaml textbook: 1. Better Programming Through OCaml (history and intro), 5. Modular Programming (modules and functors, engineering abstraction), 7. Concurrency, 8. Correctness, 9. Data Structures, 10. Interpreters (language implementation), as well as chapter Summary/Exercises. From Scott's book, only Chapter 12 was taken; Chapter 11 Functional Languages was omitted as functional programming is already covered by the OCaml textbook.",
  "notes": "OCaml 教材的可变性与不可变数据是一对（第 3 章全是不可变数据，第 6 章才引入 ref/可变字段/数组），所以“不可变数据”同时引了 A:3 与 A:6。逻辑式部分只有 Scott 书的结构够细（合一、归结、搜索顺序、数据库操作），Learn Prolog Now 官网证书链异常打不开，故未用。",
  "checked": {
   "date": "2026-11-01",

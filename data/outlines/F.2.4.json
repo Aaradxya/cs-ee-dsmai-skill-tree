@@ -19,7 +19,7 @@
     "https://www.cs.cmu.edu/~15414/s21/lectures/09-diamonds.pdf",
     "https://www.cs.cmu.edu/~15414/s21/lectures/11-induction.pdf"
    ],
-   "why": "节点现有英文资源；Schedule 页逐讲列出主题与讲义 PDF：SAT 求解与编码、SMT 求解/理论/编码/量词、相继式演算、菱形算子与归纳，正好是本节点的可满足性、SAT/SMT、证明搜索几条线。讲义是逐节写下的 Lecture Notes（每讲 4–8 个编号小节），本轮把这些节标题抄成分支的 items。"
+   "why": "Existing English learning resource for the node; the Schedule page lists lecture-by-lecture topics and lecture note PDFs: SAT solving and encoding, SMT solving/theories/encoding/quantifiers, sequent calculus, and diamond operators and induction, matching this node's lines on satisfiability, SAT/SMT, and proof search. The notes are written section-by-section as Lecture Notes (4-8 numbered subsections per lecture), and in this round those section titles are transcribed as items under the branches."
   },
   {
    "key": "B",
@@ -33,7 +33,7 @@
     "https://www.cs.cmu.edu/~15414/lectures/15-resolution.pdf",
     "https://www.cs.cmu.edu/~15414/lectures/14-certificates.pdf"
    ],
-   "why": "补 A 缺的两讲：归结（Resolution）与可检查证明（Certificates）。同一门课的较新一次开课，讲义 PDF 齐全，都是分节写本。"
+   "why": "Supplements two lectures missing from A: Resolution and Certificates (checkable proofs). From a newer offering of the same course, with complete lecture note PDFs all written in sections."
   }
  ],
  "outline": [
@@ -449,7 +449,7 @@
  ],
  "coverage": [
   {
-   "topic": "可满足性",
+   "topic": "Satisfiability",
    "refs": [
     "A:#1",
     "A:#2",
@@ -468,13 +468,13 @@
    ]
   },
   {
-   "topic": "归结",
+   "topic": "Resolution (Logic)",
    "refs": [
     "B:#1"
    ]
   },
   {
-   "topic": "证明搜索",
+   "topic": "Proof Search",
    "refs": [
     "A:#7",
     "A:#8",
@@ -482,13 +482,13 @@
    ]
   },
   {
-   "topic": "可检查证明",
+   "topic": "Checkable Proofs",
    "refs": [
     "B:#2"
    ]
   }
  ],
- "omitted": "主来源 Spring 2021 共 24 次课，只收了 9 讲：Introduction、Logical Contracts、Data Structures、Ghosts、Semantics、Dynamic Logic、Loops、Arrays、Convergence、Bounded Model Checking、Linear Temporal Logic、LTL/CTL Model Checking 等属于 F.3.3（程序验证与模型检查），Program Synthesis 超出本节点。补充来源 Fall 2026 的 22 个主题只取了 Resolution 与 Certificates 两讲，其余（契约、动态逻辑、循环、谓词变换器、时序逻辑与模型检查）与 A 重复或属 F.3.3。",
+ "omitted": "Out of 24 classes in primary source Spring 2021, only 9 lectures were included: Introduction, Logical Contracts, Data Structures, Ghosts, Semantics, Dynamic Logic, Loops, Arrays, Convergence, Bounded Model Checking, Linear Temporal Logic, LTL/CTL Model Checking, etc. belong to F.3.3 (program verification and model checking), and Program Synthesis exceeds this node. Out of 22 topics in supplementary source Fall 2026, only two lectures (Resolution and Certificates) were taken, as the rest (contracts, dynamic logic, loops, predicate transformers, temporal logic and model checking) duplicate A or belong to F.3.3.",
  "notes": "两次开课的 Schedule 页只有日期、没有讲次编号，所以分支与节标题的 ref 都留空，coverage 用 A:#n / B:#n 指第几个分支。本轮给 10 个分支补了讲内编号小节（items 的标题照抄讲义 PDF 里的节标题），只有 “SMT Quantifiers” 仍是空分支：Schedule 里这一讲的讲义链接被注释成 lectures/??.pdf（从未发布），只有录屏链接，试过 19-/20-smt-quantifiers 等文件名都是 404，所以这一讲只能保留主题、没有小节可抄。Spring 2021 页面把 SMT Quantifiers 那一讲的讲义链接放在 notes 列且没有 [pdf]，不过主题名在页面上是明确列出的。",
  "checked": {
   "date": "2026-11-01",

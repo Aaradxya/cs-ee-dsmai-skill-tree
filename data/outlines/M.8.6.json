@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://www.cecm.sfu.ca/~mmonagan/teaching/MACM401/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课；作者主页把 26 讲按 6 个主题分组（整数与多项式算法、模算法与 FFT、p 进与 Hensel 提升、多项式分解、符号积分）逐讲列出讲题，正好是节点的“精确运算、多项式算法与计算机代数系统”，且每讲都配视频与 Maple 工作表。"
+   "why": "This is the node's \"existing English learning resource\"; the author's homepage groups 26 lectures into 6 themes (integer and polynomial algorithms, modular algorithms and FFT, p-adic and Hensel lifting, polynomial factorization, symbolic integration) with lecture titles listed for each lecture, matching the node's \"exact arithmetic, polynomial algorithms, and computer algebra systems,\" with videos and Maple worksheets for every lecture."
   },
   {
    "key": "B",
@@ -24,7 +24,7 @@
     "https://link.springer.com/book/10.1007/978-3-319-16721-3",
     "https://link.springer.com/content/pdf/bfm%3A978-3-319-16721-3%2F1.pdf"
    ],
-   "why": "补 Gröbner 基与消元：多项式理想与代数簇的标准教材（Springer Undergraduate Texts in Mathematics），出版社免费提供的前置页 PDF 有完整目录；第 2 章 Gröbner 基、第 3 章消元理论是计算机代数里求解多元多项式方程组的标准算法。"
+   "why": "Supplements Gröbner bases and elimination: the standard textbook on polynomial ideals and algebraic varieties (Springer Undergraduate Texts in Mathematics), with a complete TOC in the publisher's free front-matter PDF; Chapter 2 Gröbner bases and Chapter 3 elimination theory are the standard algorithms in computer algebra for solving multivariate polynomial systems."
   }
  ],
  "outline": [
@@ -282,48 +282,48 @@
  ],
  "coverage": [
   {
-   "topic": "表达式化简",
+   "topic": "Expression Simplification",
    "refs": [],
-   "note": "MACM 401 没有专讲“表达式化简”的章节：第 7 讲只在多元 GCD 里提 expression swell（表达式膨胀）与伪除法，第 19 讲讲 Maple 中公式的表示与求导，都不等于化简算法（代数简化规则、规范化、Knuth–Bendix 之类）。节点这一条在本课程目录里没有对应位置，故留空。"
+   "note": "MACM 401 has no chapter dedicated to \"expression simplification\": Lecture 7 only mentions expression swell and pseudo-division in multivariate GCD, and Lecture 19 covers representing and differentiating formulas in Maple—neither is a simplification algorithm (algebraic simplification rules, canonicalization, Knuth–Bendix, etc.). This node item has no corresponding location in the course syllabus and is left blank."
   },
   {
-   "topic": "精确运算",
+   "topic": "Exact Arithmetic",
    "refs": [
     "A:Lecture 3",
     "A:Lecture 4",
     "A:Lecture 5",
     "A:Lecture 6"
    ],
-   "note": "第 3–4 讲整数精确算术（Euclid/Stein GCD、整环与欧几里得整环），第 5–6 讲 F[x] 上的精确除法、扩展欧几里得与丢番图方程；后面第 9–18 讲的模算法、p 进/Hensel 提升都是“精确但避开系数膨胀”的做法。"
+   "note": "Lectures 3–4 cover exact integer arithmetic (Euclid/Stein GCD, integral domains and Euclidean domains); Lectures 5–6 cover exact division over F[x], extended Euclidean algorithm, and Diophantine equations; Lectures 9–18 on modular algorithms and p-adic/Hensel lifting are exact methods that avoid coefficient swell."
   },
   {
-   "topic": "多项式算法",
+   "topic": "Polynomial Algorithms",
    "refs": [
     "A:#2",
     "A:#3",
     "A:#4",
     "A:#5"
    ],
-   "note": "第 2 组 Polynomial Algorithms（扩展欧几里得、多元 GCD、中国剩余定理）、第 3 组 Modular Algorithms and the FFT（模乘、FFT、模 GCD、结式）、第 4 组 p 进与 Hensel 提升、第 5 组 Polynomial Factorization（无平方因子分解、有限域分解、Cantor-Zassenhaus）。"
+   "note": "Group 2: Polynomial Algorithms (extended Euclidean, multivariate GCD, Chinese Remainder Theorem); Group 3: Modular Algorithms and the FFT (modular multiplication, FFT, modular GCD, resultants); Group 4: p-adic and Hensel lifting; Group 5: Polynomial Factorization (square-free factorization, finite-field factorization, Cantor-Zassenhaus)."
   },
   {
-   "topic": "计算机代数系统",
+   "topic": "Computer Algebra Systems",
    "refs": [
     "A:Lecture 2",
     "A:Lecture 19"
    ],
-   "note": "第 2 讲的 Maple 入门与第 19 讲的 Maple 中公式表示/求导；整门课的讲义、习题与 worksheets 都用 Maple，课程首页即以 Maple worksheets 组织。"
+   "note": "Lecture 2 introduces Maple and Lecture 19 covers formula representation and differentiation in Maple; all lecture notes, exercises, and worksheets for the course use Maple, and the course homepage is organized around Maple worksheets."
   },
   {
-   "topic": "Gröbner 基与消元",
+   "topic": "Gröbner Bases and Elimination",
    "refs": [
     "B:2",
     "B:3"
    ],
-   "note": "MACM 401 的讲题里没有 Gröbner 基；由 Cox–Little–O’Shea 第 2 章 Gröbner 基、第 3 章消元理论补（从删除的 M.3.6 移来）。"
+   "note": "MACM 401 lecture topics do not include Gröbner bases; supplemented by Chapter 2 Gröbner bases and Chapter 3 elimination theory of Cox–Little–O'Shea (moved from the deleted M.3.6)."
   }
  ],
- "omitted": "只未收第 26 讲（Final exam info + review，考试信息与复习）。其余 25 讲全部收入；符号积分一组虽然不是节点简介的四条知识点本身，但它是计算机代数系统的标准应用（Risch 算法），故保留。",
+ "omitted": "Only Lecture 26 (Final exam info + review) was omitted. All other 25 lectures were included; although the symbolic integration group is not one of the four topics in the node summary itself, it is a standard application of computer algebra systems (Risch algorithm) and was therefore kept.",
  "notes": "作者主页把每讲写成一段描述而不是短语，所以 title 是整句照抄（含原文拼写错误 divison、Horrowitz，未改动）。分支标题按页面上六个加粗主题词抄，括号里的“N lectures”放进 zh 说明。页面本身没有给分组编号，故分支 ref 留空，coverage 用 A:#2…A:#5 指分支。；从 M.3.6 移入来源 A→B 的分支：Gröbner 基、消元理论。",
  "checked": {
   "date": "2026-11-01",

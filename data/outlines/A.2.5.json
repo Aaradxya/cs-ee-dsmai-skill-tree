@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://arxiv.org/pdf/1912.04977"
    ],
-   "why": "联邦学习的作者综述，按统计异质性、聚合优化、通信和隐私组织。"
+   "why": "Authors' survey on federated learning, organized by statistical heterogeneity, aggregation optimization, communication, and privacy."
   }
  ],
  "outline": [
@@ -204,7 +204,7 @@
  ],
  "coverage": [
   {
-   "topic": "多客户端协同训练与模型聚合",
+   "topic": "Multi-Client Collaborative Training and Model Aggregation",
    "refs": [
     "A:1.1",
     "A:1.1.2",
@@ -213,7 +213,7 @@
    "note": ""
   },
   {
-   "topic": "非独立同分布数据",
+   "topic": "Non-I.I.D. Data",
    "refs": [
     "A:3.1",
     "A:3.1.1"
@@ -221,14 +221,14 @@
    "note": ""
   },
   {
-   "topic": "通信效率",
+   "topic": "Communication Efficiency",
    "refs": [
     "A:3.5"
    ],
    "note": ""
   },
   {
-   "topic": "隐私约束",
+   "topic": "Privacy Constraints",
    "refs": [
     "A:4",
     "A:4.1",
@@ -238,7 +238,7 @@
    "note": ""
   }
  ],
- "omitted": "按联邦学习入门目标选作者综述第 1–4 章；安全攻击、复杂部署与激励治理作为后续专题。",
+ "omitted": "Chapters 1-4 of the authors' survey were selected for introductory federated learning goals; security attacks, complex deployments, and incentive governance are left as follow-up special topics.",
  "notes": "收窄为联邦学习。一般迁移/多任务/元学习不作为该卡片的必备内容；相关 CS330 课程见网络架构与表征技能的补充材料。",
  "checked": {
   "date": "2026-11-01",

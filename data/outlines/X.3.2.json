@@ -5,13 +5,13 @@
    "key": "A",
    "kind": "course",
    "title": "CS 251: Blockchain Technologies",
-   "by": "Stanford University (Dan Boneh 组)",
+   "by": "Stanford University (Dan Boneh's group)",
    "year": 2026,
    "url": "https://cs251.stanford.edu/",
    "toc_urls": [
     "https://cs251.stanford.edu/syllabus.html"
    ],
-   "why": "节点现有英文资源。斯坦福 CS251 的课程主页公开逐讲大纲（每讲都有具体主题和阅读材料），从密码学承诺、共识、账本讲到智能合约、DeFi 机制、隐私与扩容，正好覆盖节点的五个知识点。"
+   "why": "Existing English learning resource for the node. Stanford CS251's course homepage publishes a lecture-by-lecture syllabus (each lecture has specific topics and readings), progressing from cryptographic commitments, consensus, and ledgers to smart contracts, DeFi mechanisms, privacy, and scaling, covering all five knowledge points of the node."
   }
  ],
  "outline": [
@@ -155,62 +155,62 @@
  ],
  "coverage": [
   {
-   "topic": "密码承诺",
+   "topic": "Cryptographic Commitments",
    "refs": [
     "A:Lecture 1",
     "A:Lecture 13",
     "A:Lecture 14"
    ],
-   "note": "第 1 讲从 Merkle 树与哈希承诺讲起；承诺方案的进阶用法在 zk-SNARK 两讲（第 14 讲的阅读材料即多项式承诺，第 13 讲讲它怎样用于隐私）。"
+   "note": "Lecture 1 starts from Merkle trees and hash commitments; advanced uses of commitment schemes are in the two zk-SNARK lectures (the reading for Lecture 14 is polynomial commitments, and Lecture 13 covers how they are used for privacy)."
   },
   {
-   "topic": "共识",
+   "topic": "Consensus",
    "refs": [
     "A:Lecture 4",
     "A:Lecture 5",
     "A:Lecture 6"
    ],
-   "note": "经典 SMR/拜占庭共识（网络模型、同步性与下界）→ 互联网环境下的 Nakamoto 共识与女巫抵抗 → 权益证明的问责与激励。"
+   "note": "Classical SMR / Byzantine consensus (network models, synchrony, and lower bounds) -> Nakamoto consensus and Sybil resistance in internet environments -> accountability and incentives in Proof of Stake."
   },
   {
-   "topic": "账本",
+   "topic": "Ledgers",
    "refs": [
     "A:Lecture 1",
     "A:Lecture 2",
     "A:Lecture 3"
    ],
-   "note": "第 2 讲拆比特币的区块、交易与 P2P 网络，第 3 讲钱包与密钥管理，第 1 讲给加密货币的整体图景。"
+   "note": "Lecture 2 dissects Bitcoin blocks, transactions, and the P2P network; Lecture 3 covers wallets and key management; Lecture 1 provides the overall picture of cryptocurrencies."
   },
   {
-   "topic": "智能合约",
+   "topic": "Smart Contracts",
    "refs": [
     "A:Lecture 7",
     "A:Lecture 8"
    ],
-   "note": "EVM 与以太坊账本模型，以及 Solidity 合约编程。"
+   "note": "The EVM and Ethereum ledger model, along with Solidity smart contract programming."
   },
   {
-   "topic": "机制",
+   "topic": "Mechanisms",
    "refs": [
     "A:Lecture 6",
     "A:Lecture 9",
     "A:Lecture 10",
     "A:Lecture 11"
    ],
-   "note": "权益证明的激励/惩罚，以及稳定币、借贷、DEX（恒定乘积公式）、MEV 这些经济机制设计。"
+   "note": "Incentives/penalties in Proof of Stake, as well as economic mechanism design for stablecoins, lending, DEXs (constant-product formula), and MEV."
   },
   {
-   "topic": "分布式与密码、经济机制交叉",
+   "topic": "Intersection of Distributed Systems, Cryptography, and Economic Mechanisms",
    "refs": [
     "A:Lecture 4",
     "A:Lecture 5",
     "A:Lecture 12",
     "A:Lecture 17"
    ],
-   "note": "分布式系统侧是 SMR 与可用性、最终性；密码侧是零知识证明与去匿名化分析；经济侧是 PoS 与 DeFi 激励，三者在扩容（通道、Rollup）里汇合。"
+   "note": "The distributed systems side covers SMR, availability, and finality; the cryptography side covers zero-knowledge proofs and deanonymization analysis; the economics side covers PoS and DeFi incentives—and the three converge in scaling (channels, Rollups)."
   }
  ],
- "omitted": "未收第 15 讲（Jason Rosenthal 的客座讲座“Blockchains for the age of machine-first networks”，主题偏产业展望）、第 19 讲（客座讲座“The future of blockchains”，原页只有讲者占位、没有给出主题），以及感恩节假期条目。课程主页上的作业与项目（Merkle 树、bitcoinlib 交易、以太坊支付应用、链上钱包）属练习，不入目录。",
+ "omitted": "Omitted were Lecture 15 (guest lecture by Jason Rosenthal \"Blockchains for the age of machine-first networks\", industry outlook), Lecture 19 (guest lecture \"The future of blockchains\", speaker placeholder only with no topic given), and the Thanksgiving break entry. Homework and projects on the course homepage (Merkle trees, bitcoinlib transactions, Ethereum payment app, on-chain wallet) are exercises and do not enter the TOC.",
  "notes": "课程页按“模块小标题 + 逐讲”组织：模块小标题（Ethereum and decentralized applications、Decentralized finance and economics、Privacy on a public blockchain、Scaling the blockchain、Final topics）作分支，其下逐讲作子项；开头没有模块标题的六讲（1、2、3、4、5、6）各自成章。第 14 讲的阅读材料里列了“Polynomial commitments”，与承诺知识点互补。",
  "checked": {
   "date": "2026-11-01",

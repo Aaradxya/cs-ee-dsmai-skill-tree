@@ -11,7 +11,7 @@
    "toc_urls": [
     "https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/pages/lecture-notes/"
    ],
-   "why": "节点“现有英文学习资源”就是这门课：MIT 研究生最优控制课，Lecture Notes 页按 Lec 1–Lec 16 逐讲列出主题，其中 Lec 1–2 有限维最优性条件（含 Lagrange 乘子）、Lec 3–4 动态规划与 HJB、Lec 5–6 变分法及其在最优控制中的应用、Lec 8–9 最优控制解的性质与约束最优控制，正对节点的“泛函极值/变分原理/最优性条件”。"
+   "why": "This is the node's \"existing English learning resource\": MIT's graduate optimal control course, where the Lecture Notes page lists topics for Lec 1-Lec 16, including Lec 1-2 finite-dimensional optimality conditions (with Lagrange multipliers), Lec 3-4 dynamic programming and HJB, Lec 5-6 calculus of variations and its application to optimal control, and Lec 8-9 properties of optimal control solutions and constrained optimal control, directly matching the node's \"extremals of functionals / variational principles / optimality conditions.\""
   },
   {
    "key": "B",
@@ -23,7 +23,7 @@
    "toc_urls": [
     "https://www-users.cse.umn.edu/~olver/ln_/cv.pdf"
    ],
-   "why": "补“Euler–Lagrange 方程”与“泛函极值”的正面推导：16.323 只有一讲叫 Calculus of variations，标题里没有 Euler–Lagrange，也没有第二变分与自然边界条件；Olver 这篇明尼苏达大学讲义（作者主页免费 PDF）用 §3 第一变分导出 Euler–Lagrange 方程、§4 自然边界条件、§5 第二变分，结构正好补上。"
+   "why": "Supplements direct derivations of the \"Euler-Lagrange equation\" and \"extremals of functionals\": 16.323 only has one lecture titled Calculus of variations without Euler-Lagrange, second variation, or natural boundary conditions in the title; Olver's University of Minnesota lecture note (free PDF on the author's homepage) derives the Euler-Lagrange equation from the first variation in Section 3, natural boundary conditions in Section 4, and the second variation in Section 5, neatly filling the structural gap."
   }
  ],
  "outline": [
@@ -187,43 +187,43 @@
  ],
  "coverage": [
   {
-   "topic": "泛函极值",
+   "topic": "Extrema of Functionals",
    "refs": [
     "B:3",
     "B:5",
     "A:Lec 1"
    ],
-   "note": "B §3 由第一变分给出泛函取极值的必要条件，§5 The Second Variation 给出二阶（充分）条件；有限维的极值问题（无约束最优化与线搜索）在 A:Lec 1。"
+   "note": "B §3 gives first-order necessary conditions for extrema of functionals from the first variation, and §5 The Second Variation gives second-order (sufficient) conditions; finite-dimensional extremum problems (unconstrained optimization and line search) are in A:Lec 1."
   },
   {
-   "topic": "Euler–Lagrange方程",
+   "topic": "Euler–Lagrange Equation",
    "refs": [
     "B:3",
     "B:6"
    ],
-   "note": "B §3 The Euler–Lagrange Equation（The First Variation、The Fundamental Lemma、最速降线等例子）；多维形式在 §6 的 The First Variation and the Euler–Lagrange Equations。A 侧对应 Lec 5 Calculus of variations 与 Lec 6，但课程页的讲次标题没有写出 Euler–Lagrange。"
+   "note": "B §3 The Euler–Lagrange Equation (The First Variation, The Fundamental Lemma, brachistochrone and other examples); the multidimensional form is in §6 The First Variation and the Euler–Lagrange Equations. On the A side, Lec 5 Calculus of variations and Lec 6 correspond to this, though the lecture titles on the course page do not explicitly mention Euler–Lagrange."
   },
   {
-   "topic": "变分原理",
+   "topic": "Variational Principles",
    "refs": [
     "B:2",
     "B:4",
     "A:Lec 6"
    ],
-   "note": "B §2 给出把几何/物理问题写成泛函极值问题的例子（最短曲线与测地线、极小曲面、等周问题与约束），§4 讲由变分原理自然产生的边界条件；A:Lec 6 是变分法在最优控制问题上的应用（把最优控制化为变分问题）。"
+   "note": "B §2 gives examples of formulating geometric/physical problems as functional extremum problems (shortest curves and geodesics, minimal surfaces, isoperimetric problems and constraints), and §4 covers natural boundary conditions arising from variational principles; A:Lec 6 applies calculus of variations to optimal control problems (reducing optimal control to a variational problem)."
   },
   {
-   "topic": "最优性条件",
+   "topic": "Optimality Conditions",
    "refs": [
     "A:Lec 2",
     "A:Lec 4",
     "A:Lec 8",
     "A:Lec 9"
    ],
-   "note": "A:Lec 2 约束非线性优化与 Lagrange 乘子（有限维 KKT 条件），A:Lec 4 HJB 方程（连续时间最优性的充分条件），A:Lec 8 最优控制解的性质（Pontryagin 最小值原理一类的一阶必要条件，讲义按 Bryson & Ho §3.5 / Kirk §4.4 讲），A:Lec 9 约束最优控制的处理。B 侧的一阶必要条件就是 Euler–Lagrange 方程（B:3）。"
+   "note": "A:Lec 2 constrained nonlinear optimization and Lagrange multipliers (finite-dimensional KKT conditions), A:Lec 4 HJB equation (sufficient condition for continuous-time optimality), A:Lec 8 properties of optimal control solutions (first-order necessary conditions of the Pontryagin minimum principle type, taught following Bryson & Ho §3.5 / Kirk §4.4), A:Lec 9 handling constrained optimal control. On the B side, the first-order necessary condition is the Euler–Lagrange equation (B:3)."
   }
  ],
- "omitted": "A（16.323）只收 Lec 1–6、8–9 共 8 讲：未收 Lec 7（Numerical solution in MATLAB，属数值实现）、Lec 10（Singular arcs，奇异弧这一专门情形）、Lec 11–13（估计器/观测器、随机最优控制、LQG 鲁棒性）与 Lec 14–16（MIMO 与奇异值分解、H∞ 综合、模型预测控制），这些是控制工程与估计理论，超出本节点的四个知识点。B（Olver）未收 §1 Introduction（导言）；§2–§6 内部没有编号小节，故第三层条目的 ref 留空。节点“现有英文学习资源”本身（16.323）没有按章节组织，只有逐讲表，所以 A 只有 “Lecture Notes” 一个分支。",
+ "omitted": "From A (16.323), only 8 lectures (Lec 1-6, 8-9) were included: omitted were Lec 7 (Numerical solution in MATLAB, numerical implementation), Lec 10 (Singular arcs, a specialized case), Lec 11-13 (estimators/observers, stochastic optimal control, LQG robustness), and Lec 14-16 (MIMO and SVD, H-infinity synthesis, model predictive control), which belong to control engineering and estimation theory beyond this node's four topics. From B (Olver), §1 Introduction was omitted; §2-§6 have no numbered subsections internally, so ref on third-level entries was left blank. The node's \"existing English learning resource\" (16.323) is organized only as a lecture-by-lecture list rather than chapters, so A has only a single \"Lecture Notes\" branch.",
  "notes": "A 的课程页把讲次标为 “Lec #”，原文标题照抄（含 Lec 4 的 “differential pressure in continuous time”，这句在原文里像是 “dynamic programming” 的笔误，中文按上下文译为“连续时间情形”，未改动英文原文）。A 只用了 Lecture Notes 页做目录（syllabus 只有“每个主题约几讲”的粗表，没有逐讲标题）。B 是 author homepage 上的免费讲义 PDF，日期取首页的 “3/21/21 © 2021”。",
  "checked": {
   "date": "2026-11-01",

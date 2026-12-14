@@ -22,7 +22,7 @@
     "https://openstax.org/books/university-physics-volume-2/pages/14-introduction",
     "https://openstax.org/books/university-physics-volume-2/pages/16-introduction"
    ],
-   "why": "OpenStax 开放获取的本科微积分物理教材第二卷，从库仑定律到麦克斯韦方程组、电磁波按“静电场—稳恒磁场—电磁感应—电磁波”的经典顺序分章分节，正好是本节点的知识主线"
+   "why": "Volume 2 of OpenStax's open-access undergraduate calculus-based physics textbook; it organizes chapters and sections in the classic sequence \"electrostatics - magnetostatics - electromagnetic induction - electromagnetic waves\" from Coulomb's law to Maxwell's equations and electromagnetic waves, matching this node's knowledge backbone."
   }
  ],
  "outline": [
@@ -447,7 +447,7 @@
  ],
  "coverage": [
   {
-   "topic": "库仑定律与电场",
+   "topic": "Coulomb's Law and Electric Fields",
    "refs": [
     "A:5",
     "A:5.3",
@@ -455,14 +455,14 @@
    ]
   },
   {
-   "topic": "高斯定律",
+   "topic": "Gauss's Law",
    "refs": [
     "A:6",
     "A:6.3"
    ]
   },
   {
-   "topic": "电势与电容",
+   "topic": "Electric Potential and Capacitance",
    "refs": [
     "A:7",
     "A:7.2",
@@ -471,7 +471,7 @@
    ]
   },
   {
-   "topic": "电流与电阻",
+   "topic": "Electric Current and Resistance",
    "refs": [
     "A:9",
     "A:9.3",
@@ -479,7 +479,7 @@
    ]
   },
   {
-   "topic": "磁场与安培定律",
+   "topic": "Magnetic Fields and Ampère's Law",
    "refs": [
     "A:11",
     "A:12",
@@ -487,7 +487,7 @@
    ]
   },
   {
-   "topic": "电磁感应",
+   "topic": "Electromagnetic Induction",
    "refs": [
     "A:13",
     "A:13.1",
@@ -495,7 +495,7 @@
    ]
   },
   {
-   "topic": "麦克斯韦方程组的积分形式",
+   "topic": "Integral Form of Maxwell's Equations",
    "refs": [
     "A:16.1",
     "A:6.2",
@@ -504,7 +504,7 @@
    ]
   },
   {
-   "topic": "电磁波初步",
+   "topic": "Introduction to Electromagnetic Waves",
    "refs": [
     "A:16",
     "A:16.2",
@@ -512,7 +512,7 @@
    ]
   }
  ],
- "omitted": "第二卷未收第1章（温度与热）与第2–4章（热学，属 N.1.1）、第15章（交流电路，本节点到电磁感应与电磁波为止）。",
+ "omitted": "From Volume 2, omitted were Chapter 1 (temperature and heat), Chapters 2-4 (thermodynamics, belongs to N.1.1), and Chapter 15 (AC circuits; this node stops at electromagnetic induction and electromagnetic waves).",
  "notes": "节点“现有英文学习资源”是 MIT OCW 8.02（Spring 2007）：课程站按 Class Topics / Readings / Class Activities / Experiments 组织，逐讲是平铺列表，没有讲内小节，属第 2 轮要加深的“目录太平”，因此主来源改用 OpenStax《University Physics》第二卷（章→节两层，编号即原书章节号）。8.02 的实验与课堂活动可作为补充分支，若主代理要加，需要先打开 OCW 的 Readings 页取讲次标题。麦克斯韦方程组的积分形式在 OpenStax 里集中出现在 16.1，其余三个方程的积分形式分散在 6.2（高斯定律）、12.5（安培环路定理）、13.1（法拉第定律），coverage 里一并列出。",
  "checked": {
   "date": "2026-11-22",
