@@ -309,6 +309,44 @@ window.SkillTreeCS2023 = (() => {
     applyFilters();
   }
 
+  function flashEl(elTarget) {
+    if (!elTarget) return;
+    elTarget.classList.remove("flash-highlight");
+    requestAnimationFrame(() => {
+      elTarget.classList.add("flash-highlight");
+      setTimeout(() => elTarget.classList.remove("flash-highlight"), 2000);
+    });
+  }
+
+  function focusItem(id) {
+    if (!built) build();
+    const kaTarget = kaNodes.find((k) => k.ka.code === id);
+    const kuTarget = kuNodes.find((k) => k.ku.code === id);
+    const node = kaTarget?.el || kuTarget?.el;
+    if (!node) return;
+    if (node.hidden) {
+      state.query = "";
+      state.tier = "all";
+      state.source = "all";
+      state.status = "all";
+      const s = document.getElementById("cs2023-search");
+      if (s) s.value = "";
+      root?.querySelectorAll(".cs-seg button[aria-pressed]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.textContent === "All"));
+      });
+      applyFilters();
+    }
+    if (kuTarget) {
+      const parentKa = kaNodes.find((k) => k.ka.code === kuTarget.kaCode);
+      if (parentKa) parentKa.el.open = true;
+      kuTarget.el.open = true;
+    } else if (kaTarget) {
+      kaTarget.el.open = true;
+    }
+    node.scrollIntoView({ block: "center", behavior: "smooth" });
+    flashEl(node);
+  }
+
   return {
     init(a) {
       api = a;
@@ -319,5 +357,6 @@ window.SkillTreeCS2023 = (() => {
       else refreshSkills();
     },
     refreshSkills,
+    focusItem,
   };
 })();

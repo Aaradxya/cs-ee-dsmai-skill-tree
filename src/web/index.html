@@ -33,18 +33,9 @@
     <button id="tab-plan" aria-pressed="false">2-Yr Plan</button>
   </div>
   <div class="actions">
-    <div class="search" id="search-wrap">
-      <button class="icon-btn search-toggle" id="btn-search" type="button" aria-label="Search skills" aria-expanded="false" aria-controls="search-box" title="Search skills (/)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      </button>
-      <div class="search-box" id="search-box" hidden>
-        <label class="sr-only" for="search-input">Search skills</label>
-        <input id="search-input" type="search" placeholder="Search skills (English / 中文)" autocomplete="off"
-          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
-        <kbd class="hint-key">/</kbd>
-        <ul id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
-      </div>
-    </div>
+    <button class="icon-btn search-toggle" id="btn-search" type="button" aria-label="Global search across all tabs" aria-expanded="false" aria-controls="global-search-dialog" title="Global search across all tabs (/ or Ctrl+K)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </button>
     <label class="sr-only" for="route-select">Learning path</label>
     <select id="route-select" title="Choose a route to list skills in prerequisite order on the left">
       <option value="">Route: Free Explore</option>
@@ -127,6 +118,12 @@
     <div class="ov-axis" aria-hidden="true"><span>Foundations</span><i></i><span>Intermediate</span><i></i><span>Advanced</span></div>
     <div class="ov-scroll">
       <div class="ov-stage"></div>
+      <div class="skill-search" id="skill-search">
+        <label class="sr-only" for="skill-search-input">Search skills only</label>
+        <input id="skill-search-input" type="search" placeholder="Jump to skill…" autocomplete="off"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="skill-search-results">
+        <ul id="skill-search-results" class="search-results" role="listbox" aria-label="Skill search results" hidden></ul>
+      </div>
       <div class="zoom-ctl" role="group" aria-label="Overview zoom">
         <button class="icon-btn" id="ov-zoom-in" aria-label="Zoom in">+</button>
         <button class="icon-btn" id="ov-zoom-out" aria-label="Zoom out">−</button>
@@ -189,10 +186,28 @@
     <li><b>Required Prerequisites</b>: Explicitly listed as prerequisites by real university courses and needed to understand entry-level content. You cannot mark a skill completed until its required prerequisites are completed.</li>
     <li><b>Recommended Prerequisites</b>: Suggested by some courses or needed only at deeper levels. Shown as dashed hints without blocking progress.</li>
     <li><b>D1–D4</b>: D1 Core Foundations, D2 Engineering Practice, D3 Specialized Depth, D4 Advanced Theory &amp; Research. The badge on each card shows its entry depth; exercises target that entry depth.</li>
-    <li><b>Controls</b>: Drag to pan, scroll or pinch to zoom; click a skill for details, <b>double-click a skill to open its knowledge map</b>; use Tab to move across skills, Enter for details, G for the knowledge map, L to mark/unmark learned, Esc to deselect (press Esc again to return to Overview), / to search, and 0 to fit screen. Browser Back/Forward also works.</li>
+    <li><b>Controls</b>: Drag to pan, scroll or pinch to zoom; click a skill for details, <b>double-click a skill to open its knowledge map</b>; use Tab to move across skills, Enter for details, G for the knowledge map, L to mark/unmark learned, Esc to deselect (press Esc again to return to Overview), / or Ctrl+K for global search, and 0 to fit screen. Browser Back/Forward also works.</li>
     <li><b>Progress</b> is saved only in this browser's localStorage; use "Progress ▾ → Export progress" before switching devices.</li>
   </ul>
   <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<dialog id="global-search-dialog" class="gsearch-dialog" aria-label="Global search">
+  <div class="gsearch-head">
+    <svg class="gsearch-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <label class="sr-only" for="search-input">Global search across all 5 tabs</label>
+    <input id="search-input" type="search" placeholder="Search Overview, Skill Map, DSMAI, CS2023, 2-Yr Plan…" autocomplete="off"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
+    <button type="button" class="icon-btn" id="gsearch-close" aria-label="Close global search" title="Close (Esc)">✕</button>
+  </div>
+  <div class="gsearch-tabs" id="gsearch-tabs" role="group" aria-label="Filter results by tab"></div>
+  <ul id="search-results" class="gsearch-results" role="listbox" aria-label="Global search results"></ul>
+  <div class="gsearch-foot">
+    <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+    <span><kbd>Enter</kbd> Open</span>
+    <span><kbd>Esc</kbd> Close</span>
+    <span><kbd>Ctrl+K</kbd> / <kbd>/</kbd></span>
+  </div>
 </dialog>
 
 <script src="vendor/panzoom-4.6.2.min.js"></script>
@@ -203,6 +218,8 @@
 <script src="cs2023.js"></script>
 <script src="curriculum-data.js"></script>
 <script src="curriculum.js"></script>
+<script src="dsmai/assets/js/data.js"></script>
+<script src="global-search.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

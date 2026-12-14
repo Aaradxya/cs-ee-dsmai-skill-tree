@@ -686,6 +686,8 @@
   const cs2023View = $("#cs2023-view");
   const planView = $("#plan-view");
   const dsmaiFrame = $("#dsmai-frame");
+  const skillSearch = $("#skill-search");
+  const ovScroll = $(".ov-scroll");
   let dsmaiLoaded = false;
   let view = "";
   let mapFitted = false;
@@ -705,6 +707,11 @@
     $("#tab-plan").setAttribute("aria-pressed", String(v === "plan"));
     $("#btn-fit").hidden = v === "dsmai" || v === "cs2023" || v === "plan";
     $("#route-select").hidden = v === "dsmai" || v === "cs2023" || v === "plan";
+    if (skillSearch) {
+      if (v === "overview") { ovScroll?.append(skillSearch); skillSearch.hidden = false; }
+      else if (v === "map") { wrap?.append(skillSearch); skillSearch.hidden = false; }
+      else { skillSearch.hidden = true; }
+    }
     if (v === "overview") { panel.hidden = true; Overview.show(); return; }
     if (v === "plan") { panel.hidden = true; Plan?.show(); return; }
     if (v === "cs2023") { panel.hidden = true; CS2023?.show(); return; }
@@ -715,6 +722,20 @@
     }
     if (selected) panel.hidden = false;
     if (!mapFitted) { mapFitted = true; fit(false); }
+  }
+  function focusDsmaiNode(id) {
+    const hash = id ? `#${encodeURIComponent(id)}` : "";
+    if (!dsmaiLoaded) {
+      dsmaiLoaded = true;
+      dsmaiFrame.src = `./dsmai/index.html${hash}`;
+      return;
+    }
+    if (!id) return;
+    try {
+      dsmaiFrame.contentWindow.location.hash = hash;
+    } catch {
+      dsmaiFrame.src = `./dsmai/index.html${hash}`;
+    }
   }
   function route() {
     const [v, arg, sub] = decodeURIComponent(location.hash.slice(1)).split("/");
@@ -727,17 +748,31 @@
       showView("map");
       if (state.collapsed.has(SK.get(arg).lane)) toggleLane(SK.get(arg).lane);
       select(arg);
+      const card = cards.get(arg);
+      if (card) {
+        card.classList.remove("flash-highlight");
+        requestAnimationFrame(() => {
+          card.classList.add("flash-highlight");
+          setTimeout(() => card.classList.remove("flash-highlight"), 2000);
+        });
+      }
       if (sub === "guide") Guide.open(arg);
     } else if (v === "map") {
       showView("map");
       if (LANE.has(arg)) { mapFitted = true; focusLaneInMap(arg); }
     } else if (v === "dsmai") {
       showView("dsmai");
+      if (arg) focusDsmaiNode(arg);
     } else if (v === "cs2023") {
       showView("cs2023");
+      if (arg) CS2023?.focusItem?.(arg);
     } else if (v === "plan") {
       showView("plan");
-    } else showView("overview");
+      if (arg) Plan?.focusItem?.(arg);
+    } else {
+      showView("overview");
+      if (v === "overview" && LANE.has(arg)) Overview.focusRegion?.(arg);
+    }
   }
   const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
   const openSkill = (id) => (view === "map" ? select(id) : go(`#skill/${id}`));
@@ -761,14 +796,9 @@
     target?.focus();
   });
 
-  // ── search ────────────────────────────────────────────────────────
-  const searchBtn = $("#btn-search");
-  const searchBox = $("#search-box");
-  const input = $("#search-input");
-  const results = $("#search-results");
-  function openSearch() { searchBox.hidden = false; searchBtn.setAttribute("aria-expanded", "true"); input.focus(); }
-  function closeSearch() { closeResults(); searchBox.hidden = true; searchBtn.setAttribute("aria-expanded", "false"); }
-  searchBtn.addEventListener("click", () => { if (searchBox.hidden) openSearch(); else closeSearch(); });
+  // ── skill-only workspace search (Overview & Skill Map only) ───────
+  const input = $("#skill-search-input");
+  const results = $("#skill-search-results");
   let hits = [];
   let hitIdx = 0;
   function runSearch() {
@@ -781,13 +811,13 @@
     hitIdx = 0;
     for (const s of hits) cards.get(s.id).classList.add("match");
     results.replaceChildren(...(hits.length ? hits.map((s, i) => el("li", {
-      role: "option", id: `sr-${i}`, "aria-selected": String(i === hitIdx),
+      role: "option", id: `ssr-${i}`, "aria-selected": String(i === hitIdx),
       onmousedown: (e) => { e.preventDefault(); pick(s.id); },
     }, el("span", {}, skillTitle(s)), el("span", { class: "r-state" }, STATE_TEXT[status(s.id)])))
       : [el("li", { role: "option", "aria-disabled": "true" }, "No matches found")]));
     results.hidden = false;
     input.setAttribute("aria-expanded", "true");
-    if (hits.length) input.setAttribute("aria-activedescendant", "sr-0"); else input.removeAttribute("aria-activedescendant");
+    if (hits.length) input.setAttribute("aria-activedescendant", "ssr-0"); else input.removeAttribute("aria-activedescendant");
   }
   function closeResults() {
     results.hidden = true;
@@ -795,23 +825,24 @@
     input.removeAttribute("aria-activedescendant");
   }
   function pick(id) {
-    closeSearch();
+    closeResults();
     input.blur();
     for (const c of cards.values()) c.classList.remove("match");
     if (state.collapsed.has(SK.get(id).lane)) toggleLane(SK.get(id).lane);
     openSkill(id);
   }
-  input.addEventListener("input", runSearch);
-  input.addEventListener("keydown", (e) => {
+  input?.addEventListener("input", runSearch);
+  input?.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      if (!hits.length) return;
       e.preventDefault();
       hitIdx = (hitIdx + (e.key === "ArrowDown" ? 1 : -1) + hits.length) % hits.length;
       [...results.children].forEach((li, i) => li.setAttribute("aria-selected", String(i === hitIdx)));
-      input.setAttribute("aria-activedescendant", `sr-${hitIdx}`);
+      input.setAttribute("aria-activedescendant", `ssr-${hitIdx}`);
     } else if (e.key === "Enter" && hits[hitIdx]) pick(hits[hitIdx].id);
-    else if (e.key === "Escape") { input.value = ""; runSearch(); input.blur(); closeSearch(); }
+    else if (e.key === "Escape") { input.value = ""; runSearch(); input.blur(); }
   });
-  input.addEventListener("blur", () => setTimeout(() => { closeResults(); if (!input.value.trim()) closeSearch(); }, 120));
+  input?.addEventListener("blur", () => setTimeout(closeResults, 120));
 
   // ── routes ────────────────────────────────────────────────────────
   const routeSel = $("#route-select");
@@ -943,9 +974,14 @@
 
   // ── keyboard ──────────────────────────────────────────────────────
   document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      window.SkillTreeGlobalSearch?.open();
+      return;
+    }
     const typing = /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName);
     if (document.querySelector("dialog[open]")) return;
-    if (e.key === "/" && !typing) { e.preventDefault(); openSearch(); return; }
+    if (e.key === "/" && !typing) { e.preventDefault(); window.SkillTreeGlobalSearch?.open(); return; }
     if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
     if (view === "overview") {
       if (e.key === "0") Overview.fit();
@@ -991,6 +1027,10 @@
     skill: (id) => SK.get(id),
     isLearned: (id) => state.learned.has(id),
     openSkill: (id) => go(`#skill/${id}`),
+  });
+  window.SkillTreeGlobalSearch?.init({
+    navigate: go,
+    isSkillLearned: (id) => state.learned.has(id),
   });
   layout();
   refresh();

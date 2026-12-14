@@ -409,6 +409,40 @@ window.SkillTreeCurriculum = (() => {
     applyFilters();
   }
 
+  function flashEl(elTarget) {
+    if (!elTarget) return;
+    elTarget.classList.remove("flash-highlight");
+    requestAnimationFrame(() => {
+      elTarget.classList.add("flash-highlight");
+      setTimeout(() => elTarget.classList.remove("flash-highlight"), 2000);
+    });
+  }
+
+  function focusItem(id) {
+    if (!built) build();
+    const pTarget = phaseNodes.find((p) => p.phase.id === id);
+    const tTarget = topicNodes.find((t) => t.topic.id === id);
+    const node = pTarget?.el || tTarget?.el;
+    if (!node) return;
+    if (node.hidden) {
+      state.query = "";
+      state.status = "all";
+      const s = document.getElementById("plan-search");
+      if (s) s.value = "";
+      const sel = document.getElementById("plan-status");
+      if (sel) sel.value = "all";
+      applyFilters();
+    }
+    if (tTarget) {
+      const parentP = phaseNodes.find((p) => p.phase.id === tTarget.phaseId);
+      if (parentP) parentP.el.open = true;
+    } else if (pTarget) {
+      pTarget.el.open = true;
+    }
+    node.scrollIntoView({ block: "center", behavior: "smooth" });
+    flashEl(node);
+  }
+
   return {
     init(a) {
       api = a;
@@ -419,5 +453,6 @@ window.SkillTreeCurriculum = (() => {
       else refreshSkills();
     },
     refreshSkills,
+    focusItem,
   };
 })();

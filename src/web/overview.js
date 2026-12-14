@@ -314,6 +314,18 @@ window.SkillTreeOverview = (() => {
   // Returning to the overview keeps the zoom the user left it at.
   const show = () => { if (!fitted) fit(); };
 
+  function focusRegion(laneId) {
+    show();
+    const t = tiles.get(laneId);
+    if (!t) return;
+    t.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+    t.classList.remove("flash-highlight");
+    requestAnimationFrame(() => {
+      t.classList.add("flash-highlight");
+      setTimeout(() => t.classList.remove("flash-highlight"), 2000);
+    });
+  }
+
   return {
     init(a) {
       api = a;
@@ -324,6 +336,7 @@ window.SkillTreeOverview = (() => {
     render,
     fit,
     show,
+    focusRegion,
     zoomIn: () => pz?.zoomIn(),
     zoomOut: () => pz?.zoomOut(),
   };
