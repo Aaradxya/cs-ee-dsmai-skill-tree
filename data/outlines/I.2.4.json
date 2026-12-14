@@ -1,0 +1,68 @@
+{
+ "id": "I.2.4",
+ "sources": [
+  {
+   "key": "A",
+   "kind": "docs",
+   "title": "ACM Code of Ethics & Case Studies",
+   "url": "https://www.acm.org/code-of-ethics",
+   "why": "Covers ethical frameworks, stakeholder analysis, and inclusive practice."
+  },
+  {
+   "key": "B",
+   "kind": "website",
+   "title": "Computer History Museum Timeline",
+   "url": "https://www.computerhistory.org/timeline/",
+   "why": "Covers the history of computing hardware, software, and networks."
+  }
+ ],
+ "outline": [
+  {
+   "title": "History of Computing Systems & Networks",
+   "src": "B",
+   "ref": "1"
+  },
+  {
+   "title": "Philosophical Ethical Frameworks",
+   "src": "A",
+   "ref": "2"
+  },
+  {
+   "title": "Social Context & Stakeholder Analysis",
+   "src": "A",
+   "ref": "3"
+  },
+  {
+   "title": "Diversity & Inclusion in Computing",
+   "src": "A",
+   "ref": "4"
+  }
+ ],
+ "coverage": [
+  {
+   "topic": "History of computing systems & networks",
+   "refs": [
+    "B:1"
+   ]
+  },
+  {
+   "topic": "philosophical ethical frameworks",
+   "refs": [
+    "A:2"
+   ]
+  },
+  {
+   "topic": "social context & stakeholder analysis",
+   "refs": [
+    "A:3"
+   ]
+  },
+  {
+   "topic": "diversity & inclusion in computing",
+   "refs": [
+    "A:4"
+   ]
+  }
+ ],
+ "omitted": "Privacy law, intellectual property, and environmental sustainability are covered in I.2.1."
+}

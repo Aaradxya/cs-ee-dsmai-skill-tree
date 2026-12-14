@@ -130,5 +130,18 @@
       "A.2.1",
       "C.1.1"
     ]
+  },
+  {
+    "id": "I.2.4",
+    "level": 1,
+    "time_min": 30,
+    "uses_prereqs": [],
+    "covers": [
+      "philosophical ethical frameworks",
+      "social context & stakeholder analysis",
+      "diversity & inclusion in computing"
+    ],
+    "question": "A municipality plans to deploy an automated transit-fare enforcement camera system.\n(1) Contrast how a **utilitarian** analysis and a **deontological** analysis evaluate the deployment.\n(2) Identify three distinct stakeholder groups and one potential disparate impact on an underrepresented or disabled group.\n(3) Name one historical computing shift (e.g., mainframe to personal computing or ARPANET to the public Web) that changed who could participate in software creation.",
+    "answer": "(1) **Utilitarian:** weighs aggregate societal benefits (reduced fare evasion, transit funding) against aggregate harms (false-positive fines, chilling effects). **Deontological:** asks whether continuous surveillance violates individuals' rights to privacy and dignity regardless of net revenue.\n(2) Stakeholders: transit riders, transit agency operators, nearby pedestrians/vendors. Disparate impact: higher false-match rates for darker skin tones or automated turnstile barriers that penalize riders with mobility or cognitive disabilities.\n(3) The personal-computer and open-source/Web eras lowered hardware and distribution barriers, shifting software creation beyond large institutional mainframes."
   }
 ]

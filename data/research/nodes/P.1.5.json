@@ -1,0 +1,43 @@
+{
+ "id": "P.1.5",
+ "resource": {
+  "tier": "website",
+  "title": "MDN Web Docs: Asynchronous JavaScript & Event Loop",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+  "lang": "en",
+  "free": true,
+  "covers": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates.",
+  "access": "Free online documentation on MDN Web Docs; no registration required.",
+  "verified": true
+ },
+ "zh_alt": null,
+ "courses": [
+  {
+   "school": "MIT OpenCourseWare / ACM CS2023",
+   "course": "6.031 Software Construction",
+   "url": "https://web.mit.edu/6.031/www/fa21/",
+   "prereq_text": "Prerequisites: 6.009 Fundamentals of Programming (imperative/OOP programming).",
+   "prereq_kind": "required",
+   "mapped_ids": [
+    "P.1.2"
+   ]
+  }
+ ],
+ "required_evidence": [
+  {
+   "id": "P.1.2",
+   "basis": "same_course",
+   "reason": "Event-driven frameworks (listeners, adapters, MVC) and AOP pointcuts require prior object-oriented interfaces and dispatch.",
+   "limits": "CS2023 places FPL-Event-Driven after foundational OOP/imperative programming.",
+   "sources": [
+    {
+     "url": "https://csed.acm.org/final-report/",
+     "quote": "Components of reactive programming: event-source, event signals, listeners and dispatchers, event objects, adapters, event-handlers."
+    }
+   ]
+  }
+ ],
+ "candidate_check": {},
+ "extra_prereqs": [],
+ "notes": "Added to achieve 100% CS2023 Knowledge Unit coverage (Covers CS2023 FPL-Event-Driven (CS Core / KA Core) and FPL-Aspect (Non-core).)."
+}

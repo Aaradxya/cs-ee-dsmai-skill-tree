@@ -1231,6 +1231,66 @@
     },
     "X.3.3": {
       "desc": "Physics-informed learning; neural operators; inverse problems; differentiable solvers & scientific validation"
+    },
+    "P.1.5": {
+      "parent": "P.1",
+      "domain": "P",
+      "name": "事件驱动、响应式与面向切面编程",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "desc": "Event loops & dispatchers; callbacks & reactive streams; state-transition event models; Model-View-Controller separation; aspect-oriented pointcuts & advice",
+      "milestones": {
+        "1": "Implement event listeners, callbacks, and a basic event loop without blocking the main thread.",
+        "2": "Structure interactive applications with MVC separation and composable reactive streams or promises.",
+        "3": "Model complex asynchronous UI/system workflows as explicit state transitions and apply cross-cutting aspects cleanly."
+      }
+    },
+    "V.1.4": {
+      "parent": "V.1",
+      "domain": "V",
+      "name": "几何建模与交互式三维图形",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "desc": "Polygonal meshes & topological representations; parametric curves & NURBS surfaces; subdivision surfaces & implicit CSG; 3D picking & scene manipulation; interactive camera & viewport control",
+      "milestones": {
+        "2": "Inspect and traverse half-edge meshes and evaluate Bezier/B-spline curves.",
+        "3": "Implement Catmull-Clark/Loop subdivision, ray-cast 3D picking, and arcball/orbit camera controls.",
+        "4": "Analyze manifoldness, surface continuity (C1/G1/C2), and interactive manipulation precision."
+      }
+    },
+    "V.2.5": {
+      "parent": "V.2",
+      "domain": "V",
+      "name": "可问责与负责任的交互设计",
+      "levels": [
+        2,
+        3
+      ],
+      "desc": "Algorithmic transparency & explainable interfaces; dark patterns & persuasive design; user consent & agency; stakeholder harm & accountability audits",
+      "milestones": {
+        "2": "Identify deceptive UI patterns, evaluate consent flows, and design transparent system explanations.",
+        "3": "Conduct stakeholder harm and accountability audits for interactive and AI-assisted systems."
+      }
+    },
+    "I.2.4": {
+      "parent": "I.2",
+      "domain": "I",
+      "name": "计算历史、伦理框架与包容性实践",
+      "levels": [
+        1,
+        2
+      ],
+      "desc": "History of computing systems & networks; philosophical ethical frameworks; social context & stakeholder analysis; diversity & inclusion in computing",
+      "milestones": {
+        "1": "Trace major hardware, software, and internet milestones and apply utilitarian, deontological, and virtue-ethics lenses to a case study.",
+        "2": "Analyze sociotechnical context, power dynamics, and inclusive team/product practices across diverse stakeholders."
+      }
     }
   },
   "routes": [

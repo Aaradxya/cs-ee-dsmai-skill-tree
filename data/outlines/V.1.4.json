@@ -1,0 +1,79 @@
+{
+ "id": "V.1.4",
+ "sources": [
+  {
+   "key": "A",
+   "kind": "course",
+   "title": "CMU 15-462/662 Computer Graphics",
+   "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+   "why": "Covers meshes, splines, subdivision, and implicit modeling."
+  },
+  {
+   "key": "B",
+   "kind": "docs",
+   "title": "Three.js Manual: Picking & Controls",
+   "url": "https://threejs.org/manual/#en/picking",
+   "why": "Covers interactive 3D picking and camera controls."
+  }
+ ],
+ "outline": [
+  {
+   "title": "Polygonal Meshes & Half-Edge Topology",
+   "src": "A",
+   "ref": "1"
+  },
+  {
+   "title": "Parametric Curves & NURBS Surfaces",
+   "src": "A",
+   "ref": "2"
+  },
+  {
+   "title": "Subdivision Surfaces & Implicit CSG",
+   "src": "A",
+   "ref": "3"
+  },
+  {
+   "title": "3D Picking & Scene Manipulation",
+   "src": "B",
+   "ref": "4"
+  },
+  {
+   "title": "Interactive Camera & Viewport Control",
+   "src": "B",
+   "ref": "5"
+  }
+ ],
+ "coverage": [
+  {
+   "topic": "Polygonal meshes & topological representations",
+   "refs": [
+    "A:1"
+   ]
+  },
+  {
+   "topic": "parametric curves & NURBS surfaces",
+   "refs": [
+    "A:2"
+   ]
+  },
+  {
+   "topic": "subdivision surfaces & implicit CSG",
+   "refs": [
+    "A:3"
+   ]
+  },
+  {
+   "topic": "3D picking & scene manipulation",
+   "refs": [
+    "B:4"
+   ]
+  },
+  {
+   "topic": "interactive camera & viewport control",
+   "refs": [
+    "B:5"
+   ]
+  }
+ ],
+ "omitted": "Global illumination and Monte Carlo path tracing are covered in V.1.3."
+}

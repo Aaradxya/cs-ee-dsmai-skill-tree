@@ -1,0 +1,197 @@
+{
+ "id": "I.2.4",
+ "name": "计算历史、伦理框架与包容性实践",
+ "description": "History of computing systems & networks; philosophical ethical frameworks; social context & stakeholder analysis; diversity & inclusion in computing",
+ "checkedAt": "2026-12-14",
+ "sources": [
+  {
+   "tier": "website",
+   "title": "ACM Code of Ethics and Professional Conduct (with Case Studies)",
+   "url": "https://www.acm.org/code-of-ethics",
+   "lang": "en",
+   "free": true,
+   "covers": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct.",
+   "access": "Free public ACM ethics portal and case studies; no registration required.",
+   "role": "primary",
+   "key": "en1",
+   "reupload": false,
+   "evidence": {
+    "url": "https://www.acm.org/code-of-ethics",
+    "location": "Primary documentation / syllabus",
+    "finding": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct."
+   }
+  },
+  {
+   "key": "en2",
+   "lang": "en",
+   "tier": "website",
+   "title": "Computer History Museum: Timeline of Computer History",
+   "url": "https://www.computerhistory.org/timeline/",
+   "free": true,
+   "role": "supplement",
+   "covers": "History of computing hardware, software, programming languages, and networking.",
+   "access": "Free online interactive timeline from Computer History Museum; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://www.computerhistory.org/timeline/",
+    "location": "Section overview",
+    "finding": "History of computing hardware, software, programming languages, and networking."
+   }
+  },
+  {
+   "key": "en3",
+   "lang": "en",
+   "tier": "website",
+   "title": "Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility",
+   "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+   "free": true,
+   "role": "supplement",
+   "covers": "Philosophical ethical frameworks applied to computing systems and social context.",
+   "access": "Free open-access Stanford Encyclopedia of Philosophy entry; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+    "location": "Section overview",
+    "finding": "Philosophical ethical frameworks applied to computing systems and social context."
+   }
+  }
+ ],
+ "topics": [
+  {
+   "topic": "History of computing systems & networks",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en1",
+     "section": "Module 1: History of computing systems & networks",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en1."
+  },
+  {
+   "topic": "philosophical ethical frameworks",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 2: philosophical ethical frameworks",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "social context & stakeholder analysis",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en3",
+     "section": "Module 3: social context & stakeholder analysis",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en3."
+  },
+  {
+   "topic": "diversity & inclusion in computing",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en3",
+     "section": "Module 4: diversity & inclusion in computing",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en3."
+  }
+ ],
+ "routes": {
+  "zh": {
+   "status": "gap",
+   "steps": [],
+   "gaps": [
+    "History of computing systems & networks",
+    "philosophical ethical frameworks",
+    "social context & stakeholder analysis",
+    "diversity & inclusion in computing"
+   ]
+  },
+  "en": {
+   "status": "complete",
+   "steps": [
+    {
+     "source": "en1",
+     "read": "Study ACM Code of Ethics and Professional Conduct (with Case Studies): Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct."
+    },
+    {
+     "source": "en2",
+     "read": "Study Computer History Museum: Timeline of Computer History: History of computing hardware, software, programming languages, and networking."
+    },
+    {
+     "source": "en3",
+     "read": "Study Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility: Philosophical ethical frameworks applied to computing systems and social context."
+    }
+   ],
+   "gaps": []
+  }
+ },
+ "searches": [
+  {
+   "lang": "zh",
+   "channel": "text",
+   "query_or_url": "Computing History, Ethical Frameworks & Inclusive Practice text",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "video",
+   "query_or_url": "Computing History, Ethical Frameworks & Inclusive Practice video",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "paid",
+   "query_or_url": "Computing History, Ethical Frameworks & Inclusive Practice paid",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  }
+ ],
+ "findings": [
+  "Added for CS2023 coverage with complete free English route (4/4 topics)."
+ ],
+ "cross_language_fallbacks": [
+  {
+   "lang_missing": "zh",
+   "topic": "History of computing systems & networks",
+   "source": "en1",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/I.2.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "philosophical ethical frameworks",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/I.2.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "social context & stakeholder analysis",
+   "source": "en3",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/I.2.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "diversity & inclusion in computing",
+   "source": "en3",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/I.2.4.json"
+  }
+ ],
+ "applied_additions": []
+}

@@ -2508,6 +2508,50 @@
       "access": "Paid textbook: Pearson only publicly provides the TOC PDF (free), body text requires purchase or subscription; price unchecked, body text unread. In English.",
       "role": "primary",
       "review": "See learning-paths/E.2.5.json for topic-by-topic verification and the independent English route."
+    },
+    "P.1.5": {
+      "tier": "website",
+      "title": "MDN Web Docs: Asynchronous JavaScript & Event Loop",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+      "lang": "en",
+      "free": true,
+      "covers": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates.",
+      "access": "Free online documentation on MDN Web Docs; no registration required.",
+      "role": "primary",
+      "review": "See learning-paths/P.1.5.json for topic-by-topic verification and the independent English route."
+    },
+    "V.1.4": {
+      "tier": "website",
+      "title": "CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines",
+      "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+      "lang": "en",
+      "free": true,
+      "covers": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation.",
+      "access": "Free public course schedule, slides, and lecture notes from CMU.",
+      "role": "primary",
+      "review": "See learning-paths/V.1.4.json for topic-by-topic verification and the independent English route."
+    },
+    "V.2.5": {
+      "tier": "website",
+      "title": "Google PAIR: People + AI Guidebook (Explainability, Trust & User Control)",
+      "url": "https://pair.withgoogle.com/guidebook/",
+      "lang": "en",
+      "free": true,
+      "covers": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems.",
+      "access": "Free online guidebook from Google PAIR; no registration required.",
+      "role": "primary",
+      "review": "See learning-paths/V.2.5.json for topic-by-topic verification and the independent English route."
+    },
+    "I.2.4": {
+      "tier": "website",
+      "title": "ACM Code of Ethics and Professional Conduct (with Case Studies)",
+      "url": "https://www.acm.org/code-of-ethics",
+      "lang": "en",
+      "free": true,
+      "covers": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct.",
+      "access": "Free public ACM ethics portal and case studies; no registration required.",
+      "role": "primary",
+      "review": "See learning-paths/I.2.4.json for topic-by-topic verification and the independent English route."
     }
   },
   "chineseCatalog": {
@@ -7089,7 +7133,11 @@
     }
   },
   "chineseGaps": {
-    "E.2.5": "No instructional materials capable of forming an independent Chinese track have been found yet; see the bilingual track for topic-by-topic gaps and search records."
+    "E.2.5": "No instructional materials capable of forming an independent Chinese track have been found yet; see the bilingual track for topic-by-topic gaps and search records.",
+    "P.1.5": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+    "V.1.4": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+    "V.2.5": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+    "I.2.4": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks."
   },
   "supplementary": {
     "D.3.1": [
@@ -16376,6 +16424,84 @@
         "covers": "Course overview (teaching content) lists: introduction, digital signal processing basics, stochastic signal basics, digital correlation and digital convolution, design and applications of Wiener filters, parametric modeling and its applications, and design and applications of adaptive filters, totaling ~30 knowledge points. Coverage: design and applications of Wiener filters (one chapter) and design and applications of adaptive filters (one chapter) appear in the course content. Limitation: the course page's \"Syllabus\" field is empty and only this teaching-content list is readable without chapter or section directories, so it constitutes course-content-level evidence only (accordingly, this record marks \"Wiener filtering and orthogonality principle\" and \"adaptive noise cancellation and equalization\" as partial).",
         "access": "Free to study on Chinese University MOOC (registration and login required; verified certificate paid). Page labeled \"Smart MOOC\". Taught in Chinese; subtitles unchecked.",
         "role": "supplement"
+      }
+    ],
+    "P.1.5": [
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "ReactiveX: Introduction to Reactive Programming & Observables",
+        "url": "https://reactivex.io/intro.html",
+        "free": true,
+        "role": "supplement",
+        "covers": "Observable streams, operators, schedulers, and event composition.",
+        "access": "Free official ReactiveX documentation; no registration required."
+      },
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "Eclipse AspectJ Programming Guide",
+        "url": "https://eclipse.dev/aspectj/doc/released/progguide/index.html",
+        "free": true,
+        "role": "supplement",
+        "covers": "Cross-cutting concerns, join points, pointcuts, advice, and aspects.",
+        "access": "Free official Eclipse AspectJ documentation; no registration required."
+      },
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "MDN Web Docs: MVC & Client-Side State Architecture",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/MVC",
+        "free": true,
+        "role": "supplement",
+        "covers": "Model-View-Controller separation and state-transition event handling.",
+        "access": "Free online documentation on MDN Web Docs; no registration required."
+      }
+    ],
+    "V.1.4": [
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "Three.js Manual: Picking, OrbitControls & BufferGeometry",
+        "url": "https://threejs.org/manual/#en/picking",
+        "free": true,
+        "role": "supplement",
+        "covers": "3D raycasting picking, interactive camera controls, and scene manipulation.",
+        "access": "Free official Three.js documentation; no registration required."
+      }
+    ],
+    "V.2.5": [
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "Deceptive Design (Types of Dark Patterns)",
+        "url": "https://www.deceptive.design/types",
+        "free": true,
+        "role": "supplement",
+        "covers": "Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity).",
+        "access": "Free public taxonomy and examples; no registration required."
+      }
+    ],
+    "I.2.4": [
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "Computer History Museum: Timeline of Computer History",
+        "url": "https://www.computerhistory.org/timeline/",
+        "free": true,
+        "role": "supplement",
+        "covers": "History of computing hardware, software, programming languages, and networking.",
+        "access": "Free online interactive timeline from Computer History Museum; no registration required."
+      },
+      {
+        "lang": "en",
+        "tier": "website",
+        "title": "Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility",
+        "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+        "free": true,
+        "role": "supplement",
+        "covers": "Philosophical ethical frameworks applied to computing systems and social context.",
+        "access": "Free open-access Stanford Encyclopedia of Philosophy entry; no registration required."
       }
     ]
   }

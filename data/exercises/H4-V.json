@@ -203,5 +203,36 @@
       "F.1.1",
       "M.3.1"
     ]
+  },
+  {
+    "id": "V.1.4",
+    "level": 2,
+    "time_min": 40,
+    "uses_prereqs": [
+      "V.1.1"
+    ],
+    "covers": [
+      "Polygonal meshes & topological representations",
+      "parametric curves & NURBS surfaces",
+      "3D picking & scene manipulation"
+    ],
+    "question": "(1) In a half-edge mesh, how many half-edges belong to a closed manifold triangle mesh with `V = 8` vertices and `F = 12` faces? Verify Euler's formula `V - E + F = 2`.\n(2) Evaluate the cubic Bezier curve `B(t)` at `t = 0.5` for control points `P0=(0,0)`, `P1=(0,4)`, `P2=(4,4)`, `P3=(4,0)`.\n(3) Given normalized device coordinates `(x_ndc, y_ndc)` from a mouse click, outline the two matrix inverses used to construct a world-space picking ray.",
+    "answer": "(1) Each triangle has 3 half-edges, so `H = 3F = 36`, and each edge has 2 half-edges, so `E = H/2 = 18`. Check: `V - E + F = 8 - 18 + 12 = 2`.\n(2) At `t = 0.5`, Bernstein weights are `(1/8, 3/8, 3/8, 1/8)`: `B(0.5) = (0 + 0 + 12/8 + 4/8, 0 + 12/8 + 12/8 + 0) = (2, 3)`.\n(3) Unproject `(x_ndc, y_ndc, -1, 1)` and `(x_ndc, y_ndc, 1, 1)` by `inv(Projection)` to view space (dividing by `w`), then by `inv(View)` to world space; the ray origin is the camera position (or near point) and direction is `normalize(far - near)`."
+  },
+  {
+    "id": "V.2.5",
+    "level": 2,
+    "time_min": 35,
+    "uses_prereqs": [
+      "V.2.1",
+      "I.2.1"
+    ],
+    "covers": [
+      "Algorithmic transparency & explainable interfaces",
+      "dark patterns & persuasive design",
+      "user consent & agency"
+    ],
+    "question": "A subscription checkout screen pre-checks an optional paid add-on, places 'Accept all tracking' in a bright primary button, and hides 'Manage preferences' in 10px gray text.\n(1) Name two dark patterns present and explain the cognitive bias each exploits.\n(2) Redesign the flow to preserve user agency and informed consent.\n(3) If the app also shows an AI-generated credit risk warning, list two interface elements needed for algorithmic transparency.",
+    "answer": "(1) **Preselection / Sneaking** (exploits status-quo / default bias) and **Visual Interference / Interface Interference** (exploits visual salience to steer attention away from opt-out).\n(2) Leave optional add-ons unchecked by default; give 'Accept' and 'Reject non-essential' equal visual weight and one-click parity.\n(3) Show (a) the main factors/features driving the warning in plain language and (b) confidence/uncertainty plus an actionable path to contest or override the automated decision."
   }
 ]

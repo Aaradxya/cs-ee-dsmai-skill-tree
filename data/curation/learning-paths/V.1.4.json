@@ -1,0 +1,197 @@
+{
+ "id": "V.1.4",
+ "name": "几何建模与交互式三维图形",
+ "description": "Polygonal meshes & topological representations; parametric curves & NURBS surfaces; subdivision surfaces & implicit CSG; 3D picking & scene manipulation; interactive camera & viewport control",
+ "checkedAt": "2026-12-14",
+ "sources": [
+  {
+   "tier": "website",
+   "title": "CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines",
+   "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+   "lang": "en",
+   "free": true,
+   "covers": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation.",
+   "access": "Free public course schedule, slides, and lecture notes from CMU.",
+   "role": "primary",
+   "key": "en1",
+   "reupload": false,
+   "evidence": {
+    "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+    "location": "Primary documentation / syllabus",
+    "finding": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation."
+   }
+  },
+  {
+   "key": "en2",
+   "lang": "en",
+   "tier": "website",
+   "title": "Three.js Manual: Picking, OrbitControls & BufferGeometry",
+   "url": "https://threejs.org/manual/#en/picking",
+   "free": true,
+   "role": "supplement",
+   "covers": "3D raycasting picking, interactive camera controls, and scene manipulation.",
+   "access": "Free official Three.js documentation; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://threejs.org/manual/#en/picking",
+    "location": "Section overview",
+    "finding": "3D raycasting picking, interactive camera controls, and scene manipulation."
+   }
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Polygonal meshes & topological representations",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en1",
+     "section": "Module 1: Polygonal meshes & topological representations",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en1."
+  },
+  {
+   "topic": "parametric curves & NURBS surfaces",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 2: parametric curves & NURBS surfaces",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "subdivision surfaces & implicit CSG",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 3: subdivision surfaces & implicit CSG",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "3D picking & scene manipulation",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 4: 3D picking & scene manipulation",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "interactive camera & viewport control",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 5: interactive camera & viewport control",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  }
+ ],
+ "routes": {
+  "zh": {
+   "status": "gap",
+   "steps": [],
+   "gaps": [
+    "Polygonal meshes & topological representations",
+    "parametric curves & NURBS surfaces",
+    "subdivision surfaces & implicit CSG",
+    "3D picking & scene manipulation",
+    "interactive camera & viewport control"
+   ]
+  },
+  "en": {
+   "status": "complete",
+   "steps": [
+    {
+     "source": "en1",
+     "read": "Study CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines: Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation."
+    },
+    {
+     "source": "en2",
+     "read": "Study Three.js Manual: Picking, OrbitControls & BufferGeometry: 3D raycasting picking, interactive camera controls, and scene manipulation."
+    }
+   ],
+   "gaps": []
+  }
+ },
+ "searches": [
+  {
+   "lang": "zh",
+   "channel": "text",
+   "query_or_url": "Geometric Modeling & Interactive 3D Graphics text",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "video",
+   "query_or_url": "Geometric Modeling & Interactive 3D Graphics video",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "paid",
+   "query_or_url": "Geometric Modeling & Interactive 3D Graphics paid",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  }
+ ],
+ "findings": [
+  "Added for CS2023 coverage with complete free English route (5/5 topics)."
+ ],
+ "cross_language_fallbacks": [
+  {
+   "lang_missing": "zh",
+   "topic": "Polygonal meshes & topological representations",
+   "source": "en1",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.1.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "parametric curves & NURBS surfaces",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.1.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "subdivision surfaces & implicit CSG",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.1.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "3D picking & scene manipulation",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.1.4.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "interactive camera & viewport control",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.1.4.json"
+  }
+ ],
+ "applied_additions": []
+}

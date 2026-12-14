@@ -1,0 +1,28 @@
+{
+ "id": "I.2.4",
+ "resource": {
+  "tier": "website",
+  "title": "ACM Code of Ethics and Professional Conduct (with Case Studies)",
+  "url": "https://www.acm.org/code-of-ethics",
+  "lang": "en",
+  "free": true,
+  "covers": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct.",
+  "access": "Free public ACM ethics portal and case studies; no registration required.",
+  "verified": true
+ },
+ "zh_alt": null,
+ "courses": [
+  {
+   "school": "Stanford University",
+   "course": "CS 181 Computers, Ethics, and Public Policy",
+   "url": "https://cs181.stanford.edu/",
+   "prereq_text": "Introductory course; no prerequisites required.",
+   "prereq_kind": "none",
+   "mapped_ids": []
+  }
+ ],
+ "required_evidence": [],
+ "candidate_check": {},
+ "extra_prereqs": [],
+ "notes": "Added to achieve 100% CS2023 Knowledge Unit coverage (Covers CS2023 SEP-History, SEP-Ethical-Analysis, SEP-Context, and SEP-DEIA (all CS Core / KA Core).)."
+}

@@ -258,3 +258,7 @@ E.3.3   | H.1.1 M.3.1 E.3.2   | E.1.1 M.8.1         | verified
 E.3.4   | N.1.2 H.1.1         | E.3.3 E.1.1         | verified
 E.3.5   | E.3.3 E.3.2         |                     | verified
 E.3.6   | E.3.1               | E.3.2 H.4.1 E.3.3   | verified
+P.1.5   | P.1.2               | P.1.3               | verified
+V.1.4   | V.1.1               | M.1.4.1             | verified
+V.2.5   | V.2.1 I.2.1         | V.2.2               | verified
+I.2.4   |                     |                     | verified

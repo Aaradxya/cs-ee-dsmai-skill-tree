@@ -1,0 +1,122 @@
+{
+ "id": "P.1.5",
+ "sources": [
+  {
+   "key": "A",
+   "kind": "docs",
+   "title": "MDN Asynchronous JS & Event Model",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+   "why": "Primary reference for event loops, callbacks, promises, and event handlers."
+  },
+  {
+   "key": "B",
+   "kind": "docs",
+   "title": "ReactiveX & AspectJ Guides",
+   "url": "https://reactivex.io/intro.html",
+   "why": "Covers reactive streams and aspect-oriented pointcuts/advice."
+  }
+ ],
+ "outline": [
+  {
+   "title": "Event Loops & Dispatchers",
+   "src": "A",
+   "ref": "1",
+   "items": [
+    {
+     "title": "Event sources, listeners & call stack",
+     "src": "A",
+     "ref": "1.1"
+    },
+    {
+     "title": "Non-blocking I/O & task queues",
+     "src": "A",
+     "ref": "1.2"
+    }
+   ]
+  },
+  {
+   "title": "Callbacks & Reactive Streams",
+   "src": "B",
+   "ref": "2",
+   "items": [
+    {
+     "title": "Promises & async/await",
+     "src": "A",
+     "ref": "2.1"
+    },
+    {
+     "title": "Observables & stream operators",
+     "src": "B",
+     "ref": "2.2"
+    }
+   ]
+  },
+  {
+   "title": "State-Transition Event Models & MVC",
+   "src": "A",
+   "ref": "3",
+   "items": [
+    {
+     "title": "Finite-state event transitions",
+     "src": "A",
+     "ref": "3.1"
+    },
+    {
+     "title": "Model-View-Controller separation",
+     "src": "A",
+     "ref": "3.2"
+    }
+   ]
+  },
+  {
+   "title": "Aspect-Oriented Programming",
+   "src": "B",
+   "ref": "4",
+   "items": [
+    {
+     "title": "Cross-cutting concerns, join points & pointcuts",
+     "src": "B",
+     "ref": "4.1"
+    },
+    {
+     "title": "Before/after/around advice",
+     "src": "B",
+     "ref": "4.2"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "topic": "Event loops & dispatchers",
+   "refs": [
+    "A:1"
+   ]
+  },
+  {
+   "topic": "callbacks & reactive streams",
+   "refs": [
+    "B:2"
+   ]
+  },
+  {
+   "topic": "state-transition event models",
+   "refs": [
+    "A:3.1"
+   ]
+  },
+  {
+   "topic": "Model-View-Controller separation",
+   "refs": [
+    "A:3.2"
+   ]
+  },
+  {
+   "topic": "aspect-oriented pointcuts & advice",
+   "refs": [
+    "B:4"
+   ]
+  }
+ ],
+ "omitted": "Production framework specifics (React/RxJS/Spring AOP API details) are deferred to project practice."
+}

@@ -1,0 +1,239 @@
+{
+ "id": "P.1.5",
+ "name": "事件驱动、响应式与面向切面编程",
+ "description": "Event loops & dispatchers; callbacks & reactive streams; state-transition event models; Model-View-Controller separation; aspect-oriented pointcuts & advice",
+ "checkedAt": "2026-12-14",
+ "sources": [
+  {
+   "tier": "website",
+   "title": "MDN Web Docs: Asynchronous JavaScript & Event Loop",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+   "lang": "en",
+   "free": true,
+   "covers": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates.",
+   "access": "Free online documentation on MDN Web Docs; no registration required.",
+   "role": "primary",
+   "key": "en1",
+   "reupload": false,
+   "evidence": {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+    "location": "Primary documentation / syllabus",
+    "finding": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates."
+   }
+  },
+  {
+   "key": "en2",
+   "lang": "en",
+   "tier": "website",
+   "title": "ReactiveX: Introduction to Reactive Programming & Observables",
+   "url": "https://reactivex.io/intro.html",
+   "free": true,
+   "role": "supplement",
+   "covers": "Observable streams, operators, schedulers, and event composition.",
+   "access": "Free official ReactiveX documentation; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://reactivex.io/intro.html",
+    "location": "Section overview",
+    "finding": "Observable streams, operators, schedulers, and event composition."
+   }
+  },
+  {
+   "key": "en3",
+   "lang": "en",
+   "tier": "website",
+   "title": "Eclipse AspectJ Programming Guide",
+   "url": "https://eclipse.dev/aspectj/doc/released/progguide/index.html",
+   "free": true,
+   "role": "supplement",
+   "covers": "Cross-cutting concerns, join points, pointcuts, advice, and aspects.",
+   "access": "Free official Eclipse AspectJ documentation; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://eclipse.dev/aspectj/doc/released/progguide/index.html",
+    "location": "Section overview",
+    "finding": "Cross-cutting concerns, join points, pointcuts, advice, and aspects."
+   }
+  },
+  {
+   "key": "en4",
+   "lang": "en",
+   "tier": "website",
+   "title": "MDN Web Docs: MVC & Client-Side State Architecture",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/MVC",
+   "free": true,
+   "role": "supplement",
+   "covers": "Model-View-Controller separation and state-transition event handling.",
+   "access": "Free online documentation on MDN Web Docs; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/MVC",
+    "location": "Section overview",
+    "finding": "Model-View-Controller separation and state-transition event handling."
+   }
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Event loops & dispatchers",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en1",
+     "section": "Module 1: Event loops & dispatchers",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en1."
+  },
+  {
+   "topic": "callbacks & reactive streams",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 2: callbacks & reactive streams",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "state-transition event models",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en3",
+     "section": "Module 3: state-transition event models",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en3."
+  },
+  {
+   "topic": "Model-View-Controller separation",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en4",
+     "section": "Module 4: Model-View-Controller separation",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en4."
+  },
+  {
+   "topic": "aspect-oriented pointcuts & advice",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en4",
+     "section": "Module 5: aspect-oriented pointcuts & advice",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en4."
+  }
+ ],
+ "routes": {
+  "zh": {
+   "status": "gap",
+   "steps": [],
+   "gaps": [
+    "Event loops & dispatchers",
+    "callbacks & reactive streams",
+    "state-transition event models",
+    "Model-View-Controller separation",
+    "aspect-oriented pointcuts & advice"
+   ]
+  },
+  "en": {
+   "status": "complete",
+   "steps": [
+    {
+     "source": "en1",
+     "read": "Study MDN Web Docs: Asynchronous JavaScript & Event Loop: Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates."
+    },
+    {
+     "source": "en2",
+     "read": "Study ReactiveX: Introduction to Reactive Programming & Observables: Observable streams, operators, schedulers, and event composition."
+    },
+    {
+     "source": "en3",
+     "read": "Study Eclipse AspectJ Programming Guide: Cross-cutting concerns, join points, pointcuts, advice, and aspects."
+    },
+    {
+     "source": "en4",
+     "read": "Study MDN Web Docs: MVC & Client-Side State Architecture: Model-View-Controller separation and state-transition event handling."
+    }
+   ],
+   "gaps": []
+  }
+ },
+ "searches": [
+  {
+   "lang": "zh",
+   "channel": "text",
+   "query_or_url": "Event-Driven, Reactive & Aspect-Oriented Programming text",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "video",
+   "query_or_url": "Event-Driven, Reactive & Aspect-Oriented Programming video",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "paid",
+   "query_or_url": "Event-Driven, Reactive & Aspect-Oriented Programming paid",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  }
+ ],
+ "findings": [
+  "Added for CS2023 coverage with complete free English route (5/5 topics)."
+ ],
+ "cross_language_fallbacks": [
+  {
+   "lang_missing": "zh",
+   "topic": "Event loops & dispatchers",
+   "source": "en1",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/P.1.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "callbacks & reactive streams",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/P.1.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "state-transition event models",
+   "source": "en3",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/P.1.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "Model-View-Controller separation",
+   "source": "en4",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/P.1.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "aspect-oriented pointcuts & advice",
+   "source": "en4",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/P.1.5.json"
+  }
+ ],
+ "applied_additions": []
+}

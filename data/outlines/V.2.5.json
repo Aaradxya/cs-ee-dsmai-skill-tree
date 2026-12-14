@@ -1,0 +1,68 @@
+{
+ "id": "V.2.5",
+ "sources": [
+  {
+   "key": "A",
+   "kind": "docs",
+   "title": "Google PAIR People + AI Guidebook",
+   "url": "https://pair.withgoogle.com/guidebook/",
+   "why": "Covers explainable interfaces, calibrated trust, and user control."
+  },
+  {
+   "key": "B",
+   "kind": "website",
+   "title": "Deceptive Design Taxonomy",
+   "url": "https://www.deceptive.design/types",
+   "why": "Covers dark patterns and deceptive interface mechanics."
+  }
+ ],
+ "outline": [
+  {
+   "title": "Algorithmic Transparency & Explainable Interfaces",
+   "src": "A",
+   "ref": "1"
+  },
+  {
+   "title": "Dark Patterns & Persuasive Design",
+   "src": "B",
+   "ref": "2"
+  },
+  {
+   "title": "User Consent & Agency",
+   "src": "A",
+   "ref": "3"
+  },
+  {
+   "title": "Stakeholder Harm & Accountability Audits",
+   "src": "A",
+   "ref": "4"
+  }
+ ],
+ "coverage": [
+  {
+   "topic": "Algorithmic transparency & explainable interfaces",
+   "refs": [
+    "A:1"
+   ]
+  },
+  {
+   "topic": "dark patterns & persuasive design",
+   "refs": [
+    "B:2"
+   ]
+  },
+  {
+   "topic": "user consent & agency",
+   "refs": [
+    "A:3"
+   ]
+  },
+  {
+   "topic": "stakeholder harm & accountability audits",
+   "refs": [
+    "A:4"
+   ]
+  }
+ ],
+ "omitted": "Legal compliance text across specific jurisdictions is referenced in I.2.1."
+}

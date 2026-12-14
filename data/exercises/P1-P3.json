@@ -146,5 +146,20 @@
     "uses_prereqs": [
       "P.3.1"
     ]
+  },
+  {
+    "id": "P.1.5",
+    "level": 1,
+    "time_min": 35,
+    "uses_prereqs": [
+      "P.1.2"
+    ],
+    "covers": [
+      "Event loops & dispatchers",
+      "state-transition event models",
+      "Model-View-Controller separation"
+    ],
+    "question": "(1) Suppose a UI button can be in states `IDLE`, `LOADING`, and `ERROR`. Draw or list the state-transition table for events `CLICK`, `RESOLVE`, `REJECT`, and `RESET`.\n(2) Explain why a long synchronous loop inside a click handler freezes the UI in a single-threaded event loop, and how offloading it to a promise/async task restores responsiveness.\n(3) In an MVC architecture, which component should hold the `LOADING` state and which should render the disabled button?",
+    "answer": "(1) `IDLE + CLICK -> LOADING`; `LOADING + RESOLVE -> IDLE`; `LOADING + REJECT -> ERROR`; `ERROR + RESET -> IDLE` (ignore `CLICK` while `LOADING` to prevent duplicate requests).\n(2) A single-threaded event loop executes one callback to completion before dequeuing paint/input events; a long synchronous loop blocks the call stack. Yielding via promises/async tasks lets the loop process input and repaint frames between microtasks/tasks.\n(3) The **Model** holds application state (`IDLE`/`LOADING`/`ERROR`), the **Controller** handles `CLICK`/`RESOLVE`/`REJECT` transitions, and the **View** subscribes to model updates to render the button."
   }
 ]

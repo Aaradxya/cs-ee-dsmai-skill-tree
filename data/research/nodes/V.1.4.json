@@ -1,0 +1,43 @@
+{
+ "id": "V.1.4",
+ "resource": {
+  "tier": "website",
+  "title": "CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines",
+  "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+  "lang": "en",
+  "free": true,
+  "covers": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation.",
+  "access": "Free public course schedule, slides, and lecture notes from CMU.",
+  "verified": true
+ },
+ "zh_alt": null,
+ "courses": [
+  {
+   "school": "Carnegie Mellon University",
+   "course": "15-462/662 Computer Graphics",
+   "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+   "prereq_text": "Course sequence covers 3D transforms and rasterization before Bezier splines, half-edge meshes, and 3D interaction.",
+   "prereq_kind": "required",
+   "mapped_ids": [
+    "V.1.1"
+   ]
+  }
+ ],
+ "required_evidence": [
+  {
+   "id": "V.1.1",
+   "basis": "same_course",
+   "reason": "CMU 15-462 teaches 3D coordinate transformations and projection matrices (V.1.1) before Bezier splines, half-edge mesh operations, and 3D viewport interaction.",
+   "limits": "Same-course sequence inside introductory computer graphics.",
+   "sources": [
+    {
+     "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+     "quote": "3D rotations, projections, Bezier curves, half-edge meshes, subdivision."
+    }
+   ]
+  }
+ ],
+ "candidate_check": {},
+ "extra_prereqs": [],
+ "notes": "Added to achieve 100% CS2023 Knowledge Unit coverage (Covers CS2023 GIT-Modeling (KA Core) and GIT-Interaction (KA Core / Non-core).)."
+}

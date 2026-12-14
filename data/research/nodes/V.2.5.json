@@ -1,0 +1,56 @@
+{
+ "id": "V.2.5",
+ "resource": {
+  "tier": "website",
+  "title": "Google PAIR: People + AI Guidebook (Explainability, Trust & User Control)",
+  "url": "https://pair.withgoogle.com/guidebook/",
+  "lang": "en",
+  "free": true,
+  "covers": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems.",
+  "access": "Free online guidebook from Google PAIR; no registration required.",
+  "verified": true
+ },
+ "zh_alt": null,
+ "courses": [
+  {
+   "school": "Stanford University",
+   "course": "CS 247I Design for Understanding / CS 181 Computers, Ethics, and Public Policy",
+   "url": "https://cs181.stanford.edu/",
+   "prereq_text": "Builds on introductory HCI interaction fundamentals and computing ethics.",
+   "prereq_kind": "required",
+   "mapped_ids": [
+    "V.2.1",
+    "I.2.1"
+   ]
+  }
+ ],
+ "required_evidence": [
+  {
+   "id": "V.2.1",
+   "basis": "same_course",
+   "reason": "Designing explainable interfaces and detecting deceptive defaults requires understanding human cognition, attention, and mental models.",
+   "limits": "HCI-Accountability builds on HCI-User fundamentals.",
+   "sources": [
+    {
+     "url": "https://csed.acm.org/final-report/",
+     "quote": "HCI-Accountability: Accountability and Responsibility in Design."
+    }
+   ]
+  },
+  {
+   "id": "I.2.1",
+   "basis": "same_course",
+   "reason": "Interface accountability audits apply privacy, fairness, and public-interest ethics directly to interaction flows.",
+   "limits": "Applies general computing ethics to HCI.",
+   "sources": [
+    {
+     "url": "https://csed.acm.org/final-report/",
+     "quote": "HCI-SEP: Society, Ethics, and the Profession."
+    }
+   ]
+  }
+ ],
+ "candidate_check": {},
+ "extra_prereqs": [],
+ "notes": "Added to achieve 100% CS2023 Knowledge Unit coverage (Covers CS2023 HCI-Accountability (CS Core / KA Core) and HCI-SEP.)."
+}

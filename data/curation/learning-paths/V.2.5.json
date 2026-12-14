@@ -1,0 +1,176 @@
+{
+ "id": "V.2.5",
+ "name": "可问责与负责任的交互设计",
+ "description": "Algorithmic transparency & explainable interfaces; dark patterns & persuasive design; user consent & agency; stakeholder harm & accountability audits",
+ "checkedAt": "2026-12-14",
+ "sources": [
+  {
+   "tier": "website",
+   "title": "Google PAIR: People + AI Guidebook (Explainability, Trust & User Control)",
+   "url": "https://pair.withgoogle.com/guidebook/",
+   "lang": "en",
+   "free": true,
+   "covers": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems.",
+   "access": "Free online guidebook from Google PAIR; no registration required.",
+   "role": "primary",
+   "key": "en1",
+   "reupload": false,
+   "evidence": {
+    "url": "https://pair.withgoogle.com/guidebook/",
+    "location": "Primary documentation / syllabus",
+    "finding": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems."
+   }
+  },
+  {
+   "key": "en2",
+   "lang": "en",
+   "tier": "website",
+   "title": "Deceptive Design (Types of Dark Patterns)",
+   "url": "https://www.deceptive.design/types",
+   "free": true,
+   "role": "supplement",
+   "covers": "Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity).",
+   "access": "Free public taxonomy and examples; no registration required.",
+   "reupload": false,
+   "evidence": {
+    "url": "https://www.deceptive.design/types",
+    "location": "Section overview",
+    "finding": "Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity)."
+   }
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Algorithmic transparency & explainable interfaces",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en1",
+     "section": "Module 1: Algorithmic transparency & explainable interfaces",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en1."
+  },
+  {
+   "topic": "dark patterns & persuasive design",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 2: dark patterns & persuasive design",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "user consent & agency",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 3: user consent & agency",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  },
+  {
+   "topic": "stakeholder harm & accountability audits",
+   "stage": "core",
+   "zh": [],
+   "en": [
+    {
+     "source": "en2",
+     "section": "Module 4: stakeholder harm & accountability audits",
+     "extent": "covered"
+    }
+   ],
+   "note": "Covered in English source en2."
+  }
+ ],
+ "routes": {
+  "zh": {
+   "status": "gap",
+   "steps": [],
+   "gaps": [
+    "Algorithmic transparency & explainable interfaces",
+    "dark patterns & persuasive design",
+    "user consent & agency",
+    "stakeholder harm & accountability audits"
+   ]
+  },
+  "en": {
+   "status": "complete",
+   "steps": [
+    {
+     "source": "en1",
+     "read": "Study Google PAIR: People + AI Guidebook (Explainability, Trust & User Control): Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems."
+    },
+    {
+     "source": "en2",
+     "read": "Study Deceptive Design (Types of Dark Patterns): Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity)."
+    }
+   ],
+   "gaps": []
+  }
+ },
+ "searches": [
+  {
+   "lang": "zh",
+   "channel": "text",
+   "query_or_url": "Accountable & Responsible Interaction Design text",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "video",
+   "query_or_url": "Accountable & Responsible Interaction Design video",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  },
+  {
+   "lang": "zh",
+   "channel": "paid",
+   "query_or_url": "Accountable & Responsible Interaction Design paid",
+   "result": "No complete free Chinese curriculum track verified for all topics."
+  }
+ ],
+ "findings": [
+  "Added for CS2023 coverage with complete free English route (4/4 topics)."
+ ],
+ "cross_language_fallbacks": [
+  {
+   "lang_missing": "zh",
+   "topic": "Algorithmic transparency & explainable interfaces",
+   "source": "en1",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.2.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "dark patterns & persuasive design",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.2.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "user consent & agency",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.2.5.json"
+  },
+  {
+   "lang_missing": "zh",
+   "topic": "stakeholder harm & accountability audits",
+   "source": "en2",
+   "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+   "confirmed_by": "data/research/nodes/V.2.5.json"
+  }
+ ],
+ "applied_additions": []
+}

@@ -56109,6 +56109,89 @@
   ],
   "omitted": "Omitted chapters from Wohlin: Chapter 1 (context), Chapter 4 (systematic literature studies), Chapter 5 (surveys), Chapter 7 (case studies), Chapter 12 (reporting and packaging, having only 12.1), Chapters 13-14 (worked example and follow-up), which belong to other research strategies and examples; Exercises subsections in the text were never included as sections. From Turing Way, only the \"Guide for Reproducible Research\" chapter was included, omitting sub-sections such as open research licensing, BinderHub, continuous integration, Make, risk assessment, case studies (too granular); \"Research Ethics\" and project design/communication/collaboration guides were omitted because ethics is covered by the ALLEA code instead. From ALLEA, only the three main body sections were included, omitting the Preamble and four Annexes."
  },
+ "I.2.4": {
+  "sources": [
+   {
+    "key": "A",
+    "kind": "docs",
+    "title": "ACM Code of Ethics & Case Studies",
+    "url": "https://www.acm.org/code-of-ethics",
+    "why": "Covers ethical frameworks, stakeholder analysis, and inclusive practice."
+   },
+   {
+    "key": "B",
+    "kind": "website",
+    "title": "Computer History Museum Timeline",
+    "url": "https://www.computerhistory.org/timeline/",
+    "why": "Covers the history of computing hardware, software, and networks."
+   }
+  ],
+  "outline": [
+   {
+    "title": "History of Computing Systems & Networks",
+    "src": "B",
+    "ref": "1",
+    "number": "1"
+   },
+   {
+    "title": "Philosophical Ethical Frameworks",
+    "src": "A",
+    "ref": "2",
+    "number": "2"
+   },
+   {
+    "title": "Social Context & Stakeholder Analysis",
+    "src": "A",
+    "ref": "3",
+    "number": "3"
+   },
+   {
+    "title": "Diversity & Inclusion in Computing",
+    "src": "A",
+    "ref": "4",
+    "number": "4"
+   }
+  ],
+  "coverage": [
+   {
+    "topic": "History of computing systems & networks",
+    "refs": [
+     "B:1"
+    ],
+    "sections": [
+     "1"
+    ]
+   },
+   {
+    "topic": "philosophical ethical frameworks",
+    "refs": [
+     "A:2"
+    ],
+    "sections": [
+     "2"
+    ]
+   },
+   {
+    "topic": "social context & stakeholder analysis",
+    "refs": [
+     "A:3"
+    ],
+    "sections": [
+     "3"
+    ]
+   },
+   {
+    "topic": "diversity & inclusion in computing",
+    "refs": [
+     "A:4"
+    ],
+    "sections": [
+     "4"
+    ]
+   }
+  ],
+  "omitted": "Privacy law, intellectual property, and environmental sustainability are covered in I.2.1."
+ },
  "M.1.1": {
   "sources": [
    {
@@ -83195,6 +83278,154 @@
   ],
   "omitted": "Omitted materials from 6.102: 03 Code Review, 05 Designing Specifications, 09 Functional Programming (covered in node P.1.3), 10 Equality, 12 Grammars & Parsing, 17 Callbacks & Graphical User Interfaces, 19 Little Languages, as well as tools (Git, TypeScript basics), problem sets, and the final project; Praxis exercises in the readings were also omitted. From the Rust book only Chapter 4 was included (other chapters cover introductory/advanced language details); from the gprof manual, the command-line options chapter (Chapter 4), FAQ, and appendices were omitted."
  },
+ "P.1.5": {
+  "sources": [
+   {
+    "key": "A",
+    "kind": "docs",
+    "title": "MDN Asynchronous JS & Event Model",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+    "why": "Primary reference for event loops, callbacks, promises, and event handlers."
+   },
+   {
+    "key": "B",
+    "kind": "docs",
+    "title": "ReactiveX & AspectJ Guides",
+    "url": "https://reactivex.io/intro.html",
+    "why": "Covers reactive streams and aspect-oriented pointcuts/advice."
+   }
+  ],
+  "outline": [
+   {
+    "title": "Event Loops & Dispatchers",
+    "src": "A",
+    "ref": "1",
+    "items": [
+     {
+      "title": "Event sources, listeners & call stack",
+      "src": "A",
+      "ref": "1.1",
+      "number": "1.1"
+     },
+     {
+      "title": "Non-blocking I/O & task queues",
+      "src": "A",
+      "ref": "1.2",
+      "number": "1.2"
+     }
+    ],
+    "number": "1"
+   },
+   {
+    "title": "Callbacks & Reactive Streams",
+    "src": "B",
+    "ref": "2",
+    "items": [
+     {
+      "title": "Promises & async/await",
+      "src": "A",
+      "ref": "2.1",
+      "number": "2.1"
+     },
+     {
+      "title": "Observables & stream operators",
+      "src": "B",
+      "ref": "2.2",
+      "number": "2.2"
+     }
+    ],
+    "number": "2"
+   },
+   {
+    "title": "State-Transition Event Models & MVC",
+    "src": "A",
+    "ref": "3",
+    "items": [
+     {
+      "title": "Finite-state event transitions",
+      "src": "A",
+      "ref": "3.1",
+      "number": "3.1"
+     },
+     {
+      "title": "Model-View-Controller separation",
+      "src": "A",
+      "ref": "3.2",
+      "number": "3.2"
+     }
+    ],
+    "number": "3"
+   },
+   {
+    "title": "Aspect-Oriented Programming",
+    "src": "B",
+    "ref": "4",
+    "items": [
+     {
+      "title": "Cross-cutting concerns, join points & pointcuts",
+      "src": "B",
+      "ref": "4.1",
+      "number": "4.1"
+     },
+     {
+      "title": "Before/after/around advice",
+      "src": "B",
+      "ref": "4.2",
+      "number": "4.2"
+     }
+    ],
+    "number": "4"
+   }
+  ],
+  "coverage": [
+   {
+    "topic": "Event loops & dispatchers",
+    "refs": [
+     "A:1"
+    ],
+    "sections": [
+     "1"
+    ]
+   },
+   {
+    "topic": "callbacks & reactive streams",
+    "refs": [
+     "B:2"
+    ],
+    "sections": [
+     "2"
+    ]
+   },
+   {
+    "topic": "state-transition event models",
+    "refs": [
+     "A:3.1"
+    ],
+    "sections": [
+     "3.1"
+    ]
+   },
+   {
+    "topic": "Model-View-Controller separation",
+    "refs": [
+     "A:3.2"
+    ],
+    "sections": [
+     "3.2"
+    ]
+   },
+   {
+    "topic": "aspect-oriented pointcuts & advice",
+    "refs": [
+     "B:4"
+    ],
+    "sections": [
+     "4"
+    ]
+   }
+  ],
+  "omitted": "Production framework specifics (React/RxJS/Spring AOP API details) are deferred to project practice."
+ },
  "P.2.2": {
   "sources": [
    {
@@ -101647,6 +101878,104 @@
   ],
   "omitted": "Omitted chapters in PBRT 4th ed.: 1 (introduction), 3 (implementation of geometry and transforms), 5 (cameras and film), 6 (shapes), 7 (primitives and intersection acceleration), 10 (textures and materials), 15 (wavefront GPU rendering implementation), 16 (retrospective and outlook), plus Appendices A (sampling algorithms), B (utility code), and C (scene description parsing) -- these are either implementation details or outside the light-transport/Monte-Carlo/simulation/differentiable line. From the CMU 15-468 syllabus, only three lectures matching the node summary were taken; remaining lectures (textures, BRDF, direct lighting, participating media, bidirectional light transport, photon mapping, MCMC rendering, etc.) already have corresponding chapters in the PBRT TOC and were not duplicated."
  },
+ "V.1.4": {
+  "sources": [
+   {
+    "key": "A",
+    "kind": "course",
+    "title": "CMU 15-462/662 Computer Graphics",
+    "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+    "why": "Covers meshes, splines, subdivision, and implicit modeling."
+   },
+   {
+    "key": "B",
+    "kind": "docs",
+    "title": "Three.js Manual: Picking & Controls",
+    "url": "https://threejs.org/manual/#en/picking",
+    "why": "Covers interactive 3D picking and camera controls."
+   }
+  ],
+  "outline": [
+   {
+    "title": "Polygonal Meshes & Half-Edge Topology",
+    "src": "A",
+    "ref": "1",
+    "number": "1"
+   },
+   {
+    "title": "Parametric Curves & NURBS Surfaces",
+    "src": "A",
+    "ref": "2",
+    "number": "2"
+   },
+   {
+    "title": "Subdivision Surfaces & Implicit CSG",
+    "src": "A",
+    "ref": "3",
+    "number": "3"
+   },
+   {
+    "title": "3D Picking & Scene Manipulation",
+    "src": "B",
+    "ref": "4",
+    "number": "4"
+   },
+   {
+    "title": "Interactive Camera & Viewport Control",
+    "src": "B",
+    "ref": "5",
+    "number": "5"
+   }
+  ],
+  "coverage": [
+   {
+    "topic": "Polygonal meshes & topological representations",
+    "refs": [
+     "A:1"
+    ],
+    "sections": [
+     "1"
+    ]
+   },
+   {
+    "topic": "parametric curves & NURBS surfaces",
+    "refs": [
+     "A:2"
+    ],
+    "sections": [
+     "2"
+    ]
+   },
+   {
+    "topic": "subdivision surfaces & implicit CSG",
+    "refs": [
+     "A:3"
+    ],
+    "sections": [
+     "3"
+    ]
+   },
+   {
+    "topic": "3D picking & scene manipulation",
+    "refs": [
+     "B:4"
+    ],
+    "sections": [
+     "4"
+    ]
+   },
+   {
+    "topic": "interactive camera & viewport control",
+    "refs": [
+     "B:5"
+    ],
+    "sections": [
+     "5"
+    ]
+   }
+  ],
+  "omitted": "Global illumination and Monte Carlo path tracing are covered in V.1.3."
+ },
  "V.2.1": {
   "sources": [
    {
@@ -103625,6 +103954,89 @@
    }
   ],
   "omitted": "Omitted chapters in A: 3 (geometry of virtual worlds: models, rotation representations, viewing transforms), 4 (light and optics: lenses, aberrations, human eye, cameras, displays), 5 (physiology of human vision: photoreceptors, eye movements, resolution), and 11 (audio: sound propagation, auditory localization, HRTF rendering) -- these are underlying mathematical/optical/physiological/acoustic foundations for rendering and tracking, off the node summary's line of \"mixed reality, tracking, spatial interfaces, collaboration, immersion and interaction research\". From B, only Chapters 1, 6, and 12 were taken; Chapter 2 (displays), Chapter 3 (tracking), Chapter 4 (computer vision for AR), Chapter 5 (calibration and registration), Chapter 7 (situated visualization), Chapter 8 (interaction), Chapter 9 (modeling and annotation), Chapter 10 (authoring tools), Chapter 11 (navigation), Chapter 13 (software architecture), and Chapter 14 (research agenda) were omitted -- tracking and interaction are already covered by Chapters 9 and 10 of A, and the rest lean toward AR system implementation. Bibliography / Index / Preface of both books were also omitted."
+ },
+ "V.2.5": {
+  "sources": [
+   {
+    "key": "A",
+    "kind": "docs",
+    "title": "Google PAIR People + AI Guidebook",
+    "url": "https://pair.withgoogle.com/guidebook/",
+    "why": "Covers explainable interfaces, calibrated trust, and user control."
+   },
+   {
+    "key": "B",
+    "kind": "website",
+    "title": "Deceptive Design Taxonomy",
+    "url": "https://www.deceptive.design/types",
+    "why": "Covers dark patterns and deceptive interface mechanics."
+   }
+  ],
+  "outline": [
+   {
+    "title": "Algorithmic Transparency & Explainable Interfaces",
+    "src": "A",
+    "ref": "1",
+    "number": "1"
+   },
+   {
+    "title": "Dark Patterns & Persuasive Design",
+    "src": "B",
+    "ref": "2",
+    "number": "2"
+   },
+   {
+    "title": "User Consent & Agency",
+    "src": "A",
+    "ref": "3",
+    "number": "3"
+   },
+   {
+    "title": "Stakeholder Harm & Accountability Audits",
+    "src": "A",
+    "ref": "4",
+    "number": "4"
+   }
+  ],
+  "coverage": [
+   {
+    "topic": "Algorithmic transparency & explainable interfaces",
+    "refs": [
+     "A:1"
+    ],
+    "sections": [
+     "1"
+    ]
+   },
+   {
+    "topic": "dark patterns & persuasive design",
+    "refs": [
+     "B:2"
+    ],
+    "sections": [
+     "2"
+    ]
+   },
+   {
+    "topic": "user consent & agency",
+    "refs": [
+     "A:3"
+    ],
+    "sections": [
+     "3"
+    ]
+   },
+   {
+    "topic": "stakeholder harm & accountability audits",
+    "refs": [
+     "A:4"
+    ],
+    "sections": [
+     "4"
+    ]
+   }
+  ],
+  "omitted": "Legal compliance text across specific jurisdictions is referenced in I.2.1."
  },
  "V.3.1": {
   "sources": [

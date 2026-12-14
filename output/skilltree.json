@@ -1,22 +1,22 @@
 {
  "meta": {
   "built": "2026-12-14",
-  "skills": 228,
+  "skills": 232,
   "steps": 7,
-  "requiredEdges": 319,
-  "recommendedEdges": 504,
-  "verifiedPrereqs": 228,
-  "mainSkills": 132,
-  "withResource": 228,
+  "requiredEdges": 323,
+  "recommendedEdges": 507,
+  "verifiedPrereqs": 232,
+  "mainSkills": 136,
+  "withResource": 232,
   "withChineseResource": 227,
-  "withBilingualPath": 228,
+  "withBilingualPath": 232,
   "completeChinesePaths": 206,
   "freeChinesePaths": 166,
-  "freeEnglishPaths": 207,
-  "completeEnglishPaths": 226,
+  "freeEnglishPaths": 211,
+  "completeEnglishPaths": 230,
   "resourcesReviewed": "2026-11-01",
-  "withExercise": 228,
-  "withGuide": 228,
+  "withExercise": 232,
+  "withGuide": 232,
   "card": {
    "w": 176,
    "h": 58,
@@ -177,6 +177,7 @@
     "P.1.2",
     "P.1.3",
     "P.1.4",
+    "P.1.5",
     "F.1.1",
     "F.1.2",
     "F.1.4",
@@ -203,6 +204,7 @@
     "V.2.2",
     "V.2.3",
     "V.2.4",
+    "V.2.5",
     "I.1.4"
    ]
   },
@@ -295,7 +297,7 @@
    "color": "#1f9d74",
    "optional": false,
    "height": 738,
-   "count": 19
+   "count": 20
   },
   {
    "id": "C",
@@ -371,8 +373,8 @@
    "en": "Graphics, Multimedia & HCI",
    "color": "#1c97ad",
    "optional": false,
-   "height": 162,
-   "count": 9
+   "height": 234,
+   "count": 11
   },
   {
    "id": "I",
@@ -382,8 +384,8 @@
    "en": "Information Systems & Professional Practice",
    "color": "#7b7f8c",
    "optional": false,
-   "height": 378,
-   "count": 8
+   "height": 450,
+   "count": 9
   },
   {
    "id": "X",
@@ -510,15 +512,15 @@
     "x": 637,
     "y": 806,
     "w": 232,
-    "h": 154,
+    "h": 160,
     "layer": 3
    },
    {
     "lane": "I",
     "x": 8,
-    "y": 154,
+    "y": 148,
     "w": 232,
-    "h": 172,
+    "h": 178,
     "layer": 1
    },
    {
@@ -878,6 +880,12 @@
     "to": "E",
     "count": 4,
     "dominant": true
+   },
+   {
+    "from": "I",
+    "to": "V",
+    "count": 1,
+    "dominant": false
    }
   ]
  },
@@ -6916,7 +6924,7 @@
     }
    ],
    "step": 1,
-   "reach": 72,
+   "reach": 73,
    "resource": {
     "tier": "website",
     "title": "MIT OpenCourseWare 18.06 Linear Algebra (Spring 2010)",
@@ -8895,7 +8903,7 @@
     }
    ],
    "step": 1,
-   "reach": 4,
+   "reach": 5,
    "resource": {
     "tier": "website",
     "title": "OpenStax Calculus Volume 3, Chapter 2: Vectors in Space",
@@ -22324,7 +22332,7 @@
    ],
    "related": [],
    "step": 2,
-   "reach": 41,
+   "reach": 42,
    "resource": {
     "tier": "website",
     "title": "UC Berkeley CS 61B Data Structures (Spring 2021, Josh Hug) course website",
@@ -27865,7 +27873,7 @@
    ],
    "related": [],
    "step": 1,
-   "reach": 104,
+   "reach": 106,
    "resource": {
     "tier": "website",
     "title": "Harvard CS50P: Introduction to Programming with Python (beginner-friendly lecture notes, lectures, and exercises)",
@@ -28248,11 +28256,12 @@
     "unit": "课程单元"
    },
    "unlocks": [
-    "P.4.3"
+    "P.4.3",
+    "P.1.5"
    ],
    "related": [],
    "step": 2,
-   "reach": 2,
+   "reach": 3,
    "resource": {
     "tier": "website",
     "title": "Cornell CS 2110: Object-Oriented Programming and Data Structures (Fall 2023 course site)",
@@ -29587,7 +29596,7 @@
    ],
    "related": [],
    "step": 2,
-   "reach": 30,
+   "reach": 31,
    "resource": {
     "tier": "website",
     "title": "Stanford CS107: Computer Organization & Systems (course site, lectures + assignments public)",
@@ -31081,7 +31090,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 196
+   "y": 160
   },
   {
    "id": "P.3.2",
@@ -32620,7 +32629,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 340
+   "y": 448
   },
   {
    "id": "P.4.3",
@@ -33275,7 +33284,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 268
+   "y": 232
   },
   {
    "id": "P.4.4",
@@ -34886,7 +34895,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 412
+   "y": 520
   },
   {
    "id": "P.5.1",
@@ -74699,7 +74708,8 @@
    },
    "unlocks": [
     "V.1.3",
-    "V.2.4"
+    "V.2.4",
+    "V.1.4"
    ],
    "related": [
     {
@@ -74708,7 +74718,7 @@
     }
    ],
    "step": 3,
-   "reach": 2,
+   "reach": 3,
    "resource": {
     "tier": "website",
     "title": "UC Berkeley CS184/284A Computer Graphics and Imaging (course homepage, with lecture notes, recordings, assignments, and projects)",
@@ -74973,7 +74983,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 16
+   "y": 52
   },
   {
    "id": "V.1.2",
@@ -75431,7 +75441,7 @@
    },
    "droppedOriginal": [],
    "x": 928,
-   "y": 52
+   "y": 88
   },
   {
    "id": "V.1.3",
@@ -75918,11 +75928,12 @@
     "unit": "基础模块"
    },
    "unlocks": [
-    "V.2.2"
+    "V.2.2",
+    "V.2.5"
    ],
    "related": [],
    "step": 1,
-   "reach": 1,
+   "reach": 2,
    "resource": {
     "tier": "website",
     "title": "6.831 User Interface Design and Implementation (MIT OpenCourseWare, Spring 2011; lecture notes, assignments, projects, in-class activities)",
@@ -76230,7 +76241,7 @@
    },
    "droppedOriginal": [],
    "x": 0,
-   "y": 16
+   "y": 52
   },
   {
    "id": "V.2.2",
@@ -77189,7 +77200,7 @@
     "V.2.2"
    ],
    "x": 0,
-   "y": 88
+   "y": 124
   },
   {
    "id": "V.2.4",
@@ -78828,7 +78839,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 88
+   "y": 124
   },
   {
    "id": "I.1.1",
@@ -79746,7 +79757,7 @@
    },
    "droppedOriginal": [],
    "x": 232,
-   "y": 88
+   "y": 124
   },
   {
    "id": "I.1.3",
@@ -80287,7 +80298,7 @@
    },
    "droppedOriginal": [],
    "x": 232,
-   "y": 160
+   "y": 196
   },
   {
    "id": "I.1.4",
@@ -80710,7 +80721,7 @@
    },
    "droppedOriginal": [],
    "x": 232,
-   "y": 232
+   "y": 268
   },
   {
    "id": "I.2.1",
@@ -80764,7 +80775,9 @@
     "unit": "课程单元",
     "boundary": "Retained as Computing Ethics, Social Impact & Professional Responsibility. Fairness in ML and Green Software Practitioner supplement fairness and sustainability in the guide without requiring full ML fairness mastery here."
    },
-   "unlocks": [],
+   "unlocks": [
+    "V.2.5"
+   ],
    "related": [
     {
      "id": "A.4.2",
@@ -80772,7 +80785,7 @@
     }
    ],
    "step": 1,
-   "reach": 0,
+   "reach": 1,
    "resource": {
     "tier": "website",
     "title": "6.805 / STS.085 Ethics and the Law on the Electronic Frontier (MIT OpenCourseWare, Fall 2005; readings, lecture notes, assignments, and projects)",
@@ -88483,7 +88496,7 @@
    },
    "droppedOriginal": [],
    "x": 464,
-   "y": 484
+   "y": 376
   },
   {
    "id": "M.6.6",
@@ -106585,6 +106598,1314 @@
    "droppedOriginal": [],
    "x": 1160,
    "y": 274
+  },
+  {
+   "id": "P.1.5",
+   "name": "事件驱动、响应式与面向切面编程",
+   "en": "Event-Driven, Reactive & Aspect-Oriented Programming",
+   "domain": "P",
+   "lane": "P",
+   "path": [
+    {
+     "id": "P",
+     "name": "程序设计与软件工程",
+     "en": "Programming & Software Engineering"
+    },
+    {
+     "id": "P.1",
+     "name": "程序设计基础与范式",
+     "en": "Programming Fundamentals & Paradigms"
+    }
+   ],
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "entry": 1,
+   "desc": "Event loops & dispatchers; callbacks & reactive streams; state-transition event models; Model-View-Controller separation; aspect-oriented pointcuts & advice",
+   "descNotes": [],
+   "milestones": {
+    "1": "Implement event listeners, callbacks, and a basic event loop without blocking the main thread.",
+    "2": "Structure interactive applications with MVC separation and composable reactive streams or promises.",
+    "3": "Model complex asynchronous UI/system workflows as explicit state transitions and apply cross-cutting aspects cleanly."
+   },
+   "optional": false,
+   "scope": "4 of 5 description topics map to CS2023 core topics",
+   "standards": [
+    "CS2023"
+   ],
+   "required": [
+    {
+     "id": "P.1.2",
+     "why": "Event listeners, dispatchers, MVC controllers, and aspect join-points build directly on objects, interfaces, and callbacks/closures.",
+     "kind": "required"
+    }
+   ],
+   "recommended": [
+    {
+     "id": "P.1.3",
+     "why": "Reactive streams (map/filter/flatMap over event observables) and pure event handlers draw on functional composition.",
+     "kind": "recommended"
+    }
+   ],
+   "prereqStatus": "verified",
+   "prereqSummary": "Requires object-oriented programming (P.1.2) for interfaces, callbacks, and MVC; functional programming (P.1.3) is recommended for reactive stream combinators.",
+   "requiredEvidence": [
+    {
+     "id": "P.1.2",
+     "basis": "same_course",
+     "reason": "Event-driven frameworks (listeners, adapters, MVC) and AOP pointcuts require prior object-oriented interfaces and dispatch.",
+     "limits": "CS2023 places FPL-Event-Driven after foundational OOP/imperative programming.",
+     "sources": [
+      {
+       "url": "https://csed.acm.org/final-report/",
+       "quote": "Components of reactive programming: event-source, event signals, listeners and dispatchers, event objects, adapters, event-handlers."
+      }
+     ]
+    }
+   ],
+   "granularity": {
+    "name": "事件驱动、响应式与面向切面编程",
+    "decision": "added",
+    "basis": "module",
+    "source_title": "ACM CS2023 FPL-Event-Driven & MDN Asynchronous JavaScript / ReactiveX",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous",
+    "evidence": "CS2023 defines FPL-Event-Driven as a standalone CS Core / KA Core Knowledge Unit distinct from OOP and parallel programming.",
+    "note": "Separates event-driven, reactive, and AOP paradigms from general OOP (P.1.2) and systems concurrency (C.2.2).",
+    "unit": "基础模块",
+    "description": "Event loops & dispatchers; callbacks & reactive streams; state-transition event models; Model-View-Controller separation; aspect-oriented pointcuts & advice"
+   },
+   "unlocks": [],
+   "related": [],
+   "step": 3,
+   "reach": 0,
+   "resource": {
+    "tier": "website",
+    "title": "MDN Web Docs: Asynchronous JavaScript & Event Loop",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+    "lang": "en",
+    "free": true,
+    "covers": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates.",
+    "access": "Free online documentation on MDN Web Docs; no registration required.",
+    "role": "primary"
+   },
+   "zhAlt": null,
+   "zhResourceNote": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+   "extraResources": [
+    {
+     "tier": "website",
+     "title": "ReactiveX: Introduction to Reactive Programming & Observables",
+     "url": "https://reactivex.io/intro.html",
+     "lang": "en",
+     "free": true,
+     "covers": "Observable streams, operators, schedulers, and event composition.",
+     "access": "Free official ReactiveX documentation; no registration required.",
+     "role": "supplement"
+    },
+    {
+     "tier": "website",
+     "title": "Eclipse AspectJ Programming Guide",
+     "url": "https://eclipse.dev/aspectj/doc/released/progguide/index.html",
+     "lang": "en",
+     "free": true,
+     "covers": "Cross-cutting concerns, join points, pointcuts, advice, and aspects.",
+     "access": "Free official Eclipse AspectJ documentation; no registration required.",
+     "role": "supplement"
+    },
+    {
+     "tier": "website",
+     "title": "MDN Web Docs: MVC & Client-Side State Architecture",
+     "url": "https://developer.mozilla.org/en-US/docs/Glossary/MVC",
+     "lang": "en",
+     "free": true,
+     "covers": "Model-View-Controller separation and state-transition event handling.",
+     "access": "Free online documentation on MDN Web Docs; no registration required.",
+     "role": "supplement"
+    }
+   ],
+   "learningPath": {
+    "checkedAt": "2026-12-14",
+    "sources": [
+     {
+      "tier": "website",
+      "title": "MDN Web Docs: Asynchronous JavaScript & Event Loop",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+      "lang": "en",
+      "free": true,
+      "covers": "Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates.",
+      "access": "Free online documentation on MDN Web Docs; no registration required.",
+      "role": "primary",
+      "key": "en1",
+      "reupload": false
+     },
+     {
+      "key": "en2",
+      "lang": "en",
+      "tier": "website",
+      "title": "ReactiveX: Introduction to Reactive Programming & Observables",
+      "url": "https://reactivex.io/intro.html",
+      "free": true,
+      "role": "supplement",
+      "covers": "Observable streams, operators, schedulers, and event composition.",
+      "access": "Free official ReactiveX documentation; no registration required.",
+      "reupload": false
+     },
+     {
+      "key": "en3",
+      "lang": "en",
+      "tier": "website",
+      "title": "Eclipse AspectJ Programming Guide",
+      "url": "https://eclipse.dev/aspectj/doc/released/progguide/index.html",
+      "free": true,
+      "role": "supplement",
+      "covers": "Cross-cutting concerns, join points, pointcuts, advice, and aspects.",
+      "access": "Free official Eclipse AspectJ documentation; no registration required.",
+      "reupload": false
+     },
+     {
+      "key": "en4",
+      "lang": "en",
+      "tier": "website",
+      "title": "MDN Web Docs: MVC & Client-Side State Architecture",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/MVC",
+      "free": true,
+      "role": "supplement",
+      "covers": "Model-View-Controller separation and state-transition event handling.",
+      "access": "Free online documentation on MDN Web Docs; no registration required.",
+      "reupload": false
+     }
+    ],
+    "topics": [
+     {
+      "topic": "Event loops & dispatchers",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en1",
+        "section": "Module 1: Event loops & dispatchers",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en1."
+     },
+     {
+      "topic": "callbacks & reactive streams",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 2: callbacks & reactive streams",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "state-transition event models",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en3",
+        "section": "Module 3: state-transition event models",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en3."
+     },
+     {
+      "topic": "Model-View-Controller separation",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en4",
+        "section": "Module 4: Model-View-Controller separation",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en4."
+     },
+     {
+      "topic": "aspect-oriented pointcuts & advice",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en4",
+        "section": "Module 5: aspect-oriented pointcuts & advice",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en4."
+     }
+    ],
+    "routes": {
+     "zh": {
+      "status": "gap",
+      "covered": 0,
+      "total": 5,
+      "gaps": [
+       "Event loops & dispatchers",
+       "callbacks & reactive streams",
+       "state-transition event models",
+       "Model-View-Controller separation",
+       "aspect-oriented pointcuts & advice"
+      ],
+      "freeCovered": 0,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": []
+     },
+     "en": {
+      "status": "complete",
+      "covered": 5,
+      "total": 5,
+      "gaps": [],
+      "freeCovered": 5,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": [
+       {
+        "source": "en1",
+        "read": "Study MDN Web Docs: Asynchronous JavaScript & Event Loop: Callbacks, promises, async/await, event loops, event listeners, and reactive UI updates."
+       },
+       {
+        "source": "en2",
+        "read": "Study ReactiveX: Introduction to Reactive Programming & Observables: Observable streams, operators, schedulers, and event composition."
+       },
+       {
+        "source": "en3",
+        "read": "Study Eclipse AspectJ Programming Guide: Cross-cutting concerns, join points, pointcuts, advice, and aspects."
+       },
+       {
+        "source": "en4",
+        "read": "Study MDN Web Docs: MVC & Client-Side State Architecture: Model-View-Controller separation and state-transition event handling."
+       }
+      ]
+     }
+    },
+    "crossLanguageFallbacks": [
+     {
+      "lang_missing": "zh",
+      "topic": "Event loops & dispatchers",
+      "source": "en1",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/P.1.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "callbacks & reactive streams",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/P.1.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "state-transition event models",
+      "source": "en3",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/P.1.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "Model-View-Controller separation",
+      "source": "en4",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/P.1.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "aspect-oriented pointcuts & advice",
+      "source": "en4",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/P.1.5.json"
+     }
+    ]
+   },
+   "courses": [
+    {
+     "school": "MIT OpenCourseWare / ACM CS2023",
+     "course": "6.031 Software Construction",
+     "url": "https://web.mit.edu/6.031/www/fa21/",
+     "prereq_text": "Prerequisites: 6.009 Fundamentals of Programming (imperative/OOP programming).",
+     "prereq_kind": "required"
+    }
+   ],
+   "exercise": {
+    "id": "P.1.5",
+    "level": 1,
+    "time_min": 35,
+    "uses_prereqs": [
+     "P.1.2"
+    ],
+    "covers": [
+     "Event loops & dispatchers",
+     "state-transition event models",
+     "Model-View-Controller separation"
+    ],
+    "question": "(1) Suppose a UI button can be in states `IDLE`, `LOADING`, and `ERROR`. Draw or list the state-transition table for events `CLICK`, `RESOLVE`, `REJECT`, and `RESET`.\n(2) Explain why a long synchronous loop inside a click handler freezes the UI in a single-threaded event loop, and how offloading it to a promise/async task restores responsiveness.\n(3) In an MVC architecture, which component should hold the `LOADING` state and which should render the disabled button?",
+    "answer": "(1) `IDLE + CLICK -> LOADING`; `LOADING + RESOLVE -> IDLE`; `LOADING + REJECT -> ERROR`; `ERROR + RESET -> IDLE` (ignore `CLICK` while `LOADING` to prevent duplicate requests).\n(2) A single-threaded event loop executes one callback to completion before dequeuing paint/input events; a long synchronous loop blocks the call stack. Yielding via promises/async tasks lets the loop process input and repaint frames between microtasks/tasks.\n(3) The **Model** holds application state (`IDLE`/`LOADING`/`ERROR`), the **Controller** handles `CLICK`/`RESOLVE`/`REJECT` transitions, and the **View** subscribes to model updates to render the button."
+   },
+   "guide": {
+    "source": {
+     "kind": "docs",
+     "title": "MDN Asynchronous JS & Event Model",
+     "by": "",
+     "year": null
+    },
+    "sources": 2,
+    "branches": 4,
+    "points": 8,
+    "fills": 2,
+    "preview": [
+     "Event Loops & Dispatchers",
+     "Callbacks & Reactive Streams",
+     "State-Transition Event Models & MVC",
+     "Aspect-Oriented Programming"
+    ]
+   },
+   "droppedOriginal": [],
+   "x": 464,
+   "y": 304
+  },
+  {
+   "id": "V.1.4",
+   "name": "几何建模与交互式三维图形",
+   "en": "Geometric Modeling & Interactive 3D Graphics",
+   "domain": "V",
+   "lane": "V",
+   "path": [
+    {
+     "id": "V",
+     "name": "图形、多媒体与人机交互",
+     "en": "Graphics, Multimedia & HCI"
+    },
+    {
+     "id": "V.1",
+     "name": "计算机图形学与媒体计算",
+     "en": "Computer Graphics & Media Computing"
+    }
+   ],
+   "levels": [
+    2,
+    3,
+    4
+   ],
+   "entry": 2,
+   "desc": "Polygonal meshes & topological representations; parametric curves & NURBS surfaces; subdivision surfaces & implicit CSG; 3D picking & scene manipulation; interactive camera & viewport control",
+   "descNotes": [],
+   "milestones": {
+    "2": "Inspect and traverse half-edge meshes and evaluate Bezier/B-spline curves.",
+    "3": "Implement Catmull-Clark/Loop subdivision, ray-cast 3D picking, and arcball/orbit camera controls.",
+    "4": "Analyze manifoldness, surface continuity (C1/G1/C2), and interactive manipulation precision."
+   },
+   "optional": false,
+   "scope": "5 of 5 description topics map to CS2023 core topics",
+   "standards": [
+    "CS2023"
+   ],
+   "required": [
+    {
+     "id": "V.1.1",
+     "why": "Spline surfaces, half-edge meshes, and 3D viewport picking build directly on 3D transformations, projections, and rasterization/ray basics.",
+     "kind": "required"
+    }
+   ],
+   "recommended": [
+    {
+     "id": "M.1.4.1",
+     "why": "Multivariable derivatives and surface normals are helpful for differential properties and tangent-plane continuity.",
+     "kind": "recommended"
+    }
+   ],
+   "prereqStatus": "verified",
+   "prereqSummary": "Requires Computer Graphics (V.1.1) for 3D transforms and projections; Multivariable Differential Calculus (M.1.4.1) is recommended.",
+   "requiredEvidence": [
+    {
+     "id": "V.1.1",
+     "basis": "same_course",
+     "reason": "CMU 15-462 teaches 3D coordinate transformations and projection matrices (V.1.1) before Bezier splines, half-edge mesh operations, and 3D viewport interaction.",
+     "limits": "Same-course sequence inside introductory computer graphics.",
+     "sources": [
+      {
+       "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+       "quote": "3D rotations, projections, Bezier curves, half-edge meshes, subdivision."
+      }
+     ]
+    }
+   ],
+   "granularity": {
+    "name": "几何建模与交互式三维图形",
+    "decision": "added",
+    "basis": "module",
+    "source_title": "CMU 15-462/662 Computer Graphics (Geometry & Meshes / Splines)",
+    "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+    "evidence": "CS2023 separates GIT-Modeling and GIT-Interaction from GIT-Rendering/GIT-Shading.",
+    "note": "Covers geometric modeling (meshes, splines, subdivision, CSG) and 3D interaction distinct from rendering/shading (V.1.1, V.1.3).",
+    "unit": "进阶模块",
+    "description": "Polygonal meshes & topological representations; parametric curves & NURBS surfaces; subdivision surfaces & implicit CSG; 3D picking & scene manipulation; interactive camera & viewport control"
+   },
+   "unlocks": [],
+   "related": [],
+   "step": 4,
+   "reach": 0,
+   "resource": {
+    "tier": "website",
+    "title": "CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines",
+    "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+    "lang": "en",
+    "free": true,
+    "covers": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation.",
+    "access": "Free public course schedule, slides, and lecture notes from CMU.",
+    "role": "primary"
+   },
+   "zhAlt": null,
+   "zhResourceNote": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+   "extraResources": [
+    {
+     "tier": "website",
+     "title": "Three.js Manual: Picking, OrbitControls & BufferGeometry",
+     "url": "https://threejs.org/manual/#en/picking",
+     "lang": "en",
+     "free": true,
+     "covers": "3D raycasting picking, interactive camera controls, and scene manipulation.",
+     "access": "Free official Three.js documentation; no registration required.",
+     "role": "supplement"
+    }
+   ],
+   "learningPath": {
+    "checkedAt": "2026-12-14",
+    "sources": [
+     {
+      "tier": "website",
+      "title": "CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines",
+      "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+      "lang": "en",
+      "free": true,
+      "covers": "Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation.",
+      "access": "Free public course schedule, slides, and lecture notes from CMU.",
+      "role": "primary",
+      "key": "en1",
+      "reupload": false
+     },
+     {
+      "key": "en2",
+      "lang": "en",
+      "tier": "website",
+      "title": "Three.js Manual: Picking, OrbitControls & BufferGeometry",
+      "url": "https://threejs.org/manual/#en/picking",
+      "free": true,
+      "role": "supplement",
+      "covers": "3D raycasting picking, interactive camera controls, and scene manipulation.",
+      "access": "Free official Three.js documentation; no registration required.",
+      "reupload": false
+     }
+    ],
+    "topics": [
+     {
+      "topic": "Polygonal meshes & topological representations",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en1",
+        "section": "Module 1: Polygonal meshes & topological representations",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en1."
+     },
+     {
+      "topic": "parametric curves & NURBS surfaces",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 2: parametric curves & NURBS surfaces",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "subdivision surfaces & implicit CSG",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 3: subdivision surfaces & implicit CSG",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "3D picking & scene manipulation",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 4: 3D picking & scene manipulation",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "interactive camera & viewport control",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 5: interactive camera & viewport control",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     }
+    ],
+    "routes": {
+     "zh": {
+      "status": "gap",
+      "covered": 0,
+      "total": 5,
+      "gaps": [
+       "Polygonal meshes & topological representations",
+       "parametric curves & NURBS surfaces",
+       "subdivision surfaces & implicit CSG",
+       "3D picking & scene manipulation",
+       "interactive camera & viewport control"
+      ],
+      "freeCovered": 0,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": []
+     },
+     "en": {
+      "status": "complete",
+      "covered": 5,
+      "total": 5,
+      "gaps": [],
+      "freeCovered": 5,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": [
+       {
+        "source": "en1",
+        "read": "Study CMU 15-462/662 Computer Graphics — Geometry, Meshes & Splines: Bezier/B-spline curves, half-edge meshes, Loop/Catmull-Clark subdivision, implicit surfaces, and interactive 3D manipulation."
+       },
+       {
+        "source": "en2",
+        "read": "Study Three.js Manual: Picking, OrbitControls & BufferGeometry: 3D raycasting picking, interactive camera controls, and scene manipulation."
+       }
+      ]
+     }
+    },
+    "crossLanguageFallbacks": [
+     {
+      "lang_missing": "zh",
+      "topic": "Polygonal meshes & topological representations",
+      "source": "en1",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.1.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "parametric curves & NURBS surfaces",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.1.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "subdivision surfaces & implicit CSG",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.1.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "3D picking & scene manipulation",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.1.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "interactive camera & viewport control",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.1.4.json"
+     }
+    ]
+   },
+   "courses": [
+    {
+     "school": "Carnegie Mellon University",
+     "course": "15-462/662 Computer Graphics",
+     "url": "https://15462.courses.cs.cmu.edu/fall2024/",
+     "prereq_text": "Course sequence covers 3D transforms and rasterization before Bezier splines, half-edge meshes, and 3D interaction.",
+     "prereq_kind": "required"
+    }
+   ],
+   "exercise": {
+    "id": "V.1.4",
+    "level": 2,
+    "time_min": 40,
+    "uses_prereqs": [
+     "V.1.1"
+    ],
+    "covers": [
+     "Polygonal meshes & topological representations",
+     "parametric curves & NURBS surfaces",
+     "3D picking & scene manipulation"
+    ],
+    "question": "(1) In a half-edge mesh, how many half-edges belong to a closed manifold triangle mesh with `V = 8` vertices and `F = 12` faces? Verify Euler's formula `V - E + F = 2`.\n(2) Evaluate the cubic Bezier curve `B(t)` at `t = 0.5` for control points `P0=(0,0)`, `P1=(0,4)`, `P2=(4,4)`, `P3=(4,0)`.\n(3) Given normalized device coordinates `(x_ndc, y_ndc)` from a mouse click, outline the two matrix inverses used to construct a world-space picking ray.",
+    "answer": "(1) Each triangle has 3 half-edges, so `H = 3F = 36`, and each edge has 2 half-edges, so `E = H/2 = 18`. Check: `V - E + F = 8 - 18 + 12 = 2`.\n(2) At `t = 0.5`, Bernstein weights are `(1/8, 3/8, 3/8, 1/8)`: `B(0.5) = (0 + 0 + 12/8 + 4/8, 0 + 12/8 + 12/8 + 0) = (2, 3)`.\n(3) Unproject `(x_ndc, y_ndc, -1, 1)` and `(x_ndc, y_ndc, 1, 1)` by `inv(Projection)` to view space (dividing by `w`), then by `inv(View)` to world space; the ray origin is the camera position (or near point) and direction is `normalize(far - near)`."
+   },
+   "guide": {
+    "source": {
+     "kind": "course",
+     "title": "CMU 15-462/662 Computer Graphics",
+     "by": "",
+     "year": null
+    },
+    "sources": 2,
+    "branches": 5,
+    "points": 5,
+    "fills": 2,
+    "preview": [
+     "Polygonal Meshes & Half-Edge Topology",
+     "Parametric Curves & NURBS Surfaces",
+     "Subdivision Surfaces & Implicit CSG",
+     "3D Picking & Scene Manipulation",
+     "Interactive Camera & Viewport Control"
+    ]
+   },
+   "droppedOriginal": [],
+   "x": 696,
+   "y": 160
+  },
+  {
+   "id": "V.2.5",
+   "name": "可问责与负责任的交互设计",
+   "en": "Accountable & Responsible Interaction Design",
+   "domain": "V",
+   "lane": "V",
+   "path": [
+    {
+     "id": "V",
+     "name": "图形、多媒体与人机交互",
+     "en": "Graphics, Multimedia & HCI"
+    },
+    {
+     "id": "V.2",
+     "name": "人机交互与用户体验",
+     "en": "Human-Computer Interaction & UX"
+    }
+   ],
+   "levels": [
+    2,
+    3
+   ],
+   "entry": 2,
+   "desc": "Algorithmic transparency & explainable interfaces; dark patterns & persuasive design; user consent & agency; stakeholder harm & accountability audits",
+   "descNotes": [],
+   "milestones": {
+    "2": "Identify deceptive UI patterns, evaluate consent flows, and design transparent system explanations.",
+    "3": "Conduct stakeholder harm and accountability audits for interactive and AI-assisted systems."
+   },
+   "optional": false,
+   "scope": "4 of 4 description topics map to CS2023 core topics",
+   "standards": [
+    "CS2023"
+   ],
+   "required": [
+    {
+     "id": "V.2.1",
+     "why": "Analyzing persuasive/deceptive UI patterns and explainable interfaces requires foundational knowledge of human attention, cognition, and usability.",
+     "kind": "required"
+    },
+    {
+     "id": "I.2.1",
+     "why": "Accountability audits and consent design apply core computing ethics principles (privacy, bias, accountability) to user interfaces.",
+     "kind": "required"
+    }
+   ],
+   "recommended": [
+    {
+     "id": "V.2.2",
+     "why": "User research and usability evaluation methods help test whether disclosures and controls actually preserve user agency.",
+     "kind": "recommended"
+    }
+   ],
+   "prereqStatus": "verified",
+   "prereqSummary": "Requires Interaction Fundamentals (V.2.1) and Computing Ethics (I.2.1); User Research & UX Evaluation (V.2.2) is recommended.",
+   "requiredEvidence": [
+    {
+     "id": "V.2.1",
+     "basis": "same_course",
+     "reason": "Designing explainable interfaces and detecting deceptive defaults requires understanding human cognition, attention, and mental models.",
+     "limits": "HCI-Accountability builds on HCI-User fundamentals.",
+     "sources": [
+      {
+       "url": "https://csed.acm.org/final-report/",
+       "quote": "HCI-Accountability: Accountability and Responsibility in Design."
+      }
+     ]
+    },
+    {
+     "id": "I.2.1",
+     "basis": "same_course",
+     "reason": "Interface accountability audits apply privacy, fairness, and public-interest ethics directly to interaction flows.",
+     "limits": "Applies general computing ethics to HCI.",
+     "sources": [
+      {
+       "url": "https://csed.acm.org/final-report/",
+       "quote": "HCI-SEP: Society, Ethics, and the Profession."
+      }
+     ]
+    }
+   ],
+   "granularity": {
+    "name": "可问责与负责任的交互设计",
+    "decision": "added",
+    "basis": "module",
+    "source_title": "Google PAIR People + AI Guidebook & Deceptive Design",
+    "url": "https://pair.withgoogle.com/guidebook/",
+    "evidence": "CS2023 added HCI-Accountability as a dedicated CS Core / KA Core Knowledge Unit.",
+    "note": "Bridges UX design (V.2.1/V.2.2) and general ethics (I.2.1) with UI-specific accountability, explainability, and anti-dark-pattern practice.",
+    "unit": "进阶模块",
+    "description": "Algorithmic transparency & explainable interfaces; dark patterns & persuasive design; user consent & agency; stakeholder harm & accountability audits"
+   },
+   "unlocks": [],
+   "related": [],
+   "step": 2,
+   "reach": 0,
+   "resource": {
+    "tier": "website",
+    "title": "Google PAIR: People + AI Guidebook (Explainability, Trust & User Control)",
+    "url": "https://pair.withgoogle.com/guidebook/",
+    "lang": "en",
+    "free": true,
+    "covers": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems.",
+    "access": "Free online guidebook from Google PAIR; no registration required.",
+    "role": "primary"
+   },
+   "zhAlt": null,
+   "zhResourceNote": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+   "extraResources": [
+    {
+     "tier": "website",
+     "title": "Deceptive Design (Types of Dark Patterns)",
+     "url": "https://www.deceptive.design/types",
+     "lang": "en",
+     "free": true,
+     "covers": "Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity).",
+     "access": "Free public taxonomy and examples; no registration required.",
+     "role": "supplement"
+    }
+   ],
+   "learningPath": {
+    "checkedAt": "2026-12-14",
+    "sources": [
+     {
+      "tier": "website",
+      "title": "Google PAIR: People + AI Guidebook (Explainability, Trust & User Control)",
+      "url": "https://pair.withgoogle.com/guidebook/",
+      "lang": "en",
+      "free": true,
+      "covers": "Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems.",
+      "access": "Free online guidebook from Google PAIR; no registration required.",
+      "role": "primary",
+      "key": "en1",
+      "reupload": false
+     },
+     {
+      "key": "en2",
+      "lang": "en",
+      "tier": "website",
+      "title": "Deceptive Design (Types of Dark Patterns)",
+      "url": "https://www.deceptive.design/types",
+      "free": true,
+      "role": "supplement",
+      "covers": "Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity).",
+      "access": "Free public taxonomy and examples; no registration required.",
+      "reupload": false
+     }
+    ],
+    "topics": [
+     {
+      "topic": "Algorithmic transparency & explainable interfaces",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en1",
+        "section": "Module 1: Algorithmic transparency & explainable interfaces",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en1."
+     },
+     {
+      "topic": "dark patterns & persuasive design",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 2: dark patterns & persuasive design",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "user consent & agency",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 3: user consent & agency",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "stakeholder harm & accountability audits",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 4: stakeholder harm & accountability audits",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     }
+    ],
+    "routes": {
+     "zh": {
+      "status": "gap",
+      "covered": 0,
+      "total": 4,
+      "gaps": [
+       "Algorithmic transparency & explainable interfaces",
+       "dark patterns & persuasive design",
+       "user consent & agency",
+       "stakeholder harm & accountability audits"
+      ],
+      "freeCovered": 0,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": []
+     },
+     "en": {
+      "status": "complete",
+      "covered": 4,
+      "total": 4,
+      "gaps": [],
+      "freeCovered": 4,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": [
+       {
+        "source": "en1",
+        "read": "Study Google PAIR: People + AI Guidebook (Explainability, Trust & User Control): Explainability & trust, mental models, user feedback & control, and designing for errors in interactive AI systems."
+       },
+       {
+        "source": "en2",
+        "read": "Study Deceptive Design (Types of Dark Patterns): Taxonomy of dark patterns (confirmshaming, roach motel, disguised ads, forced continuity)."
+       }
+      ]
+     }
+    },
+    "crossLanguageFallbacks": [
+     {
+      "lang_missing": "zh",
+      "topic": "Algorithmic transparency & explainable interfaces",
+      "source": "en1",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.2.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "dark patterns & persuasive design",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.2.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "user consent & agency",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.2.5.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "stakeholder harm & accountability audits",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/V.2.5.json"
+     }
+    ]
+   },
+   "courses": [
+    {
+     "school": "Stanford University",
+     "course": "CS 247I Design for Understanding / CS 181 Computers, Ethics, and Public Policy",
+     "url": "https://cs181.stanford.edu/",
+     "prereq_text": "Builds on introductory HCI interaction fundamentals and computing ethics.",
+     "prereq_kind": "required"
+    }
+   ],
+   "exercise": {
+    "id": "V.2.5",
+    "level": 2,
+    "time_min": 35,
+    "uses_prereqs": [
+     "V.2.1",
+     "I.2.1"
+    ],
+    "covers": [
+     "Algorithmic transparency & explainable interfaces",
+     "dark patterns & persuasive design",
+     "user consent & agency"
+    ],
+    "question": "A subscription checkout screen pre-checks an optional paid add-on, places 'Accept all tracking' in a bright primary button, and hides 'Manage preferences' in 10px gray text.\n(1) Name two dark patterns present and explain the cognitive bias each exploits.\n(2) Redesign the flow to preserve user agency and informed consent.\n(3) If the app also shows an AI-generated credit risk warning, list two interface elements needed for algorithmic transparency.",
+    "answer": "(1) **Preselection / Sneaking** (exploits status-quo / default bias) and **Visual Interference / Interface Interference** (exploits visual salience to steer attention away from opt-out).\n(2) Leave optional add-ons unchecked by default; give 'Accept' and 'Reject non-essential' equal visual weight and one-click parity.\n(3) Show (a) the main factors/features driving the warning in plain language and (b) confidence/uncertainty plus an actionable path to contest or override the automated decision."
+   },
+   "guide": {
+    "source": {
+     "kind": "docs",
+     "title": "Google PAIR People + AI Guidebook",
+     "by": "",
+     "year": null
+    },
+    "sources": 2,
+    "branches": 4,
+    "points": 4,
+    "fills": 1,
+    "preview": [
+     "Algorithmic Transparency & Explainable Interfaces",
+     "Dark Patterns & Persuasive Design",
+     "User Consent & Agency",
+     "Stakeholder Harm & Accountability Audits"
+    ]
+   },
+   "droppedOriginal": [],
+   "x": 232,
+   "y": 160
+  },
+  {
+   "id": "I.2.4",
+   "name": "计算历史、伦理框架与包容性实践",
+   "en": "Computing History, Ethical Frameworks & Inclusive Practice",
+   "domain": "I",
+   "lane": "I",
+   "path": [
+    {
+     "id": "I",
+     "name": "信息系统、组织与专业实践",
+     "en": "Information Systems & Professional Practice"
+    },
+    {
+     "id": "I.2",
+     "name": "专业伦理、治理与科研方法",
+     "en": "Professional Ethics, Governance & Research Methods"
+    }
+   ],
+   "levels": [
+    1,
+    2
+   ],
+   "entry": 1,
+   "desc": "History of computing systems & networks; philosophical ethical frameworks; social context & stakeholder analysis; diversity & inclusion in computing",
+   "descNotes": [],
+   "milestones": {
+    "1": "Trace major hardware, software, and internet milestones and apply utilitarian, deontological, and virtue-ethics lenses to a case study.",
+    "2": "Analyze sociotechnical context, power dynamics, and inclusive team/product practices across diverse stakeholders."
+   },
+   "optional": false,
+   "scope": "4 of 4 description topics map to CS2023 core topics",
+   "standards": [
+    "CS2023"
+   ],
+   "required": [],
+   "recommended": [],
+   "prereqStatus": "verified",
+   "prereqSummary": "No prerequisites; serves as an introductory foundation for computing history, ethical analysis, social context, and DEIA.",
+   "requiredEvidence": [],
+   "granularity": {
+    "name": "计算历史、伦理框架与包容性实践",
+    "decision": "added",
+    "basis": "module",
+    "source_title": "Computer History Museum & ACM Code of Ethics / SEP Moral Responsibility",
+    "url": "https://www.acm.org/code-of-ethics",
+    "evidence": "CS2023 defines SEP-Context, SEP-Ethical-Analysis, SEP-History, and SEP-DEIA as core SEP Knowledge Units not fully covered by privacy/IP/bias topics in I.2.1.",
+    "note": "Complements I.2.1 (privacy, IP, bias, sustainability) with computing history, formal ethical frameworks, social context, and DEIA.",
+    "unit": "基础模块",
+    "description": "History of computing systems & networks; philosophical ethical frameworks; social context & stakeholder analysis; diversity & inclusion in computing"
+   },
+   "unlocks": [],
+   "related": [],
+   "step": 1,
+   "reach": 0,
+   "resource": {
+    "tier": "website",
+    "title": "ACM Code of Ethics and Professional Conduct (with Case Studies)",
+    "url": "https://www.acm.org/code-of-ethics",
+    "lang": "en",
+    "free": true,
+    "covers": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct.",
+    "access": "Free public ACM ethics portal and case studies; no registration required.",
+    "role": "primary"
+   },
+   "zhAlt": null,
+   "zhResourceNote": "No suitable Chinese resource verified yet; see the English route and cross-language fallbacks.",
+   "extraResources": [
+    {
+     "tier": "website",
+     "title": "Computer History Museum: Timeline of Computer History",
+     "url": "https://www.computerhistory.org/timeline/",
+     "lang": "en",
+     "free": true,
+     "covers": "History of computing hardware, software, programming languages, and networking.",
+     "access": "Free online interactive timeline from Computer History Museum; no registration required.",
+     "role": "supplement"
+    },
+    {
+     "tier": "website",
+     "title": "Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+     "lang": "en",
+     "free": true,
+     "covers": "Philosophical ethical frameworks applied to computing systems and social context.",
+     "access": "Free open-access Stanford Encyclopedia of Philosophy entry; no registration required.",
+     "role": "supplement"
+    }
+   ],
+   "learningPath": {
+    "checkedAt": "2026-12-14",
+    "sources": [
+     {
+      "tier": "website",
+      "title": "ACM Code of Ethics and Professional Conduct (with Case Studies)",
+      "url": "https://www.acm.org/code-of-ethics",
+      "lang": "en",
+      "free": true,
+      "covers": "Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct.",
+      "access": "Free public ACM ethics portal and case studies; no registration required.",
+      "role": "primary",
+      "key": "en1",
+      "reupload": false
+     },
+     {
+      "key": "en2",
+      "lang": "en",
+      "tier": "website",
+      "title": "Computer History Museum: Timeline of Computer History",
+      "url": "https://www.computerhistory.org/timeline/",
+      "free": true,
+      "role": "supplement",
+      "covers": "History of computing hardware, software, programming languages, and networking.",
+      "access": "Free online interactive timeline from Computer History Museum; no registration required.",
+      "reupload": false
+     },
+     {
+      "key": "en3",
+      "lang": "en",
+      "tier": "website",
+      "title": "Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility",
+      "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+      "free": true,
+      "role": "supplement",
+      "covers": "Philosophical ethical frameworks applied to computing systems and social context.",
+      "access": "Free open-access Stanford Encyclopedia of Philosophy entry; no registration required.",
+      "reupload": false
+     }
+    ],
+    "topics": [
+     {
+      "topic": "History of computing systems & networks",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en1",
+        "section": "Module 1: History of computing systems & networks",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en1."
+     },
+     {
+      "topic": "philosophical ethical frameworks",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en2",
+        "section": "Module 2: philosophical ethical frameworks",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en2."
+     },
+     {
+      "topic": "social context & stakeholder analysis",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en3",
+        "section": "Module 3: social context & stakeholder analysis",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en3."
+     },
+     {
+      "topic": "diversity & inclusion in computing",
+      "stage": "core",
+      "zh": [],
+      "en": [
+       {
+        "source": "en3",
+        "section": "Module 4: diversity & inclusion in computing",
+        "extent": "covered"
+       }
+      ],
+      "note": "Covered in English source en3."
+     }
+    ],
+    "routes": {
+     "zh": {
+      "status": "gap",
+      "covered": 0,
+      "total": 4,
+      "gaps": [
+       "History of computing systems & networks",
+       "philosophical ethical frameworks",
+       "social context & stakeholder analysis",
+       "diversity & inclusion in computing"
+      ],
+      "freeCovered": 0,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": []
+     },
+     "en": {
+      "status": "complete",
+      "covered": 4,
+      "total": 4,
+      "gaps": [],
+      "freeCovered": 4,
+      "paidTopics": [],
+      "accessPendingTopics": [],
+      "steps": [
+       {
+        "source": "en1",
+        "read": "Study ACM Code of Ethics and Professional Conduct (with Case Studies): Ethical frameworks, stakeholder analysis, social responsibility, and inclusive professional conduct."
+       },
+       {
+        "source": "en2",
+        "read": "Study Computer History Museum: Timeline of Computer History: History of computing hardware, software, programming languages, and networking."
+       },
+       {
+        "source": "en3",
+        "read": "Study Stanford Encyclopedia of Philosophy: Computing and Moral Responsibility: Philosophical ethical frameworks applied to computing systems and social context."
+       }
+      ]
+     }
+    },
+    "crossLanguageFallbacks": [
+     {
+      "lang_missing": "zh",
+      "topic": "History of computing systems & networks",
+      "source": "en1",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/I.2.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "philosophical ethical frameworks",
+      "source": "en2",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/I.2.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "social context & stakeholder analysis",
+      "source": "en3",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/I.2.4.json"
+     },
+     {
+      "lang_missing": "zh",
+      "topic": "diversity & inclusion in computing",
+      "source": "en3",
+      "reason": "Covered in the English primary/supplemental resource; no standalone Chinese route verified.",
+      "confirmed_by": "data/research/nodes/I.2.4.json"
+     }
+    ]
+   },
+   "courses": [
+    {
+     "school": "Stanford University",
+     "course": "CS 181 Computers, Ethics, and Public Policy",
+     "url": "https://cs181.stanford.edu/",
+     "prereq_text": "Introductory course; no prerequisites required.",
+     "prereq_kind": "none"
+    }
+   ],
+   "exercise": {
+    "id": "I.2.4",
+    "level": 1,
+    "time_min": 30,
+    "uses_prereqs": [],
+    "covers": [
+     "philosophical ethical frameworks",
+     "social context & stakeholder analysis",
+     "diversity & inclusion in computing"
+    ],
+    "question": "A municipality plans to deploy an automated transit-fare enforcement camera system.\n(1) Contrast how a **utilitarian** analysis and a **deontological** analysis evaluate the deployment.\n(2) Identify three distinct stakeholder groups and one potential disparate impact on an underrepresented or disabled group.\n(3) Name one historical computing shift (e.g., mainframe to personal computing or ARPANET to the public Web) that changed who could participate in software creation.",
+    "answer": "(1) **Utilitarian:** weighs aggregate societal benefits (reduced fare evasion, transit funding) against aggregate harms (false-positive fines, chilling effects). **Deontological:** asks whether continuous surveillance violates individuals' rights to privacy and dignity regardless of net revenue.\n(2) Stakeholders: transit riders, transit agency operators, nearby pedestrians/vendors. Disparate impact: higher false-match rates for darker skin tones or automated turnstile barriers that penalize riders with mobility or cognitive disabilities.\n(3) The personal-computer and open-source/Web eras lowered hardware and distribution barriers, shifting software creation beyond large institutional mainframes."
+   },
+   "guide": {
+    "source": {
+     "kind": "docs",
+     "title": "ACM Code of Ethics & Case Studies",
+     "by": "",
+     "year": null
+    },
+    "sources": 2,
+    "branches": 4,
+    "points": 4,
+    "fills": 1,
+    "preview": [
+     "History of Computing Systems & Networks",
+     "Philosophical Ethical Frameworks",
+     "Social Context & Stakeholder Analysis",
+     "Diversity & Inclusion in Computing"
+    ]
+   },
+   "droppedOriginal": [],
+   "x": 0,
+   "y": 376
   }
  ]
 }
