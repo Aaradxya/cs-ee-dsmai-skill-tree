@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this map or its data, please cite it as below."
+title: "Dependency Structure of Modern AI"
+abstract: >-
+  A layered map of 301 concepts in modern AI and the 827 dependencies between
+  them, tracing LLMs, computer vision and generative models back through
+  architectures, learning methods, software, hardware and mathematics.
+type: software
+version: 1.1.0
+date-released: 2026-11-19
+doi: 10.5281/zenodo.24157574
+authors:
+  - family-names: Panwar
+    given-names: Arav
+    orcid: "https://orcid.org/0009-0009-3013-5970"
+repository-code: "https://github.com/aravpanwar/dsmai"
+url: "https://dsmai.aravpanwar.com"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - artificial intelligence
+  - machine learning
+  - concept map
+  - dependency graph
+  - education

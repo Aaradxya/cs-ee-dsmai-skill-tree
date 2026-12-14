@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dependency Structure of Modern AI · Arav Panwar</title>
+<meta name="description" content="A learning reference for modern AI: what every concept from linear algebra to LLMs is built on, and the order to learn it in.">
+<meta name="author" content="Arav Panwar">
+<meta property="og:title" content="Dependency Structure of Modern AI">
+<meta property="og:description" content="Pick any concept in modern AI and see everything under it, in the order to learn it, down to the maths.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dsmai.aravpanwar.com/">
+<meta property="og:image" content="https://dsmai.aravpanwar.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e4a33">
+<link rel="canonical" href="https://dsmai.aravpanwar.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/css/map.css?v=23">
+<script>
+  // Dark by default. ?theme=light or ?theme=dark picks a theme and remembers it.
+  try {
+    var q = new URLSearchParams(location.search).get("theme");
+    if (q === "light" || q === "dark") localStorage.setItem("dsmai-theme-choice", q);
+    var t = localStorage.getItem("dsmai-theme-choice");
+    if (t) document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="https://www.aravpanwar.com/" aria-label="Arav Panwar, home" title="Arav Panwar">
+    <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" fill="#1e4a33"/><text x="16" y="23" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#f6f1e4">A<tspan fill="#d9a441">P</tspan></text></svg>
+  </a>
+  <h1>Dependency Structure of Modern AI</h1>
+  <div class="tools">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search concepts" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="false" aria-controls="results" aria-label="Search concepts">
+      <kbd>/</kbd>
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-view="map" class="on" aria-pressed="true">Map</button>
+      <button type="button" data-view="index" aria-pressed="false">Index</button>
+    </div>
+    <a class="icon gh" href="https://github.com/aravpanwar/dsmai" target="_blank" rel="noopener" aria-label="Source on GitHub" title="Source on GitHub">
+      <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span>
+    </a>
+  </div>
+</header>
+
+<main class="stage" id="stage">
+  <div class="lanes" id="lanes" aria-hidden="true"></div>
+  <div class="canvas">
+    <canvas id="edges" aria-hidden="true"></canvas>
+    <svg id="map" role="img" aria-label="Layered dependency map of AI concepts">
+      <g id="viewport"></g>
+    </svg>
+  </div>
+
+  <div class="legend" id="legend">
+    <div class="keys">
+      <span class="key up">Made on</span>
+      <span class="key down">Leads to</span>
+    </div>
+    <div class="mode" role="group" aria-label="Trace depth">
+      <button type="button" data-mode="full" class="on" aria-pressed="true">Full lineage</button>
+      <button type="button" data-mode="direct" aria-pressed="false">Direct only</button>
+    </div>
+    <button type="button" class="tbtn" id="timeBtn" aria-pressed="false">Timeline</button>
+    <p class="hint">Hover to trace, click to pin, shift-click a second concept for the path between them. Arrow keys move around.</p>
+  </div>
+
+  <div class="timeline" id="timeline" hidden>
+    <button type="button" class="play" id="play" aria-label="Play">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="i-play" d="M4 2.5v11l9-5.5z" fill="currentColor"/><path class="i-pause" d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg>
+    </button>
+    <div class="track">
+      <input type="range" id="era" min="0" max="1000" step="any" value="1000" aria-label="Year">
+      <div class="ticks" aria-hidden="true"><span style="left:0">1940</span><span style="left:30%">1990</span><span style="left:60%">2010</span><span style="left:100%">now</span></div>
+    </div>
+    <output id="eraOut" for="era">2026</output>
+    <button type="button" class="x" id="eraClose" aria-label="Close timeline">&times;</button>
+  </div>
+
+  <p class="caption" id="caption" hidden></p>
+  <a class="embed-link" id="full" href="./" target="_blank" rel="noopener">Open the full map &rarr;</a>
+
+  <div class="zoom" role="group" aria-label="Zoom">
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+    <button type="button" data-zoom="fit" aria-label="Fit the whole map">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </div>
+
+  <aside class="panel" id="panel" aria-live="polite">
+    <button type="button" class="grip" id="grip" aria-expanded="false" aria-label="Show details"></button>
+    <button type="button" class="close" id="close" aria-label="Close">&times;</button>
+    <div id="detail"></div>
+  </aside>
+
+  <section class="index" id="index" hidden aria-label="Index of concepts"></section>
+</main>
+
+<noscript><p class="nojs">This map needs JavaScript to draw.</p></noscript>
+<script src="assets/js/data.js?v=18"></script>
+<script src="assets/js/map.js?v=20"></script>
+
+<!-- Visit counts: GoatCounter, no cookies, no personal data. The account is
+     shared with other sites, so pages are counted under this host's name. -->
+
+
+</body>
+</html>

@@ -680,6 +680,9 @@
   // #overview · #map · #map/<lane> · #skill/<id> · #skill/<id>/guide (knowledge map open)
   const layoutEl = $("#layout");
   const ovWrap = $("#ov-wrap");
+  const dsmaiView = $("#dsmai-view");
+  const dsmaiFrame = $("#dsmai-frame");
+  let dsmaiLoaded = false;
   let view = "";
   let mapFitted = false;
   function showView(v) {
@@ -688,9 +691,18 @@
     layoutEl.dataset.view = v;
     ovWrap.hidden = v !== "overview";
     wrap.hidden = v !== "map";
+    dsmaiView.hidden = v !== "dsmai";
     $("#tab-overview").setAttribute("aria-pressed", String(v === "overview"));
     $("#tab-map").setAttribute("aria-pressed", String(v === "map"));
+    $("#tab-dsmai").setAttribute("aria-pressed", String(v === "dsmai"));
+    $("#btn-fit").hidden = v === "dsmai";
+    $("#route-select").hidden = v === "dsmai";
     if (v === "overview") { panel.hidden = true; Overview.show(); return; }
+    if (v === "dsmai") {
+      panel.hidden = true;
+      if (!dsmaiLoaded) { dsmaiLoaded = true; dsmaiFrame.src = "./dsmai/index.html?embed"; }
+      return;
+    }
     if (selected) panel.hidden = false;
     if (!mapFitted) { mapFitted = true; fit(false); }
   }
@@ -709,6 +721,8 @@
     } else if (v === "map") {
       showView("map");
       if (LANE.has(arg)) { mapFitted = true; focusLaneInMap(arg); }
+    } else if (v === "dsmai") {
+      showView("dsmai");
     } else showView("overview");
   }
   const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
@@ -716,11 +730,13 @@
   window.addEventListener("hashchange", route);
   $("#tab-overview").addEventListener("click", () => go("#overview"));
   $("#tab-map").addEventListener("click", () => go(selected ? `#skill/${selected}` : "#map"));
+  $("#tab-dsmai").addEventListener("click", () => go("#dsmai"));
   const Overview = window.SkillTreeOverview;
   const Guide = window.SkillTreeGuide;
   $("#skip-link").addEventListener("click", () => {
     const target = view === "overview"
       ? document.querySelector(".region .rg-main")
+      : view === "dsmai" ? dsmaiFrame
       : (selected && cards.get(selected)) || [...cards.values()].find((c) => !c.hidden && c.classList.contains("avail"));
     target?.focus();
   });
@@ -842,6 +858,49 @@
   });
   function closeSideOnNarrow() { if (narrow()) { side.classList.remove("open"); sideBtn.setAttribute("aria-expanded", "false"); } }
   function openSideOnNarrow() { if (narrow()) { side.classList.add("open"); sideBtn.setAttribute("aria-expanded", "true"); } }
+
+  const OV_HEAD_KEY = "cs-math-skilltree/ov-head-collapsed";
+  const SIDE_KEY = "cs-math-skilltree/side-collapsed";
+  const ovHead = $("#ov-head");
+  const ovHeadBtn = $("#btn-ov-head");
+  const sideCollapseBtn = $("#btn-side-collapse");
+  const readFlag = (key) => { try { return localStorage.getItem(key) === "1"; } catch { return false; } };
+  const writeFlag = (key, val) => { try { localStorage.setItem(key, val ? "1" : "0"); } catch { /* ignore */ } };
+  function setOvHeadCollapsed(collapsed, refit = false) {
+    ovHead.hidden = collapsed;
+    ovHead.inert = collapsed;
+    ovHeadBtn.textContent = collapsed ? "▼" : "▲";
+    ovHeadBtn.setAttribute("aria-expanded", String(!collapsed));
+    const lbl = collapsed ? "Expand overview header" : "Collapse overview header";
+    ovHeadBtn.setAttribute("aria-label", lbl);
+    ovHeadBtn.title = lbl;
+    if (refit && view === "overview") Overview.fit();
+  }
+  function setSideCollapsed(collapsed, refit = false) {
+    layoutEl.classList.toggle("side-collapsed", collapsed);
+    side.inert = !narrow() && collapsed;
+    sideCollapseBtn.textContent = collapsed ? "▶" : "◀";
+    sideCollapseBtn.setAttribute("aria-expanded", String(!collapsed));
+    const lbl = collapsed ? "Expand study plan sidebar" : "Collapse study plan sidebar";
+    sideCollapseBtn.setAttribute("aria-label", lbl);
+    sideCollapseBtn.title = lbl;
+    if (refit && view === "overview") Overview.fit();
+  }
+  setOvHeadCollapsed(readFlag(OV_HEAD_KEY));
+  setSideCollapsed(readFlag(SIDE_KEY));
+  ovHeadBtn.addEventListener("click", () => {
+    const next = !ovHead.hidden;
+    writeFlag(OV_HEAD_KEY, next);
+    setOvHeadCollapsed(next, true);
+  });
+  sideCollapseBtn.addEventListener("click", () => {
+    const next = !layoutEl.classList.contains("side-collapsed");
+    writeFlag(SIDE_KEY, next);
+    setSideCollapsed(next, true);
+  });
+  window.addEventListener("resize", () => {
+    side.inert = !narrow() && layoutEl.classList.contains("side-collapsed");
+  });
 
   // ── toast ─────────────────────────────────────────────────────────
   const toastEl = $("#toast");

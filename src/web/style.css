@@ -163,6 +163,20 @@ a { color: var(--accent); }
 
 /* ── layout ── */
 .layout { flex: 1; display: flex; min-height: 0; position: relative; }
+.peek-btn {
+  background: var(--surface); color: var(--text-2); border: 1px solid var(--line); cursor: pointer;
+  display: inline-grid; place-items: center; padding: 0; line-height: 1; font-size: 10px;
+  box-shadow: var(--shadow-sm); z-index: 25;
+}
+.peek-btn:hover { color: var(--text); background: var(--surface-2); border-color: var(--line-strong); }
+.peek-side {
+  position: absolute; left: 300px; top: 50%; transform: translateY(-50%);
+  width: 24px; height: 48px; border-left: 0; border-radius: 0 8px 8px 0;
+}
+.layout.side-collapsed .peek-side { left: 0; border-left: 1px solid var(--line); }
+@media (min-width: 901px) {
+  .layout.side-collapsed .side { display: none; }
+}
 .side {
   width: 300px; flex: none; overflow-y: auto; background: var(--surface); border-right: 1px solid var(--line);
   padding: 16px 14px 22px; display: flex; flex-direction: column; gap: 20px;
@@ -205,6 +219,16 @@ a { color: var(--accent); }
 .lg-ext { width: 26px; flex: none; display: inline-flex; gap: 3px; justify-content: center; }
 .lg-ext i { width: 7px; height: 7px; border-radius: 50%; }
 
+.dsmai-view { flex: 1; min-width: 0; position: relative; display: flex; flex-direction: column; background: #0f1612; }
+.dsmai-frame { flex: 1; width: 100%; height: 100%; border: 0; display: block; }
+.dsmai-attr {
+  position: absolute; top: 10px; right: 12px; z-index: 10;
+  background: rgba(15, 22, 18, .88); color: #d5ded7; border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 999px; padding: 4px 11px; font-size: 11.5px; display: inline-flex; gap: 5px; align-items: center;
+}
+.dsmai-attr a { color: #d9a441; text-decoration: none; }
+.dsmai-attr a:hover { text-decoration: underline; }
+
 /* ── overview ── */
 .ov-wrap {
   flex: 1; min-width: 0; display: flex; flex-direction: column;
@@ -212,7 +236,9 @@ a { color: var(--accent); }
   background-image: radial-gradient(var(--grid) 1px, transparent 1.2px);
   background-size: 22px 22px;
 }
-.ov-head { display: flex; gap: 24px; align-items: flex-end; justify-content: space-between; padding: 18px 26px 6px; }
+.ov-head { display: flex; gap: 24px; align-items: flex-end; justify-content: space-between; padding: 14px 26px 10px; border-bottom: 1px solid var(--line); }
+.ov-head-bar { display: flex; justify-content: center; height: 0; position: relative; z-index: 25; }
+.peek-top { width: 48px; height: 24px; border-top: 0; border-radius: 0 0 8px 8px; margin-top: -1px; }
 .ov-title { font-size: 21px; letter-spacing: .01em; }
 .ov-sub { margin: 4px 0 0; color: var(--text-2); max-width: 780px; font-size: 13.5px; }
 .ov-legend { list-style: none; margin: 0; padding: 0; display: flex; gap: 14px; font-size: 12.5px; color: var(--text-2); flex-wrap: wrap; flex: none; }
@@ -222,7 +248,7 @@ a { color: var(--accent); }
 .mini-key.avail { background: var(--accent); }
 .road-key { width: 26px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, #2f7fd1, #1f9d74); opacity: .7; }
 .ov-axis {
-  display: flex; align-items: center; gap: 10px; margin: 6px 26px 0; font-size: 12px; font-weight: 600; color: var(--text-2);
+  display: flex; align-items: center; gap: 10px; margin: 12px 26px 0; font-size: 12px; font-weight: 600; color: var(--text-2);
 }
 .ov-axis i { flex: 1; height: 0; border-top: 1.5px dashed var(--line-strong); position: relative; }
 .ov-axis i::after {
@@ -613,6 +639,7 @@ dialog.guide[open] { display: flex; }
   .search { order: 4; flex: 1 1 100%; max-width: none; }
   .actions { margin-left: auto; }
   .only-narrow { display: inline-grid; }
+  .peek-side { display: none; }
   .side {
     position: absolute; z-index: 30; left: 0; top: 0; bottom: 0; width: min(320px, 88vw);
     transform: translateX(-100%); transition: transform .2s; box-shadow: var(--shadow-lg);
@@ -624,7 +651,7 @@ dialog.guide[open] { display: flex; }
   }
   .actions select { max-width: 130px; }
   #btn-fit { display: none; }
-  .ov-head { flex-direction: column; align-items: flex-start; padding: 14px 16px 4px; gap: 10px; }
+  .ov-head { flex-direction: column; align-items: flex-start; padding: 12px 16px 8px; gap: 10px; }
   .ov-axis { display: none; }
   .ov-scroll { padding: 10px 16px; overflow: auto; cursor: auto; touch-action: auto; }
   .ov-wrap .zoom-ctl { display: none; }

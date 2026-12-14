@@ -22,6 +22,7 @@
   <div class="seg" role="group" aria-label="View">
     <button id="tab-overview" aria-pressed="true">Overview</button>
     <button id="tab-map" aria-pressed="false">Skill Map</button>
+    <button id="tab-dsmai" aria-pressed="false">DSMAI</button>
   </div>
   <div class="progress" aria-live="polite">
     <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
@@ -96,9 +97,10 @@
       </ul>
     </section>
   </aside>
+  <button class="peek-btn peek-side" id="btn-side-collapse" type="button" aria-expanded="true" aria-controls="side" aria-label="Collapse study plan sidebar" title="Collapse study plan sidebar">◀</button>
 
   <section class="ov-wrap" id="ov-wrap" aria-labelledby="ov-title">
-    <div class="ov-head">
+    <div class="ov-head" id="ov-head">
       <div class="ov-intro">
         <h2 class="ov-title" id="ov-title">Domain Overview</h2>
         <p class="ov-sub">Each tile is a domain containing mini-cards arranged left-to-right by prerequisite step. Connecting roads show required prerequisites from left domains to right domains; thicker lines mean more dependencies. <b>Start from the leftmost column</b> and click a tile to enter its skill map.</p>
@@ -109,6 +111,9 @@
         <li><span class="mini-key locked"></span>Locked</li>
         <li><span class="road-key"></span>Cross-domain required prerequisites</li>
       </ul>
+    </div>
+    <div class="ov-head-bar">
+      <button class="peek-btn peek-top" id="btn-ov-head" type="button" aria-expanded="true" aria-controls="ov-head" aria-label="Collapse overview header" title="Collapse overview header">▲</button>
     </div>
     <div class="ov-axis" aria-hidden="true"><span>Foundations</span><i></i><span>Intermediate</span><i></i><span>Advanced</span></div>
     <div class="ov-scroll">
@@ -139,6 +144,16 @@
     <div class="zoom-ctl" role="group" aria-label="Zoom">
       <button class="icon-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
       <button class="icon-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
+    </div>
+  </section>
+
+  <section class="dsmai-view" id="dsmai-view" hidden aria-label="Dependency Structure of Modern AI">
+    <iframe class="dsmai-frame" id="dsmai-frame" title="Dependency Structure of Modern AI (DSMAI)"></iframe>
+    <div class="dsmai-attr">
+      <span>DSMAI by Arav Panwar ·</span>
+      <a href="https://dsmai.aravpanwar.com/" target="_blank" rel="noopener noreferrer">Live Site</a>
+      <span>·</span>
+      <a href="https://github.com/aravpanwar/dsmai" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </section>
 
