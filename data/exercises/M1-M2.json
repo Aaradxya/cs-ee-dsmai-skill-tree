@@ -1,107 +1,261 @@
 [
   {
-    "id": "M.1.1", "level": "D1", "time_min": 35,
-    "question": "(1) 求极限：a) lim(n→∞) (3n² − n)/(2n² + 5)；b) lim(x→0) sin(3x)/x；c) lim(x→0) (√(1+x) − 1)/x。\n(2) 当 x→0 时，比较无穷小 1 − cos x 与 x² 的阶（求 lim(x→0) (1 − cos x)/x²）。\n(3) 设 f(x) = (x² − 4)/(x − 2)（x ≠ 2），f(2) = a。a 取何值时 f 在 x = 2 处连续？\n(4) 用介值定理说明方程 x³ + x − 1 = 0 在 (0, 1) 内至少有一个根；再说明 f(x) = 1/x 在 (0, 1] 上没有最大值，为什么不违反闭区间上的最值定理。",
-    "answer": "(1) a) 分子分母同除以 n²，得 3/2；b) sin(3x)/x = 3·sin(3x)/(3x) → 3；c) 分子有理化：(√(1+x) − 1)/x = 1/(√(1+x) + 1) → 1/2。\n(2) 1 − cos x = 2sin²(x/2)，比值 → 2·(1/2)² = 1/2，极限是非零常数，所以两者是同阶无穷小（1 − cos x ~ x²/2）。\n(3) x ≠ 2 时 f(x) = x + 2，极限为 4，所以 a = 4。\n(4) 令 g(x) = x³ + x − 1，g 连续，g(0) = −1 < 0，g(1) = 1 > 0，由介值定理存在 c ∈ (0,1) 使 g(c) = 0。最值定理要求闭区间 [a, b]（有界闭集）上的连续函数；(0, 1] 不是闭区间，x→0⁺ 时 1/x → +∞，所以没有最大值并不矛盾。",
-    "covers": ["数列与函数极限", "等价无穷小与阶的比较", "连续性", "闭区间上连续函数的性质"],
+    "id": "M.1.1",
+    "level": "D1",
+    "time_min": 35,
+    "question": "(1) Evaluate the limits: a) lim(n→∞) (3n² − n)/(2n² + 5); b) lim(x→0) sin(3x)/x; c) lim(x→0) (√(1+x) − 1)/x.\n(2) As x→0, compare the order of the infinitesimals 1 − cos x and x² (compute lim(x→0) (1 − cos x)/x²).\n(3) Let f(x) = (x² − 4)/(x − 2) for x ≠ 2, and f(2) = a. For what value of a is f continuous at x = 2?\n(4) Use the Intermediate Value Theorem to show that x³ + x − 1 = 0 has at least one root in (0, 1); then explain why f(x) = 1/x has no maximum on (0, 1] without violating the Extreme Value Theorem on closed intervals.",
+    "answer": "(1) a) Divide numerator and denominator by n² to get 3/2; b) sin(3x)/x = 3·sin(3x)/(3x) → 3; c) Rationalize the numerator: (√(1+x) − 1)/x = 1/(√(1+x) + 1) → 1/2.\n(2) 1 − cos x = 2sin²(x/2), so the ratio → 2·(1/2)² = 1/2, a nonzero constant; therefore they are infinitesimals of the same order (1 − cos x ~ x²/2).\n(3) For x ≠ 2, f(x) = x + 2, whose limit is 4, so a = 4.\n(4) Let g(x) = x³ + x − 1; g is continuous with g(0) = −1 < 0 and g(1) = 1 > 0, so by the Intermediate Value Theorem there exists c ∈ (0,1) with g(c) = 0. The Extreme Value Theorem requires a continuous function on a closed interval [a, b] (a bounded closed set); (0, 1] is not closed, and 1/x → +∞ as x→0⁺, so having no maximum is no contradiction.",
+    "covers": [
+      "Limits of Sequences and Functions",
+      "Equivalent Infinitesimals and Order Comparison",
+      "Continuity",
+      "Properties of Continuous Functions on Closed Intervals"
+    ],
     "uses_prereqs": []
   },
   {
-    "id": "M.1.2", "level": "D1", "time_min": 40,
-    "question": "(1) 求导：a) y = x³e^(2x)；b) y = ln(1 + x²)；c) y = sin(x²)。\n(2) 求 y = x³ − 3x 的单调区间和极值。\n(3) 对 f(x) = x² 在 [1, 3] 上验证拉格朗日中值定理，求出定理中的 ξ。\n(4) 写出 eˣ 在 x = 0 处的 3 阶泰勒多项式 P₃(x)，用它估算 e^0.1，并用拉格朗日余项给出误差上界（可用 e^0.1 < 1.2）。",
-    "answer": "(1) a) y′ = 3x²e^(2x) + 2x³e^(2x) = x²(2x + 3)e^(2x)；b) y′ = 2x/(1 + x²)；c) y′ = 2x·cos(x²)。\n(2) y′ = 3x² − 3 = 0 ⇒ x = ±1。y′ > 0 于 (−∞, −1) 与 (1, +∞)，单调递增；y′ < 0 于 (−1, 1)，单调递减。x = −1 处极大值 y = 2，x = 1 处极小值 y = −2。\n(3) [f(3) − f(1)]/(3 − 1) = (9 − 1)/2 = 4 = f′(ξ) = 2ξ，ξ = 2 ∈ (1, 3)。\n(4) P₃(x) = 1 + x + x²/2 + x³/6，P₃(0.1) = 1 + 0.1 + 0.005 + 0.000167 ≈ 1.105167。余项 R₃ = e^ξ·x⁴/4!（0 < ξ < 0.1），|R₃| ≤ 1.2 × 0.1⁴/24 = 5×10⁻⁶。（真实值 e^0.1 ≈ 1.105171，误差约 4.3×10⁻⁶，在上界内。）",
-    "covers": ["求导法则与链式法则", "用导数判断单调性与极值", "微分中值定理", "泰勒公式与局部近似"],
-    "uses_prereqs": ["M.1.1"]
+    "id": "M.1.2",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Differentiate: a) y = x³e^(2x); b) y = ln(1 + x²); c) y = sin(x²).\n(2) Find the intervals of monotonicity and local extrema of y = x³ − 3x.\n(3) Verify Lagrange's Mean Value Theorem for f(x) = x² on [1, 3] and find the value of ξ in the theorem.\n(4) Write the 3rd-order Taylor polynomial P₃(x) of eˣ at x = 0, use it to approximate e^0.1, and give an error upper bound using the Lagrange remainder (you may use e^0.1 < 1.2).",
+    "answer": "(1) a) y′ = 3x²e^(2x) + 2x³e^(2x) = x²(2x + 3)e^(2x); b) y′ = 2x/(1 + x²); c) y′ = 2x·cos(x²).\n(2) y′ = 3x² − 3 = 0 ⇒ x = ±1. y′ > 0 on (−∞, −1) and (1, +∞) (strictly increasing); y′ < 0 on (−1, 1) (strictly decreasing). Local maximum y = 2 at x = −1, local minimum y = −2 at x = 1.\n(3) [f(3) − f(1)]/(3 − 1) = (9 − 1)/2 = 4 = f′(ξ) = 2ξ, giving ξ = 2 ∈ (1, 3).\n(4) P₃(x) = 1 + x + x²/2 + x³/6, P₃(0.1) = 1 + 0.1 + 0.005 + 0.000167 ≈ 1.105167. Remainder R₃ = e^ξ·x⁴/4! (0 < ξ < 0.1), |R₃| ≤ 1.2 × 0.1⁴/24 = 5×10⁻⁶. (The true value is e^0.1 ≈ 1.105171, an error of about 4.3×10⁻⁶, within the bound.)",
+    "covers": [
+      "Differentiation Rules and the Chain Rule",
+      "Determining Monotonicity and Extrema via Derivatives",
+      "Mean Value Theorem",
+      "Taylor's Formula and Local Approximation"
+    ],
+    "uses_prereqs": [
+      "M.1.1"
+    ]
   },
   {
-    "id": "M.1.3", "level": "D1", "time_min": 35,
-    "question": "(1) 求不定积分：a) ∫ x·eˣ dx；b) ∫ 2x/(1 + x²) dx。\n(2) 用牛顿–莱布尼茨公式计算 ∫₀^π sin x dx，并说明它的几何意义。\n(3) 设 F(x) = ∫₀^(x²) e^(−t²) dt，求 F′(x)。\n(4) 判断下列反常积分是否收敛，收敛时求值：a) ∫₁^∞ 1/x² dx；b) ∫₁^∞ 1/x dx；c) ∫₀¹ 1/√x dx。",
-    "answer": "(1) a) 分部积分：u = x，dv = eˣdx，得 x·eˣ − eˣ + C = (x − 1)eˣ + C；b) 令 u = 1 + x²，du = 2x dx，得 ln(1 + x²) + C。\n(2) ∫₀^π sin x dx = [−cos x]₀^π = 1 + 1 = 2，是曲线 y = sin x 与 x 轴在 [0, π] 之间的面积。\n(3) 由微积分基本定理和链式法则：F′(x) = e^(−(x²)²)·2x = 2x·e^(−x⁴)。\n(4) a) [−1/x]₁^∞ = 1，收敛；b) [ln x]₁^∞ = ∞，发散；c) [2√x]₀¹ = 2，收敛（瑕积分）。",
-    "covers": ["不定积分：分部与换元", "定积分与牛顿–莱布尼茨公式", "微积分基本定理（变上限积分求导）", "反常积分"],
-    "uses_prereqs": ["M.1.2"]
+    "id": "M.1.3",
+    "level": "D1",
+    "time_min": 35,
+    "question": "(1) Find the indefinite integrals: a) ∫ x·eˣ dx; b) ∫ 2x/(1 + x²) dx.\n(2) Evaluate ∫₀^π sin x dx using the Newton–Leibniz formula and explain its geometric meaning.\n(3) Let F(x) = ∫₀^(x²) e^(−t²) dt; find F′(x).\n(4) Determine whether the following improper integrals converge, and evaluate those that do: a) ∫₁^∞ 1/x² dx; b) ∫₁^∞ 1/x dx; c) ∫₀¹ 1/√x dx.",
+    "answer": "(1) a) Integration by parts: u = x, dv = eˣdx, yielding x·eˣ − eˣ + C = (x − 1)eˣ + C; b) Let u = 1 + x², du = 2x dx, yielding ln(1 + x²) + C.\n(2) ∫₀^π sin x dx = [−cos x]₀^π = 1 + 1 = 2, representing the area between the curve y = sin x and the x-axis over [0, π].\n(3) By the Fundamental Theorem of Calculus and the chain rule: F′(x) = e^(−(x²)²)·2x = 2x·e^(−x⁴).\n(4) a) [−1/x]₁^∞ = 1, convergent; b) [ln x]₁^∞ = ∞, divergent; c) [2√x]₀¹ = 2, convergent (improper integral at an unbounded integrand).",
+    "covers": [
+      "Indefinite Integrals: Integration by Parts and Substitution",
+      "Definite Integrals and the Newton–Leibniz Formula",
+      "Fundamental Theorem of Calculus (Differentiating Variable-Limit Integrals)",
+      "Improper Integrals"
+    ],
+    "uses_prereqs": [
+      "M.1.2"
+    ]
   },
   {
-    "id": "M.1.4.1", "level": "D1", "time_min": 60,
-    "question": "(1) f(x, y) = x²y + e^(xy)，求 f_x、f_y 和 f_xy。\n(2) 写出 z = x² + y² 在点 (1, 2) 处的全微分 dz，用它近似计算 1.02² + 1.97²，并与精确值比较。\n(3) f(x, y, z) = x²y + yz³，求 ∇f(1, 2, 1)。f 在该点沿哪个方向增长最快？最大变化率是多少？\n(4) 方程 x² + y² + z² = 3 在点 (1, 1, 1) 附近确定隐函数 z = z(x, y)，用隐函数求导法求该点处的 ∂z/∂x 与 ∂z/∂y。\n(5) 设 g(u, v) = (u + v, uv)，h(x, y) = x² + y²。用矩阵形式的链式法则 D(h∘g) = Dh·Dg 求 ∂(h∘g)/∂u 和 ∂(h∘g)/∂v，再把 g 直接代入 h 求偏导验证。\n(6) 设 f(x, y) = x³ − 3x + y² − 2y，求所有临界点。\n(7) 对 (6) 中的 f 写出 Hessian 矩阵，判别每个临界点是极大值、极小值还是鞍点，并求出对应的函数值。",
-    "answer": "(1) f_x = 2xy + y·e^(xy)；f_y = x² + x·e^(xy)；f_xy = ∂(f_x)/∂y = 2x + e^(xy) + xy·e^(xy)。\n(2) dz = 2x dx + 2y dy，在 (1, 2) 处 dx = 0.02、dy = −0.03：dz = 2(0.02) + 4(−0.03) = −0.08，近似值 5 − 0.08 = 4.92；精确值 1.0404 + 3.8809 = 4.9213，误差约 0.0013。\n(3) ∇f = (2xy, x² + z³, 3yz²)，在 (1, 2, 1) 处为 (4, 2, 6)。沿梯度方向 (4, 2, 6)/|(4, 2, 6)| 增长最快，最大变化率 |∇f| = √56 = 2√14 ≈ 7.48。\n(4) 设 F = x² + y² + z² − 3，∂z/∂x = −F_x/F_z = −x/z = −1，∂z/∂y = −y/z = −1。\n(5) Dh = [2x, 2y]，Dg = [[1, 1], [v, u]]。D(h∘g) = [2x + 2yv, 2x + 2yu]，代入 x = u + v、y = uv：∂/∂u = 2u + 2v + 2uv²，∂/∂v = 2u + 2v + 2u²v。验证：h∘g = (u + v)² + u²v²，∂/∂u = 2(u + v) + 2uv²，∂/∂v = 2(u + v) + 2u²v，一致。\n(6) f_x = 3x² − 3 = 0 ⇒ x = ±1；f_y = 2y − 2 = 0 ⇒ y = 1。临界点 (1, 1)、(−1, 1)。\n(7) H = [[6x, 0], [0, 2]]。(1, 1)：H = [[6, 0], [0, 2]] 正定 ⇒ 局部极小，f = −3。(−1, 1)：H = [[−6, 0], [0, 2]] 不定（det < 0）⇒ 鞍点，f = 1。",
-    "covers": ["偏导数与混合偏导", "全微分与线性近似", "梯度与最速上升方向", "隐函数求导", "雅可比矩阵与多元链式法则", "Hessian 矩阵与极值判别"],
-    "uses_prereqs": ["M.1.2", "M.3.1"]
+    "id": "M.1.4.1",
+    "level": "D1",
+    "time_min": 60,
+    "question": "(1) Given f(x, y) = x²y + e^(xy), find f_x, f_y, and f_xy.\n(2) Write the total differential dz of z = x² + y² at the point (1, 2), use it to approximate 1.02² + 1.97², and compare with the exact value.\n(3) Given f(x, y, z) = x²y + yz³, find ∇f(1, 2, 1). In which direction does f increase fastest at this point? What is the maximum rate of change?\n(4) The equation x² + y² + z² = 3 implicitly defines z = z(x, y) near the point (1, 1, 1). Use implicit differentiation to find ∂z/∂x and ∂z/∂y at this point.\n(5) Let g(u, v) = (u + v, uv) and h(x, y) = x² + y². Use the matrix chain rule D(h∘g) = Dh·Dg to find ∂(h∘g)/∂u and ∂(h∘g)/∂v, then substitute g directly into h and take partial derivatives to verify.\n(6) Let f(x, y) = x³ − 3x + y² − 2y; find all critical points.\n(7) For f in (6), write the Hessian matrix, classify each critical point as a local maximum, local minimum, or saddle point, and find the corresponding function values.",
+    "answer": "(1) f_x = 2xy + y·e^(xy); f_y = x² + x·e^(xy); f_xy = ∂(f_x)/∂y = 2x + e^(xy) + xy·e^(xy).\n(2) dz = 2x dx + 2y dy; at (1, 2) with dx = 0.02 and dy = −0.03: dz = 2(0.02) + 4(−0.03) = −0.08, approximate value 5 − 0.08 = 4.92; exact value 1.0404 + 3.8809 = 4.9213, error about 0.0013.\n(3) ∇f = (2xy, x² + z³, 3yz²), which at (1, 2, 1) is (4, 2, 6). It increases fastest in the gradient direction (4, 2, 6)/|(4, 2, 6)|, with maximum rate of change |∇f| = √56 = 2√14 ≈ 7.48.\n(4) Let F = x² + y² + z² − 3; then ∂z/∂x = −F_x/F_z = −x/z = −1 and ∂z/∂y = −y/z = −1.\n(5) Dh = [2x, 2y], Dg = [[1, 1], [v, u]]. D(h∘g) = [2x + 2yv, 2x + 2yu]; substituting x = u + v and y = uv gives ∂/∂u = 2u + 2v + 2uv² and ∂/∂v = 2u + 2v + 2u²v. Verification: h∘g = (u + v)² + u²v², so ∂/∂u = 2(u + v) + 2uv² and ∂/∂v = 2(u + v) + 2u²v, matching.\n(6) f_x = 3x² − 3 = 0 ⇒ x = ±1; f_y = 2y − 2 = 0 ⇒ y = 1. Critical points: (1, 1) and (−1, 1).\n(7) H = [[6x, 0], [0, 2]]. At (1, 1): H = [[6, 0], [0, 2]] is positive definite ⇒ local minimum, f = −3. At (−1, 1): H = [[−6, 0], [0, 2]] is indefinite (det < 0) ⇒ saddle point, f = 1.",
+    "covers": [
+      "Partial derivatives and mixed partial derivatives",
+      "Total differential and linear approximation",
+      "Gradient and direction of steepest ascent",
+      "Implicit differentiation",
+      "Jacobian matrix and multivariable chain rule",
+      "Hessian matrix and extremum classification"
+    ],
+    "uses_prereqs": [
+      "M.1.2",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.1.4.4", "level": "D1", "time_min": 60,
-    "question": "(1) D 由 y = x² 与 y = x 围成。分别按“先 y 后 x”和“先 x 后 y”写出累次积分，计算 ∬_D x dA 并核对两种次序结果一致。\n(2) 用极坐标计算 ∬_{x²+y²≤4} e^(−(x²+y²)) dA，并说明 dA = r dr dθ 里的 r 从哪里来。\n(3) 计算 ∭_E z dV，E：0 ≤ x ≤ 1，0 ≤ y ≤ 1，0 ≤ z ≤ x + y。\n(4) F = (y, x)。计算沿曲线 r(t) = (t, t²)，0 ≤ t ≤ 1 的线积分 ∫_C F·dr；判断 F 是否为保守场，若是，求势函数并用它验证结果。\n(5) F = (x²y, xy², z)，求 div F 和 curl F。\n(6) 用高斯散度定理求 F = (x, y, z) 穿过单位球面（外法向）的通量。",
-    "answer": "(1) D：0 ≤ x ≤ 1，x² ≤ y ≤ x。先 y 后 x：∫₀¹ ∫_{x²}^{x} x dy dx = ∫₀¹ (x² − x³) dx = 1/3 − 1/4 = 1/12。先 x 后 y：0 ≤ y ≤ 1，y ≤ x ≤ √y，∫₀¹ ∫_y^{√y} x dx dy = ∫₀¹ (y − y²)/2 dy = (1/2)(1/2 − 1/3) = 1/12。\n(2) ∫₀^{2π} ∫₀² e^(−r²) r dr dθ = 2π · [−e^(−r²)/2]₀² = π(1 − e^(−4)) ≈ 3.084。r 是极坐标变换的雅可比行列式 |det J| = r：小矩形 dr × dθ 映到面积约 r dr dθ 的小扇形。\n(3) ∫₀¹ ∫₀¹ (x + y)²/2 dy dx = (1/2)(1/3 + 2·1/4 + 1/3) = 7/12。\n(4) r′(t) = (1, 2t)，F(r(t)) = (t², t)，F·r′ = t² + 2t² = 3t²，积分 = 1。∂Q/∂x − ∂P/∂y = 1 − 1 = 0，在全平面上 F 是保守场，势函数 φ = xy，φ(1, 1) − φ(0, 0) = 1，一致。\n(5) div F = 2xy + 2xy + 1 = 4xy + 1；curl F = (∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y) = (0, 0, y² − x²)。\n(6) div F = 3，通量 = ∭ 3 dV = 3 × (4/3)π = 4π。",
-    "covers": ["交换积分次序与区域描述", "极坐标换元与雅可比行列式", "三重积分", "第二型曲线积分与保守场", "散度与旋度", "高斯散度定理"],
-    "uses_prereqs": ["M.1.3", "M.1.4.1"]
+    "id": "M.1.4.4",
+    "level": "D1",
+    "time_min": 60,
+    "question": "(1) D is bounded by y = x² and y = x. Write the iterated integrals in both \"dy dx\" and \"dx dy\" orders, compute ∬_D x dA, and verify that both orders give the same result.\n(2) Use polar coordinates to compute ∬_{x²+y²≤4} e^(−(x²+y²)) dA, and explain where the factor r in dA = r dr dθ comes from.\n(3) Compute ∭_E z dV, where E: 0 ≤ x ≤ 1, 0 ≤ y ≤ 1, 0 ≤ z ≤ x + y.\n(4) F = (y, x). Compute the line integral ∫_C F·dr along the curve r(t) = (t, t²), 0 ≤ t ≤ 1; determine whether F is a conservative field, and if so, find a potential function and use it to verify the result.\n(5) F = (x²y, xy², z); find div F and curl F.\n(6) Use the Gauss divergence theorem to find the flux of F = (x, y, z) across the unit sphere (with outward normal).",
+    "answer": "(1) D: 0 ≤ x ≤ 1, x² ≤ y ≤ x. dy dx order: ∫₀¹ ∫_{x²}^{x} x dy dx = ∫₀¹ (x² − x³) dx = 1/3 − 1/4 = 1/12. dx dy order: 0 ≤ y ≤ 1, y ≤ x ≤ √y, ∫₀¹ ∫_y^{√y} x dx dy = ∫₀¹ (y − y²)/2 dy = (1/2)(1/2 − 1/3) = 1/12.\n(2) ∫₀^{2π} ∫₀² e^(−r²) r dr dθ = 2π · [−e^(−r²)/2]₀² = π(1 − e^(−4)) ≈ 3.084. r is the Jacobian determinant |det J| = r of the polar coordinate transformation: a small rectangle dr × dθ maps to a small polar sector of area approximately r dr dθ.\n(3) ∫₀¹ ∫₀¹ (x + y)²/2 dy dx = (1/2)(1/3 + 2·1/4 + 1/3) = 7/12.\n(4) r′(t) = (1, 2t), F(r(t)) = (t², t), F·r′ = t² + 2t² = 3t², so the integral is 1. ∂Q/∂x − ∂P/∂y = 1 − 1 = 0, so F is conservative on the entire plane with potential function φ = xy; φ(1, 1) − φ(0, 0) = 1, consistent.\n(5) div F = 2xy + 2xy + 1 = 4xy + 1; curl F = (∂R/∂y − ∂Q/∂z, ∂P/∂z − ∂R/∂x, ∂Q/∂x − ∂P/∂y) = (0, 0, y² − x²).\n(6) div F = 3, flux = ∭ 3 dV = 3 × (4/3)π = 4π.",
+    "covers": [
+      "Changing order of integration and region description",
+      "Polar coordinate substitution and Jacobian determinant",
+      "Triple integrals",
+      "Line integrals of vector fields and conservative fields",
+      "Divergence and curl",
+      "Gauss divergence theorem"
+    ],
+    "uses_prereqs": [
+      "M.1.3",
+      "M.1.4.1"
+    ]
   },
   {
-    "id": "M.1.5", "level": "D1", "time_min": 40,
-    "question": "(1) 判断收敛性：a) Σ 1/n²；b) Σ 1/n；c) Σ n/2ⁿ；d) Σ (−1)ⁿ⁺¹/n（绝对收敛还是条件收敛？）。\n(2) 求幂级数 Σ_{n≥1} xⁿ/(n·3ⁿ) 的收敛半径和收敛区间（讨论端点）。\n(3) 从 1/(1 + x) = Σ (−1)ⁿxⁿ（|x| < 1）出发，逐项积分得到 ln(1 + x) 的幂级数，并用前 3 项估算 ln 1.1。\n(4) fₙ(x) = xⁿ 在 [0, 1] 上逐点收敛到什么函数？为什么不是一致收敛？",
-    "answer": "(1) a) p = 2 > 1 的 p 级数，收敛；b) 调和级数，发散；c) 比值 (n+1)/(2n) → 1/2 < 1，收敛（和为 2）；d) 莱布尼茨判别法收敛，但 Σ|aₙ| 是调和级数发散，所以条件收敛。\n(2) |aₙ₊₁/aₙ|·|x| → |x|/3，R = 3。x = 3 时为 Σ 1/n 发散；x = −3 时为 Σ (−1)ⁿ/n 收敛。收敛区间 [−3, 3)。\n(3) ln(1 + x) = x − x²/2 + x³/3 − …（|x| < 1）。ln 1.1 ≈ 0.1 − 0.005 + 0.000333 = 0.095333（真实值 0.095310，误差 2.3×10⁻⁵，小于下一项 0.1⁴/4 = 2.5×10⁻⁵）。\n(4) 极限函数 f(x) = 0（0 ≤ x < 1），f(1) = 1。每个 fₙ 连续而极限函数不连续；一致收敛的连续函数列极限必连续，所以不是一致收敛（也可直接看 sup_{[0,1)} |xⁿ − 0| = 1 不趋于 0）。",
-    "covers": ["数项级数判别法", "绝对收敛与条件收敛", "幂级数收敛半径与区间", "逐项积分", "一致收敛"],
-    "uses_prereqs": ["M.1.2", "M.1.3"]
+    "id": "M.1.5",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Determine convergence: a) Σ 1/n²; b) Σ 1/n; c) Σ n/2ⁿ; d) Σ (−1)ⁿ⁺¹/n (absolute or conditional convergence?).\n(2) Find the radius of convergence and interval of convergence (including endpoint analysis) of the power series Σ_{n≥1} xⁿ/(n·3ⁿ).\n(3) Starting from 1/(1 + x) = Σ (−1)ⁿxⁿ (|x| < 1), integrate term by term to obtain the power series for ln(1 + x), and use the first 3 terms to approximate ln 1.1.\n(4) What function does fₙ(x) = xⁿ converge to pointwise on [0, 1]? Why is the convergence not uniform?",
+    "answer": "(1) a) p-series with p = 2 > 1, converges; b) harmonic series, diverges; c) ratio (n+1)/(2n) → 1/2 < 1, converges (sum is 2); d) converges by the Leibniz alternating series test, but Σ|aₙ| is the harmonic series which diverges, so it converges conditionally.\n(2) |aₙ₊₁/aₙ|·|x| → |x|/3, so R = 3. At x = 3 it becomes Σ 1/n, which diverges; at x = −3 it becomes Σ (−1)ⁿ/n, which converges. Interval of convergence: [−3, 3).\n(3) ln(1 + x) = x − x²/2 + x³/3 − … (|x| < 1). ln 1.1 ≈ 0.1 − 0.005 + 0.000333 = 0.095333 (true value 0.095310, error 2.3×10⁻⁵, smaller than the next term 0.1⁴/4 = 2.5×10⁻⁵).\n(4) Limit function f(x) = 0 for 0 ≤ x < 1, f(1) = 1. Each fₙ is continuous while the limit function is discontinuous; the uniform limit of a sequence of continuous functions must be continuous, so convergence is not uniform (or directly observe sup_{[0,1)} |xⁿ − 0| = 1 ↛ 0).",
+    "covers": [
+      "Convergence tests for numerical series",
+      "Absolute and conditional convergence",
+      "Radius and interval of convergence of power series",
+      "Term-by-term integration",
+      "Uniform convergence"
+    ],
+    "uses_prereqs": [
+      "M.1.2",
+      "M.1.3"
+    ]
   },
   {
-    "id": "M.1.6", "level": "D3", "time_min": 50,
-    "question": "(1) 用 ε–N 定义证明 lim(n→∞) (2n + 1)/(n + 3) = 2。\n(2) 用确界原理证明：单调递增且有上界的实数列收敛。再举一个有理数列说明这个结论在 ℚ 中不成立。\n(3) fₙ(x) = x/n，x ∈ [0, 1]。证明 fₙ 在 [0, 1] 上一致收敛到 0，并说明为什么可以交换极限与积分：lim ∫₀¹ fₙ = ∫₀¹ lim fₙ。\n(4) 定义“帐篷函数”gₙ：在 [0, 1/(2n)] 上 gₙ(x) = 2n²x，在 [1/(2n), 1/n] 上 gₙ(x) = 2n − 2n²x，其余为 0。求 lim gₙ(x)（逐点）和 lim ∫₀¹ gₙ，说明极限与积分不能交换的原因。",
-    "answer": "(1) |(2n + 1)/(n + 3) − 2| = 5/(n + 3) < 5/n。对任意 ε > 0 取 N > 5/ε，则 n ≥ N 时差 < ε。\n(2) 设 L = sup{aₙ}（由确界原理存在）。对 ε > 0，L − ε 不是上界，存在 N 使 a_N > L − ε；单调性给出 n ≥ N 时 L − ε < aₙ ≤ L，故 aₙ → L。在 ℚ 中：√2 的十进制截断 1, 1.4, 1.41, 1.414, … 单调递增、以 2 为上界，但极限 √2 ∉ ℚ——ℚ 不完备。\n(3) sup_{[0,1]} |x/n − 0| = 1/n → 0，所以一致收敛。|∫₀¹ fₙ − ∫₀¹ 0| ≤ 1 · sup|fₙ − 0| → 0，故可交换；实际 ∫₀¹ x/n dx = 1/(2n) → 0。\n(4) 对固定 x > 0，n 足够大时 1/n < x，gₙ(x) = 0；gₙ(0) = 0，所以逐点极限为 0，∫₀¹ 0 = 0。而 ∫₀¹ gₙ = 帐篷面积 = ½ · (1/n) · n = 1/2，所以 lim ∫ gₙ = 1/2 ≠ 0。收敛不是一致的（sup gₙ = n → ∞），交换的条件不满足。",
-    "covers": ["ε–N 定义", "实数完备性（确界原理）", "函数列的一致收敛", "极限与积分交换的条件"],
-    "uses_prereqs": ["M.1.3", "M.5.3"]
+    "id": "M.1.6",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Use the ε–N definition to prove lim(n→∞) (2n + 1)/(n + 3) = 2.\n(2) Use the least upper bound property to prove that a monotonically increasing sequence of real numbers bounded above converges. Give an example of a rational sequence showing this fails in ℚ.\n(3) Let fₙ(x) = x/n for x ∈ [0, 1]. Prove that fₙ converges uniformly to 0 on [0, 1], and explain why the limit and integral can be interchanged: lim ∫₀¹ fₙ = ∫₀¹ lim fₙ.\n(4) Define the \"tent function\" gₙ: on [0, 1/(2n)], gₙ(x) = 2n²x; on [1/(2n), 1/n], gₙ(x) = 2n − 2n²x; and 0 elsewhere. Find lim gₙ(x) (pointwise) and lim ∫₀¹ gₙ, and explain why the limit and integral cannot be interchanged.",
+    "answer": "(1) |(2n + 1)/(n + 3) − 2| = 5/(n + 3) < 5/n. For any ε > 0, choose N > 5/ε; then for n ≥ N the difference is < ε.\n(2) Let L = sup{aₙ} (which exists by the least upper bound property). For ε > 0, L − ε is not an upper bound, so there exists N such that a_N > L − ε; monotonicity implies L − ε < aₙ ≤ L for all n ≥ N, hence aₙ → L. In ℚ: the decimal truncations of √2, namely 1, 1.4, 1.41, 1.414, …, are monotonically increasing and bounded above by 2, but their limit √2 ∉ ℚ — ℚ is incomplete.\n(3) sup_{[0,1]} |x/n − 0| = 1/n → 0, so convergence is uniform. |∫₀¹ fₙ − ∫₀¹ 0| ≤ 1 · sup|fₙ − 0| → 0, so interchange is valid; indeed ∫₀¹ x/n dx = 1/(2n) → 0.\n(4) For fixed x > 0, once n is large enough that 1/n < x, gₙ(x) = 0; also gₙ(0) = 0, so the pointwise limit is 0 and ∫₀¹ 0 = 0. However, ∫₀¹ gₙ = area of the tent = ½ · (1/n) · n = 1/2, so lim ∫ gₙ = 1/2 ≠ 0. Convergence is not uniform (sup gₙ = n → ∞), so the condition for interchanging limit and integral is not satisfied.",
+    "covers": [
+      "ε–N definition",
+      "Completeness of the real numbers (least upper bound property)",
+      "Uniform convergence of function sequences",
+      "Conditions for interchanging limits and integrals"
+    ],
+    "uses_prereqs": [
+      "M.1.3",
+      "M.5.3"
+    ]
   },
   {
-    "id": "M.1.6.1", "level": "D3", "time_min": 50,
-    "question": "(1) X = {1, 2, 3, 4}。写出由子集族 {{1}, {2, 3}} 生成的 σ 代数（列出全部元素）。\n(2) f = 1_ℚ 是 [0, 1] 上有理数的指示函数。说明它为什么不是 Riemann 可积、却是 Lebesgue 可积，并求 ∫_{[0,1]} f dλ。\n(3) fₙ(x) = min(n, 1/√x)，x ∈ (0, 1]。说明可以用单调收敛定理，并通过计算 ∫ fₙ 求出 ∫₀¹ x^(−1/2) dλ。\n(4) 用控制收敛定理求 lim(n→∞) ∫₀¹ nx/(1 + n²x²) dx（找出控制函数）。\n(5) f(x, y) = e^(−(x+y)) 定义在 [0, ∞)² 上。说明为什么可以按任意次序做累次积分（Tonelli 定理），并求积分值。",
-    "answer": "(1) 原子是 {1}、{2, 3}、{4}，σ 代数由它们的所有并组成，共 2³ = 8 个：∅、{1}、{2,3}、{4}、{1,2,3}、{1,4}、{2,3,4}、X。\n(2) 任何划分的每个小区间里都有有理数和无理数，上和恒为 1、下和恒为 0，不 Riemann 可积。ℚ ∩ [0,1] 可数，Lebesgue 测度为 0，f 几乎处处为 0，可测且 ∫ f dλ = 0。\n(3) fₙ ≥ 0 可测，且关于 n 单调递增地趋于 x^(−1/2)。∫ fₙ = n · (1/n²) + ∫_{1/n²}^{1} x^(−1/2) dx = 1/n + 2 − 2/n = 2 − 1/n → 2，所以 ∫₀¹ x^(−1/2) = 2。\n(4) 逐点：x > 0 时 nx/(1 + n²x²) ≤ 1/(nx) → 0，x = 0 时为 0。由 2·nx ≤ 1 + n²x² 得被积函数 ≤ 1/2，常数 1/2 在 [0,1] 上可积，可作控制函数，因此极限为 ∫ 0 = 0。（直接计算：∫ = ln(1 + n²)/(2n) → 0。）\n(5) f 非负可测，Tonelli 定理保证两种次序的累次积分都等于乘积测度下的积分：∫₀^∞ e^(−x) dx · ∫₀^∞ e^(−y) dy = 1。",
-    "covers": ["σ 代数", "Lebesgue 测度与零测集", "单调收敛定理", "控制收敛定理", "乘积测度与 Tonelli 定理"],
-    "uses_prereqs": ["M.1.6"]
+    "id": "M.1.6.1",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Let X = {1, 2, 3, 4}. Write out the σ-algebra generated by the collection of subsets {{1}, {2, 3}} (list all elements).\n(2) Let f = 1_ℚ be the indicator function of the rationals on [0, 1]. Explain why it is not Riemann integrable yet is Lebesgue integrable, and find ∫_{[0,1]} f dλ.\n(3) Let fₙ(x) = min(n, 1/√x) for x ∈ (0, 1]. Explain why the Monotone Convergence Theorem applies, and find ∫₀¹ x^(−1/2) dλ by computing ∫ fₙ.\n(4) Use the Dominated Convergence Theorem to find lim(n→∞) ∫₀¹ nx/(1 + n²x²) dx (find a dominating function).\n(5) Let f(x, y) = e^(−(x+y)) be defined on [0, ∞)². Explain why iterated integration can be performed in either order (Tonelli's theorem), and compute the integral.",
+    "answer": "(1) The atoms are {1}, {2, 3}, and {4}; the σ-algebra consists of all unions of these atoms, totaling 2³ = 8 sets: ∅, {1}, {2,3}, {4}, {1,2,3}, {1,4}, {2,3,4}, X.\n(2) Every subinterval of any partition contains both rationals and irrationals, so the upper sum is always 1 and the lower sum is always 0; hence it is not Riemann integrable. ℚ ∩ [0,1] is countable, so its Lebesgue measure is 0; f = 0 almost everywhere, so it is measurable and ∫ f dλ = 0.\n(3) fₙ ≥ 0 is measurable and increases monotonically in n to x^(−1/2). ∫ fₙ = n · (1/n²) + ∫_{1/n²}^{1} x^(−1/2) dx = 1/n + 2 − 2/n = 2 − 1/n → 2, so ∫₀¹ x^(−1/2) = 2.\n(4) Pointwise: for x > 0, nx/(1 + n²x²) ≤ 1/(nx) → 0, and at x = 0 it is 0. From 2·nx ≤ 1 + n²x², the integrand is ≤ 1/2; the constant 1/2 is integrable on [0,1] and serves as a dominating function, so the limit is ∫ 0 = 0. (Direct computation: ∫ = ln(1 + n²)/(2n) → 0.)\n(5) f is nonnegative and measurable, so Tonelli's theorem guarantees that both iterated integrals equal the integral with respect to the product measure: ∫₀^∞ e^(−x) dx · ∫₀^∞ e^(−y) dy = 1.",
+    "covers": [
+      "σ-algebras",
+      "Lebesgue measure and null sets",
+      "Monotone Convergence Theorem",
+      "Dominated Convergence Theorem",
+      "Product measure and Tonelli's theorem"
+    ],
+    "uses_prereqs": [
+      "M.1.6"
+    ]
   },
   {
-    "id": "M.1.7", "level": "D3", "time_min": 50,
-    "question": "(1) 在 C[0, 1] 上，‖f‖∞ = max|f|，‖f‖₁ = ∫₀¹ |f|。证明 ‖f‖₁ ≤ ‖f‖∞；再用 fₙ(x) = xⁿ 说明这两个范数不等价。\n(2) 在 ℓ² 中，eₙ 是第 n 个坐标为 1、其余为 0 的序列。计算 ‖eₙ − eₘ‖（n ≠ m），说明 {eₙ} 有界但没有收敛子列，并说明这与有限维空间有什么不同。\n(3) T: ℓ² → ℓ²，T(x₁, x₂, x₃, …) = (x₁, x₂/2, x₃/3, …)。证明 T 有界并求 ‖T‖，求 T 的全部特征值。\n(4) 在 ℝ³（标准内积）上，线性泛函 φ(x) = 2x₁ − x₂ + 3x₃。按 Riesz 表示定理找出向量 y 使 φ(x) = ⟨x, y⟩，并求 ‖φ‖。",
-    "answer": "(1) ∫₀¹ |f| ≤ ∫₀¹ ‖f‖∞ = ‖f‖∞。‖xⁿ‖₁ = 1/(n + 1) → 0，而 ‖xⁿ‖∞ = 1。若等价，存在 c 使 ‖f‖∞ ≤ c‖f‖₁，即 1 ≤ c/(n + 1) 对所有 n 成立，矛盾。\n(2) ‖eₙ − eₘ‖ = √(1² + 1²) = √2，‖eₙ‖ = 1。任意两项距离都是 √2，任何子列都不是 Cauchy 列，所以没有收敛子列。有限维空间里有界闭集是紧的（Bolzano–Weierstrass），有界序列一定有收敛子列；无限维空间的闭单位球不紧。\n(3) ‖Tx‖² = Σ |x_k|²/k² ≤ Σ |x_k|² = ‖x‖²，故 ‖T‖ ≤ 1；Te₁ = e₁ 给出 ‖T‖ = 1。Te_k = (1/k)e_k，特征值为 1/k（k = 1, 2, 3, …）；T 是单射，0 不是特征值（但 0 在谱中，因为 1/k → 0）。\n(4) y = (2, −1, 3)。由 Cauchy–Schwarz，|φ(x)| ≤ ‖x‖‖y‖，取 x = y 时取等号，‖φ‖ = ‖y‖ = √14。",
-    "covers": ["赋范空间与范数等价", "无限维空间与紧性", "有界线性算子与算子范数", "特征值与谱", "对偶空间与 Riesz 表示"],
-    "uses_prereqs": ["M.1.6", "M.3.1"]
+    "id": "M.1.7",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) On C[0, 1], let ‖f‖∞ = max|f| and ‖f‖₁ = ∫₀¹ |f|. Prove ‖f‖₁ ≤ ‖f‖∞; then use fₙ(x) = xⁿ to show that these two norms are not equivalent.\n(2) In ℓ², let eₙ be the sequence with 1 in the n-th coordinate and 0 elsewhere. Compute ‖eₙ − eₘ‖ (n ≠ m), explain why {eₙ} is bounded yet has no convergent subsequence, and explain how this differs from finite-dimensional spaces.\n(3) Let T: ℓ² → ℓ² be given by T(x₁, x₂, x₃, …) = (x₁, x₂/2, x₃/3, …). Prove that T is bounded, find ‖T‖, and find all eigenvalues of T.\n(4) On ℝ³ (with the standard inner product), consider the linear functional φ(x) = 2x₁ − x₂ + 3x₃. By the Riesz representation theorem, find the vector y such that φ(x) = ⟨x, y⟩, and compute ‖φ‖.",
+    "answer": "(1) ∫₀¹ |f| ≤ ∫₀¹ ‖f‖∞ = ‖f‖∞. We have ‖xⁿ‖₁ = 1/(n + 1) → 0, while ‖xⁿ‖∞ = 1. If they were equivalent, there would exist c such that ‖f‖∞ ≤ c‖f‖₁, giving 1 ≤ c/(n + 1) for all n, a contradiction.\n(2) ‖eₙ − eₘ‖ = √(1² + 1²) = √2, and ‖eₙ‖ = 1. Since the distance between any two terms is √2, no subsequence can be Cauchy, so there is no convergent subsequence. In finite-dimensional spaces, closed bounded sets are compact (Bolzano–Weierstrass), so every bounded sequence has a convergent subsequence; in infinite-dimensional spaces, the closed unit ball is not compact.\n(3) ‖Tx‖² = Σ |x_k|²/k² ≤ Σ |x_k|² = ‖x‖², so ‖T‖ ≤ 1; Te₁ = e₁ gives ‖T‖ = 1. Since Te_k = (1/k)e_k, the eigenvalues are 1/k (k = 1, 2, 3, …); T is injective, so 0 is not an eigenvalue (though 0 is in the spectrum because 1/k → 0).\n(4) y = (2, −1, 3). By Cauchy–Schwarz, |φ(x)| ≤ ‖x‖‖y‖, with equality when x = y, so ‖φ‖ = ‖y‖ = √14.",
+    "covers": [
+      "Normed spaces and norm equivalence",
+      "Infinite-dimensional spaces and compactness",
+      "Bounded linear operators and operator norm",
+      "Eigenvalues and spectrum",
+      "Dual spaces and Riesz representation"
+    ],
+    "uses_prereqs": [
+      "M.1.6",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.1.8", "level": "D3", "time_min": 45,
-    "question": "(1) 写出 f(z) = z² 的实部 u 与虚部 v，验证柯西–黎曼方程成立；再说明 g(z) = z̄ 在任何点都不满足柯西–黎曼方程。\n(2) 计算 ∮_{|z|=2} dz/(z − 1) 和 ∮_{|z|=2} e^z/(z − 1)² dz（逆时针）。\n(3) 用留数定理计算 ∫_{−∞}^{∞} dx/(1 + x²)：写出闭合路径、路径内的极点与留数，并说明大半圆上的积分为什么趋于 0。\n(4) w = 1/z 把区域 |z| > 1 映到哪里？它在哪些点是保角的？",
-    "answer": "(1) z² = (x² − y²) + i·2xy，u = x² − y²，v = 2xy：u_x = 2x = v_y，u_y = −2y = −v_x，成立。z̄ = x − iy：u_x = 1，v_y = −1，u_x ≠ v_y 处处成立，所以 z̄ 处处不解析。\n(2) 由柯西积分公式：∮ dz/(z − 1) = 2πi；∮ e^z/(z − 1)² dz = 2πi · (e^z)′|_{z=1} = 2πi·e。\n(3) 取实轴 [−R, R] 加上半平面半圆 C_R。上半平面内只有极点 z = i，Res = 1/(z + i)|_{z=i} = 1/(2i)。∮ = 2πi · 1/(2i) = π。在 C_R 上 |1/(1 + z²)| ≤ 1/(R² − 1)，长度 πR，积分 ≤ πR/(R² − 1) → 0。所以原积分 = π。\n(4) |w| = 1/|z| < 1，像是去心单位圆盘 0 < |w| < 1。导数 w′ = −1/z² 在定义域内（z ≠ 0）处处不为 0，所以在 |z| > 1 的每一点都保角。",
-    "covers": ["解析函数与柯西–黎曼方程", "柯西积分公式", "留数定理计算实积分", "保角映射"],
-    "uses_prereqs": ["M.1.4.1", "M.1.5"]
+    "id": "M.1.8",
+    "level": "D3",
+    "time_min": 45,
+    "question": "(1) Write the real part u and imaginary part v of f(z) = z², and verify that the Cauchy–Riemann equations hold; then show that g(z) = z̄ does not satisfy the Cauchy–Riemann equations at any point.\n(2) Compute ∮_{|z|=2} dz/(z − 1) and ∮_{|z|=2} e^z/(z − 1)² dz (counterclockwise).\n(3) Use the residue theorem to compute ∫_{−∞}^{∞} dx/(1 + x²): specify the closed contour, the poles inside the contour and their residues, and explain why the integral over the large semicircle tends to 0.\n(4) Where does w = 1/z map the region |z| > 1? At which points is it conformal?",
+    "answer": "(1) z² = (x² − y²) + i·2xy, so u = x² − y² and v = 2xy: u_x = 2x = v_y and u_y = −2y = −v_x, which hold everywhere. For z̄ = x − iy: u_x = 1 and v_y = −1, so u_x ≠ v_y everywhere; thus z̄ is nowhere analytic.\n(2) By Cauchy's integral formula: ∮ dz/(z − 1) = 2πi; ∮ e^z/(z − 1)² dz = 2πi · (e^z)′|_{z=1} = 2πi·e.\n(3) Take the interval [−R, R] on the real axis together with the upper-half-plane semicircle C_R. Inside the upper half-plane there is only the pole z = i, with Res = 1/(z + i)|_{z=i} = 1/(2i). Thus ∮ = 2πi · 1/(2i) = π. On C_R, |1/(1 + z²)| ≤ 1/(R² − 1) and the arc length is πR, so the integral is bounded by πR/(R² − 1) → 0. Hence the original integral equals π.\n(4) |w| = 1/|z| < 1, so the image is the punctured unit disk 0 < |w| < 1. The derivative w′ = −1/z² is nonzero everywhere on the domain (z ≠ 0), so the map is conformal at every point in |z| > 1.",
+    "covers": [
+      "Analytic functions and Cauchy–Riemann equations",
+      "Cauchy integral formula",
+      "Evaluating real integrals with the residue theorem",
+      "Conformal mappings"
+    ],
+    "uses_prereqs": [
+      "M.1.4.1",
+      "M.1.5"
+    ]
   },
   {
-    "id": "M.1.9", "level": "D2", "time_min": 50,
-    "question": "(1) 求 f(x) = x 在 [−π, π] 上的傅里叶级数（求出 aₙ、bₙ）。\n(2) 在 (1) 的结果中令 x = π/2，推出 1 − 1/3 + 1/5 − 1/7 + … = π/4。\n(3) 求矩形脉冲 f(t) = 1（|t| ≤ 1），f(t) = 0（|t| > 1）的傅里叶变换 F(ω) = ∫ f(t)e^(−iωt) dt。\n(4) 编程（Python + NumPy）：以 64 Hz 采样 x(t) = sin(2π·5t) + 0.5 sin(2π·12t)，取 64 个点，用 np.fft.rfft 找出两个峰对应的频率和幅值之比，并解释频率分辨率是多少。",
-    "answer": "(1) f 是奇函数，aₙ = 0。bₙ = (1/π)∫_{−π}^{π} x sin(nx) dx = 2(−1)ⁿ⁺¹/n。所以 x = 2 Σ_{n≥1} (−1)ⁿ⁺¹ sin(nx)/n（−π < x < π）。\n(2) sin(nπ/2) 在 n 为偶数时为 0，n = 1, 3, 5, … 时为 1, −1, 1, …。代入得 π/2 = 2(1 − 1/3 + 1/5 − …)，即和为 π/4。\n(3) F(ω) = ∫_{−1}^{1} e^(−iωt) dt = 2 sin(ω)/ω（ω = 0 时为 2）。\n(4) 频率分辨率 = fs/N = 64/64 = 1 Hz，所以两个正弦正好落在第 5、12 个频点。|X[5]| = 32、|X[12]| = 16（= N/2 × 振幅），幅值比 2 : 1，与振幅 1 和 0.5 一致。参考代码：\n```python\nimport numpy as np\nfs, N = 64, 64\nt = np.arange(N) / fs\nX = np.abs(np.fft.rfft(np.sin(2*np.pi*5*t) + 0.5*np.sin(2*np.pi*12*t)))\nf = np.fft.rfftfreq(N, 1/fs)\nprint(f[np.argsort(X)[-2:]], X[5], X[12])\n```",
-    "covers": ["傅里叶级数", "用级数求数项和", "傅里叶变换", "频域表示与 FFT 频率分辨率"],
-    "uses_prereqs": ["M.1.5", "M.1.3"]
+    "id": "M.1.9",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Find the Fourier series of f(x) = x on [−π, π] (compute aₙ and bₙ).\n(2) Set x = π/2 in the result of (1) to deduce 1 − 1/3 + 1/5 − 1/7 + … = π/4.\n(3) Find the Fourier transform F(ω) = ∫ f(t)e^(−iωt) dt of the rectangular pulse f(t) = 1 (|t| ≤ 1), f(t) = 0 (|t| > 1).\n(4) Programming (Python + NumPy): sample x(t) = sin(2π·5t) + 0.5 sin(2π·12t) at 64 Hz for 64 points; use np.fft.rfft to find the frequencies of the two peaks and the ratio of their magnitudes, and explain what the frequency resolution is.",
+    "answer": "(1) f is odd, so aₙ = 0. bₙ = (1/π)∫_{−π}^{π} x sin(nx) dx = 2(−1)ⁿ⁺¹/n. Therefore x = 2 Σ_{n≥1} (−1)ⁿ⁺¹ sin(nx)/n (−π < x < π).\n(2) sin(nπ/2) is 0 for even n, and 1, −1, 1, … for n = 1, 3, 5, …. Substituting gives π/2 = 2(1 − 1/3 + 1/5 − …), so the sum is π/4.\n(3) F(ω) = ∫_{−1}^{1} e^(−iωt) dt = 2 sin(ω)/ω (and 2 when ω = 0).\n(4) The frequency resolution is fs/N = 64/64 = 1 Hz, so the two sinusoids land exactly on bins 5 and 12. |X[5]| = 32 and |X[12]| = 16 (= N/2 × amplitude), giving a magnitude ratio of 2 : 1, consistent with amplitudes 1 and 0.5. Reference code:\n```python\nimport numpy as np\nfs, N = 64, 64\nt = np.arange(N) / fs\nX = np.abs(np.fft.rfft(np.sin(2*np.pi*5*t) + 0.5*np.sin(2*np.pi*12*t)))\nf = np.fft.rfftfreq(N, 1/fs)\nprint(f[np.argsort(X)[-2:]], X[5], X[12])\n```",
+    "covers": [
+      "Fourier series",
+      "Evaluating series sums using Fourier series",
+      "Fourier transform",
+      "Frequency-domain representation and FFT frequency resolution"
+    ],
+    "uses_prereqs": [
+      "M.1.5",
+      "M.1.3"
+    ]
   },
   {
-    "id": "M.2.1", "level": "D2", "time_min": 50,
-    "question": "(1) 用积分因子法解 y′ + 2y = e^(−x)，y(0) = 2。\n(2) 求 y″ + 4y′ + 13y = 0 的通解，并说明 x → ∞ 时解的行为。\n(3) 线性方程组 x′ = Ax，A = [[0, 1], [−2, −3]]：求特征值与特征向量，写出通解，判断平衡点 0 的稳定性。\n(4) 对 (1) 用步长 h = 0.1 的欧拉法走两步，求 y(0.2) 的近似值，与精确解比较；再写出保证 (1) 这类初值问题解存在且唯一的条件（Picard 定理）。",
-    "answer": "(1) 积分因子 e^(2x)：(y·e^(2x))′ = e^x，y·e^(2x) = e^x + C，y = e^(−x) + C·e^(−2x)。y(0) = 2 ⇒ C = 1，y = e^(−x) + e^(−2x)。\n(2) 特征方程 r² + 4r + 13 = 0，r = −2 ± 3i，通解 y = e^(−2x)(C₁cos 3x + C₂sin 3x)，振荡衰减到 0。\n(3) det(A − λI) = λ² + 3λ + 2 = 0，λ = −1、−2。λ = −1：特征向量 (1, −1)；λ = −2：(1, −2)。x(t) = c₁e^(−t)(1, −1) + c₂e^(−2t)(1, −2)。两个特征值都是负实数，0 是渐近稳定的结点。\n(4) f(x, y) = e^(−x) − 2y。y₁ = 2 + 0.1·(1 − 4) = 1.7；y₂ = 1.7 + 0.1·(e^(−0.1) − 3.4) ≈ 1.7 − 0.2495 = 1.4505。精确值 y(0.2) = e^(−0.2) + e^(−0.4) ≈ 1.4891，误差约 0.039（欧拉法是一阶方法，误差与 h 同阶）。Picard 定理：若 f 在初值点附近连续，且关于 y 满足 Lipschitz 条件，则局部解存在且唯一。",
-    "covers": ["一阶线性方程", "常系数高阶线性方程", "线性方程组与平衡点稳定性", "存在唯一性", "数值求解（欧拉法）"],
-    "uses_prereqs": ["M.1.3", "M.3.1"]
+    "id": "M.2.1",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Solve y′ + 2y = e^(−x), y(0) = 2, using an integrating factor.\n(2) Find the general solution of y″ + 4y′ + 13y = 0, and describe the behavior of the solution as x → ∞.\n(3) For the linear system x′ = Ax with A = [[0, 1], [−2, −3]]: find the eigenvalues and eigenvectors, write the general solution, and determine the stability of the equilibrium 0.\n(4) Apply two steps of Euler's method with step size h = 0.1 to (1) to approximate y(0.2) and compare with the exact solution; then state the conditions guaranteeing existence and uniqueness of solutions to initial value problems like (1) (Picard's theorem).",
+    "answer": "(1) Integrating factor e^(2x): (y·e^(2x))′ = e^x, so y·e^(2x) = e^x + C and y = e^(−x) + C·e^(−2x). y(0) = 2 ⇒ C = 1, giving y = e^(−x) + e^(−2x).\n(2) Characteristic equation r² + 4r + 13 = 0 gives r = −2 ± 3i, general solution y = e^(−2x)(C₁cos 3x + C₂sin 3x), which oscillates and decays to 0.\n(3) det(A − λI) = λ² + 3λ + 2 = 0 gives λ = −1, −2. For λ = −1: eigenvector (1, −1); for λ = −2: (1, −2). x(t) = c₁e^(−t)(1, −1) + c₂e^(−2t)(1, −2). Both eigenvalues are negative real numbers, so 0 is an asymptotically stable node.\n(4) f(x, y) = e^(−x) − 2y. y₁ = 2 + 0.1·(1 − 4) = 1.7; y₂ = 1.7 + 0.1·(e^(−0.1) − 3.4) ≈ 1.7 − 0.2495 = 1.4505. Exact value y(0.2) = e^(−0.2) + e^(−0.4) ≈ 1.4891, error about 0.039 (Euler's method is first-order, so error scales with h). Picard's theorem: if f is continuous near the initial point and satisfies a Lipschitz condition in y, then a unique local solution exists.",
+    "covers": [
+      "First-order linear ODEs",
+      "Higher-order linear ODEs with constant coefficients",
+      "Linear systems and equilibrium stability",
+      "Existence and uniqueness",
+      "Numerical solution (Euler's method)"
+    ],
+    "uses_prereqs": [
+      "M.1.3",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.2.2", "level": "D2", "time_min": 50,
-    "question": "(1) 判断类型（椭圆 / 抛物 / 双曲）：a) u_xx + u_yy = 0；b) u_t = k·u_xx（k > 0）；c) u_tt = c²·u_xx；d) u_xx + 4u_xy + u_yy = 0。\n(2) 用分离变量法解热方程 u_t = u_xx，0 < x < π，边界条件 u(0, t) = u(π, t) = 0，初值 u(x, 0) = 3 sin x − sin 4x。\n(3) 验证 u(x, t) = F(x − ct) + G(x + ct) 满足波动方程 u_tt = c²u_xx（F、G 二阶可导），并说明两部分的物理意义。\n(4) 写出 Hadamard 适定性的三个条件。用 (2) 中 e^(−n²t) 因子说明：已知 u(x, T) 反求 u(x, 0)（逆时间热方程）为什么不适定。",
-    "answer": "(1) 对 A·u_xx + B·u_xy + C·u_yy，看 B² − 4AC：a) −4 < 0 椭圆；b) 抛物；c) 双曲；d) 16 − 4 = 12 > 0 双曲。\n(2) 设 u = X(x)T(t)，得 X″ + λX = 0、T′ + λT = 0，边界条件给出 λ = n²、X = sin nx，T = e^(−n²t)。初值只含 n = 1、4 两项：u = 3e^(−t) sin x − e^(−16t) sin 4x。\n(3) u_tt = c²F″ + c²G″，u_xx = F″ + G″，所以 u_tt = c²u_xx。F(x − ct) 是向右以速度 c 传播的波形，G(x + ct) 向左传播（达朗贝尔解）。\n(4) 解存在、唯一、连续依赖于数据。逆时间求解时第 n 个模态要乘 e^(+n²T)：在 u(x, T) 上加一个很小的扰动 ε sin(nx)，反推到 t = 0 会变成 ε e^(n²T) sin(nx)，n 越大放大越多，数据的微小误差导致解任意大的变化，连续依赖性不成立。",
-    "covers": ["二阶 PDE 分类", "分离变量法与边界条件", "波动方程的达朗贝尔解", "适定性"],
-    "uses_prereqs": ["M.2.1", "M.1.4.1", "M.3.1"]
+    "id": "M.2.2",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Classify each PDE (elliptic / parabolic / hyperbolic): a) u_xx + u_yy = 0; b) u_t = k·u_xx (k > 0); c) u_tt = c²·u_xx; d) u_xx + 4u_xy + u_yy = 0.\n(2) Use separation of variables to solve the heat equation u_t = u_xx for 0 < x < π, with boundary conditions u(0, t) = u(π, t) = 0 and initial condition u(x, 0) = 3 sin x − sin 4x.\n(3) Verify that u(x, t) = F(x − ct) + G(x + ct) satisfies the wave equation u_tt = c²u_xx (for twice-differentiable F and G), and explain the physical meaning of both parts.\n(4) State the three conditions of Hadamard well-posedness. Using the factor e^(−n²t) from (2), explain why recovering u(x, 0) from u(x, T) (the backward heat equation) is ill-posed.",
+    "answer": "(1) For A·u_xx + B·u_xy + C·u_yy, check B² − 4AC: a) −4 < 0 elliptic; b) parabolic; c) hyperbolic; d) 16 − 4 = 12 > 0 hyperbolic.\n(2) Setting u = X(x)T(t) yields X″ + λX = 0 and T′ + λT = 0; boundary conditions give λ = n², X = sin nx, and T = e^(−n²t). The initial condition contains only the n = 1 and n = 4 terms: u = 3e^(−t) sin x − e^(−16t) sin 4x.\n(3) u_tt = c²F″ + c²G″ and u_xx = F″ + G″, so u_tt = c²u_xx. F(x − ct) represents a wave profile traveling right at speed c, and G(x + ct) travels left (d'Alembert's solution).\n(4) A solution must exist, be unique, and depend continuously on the data. Solving backward in time multiplies the n-th mode by e^(+n²T): adding a tiny perturbation ε sin(nx) to u(x, T) becomes ε e^(n²T) sin(nx) at t = 0, which amplifies arbitrarily strongly as n grows; arbitrarily small errors in the data produce arbitrarily large changes in the solution, violating continuous dependence.",
+    "covers": [
+      "Classification of second-order PDEs",
+      "Separation of variables and boundary conditions",
+      "d'Alembert's solution to the wave equation",
+      "Well-posedness"
+    ],
+    "uses_prereqs": [
+      "M.2.1",
+      "M.1.4.1",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.2.3", "level": "D3", "time_min": 50,
-    "question": "(1) x′ = rx − x³。求平衡点随参数 r 的变化，判断各自的稳定性，描述分岔图，并说出这是哪一类分岔。\n(2) 平面系统 x′ = y，y′ = −sin x − 0.5y（带阻尼的摆）。求平衡点 (0, 0) 和 (π, 0) 处的雅可比矩阵，判断平衡点类型。\n(3) Logistic 映射 x_{n+1} = r·xₙ(1 − xₙ)：求不动点，求 r 在什么范围内非零不动点稳定。（编程可选）取 r = 3.2、x₀ = 0.3 迭代 1000 步，观察到的是什么样的吸引子？",
-    "answer": "(1) 平衡点：x = 0（任意 r）；r > 0 时另有 x = ±√r。f′(x) = r − 3x²：在 0 处 f′ = r，r < 0 稳定、r > 0 不稳定；在 ±√r 处 f′ = −2r < 0，稳定。分岔图：r < 0 只有一条稳定支 x = 0；r 穿过 0 后 x = 0 变不稳定，分出两条稳定支 ±√r（抛物线形）。这是超临界叉式分岔。\n(2) J = [[0, 1], [−cos x, −0.5]]。(0, 0)：J = [[0, 1], [−1, −0.5]]，迹 −0.5、行列式 1，判别式 0.25 − 4 < 0，特征值为实部负的复数，稳定焦点（螺旋衰减）。(π, 0)：J = [[0, 1], [1, −0.5]]，行列式 −1 < 0，鞍点（倒立摆不稳定）。\n(3) 不动点 x* = 0 与 x* = 1 − 1/r。f′(x) = r(1 − 2x)，在 x* = 1 − 1/r 处 f′ = 2 − r，稳定条件 |2 − r| < 1，即 1 < r < 3。r = 3.2 时该不动点已失稳，迭代收敛到周期 2 轨道，在约 0.513 与 0.7995 之间交替（周期倍化后的吸引子）。",
-    "covers": ["平衡点与线性化稳定性", "分岔（叉式分岔）", "相平面上的平衡点分类", "离散映射与周期倍化"],
-    "uses_prereqs": ["M.2.1", "M.3.1"]
+    "id": "M.2.3",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) For x′ = rx − x³, find how the equilibria depend on the parameter r, determine the stability of each equilibrium, describe the bifurcation diagram, and identify the type of bifurcation.\n(2) Consider the planar system x′ = y, y′ = −sin x − 0.5y (damped pendulum). Find the Jacobian matrix at the equilibria (0, 0) and (π, 0), and classify each equilibrium.\n(3) For the logistic map x_{n+1} = r·xₙ(1 − xₙ): find the fixed points and the range of r for which the nonzero fixed point is stable. (Optional programming) Take r = 3.2 and x₀ = 0.3 and iterate 1000 steps; what kind of attractor is observed?",
+    "answer": "(1) Equilibria: x = 0 (for all r); for r > 0, additionally x = ±√r. f′(x) = r − 3x²: at 0, f′ = r, so it is stable for r < 0 and unstable for r > 0; at ±√r, f′ = −2r < 0, so both are stable. Bifurcation diagram: for r < 0 there is only one stable branch x = 0; as r crosses 0, x = 0 becomes unstable and splits into two stable branches ±√r (parabolic shape). This is a supercritical pitchfork bifurcation.\n(2) J = [[0, 1], [−cos x, −0.5]]. At (0, 0): J = [[0, 1], [−1, −0.5]], trace −0.5, determinant 1, discriminant 0.25 − 4 < 0, eigenvalues are complex with negative real part, giving a stable focus (decaying spiral). At (π, 0): J = [[0, 1], [1, −0.5]], determinant −1 < 0, giving a saddle point (inverted pendulum is unstable).\n(3) Fixed points: x* = 0 and x* = 1 − 1/r. f′(x) = r(1 − 2x); at x* = 1 − 1/r, f′ = 2 − r, so stability requires |2 − r| < 1, i.e., 1 < r < 3. At r = 3.2 this fixed point is unstable, and the iterates converge to a period-2 orbit alternating between approximately 0.513 and 0.7995 (an attractor after period doubling).",
+    "covers": [
+      "Equilibria and linearization stability",
+      "Bifurcations (pitchfork bifurcation)",
+      "Classification of equilibria in the phase plane",
+      "Discrete maps and period doubling"
+    ],
+    "uses_prereqs": [
+      "M.2.1",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.2.4", "level": "D3", "time_min": 55,
-    "question": "(1) 推导泛函 J[y] = ∫ₐᵇ F(x, y, y′) dx（端点固定）的 Euler–Lagrange 方程，写出关键步骤：取变分 y + εη、对 ε 求导、分部积分、变分基本引理。\n(2) 求 J[y] = ∫₀¹ (y′² + y²) dx 在 y(0) = 0、y(1) = 1 下的极值曲线。\n(3) 用弧长泛函 ∫ √(1 + y′²) dx 证明平面上连接两点的最短曲线是直线段。\n(4) 最优控制：x′ = u，x(0) = 1，x(1) 自由，最小化 J = ∫₀¹ (x² + u²) dt。写出哈密顿量 H = x² + u² + λu，用 ∂H/∂u = 0、λ′ = −∂H/∂x 和横截条件 λ(1) = 0 求最优轨迹 x(t) 与控制 u(t)。",
-    "answer": "(1) 令 φ(ε) = J[y + εη]，η(a) = η(b) = 0。φ′(0) = ∫ (F_y η + F_{y′} η′) dx = 0。对第二项分部积分，边界项因 η 在端点为 0 而消失，得 ∫ (F_y − d/dx F_{y′}) η dx = 0 对所有这样的 η 成立。由变分基本引理，F_y − d/dx F_{y′} = 0。\n(2) F = y′² + y²：2y − 2y″ = 0，即 y″ = y，通解 y = A sinh x + B cosh x。y(0) = 0 ⇒ B = 0；y(1) = 1 ⇒ A = 1/sinh 1。极值曲线 y = sinh x / sinh 1。\n(3) F = √(1 + y′²) 不显含 y，E–L 方程化为 d/dx F_{y′} = 0，即 y′/√(1 + y′²) = 常数，所以 y′ 为常数，曲线是直线；再由两端点确定这条线段。\n(4) ∂H/∂u = 2u + λ = 0 ⇒ u = −λ/2；λ′ = −2x；x′ = u。于是 x″ = −λ′/2 = x，x = A cosh t + B sinh t。x(0) = 1 ⇒ A = 1。λ = −2x′，λ(1) = 0 ⇒ x′(1) = 0 ⇒ sinh 1 + B cosh 1 = 0 ⇒ B = −tanh 1。x(t) = cosh(1 − t)/cosh 1，u(t) = x′(t) = −sinh(1 − t)/cosh 1。",
-    "covers": ["泛函极值与变分", "Euler–Lagrange 方程", "变分原理（最短路径）", "最优控制的最优性条件（Pontryagin）"],
-    "uses_prereqs": ["M.1.4.1", "M.2.1", "M.3.1"]
+    "id": "M.2.4",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) Derive the Euler–Lagrange equation for the functional J[y] = ∫ₐᵇ F(x, y, y′) dx (with fixed endpoints), showing the key steps: variation y + εη, differentiation with respect to ε, integration by parts, and the fundamental lemma of calculus of variations.\n(2) Find the extremal curve of J[y] = ∫₀¹ (y′² + y²) dx subject to y(0) = 0 and y(1) = 1.\n(3) Use the arc-length functional ∫ √(1 + y′²) dx to prove that the shortest curve connecting two points in the plane is a straight line segment.\n(4) Optimal control: x′ = u, x(0) = 1, x(1) free, minimize J = ∫₀¹ (x² + u²) dt. Write the Hamiltonian H = x² + u² + λu, and use ∂H/∂u = 0, λ′ = −∂H/∂x, and the transversality condition λ(1) = 0 to find the optimal trajectory x(t) and control u(t).",
+    "answer": "(1) Let φ(ε) = J[y + εη] with η(a) = η(b) = 0. φ′(0) = ∫ (F_y η + F_{y′} η′) dx = 0. Integrating the second term by parts eliminates the boundary term because η vanishes at the endpoints, yielding ∫ (F_y − d/dx F_{y′}) η dx = 0 for all such η. By the fundamental lemma of calculus of variations, F_y − d/dx F_{y′} = 0.\n(2) F = y′² + y²: 2y − 2y″ = 0, i.e., y″ = y, general solution y = A sinh x + B cosh x. y(0) = 0 ⇒ B = 0; y(1) = 1 ⇒ A = 1/sinh 1. Extremal curve: y = sinh x / sinh 1.\n(3) F = √(1 + y′²) does not depend explicitly on y, so the E–L equation reduces to d/dx F_{y′} = 0, i.e., y′/√(1 + y′²) = constant; thus y′ is constant and the curve is a straight line, with the two endpoints determining the segment.\n(4) ∂H/∂u = 2u + λ = 0 ⇒ u = −λ/2; λ′ = −2x; x′ = u. Hence x″ = −λ′/2 = x, so x = A cosh t + B sinh t. x(0) = 1 ⇒ A = 1. Since λ = −2x′, λ(1) = 0 ⇒ x′(1) = 0 ⇒ sinh 1 + B cosh 1 = 0 ⇒ B = −tanh 1. Thus x(t) = cosh(1 − t)/cosh 1 and u(t) = x′(t) = −sinh(1 − t)/cosh 1.",
+    "covers": [
+      "Extrema of functionals and variations",
+      "Euler–Lagrange equation",
+      "Variational principles (shortest path)",
+      "Optimality conditions in optimal control (Pontryagin)"
+    ],
+    "uses_prereqs": [
+      "M.1.4.1",
+      "M.2.1",
+      "M.3.1"
+    ]
   }
 ]

@@ -1,11 +1,20 @@
 [
- {
-  "id": "I.1.5",
-  "level": "D1",
-  "time_min": 45,
-  "question": "年利率 i = 8%，按年复利。\n(1) 现在存 10 000 元，5 年后本利和是多少？为什么说“今天的一元钱比明年的一元钱值钱”？\n(2) 今后 10 年每年年末收到 1000 元，这一串现金流的现值是多少？现在借 100 000 元、10 年等额还清，每年还多少？\n(3) 一个项目现在投资 100 000 元，今后 5 年每年年末净收益 30 000 元。画现金流量图，求净现值。按净现值判断是否值得做？\n(4) 求上面项目的内部收益率（试算或二分法），它和基准收益率 8% 比较说明什么？\n(5) 设备原值 50 000 元，残值 5 000 元，寿命 5 年。直线法每年折旧多少？双倍余额递减法第 1、2 年各折旧多少？折旧为什么会影响税后现金流？\n(6) 某产品固定成本 200 000 元，单价 50 元，单位变动成本 30 元。盈亏平衡产量是多少？\n(7) 若 (3) 中每年净收益比预期低 20%，净现值变为多少？这种分析叫什么，它告诉决策者什么？\n(8) 两台设备：A 购价 50 000 元、寿命 5 年、年运行费 8 000 元；B 购价 80 000 元、寿命 10 年、年运行费 5 000 元（残值都忽略）。寿命不同时怎样比较？哪台更经济？若某方案三种情景的净现值分别为 20 000（概率 0.3）、5 000（0.5）、−15 000（0.2）元，期望净现值是多少？",
-  "answer": "(1) F = 10 000 × 1.08⁵ ≈ 14 693 元。钱可以投资获得收益，推迟得到就损失了这段时间的收益（机会成本），还有通胀和风险。\n(2) P = 1000 × [(1.08¹⁰ − 1)/(0.08 × 1.08¹⁰)] ≈ 6 710 元。年还款 A = 100 000 × [0.08 × 1.08¹⁰/(1.08¹⁰ − 1)] ≈ 14 903 元。\n(3) NPV = −100 000 + 30 000 × (P/A, 8%, 5) ≈ −100 000 + 119 781 ≈ 19 781 元 > 0，按 8% 的基准收益率值得做。\n(4) 令 NPV = 0，二分求得 IRR ≈ 15.2%。IRR 高于基准收益率，项目可行；它也表示项目能承受的最高资金成本。\n(5) 直线法 (50 000 − 5 000)/5 = 9 000 元/年。双倍余额递减法年折旧率 2/5 = 40%：第 1 年 20 000 元，第 2 年 (50 000 − 20 000) × 40% = 12 000 元。折旧本身不付现金，但能抵减应税利润、少交所得税，所以增加税后现金流；加速折旧把节税提前，现值更大。\n(6) 200 000/(50 − 30) = 10 000 件。\n(7) 每年 24 000 元时 NPV ≈ −4 175 元，项目由可行变为不可行。这是敏感性分析，说明结论对收益估计很敏感，需要更可靠的预测或留出安全余量。\n(8) 寿命不同不能直接比较现值总和，可以用等额年成本（或取最小公倍数寿命）。A：50 000 × (A/P, 8%, 5) + 8 000 ≈ 20 523 元/年；B：80 000 × (A/P, 8%, 10) + 5 000 ≈ 16 922 元/年，B 更经济。期望净现值 0.3 × 20 000 + 0.5 × 5 000 + 0.2 × (−15 000) = 5 500 元；还要看亏损的概率和幅度能否承受。",
-  "covers": ["资金时间价值", "等值计算", "现值与年值分析", "内部收益率", "成本估算", "折旧与税", "盈亏平衡与敏感性分析", "不确定性下的方案比选"],
-  "uses_prereqs": []
- }
+  {
+    "id": "I.1.5",
+    "level": "D1",
+    "time_min": 45,
+    "question": "Annual interest rate i = 8%, compounded annually.\n(1) If 10,000 yuan is deposited today, what is the future value (principal plus interest) after 5 years? Why is it said that \"a dollar today is worth more than a dollar next year\"?\n(2) If 1,000 yuan is received at the end of each year for the next 10 years, what is the present value of this cash-flow stream? If 100,000 yuan is borrowed now and repaid in 10 equal annual installments, how much is repaid each year?\n(3) A project requires an investment of 100,000 yuan today and yields net benefits of 30,000 yuan at the end of each year for the next 5 years. Sketch the cash-flow diagram and compute the Net Present Value (NPV). Based on NPV, is it worth undertaking?\n(4) Find the Internal Rate of Return (IRR) of the project above (via trial-and-error or bisection), and explain what comparing it against the 8% MARR (benchmark rate) tells us.\n(5) Equipment has an initial cost of 50,000 yuan, salvage value of 5,000 yuan, and useful life of 5 years. What is the annual depreciation under the straight-line method? What is the depreciation in years 1 and 2 under the double-declining-balance method? Why does depreciation affect after-tax cash flow?\n(6) A product has fixed costs of 200,000 yuan, unit price of 50 yuan, and unit variable cost of 30 yuan. What is the break-even quantity?\n(7) If the annual net benefit in (3) is 20% lower than expected, what does the NPV become? What is this analysis called, and what does it tell decision-makers?\n(8) Two machines: A costs 50,000 yuan with a 5-year life and 8,000 yuan annual operating cost; B costs 80,000 yuan with a 10-year life and 5,000 yuan annual operating cost (salvage values ignored). How do you compare alternatives with unequal lives, and which machine is more economical? If an alternative has NPVs of 20,000 (probability 0.3), 5,000 (0.5), and −15,000 (0.2) yuan across three scenarios, what is its expected NPV?",
+    "answer": "(1) F = 10,000 × 1.08⁵ ≈ 14,693 yuan. Money can be invested to earn a return, so delaying receipt forfeits interim earnings (opportunity cost), alongside inflation and risk.\n(2) P = 1000 × [(1.08¹⁰ − 1)/(0.08 × 1.08¹⁰)] ≈ 6,710 yuan. Annual payment A = 100,000 × [0.08 × 1.08¹⁰/(1.08¹⁰ − 1)] ≈ 14,903 yuan.\n(3) NPV = −100,000 + 30,000 × (P/A, 8%, 5) ≈ −100,000 + 119,781 ≈ 19,781 yuan > 0, so at an 8% benchmark rate the project is worth doing.\n(4) Setting NPV = 0 and bisecting gives IRR ≈ 15.2%. Since IRR exceeds the benchmark rate, the project is viable; it also represents the maximum cost of capital the project can bear.\n(5) Straight-line: (50,000 − 5,000)/5 = 9,000 yuan/year. Double-declining-balance rate = 2/5 = 40%: Year 1 is 20,000 yuan, Year 2 is (50,000 − 20,000) × 40% = 12,000 yuan. Depreciation itself is non-cash, but it reduces taxable profit and therefore lowers income taxes, increasing after-tax cash flow; accelerated depreciation brings tax shields forward for a higher present value.\n(6) 200,000/(50 − 30) = 10,000 units.\n(7) At 24,000 yuan/year, NPV ≈ −4,175 yuan, flipping the project from viable to unviable. This is sensitivity analysis, showing the decision is sensitive to benefit estimates and requires more reliable forecasts or a safety margin.\n(8) Unequal lives cannot be compared directly by total present worth; use Equivalent Uniform Annual Cost (or a least-common-multiple study period). A: 50,000 × (A/P, 8%, 5) + 8,000 ≈ 20,523 yuan/year; B: 80,000 × (A/P, 8%, 10) + 5,000 ≈ 16,922 yuan/year, so B is more economical. Expected NPV = 0.3 × 20,000 + 0.5 × 5,000 + 0.2 × (−15,000) = 5,500 yuan; one should also evaluate whether the probability and magnitude of loss are acceptable.",
+    "covers": [
+      "Time Value of Money",
+      "Equivalence Calculations",
+      "Present Worth and Annual Worth Analysis",
+      "Internal Rate of Return",
+      "Cost Estimation",
+      "Depreciation and Taxes",
+      "Break-Even and Sensitivity Analysis",
+      "Alternative Comparison Under Uncertainty"
+    ],
+    "uses_prereqs": []
+  }
 ]

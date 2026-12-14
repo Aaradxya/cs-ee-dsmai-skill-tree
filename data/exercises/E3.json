@@ -1,56 +1,128 @@
 [
- {
-  "id": "E.3.1",
-  "level": "D3",
-  "time_min": 60,
-  "question": "(1) 比较二极管、晶闸管、功率 MOSFET、IGBT 和 SiC/GaN 器件的可控性与适用场合。某开关管在 400 V、10 A 下开关，上升加下降时间共 100 ns，开关频率 50 kHz，用线性近似估算开关损耗。\n(2) 单相全桥二极管整流接电阻负载，输入 220 Vrms，输出直流平均电压是多少？三相桥式整流接 380 V 线电压呢？单相全控桥（负载电流连续）触发角 60° 时输出多少？\n(3) Buck 变换器 12 V → 5 V，电感 22 μH，开关频率 200 kHz（连续导通）。求占空比和电感电流纹波峰峰值。Boost 变换器 5 V → 12 V 的占空比是多少？\n(4) 单相全桥逆变器直流母线 400 V，正弦 PWM 调制比 0.8，输出基波电压峰值和有效值各是多少？为什么调制比超过 1 会出现低次谐波？\n(5) 三相逆变器用空间矢量 PWM 比用正弦 PWM 能多输出多少线电压？\n(6) 什么是硬开关和软开关？零电压开通（ZVS）是怎样减小损耗的？\n(7) 用状态空间平均法写出 Buck 变换器的平均模型。输出电容 100 μF、电感 22 μH，LC 双极点频率是多少？电压环的穿越频率通常怎么选？\n(8) 用 A_L = 100 nH/匝² 的磁芯绕 22 μH 电感，大约要几匝？电感峰值电流 3 A 时储能多少？为什么磁芯要开气隙？",
-  "answer": "(1) 二极管不可控；晶闸管只能控制开通、靠电流过零关断，适合工频大功率整流；MOSFET 开关快、适合低压高频；IGBT 适合中高压中频；SiC 耐高压、高温，GaN 开关极快，用于高频高效电源。P_sw ≈ ½VI(t_r + t_f)f = ½ × 400 × 10 × 100 ns × 50 kHz = 10 W。\n(2) 0.9 × 220 = 198 V；1.35 × 380 = 513 V；0.9 × 220 × cos60° = 99 V。\n(3) D = 5/12 ≈ 0.417；ΔI_L = (V_in − V_out)D/(Lf) = 7 × 0.417/(22 μH × 200 kHz) ≈ 0.66 A。Boost：D = 1 − V_in/V_out = 1 − 5/12 ≈ 0.583。\n(4) 峰值 0.8 × 400 = 320 V，有效值 ≈ 226 V。调制比大于 1 时载波和调制波在峰值附近不再相交（过调制），输出被削顶，出现 3、5、7 次等低次谐波。\n(5) 最大线电压从 0.866V_dc（正弦 PWM 峰值）提高到 V_dc，约提高 15.5%（2/√3 倍）。\n(6) 硬开关时电压和电流在开关过程中重叠，产生损耗和电磁干扰；软开关让开关在电压或电流为零时动作。ZVS 先让谐振把开关管两端电压降到零（体二极管导通），再给门极信号，开通时没有电压电流交叠，也不释放输出电容储能。\n(7) 按占空比加权平均两个开关状态的方程：L di/dt = DV_in − v，C dv/dt = i − v/R。f₀ = 1/(2π√(LC)) ≈ 3.4 kHz。穿越频率一般取开关频率的 1/10 到 1/5，同时用补偿器在 f₀ 附近补足相位裕度。\n(8) N = √(L/A_L) ≈ 14.8，取 15 匝。W = ½LI² = ½ × 22 μH × 9 ≈ 99 μJ。能量主要储存在气隙里；气隙降低有效磁导率，使磁芯在峰值电流下不饱和。",
-  "covers": ["功率半导体器件", "整流电路", "DC-DC变换器", "逆变器", "PWM控制", "软开关", "变换器建模与控制", "磁性元件设计"],
-  "uses_prereqs": ["H.1.4", "H.4.1"]
- },
- {
-  "id": "E.3.2",
-  "level": "D2",
-  "time_min": 50,
-  "question": "(1) 用磁路欧姆定律说明为什么铁芯能用很小的电流产生很大的磁通。10 kVA、2200/220 V 的单相变压器，匝比和一次、二次额定电流各是多少？空载试验和短路试验分别测哪些参数？\n(2) 他励直流电动机端电压 220 V、电枢电阻 0.5 Ω，电枢电流 20 A 时转速 1500 r/min。求反电动势、kΦ 和电磁转矩。为什么直流电机直接全压起动会有很大的起动电流？\n(3) 4 极、50 Hz 的三相感应电动机，额定转速 1440 r/min。同步转速、转差率和转子电流频率各是多少？画出转矩—转差率曲线，指出起动转矩和最大转矩。\n(4) 同步电机的转速由什么决定？调节励磁电流对同步电动机的功率因数有什么影响？\n(5) 永磁同步电机和步进电机各靠什么产生转矩？步距角 1.8° 的步进电机一圈多少步？\n(6) 电力拖动系统稳定运行要求电机机械特性和负载转矩特性满足什么条件？恒转矩负载和风机类负载的转矩特性有什么不同？\n(7) 380 V、50 Hz 的感应电动机用恒压频比变频调速，降到 25 Hz 时电压应调到多少？为什么低频时要做转矩提升？矢量控制的基本思想是什么？",
-  "answer": "(1) 磁通 Φ = NI/ℛ，铁芯磁导率比空气大几千倍，磁阻小，同样磁动势产生的磁通大得多。匝比 10:1；I₁ = 10 kVA/2200 V ≈ 4.55 A，I₂ ≈ 45.5 A。空载试验测励磁支路（铁耗和励磁电抗），短路试验测绕组电阻与漏抗（铜耗）。\n(2) E = 220 − 20 × 0.5 = 210 V；ω = 1500 × 2π/60 ≈ 157 rad/s，kΦ = E/ω ≈ 1.34 V·s/rad；T = kΦI_a ≈ 26.7 N·m。起动瞬间转速为零、没有反电动势，电流只受很小的电枢电阻限制（220/0.5 = 440 A），所以要串电阻或降压起动。\n(3) n_s = 60f/p = 1500 r/min（p = 2 对极）；s = (1500 − 1440)/1500 = 0.04；转子电流频率 sf = 2 Hz。转矩随转差率先增大后减小：s = 1 处是起动转矩，最大转矩（临界转差率处）一般是额定的 2 倍左右，正常运行在小转差率的稳定段。\n(4) 转速 n = 60f/p，与负载无关。过励时同步电动机向电网发出无功、功率因数超前，欠励时吸收无功、滞后，可以用来补偿功率因数。\n(5) 永磁同步电机靠转子永磁体磁场与定子旋转磁场同步相互作用；步进电机靠定子绕组按顺序通电，转子齿对准磁阻最小的位置。200 步/圈。\n(6) 在工作点，负载转矩随转速增加得比电机转矩快（dT_L/dn > dT/dn），这样转速受扰动偏离后会自动回来。恒转矩负载（起重、传送带）转矩与转速无关，风机、泵类转矩大致与转速平方成正比。\n(7) 190 V。低频时定子电阻压降占比变大，磁通减弱、转矩不足，要适当提高电压补偿。矢量控制把定子电流分解成产生磁通的励磁分量和产生转矩的转矩分量分别控制，让感应电机像他励直流电机一样调速。",
-  "covers": ["磁路与变压器", "直流电机", "感应电机", "同步电机", "永磁与步进电机", "电力拖动的稳态特性", "变频调速与矢量控制初步"],
-  "uses_prereqs": ["N.1.2", "H.1.1"]
- },
- {
-  "id": "E.3.3",
-  "level": "D3",
-  "time_min": 60,
-  "question": "取基准容量 100 MVA。\n(1) 110 kV 线路每公里电抗 0.4 Ω、长 50 km。基准阻抗和线路电抗的标幺值各是多少？为什么电力系统计算用标幺值？\n(2) 长距离输电线为什么要用 π 型等值电路（考虑对地电容）？空载长线末端电压为什么会升高？\n(3) 两母线系统：母线 1 电压 1∠0°（标幺），线路电抗 j0.2，母线 2 电压幅值也为 1，向负荷送有功 1.0。求两端电压相角差。写出节点功率方程，说明牛顿–拉夫逊潮流计算怎样迭代、PQ 节点和 PV 节点分别已知什么。\n(4) 某母线三相短路，系统等值正序阻抗 j0.1。短路电流是多少标幺值、多少安（110 kV 侧）？若负序阻抗 j0.1、零序阻抗 j0.2，单相接地短路电流是多少？为什么要用对称分量法？\n(5) 发电机内电势 1.2，到无穷大母线的总电抗 0.5，送出有功 1.0。功角特性的最大功率和稳态功角各是多少？用等面积定则说明暂态稳定。\n(6) 一台 1000 MW 机组调差系数 5%，频率下降 0.1 Hz（50 Hz 系统）时一次调频增发多少功率？频率主要和什么平衡有关，电压主要和什么平衡有关？\n(7) 两台机组成本 C₁ = 0.01P₁² + 10P₁，C₂ = 0.02P₂² + 8P₂（元/h，P 以 MW 计），总负荷 300 MW，忽略网损。按等微增率求经济分配和系统边际成本。\n(8) 大量光伏、风电通过电力电子变流器并网，对系统惯量和频率稳定有什么影响？",
-  "answer": "(1) Z_B = 110²/100 = 121 Ω；X = 20 Ω，标幺值 ≈ 0.165。标幺值让变压器两侧不用折算、设备参数范围集中、便于检查数量级。\n(2) 线路越长，分布电容的充电无功越大，不能忽略。空载时电容电流流过线路电感，产生与电源电压同相叠加的电压升（费兰梯效应）。\n(3) P = V₁V₂sinδ/X，sinδ = 0.2，δ ≈ 11.5°（母线 2 滞后）。节点注入功率 Pᵢ = Vᵢ Σ Vⱼ(Gᵢⱼcosθᵢⱼ + Bᵢⱼsinθᵢⱼ)，Q 类似；牛顿法每次用雅可比矩阵线性化，解修正量直到功率失配足够小。PQ 节点已知 P、Q（负荷），PV 节点已知 P 和电压幅值（发电机），平衡节点已知电压幅值和相角。\n(4) I_f = 1/0.1 = 10 pu；I_B = 100 MVA/(√3 × 110 kV) ≈ 525 A，短路电流约 5.25 kA。单相接地 I_f = 3V/(Z₁ + Z₂ + Z₀) = 3/0.4 = 7.5 pu ≈ 3.94 kA。不对称故障时三相不再平衡，对称分量法把它分解成正序、负序、零序三个对称系统分别计算再叠加。\n(5) P_max = EV/X = 2.4；δ₀ = arcsin(1/2.4) ≈ 24.6°。故障时电功率下降、转子加速，加速面积；故障切除后电功率大于机械功率、转子减速，减速面积。只要可用的减速面积不小于加速面积，转子就能回摆而不失步。\n(6) ΔP = (Δf/f)/R × P_N = (0.1/50)/0.05 × 1000 = 40 MW。频率取决于有功平衡，电压主要取决于无功平衡（以及就地的无功补偿）。\n(7) 等微增率：0.02P₁ + 10 = 0.04P₂ + 8，P₁ + P₂ = 300，解得 P₁ ≈ 166.7 MW，P₂ ≈ 133.3 MW，λ ≈ 13.33 元/MWh。\n(8) 变流器电源没有同步机那样的旋转惯量，系统总惯量下降，扰动后频率变化率更大、最低频率更低；需要虚拟惯量、快速调频、储能或构网型变流器来补偿。",
-  "covers": ["电力系统组成与标幺值", "输电线路参数与模型", "潮流计算", "对称与不对称故障分析", "电力系统稳定性", "频率与电压控制", "经济调度", "新能源并网概述"],
-  "uses_prereqs": ["H.1.1", "M.3.1", "E.3.2"]
- },
- {
-  "id": "E.3.4",
-  "level": "D3",
-  "time_min": 45,
-  "question": "(1) 帕邢定律说的是什么？为什么高压开关里会用高气压或真空、SF₆ 来提高击穿电压？\n(2) 固体电介质有哪几种击穿形式？一块环氧绝缘（εᵣ = 4）里有一个垂直于电场的薄扁气隙（εᵣ = 1），气隙里的场强大约是周围固体的几倍？这说明了局部放电为什么会发生。\n(3) 为什么绝缘子串上电压分布不均匀？126 kV 设备在中等污秽区按 25 mm/kV 的统一爬电比距，绝缘子爬电距离至少要多少？\n(4) 10 级马克斯冲击电压发生器每级电容充电到 100 kV，理论输出峰值是多少？标准雷电冲击波形 1.2/50 μs 是什么意思？\n(5) 绝缘电阻测量为什么要看吸收比 R₆₀/R₁₅？介质损耗角正切 tanδ 反映绝缘的什么状态？\n(6) 10 kA 的雷电流击在一条波阻抗 400 Ω 的导线中间，向两侧分流，导线上的过电压大约多少？避雷器起什么作用？\n(7) 内部过电压有哪些类型？为什么切空载线路和合空载线路会产生过电压？\n(8) 设备额定雷电冲击耐受电压（BIL）550 kV，避雷器保护水平 400 kV，保护裕度是多少？绝缘配合要解决什么问题？",
-  "answer": "(1) 均匀电场中气体的击穿电压是气压与间隙距离乘积 pd 的函数，有一个最低点。在常见间隙下提高气压（pd 变大）使击穿电压升高；极高真空下电子自由程大于间隙，几乎不发生碰撞电离，同样耐压高；SF₆ 是电负性气体，能吸附自由电子。\n(2) 电击穿、热击穿、电化学（老化）击穿。电位移在法向连续，εE 相等，气隙场强约为固体的 4 倍，而空气的击穿场强又远低于环氧，所以气隙先放电（局部放电），长期会侵蚀绝缘。\n(3) 每片绝缘子有对地和对导线的杂散电容，靠近导线的几片承受的电压最高。爬电距离 ≥ 25 × 126 = 3150 mm。\n(4) 并联充电、串联放电，理论峰值 10 × 100 kV = 1 MV（实际因效率略低）。1.2/50 μs 指视在波前时间 1.2 μs、到半峰值的视在时间 50 μs。\n(5) 受潮或脏污的绝缘，泄漏电流大、极化过程短，R₆₀ 与 R₁₅ 接近；干燥良好的绝缘吸收电流衰减慢，吸收比较大（常以 ≥ 1.3 作为参考）。tanδ 反映介质整体的损耗，受潮、老化、局部放电都会使它增大。\n(6) 每侧流过 5 kA，过电压约 5 kA × 400 Ω = 2 MV，远超线路绝缘水平。避雷器在过电压时迅速导通，把电压限制在残压以下，过电压过去后恢复绝缘。\n(7) 操作过电压（合闸、分闸、切除电感或电容负载）、暂时过电压（工频过电压、谐振过电压）。合空载线路时电压行波在开路末端全反射，可接近两倍；切空载线路时断路器触头间重燃，电荷来回振荡使电压逐次升高。\n(8) (550/400 − 1) × 100% = 37.5%。绝缘配合是在过电压水平、保护装置性能和设备绝缘强度之间取得经济合理的平衡，使事故概率可接受。",
-  "covers": ["气体放电理论", "液体与固体电介质击穿", "绝缘子与沿面放电", "高电压试验设备与测量", "绝缘预防性试验", "雷电过电压与防雷保护", "内部过电压", "绝缘配合"],
-  "uses_prereqs": ["N.1.2", "H.1.1"]
- },
- {
-  "id": "E.3.5",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 继电保护的四个基本要求是什么？它们之间有什么矛盾？\n(2) 电流互感器变比 600/5，故障电流 6000 A 时二次电流是多少？电流互感器二次侧为什么严禁开路，电压互感器二次侧为什么严禁短路？\n(3) 线路最大负荷电流 400 A，过电流保护按 1.2 倍最大负荷整定，一次动作电流和二次动作电流各是多少（CT 600/5）？三段式电流保护（速断、限时速断、过电流）分别保护线路的哪一部分？\n(4) 线路正序阻抗 20 Ω，距离保护 I 段按 80% 整定，CT 600/5、VT 110 kV/100 V，二次整定阻抗是多少？为什么 I 段不能保护线路全长？\n(5) 纵联保护（例如电流差动）为什么能无延时切除本线路全长的故障？它依赖什么通道？\n(6) 31.5 MVA、110/10.5 kV 变压器两侧的额定电流各是多少？差动保护为什么要考虑励磁涌流，常用什么方法识别它？\n(7) 发电机和母线保护各有哪些主要类型？\n(8) 自动重合闸为什么能提高供电可靠性？微机保护怎样从采样值算出电流电压的幅值和相角？",
-  "answer": "(1) 选择性、速动性、灵敏性、可靠性。要选择性就常要加延时（与速动性矛盾）；要灵敏就会降低定值，可能误动（与可靠性中的“不误动”矛盾）。\n(2) 6000 × 5/600 = 50 A。CT 二次开路时一次电流全部变成励磁电流，铁芯严重饱和，二次侧感应出危险的高电压；VT 二次短路会流过很大电流烧毁互感器。\n(3) 一次 480 A，二次 4 A。电流速断保护本线路首端一部分、无延时；限时速断保护本线路全长并延伸到下一线路首端、带短延时；过电流作为本线路和下一线路的后备，按阶梯延时配合。\n(4) Z₁ = 0.8 × 20 = 16 Ω（一次），二次 Z = Z_一次 × n_CT/n_VT = 16 × 120/1100 ≈ 1.75 Ω。互感器、测量和线路参数都有误差，整定到 100% 会在相邻线路首端故障时误动，所以留出裕度，末端由 II 段带延时保护。\n(5) 比较线路两端的电流（或方向），区内故障时两端电流同向流入、差流大，区外故障时穿越电流差流为零，所以不需要靠延时区分区内外。它依赖光纤或载波等通信通道。\n(6) I₁ = 31.5 MVA/(√3 × 110 kV) ≈ 165 A，I₂ ≈ 1732 A。变压器空载合闸时励磁涌流可达额定电流好几倍，只流过一侧，看起来像内部故障；它含大量二次谐波，常用二次谐波制动（或波形识别）闭锁差动。\n(7) 发电机：纵差、匝间、定子接地、转子接地、失磁、过电压、逆功率等；母线：母线差动保护、断路器失灵保护。\n(8) 架空线路的故障多数是瞬时性的（雷击闪络、鸟害），跳闸后电弧熄灭，重合一次多数能成功恢复供电。微机保护按一个工频周期 N 点采样，用傅里叶算法求基波的实部和虚部，得到幅值和相角。",
-  "covers": ["继电保护的基本要求", "互感器与保护装置", "电流保护", "距离保护", "输电线路纵联保护", "变压器保护", "发电机与母线保护", "自动重合闸", "微机保护原理"],
-  "uses_prereqs": ["E.3.3", "E.3.2"]
- },
- {
-  "id": "E.3.6",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 画出光伏电池的单二极管等效电路，说明开路电压、短路电流和填充因数。光照和温度变化时 I–V 曲线怎样变化？一个 10 kW 光伏阵列，当地日均峰值日照 4.5 小时，系统效率 0.8，每天约发多少电？\n(2) 为什么需要最大功率点跟踪（MPPT）？说明扰动观察法和电导增量法的判断依据。\n(3) 风轮半径 40 m、风速 10 m/s、空气密度 1.225 kg/m³、风能利用系数 0.45，风机捕获功率是多少？风能利用系数的理论上限是多少？叶尖速比取 8 时风轮转速是多少？\n(4) 双馈感应风电机组和全功率变流的永磁直驱机组，变流器容量各占机组容量的多少，各有什么优缺点？\n(5) 并网逆变器为什么需要锁相环？并网电流控制要满足哪些电网要求？\n(6) 比较锂离子电池、超级电容、抽水蓄能的能量密度、功率密度和适用场合。60 kWh、400 V 的电池包容量是多少 Ah？用安时积分法，以 30 A 放电 1 小时 SOC 下降多少？\n(7) 电池管理系统要做哪些事？为什么要做均衡？\n(8) 微电网有哪两种运行模式？能量管理系统要在什么目标之间做调度？",
-  "answer": "(1) 光生电流源并联二极管和并联电阻，再串联电阻。开路电压是电流为零时的电压，短路电流是电压为零时的电流，填充因数 FF = P_max/(V_oc I_sc)。光照增强时短路电流近似成比例增大、开路电压略增；温度升高时开路电压明显下降、效率降低。日发电量 ≈ 10 × 4.5 × 0.8 = 36 kWh。\n(2) 光伏输出功率随工作电压变化，有唯一最大值，而它随光照和温度移动。扰动观察法：每次改变一点电压，功率增加就继续同方向，减小就反向。电导增量法：最大功率点满足 dP/dV = 0，即 dI/dV = −I/V，比较增量电导和瞬时电导决定调节方向。\n(3) P = ½ρπR²v³C_p = 0.5 × 1.225 × π × 40² × 1000 × 0.45 ≈ 1.39 MW。贝茨极限 16/27 ≈ 0.593。ω = λv/R = 2 rad/s，约 19 r/min。\n(4) 双馈机组变流器只接转子，容量约为机组的 25%–30%，成本低，但有齿轮箱和电刷、低电压穿越较难；直驱机组变流器全功率（100%），去掉齿轮箱、可靠性和电网友好性好，但电机重、变流器贵。\n(5) 并网电流要与电网电压同步，锁相环实时检测电网相位和频率。要求功率因数或无功可调、谐波含量低、具备低电压穿越和频率支撑能力，并在电网失电时防孤岛运行。\n(6) 锂电池能量密度高、功率中等，用于电动汽车和小时级储能；超级电容功率密度高、能量少、循环寿命长，用于秒级功率缓冲；抽水蓄能容量最大、单位成本低、受地理条件限制，用于电网大规模调峰。60 kWh/400 V = 150 Ah；30 Ah/150 Ah = 20%。\n(7) 采集单体电压、电流和温度，估算 SOC 与 SOH，过充、过放、过流、过温保护，热管理和与整车或系统通信。单体之间容量和自放电不一致，串联后容量最小的那节先充满或先放空，限制整包，所以要用被动（电阻放电）或主动（能量转移）均衡。\n(8) 并网运行和孤岛运行。在运行成本、可再生能源消纳、电池寿命、供电可靠性和与大电网交换功率之间做优化调度。",
-  "covers": ["光伏电池与光伏系统", "最大功率点跟踪", "风力机与风电机组", "并网变流器", "储能技术与电池模型", "电池管理系统", "微电网与能量管理"],
-  "uses_prereqs": ["E.3.1", "E.3.2"]
- }
+  {
+    "id": "E.3.1",
+    "level": "D3",
+    "time_min": 60,
+    "question": "(1) Compare the controllability and typical applications of diodes, thyristors, power MOSFETs, IGBTs, and SiC/GaN devices. A switch operates at 400 V and 10 A with combined rise and fall time 100 ns at a switching frequency of 50 kHz; estimate switching loss using a linear approximation.\n(2) A single-phase full-bridge diode rectifier drives a resistive load from a 220 Vrms input; what is the average DC output voltage? What about a three-phase bridge rectifier with 380 V line-to-line input? What is the output of a single-phase fully controlled bridge (continuous load current) at a firing angle of 60°?\n(3) A Buck converter steps 12 V → 5 V with a 22 μH inductor at 200 kHz switching frequency (CCM). Find the duty cycle and peak-to-peak inductor current ripple. What is the duty cycle of a Boost converter for 5 V → 12 V?\n(4) A single-phase full-bridge inverter has a 400 V DC bus and sinusoidal PWM modulation index 0.8. What are the peak and RMS values of the fundamental output voltage? Why do low-order harmonics appear when the modulation index exceeds 1?\n(5) How much more line-to-line voltage can a three-phase inverter output using space vector PWM (SVPWM) compared to sinusoidal PWM (SPWM)?\n(6) What are hard switching and soft switching? How does zero-voltage switching (ZVS) turn-on reduce losses?\n(7) Use state-space averaging to write the averaged model of a Buck converter. With output capacitor 100 μF and inductor 22 μH, what is the LC double-pole frequency? How is the voltage-loop crossover frequency typically chosen?\n(8) To wind a 22 μH inductor on a core with A_L = 100 nH/turn², roughly how many turns are needed? How much energy is stored at a peak current of 3 A? Why are air gaps cut into magnetic cores?",
+    "answer": "(1) Diodes are uncontrollable; thyristors have controlled turn-on and naturally commutate at current zero-crossing, suited for line-frequency high-power rectification; MOSFETs switch fast for low-voltage high-frequency use; IGBTs suit medium/high voltage and medium frequency; SiC tolerates high voltage/temperature and GaN switches ultra-fast for high-frequency high-efficiency supplies. P_sw ≈ ½VI(t_r + t_f)f = ½ × 400 × 10 × 100 ns × 50 kHz = 10 W.\n(2) 0.9 × 220 = 198 V; 1.35 × 380 = 513 V; 0.9 × 220 × cos60° = 99 V.\n(3) D = 5/12 ≈ 0.417; ΔI_L = (V_in − V_out)D/(Lf) = 7 × 0.417/(22 μH × 200 kHz) ≈ 0.66 A. Boost: D = 1 − V_in/V_out = 1 − 5/12 ≈ 0.583.\n(4) Peak 0.8 × 400 = 320 V, RMS ≈ 226 V. Above modulation index 1, the carrier and modulating wave stop intersecting near the peaks (overmodulation), flattening the output waveform and introducing low-order harmonics such as the 3rd, 5th, and 7th.\n(5) Maximum peak line-to-line voltage increases from 0.866V_dc (SPWM) to V_dc, an increase of about 15.5% (a factor of 2/√3).\n(6) In hard switching, voltage and current overlap during transitions, causing switching loss and EMI; soft switching operates when either voltage or current is zero. ZVS first resonates the switch voltage down to zero (body diode conducts) before applying the gate signal, eliminating V–I overlap at turn-on and avoiding discharging output capacitance energy.\n(7) Weighting the two switch states by duty cycle: L di/dt = DV_in − v, C dv/dt = i − v/R. f₀ = 1/(2π√(LC)) ≈ 3.4 kHz. Crossover frequency is typically chosen at 1/10 to 1/5 of the switching frequency, with a compensator boosting phase margin around f₀.\n(8) N = √(L/A_L) ≈ 14.8, use 15 turns. W = ½LI² = ½ × 22 μH × 9 ≈ 99 μJ. Energy is mainly stored in the air gap; the gap lowers effective permeability so the core does not saturate at peak current.",
+    "covers": [
+      "Power Semiconductor Devices",
+      "Rectifier Circuits",
+      "DC-DC Converters",
+      "Inverters",
+      "PWM Control",
+      "Soft Switching",
+      "Converter Modeling and Control",
+      "Magnetic Component Design"
+    ],
+    "uses_prereqs": [
+      "H.1.4",
+      "H.4.1"
+    ]
+  },
+  {
+    "id": "E.3.2",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Use Ohm's law for magnetic circuits to explain why an iron core can produce a large magnetic flux with a small current. For a 10 kVA, 2200/220 V single-phase transformer, what are the turns ratio and primary/secondary rated currents? What parameters do the open-circuit and short-circuit tests measure respectively?\n(2) A separately excited DC motor has terminal voltage 220 V and armature resistance 0.5 Ω; at an armature current of 20 A, its speed is 1500 r/min. Find the back EMF, kΦ, and electromagnetic torque. Why does direct across-the-line starting of a DC motor cause a huge starting current?\n(3) A 4-pole, 50 Hz three-phase induction motor has rated speed 1440 r/min. What are its synchronous speed, slip, and rotor current frequency? Sketch/describe the torque–slip curve and identify the starting torque and breakdown (maximum) torque.\n(4) What determines the speed of a synchronous motor? How does adjusting the field excitation current affect a synchronous motor's power factor?\n(5) By what mechanism do permanent-magnet synchronous motors (PMSMs) and stepper motors produce torque respectively? How many steps per revolution does a 1.8° stepper motor have?\n(6) What condition must the motor mechanical characteristic and load torque characteristic satisfy for stable operation of an electric drive? How do constant-torque loads and fan-type loads differ in torque characteristics?\n(7) A 380 V, 50 Hz induction motor uses constant V/f variable-frequency speed control; what voltage should be applied at 25 Hz? Why is torque boost needed at low frequencies? What is the basic idea of vector control (FOC)?",
+    "answer": "(1) Flux Φ = NI/ℛ; iron's permeability is thousands of times greater than air, giving low reluctance so the same MMF produces much larger flux. Turns ratio 10:1; I₁ = 10 kVA/2200 V ≈ 4.55 A, I₂ ≈ 45.5 A. The open-circuit test measures the magnetizing branch (core loss and magnetizing reactance), while the short-circuit test measures winding resistance and leakage reactance (copper loss).\n(2) E = 220 − 20 × 0.5 = 210 V; ω = 1500 × 2π/60 ≈ 157 rad/s, kΦ = E/ω ≈ 1.34 V·s/rad; T = kΦI_a ≈ 26.7 N·m. At standstill there is zero back EMF, so current is limited only by the tiny armature resistance (220/0.5 = 440 A), requiring series resistors or reduced-voltage starting.\n(3) n_s = 60f/p = 1500 r/min (p = 2 pole pairs); s = (1500 − 1440)/1500 = 0.04; rotor current frequency sf = 2 Hz. Torque rises then falls with slip: s = 1 gives starting torque, maximum torque (at critical slip) is typically ~2× rated torque, and normal operation stays in the low-slip stable region.\n(4) Speed n = 60f/p, independent of load. Over-excitation makes a synchronous motor supply reactive power to the grid (leading power factor), while under-excitation absorbs reactive power (lagging), allowing power-factor correction.\n(5) A PMSM relies on synchronous interaction between the rotor permanent-magnet field and the rotating stator field; a stepper motor sequentially energizes stator windings so rotor teeth align with minimum-reluctance positions. 200 steps/revolution.\n(6) At the operating point, load torque must increase faster with speed than motor torque (dT_L/dn > dT/dn), so speed returns after a disturbance. Constant-torque loads (hoists, conveyors) have torque independent of speed, whereas fans and pumps have torque roughly proportional to speed squared.\n(7) 190 V. At low frequency, stator resistance voltage drop becomes a larger fraction, weakening flux and torque, so extra voltage boost is needed. Vector control decomposes stator current into flux-producing (magnetizing) and torque-producing components and controls them independently, making an induction motor behave like a separately excited DC motor.",
+    "covers": [
+      "Magnetic Circuits and Transformers",
+      "DC Machines",
+      "Induction Machines",
+      "Synchronous Machines",
+      "Permanent Magnet and Stepper Motors",
+      "Steady-State Characteristics of Electric Drives",
+      "Introduction to V/f Speed Control and Vector Control"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "H.1.1"
+    ]
+  },
+  {
+    "id": "E.3.3",
+    "level": "D3",
+    "time_min": 60,
+    "question": "Take base power 100 MVA.\n(1) A 110 kV line has reactance 0.4 Ω/km and length 50 km. What are the base impedance and the per-unit reactance of the line? Why are per-unit values used in power system calculations?\n(2) Why must long transmission lines use a π-equivalent model (including shunt capacitance)? Why does the receiving-end voltage rise on an unloaded long line?\n(3) Two-bus system: Bus 1 voltage is 1∠0° pu, line reactance is j0.2 pu, Bus 2 voltage magnitude is also 1 pu and delivers active power 1.0 pu to a load. Find the voltage phase angle difference across the line. Write the bus power equations and explain how Newton–Raphson power flow iterates, and what is known at PQ vs. PV buses.\n(4) A three-phase fault occurs at a bus where the system equivalent positive-sequence impedance is j0.1 pu. What is the fault current in per-unit and in amperes (on the 110 kV side)? If negative-sequence impedance is j0.1 and zero-sequence impedance is j0.2, what is the single-line-to-ground fault current? Why is the method of symmetrical components used?\n(5) A generator has internal EMF 1.2 pu, total reactance to an infinite bus 0.5 pu, and delivers 1.0 pu active power. What are the maximum power of the power–angle curve and the steady-state power angle? Use the equal-area criterion to explain transient stability.\n(6) A 1000 MW unit has a 5% droop. How much additional power does primary frequency control release when frequency drops by 0.1 Hz (in a 50 Hz system)? What balance primarily governs frequency, and what balance primarily governs voltage?\n(7) Two units have cost functions C₁ = 0.01P₁² + 10P₁ and C₂ = 0.02P₂² + 8P₂ (CNY/h, P in MW), serving a total load of 300 MW with losses neglected. Use equal incremental cost to find the economic dispatch and system marginal cost.\n(8) How does integrating large amounts of solar PV and wind via power-electronic converters affect system inertia and frequency stability?",
+    "answer": "(1) Z_B = 110²/100 = 121 Ω; X = 20 Ω, per-unit value ≈ 0.165. Per-unit eliminates turns-ratio conversion across transformers, keeps equipment parameters in narrow ranges, and makes order-of-magnitude checks easy.\n(2) Longer lines have larger distributed shunt charging reactive power that cannot be neglected. Under no-load, capacitive charging current flows through line inductance and produces a voltage rise in phase with the source voltage (Ferranti effect).\n(3) P = V₁V₂sinδ/X, sinδ = 0.2, δ ≈ 11.5° (Bus 2 lags). Bus injection Pᵢ = Vᵢ Σ Vⱼ(Gᵢⱼcosθᵢⱼ + Bᵢⱼsinθᵢⱼ), and similarly for Q; Newton–Raphson linearizes with the Jacobian matrix each iteration and solves for corrections until power mismatches are small enough. PQ buses specify P and Q (loads), PV buses specify P and voltage magnitude (generators), and the slack bus specifies voltage magnitude and phase angle.\n(4) I_f = 1/0.1 = 10 pu; I_B = 100 MVA/(√3 × 110 kV) ≈ 525 A, fault current ≈ 5.25 kA. Single-line-to-ground I_f = 3V/(Z₁ + Z₂ + Z₀) = 3/0.4 = 7.5 pu ≈ 3.94 kA. Unsymmetrical faults unbalance the three phases; symmetrical components decompose them into positive-, negative-, and zero-sequence balanced systems that are solved separately and superposed.\n(5) P_max = EV/X = 2.4; δ₀ = arcsin(1/2.4) ≈ 24.6°. During a fault, electrical power drops and the rotor accelerates (accelerating area); after fault clearing, electrical power exceeds mechanical power and decelerates the rotor (decelerating area). As long as the available decelerating area is at least the accelerating area, the rotor swings back without losing synchronism.\n(6) ΔP = (Δf/f)/R × P_N = (0.1/50)/0.05 × 1000 = 40 MW. Frequency depends on active power balance; voltage depends primarily on reactive power balance (and local reactive compensation).\n(7) Equal incremental cost: 0.02P₁ + 10 = 0.04P₂ + 8, P₁ + P₂ = 300, giving P₁ ≈ 166.7 MW, P₂ ≈ 133.3 MW, λ ≈ 13.33 CNY/MWh.\n(8) Converter-interfaced generation lacks the rotating inertia of synchronous machines, lowering total system inertia and causing faster rate of change of frequency (RoCoF) and deeper frequency nadirs after disturbances; virtual inertia, fast frequency response, energy storage, or grid-forming converters are needed to compensate.",
+    "covers": [
+      "Power System Components and Per-Unit System",
+      "Transmission Line Parameters and Models",
+      "Power Flow Analysis",
+      "Symmetrical and Unsymmetrical Fault Analysis",
+      "Power System Stability",
+      "Frequency and Voltage Control",
+      "Economic Dispatch",
+      "Overview of Renewable Grid Integration"
+    ],
+    "uses_prereqs": [
+      "H.1.1",
+      "M.3.1",
+      "E.3.2"
+    ]
+  },
+  {
+    "id": "E.3.4",
+    "level": "D3",
+    "time_min": 45,
+    "question": "(1) What does Paschen's law state? Why do high-voltage circuit breakers use high gas pressure, vacuum, or SF₆ to raise breakdown voltage?\n(2) What are the breakdown mechanisms of solid dielectrics? An epoxy insulator (εᵣ = 4) contains a thin flat air void (εᵣ = 1) perpendicular to the electric field; roughly how many times higher is the field inside the void than in the surrounding solid? What does this explain about partial discharge?\n(3) Why is voltage distribution uneven across a string of suspension insulators? For 126 kV equipment in a medium pollution area using a unified specific creepage distance of 25 mm/kV, what is the minimum required creepage distance?\n(4) A 10-stage Marx impulse voltage generator charges each stage capacitor to 100 kV; what is the theoretical peak output voltage? What does the standard lightning impulse waveform 1.2/50 μs mean?\n(5) Why do insulation resistance measurements examine the absorption ratio R₆₀/R₁₅? What insulation condition does the dielectric dissipation factor tanδ indicate?\n(6) A 10 kA lightning current strikes the middle of a conductor with 400 Ω surge impedance and splits equally to both sides; roughly what overvoltage appears on the conductor? What role does a surge arrester play?\n(7) What types of internal overvoltages exist? Why do opening and energizing an unloaded transmission line generate overvoltages?\n(8) Equipment has a Basic Lightning Impulse Insulation Level (BIL) of 550 kV and the surge arrester protection level is 400 kV. What is the protective margin? What problem does insulation coordination solve?",
+    "answer": "(1) In a uniform field, the breakdown voltage of a gas is a function of the product pd (pressure times gap distance), exhibiting a minimum. At typical gaps, raising pressure (increasing pd) increases breakdown voltage; in ultra-high vacuum the electron mean free path exceeds the gap so impact ionization barely occurs, giving high dielectric strength; SF₆ is electronegative and captures free electrons.\n(2) Electronic (intrinsic), thermal, and electrochemical (aging) breakdown. Normal electric displacement is continuous so εE is equal, making the field in the air void ~4× that in the solid, while air's breakdown strength is far lower than epoxy's—hence the void discharges first (partial discharge), gradually eroding the insulation.\n(3) Each insulator unit has stray capacitance to ground and to the line conductor, so the units closest to the conductor bear the highest voltage stress. Creepage distance ≥ 25 × 126 = 3150 mm.\n(4) Charged in parallel and discharged in series, theoretical peak is 10 × 100 kV = 1 MV (slightly lower in practice due to stage efficiency). 1.2/50 μs means a virtual front time of 1.2 μs and a virtual time to half-value of 50 μs.\n(5) Damp or contaminated insulation has high leakage current and short polarization, making R₆₀ close to R₁₅; dry, healthy insulation has slow absorption-current decay and a higher ratio (often ≥ 1.3 as a reference). tanδ reflects overall dielectric loss; moisture, aging, and partial discharge all increase it.\n(6) 5 kA flows in each direction, producing an overvoltage of about 5 kA × 400 Ω = 2 MV, far exceeding line insulation levels. A surge arrester rapidly conducts during overvoltage to clamp the voltage below its residual voltage, then returns to an insulating state once the surge passes.\n(7) Switching overvoltages (energizing, de-energizing, switching inductive or capacitive loads) and temporary overvoltages (power-frequency overvoltage, ferroresonance/resonance). Energizing an unloaded line reflects the voltage traveling wave fully at the open end, nearly doubling voltage; opening an unloaded line can restrike across breaker contacts, bouncing trapped charge to escalate voltage.\n(8) (550/400 − 1) × 100% = 37.5%. Insulation coordination strikes an economically sound balance among overvoltage levels, protective device performance, and equipment insulation strength so failure probability stays acceptable.",
+    "covers": [
+      "Gas Discharge Theory",
+      "Liquid and Solid Dielectric Breakdown",
+      "Insulators and Surface Flashover",
+      "High-Voltage Test Equipment and Measurement",
+      "Preventive Insulation Testing",
+      "Lightning Overvoltage and Lightning Protection",
+      "Internal Overvoltages",
+      "Insulation Coordination"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "H.1.1"
+    ]
+  },
+  {
+    "id": "E.3.5",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) What are the four basic requirements of protective relaying? What trade-offs exist among them?\n(2) A current transformer (CT) has ratio 600/5; what is the secondary current when fault current is 6000 A? Why must a CT secondary never be open-circuited, and why must a voltage transformer (VT) secondary never be short-circuited?\n(3) A line's maximum load current is 400 A, and overcurrent protection is set at 1.2× maximum load; what are the primary and secondary pickup currents (CT 600/5)? Which sections of the line do the three overcurrent zones (instantaneous, definite-time instantaneous, time-delayed overcurrent) protect respectively?\n(4) A line has positive-sequence impedance 20 Ω, Zone 1 distance protection is set to 80%, CT is 600/5, and VT is 110 kV/100 V. What is the secondary impedance setting? Why cannot Zone 1 protect 100% of the line?\n(5) Why can pilot protection (such as current differential) clear faults along 100% of the protected line with zero intentional delay? What communication channel does it rely on?\n(6) What are the rated currents on both sides of a 31.5 MVA, 110/10.5 kV transformer? Why must differential protection account for magnetizing inrush current, and how is it commonly identified?\n(7) What are the main protection schemes for generators and busbars respectively?\n(8) Why does automatic reclosing improve power supply reliability? How does microprocessor-based protection compute current and voltage magnitudes and phase angles from sampled values?",
+    "answer": "(1) Selectivity, speed, sensitivity, and reliability. Achieving selectivity often requires adding time delay (conflicting with speed); increasing sensitivity lowers pickup settings and risks maloperation (conflicting with security/no-false-tripping under reliability).\n(2) 6000 × 5/600 = 50 A. With a CT secondary open, all primary current becomes magnetizing current, severely saturating the core and inducing dangerous high voltage on the secondary; shorting a VT secondary causes huge fault current that burns out the transformer.\n(3) Primary 480 A, secondary 4 A. Instantaneous overcurrent protects part of the sending end of the local line with no delay; definite-time instantaneous overcurrent protects the full local line and extends into the start of the next line with a short delay; time-delayed overcurrent backs up the local and next lines with graded time delays.\n(4) Z₁ = 0.8 × 20 = 16 Ω (primary), secondary Z = Z_primary × n_CT/n_VT = 16 × 120/1100 ≈ 1.75 Ω. Instrument transformers, measurements, and line parameters all have errors; setting to 100% could misoperate for a fault at the start of the adjacent line, so a margin is left and the remote end is covered by Zone 2 with a delay.\n(5) Comparing currents (or directions) at both line ends: for an internal fault, currents flow inward from both ends giving large differential current; for an external fault, through-current gives zero differential current, so no delay is needed to distinguish internal vs. external faults. It relies on fiber-optic or power-line carrier communication channels.\n(6) I₁ = 31.5 MVA/(√3 × 110 kV) ≈ 165 A, I₂ ≈ 1732 A. Energizing an unloaded transformer draws magnetizing inrush current several times rated current on one side only, mimicking an internal fault; it is rich in second harmonics, so second-harmonic restraint (or waveform recognition) blocks differential tripping.\n(7) Generator: longitudinal differential, turn-to-turn, stator ground, rotor ground, loss of excitation, overvoltage, reverse power, etc.; Busbar: busbar differential protection and breaker-failure protection.\n(8) Most faults on overhead lines are transient (lightning flashover, birds); after tripping clears the arc, a single reclose usually restores power successfully. Microprocessor relays sample N points per power-frequency cycle and use Fourier algorithms to extract the fundamental's real and imaginary parts, obtaining magnitude and phase angle.",
+    "covers": [
+      "Basic Requirements of Protective Relaying",
+      "Instrument Transformers and Protection Devices",
+      "Overcurrent Protection",
+      "Distance Protection",
+      "Pilot (Line Differential) Protection of Transmission Lines",
+      "Transformer Protection",
+      "Generator and Busbar Protection",
+      "Automatic Reclosing",
+      "Principles of Microprocessor-Based Protection"
+    ],
+    "uses_prereqs": [
+      "E.3.3",
+      "E.3.2"
+    ]
+  },
+  {
+    "id": "E.3.6",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Sketch/describe the single-diode equivalent circuit of a PV cell and explain open-circuit voltage, short-circuit current, and fill factor. How does the I–V curve change with irradiance and temperature? For a 10 kW PV array at a site with 4.5 peak sun hours/day and 0.8 system efficiency, roughly how much energy is generated daily?\n(2) Why is Maximum Power Point Tracking (MPPT) needed? Explain the decision rules of the Perturb and Observe (P&O) method and the Incremental Conductance method.\n(3) A wind turbine has rotor radius 40 m, wind speed 10 m/s, air density 1.225 kg/m³, and power coefficient 0.45. What power does the turbine capture? What is the theoretical upper limit of the power coefficient? At a tip-speed ratio of 8, what is the rotor speed?\n(4) For a doubly-fed induction generator (DFIG) wind turbine vs. a full-power-converter direct-drive permanent-magnet turbine, what fraction of rated power is the converter sized for in each, and what are their pros and cons?\n(5) Why does a grid-tied inverter need a phase-locked loop (PLL)? What grid requirements must grid-tied current control satisfy?\n(6) Compare lithium-ion batteries, supercapacitors, and pumped hydro storage in energy density, power density, and typical applications. What is the capacity in Ah of a 60 kWh, 400 V battery pack? Using coulomb counting, by how much does SOC drop after discharging at 30 A for 1 hour?\n(7) What tasks does a Battery Management System (BMS) perform? Why is cell balancing necessary?\n(8) What are the two operating modes of a microgrid? Between what objectives does an energy management system (EMS) schedule?",
+    "answer": "(1) A photogenerated current source in parallel with a diode and a shunt resistance, all in series with a series resistance. Open-circuit voltage is the voltage at zero current, short-circuit current is the current at zero voltage, and fill factor FF = P_max/(V_oc I_sc). Higher irradiance increases short-circuit current roughly proportionally and slightly raises V_oc; higher temperature noticeably drops V_oc and lowers efficiency. Daily generation ≈ 10 × 4.5 × 0.8 = 36 kWh.\n(2) PV output power varies with operating voltage and has a unique maximum that shifts with irradiance and temperature. P&O: perturb voltage slightly; if power increases, keep moving in the same direction, otherwise reverse. Incremental Conductance: the MPP satisfies dP/dV = 0, i.e., dI/dV = −I/V, so comparing incremental conductance against instantaneous conductance dictates the adjustment direction.\n(3) P = ½ρπR²v³C_p = 0.5 × 1.225 × π × 40² × 1000 × 0.45 ≈ 1.39 MW. Betz limit is 16/27 ≈ 0.593. ω = λv/R = 2 rad/s, about 19 r/min.\n(4) A DFIG converter connects only to the rotor and is sized at ~25%–30% of rated capacity, lowering cost, but it requires a gearbox and slip-ring brushes and has harder low-voltage ride-through (LVRT); a direct-drive unit uses a 100% full-power converter, eliminating the gearbox with better reliability and grid friendliness, but at higher generator weight and converter cost.\n(5) Grid-injected current must stay synchronized with grid voltage, so a PLL tracks grid phase and frequency in real time. Requirements include adjustable power factor or reactive power, low harmonic distortion, LVRT and frequency support capability, and anti-islanding protection when the grid disconnects.\n(6) Lithium-ion batteries have high energy density and moderate power, suited for EVs and hour-scale storage; supercapacitors have high power density, low energy, and long cycle life for second-scale power buffering; pumped hydro has the largest capacity and low unit cost, constrained by geography, for grid-scale peak shaving. 60 kWh/400 V = 150 Ah; 30 Ah/150 Ah = 20%.\n(7) Measure cell voltages, current, and temperatures; estimate SOC and SOH; protect against overcharge, overdischarge, overcurrent, and overtemperature; manage thermal control; and communicate with the vehicle or system. Cells differ in capacity and self-discharge, so in series the weakest cell hits full charge or empty first and limits the entire pack—requiring passive (resistive bleed) or active (energy transfer) balancing.\n(8) Grid-connected mode and islanded mode. The EMS optimizes among operating cost, renewable energy utilization, battery degradation/lifetime, supply reliability, and power exchange with the main grid.",
+    "covers": [
+      "Photovoltaic Cells and PV Systems",
+      "Maximum Power Point Tracking",
+      "Wind Turbines and Wind Generators",
+      "Grid-Connected Converters",
+      "Energy Storage Technologies and Battery Models",
+      "Battery Management Systems",
+      "Microgrids and Energy Management"
+    ],
+    "uses_prereqs": [
+      "E.3.1",
+      "E.3.2"
+    ]
+  }
 ]

@@ -1,93 +1,220 @@
 [
   {
-    "id": "F.1.1", "level": "D1", "time_min": 45,
-    "question": "(1) 用两个栈实现队列（enqueue / dequeue），说明为什么每个操作的摊还时间是 O(1)。\n(2) 把 5, 3, 8, 1, 4, 7, 9 依次插入空的二叉搜索树，描述树的形状，写出中序遍历结果和树高（边数）。\n(3) 把同一组数依次插入空的最小堆，写出数组表示；再执行一次 extract-min，写出结果数组。\n(4) 哈希表容量 7，h(k) = k mod 7，线性探测。依次插入 10, 22, 31, 4, 15, 28，写出最终的表；负载因子越大，查找会怎样？\n(5) 无向图 5 个顶点（0–4），边 {0-1, 0-2, 1-3, 2-3, 3-4}。写出邻接表和邻接矩阵，比较两者的空间和“判断两点是否相邻”的时间。",
-    "answer": "(1) 入队压入栈 in；出队时若 out 为空，把 in 的元素全部弹出压入 out（顺序反转），再弹 out 的栈顶。每个元素一生最多被压入、弹出 in 和 out 各一次，共 4 次操作，n 次操作总代价 O(n)，摊还 O(1)。\n(2) 根 5；左子 3（左 1、右 4）；右子 8（左 7、右 9）。中序 1, 3, 4, 5, 7, 8, 9（BST 中序遍历有序）。树高 2。\n(3) 逐个插入并上浮，得 [1, 3, 7, 5, 4, 8, 9]。extract-min：把末尾 9 移到根，下沉：与较小孩子 3 交换，再与较小孩子 4 交换，得 [3, 4, 7, 5, 9, 8]。\n(4) 10→3，22→1，31→3 被占→4，4→4 被占→5，15→1 被占→2，28→0。表：[28, 22, 15, 10, 31, 4, 空]。负载因子 α 越大，冲突和连续占用的“簇”越长，线性探测下不成功查找的期望探测次数约 ½(1 + 1/(1 − α)²)，α 接近 1 时急剧变差，所以通常在 α 超过约 0.7 时扩容。\n(5) 邻接表：0:[1,2]，1:[0,3]，2:[0,3]，3:[1,2,4]，4:[3]，空间 O(V + E)，判相邻 O(deg)。邻接矩阵 5×5，(0,1)、(0,2)、(1,3)、(2,3)、(3,4) 及其对称位置为 1，空间 O(V²)，判相邻 O(1)。稀疏图用表，稠密图或频繁判边用矩阵。",
-    "covers": ["栈与队列", "二叉搜索树", "堆", "哈希与冲突处理", "图的存储"],
-    "uses_prereqs": ["P.1.1"]
+    "id": "F.1.1",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) Implement a queue using two stacks (enqueue / dequeue) and explain why each operation takes O(1) amortized time.\n(2) Insert 5, 3, 8, 1, 4, 7, 9 sequentially into an initially empty binary search tree; describe the tree's shape, and give its in-order traversal and height (number of edges).\n(3) Insert the same sequence sequentially into an initially empty min-heap and write its array representation; then perform one extract-min and write the resulting array.\n(4) A hash table has capacity 7, h(k) = k mod 7, and linear probing. Insert 10, 22, 31, 4, 15, 28 in order and write the final table; how does lookup behave as the load factor increases?\n(5) An undirected graph has 5 vertices (0–4) and edges {0-1, 0-2, 1-3, 2-3, 3-4}. Write its adjacency list and adjacency matrix, and compare their space complexity and time complexity to 'check whether two vertices are adjacent'.",
+    "answer": "(1) Push onto stack in on enqueue; on dequeue, if out is empty, pop all elements from in and push them onto out (reversing order), then pop the top of out. Every element is pushed onto and popped from in and out at most once in its lifetime—at most 4 operations total—so n operations cost O(n) total, or O(1) amortized.\n(2) Root 5; left child 3 (left 1, right 4); right child 8 (left 7, right 9). In-order: 1, 3, 4, 5, 7, 8, 9 (BST in-order traversal is sorted). Height is 2.\n(3) Inserting and sifting up gives [1, 3, 7, 5, 4, 8, 9]. extract-min: move last element 9 to the root, sift down by swapping with smaller child 3, then smaller child 4, yielding [3, 4, 7, 5, 9, 8].\n(4) 10→3, 22→1, 31→3 occupied→4, 4→4 occupied→5, 15→1 occupied→2, 28→0. Table: [28, 22, 15, 10, 31, 4, empty]. As load factor α grows, collisions and contiguous occupied clusters lengthen; expected probes for an unsuccessful search under linear probing are about ½(1 + 1/(1 − α)²), degrading sharply as α approaches 1, so resizing typically happens around α > 0.7.\n(5) Adjacency list: 0:[1,2], 1:[0,3], 2:[0,3], 3:[1,2,4], 4:[3], space O(V + E), adjacency check O(deg). Adjacency matrix is 5×5 with 1s at (0,1), (0,2), (1,3), (2,3), (3,4) and their symmetric entries, space O(V²), adjacency check O(1). Use lists for sparse graphs, and matrices for dense graphs or frequent edge queries.",
+    "covers": [
+      "Stacks and Queues",
+      "Binary Search Trees",
+      "Heaps",
+      "Hashing and Collision Resolution",
+      "Graph Representations"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
   },
   {
-    "id": "F.1.2", "level": "D1", "time_min": 60,
-    "question": "(1) 用主定理求解：T(n) = 2T(n/2) + n；T(n) = 4T(n/2) + n；T(n) = T(n/2) + 1。\n(2) 动态规划：写出最长公共子序列的递推式，求 LCS(\"ABCBDAB\", \"BDCABA\") 的长度和一个 LCS。\n(3) 贪心：活动 [1,3]、[2,5]、[4,7]、[1,8]、[5,9]、[8,10]、[9,11]、[11,14]、[13,16]（左闭右开，不能重叠）。按结束时间贪心，最多能选几个、选哪些？用交换论证说明贪心为什么正确。\n(4) 动态数组每次满了就把容量翻倍并复制全部元素。证明 n 次 append 的总代价是 O(n)。\n(5) 有向带权图：s→a 4，s→b 1，b→a 2，a→c 1，b→c 5，c→t 3，a→t 6。用 Dijkstra 算法求 s 到各点的最短距离和最短路径，写出顶点出队顺序。为什么边权不能为负？\n(6) KMP：求模式串 P = \"ABABCABAB\" 的前缀函数（失配函数）π，并在文本 T = \"ABABDABABCABABCABAB\" 中找出 P 的所有出现位置（从 0 开始编号）。",
-    "answer": "(1) a = 2、b = 2、f = n = n^(log₂2) ⇒ Θ(n log n)；a = 4、b = 2，n^(log₂4) = n² 比 n 大 ⇒ Θ(n²)；a = 1、b = 2，f = 1 = n⁰ ⇒ Θ(log n)。\n(2) L[i][j] = L[i−1][j−1] + 1（aᵢ = bⱼ）；否则 max(L[i−1][j], L[i][j−1])；边界为 0。长度 4，一个 LCS 是 \"BCBA\"（\"BDAB\" 也是）。\n(3) 按结束时间排序依次取不冲突的：[1,3] → [4,7] → [8,10] → [11,14]，共 4 个。交换论证：设最优解的第一个活动结束不早于贪心选的第一个（它结束最早），把它换成贪心那个仍然兼容、数量不变；对剩余子问题归纳，贪心解不比最优解少。\n(4) 复制发生在容量为 1, 2, 4, …, 2^k < n 时，复制总量 ≤ 1 + 2 + 4 + … + 2^k < 2n，加上 n 次写入，总代价 < 3n = O(n)，摊还 O(1)。\n(5) 出队顺序 s(0)、b(1)、a(3，经 b)、c(4，经 a)、t(7，经 c)。路径 s→b→a→c→t。Dijkstra 依赖“出队时距离已最终确定”，负权边可能让之后的路径更短，破坏这个性质（负权需用 Bellman–Ford）。\n(6) π = [0, 0, 1, 2, 0, 1, 2, 3, 4]。匹配时失配就把模式指针跳到 π[j−1]，文本指针不回退。P 出现在位置 5 和 10。",
-    "covers": ["渐近分析与递推（主定理）", "动态规划", "贪心与正确性证明", "摊还分析", "最短路（Dijkstra）", "字符串匹配（KMP）"],
-    "uses_prereqs": ["F.1.1", "M.5.3"]
+    "id": "F.1.2",
+    "level": "D1",
+    "time_min": 60,
+    "question": "(1) Solve using the Master Theorem: T(n) = 2T(n/2) + n; T(n) = 4T(n/2) + n; T(n) = T(n/2) + 1.\n(2) Dynamic programming: write the recurrence for Longest Common Subsequence (LCS), and find the length and one LCS of LCS(\"ABCBDAB\", \"BDCABA\").\n(3) Greedy: activities [1,3], [2,5], [4,7], [1,8], [5,9], [8,10], [9,11], [11,14], [13,16] (half-open intervals, non-overlapping). Using greedy selection by earliest finish time, at most how many can be selected and which ones? Use an exchange argument to prove why greedy is correct.\n(4) A dynamic array doubles its capacity and copies all elements whenever it becomes full. Prove that the total cost of n append operations is O(n).\n(5) Directed weighted graph: s→a 4, s→b 1, b→a 2, a→c 1, b→c 5, c→t 3, a→t 6. Use Dijkstra's algorithm to find the shortest distances and shortest path from s to every vertex, and give the vertex dequeue order. Why cannot edge weights be negative?\n(6) KMP: find the prefix function (failure function) π for pattern P = \"ABABCABAB\", and find all occurrences (0-indexed) of P in text T = \"ABABDABABCABABCABAB\".",
+    "answer": "(1) a = 2, b = 2, f = n = n^(log₂2) ⇒ Θ(n log n); a = 4, b = 2, n^(log₂4) = n² dominates n ⇒ Θ(n²); a = 1, b = 2, f = 1 = n⁰ ⇒ Θ(log n).\n(2) L[i][j] = L[i−1][j−1] + 1 (if aᵢ = bⱼ); otherwise max(L[i−1][j], L[i][j−1]); base cases 0. Length 4; one LCS is \"BCBA\" (\"BDAB\" is also valid).\n(3) Sorting by finish time and greedily picking compatible intervals yields [1,3] → [4,7] → [8,10] → [11,14], 4 activities total. Exchange argument: let the first activity in an optimal solution finish no earlier than the greedy first choice (which finishes earliest); replacing it with the greedy choice preserves compatibility and cardinality; inducting on the remaining subproblem shows the greedy solution is never smaller than optimal.\n(4) Copies occur at capacities 1, 2, 4, …, 2^k < n, so total copied elements ≤ 1 + 2 + 4 + … + 2^k < 2n; adding n writes gives total cost < 3n = O(n), or O(1) amortized.\n(5) Dequeue order: s(0), b(1), a(3, via b), c(4, via a), t(7, via c). Path s→b→a→c→t. Dijkstra relies on a vertex's distance being final upon extraction; negative edges could yield shorter paths later, breaking this property (negative weights require Bellman–Ford).\n(6) π = [0, 0, 1, 2, 0, 1, 2, 3, 4]. On mismatch, the pattern pointer jumps to π[j−1] without moving the text pointer backward. P occurs at indices 5 and 10.",
+    "covers": [
+      "Asymptotic Analysis and Recurrences (Master Theorem)",
+      "Dynamic Programming",
+      "Greedy Algorithms and Correctness Proofs",
+      "Amortized Analysis",
+      "Shortest Paths (Dijkstra)",
+      "String Matching (KMP)"
+    ],
+    "uses_prereqs": [
+      "F.1.1",
+      "M.5.3"
+    ]
   },
   {
-    "id": "F.1.4", "level": "D3", "time_min": 55,
-    "question": "(1) 随机快速排序：证明排名为 i 和 j（i < j）的两个元素被比较的概率是 2/(j − i + 1)，由此推出期望比较次数是 O(n log n)。\n(2) MAX-CUT：把每个顶点独立地以 1/2 的概率放到左边或右边。证明期望割边数为 |E|/2，并说明这给出了 1/2 近似。\n(3) 顶点覆盖的 LP 舍入：写出线性规划松弛和舍入规则（x_v ≥ 1/2 就选 v），证明得到的是顶点覆盖且代价不超过最优解的 2 倍。\n(4) 滑雪租赁（在线问题）：租一天 1 元，买 B 元，不知道还会滑几天。分析“租前 B − 1 天，第 B 天买”的策略的竞争比；并证明任何确定性策略的竞争比都不低于 2 − 1/B。",
-    "answer": "(1) i 与 j 被比较，当且仅当排名在 [i, j] 之间的 j − i + 1 个元素里，第一个被选作主元的是 i 或 j（若先选中间的元素，i 和 j 就被分开，再也不会比较）。每个元素等可能第一个被选，概率 2/(j − i + 1)。E[比较次数] = Σ_{i<j} 2/(j − i + 1) ≤ Σᵢ Σ_{k=2}^{n} 2/k ≤ 2nH_n = O(n log n)。\n(2) 每条边两端被分到不同侧的概率是 1/2，由期望线性性，期望割边数 = |E|/2。最优割最多 |E| 条边，所以期望至少是 OPT/2；存在某次随机结果达到期望值。\n(3) LP：min Σ x_v，s.t. 对每条边 (u, v) 有 x_u + x_v ≥ 1，0 ≤ x_v ≤ 1。每条边两端至少一个 x ≥ 1/2，舍入后被选中，所以是覆盖。代价 = |{v : x_v ≥ 1/2}| ≤ Σ 2x_v = 2·LP ≤ 2·OPT（LP 松弛的最优值不超过整数最优值）。\n(4) 设实际滑 d 天。d < B：策略花 d，最优也是 d。d ≥ B：策略花 (B − 1) + B = 2B − 1，最优花 B，比值 2 − 1/B。下界：确定性策略等价于“在第 k 天买”；对手让你买完就不再滑，你花 (k − 1) + B，最优花 min(k, B)。k ≤ B 时比值 (k − 1 + B)/k ≥ (2B − 1)/B；k > B 时比值 (k − 1 + B)/B > 2 − 1/B。所以竞争比至少 2 − 1/B。",
-    "covers": ["随机化算法的期望分析", "概率方法与近似比", "LP 舍入近似算法", "在线算法与竞争分析、下界"],
-    "uses_prereqs": ["F.1.2", "M.6.1"]
+    "id": "F.1.4",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) Randomized Quicksort: prove that the elements of rank i and j (i < j) are compared with probability 2/(j − i + 1), and deduce that the expected number of comparisons is O(n log n).\n(2) MAX-CUT: place each vertex independently on the left or right with probability 1/2. Prove that the expected number of cut edges is |E|/2, and explain why this yields a 1/2-approximation.\n(3) LP rounding for Vertex Cover: write the linear programming relaxation and rounding rule (select v if x_v ≥ 1/2), and prove that the result is a valid vertex cover with cost at most 2× the optimal solution.\n(4) Ski rental (online problem): renting costs 1 per day, buying costs B, and you do not know how many days you will ski. Analyze the competitive ratio of the strategy 'rent for the first B − 1 days, buy on day B'; prove that no deterministic strategy has a competitive ratio below 2 − 1/B.",
+    "answer": "(1) Elements i and j are compared if and only if among the j − i + 1 elements ranked in [i, j], the first chosen as pivot is either i or j (if an intermediate element is chosen first, i and j are separated and never compared). Each element is equally likely to be chosen first, giving probability 2/(j − i + 1). E[comparisons] = Σ_{i<j} 2/(j − i + 1) ≤ Σᵢ Σ_{k=2}^{n} 2/k ≤ 2nH_n = O(n log n).\n(2) Each edge has its endpoints placed on opposite sides with probability 1/2; by linearity of expectation, the expected number of cut edges is |E|/2. Since the optimal cut has at most |E| edges, the expectation is at least OPT/2; therefore some outcome achieves at least the expectation.\n(3) LP: min Σ x_v, s.t. x_u + x_v ≥ 1 for every edge (u, v), 0 ≤ x_v ≤ 1. For every edge, at least one endpoint has x ≥ 1/2 and is selected after rounding, so the result is a valid cover. Cost = |{v : x_v ≥ 1/2}| ≤ Σ 2x_v = 2·LP ≤ 2·OPT (the LP relaxation optimum never exceeds the integer optimum).\n(4) Let d be the actual number of skiing days. If d < B, the strategy pays d and optimal pays d. If d ≥ B, the strategy pays (B − 1) + B = 2B − 1 and optimal pays B, giving ratio 2 − 1/B. Lower bound: any deterministic strategy is equivalent to 'buy on day k'; an adversary stops skiing right after you buy, so you pay (k − 1) + B while optimal pays min(k, B). For k ≤ B the ratio is (k − 1 + B)/k ≥ (2B − 1)/B; for k > B the ratio is (k − 1 + B)/B > 2 − 1/B. Thus the competitive ratio is at least 2 − 1/B.",
+    "covers": [
+      "Expected-Value Analysis of Randomized Algorithms",
+      "Probabilistic Method and Approximation Ratios",
+      "LP-Rounding Approximation Algorithms",
+      "Online Algorithms, Competitive Analysis, and Lower Bounds"
+    ],
+    "uses_prereqs": [
+      "F.1.2",
+      "M.6.1"
+    ]
   },
   {
-    "id": "F.1.5", "level": "D3", "time_min": 65,
-    "question": "(1) 工作量–跨度模型：用二叉树归约并行求 n 个数的和，工作量 W 和跨度 S 各是多少？用 Brent 定理 Tₚ ≤ W/p + S 估算 n = 2²⁰、p = 8 时的运行步数。\n(2) 外存模型（块大小 B，内存 M）：扫描 n 个元素要多少次 I/O？外存归并排序的 I/O 复杂度是多少？为什么 B 树比二叉搜索树更适合磁盘？\n(3) 流算法：用 k = 2 个计数器的 Misra–Gries 算法处理流 a b a c a b a d a，写出每一步后的计数器；它保证什么？\n(4) Count-Min sketch：宽度 w、深度 d 时估计值的误差保证是什么？为什么它只会高估、不会低估？\n(5) 性质测试：说明怎样用 O(log n / ε) 次查询测试一个长度为 n 的互异元素数组是“有序”还是“ε-远离有序”（随机抽下标 + 二分查找检查），写出关键论证。",
-    "answer": "(1) W = Θ(n)（n − 1 次加法），S = Θ(log n)（树高）。T₈ ≤ 2²⁰/8 + 20 ≈ 131 092 步，接近理想加速比 8。\n(2) 扫描 Θ(n/B) 次 I/O。外存归并排序 Θ((n/B) log_{M/B}(n/B))：先排出 n/M 个长度为 M 的有序段，再做 M/B 路归并。B 树每个节点放一个块（扇出约 B），高度 log_B n，而二叉树高度 log₂ n，每层都可能是一次磁盘读，所以 B 树的 I/O 少得多。\n(3) 计数器依次为：{a:1} → {a:1, b:1} → {a:2, b:1} → 来 c 已满，全部减 1：{a:1} → {a:2} → {a:2, b:1} → {a:3, b:1} → 来 d，全部减 1：{a:2} → {a:3}。保证：每个元素的计数低估量不超过 n/(k + 1)，所以出现次数 > n/(k + 1) = 3 的元素一定留在计数器里（a 出现 5 次，留下了）。\n(4) 取 w = ⌈e/ε⌉、d = ⌈ln(1/δ)⌉，则估计值 ≤ 真值 + εN 的概率至少 1 − δ（N 为流的总长度）。每行计数器 = 真值 + 哈希到同一格子的其他元素计数（都非负），取多行最小值也不会小于真值，所以只会高估。\n(5) 随机选下标 i，在整个数组上按 a[i] 做二分查找；若找到的位置不是 i（或途中出现与有序矛盾的比较），就判定无序。若数组有序，每次检查都通过。称能被二分查找正确找到的下标为“好”下标；任意两个好下标对应的值顺序一致（它们的二分路径在分叉处满足一致的比较关系），所以好下标构成一个有序子序列。ε-远离有序意味着最长有序子序列 < (1 − ε)n，坏下标多于 εn 个。每次查询 O(log n)、检查 O(1/ε) 次，即可以常数概率抓到坏下标。",
-    "covers": ["工作量 / 跨度与 Brent 定理", "I/O 复杂度与外存数据结构", "流式频繁元素（Misra–Gries）", "草图（Count-Min）", "性质测试（有序性）"],
-    "uses_prereqs": ["F.1.2"]
+    "id": "F.1.5",
+    "level": "D3",
+    "time_min": 65,
+    "question": "(1) Work–span model: summing n numbers in parallel using a binary-tree reduction, what are the work W and span S? Use Brent's theorem Tₚ ≤ W/p + S to estimate the number of steps for n = 2²⁰ and p = 8.\n(2) External-memory model (block size B, internal memory M): how many I/Os are required to scan n elements? What is the I/O complexity of external merge sort? Why are B-trees better suited for disks than binary search trees?\n(3) Streaming algorithm: run the Misra–Gries algorithm with k = 2 counters on the stream a b a c a b a d a, showing the counters after each step; what guarantee does it provide?\n(4) Count-Min sketch: with width w and depth d, what is the error guarantee of its estimate? Why can it only overestimate and never underestimate?\n(5) Property testing: explain how to test whether an array of n distinct elements is 'sorted' or 'ε-far from sorted' using O(log n / ε) queries (sampling random indices + binary search check), and give the key proof argument.",
+    "answer": "(1) W = Θ(n) (n − 1 additions), S = Θ(log n) (tree height). T₈ ≤ 2²⁰/8 + 20 ≈ 131 092 steps, close to the ideal 8× speedup.\n(2) Scanning takes Θ(n/B) I/Os. External merge sort takes Θ((n/B) log_{M/B}(n/B)): first create n/M sorted runs of length M, then perform M/B-way merges. Each B-tree node occupies one block (fan-out ~B), giving height log_B n vs. log₂ n for a binary tree; each level may require a disk read, so B-trees incur far fewer I/Os.\n(3) Counters after each step: {a:1} → {a:1, b:1} → {a:2, b:1} → c arrives when full, decrement all: {a:1} → {a:2} → {a:2, b:1} → {a:3, b:1} → d arrives, decrement all: {a:2} → {a:3}. Guarantee: each element's count is underestimated by at most n/(k + 1), so every element appearing > n/(k + 1) = 3 times remains in the counters (a appears 5 times and is retained).\n(4) Setting w = ⌈e/ε⌉ and d = ⌈ln(1/δ)⌉ ensures estimate ≤ true count + εN with probability at least 1 − δ (where N is total stream length). Each row's counter equals the true count plus nonnegative counts of other items hashing to the same bucket, so taking the minimum across rows never goes below the true count—it can only overestimate.\n(5) Pick a random index i and run binary search for a[i] on the whole array; if the search lands at an index other than i (or encounters a comparison contradicting sorted order), report unsorted. If the array is sorted, every check passes. Call an index 'good' if binary search finds it correctly; any two good indices have values in consistent order (their binary-search paths satisfy consistent comparisons at the branching point), so the good indices form a sorted subsequence. Being ε-far from sorted means the longest sorted subsequence has length < (1 − ε)n, so there are more than εn bad indices. Each query takes O(log n) time, and O(1/ε) checks catch a bad index with constant probability.",
+    "covers": [
+      "Work / Span and Brent's Theorem",
+      "I/O Complexity and External-Memory Data Structures",
+      "Streaming Frequent Elements (Misra–Gries)",
+      "Sketches (Count-Min)",
+      "Property Testing (Sortedness)"
+    ],
+    "uses_prereqs": [
+      "F.1.2"
+    ]
   },
   {
-    "id": "F.1.6", "level": "D4", "time_min": 45,
-    "question": "(1) 以解的大小 k 为参数的顶点覆盖：给出 O(2^k·(n + m)) 的有界搜索树算法，说明为什么它是 FPT；再给出 Buss 核化规则（度数大于 k 的顶点必须选），证明核的规模是 O(k²)。\n(2) 精细复杂度：叙述 SETH ⇒ 正交向量（OV）猜想 ⇒“编辑距离没有 O(n^{2−ε}) 算法”这条链条的含义（只需说明归约的形式和结论，不要求细节）。\n(3) 3SUM：给出 O(n²) 算法（排序 + 双指针）。为什么“平面上是否有三点共线”被认为没有显著的次平方算法？",
-    "answer": "(1) 任取一条未覆盖的边 (u, v)，覆盖必含 u 或 v，分两支递归，k 减 1；深度不超过 k，叶子不超过 2^k，每个节点 O(n + m)。运行时间 f(k)·poly(n) 形式，所以是 FPT。Buss 规则：度数 > k 的顶点 v 若不选，就必须选它的 > k 个邻居，超出预算，所以必选；选入后 k 减 1、重复。之后每个顶点度数 ≤ k，k 个顶点最多覆盖 k² 条边，剩余边数 > k² 则无解，否则得到 ≤ k² 条边（去掉孤立点后 ≤ 2k² 个顶点）的核。\n(2) SETH：k-SAT 不能在 (2 − ε)ⁿ 时间内解决（对所有 ε 存在足够大的 k）。由“分成两半枚举赋值”可把 SAT 实例变成 OV 实例，所以 SETH ⇒ OV 需要 n^{2−o(1)}。再把 OV 实例编码成两个长度 O(n·d) 的字符串，使它们的编辑距离小于某阈值当且仅当存在正交向量对。若编辑距离有 n^{2−ε} 算法，就能次平方地解 OV，从而推翻 SETH。结论是条件性的：在 SETH 下，经典 O(n²) 动态规划基本最优。\n(3) 排序后，对每个 i 用双指针 j = i + 1、k = n − 1 向中间收缩寻找 aᵢ + aⱼ + a_k = 0，每个 i 用 O(n)，总 O(n²)。3SUM 能多项式地（且保持次平方性）归约到三点共线等几何问题：比如把数 x 映射到点 (x, x³)，三数之和为 0 ⇔ 三点共线。若这些问题有 n^{2−ε} 算法，3SUM 也会有，这与目前广泛相信的 3SUM 猜想矛盾。",
-    "covers": ["固定参数可解与核化", "条件下界（SETH、OV）", "3SUM 与细粒度归约"],
-    "uses_prereqs": ["F.2.3", "F.1.4"]
+    "id": "F.1.6",
+    "level": "D4",
+    "time_min": 45,
+    "question": "(1) Vertex Cover parameterized by solution size k: give the O(2^k·(n + m)) bounded search tree algorithm and explain why it is FPT; then give Buss's kernelization rule (vertices of degree greater than k must be chosen) and prove the kernel size is O(k²).\n(2) Fine-grained complexity: state the meaning of the chain SETH ⇒ Orthogonal Vectors (OV) conjecture ⇒ 'Edit Distance has no O(n^{2−ε}) algorithm' (explain only the form of the reductions and conclusions, not full details).\n(3) 3SUM: give an O(n²) algorithm (sorting + two pointers). Why is 'testing whether three points in the plane are collinear' believed to have no truly subquadratic algorithm?",
+    "answer": "(1) Pick any uncovered edge (u, v); a cover must include u or v, so branch into two recursive calls with k decremented by 1; tree depth is at most k, leaves at most 2^k, and each node takes O(n + m). Running time has the form f(k)·poly(n), so it is FPT. Buss's rule: if a vertex v of degree > k is not chosen, all > k of its neighbors must be chosen, exceeding the budget, so v must be included; include v, decrement k, and repeat. Afterward every vertex has degree ≤ k, so k vertices cover at most k² edges; if more than k² edges remain there is no solution, otherwise we obtain a kernel with ≤ k² edges (and ≤ 2k² vertices after removing isolated vertices).\n(2) SETH: k-SAT cannot be solved in (2 − ε)ⁿ time (for every ε, for sufficiently large k). Splitting variables in half and enumerating assignments turns a SAT instance into an OV instance, so SETH ⇒ OV requires n^{2−o(1)} time. Encoding an OV instance into two strings of length O(n·d) such that their edit distance is below a threshold iff an orthogonal pair exists means an n^{2−ε} edit-distance algorithm would solve OV in subquadratic time, refuting SETH. The conclusion is conditional: under SETH, the classical O(n²) DP is essentially optimal.\n(3) Sort the array, then for each i use two pointers j = i + 1 and k = n − 1 moving inward to search for aᵢ + aⱼ + a_k = 0; each i takes O(n), totaling O(n²). 3SUM reduces polynomially (and subquadratically) to geometric problems like three-points-collinear: for instance, mapping number x to point (x, x³) gives three numbers summing to 0 ⇔ the three points are collinear. An n^{2−ε} algorithm for those problems would yield one for 3SUM, contradicting the widely believed 3SUM conjecture.",
+    "covers": [
+      "Fixed-Parameter Tractability and Kernelization",
+      "Conditional Lower Bounds (SETH, OV)",
+      "3SUM and Fine-Grained Reductions"
+    ],
+    "uses_prereqs": [
+      "F.2.3",
+      "F.1.4"
+    ]
   },
   {
-    "id": "F.2.1", "level": "D1", "time_min": 45,
-    "question": "(1) 设计一个 DFA，接受 {0, 1}* 上所有表示 3 的倍数的二进制数（允许前导 0，空串视为 0）。写出状态转移表，并说明每个状态的含义。\n(2) 写出正则表达式：a) 包含子串 101 的所有二进制串；b) 含偶数个 0 的所有二进制串。\n(3) 用泵引理证明 L = {0ⁿ1ⁿ | n ≥ 0} 不是正则语言。\n(4) 写出生成 L 的上下文无关文法，说明接受 L 的下推自动机怎样工作；{aⁿbⁿcⁿ | n ≥ 0} 在乔姆斯基层级中属于哪一类？",
-    "answer": "(1) 状态 r₀、r₁、r₂ 表示“目前读到的数除以 3 的余数”。读入位 b 时 r → (2r + b) mod 3：r₀ —0→ r₀，r₀ —1→ r₁；r₁ —0→ r₂，r₁ —1→ r₀；r₂ —0→ r₁，r₂ —1→ r₂。起始和接受状态都是 r₀。\n(2) a) (0|1)*101(0|1)*；b) 1*(01*01*)*。\n(3) 设 L 正则，泵长度为 p，取 s = 0^p1^p ∈ L。任意分解 s = xyz（|xy| ≤ p，|y| ≥ 1）中 y 只含 0。xy²z 的 0 比 1 多，不在 L 中，与泵引理矛盾。\n(4) S → 0S1 | ε。下推自动机：读 0 时压栈，读 1 时弹栈，读完且栈空时接受。{aⁿbⁿcⁿ} 不是上下文无关语言（可用 CFL 泵引理证明），属于上下文有关语言。",
-    "covers": ["有限自动机设计", "正则表达式", "泵引理", "上下文无关文法、下推自动机与乔姆斯基层级"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "F.2.1",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) Design a DFA that accepts all binary strings over {0, 1}* representing multiples of 3 (leading 0s are allowed, and the empty string is treated as 0). Write out the state transition table and explain the meaning of each state.\n(2) Write regular expressions for: a) all binary strings containing the substring 101; b) all binary strings containing an even number of 0s.\n(3) Use the Pumping Lemma to prove that L = {0ⁿ1ⁿ | n ≥ 0} is not a regular language.\n(4) Write a context-free grammar that generates L, explain how a pushdown automaton accepting L works, and state which class in the Chomsky hierarchy {aⁿbⁿcⁿ | n ≥ 0} belongs to.",
+    "answer": "(1) States r₀, r₁, r₂ represent \"the remainder when the number read so far is divided by 3.\" On reading bit b, r → (2r + b) mod 3: r₀ —0→ r₀, r₀ —1→ r₁; r₁ —0→ r₂, r₁ —1→ r₀; r₂ —0→ r₁, r₂ —1→ r₂. Both the start state and the accepting state are r₀.\n(2) a) (0|1)*101(0|1)*; b) 1*(01*01*)*.\n(3) Suppose L is regular with pumping length p, and take s = 0^p1^p ∈ L. In any decomposition s = xyz (|xy| ≤ p, |y| ≥ 1), y contains only 0s. Then xy²z has more 0s than 1s, so it is not in L, contradicting the Pumping Lemma.\n(4) S → 0S1 | ε. Pushdown automaton: push onto the stack when reading 0, pop from the stack when reading 1, and accept when the input is exhausted and the stack is empty. {aⁿbⁿcⁿ} is not a context-free language (provable via the Pumping Lemma for CFLs); it belongs to the context-sensitive languages.",
+    "covers": [
+      "Finite Automaton Design",
+      "Regular Expressions",
+      "Pumping Lemma",
+      "Context-Free Grammars, Pushdown Automata, and the Chomsky Hierarchy"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "F.2.2", "level": "D3", "time_min": 50,
-    "question": "(1) 给出判定 {0ⁿ1ⁿ | n ≥ 0} 的单带图灵机的高层描述，分析它的步数。\n(2) 用对角线论证证明 A_TM = {⟨M, w⟩ | 图灵机 M 接受 w} 不可判定。\n(3) 用从 A_TM 的归约证明 E_TM = {⟨M⟩ | L(M) = ∅} 不可判定。\n(4) 区分“可判定”“可识别（递归可枚举）”“补可识别（co-RE）”。说明 A_TM 的补为什么不可识别，并叙述 Rice 定理。",
-    "answer": "(1) 反复扫描：划掉最左边一个 0，向右找到第一个未划掉的 1 并划掉，回到左端；若某轮只剩 0 或只剩 1 就拒绝，全部划掉则接受（另外先检查形式是 0*1*）。每轮 O(n) 步，约 n/2 轮，共 O(n²)。\n(2) 设 H 判定 A_TM。构造 D：输入 ⟨M⟩，运行 H(⟨M, ⟨M⟩⟩)，H 接受则 D 拒绝，否则 D 接受。考虑 D(⟨D⟩)：D 接受 ⟨D⟩ ⇔ H 说 D 不接受 ⟨D⟩ ⇔ D 不接受 ⟨D⟩，矛盾。所以 A_TM 不可判定。\n(3) 给定 ⟨M, w⟩，构造 M′：输入 x 时忽略 x，运行 M 于 w，M 接受则 M′ 接受。于是 L(M′) = Σ*（若 M 接受 w）或 ∅（否则）。若 E_TM 可判定，就能判定 M′ 的语言是否为空，从而判定 A_TM，矛盾。\n(4) 可判定：存在总会停机的判定机。可识别：存在图灵机，字符串属于语言时接受（不属于时可以不停机）。co-RE：补是可识别的。语言可判定 ⇔ 它既可识别又是 co-RE。A_TM 可识别（模拟 M 即可），若其补也可识别，A_TM 就可判定，矛盾。Rice 定理：关于图灵机所识别语言的任何非平凡性质都不可判定。",
-    "covers": ["图灵机", "不可判定性与对角线法", "归约", "可识别性与 Rice 定理"],
-    "uses_prereqs": ["F.2.1"]
+    "id": "F.2.2",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Give a high-level description of a single-tape Turing machine that decides {0ⁿ1ⁿ | n ≥ 0}, and analyze its step count.\n(2) Use a diagonalization argument to prove that A_TM = {⟨M, w⟩ | Turing machine M accepts w} is undecidable.\n(3) Use a reduction from A_TM to prove that E_TM = {⟨M⟩ | L(M) = ∅} is undecidable.\n(4) Distinguish between \"decidable\", \"recognizable (recursively enumerable)\", and \"co-recognizable (co-RE)\". Explain why the complement of A_TM is not recognizable, and state Rice's Theorem.",
+    "answer": "(1) Repeatedly scan: cross off the leftmost 0, scan right to find the first uncrossed 1 and cross it off, then return to the left end; if on some pass only 0s or only 1s remain, reject, and if all symbols are crossed off, accept (also first verify the input has the form 0*1*). Each pass takes O(n) steps, and there are about n/2 passes, giving O(n²) steps total.\n(2) Suppose H decides A_TM. Construct D: on input ⟨M⟩, run H(⟨M, ⟨M⟩⟩); if H accepts, D rejects, otherwise D accepts. Consider D(⟨D⟩): D accepts ⟨D⟩ ⇔ H says D does not accept ⟨D⟩ ⇔ D does not accept ⟨D⟩, a contradiction. Hence A_TM is undecidable.\n(3) Given ⟨M, w⟩, construct M′: on input x, ignore x and run M on w; if M accepts, M′ accepts. Then L(M′) = Σ* (if M accepts w) or ∅ (otherwise). If E_TM were decidable, we could decide whether M′'s language is empty and thus decide A_TM, a contradiction.\n(4) Decidable: there exists a decider that always halts. Recognizable: there exists a Turing machine that accepts strings in the language (and may loop on strings not in the language). co-RE: the complement is recognizable. A language is decidable ⇔ it is both recognizable and co-RE. A_TM is recognizable (just simulate M); if its complement were also recognizable, A_TM would be decidable, a contradiction. Rice's Theorem: any nontrivial property of the language recognized by a Turing machine is undecidable.",
+    "covers": [
+      "Turing Machines",
+      "Undecidability and Diagonalization",
+      "Reductions",
+      "Recognizability and Rice's Theorem"
+    ],
+    "uses_prereqs": [
+      "F.2.1"
+    ]
   },
   {
-    "id": "F.2.3", "level": "D3", "time_min": 55,
-    "question": "(1) 用“多项式时间验证者”定义 NP，说明为什么 P ⊆ NP；写出 SAT 和 CLIQUE 的证书各是什么、怎样验证。\n(2) 给出从 3-SAT 到 CLIQUE 的多项式归约。对公式 (x ∨ y ∨ ¬z) ∧ (¬x ∨ ¬y ∨ z) 构造对应的图，说明 k 取多少，并找出一个大小为 k 的团及其对应的满足赋值。\n(3) NP-完全的含义是什么？若某个 NP-完全问题有多项式算法会推出什么？写出 P、NP、PSPACE、EXP 之间已知的包含关系，并指出哪个包含是已知严格的。\n(4) 定义 BPP。说明为什么把一个错误率 ≤ 1/3 的算法独立重复 O(k) 次取多数，可以把错误率降到 2^(−k) 以下。",
-    "answer": "(1) L ∈ NP ⇔ 存在多项式时间验证者 V 和多项式 p，使 x ∈ L 当且仅当存在长度 ≤ p(|x|) 的证书 c 让 V(x, c) 接受。P 中的问题不需要证书，直接判定即可，所以 P ⊆ NP。SAT 的证书是一组赋值，代入检查每个子句；CLIQUE 的证书是 k 个顶点，检查两两相邻。\n(2) 每个子句的每个文字建一个顶点（每个子句 3 个）；不同子句之间的两个顶点连边，除非它们互为否定（如 x 与 ¬x）。公式可满足 ⇔ 图中有大小为 k = 子句数的团。本例 6 个顶点、k = 2。团 {子句 1 中的 x，子句 2 中的 z} 对应赋值 x = 真、z = 真（y 任意），两个子句都满足。\n(3) NP-完全：属于 NP，且所有 NP 问题都能多项式归约到它。若其中任何一个有多项式算法，则 P = NP。已知 P ⊆ NP ⊆ PSPACE ⊆ EXP，由时间层级定理 P ≠ EXP，所以这条链上至少有一个包含是严格的，但具体是哪个未知。\n(4) BPP：存在多项式时间随机算法，对每个输入以 ≥ 2/3 的概率给出正确答案。独立重复 t 次取多数，多数出错要求至少一半次数出错，而每次出错概率 ≤ 1/3；由 Chernoff 界，概率 ≤ e^(−ct)，取 t = O(k) 即可降到 2^(−k) 以下。",
-    "covers": ["P 与 NP", "多项式归约与 NP-完全", "复杂性类之间的关系", "随机复杂性（BPP）与放大"],
-    "uses_prereqs": ["F.2.2", "F.1.2"]
+    "id": "F.2.3",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) Define NP in terms of a \"polynomial-time verifier\" and explain why P ⊆ NP; state what the certificate is for SAT and for CLIQUE, and how each is verified.\n(2) Give the polynomial-time reduction from 3-SAT to CLIQUE. For the formula (x ∨ y ∨ ¬z) ∧ (¬x ∨ ¬y ∨ z), construct the corresponding graph, state what k is, and find a clique of size k along with its corresponding satisfying assignment.\n(3) What does NP-complete mean? What would follow if some NP-complete problem had a polynomial-time algorithm? Write the known inclusion relationships among P, NP, PSPACE, and EXP, and identify which inclusion is known to be strict.\n(4) Define BPP. Explain why independently repeating an algorithm with error probability ≤ 1/3 O(k) times and taking the majority vote reduces the error probability below 2^(−k).",
+    "answer": "(1) L ∈ NP ⇔ there exist a polynomial-time verifier V and a polynomial p such that x ∈ L if and only if there exists a certificate c of length ≤ p(|x|) such that V(x, c) accepts. Problems in P need no certificate and can be decided directly, so P ⊆ NP. For SAT, a certificate is a truth assignment, verified by substituting it and checking every clause; for CLIQUE, a certificate is a set of k vertices, verified by checking pairwise adjacency.\n(2) Create one vertex for each literal in each clause (3 per clause); add an edge between two vertices from different clauses unless they are negations of each other (e.g., x and ¬x). The formula is satisfiable ⇔ the graph has a clique of size k = number of clauses. In this example there are 6 vertices and k = 2. The clique {x in clause 1, z in clause 2} corresponds to the assignment x = true, z = true (with y arbitrary), satisfying both clauses.\n(3) NP-complete: belongs to NP, and every problem in NP reduces to it in polynomial time. If any one of them had a polynomial-time algorithm, then P = NP. We know P ⊆ NP ⊆ PSPACE ⊆ EXP, and by the Time Hierarchy Theorem P ≠ EXP, so at least one inclusion in this chain is strict, though which specific one is unknown.\n(4) BPP: there exists a polynomial-time randomized algorithm that outputs the correct answer on every input with probability ≥ 2/3. Repeating independently t times and taking the majority vote requires at least half the runs to err, while each run errs with probability ≤ 1/3; by the Chernoff bound, the error probability is ≤ e^(−ct), so taking t = O(k) brings it below 2^(−k).",
+    "covers": [
+      "P and NP",
+      "Polynomial-Time Reductions and NP-Completeness",
+      "Relationships Among Complexity Classes",
+      "Randomized Complexity (BPP) and Amplification"
+    ],
+    "uses_prereqs": [
+      "F.2.2",
+      "F.1.2"
+    ]
   },
   {
-    "id": "F.2.4", "level": "D3", "time_min": 50,
-    "question": "(1) 把 (p → q) ∧ (q → r) ∧ p ∧ ¬r 化成 CNF，用归结证明它不可满足。\n(2) 对 CNF {(a ∨ b), (¬a ∨ c), (¬b ∨ c), (¬c ∨ d), (¬d)} 运行 DPLL（先做单元传播再分支），给出结论和过程。\n(3) 一阶归结：从 ∀x (Human(x) → Mortal(x)) 和 Human(Socrates) 证明 Mortal(Socrates)。写出子句、合一替换和归结步骤。\n(4) 说明 SMT 求解器怎样把 SAT 求解与理论求解器（如整数线性算术）结合（DPLL(T) 的思路）。用 z3 的 Python API 判断 x + y = 10 ∧ x − y = 4 ∧ x > 0 是否有整数解。",
-    "answer": "(1) 子句：{¬p, q}、{¬q, r}、{p}、{¬r}。{p} 与 {¬p, q} 归结得 {q}；{q} 与 {¬q, r} 得 {r}；{r} 与 {¬r} 得空子句 □，不可满足。\n(2) 单元子句 ¬d ⇒ d = 假；(¬c ∨ d) 变为单元 ¬c ⇒ c = 假；(¬a ∨ c) ⇒ a = 假；(¬b ∨ c) ⇒ b = 假；(a ∨ b) 变为空子句，冲突。没有分支就出现冲突，所以不可满足。\n(3) 子句：{¬Human(x), Mortal(x)}、{Human(Socrates)}，目标取反 {¬Mortal(Socrates)}。用替换 {x ↦ Socrates} 合一，前两个子句归结得 {Mortal(Socrates)}，再与目标的否定归结得 □，原结论得证。\n(4) DPLL(T)：把理论原子（如 x + y = 10）抽象成布尔变量，由 SAT 引擎给出布尔赋值；理论求解器检查对应的理论约束是否一致，不一致就返回冲突子句（理论引理）给 SAT 引擎学习，循环直到找到一致的赋值或证明不可满足。\n```python\nfrom z3 import Ints, Solver\nx, y = Ints('x y')\ns = Solver()\ns.add(x + y == 10, x - y == 4, x > 0)\nprint(s.check(), s.model())   # sat [x = 7, y = 3]\n```",
-    "covers": ["CNF 与归结", "SAT 求解（DPLL）", "一阶归结与合一", "SMT 求解"],
-    "uses_prereqs": ["M.5.2", "M.5.3"]
+    "id": "F.2.4",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Convert (p → q) ∧ (q → r) ∧ p ∧ ¬r to CNF and prove it is unsatisfiable using resolution.\n(2) Run DPLL on the CNF {(a ∨ b), (¬a ∨ c), (¬b ∨ c), (¬c ∨ d), (¬d)} (applying unit propagation before branching), and give the conclusion and trace.\n(3) First-order resolution: prove Mortal(Socrates) from ∀x (Human(x) → Mortal(x)) and Human(Socrates). Write the clauses, unifying substitution, and resolution steps.\n(4) Explain how an SMT solver combines SAT solving with a theory solver (such as linear integer arithmetic, i.e., the DPLL(T) approach). Use Z3's Python API to determine whether x + y = 10 ∧ x − y = 4 ∧ x > 0 has an integer solution.",
+    "answer": "(1) Clauses: {¬p, q}, {¬q, r}, {p}, {¬r}. Resolving {p} with {¬p, q} yields {q}; {q} with {¬q, r} yields {r}; {r} with {¬r} yields the empty clause □, so it is unsatisfiable.\n(2) Unit clause ¬d ⇒ d = false; (¬c ∨ d) becomes unit ¬c ⇒ c = false; (¬a ∨ c) ⇒ a = false; (¬b ∨ c) ⇒ b = false; (a ∨ b) becomes the empty clause, a conflict. A conflict occurs without any branching, so it is unsatisfiable.\n(3) Clauses: {¬Human(x), Mortal(x)}, {Human(Socrates)}, and negated goal {¬Mortal(Socrates)}. Unifying with substitution {x ↦ Socrates}, resolving the first two clauses yields {Mortal(Socrates)}, and resolving with the negated goal yields □, proving the conclusion.\n(4) DPLL(T): abstract theory atoms (such as x + y = 10) as Boolean variables, and let the SAT engine propose a Boolean assignment; the theory solver checks whether the corresponding theory constraints are consistent, and if inconsistent returns a conflict clause (theory lemma) for the SAT engine to learn, repeating until a consistent assignment is found or unsatisfiability is proved.\n```python\nfrom z3 import Ints, Solver\nx, y = Ints('x y')\ns = Solver()\ns.add(x + y == 10, x - y == 4, x > 0)\nprint(s.check(), s.model())   # sat [x = 7, y = 3]\n```",
+    "covers": [
+      "CNF and Resolution",
+      "SAT Solving (DPLL)",
+      "First-Order Resolution and Unification",
+      "SMT Solving"
+    ],
+    "uses_prereqs": [
+      "M.5.2",
+      "M.5.3"
+    ]
   },
   {
-    "id": "F.3.1", "level": "D2", "time_min": 45,
-    "question": "(1) 把 (λx. λy. x y) (λz. z) w 归约到正规形式，写出每一步 β 归约。\n(2) Church 数 n = λf. λx. fⁿ x。写出 succ 和 plus 的定义，并验证 plus 1 1 归约到 2。\n(3) 设 Ω = (λx. x x)(λx. x x)。(λx. λy. y) Ω v 在正规序和应用序下分别会怎样？这说明了求值策略的什么差别？\n(4) 用 Python 写高阶函数 compose(f, g) 和把二元函数柯里化的 curry(f)，并用 map / filter / reduce 写出“列表中所有奇数的平方和”。解释闭包。",
-    "answer": "(1) (λx. λy. x y)(λz. z) w → (λy. (λz. z) y) w → (λz. z) w → w。\n(2) succ = λn. λf. λx. f (n f x)；plus = λm. λn. λf. λx. m f (n f x)。plus 1 1 → λf. λx. 1 f (1 f x) → λf. λx. 1 f (f x) → λf. λx. f (f x) = 2。\n(3) 正规序先归约最左最外的 redex：(λx. λy. y) Ω v → (λy. y) v → v，Ω 被丢弃，从未求值。应用序先求值参数 Ω，而 Ω → Ω 无限循环，所以不终止。正规序只要存在正规形式就一定能找到（标准化定理），应用序可能在用不到的参数上发散。\n(4)\n```python\nfrom functools import reduce\ncompose = lambda f, g: lambda x: f(g(x))\ncurry = lambda f: lambda a: lambda b: f(a, b)\ndef odd_square_sum(xs):\n    return reduce(lambda acc, v: acc + v, map(lambda v: v * v, filter(lambda v: v % 2, xs)), 0)\nodd_square_sum([1, 2, 3, 4, 5])   # 1 + 9 + 25 = 35\n```\n闭包是“函数 + 它定义时捕获的外部变量环境”：curry(f)(a) 返回的函数记住了 f 和 a，之后再调用时仍能用到它们。",
-    "covers": ["λ 演算与 β 归约", "用 λ 演算编码数据", "求值策略", "函数式编程：高阶函数与闭包"],
-    "uses_prereqs": ["P.1.1"]
+    "id": "F.3.1",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Reduce (λx. λy. x y) (λz. z) w to normal form, showing each β-reduction step.\n(2) Church numerals n = λf. λx. fⁿ x. Write definitions for succ and plus, and verify that plus 1 1 reduces to 2.\n(3) Let Ω = (λx. x x)(λx. x x). What happens to (λx. λy. y) Ω v under normal-order evaluation versus applicative-order evaluation? What difference between evaluation strategies does this illustrate?\n(4) In Python, write the higher-order functions compose(f, g) and curry(f) (which curries a binary function), and use map / filter / reduce to write \"the sum of squares of all odd numbers in a list\". Explain closures.",
+    "answer": "(1) (λx. λy. x y)(λz. z) w → (λy. (λz. z) y) w → (λz. z) w → w.\n(2) succ = λn. λf. λx. f (n f x); plus = λm. λn. λf. λx. m f (n f x). plus 1 1 → λf. λx. 1 f (1 f x) → λf. λx. 1 f (f x) → λf. λx. f (f x) = 2.\n(3) Normal order reduces the leftmost outermost redex first: (λx. λy. y) Ω v → (λy. y) v → v; Ω is discarded and never evaluated. Applicative order evaluates the argument Ω first, and Ω → Ω loops forever, so it does not terminate. Normal order always finds a normal form if one exists (Standardization Theorem), whereas applicative order may diverge on unused arguments.\n(4)\n```python\nfrom functools import reduce\ncompose = lambda f, g: lambda x: f(g(x))\ncurry = lambda f: lambda a: lambda b: f(a, b)\ndef odd_square_sum(xs):\n    return reduce(lambda acc, v: acc + v, map(lambda v: v * v, filter(lambda v: v % 2, xs)), 0)\nodd_square_sum([1, 2, 3, 4, 5])   # 1 + 9 + 25 = 35\n```\nA closure is \"a function + the environment of external variables captured at its definition\": the function returned by curry(f)(a) remembers f and a, and can still use them when called later.",
+    "covers": [
+      "Lambda Calculus and β-Reduction",
+      "Encoding Data in Lambda Calculus",
+      "Evaluation Strategies",
+      "Functional Programming: Higher-Order Functions and Closures"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
   },
   {
-    "id": "F.3.2", "level": "D3", "time_min": 55,
-    "question": "(1) 在简单类型 λ 演算中，给出 λx:Int. λf:Int→Bool. f x 的类型推导（写出用到的 T-Var、T-Abs、T-App 规则）。\n(2) 语言 e ::= n | true | false | e + e | if e then e else e。写出小步操作语义的求值规则，并对 if true then (1 + 2) else 0 逐步求值。\n(3) 叙述类型安全 = 进展（progress）+ 保持（preservation），说明每条的含义。举一个运行时不会出错、却会被类型系统拒绝的程序，说明类型系统的保守性。\n(4) 设 Cat <: Animal。Animal → Cat 与 Cat → Animal 哪个是哪个的子类型？解释参数逆变、返回值协变。\n(5) 用 Hoare 逻辑的赋值公理证明 {x = 1} x := x + 1 {x = 2}。",
-    "answer": "(1) 令 Γ = x:Int, f:Int→Bool。T-Var：Γ ⊢ f : Int→Bool，Γ ⊢ x : Int；T-App：Γ ⊢ f x : Bool；T-Abs：x:Int ⊢ λf:Int→Bool. f x : (Int→Bool)→Bool；再用 T-Abs：⊢ λx:Int. λf:Int→Bool. f x : Int→(Int→Bool)→Bool。\n(2) 规则：n₁ + n₂ → n（n 为两数之和）；若 e₁ → e₁′ 则 e₁ + e₂ → e₁′ + e₂；若 e₂ → e₂′ 则 v + e₂ → v + e₂′；if true then e₂ else e₃ → e₂；if false then e₂ else e₃ → e₃；若 e₁ → e₁′ 则 if e₁ then e₂ else e₃ → if e₁′ then e₂ else e₃。求值：if true then (1 + 2) else 0 → 1 + 2 → 3。\n(3) 进展：良类型的项要么是值，要么还能再走一步（不会卡住）。保持：良类型的项走一步后类型不变。合起来，良类型程序不会运行到卡住的状态。例：if true then 1 else (true + 1) 运行结果是 1，但 else 分支类型错误，整个程序被拒绝——静态类型系统可靠但不完备。\n(4) Animal → Cat <: Cat → Animal。要求 Cat → Animal 的地方，能接受 Animal 的函数当然也能处理 Cat（参数逆变），返回的 Cat 也是 Animal（返回值协变）。\n(5) 赋值公理 {Q[e/x]} x := e {Q}。取 Q 为 x = 2、e 为 x + 1，前置条件是 x + 1 = 2，即 x = 1，得证。",
-    "covers": ["类型规则与类型推导", "操作语义", "类型安全（进展 + 保持）", "子类型", "公理语义（Hoare 逻辑）"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "F.3.2",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) In the simply typed λ-calculus, give a type derivation for λx:Int. λf:Int→Bool. f x (explicitly writing the T-Var, T-Abs, and T-App rules used).\n(2) Consider the language e ::= n | true | false | e + e | if e then e else e. Write the small-step operational semantics evaluation rules, and evaluate if true then (1 + 2) else 0 step by step.\n(3) State Type Safety = Progress + Preservation and explain the meaning of each property. Give an example of a program that does not fail at runtime yet is rejected by the type system, illustrating the conservativeness of static type systems.\n(4) Suppose Cat <: Animal. Which of Animal → Cat and Cat → Animal is a subtype of the other? Explain contravariance in the parameter and covariance in the return type.\n(5) Use the Hoare logic assignment axiom to prove {x = 1} x := x + 1 {x = 2}.",
+    "answer": "(1) Let Γ = x:Int, f:Int→Bool. T-Var: Γ ⊢ f : Int→Bool and Γ ⊢ x : Int; T-App: Γ ⊢ f x : Bool; T-Abs: x:Int ⊢ λf:Int→Bool. f x : (Int→Bool)→Bool; applying T-Abs again: ⊢ λx:Int. λf:Int→Bool. f x : Int→(Int→Bool)→Bool.\n(2) Rules: n₁ + n₂ → n (where n is the sum of the two numbers); if e₁ → e₁′ then e₁ + e₂ → e₁′ + e₂; if e₂ → e₂′ then v + e₂ → v + e₂′; if true then e₂ else e₃ → e₂; if false then e₂ else e₃ → e₃; if e₁ → e₁′ then if e₁ then e₂ else e₃ → if e₁′ then e₂ else e₃. Evaluation: if true then (1 + 2) else 0 → 1 + 2 → 3.\n(3) Progress: a well-typed term is either a value or can take a step (it never gets stuck). Preservation: if a well-typed term takes a step, its type is preserved. Together, well-typed programs never reach a stuck state at runtime. Example: if true then 1 else (true + 1) evaluates to 1 at runtime, but the else branch is ill-typed so the whole program is rejected—static type systems are sound but incomplete.\n(4) Animal → Cat <: Cat → Animal. Wherever a Cat → Animal is expected, a function accepting any Animal can certainly handle a Cat (contravariance in the parameter), and the Cat it returns is also an Animal (covariance in the return type).\n(5) Assignment axiom {Q[e/x]} x := e {Q}. Taking Q to be x = 2 and e to be x + 1 gives precondition x + 1 = 2, i.e., x = 1, completing the proof.",
+    "covers": [
+      "Typing Rules and Type Derivation",
+      "Operational Semantics",
+      "Type Safety (Progress + Preservation)",
+      "Subtyping",
+      "Axiomatic Semantics (Hoare Logic)"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "F.3.3", "level": "D2", "time_min": 50,
-    "question": "(1) 为下面的整数除法程序（前置条件 x ≥ 0 ∧ y > 0，后置条件 x = q·y + r ∧ 0 ≤ r < y）写出循环不变式，证明部分正确性和终止性。\n```\nq := 0; r := x;\nwhile r >= y:\n    r := r - y\n    q := q + 1\n```\n(2) 求最弱前置条件 wp(x := 2*x + 1, x > 5)。\n(3) 用区间抽象域分析 `x := 0; while x < 10: x := x + 2`：加宽（widening）后循环出口处 x 的区间是什么？再做一次缩窄能得到什么？与精确结果比较。\n(4) 两个进程的互斥协议：用 LTL 写出“互斥”和“进程 1 申请后最终能进入临界区（无饥饿）”。说明模型检查器在性质不成立时会给出什么。",
-    "answer": "(1) 不变式 I：x = q·y + r ∧ r ≥ 0。初始：q = 0、r = x，x = 0·y + x 且 x ≥ 0。保持：循环条件 r ≥ y 时，r − y ≥ 0 且 x = (q + 1)·y + (r − y)。出口：I ∧ r < y 推出后置条件。终止：r 每轮减少 y > 0，且由 I 保持 r ≥ 0，所以循环次数有限（以 r 为秩函数）。\n(2) wp = 2x + 1 > 5，即 x > 2。\n(3) 循环头：[0, 0] → 一轮后与 [2, 2] 合并为 [0, 2]，上界还在增长，加宽为 [0, +∞)。循环体内经条件 x < 10 过滤为 [0, 9]；出口经条件 x ≥ 10 得 [10, +∞)。缩窄：循环头不动点精化为 [0, 11]，出口变为 [10, 11]。精确值是 x = 10。抽象解释是可靠的（结果一定包含真实值），但会损失精度。\n(4) 互斥：G ¬(cs₁ ∧ cs₂)。无饥饿：G (try₁ → F cs₁)。性质不成立时，模型检查器给出反例路径：对安全性质是一条有限前缀，对活性性质是“前缀 + 循环”（lasso 形状）的执行轨迹，可以据此定位协议错误。",
-    "covers": ["契约与循环不变式（Hoare 逻辑）", "最弱前置条件", "抽象解释", "时序逻辑与模型检查"],
-    "uses_prereqs": ["M.5.3", "P.1.1"]
+    "id": "F.3.3",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) For the integer division program below (precondition x ≥ 0 ∧ y > 0, postcondition x = q·y + r ∧ 0 ≤ r < y), write a loop invariant and prove partial correctness and termination.\n```\nq := 0; r := x;\nwhile r >= y:\n    r := r - y\n    q := q + 1\n```\n(2) Compute the weakest precondition wp(x := 2*x + 1, x > 5).\n(3) Analyze `x := 0; while x < 10: x := x + 2` using the interval abstract domain: after widening, what is the interval of x at the loop exit? What do you get after one narrowing step? Compare with the exact result.\n(4) Mutual exclusion protocol for two processes: express \"mutual exclusion\" and \"once process 1 requests, it eventually enters the critical section (starvation freedom)\" in LTL. Explain what a model checker outputs when a property fails.",
+    "answer": "(1) Invariant I: x = q·y + r ∧ r ≥ 0. Initialization: q = 0, r = x, so x = 0·y + x and x ≥ 0. Maintenance: when the loop guard r ≥ y holds, r − y ≥ 0 and x = (q + 1)·y + (r − y). Exit: I ∧ r < y implies the postcondition. Termination: r decreases by y > 0 on each iteration and I preserves r ≥ 0, so the loop executes finitely many times (using r as a ranking function).\n(2) wp = 2x + 1 > 5, i.e., x > 2.\n(3) Loop head: [0, 0] → after one iteration, joining with [2, 2] gives [0, 2]; since the upper bound is growing, widening produces [0, +∞). Filtering by x < 10 inside the loop gives [0, 9]; filtering by x ≥ 10 at the exit gives [10, +∞). Narrowing refines the loop-head fixpoint to [0, 11], so the exit becomes [10, 11]. The exact value is x = 10. Abstract interpretation is sound (the result always over-approximates the true values), though it loses precision.\n(4) Mutual exclusion: G ¬(cs₁ ∧ cs₂). Starvation freedom: G (try₁ → F cs₁). When a property fails, the model checker produces a counterexample trace: a finite prefix for safety properties, or a \"prefix + cycle\" (lasso-shaped) execution trace for liveness properties, which helps pinpoint the bug in the protocol.",
+    "covers": [
+      "Contracts and Loop Invariants (Hoare Logic)",
+      "Weakest Precondition",
+      "Abstract Interpretation",
+      "Temporal Logic and Model Checking"
+    ],
+    "uses_prereqs": [
+      "M.5.3",
+      "P.1.1"
+    ]
   },
   {
-    "id": "F.3.4", "level": "D3", "time_min": 50,
-    "question": "(1) Curry–Howard 对应：命题 A → (B → A) 对应什么类型？写出它的证明（λ 项）。A ∧ B → B ∧ A 呢？\n(2) 用 Lean 4 写出并证明 theorem and_swap (p q : Prop) : p ∧ q → q ∧ p。\n(3) 在 Lean 4 中证明 ∀ n : Nat, 0 + n = n。为什么 n + 0 = n 可以直接用 rfl，而 0 + n = n 需要归纳？\n(4) 什么是可信计算基（TCB）？为什么证明助手采用“小内核检查证明项”的设计（de Bruijn 准则）？策略（tactic）出错会不会导致接受错误的定理？",
-    "answer": "(1) A → B → A 对应函数类型，证明是 λa. λb. a（丢掉第二个参数）。A ∧ B → B ∧ A 对应积类型的交换，证明是 λp. (snd p, fst p)。命题即类型，证明即程序。\n(2)\n```lean\ntheorem and_swap (p q : Prop) : p ∧ q → q ∧ p := by\n  intro ⟨hp, hq⟩\n  exact ⟨hq, hp⟩\n```\n(3) Nat.add 按第二个参数递归定义：n + 0 = n、n + succ m = succ (n + m)。所以 n + 0 按定义化简就是 n，rfl 成立；0 + n 要对 n 归纳：\n```lean\ntheorem my_zero_add (n : Nat) : 0 + n = n := by\n  induction n with\n  | zero => rfl\n  | succ k ih => rw [Nat.add_succ, ih]\n```\n(4) TCB 是正确性必须被信任的那部分组件。证明助手把信任集中到一个很小的内核：策略、自动化、繁饰器只负责生成证明项，最后由内核按类型检查规则逐一检查。策略写错最多是生成失败或被内核拒绝，不会让错误定理通过；要出错，只能是内核本身或公理有问题。",
-    "covers": ["命题即类型（Curry–Howard）", "机器检查的证明", "归纳证明与定义展开", "可信计算基"],
-    "uses_prereqs": ["F.3.2"]
+    "id": "F.3.4",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Curry–Howard correspondence: what type corresponds to the proposition A → (B → A)? Write its proof (a λ-term). What about A ∧ B → B ∧ A?\n(2) In Lean 4, state and prove theorem and_swap (p q : Prop) : p ∧ q → q ∧ p.\n(3) Prove ∀ n : Nat, 0 + n = n in Lean 4. Why can n + 0 = n be proved directly by rfl, whereas 0 + n = n requires induction?\n(4) What is the Trusted Computing Base (TCB)? Why do proof assistants adopt a \"small kernel checking proof terms\" design (the de Bruijn criterion)? Can a bug in a tactic cause an invalid theorem to be accepted?",
+    "answer": "(1) A → B → A corresponds to a function type, proved by λa. λb. a (discarding the second argument). A ∧ B → B ∧ A corresponds to swapping a product type, proved by λp. (snd p, fst p). Propositions are types, and proofs are programs.\n(2)\n```lean\ntheorem and_swap (p q : Prop) : p ∧ q → q ∧ p := by\n  intro ⟨hp, hq⟩\n  exact ⟨hq, hp⟩\n```\n(3) Nat.add is defined by recursion on its second argument: n + 0 = n and n + succ m = succ (n + m). Thus n + 0 reduces definitionally to n so rfl succeeds, whereas 0 + n requires induction on n:\n```lean\ntheorem my_zero_add (n : Nat) : 0 + n = n := by\n  induction n with\n  | zero => rfl\n  | succ k ih => rw [Nat.add_succ, ih]\n```\n(4) The TCB is the set of components whose correctness must be trusted. Proof assistants concentrate trust in a small kernel: tactics, automation, and the elaborator only construct proof terms, which are then checked rule-by-rule by the kernel's type checker. A buggy tactic can at worst fail or produce a proof term rejected by the kernel—it cannot make a false theorem pass; an unsoundness bug would have to be in the kernel itself or the axioms.",
+    "covers": [
+      "Propositions as Types (Curry–Howard)",
+      "Machine-Checked Proofs",
+      "Inductive Proofs and Definition Unfolding",
+      "Trusted Computing Base"
+    ],
+    "uses_prereqs": [
+      "F.3.2"
+    ]
   }
 ]

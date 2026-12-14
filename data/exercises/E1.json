@@ -1,191 +1,191 @@
 [
- {
-  "id": "E.1.1",
-  "level": "D2",
-  "time_min": 60,
-  "question": "取 ε₀ = 8.854×10⁻¹² F/m，μ₀ = 4π×10⁻⁷ H/m，真空波阻抗 η₀ ≈ 377 Ω。\n(1) 无限长线电荷密度 1 nC/m，用高斯定理求距离 0.1 m 处的电场强度。同轴线内导体半径 1 mm、外导体内半径 3.5 mm、填充 εᵣ = 2.25 的介质，求单位长度电容。\n(2) 同一同轴线单位长度电感是多少？由此求特性阻抗和波速。\n(3) 写出麦克斯韦方程组的微分形式，指出位移电流项。铜的电导率 5.8×10⁷ S/m，在 1 GHz 下传导电流密度与位移电流密度之比约为多少？说明什么？\n(4) 1 GHz 均匀平面波在无损介质（εᵣ = 4、μᵣ = 1）中传播，电场振幅 10 V/m。求相速度、波长、波阻抗、磁场振幅和平均功率密度。铜在 1 MHz 下的趋肤深度是多少？\n(5) 平面波从空气垂直入射到 εᵣ = 4 的介质表面。反射系数是多少？反射和透射的功率各占几成？平行极化斜入射时布儒斯特角是多少？\n(6) 50 Ω 传输线接 100 Ω 负载。反射系数和驻波比各是多少？用四分之一波长阻抗变换器匹配，变换段特性阻抗取多少？\n(7) WR-90 矩形波导宽边 a = 22.86 mm，TE₁₀ 模的截止频率是多少？低于截止频率会怎样？\n(8) 电流元长度为波长的 1/50，辐射电阻约是多少（R = 80π²(Δl/λ)²）？为什么短天线效率低？半波振子的辐射电阻约是多少？",
-  "answer": "(1) E = ρₗ/(2πε₀r) ≈ 180 V/m。C = 2πε/ln(b/a) = 2π × 2.25ε₀/ln3.5 ≈ 99.9 pF/m。\n(2) L = (μ₀/2π) ln(b/a) ≈ 0.251 μH/m；Z₀ = √(L/C) ≈ 50.1 Ω；v = 1/√(LC) ≈ 2.0×10⁸ m/s（= c/√2.25）。\n(3) ∇·D = ρ，∇·B = 0，∇×E = −∂B/∂t，∇×H = J + ∂D/∂t，∂D/∂t 是位移电流。σ/(ωε₀) ≈ 1.0×10⁹，良导体里传导电流占绝对优势，位移电流可以忽略。\n(4) v = c/2 = 1.5×10⁸ m/s，λ = 0.15 m，η = η₀/2 ≈ 188 Ω，H₀ = E₀/η ≈ 0.053 A/m，平均功率密度 E₀²/(2η) ≈ 0.265 W/m²。δ = 1/√(πfμσ) ≈ 66 μm。\n(5) Γ = (η₂ − η₁)/(η₂ + η₁) = (188 − 377)/(188 + 377) = −1/3，反射功率 1/9 ≈ 11%，透射约 89%。布儒斯特角 arctan√4 ≈ 63.4°。\n(6) Γ = (100 − 50)/(100 + 50) = 1/3，VSWR = (1 + 1/3)/(1 − 1/3) = 2。变换段 Z = √(50 × 100) ≈ 70.7 Ω。\n(7) f_c = c/(2a) ≈ 6.56 GHz。低于截止频率时波沿波导指数衰减（凋落模），不能传输能量。\n(8) R ≈ 80π²(1/50)² ≈ 0.32 Ω。辐射电阻远小于导体损耗电阻和匹配电路的损耗，大部分功率变成热。半波振子约 73 Ω。",
-  "covers": [
-   "静电场",
-   "恒定电流与静磁场",
-   "时变电磁场与麦克斯韦方程组",
-   "均匀平面波",
-   "反射与折射",
-   "传输线",
-   "波导与谐振腔",
-   "电磁辐射基础"
-  ],
-  "uses_prereqs": [
-   "N.1.2",
-   "M.1.4.4",
-   "H.1.1"
-  ]
- },
- {
-  "id": "E.1.2",
-  "level": "D3",
-  "time_min": 60,
-  "question": "(1) 50 Ω 传输线接负载 Z_L = 25 + j25 Ω。求反射系数的模和相角、驻波比和回波损耗。在史密斯圆图上这个点在哪个区域？\n(2) 在 1 GHz 用 L 型网络把 100 Ω 电阻负载匹配到 50 Ω 源（串联电感接在 50 Ω 一侧、并联电容接在 100 Ω 一侧）。求 Q 值、电感和电容的取值。为什么这个匹配只在一个频率附近有效？\n(3) 一个匹配良好的 3 dB 衰减器，S₁₁、S₂₁ 大约是多少？对无源、无耗、互易网络，S 矩阵分别满足什么性质？\n(4) 威尔金森功分器两路输出各是输入功率的多少？两段四分之一波长线的特性阻抗和隔离电阻各取多少（系统 50 Ω）？20 dB 定向耦合器耦合端拿走多少功率？\n(5) 微波滤波器常从集总元件低通原型出发，经频率变换和阻抗变换，再用分布元件实现。说明理查兹变换和单位元的作用。\n(6) 天线的方向性系数、增益、效率和有效面积是什么关系？10 GHz 下直径 1 m、口径效率 0.6 的抛物面天线增益约是多少 dBi？\n(7) 4 元均匀直线阵，单元间距半波长，等幅同相馈电。第一零点在偏离法向多少度？如果要让主瓣偏离法向，应该怎么改馈电？\n(8) 10 GHz 微波链路：发射功率 1 W（30 dBm），收发天线增益都是 30 dBi，距离 10 km。用自由空间路径损耗求接收功率。实际链路预算还要加哪些损耗？",
-  "answer": "(1) Γ = (Z_L − 50)/(Z_L + 50)，|Γ| ≈ 0.447，相角 ≈ 116.6°；VSWR = (1 + 0.447)/(1 − 0.447) ≈ 2.62；回波损耗 −20lg|Γ| ≈ 7.0 dB。归一化阻抗 0.5 + j0.5，在 r = 0.5 等电阻圆与 x = +0.5 等电抗圆的交点，位于圆图上半部（感性）。\n(2) Q = √(100/50 − 1) = 1。串联电抗 X_s = Q × 50 = 50 Ω → L = 50/(2π × 10⁹) ≈ 7.96 nH；并联电抗 X_p = 100/Q = 100 Ω → C = 1/(2π × 10⁹ × 100) ≈ 1.59 pF。电抗随频率变，偏离 1 GHz 后不再满足共轭匹配，带宽约为 f₀/Q 的量级。\n(3) S₁₁ ≈ 0，|S₂₁| = 10^(−3/20) ≈ 0.708。互易网络 S 对称（Sᵢⱼ = Sⱼᵢ）；无耗网络 S 是酉矩阵（各列能量守恒）；无源网络各端口出射总功率不大于入射。\n(4) 各 1/2（−3 dB）；四分之一波长线 √2 × 50 ≈ 70.7 Ω，隔离电阻 2 × 50 = 100 Ω。20 dB 耦合器耦合端拿走 1% 的功率。\n(5) 理查兹变换把集总电感、电容换成短路、开路的短截线（长度八分之一波长处），单位元（四分之一波长线段）用来把串联短截线转换成容易实现的并联形式（黑田恒等式），也起阻抗变换作用。\n(6) G = η_rad × D；有效面积 A_e = Gλ²/(4π)。λ = 3 cm，G = 0.6(πD/λ)² ≈ 6.6×10³，约 38.2 dBi。\n(7) 阵因子零点满足 N(kd sinθ)/2 = π，sinθ = 2/N = 0.5，θ = 30°。给相邻单元加递增的相位差 α，主瓣转向 sinθ₀ = −α/(kd)（相控阵扫描）。\n(8) FSPL = 20lg(4πd/λ) ≈ 132.4 dB；P_r = 30 + 30 + 30 − 132.4 ≈ −42.4 dBm。还要加馈线与连接器损耗、大气与雨衰、极化失配、指向误差，并留衰落余量。",
-  "covers": [
-   "传输线理论与史密斯圆图",
-   "阻抗匹配",
-   "微波网络与S参数",
-   "功分器与耦合器",
-   "微波滤波器",
-   "天线参数",
-   "线天线与阵列天线",
-   "电波传播与链路预算"
-  ],
-  "uses_prereqs": [
-   "E.1.1",
-   "M.1.8"
-  ]
- },
- {
-  "id": "E.1.3",
-  "level": "D3",
-  "time_min": 55,
-  "question": "(1) 并联谐振回路 L = 1 μH、C = 100 pF，并联等效电阻 10 kΩ。求谐振频率、品质因数和 3 dB 带宽。接上 1 kΩ 的负载会怎样？为什么常用部分接入（抽头或电容分压）？\n(2) 小信号调谐放大器的增益和带宽之间有什么矛盾？多级同步调谐时总带宽怎样变化？\n(3) 高频功率放大器为什么常工作在丙类？导通角减小时效率和输出功率怎样变化？电源 12 V、负载 50 Ω，理想情况下集电极最大输出功率约是多少？\n(4) 电容三点式（考毕兹）振荡器 C₁ = C₂ = 200 pF、L = 1 μH，振荡频率约是多少？写出巴克豪森起振条件。\n(5) 超外差接收机接收 100 MHz 信号，本振 110.7 MHz，中频是多少？镜像频率是多少？镜像干扰为什么要在混频之前滤除？\n(6) 1 MHz 载波振幅 1 V，被 5 kHz 单音调幅，调幅度 0.5。画出频谱，求边带振幅和边带功率占总功率的比例。包络检波器的 RC 时间常数要满足什么条件？\n(7) 调频广播最大频偏 75 kHz、最高调制频率 15 kHz，调制指数和卡森带宽各是多少？鉴频器的作用是什么？\n(8) 锁相环频率合成器参考频率 100 kHz，分频比 N 从 1000 调到 1100，输出频率范围和步进各是多少？",
-  "answer": "(1) f₀ = 1/(2π√(LC)) ≈ 15.9 MHz；Q = R/(ω₀L) = 10⁴/100 = 100；带宽 f₀/Q ≈ 159 kHz。直接并上 1 kΩ 后总电阻约 0.91 kΩ，Q 降到约 9，选择性变差；部分接入把负载按接入系数的平方折算进回路，减小对 Q 的影响。\n(2) 增益与回路谐振电阻成正比，而带宽与 Q 成反比，提高增益就收窄带宽（增益带宽积大致不变）。n 级同步调谐总带宽缩小到单级的 √(2^(1/n) − 1) 倍。\n(3) 丙类导通角小于 180°，管子只在电压最低时导电，损耗小、效率高（导通角越小效率越高，理论上趋近 100%），但输出功率随之下降，需要谐振回路滤出基波。最大输出功率约 V_CC²/(2R_L) = 144/100 = 1.44 W。\n(4) C = C₁C₂/(C₁ + C₂) = 100 pF，f ≈ 15.9 MHz。起振条件：环路增益 |AF| > 1，环路总相移为 2π 的整数倍；稳定后 |AF| = 1。\n(5) 中频 10.7 MHz；镜像 110.7 + 10.7 = 121.4 MHz。镜像信号和本振混频后同样落在 10.7 MHz，混频后无法区分，只能在射频前端用滤波器挡住。\n(6) 频谱：1 MHz 处载波 1 V，0.995 和 1.005 MHz 处边带各 m/2 = 0.25 V。边带功率占 m²/(2 + m²) ≈ 11%。RC 要远大于载波周期（能平滑载波）、又小于调制信号周期（能跟上包络），即 1/f_c ≪ RC ≪ 1/f_m。\n(7) β = 75/15 = 5，卡森带宽 2(Δf + f_m) = 180 kHz。鉴频器把瞬时频率的变化转换成电压，恢复调制信号。\n(8) f_out = N × 100 kHz：100 MHz 到 110 MHz，步进 100 kHz。",
-  "covers": [
-   "谐振回路与阻抗变换",
-   "小信号调谐放大器",
-   "高频功率放大器",
-   "正弦波振荡器",
-   "混频器",
-   "调幅与检波",
-   "调频与鉴频",
-   "锁相环与频率合成",
-   "射频收发机结构"
-  ],
-  "uses_prereqs": [
-   "H.1.4",
-   "H.1.3"
-  ]
- },
- {
-  "id": "E.1.4",
-  "level": "D3",
-  "time_min": 55,
-  "question": "常数：h = 6.626×10⁻³⁴ J·s，c = 3×10⁸ m/s，q = 1.602×10⁻¹⁹ C。\n(1) 阶跃折射率光纤纤芯 n₁ = 1.48、包层 n₂ = 1.46。数值孔径和最大入射角各是多少？光为什么能在纤芯里传输？\n(2) 某单模光纤纤芯半径 4.1 μm、NA = 0.14。1550 nm 下归一化频率 V 是多少，是否单模？截止波长是多少？\n(3) 1550 nm 处损耗 0.2 dB/km，传 80 km 损耗多少？色散系数 17 ps/(nm·km)，光源谱宽 0.1 nm，脉冲展宽多少？对 10 Gb/s 信号意味着什么？为什么损耗最低在 1550 nm 附近、零色散在 1310 nm 附近？\n(4) 1550 nm 光子能量是多少 eV？850 nm 呢？半导体激光器和 LED 在发光机理、谱宽和调制速率上有什么不同？什么是阈值电流？\n(5) PIN 光电二极管量子效率 0.8，在 1550 nm 的响应度是多少？接收 −20 dBm 光功率时光电流是多少？APD 为什么灵敏度更高、代价是什么？\n(6) 直接调制和外调制有什么区别？马赫—曾德尔调制器的半波电压是什么意思？\n(7) 链路预算：发射 0 dBm，光纤损耗 16 dB，连接器和熔接共 2 dB，接收机灵敏度 −28 dBm，余量是多少？再长的距离可以靠什么放大器补偿？\n(8) DWDM 信道间隔 100 GHz，在 1550 nm 对应多少 nm？C 波段 1530–1565 nm 大约能放多少个信道？",
-  "answer": "(1) NA = √(n₁² − n₂²) ≈ 0.243，最大入射角 arcsin0.243 ≈ 14.0°。光在纤芯—包层界面上以大于临界角入射，发生全反射；用波动理论说就是只有满足导波条件的模式能被束缚在纤芯里。\n(2) V = 2πa·NA/λ ≈ 2.33 < 2.405，单模。截止波长 2πa·NA/2.405 ≈ 1.50 μm，工作波长比它长，所以单模。\n(3) 损耗 16 dB；展宽 17 × 0.1 × 80 = 136 ps，超过 10 Gb/s 的比特周期 100 ps，会造成严重码间干扰，需要窄谱光源、色散补偿或数字信号处理。石英的瑞利散射随波长四次方减小、红外吸收在更长波长上升，二者之间 1550 nm 附近损耗最低；材料色散和波导色散在 1310 nm 附近相互抵消。\n(4) E = hc/λ：1550 nm 约 0.80 eV，850 nm 约 1.46 eV（接近 GaAs 带隙）。LED 是自发辐射，谱宽几十纳米、调制速率较低；激光器靠受激辐射和谐振腔，谱窄、方向性好、可高速调制。注入电流超过阈值，增益抵消腔内损耗后才开始激射。\n(5) R = ηqλ/(hc) ≈ 1.0 A/W；−20 dBm = 10 μW，光电流约 10 μA。APD 内部有雪崩倍增增益，但需要高偏压，并引入倍增噪声、对温度敏感。\n(6) 直接调制改变激光器注入电流，简单但会带来频率啁啾；外调制让激光器连续发光、用调制器改变光强或相位，啁啾小，适合高速长距离。半波电压是让两臂相位差改变 π、输出从最大变为最小所需的电压。\n(7) 余量 = 0 − 16 − 2 − (−28) = 10 dB。用掺铒光纤放大器（EDFA）直接在光域放大 C 波段信号。\n(8) Δλ = λ²Δf/c ≈ 0.80 nm；35 nm/0.8 nm ≈ 43 个信道（实际 ITU 栅格约 40 个）。",
-  "covers": [
-   "光波导与光纤模式",
-   "色散与损耗",
-   "半导体激光器与LED",
-   "光电探测器",
-   "光调制器",
-   "光放大器",
-   "光纤通信系统与波分复用"
-  ],
-  "uses_prereqs": [
-   "E.1.1",
-   "N.2.2"
-  ]
- },
- {
-  "id": "E.1.5",
-  "level": "D3",
-  "time_min": 60,
-  "question": "(1) 比较超外差、零中频和低中频三种接收机结构的优缺点。零中频为什么有直流失调和本振泄漏问题？\n(2) 接收链路：LNA 噪声系数 1.5 dB、增益 15 dB，混频器噪声系数 10 dB、增益 5 dB，中频放大器噪声系数 12 dB。用弗里斯公式求总噪声系数。为什么 LNA 要放在最前面？\n(3) 电感源极退化的共源 LNA：输入阻抗实部约等于 ω_T·L_s。ω_T = 2π×50 GHz，要匹配 50 Ω，L_s 取多少？工作频率 2.4 GHz、C_gs = 100 fF 时，栅极电感 L_g 大约取多少使输入谐振？\n(4) LC 压控振荡器 L = 2 nH、C = 2.2 pF，振荡频率约是多少？相位噪声 −120 dBc/Hz @ 1 MHz 是什么意思？利森公式指出了降低相位噪声的哪些方向？\n(5) 整数 N 锁相环的频率分辨率由什么决定？为什么要用小数 N 分频？\n(6) 电源 1.8 V，直接驱动 50 Ω 负载，理想情况下最大输出功率约多少 dBm？要输出约 23 dBm，负载要通过匹配网络变换成多大的电阻？甲类和乙类功放的最大理论效率各是多少？\n(7) 片上螺旋电感的 Q 值为什么不高？哪些损耗限制了它？\n(8) 双音测试：每音输入 −30 dBm，基波输出 −10 dBm，三阶交调输出 −70 dBm。求增益、OIP3 和 IIP3。1 dB 压缩点和 IIP3 大致差多少？",
-  "answer": "(1) 超外差选择性好、性能成熟，但需要片外镜像和中频滤波器、元件多；零中频直接变到基带，易集成、省滤波器，但本振与射频同频；低中频避开直流问题，但需要正交混频做镜像抑制。零中频时本振泄漏到天线端再被自己混频，产生与有用信号同处直流的失调；1/f 噪声也落在基带。\n(2) F = F₁ + (F₂ − 1)/G₁ + (F₃ − 1)/(G₁G₂) ≈ 1.41 + 9/31.6 + 14.8/100 ≈ 1.85，总噪声系数约 2.7 dB。第一级的噪声系数直接计入，后级的噪声被前级增益除，所以第一级要低噪声且有足够增益。\n(3) L_s = 50/ω_T ≈ 0.16 nH。谐振要求 L_g + L_s = 1/(ω²C_gs) ≈ 44 nH，L_g ≈ 43.8 nH（这么大的片上电感 Q 低，实际常增大 C_gs 或用片外电感）。\n(4) f = 1/(2π√(LC)) ≈ 2.40 GHz。在偏离载波 1 MHz 处、1 Hz 带宽内的噪声功率比载波低 120 dB。利森公式指出：提高谐振腔 Q、增大信号摆幅（提高载波功率）、降低有源器件噪声，都能降低相位噪声。\n(5) 输出频率只能是参考频率的整数倍，步进等于参考频率；要细步进就得降低参考频率，环路带宽随之变窄、锁定慢、带内相位噪声被放大。小数 N 让分频比在两个整数间切换，平均得到小数，参考频率可以高。\n(6) P_max ≈ V_DD²/(2R_L) = 32 mW ≈ 15.1 dBm。要约 200 mW（23 dBm）需要 R ≈ V_DD²/(2P) ≈ 8 Ω，用匹配网络把 50 Ω 变换到约 8 Ω。甲类 50%，乙类 78.5%（π/4）。\n(7) 金属有限电导率和趋肤、邻近效应造成串联电阻；导电衬底里的涡流和衬底电容耦合造成损耗。片上电感 Q 一般只有 10 左右。\n(8) 增益 20 dB；OIP3 = P_out + ΔP/2 = −10 + 60/2 = 20 dBm；IIP3 = OIP3 − G = 0 dBm。P1dB 约比 IIP3 低 9.6 dB。",
-  "covers": [
-   "射频收发机架构",
-   "低噪声放大器",
-   "混频器",
-   "压控振荡器与相位噪声",
-   "锁相环频率综合器",
-   "射频功率放大器",
-   "阻抗匹配与片上无源器件",
-   "非线性与线性度指标"
-  ],
-  "uses_prereqs": [
-   "H.2.6",
-   "E.1.2"
-  ]
- },
- {
-  "id": "E.1.6",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 电磁干扰要有哪三个要素？干扰通过哪几种途径耦合？\n(2) 传导发射和辐射发射分别在什么频段、用什么方法测？为什么开关电源是常见的干扰源？\n(3) 0.1 mm 厚的铜板在 1 MHz 下的吸收损耗约是多少 dB（A ≈ 8.686t/δ，铜在 1 MHz 的趋肤深度约 66 μm）？屏蔽体上的缝隙为什么往往比材料本身更关键？EMI 滤波器的共模电感和差模电容各对付什么？\n(4) 单点接地和多点接地各适合什么频率？电源分配网络的目标阻抗怎样算：1.0 V 电源、允许 5% 纹波、瞬态电流 10 A？\n(5) 驱动器输出阻抗 20 Ω、3.3 V 摆幅，驱动 50 Ω 传输线，末端开路。线上最初的入射电压是多少？末端反射后电压怎样？用源端串联端接，电阻应取多少？\n(6) 信号上升时间 1 ns，“拐点频率”约多高？FR4 上每毫米延时约 6.7 ps，按“线长超过上升时间对应长度的 1/6 就要当传输线”的经验，临界长度约多少？近端串扰和远端串扰有什么区别？\n(7) 8 个输出同时翻转，每个 20 mA、1 ns 内完成，地引线电感 5 nH，地弹约多大？10 Gb/s 信号一个单位间隔多长？眼图的眼高和眼宽反映什么？\n(8) 产品上市前常做哪些 EMC 测试（发射和抗扰度各举两例）？",
-  "answer": "(1) 干扰源、耦合途径、敏感设备。耦合途径：传导（经导线、电源线）、辐射（电磁波）、以及近场的容性和感性耦合。\n(2) 传导发射通常在 150 kHz–30 MHz，用线性阻抗稳定网络（LISN）在电源线上测；辐射发射通常在 30 MHz 以上，在电波暗室或开阔场用天线测。开关电源的电压电流快速跳变（高 dv/dt、di/dt），含丰富的高次谐波。\n(3) A ≈ 8.686 × 0.1/0.066 ≈ 13 dB。缝隙长度接近半波长时本身就成为缝隙天线，泄漏远大于材料的穿透。共模电感对两根线上同向的共模电流呈高阻；差模电容（X 电容）旁路线间的差模噪声，Y 电容把共模噪声旁路到地。\n(4) 单点接地适合低频（避免地环路），多点接地适合高频（地线短、阻抗低）。Z_target = 1.0 × 5%/10 A = 5 mΩ。\n(5) 入射电压 3.3 × 50/(20 + 50) ≈ 2.36 V。末端开路全反射，末端电压翻倍约 4.7 V；反射波回到源端又被反射（Γ_s = (20 − 50)/(20 + 50) ≈ −0.43），产生振铃。串联端接电阻 50 − 20 = 30 Ω。\n(6) f_knee ≈ 0.35/t_r = 350 MHz（另一常用定义 0.5/t_r）。临界长度 ≈ 1 ns/(6 × 6.7 ps/mm) ≈ 25 mm。近端串扰出现在受害线靠近驱动端的一头，持续时间约为两倍线延时；远端串扰出现在另一头，是容性与感性耦合之差，在均匀介质的带状线中趋于抵消。\n(7) V = L·di/dt = 5 nH × (8 × 20 mA)/1 ns = 0.8 V。单位间隔 100 ps。眼高反映噪声和码间干扰余量，眼宽反映抖动余量。\n(8) 发射：传导发射、辐射发射（以及谐波电流）；抗扰度：静电放电、射频辐射抗扰度、电快速瞬变脉冲群、浪涌等（按 IEC 61000-4 系列或 CISPR 标准）。",
-  "covers": [
-   "电磁干扰的来源与耦合途径",
-   "传导与辐射发射",
-   "屏蔽与滤波",
-   "接地与电源分配网络",
-   "传输线反射与端接",
-   "串扰",
-   "高速信号的时序与眼图",
-   "EMC标准与测试"
-  ],
-  "uses_prereqs": [
-   "E.1.1",
-   "H.1.1"
-  ]
- },
- {
-  "id": "E.1.7",
-  "level": "D3",
-  "time_min": 55,
-  "question": "取 c = 3×10⁸ m/s。\n(1) 雷达发射峰值功率 1 MW、天线增益 40 dB、频率 3 GHz，目标雷达截面积 1 m²，接收机最小可检测功率 10⁻¹⁴ W。用雷达方程求最大作用距离。距离加倍，回波功率变为几分之几？\n(2) 雷达截面积与哪些因素有关？杂波和噪声有什么不同？\n(3) 脉宽 1 μs 的距离分辨率是多少？脉冲重复频率 1 kHz 时最大不模糊距离是多少？连续波雷达为什么不能直接测距，调频连续波雷达怎样测距？\n(4) 目标径向速度 300 m/s，波长 0.1 m，多普勒频移是多少？PRF 1 kHz 时第一个盲速是多少？\n(5) 线性调频脉冲带宽 10 MHz、时宽 100 μs，脉压后的距离分辨率和压缩比各是多少？匹配滤波在这里起什么作用？\n(6) 16 个脉冲相干积累能提高多少信噪比？恒虚警检测要解决什么问题？\n(7) 动目标显示（MTI）怎样抑制固定杂波？脉冲多普勒雷达和它有什么不同？\n(8) 半波长间距的相控阵要把波束指向偏离法向 30°，相邻单元相位差是多少？条带式合成孔径雷达的方位分辨率约为天线长度的多少？",
-  "answer": "(1) R_max = [P_tG²λ²σ/((4π)³S_min)]^(1/4) ≈ 474 km（λ = 0.1 m，G = 10⁴）。回波功率与 R⁴ 成反比，距离加倍变为 1/16。\n(2) 与目标的尺寸、形状、材料、姿态以及雷达频率、极化有关。噪声来自接收机内部、与目标无关；杂波是地面、海面、雨等不需要的物体的回波，有自己的空间和多普勒分布。\n(3) ΔR = cτ/2 = 150 m；R_u = c/(2·PRF) = 150 km。连续波没有时间标记，无法测回波延迟；调频连续波让发射频率线性变化，回波与发射信号的差拍频率正比于距离。\n(4) f_d = 2v/λ = 6 kHz。盲速 v = nλ·PRF/2，第一个 50 m/s。\n(5) ΔR = c/(2B) = 15 m；压缩比 Bτ = 1000（30 dB）。匹配滤波把长脉冲的能量压缩成窄峰，既保留长脉冲的能量（作用距离）又得到大带宽带来的分辨率。\n(6) 10lg16 ≈ 12 dB。杂波和噪声强度随环境变化，固定门限会让虚警率失控；CFAR 用周围距离单元估计背景功率，自适应调整门限，保持虚警率恒定。\n(7) 固定杂波的回波在相邻脉冲间相位不变，相邻脉冲相减（对消器）就把它抵消，运动目标的相位在变化而被保留。脉冲多普勒用较高 PRF，对一串脉冲做 FFT，在多普勒域把目标和杂波分开，同时能测速度。\n(8) Δφ = kd·sinθ = π × 0.5 = 90°。约为天线长度的一半（D/2），与距离无关。",
-  "covers": [
-   "雷达方程",
-   "目标截面积与杂波",
-   "脉冲雷达与连续波雷达",
-   "距离与多普勒测量",
-   "脉冲压缩",
-   "匹配滤波与检测",
-   "动目标显示与脉冲多普勒",
-   "相控阵与合成孔径雷达概述"
-  ],
-  "uses_prereqs": [
-   "E.2.1",
-   "M.6.1",
-   "E.1.1"
-  ]
- },
- {
-  "id": "E.1.8",
-  "level": "D3",
-  "time_min": 50,
-  "question": "取 c = 3×10⁸ m/s，地球引力常数 GM = 3.986×10¹⁴ m³/s²。\n(1) ECEF 坐标、WGS-84 和 GPS 时为什么是卫星导航的基础？接收机钟差 1 μs 会造成多大的伪距误差？\n(2) GPS 卫星轨道半长轴约 26 560 km，用开普勒第三定律求轨道周期。广播星历给出什么，为什么还需要精密星历？\n(3) 伪距和载波相位观测量各是什么？C/A 码码片长度约多少米，L1（1575.42 MHz）载波波长约多少？为什么载波相位精度高但有整周模糊度？\n(4) 为什么至少要 4 颗卫星才能定位？写出线性化后的最小二乘解。精度因子 PDOP = 2、用户等效测距误差 5 m 时，定位误差大约多少？\n(5) 电离层延迟、对流层延迟、多路径和卫星钟差中，哪些可以用双频观测消除，哪些可以用差分定位抵消？RTK 为什么能到厘米级？\n(6) 接收机要先“捕获”再“跟踪”。捕获要在哪两个维度上搜索？卫星径向速度最大约 800 m/s 时 L1 多普勒频移约多大？码跟踪环和载波跟踪环分别跟踪什么？\n(7) 惯性导航为什么误差随时间累积？GNSS/惯导组合导航怎样互补，常用什么滤波器？",
-  "answer": "(1) 卫星位置、用户位置和时间都要在统一的坐标和时间系统里表示，伪距本质上是时间差乘光速。1 μs × c = 300 m。\n(2) T = 2π√(a³/GM) ≈ 11.97 小时（约半个恒星日）。广播星历给出轨道参数和卫星钟差模型，实时可用、米级精度；精密星历事后或近实时给出厘米级的轨道和钟差，用于精密定位。\n(3) 伪距是信号发射到接收的时间差乘光速（含钟差）；载波相位是接收载波与本地载波的相位差。码片长度 c/1.023 MHz ≈ 293 m，L1 波长约 19 cm。相位测量精度约为波长的百分之一（毫米级），但接收机只能测不足一周的部分，初始整周数未知。\n(4) 未知数是三维位置和接收机钟差共 4 个。在近似位置处线性化得 Δρ = HΔx，Δx = (HᵀH)⁻¹HᵀΔρ（加权时插入权矩阵 W）。误差 ≈ PDOP × UERE = 10 m。\n(5) 电离层延迟与频率平方成反比，双频组合可消除一阶影响；电离层、对流层、卫星钟和星历误差在相距不远的两站之间高度相关，差分可以抵消；多路径和接收机噪声不能靠差分消除。RTK 用载波相位差分并实时固定整周模糊度，起作用的是毫米级精度的载波相位。\n(6) 码相位（码延迟）和载波频率（多普勒）二维搜索。f_d = v/λ ≈ 800/0.19 ≈ 4.2 kHz。延迟锁定环跟踪码相位（得到伪距），锁相环或锁频环跟踪载波相位和频率（得到载波相位和多普勒）。\n(7) 惯导对加速度计和陀螺的输出积分，零偏和噪声被积分后，位置误差随时间增长（随时间的高次方增长）。GNSS 长期精度好但更新率低、易受遮挡，惯导短期精度高、更新快、不依赖外部信号；用卡尔曼滤波融合，用 GNSS 观测修正惯导误差。",
-  "covers": [
-   "坐标系与时间系统",
-   "卫星轨道与星历",
-   "伪距与载波相位测量",
-   "定位解算与精度因子",
-   "误差源与差分定位",
-   "接收机信号捕获与跟踪",
-   "惯性导航与组合导航"
-  ],
-  "uses_prereqs": [
-   "M.3.1",
-   "N.1.1"
-  ]
- },
- {
-  "id": "E.1.9",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 热平衡下 1 μm 波长、300 K 时受激辐射与自发辐射之比约是多少？为什么激光器必须实现粒子数反转？三能级和四能级系统哪个更容易反转？\n(2) 两面反射镜相距 30 cm 的谐振腔，纵模间隔是多少？氦氖激光增益带宽约 1.5 GHz，大约能同时起振几个纵模？横模 TEM₀₀ 有什么特点？\n(3) 633 nm 高斯光束束腰半径 0.5 mm，瑞利距离和远场发散半角各是多少？用什么办法减小发散角？\n(4) 腔长 0.3 m，一面全反、另一面反射率 98%，忽略其他损耗，阈值增益系数是多少？增益饱和对输出功率有什么作用？写出四能级激光器速率方程的形式。\n(5) 调 Q 和锁模分别得到什么样的脉冲？增益带宽 120 GHz 的激光锁模后脉宽约是多少量级？锁模脉冲的重复频率由什么决定？\n(6) 比较氦氖、二氧化碳、Nd:YAG、半导体和光纤激光器的波长和典型用途。\n(7) 电光调制（泡克耳斯效应）和声光偏转各是怎样工作的？",
-  "answer": "(1) hν/kT ≈ 1.24 eV/0.0259 eV ≈ 48，比值 1/(e⁴⁸ − 1) ≈ 1.5×10⁻²¹，受激辐射可以忽略。只有上能级粒子数多于下能级，受激辐射才能超过吸收、产生净增益。四能级系统的激光下能级几乎是空的，更容易反转。\n(2) Δν = c/(2L) = 500 MHz；1.5 GHz/0.5 GHz ≈ 3 个纵模。TEM₀₀ 横截面是高斯分布，发散角最小，能聚焦到最小的光斑。\n(3) z_R = πw₀²/λ ≈ 1.24 m；θ = λ/(πw₀) ≈ 0.40 mrad。先用扩束器扩大束腰，发散角按扩束倍数减小。\n(4) g_th = (1/2L)ln(1/(R₁R₂)) ≈ 0.034 m⁻¹。增益随腔内光强增大而下降，直到等于损耗，使输出功率稳定在一个值。dN₂/dt = R_p − N₂/τ − (σc/n)φN₂，dφ/dt = (σc/n)N₂φ − φ/τ_c（加上少量自发辐射项），分别描述反转粒子数和腔内光子数。\n(5) 调 Q 先压低腔的 Q 值积累反转再突然打开，得到纳秒级、高峰值功率的单个巨脉冲；锁模让多个纵模相位锁定，得到皮秒到飞秒级的脉冲序列。脉宽约 1/Δν ≈ 8 ps 量级。重复频率等于纵模间隔 c/(2L)。\n(6) 氦氖 633 nm（准直、干涉、教学）；CO₂ 10.6 μm（切割、焊接）；Nd:YAG 1064 nm（工业加工，倍频后 532 nm）；半导体 0.4–1.6 μm（光通信、光存储、泵浦）；光纤激光器常见 1–2 μm（高功率加工、通信）。\n(7) 电光晶体的折射率随外加电场线性变化，改变光的相位或偏振，配合偏振片实现强度调制；声光器件里的超声波形成运动的折射率光栅，使光发生布拉格衍射，改变声波频率就改变偏转角。",
-  "covers": [
-   "受激辐射与粒子数反转",
-   "光学谐振腔与模式",
-   "高斯光束",
-   "增益饱和与激光器速率方程",
-   "调Q与锁模",
-   "典型激光器",
-   "激光调制与偏转",
-   "激光应用概述"
-  ],
-  "uses_prereqs": [
-   "N.1.3"
-  ]
- }
+  {
+    "id": "E.1.1",
+    "level": "D2",
+    "time_min": 60,
+    "question": "Take ε₀ = 8.854×10⁻¹² F/m, μ₀ = 4π×10⁻⁷ H/m, and free-space wave impedance η₀ ≈ 377 Ω.\n(1) For an infinite line charge with density 1 nC/m, use Gauss's law to find the electric field intensity at a distance of 0.1 m. For a coaxial line with inner conductor radius 1 mm, outer conductor inner radius 3.5 mm, and dielectric filling εᵣ = 2.25, find the capacitance per unit length.\n(2) What is the inductance per unit length of the same coaxial line? From this, find the characteristic impedance and wave velocity.\n(3) Write the differential form of Maxwell's equations and identify the displacement current term. Copper has conductivity 5.8×10⁷ S/m; at 1 GHz, what is the approximate ratio of conduction current density to displacement current density? What does this indicate?\n(4) A 1 GHz uniform plane wave propagates in a lossless medium (εᵣ = 4, μᵣ = 1) with electric field amplitude 10 V/m. Find the phase velocity, wavelength, wave impedance, magnetic field amplitude, and average power density. What is the skin depth of copper at 1 MHz?\n(5) A plane wave is normally incident from air onto the surface of a medium with εᵣ = 4. What is the reflection coefficient? What fractions of power are reflected and transmitted? For oblique incidence with parallel polarization, what is the Brewster angle?\n(6) A 50 Ω transmission line is terminated by a 100 Ω load. What are the reflection coefficient and VSWR? If matched using a quarter-wavelength impedance transformer, what characteristic impedance should the transformer section have?\n(7) A WR-90 rectangular waveguide has broad wall a = 22.86 mm. What is the cutoff frequency of the TE₁₀ mode? What happens below the cutoff frequency?\n(8) A current element has length 1/50 of a wavelength. What is its approximate radiation resistance (R = 80π²(Δl/λ)²)? Why is a short antenna inefficient? What is the approximate radiation resistance of a half-wave dipole?",
+    "answer": "(1) E = ρₗ/(2πε₀r) ≈ 180 V/m. C = 2πε/ln(b/a) = 2π × 2.25ε₀/ln3.5 ≈ 99.9 pF/m.\n(2) L = (μ₀/2π) ln(b/a) ≈ 0.251 μH/m; Z₀ = √(L/C) ≈ 50.1 Ω; v = 1/√(LC) ≈ 2.0×10⁸ m/s (= c/√2.25).\n(3) ∇·D = ρ, ∇·B = 0, ∇×E = −∂B/∂t, ∇×H = J + ∂D/∂t, where ∂D/∂t is the displacement current. σ/(ωε₀) ≈ 1.0×10⁹; in good conductors, conduction current dominates completely and displacement current can be neglected.\n(4) v = c/2 = 1.5×10⁸ m/s, λ = 0.15 m, η = η₀/2 ≈ 188 Ω, H₀ = E₀/η ≈ 0.053 A/m, average power density E₀²/(2η) ≈ 0.265 W/m². δ = 1/√(πfμσ) ≈ 66 μm.\n(5) Γ = (η₂ − η₁)/(η₂ + η₁) = (188 − 377)/(188 + 377) = −1/3, reflected power is 1/9 ≈ 11%, and transmitted power is about 89%. Brewster angle arctan√4 ≈ 63.4°.\n(6) Γ = (100 − 50)/(100 + 50) = 1/3, VSWR = (1 + 1/3)/(1 − 1/3) = 2. Transformer section Z = √(50 × 100) ≈ 70.7 Ω.\n(7) f_c = c/(2a) ≈ 6.56 GHz. Below the cutoff frequency, the wave decays exponentially along the waveguide (evanescent mode) and cannot transmit energy.\n(8) R ≈ 80π²(1/50)² ≈ 0.32 Ω. The radiation resistance is much smaller than the conductor loss resistance and matching circuit losses, so most of the power turns into heat. A half-wave dipole is about 73 Ω.",
+    "covers": [
+      "Electrostatic Fields",
+      "Steady Currents and Magnetostatic Fields",
+      "Time-Varying Electromagnetic Fields and Maxwell's Equations",
+      "Uniform Plane Waves",
+      "Reflection and Refraction",
+      "Transmission Lines",
+      "Waveguides and Resonant Cavities",
+      "Fundamentals of Electromagnetic Radiation"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "M.1.4.4",
+      "H.1.1"
+    ]
+  },
+  {
+    "id": "E.1.2",
+    "level": "D3",
+    "time_min": 60,
+    "question": "(1) A 50 Ω transmission line is connected to a load Z_L = 25 + j25 Ω. Find the magnitude and phase angle of the reflection coefficient, VSWR, and return loss. In which region of the Smith chart does this point lie?\n(2) At 1 GHz, use an L-network to match a 100 Ω resistive load to a 50 Ω source (series inductor on the 50 Ω side, shunt capacitor on the 100 Ω side). Find the Q factor, inductance, and capacitance values. Why is this match only effective near a single frequency?\n(3) For a well-matched 3 dB attenuator, what are the approximate values of S₁₁ and S₂₁? What properties does the S-matrix satisfy for passive, lossless, and reciprocal networks respectively?\n(4) What fraction of input power appears at each output port of a Wilkinson power divider? What are the characteristic impedance of the two quarter-wavelength lines and the value of the isolation resistor (in a 50 Ω system)? How much power does the coupled port of a 20 dB directional coupler tap off?\n(5) Microwave filters often start from a lumped-element low-pass prototype, undergo frequency and impedance transformations, and are then realized with distributed elements. Explain the roles of the Richards' transformation and unit elements.\n(6) How are an antenna's directivity, gain, efficiency, and effective aperture related? At 10 GHz, what is the approximate gain in dBi of a parabolic dish antenna with diameter 1 m and aperture efficiency 0.6?\n(7) A 4-element uniform linear array has half-wavelength element spacing and uniform-amplitude, in-phase feeding. At what angle from broadside does the first null occur? How should the feeding be modified to steer the main lobe away from broadside?\n(8) A 10 GHz microwave link has transmit power 1 W (30 dBm), transmit and receive antenna gains both 30 dBi, and distance 10 km. Use free-space path loss to find the received power. What additional losses must be included in a practical link budget?",
+    "answer": "(1) Γ = (Z_L − 50)/(Z_L + 50), |Γ| ≈ 0.447, phase angle ≈ 116.6°; VSWR = (1 + 0.447)/(1 − 0.447) ≈ 2.62; return loss −20lg|Γ| ≈ 7.0 dB. Normalized impedance is 0.5 + j0.5, at the intersection of the r = 0.5 constant-resistance circle and x = +0.5 constant-reactance circle, in the upper half of the chart (inductive).\n(2) Q = √(100/50 − 1) = 1. Series reactance X_s = Q × 50 = 50 Ω → L = 50/(2π × 10⁹) ≈ 7.96 nH; shunt reactance X_p = 100/Q = 100 Ω → C = 1/(2π × 10⁹ × 100) ≈ 1.59 pF. Reactances vary with frequency, so away from 1 GHz conjugate matching no longer holds; the bandwidth is on the order of f₀/Q.\n(3) S₁₁ ≈ 0, |S₂₁| = 10^(−3/20) ≈ 0.708. Reciprocal network: S is symmetric (Sᵢⱼ = Sⱼᵢ); lossless network: S is a unitary matrix (energy conservation across columns); passive network: total outgoing power at all ports does not exceed incident power.\n(4) 1/2 (−3 dB) each; quarter-wavelength lines √2 × 50 ≈ 70.7 Ω, isolation resistor 2 × 50 = 100 Ω. A 20 dB coupler taps off 1% of the power at the coupled port.\n(5) Richards' transformation replaces lumped inductors and capacitors with short-circuited and open-circuited stubs (one-eighth wavelength long at the cutoff frequency), while unit elements (quarter-wavelength line sections) convert series stubs into easily implemented shunt forms (Kuroda's identities) and also perform impedance transformation.\n(6) G = η_rad × D; effective aperture A_e = Gλ²/(4π). λ = 3 cm, G = 0.6(πD/λ)² ≈ 6.6×10³, about 38.2 dBi.\n(7) Array factor nulls satisfy N(kd sinθ)/2 = π, sinθ = 2/N = 0.5, θ = 30°. Apply a progressive phase shift α between adjacent elements so the main beam steers to sinθ₀ = −α/(kd) (phased array scanning).\n(8) FSPL = 20lg(4πd/λ) ≈ 132.4 dB; P_r = 30 + 30 + 30 − 132.4 ≈ −42.4 dBm. Practical budgets also include feedline and connector losses, atmospheric and rain attenuation, polarization mismatch, pointing error, and a fade margin.",
+    "covers": [
+      "Transmission Line Theory and Smith Chart",
+      "Impedance Matching",
+      "Microwave Networks and S-Parameters",
+      "Power Dividers and Couplers",
+      "Microwave Filters",
+      "Antenna Parameters",
+      "Wire Antennas and Array Antennas",
+      "Radio Wave Propagation and Link Budget"
+    ],
+    "uses_prereqs": [
+      "E.1.1",
+      "M.1.8"
+    ]
+  },
+  {
+    "id": "E.1.3",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) A parallel resonant circuit has L = 1 μH, C = 100 pF, and parallel equivalent resistance 10 kΩ. Find the resonant frequency, quality factor, and 3 dB bandwidth. What happens if a 1 kΩ load is connected directly across it? Why is partial coupling (tapping or capacitive voltage division) commonly used?\n(2) What is the trade-off between gain and bandwidth in a small-signal tuned amplifier? How does the overall bandwidth change when multiple stages are synchronously tuned?\n(3) Why do high-frequency power amplifiers often operate in Class C? How do efficiency and output power change as the conduction angle decreases? With a 12 V supply and 50 Ω load, what is the approximate maximum ideal collector output power?\n(4) A Colpitts (capacitive three-point) oscillator has C₁ = C₂ = 200 pF and L = 1 μH. What is the approximate oscillation frequency? Write the Barkhausen oscillation criteria.\n(5) A superheterodyne receiver receives a 100 MHz signal with a local oscillator at 110.7 MHz. What is the intermediate frequency (IF)? What is the image frequency? Why must image interference be filtered out before mixing?\n(6) A 1 MHz carrier with 1 V amplitude is amplitude-modulated by a 5 kHz single tone with modulation index 0.5. Sketch/describe the spectrum, and find the sideband amplitudes and the fraction of total power in the sidebands. What condition must the RC time constant of an envelope detector satisfy?\n(7) An FM broadcast signal has maximum frequency deviation 75 kHz and maximum modulating frequency 15 kHz. What are the modulation index and Carson's bandwidth? What is the function of a frequency discriminator?\n(8) A PLL frequency synthesizer has a reference frequency of 100 kHz, and the divider ratio N is tuned from 1000 to 1100. What are the output frequency range and step size?",
+    "answer": "(1) f₀ = 1/(2π√(LC)) ≈ 15.9 MHz; Q = R/(ω₀L) = 10⁴/100 = 100; bandwidth f₀/Q ≈ 159 kHz. Connecting 1 kΩ directly in parallel drops the total resistance to about 0.91 kΩ and Q to about 9, degrading selectivity; partial coupling reflects the load into the tank scaled by the square of the coupling ratio, reducing its impact on Q.\n(2) Gain is proportional to the tank's resonant resistance while bandwidth is inversely proportional to Q, so raising gain narrows bandwidth (gain–bandwidth product stays roughly constant). For n synchronously tuned stages, the overall bandwidth shrinks by a factor of √(2^(1/n) − 1) relative to a single stage.\n(3) Class C has a conduction angle below 180°, so the transistor conducts only when its voltage is lowest, yielding low loss and high efficiency (smaller conduction angle gives higher efficiency, theoretically approaching 100%), though output power drops and a resonant tank is needed to filter out the fundamental. Maximum output power is about V_CC²/(2R_L) = 144/100 = 1.44 W.\n(4) C = C₁C₂/(C₁ + C₂) = 100 pF, f ≈ 15.9 MHz. Startup conditions: loop gain |AF| > 1 and total loop phase shift is an integer multiple of 2π; in steady state |AF| = 1.\n(5) IF is 10.7 MHz; image frequency is 110.7 + 10.7 = 121.4 MHz. The image signal mixes with the LO and also lands at 10.7 MHz, making it indistinguishable after mixing, so it can only be blocked by an RF front-end filter.\n(6) Spectrum: carrier of 1 V at 1 MHz, and two sidebands each of amplitude m/2 = 0.25 V at 0.995 and 1.005 MHz. Sidebands carry m²/(2 + m²) ≈ 11% of total power. RC must be much larger than the carrier period (to smooth out the carrier) and much smaller than the modulating signal period (to track the envelope), i.e., 1/f_c ≪ RC ≪ 1/f_m.\n(7) β = 75/15 = 5, Carson's bandwidth 2(Δf + f_m) = 180 kHz. A frequency discriminator converts instantaneous frequency variations into voltage to recover the modulating signal.\n(8) f_out = N × 100 kHz: 100 MHz to 110 MHz, with a 100 kHz step size.",
+    "covers": [
+      "Resonant Circuits and Impedance Transformation",
+      "Small-Signal Tuned Amplifiers",
+      "High-Frequency Power Amplifiers",
+      "Sinusoidal Oscillators",
+      "Mixers",
+      "Amplitude Modulation and Detection",
+      "Frequency Modulation and Discrimination",
+      "Phase-Locked Loops and Frequency Synthesis",
+      "RF Transceiver Architectures"
+    ],
+    "uses_prereqs": [
+      "H.1.4",
+      "H.1.3"
+    ]
+  },
+  {
+    "id": "E.1.4",
+    "level": "D3",
+    "time_min": 55,
+    "question": "Constants: h = 6.626×10⁻³⁴ J·s, c = 3×10⁸ m/s, q = 1.602×10⁻¹⁹ C.\n(1) A step-index optical fiber has core index n₁ = 1.48 and cladding index n₂ = 1.46. What are its numerical aperture (NA) and maximum acceptance angle? Why can light propagate inside the core?\n(2) A single-mode fiber has core radius 4.1 μm and NA = 0.14. At 1550 nm, what is the normalized frequency V, and is it single-mode? What is the cutoff wavelength?\n(3) At 1550 nm, attenuation is 0.2 dB/km; what is the loss over 80 km? With dispersion coefficient 17 ps/(nm·km) and source spectral width 0.1 nm, what is the pulse broadening? What does this mean for a 10 Gb/s signal? Why is minimum attenuation near 1550 nm and zero dispersion near 1310 nm?\n(4) What is the photon energy at 1550 nm in eV? And at 850 nm? How do semiconductor lasers and LEDs differ in emission mechanism, spectral width, and modulation speed? What is threshold current?\n(5) A PIN photodiode has quantum efficiency 0.8. What is its responsivity at 1550 nm? What is the photocurrent when receiving −20 dBm of optical power? Why does an APD have higher sensitivity, and at what cost?\n(6) What is the difference between direct modulation and external modulation? What does the half-wave voltage of a Mach–Zehnder modulator mean?\n(7) Link budget: transmit power 0 dBm, fiber loss 16 dB, connectors and splices total 2 dB, receiver sensitivity −28 dBm. What is the margin? What amplifier can compensate for even longer distances?\n(8) A DWDM system has 100 GHz channel spacing; what does this correspond to in nm at 1550 nm? Roughly how many channels fit in the C-band (1530–1565 nm)?",
+    "answer": "(1) NA = √(n₁² − n₂²) ≈ 0.243, maximum acceptance angle arcsin0.243 ≈ 14.0°. Light strikes the core–cladding interface above the critical angle and undergoes total internal reflection; in wave-optics terms, only modes satisfying the guidance condition are bound to the core.\n(2) V = 2πa·NA/λ ≈ 2.33 < 2.405, so it is single-mode. Cutoff wavelength 2πa·NA/2.405 ≈ 1.50 μm; the operating wavelength is longer, hence single-mode.\n(3) Loss is 16 dB; broadening is 17 × 0.1 × 80 = 136 ps, exceeding the 100 ps bit period of 10 Gb/s and causing severe inter-symbol interference, requiring a narrow-linewidth source, dispersion compensation, or DSP. Silica Rayleigh scattering decreases as λ⁻⁴ while infrared absorption rises at longer wavelengths, creating a minimum loss window near 1550 nm; material dispersion and waveguide dispersion cancel each other near 1310 nm.\n(4) E = hc/λ: about 0.80 eV at 1550 nm, and about 1.46 eV at 850 nm (close to the GaAs bandgap). LEDs rely on spontaneous emission with tens of nm spectral width and lower modulation speed; lasers use stimulated emission and a resonant cavity, giving narrow linewidth, high directionality, and high-speed modulation. Threshold current is the injection current above which optical gain overcomes cavity losses and lasing begins.\n(5) R = ηqλ/(hc) ≈ 1.0 A/W; −20 dBm = 10 μW, so photocurrent is about 10 μA. APDs provide internal avalanche multiplication gain, but require high bias voltage, introduce excess multiplication noise, and are temperature-sensitive.\n(6) Direct modulation varies the laser injection current—simple, but induces frequency chirp; external modulation keeps the laser operating continuously and modulates intensity or phase with an external modulator, yielding low chirp suited for high-speed long-haul links. Half-wave voltage is the voltage required to change the phase difference between the two arms by π, switching the output from maximum to minimum.\n(7) Margin = 0 − 16 − 2 − (−28) = 10 dB. An Erbium-Doped Fiber Amplifier (EDFA) amplifies C-band signals directly in the optical domain.\n(8) Δλ = λ²Δf/c ≈ 0.80 nm; 35 nm/0.8 nm ≈ 43 channels (about 40 channels on the standard ITU grid).",
+    "covers": [
+      "Optical Waveguides and Fiber Modes",
+      "Dispersion and Attenuation",
+      "Semiconductor Lasers and LEDs",
+      "Photodetectors",
+      "Optical Modulators",
+      "Optical Amplifiers",
+      "Fiber-Optic Communication Systems and WDM"
+    ],
+    "uses_prereqs": [
+      "E.1.1",
+      "N.2.2"
+    ]
+  },
+  {
+    "id": "E.1.5",
+    "level": "D3",
+    "time_min": 60,
+    "question": "(1) Compare the pros and cons of superheterodyne, zero-IF (direct-conversion), and low-IF receiver architectures. Why does a zero-IF receiver suffer from DC offset and LO leakage?\n(2) Receiver chain: LNA with noise figure 1.5 dB and gain 15 dB, mixer with noise figure 10 dB and gain 5 dB, and IF amplifier with noise figure 12 dB. Use Friis' formula to find the overall noise figure. Why must the LNA be placed first?\n(3) For an inductively source-degenerated common-source LNA, the real part of the input impedance is approximately ω_T·L_s. If ω_T = 2π×50 GHz, what L_s is needed to match 50 Ω? At 2.4 GHz with C_gs = 100 fF, approximately what gate inductance L_g is required to resonate the input?\n(4) An LC VCO has L = 2 nH and C = 2.2 pF. What is its approximate oscillation frequency? What does phase noise of −120 dBc/Hz @ 1 MHz mean? What directions does Leeson's equation suggest for reducing phase noise?\n(5) What determines the frequency resolution of an integer-N PLL? Why is fractional-N division used?\n(6) With a 1.8 V supply driving a 50 Ω load directly, what is the approximate ideal maximum output power in dBm? To output about 23 dBm, what resistance must the matching network transform the load to? What are the maximum theoretical efficiencies of Class A and Class B power amplifiers?\n(7) Why do on-chip spiral inductors have modest Q factors? What losses limit them?\n(8) Two-tone test: input power is −30 dBm per tone, fundamental output is −10 dBm, and third-order intermodulation output is −70 dBm. Find the gain, OIP3, and IIP3. Roughly how much do the 1 dB compression point and IIP3 differ?",
+    "answer": "(1) Superheterodyne offers good selectivity and mature performance, but requires off-chip image and IF filters and many components; zero-IF converts directly to baseband, easing integration and eliminating filters, though the LO is at the same frequency as the RF; low-IF avoids DC issues, but requires quadrature mixing for image rejection. In zero-IF, LO leakage to the antenna mixes with itself to create a DC offset directly on top of the desired baseband signal; 1/f noise also falls directly in the baseband.\n(2) F = F₁ + (F₂ − 1)/G₁ + (F₃ − 1)/(G₁G₂) ≈ 1.41 + 9/31.6 + 14.8/100 ≈ 1.85, giving an overall noise figure of about 2.7 dB. The first stage's noise figure adds directly, whereas subsequent stages' noise is divided by the preceding gain, so the first stage must have low noise and sufficient gain.\n(3) L_s = 50/ω_T ≈ 0.16 nH. Resonance requires L_g + L_s = 1/(ω²C_gs) ≈ 44 nH, so L_g ≈ 43.8 nH (an on-chip inductor this large has low Q, so in practice C_gs is often increased or an off-chip inductor is used).\n(4) f = 1/(2π√(LC)) ≈ 2.40 GHz. At a 1 MHz offset from the carrier, the noise power in a 1 Hz bandwidth is 120 dB below the carrier power. Leeson's equation shows that raising tank Q, increasing signal swing (carrier power), and reducing active-device noise all lower phase noise.\n(5) Output frequency can only be an integer multiple of the reference frequency, so the step size equals the reference frequency; finer steps require a lower reference frequency, which narrows loop bandwidth, slows locking, and amplifies in-band phase noise. Fractional-N switches the divider ratio between integers to achieve a fractional average, allowing a higher reference frequency.\n(6) P_max ≈ V_DD²/(2R_L) = 32 mW ≈ 15.1 dBm. Achieving about 200 mW (23 dBm) requires R ≈ V_DD²/(2P) ≈ 8 Ω, using a matching network to transform 50 Ω down to about 8 Ω. Class A is 50%, Class B is 78.5% (π/4).\n(7) Finite metal conductivity plus skin and proximity effects cause series resistance; eddy currents in the conductive substrate and capacitive coupling to the substrate cause losses. On-chip inductors typically have Q around 10.\n(8) Gain is 20 dB; OIP3 = P_out + ΔP/2 = −10 + 60/2 = 20 dBm; IIP3 = OIP3 − G = 0 dBm. P1dB is typically about 9.6 dB lower than IIP3.",
+    "covers": [
+      "RF Transceiver Architectures",
+      "Low-Noise Amplifiers",
+      "Mixers",
+      "Voltage-Controlled Oscillators and Phase Noise",
+      "PLL Frequency Synthesizers",
+      "RF Power Amplifiers",
+      "Impedance Matching and On-Chip Passives",
+      "Nonlinearity and Linearity Metrics"
+    ],
+    "uses_prereqs": [
+      "H.2.6",
+      "E.1.2"
+    ]
+  },
+  {
+    "id": "E.1.6",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) What are the three essential elements required for electromagnetic interference? Through what paths does interference couple?\n(2) In what frequency bands and with what methods are conducted emissions and radiated emissions measured respectively? Why are switched-mode power supplies a common interference source?\n(3) What is the approximate absorption loss in dB of a 0.1 mm thick copper sheet at 1 MHz (A ≈ 8.686t/δ, with copper skin depth ≈ 66 μm at 1 MHz)? Why are seams and apertures in an enclosure often more critical than the shielding material itself? What do the common-mode choke and differential-mode capacitor in an EMI filter target respectively?\n(4) For what frequencies are single-point grounding and multi-point grounding suitable respectively? How do you calculate the target impedance of a power distribution network: 1.0 V rail, 5% allowable ripple, 10 A transient current?\n(5) A driver with 20 Ω output impedance and 3.3 V swing drives an open-ended 50 Ω transmission line. What is the initial incident voltage on the line? What happens to the voltage after reflection at the far end? With source series termination, what resistor value should be used?\n(6) For a signal rise time of 1 ns, how high is the 'knee frequency'? On FR4, propagation delay is about 6.7 ps/mm; using the rule of thumb that a trace acts as a transmission line when its length exceeds 1/6 of the rise-time length, what is the critical length? How do near-end crosstalk (NEXT) and far-end crosstalk (FEXT) differ?\n(7) Eight outputs switch simultaneously, each sinking 20 mA in 1 ns across a 5 nH ground lead inductance; roughly how large is the ground bounce? How long is one unit interval (UI) for a 10 Gb/s signal? What do the eye height and eye width of an eye diagram indicate?\n(8) What EMC tests are commonly performed before product launch (give two examples each for emissions and immunity)?",
+    "answer": "(1) Noise source, coupling path, and victim (susceptible equipment). Coupling paths: conduction (via wires, power lines), radiation (electromagnetic waves), and near-field capacitive and inductive coupling.\n(2) Conducted emissions are typically measured from 150 kHz–30 MHz on power lines using a Line Impedance Stabilization Network (LISN); radiated emissions are typically measured above 30 MHz with antennas in an anechoic chamber or open-area test site. Switched-mode power supplies have rapid voltage and current transitions (high dv/dt, di/dt) rich in high-order harmonics.\n(3) A ≈ 8.686 × 0.1/0.066 ≈ 13 dB. When a seam's length approaches half a wavelength, it acts as a slot antenna, leaking far more than penetrates through the solid sheet. A common-mode choke presents high impedance to in-phase common-mode currents on both lines; differential-mode (X) capacitors shunt differential noise between lines, while Y capacitors bypass common-mode noise to ground.\n(4) Single-point grounding suits low frequencies (avoiding ground loops), while multi-point grounding suits high frequencies (short ground leads, low impedance). Z_target = 1.0 × 5%/10 A = 5 mΩ.\n(5) Incident voltage 3.3 × 50/(20 + 50) ≈ 2.36 V. Total reflection occurs at the open end, doubling the end voltage to about 4.7 V; the reflected wave returns to the source and re-reflects (Γ_s = (20 − 50)/(20 + 50) ≈ −0.43), causing ringing. Series termination resistor is 50 − 20 = 30 Ω.\n(6) f_knee ≈ 0.35/t_r = 350 MHz (another common definition uses 0.5/t_r). Critical length ≈ 1 ns/(6 × 6.7 ps/mm) ≈ 25 mm. NEXT appears at the end of the victim trace near the driver and lasts roughly twice the line delay; FEXT appears at the far end and is proportional to the difference between capacitive and inductive coupling, tending to cancel in homogeneous striplines.\n(7) V = L·di/dt = 5 nH × (8 × 20 mA)/1 ns = 0.8 V. One UI is 100 ps. Eye height reflects noise and ISI margin, while eye width reflects jitter margin.\n(8) Emissions: conducted emissions, radiated emissions (as well as harmonic currents); immunity: electrostatic discharge (ESD), radiated RF immunity, electrical fast transient/burst (EFT), surge, etc. (per IEC 61000-4 series or CISPR standards).",
+    "covers": [
+      "Sources and Coupling Paths of Electromagnetic Interference",
+      "Conducted and Radiated Emissions",
+      "Shielding and Filtering",
+      "Grounding and Power Distribution Networks",
+      "Transmission Line Reflections and Termination",
+      "Crosstalk",
+      "High-Speed Signal Timing and Eye Diagrams",
+      "EMC Standards and Testing"
+    ],
+    "uses_prereqs": [
+      "E.1.1",
+      "H.1.1"
+    ]
+  },
+  {
+    "id": "E.1.7",
+    "level": "D3",
+    "time_min": 55,
+    "question": "Take c = 3×10⁸ m/s.\n(1) A radar has 1 MW peak transmit power, 40 dB antenna gain, 3 GHz frequency, target radar cross section (RCS) 1 m², and minimum detectable receiver power 10⁻¹⁴ W. Use the radar equation to find the maximum detection range. If the range doubles, what fraction does the echo power become?\n(2) What factors affect radar cross section? How does clutter differ from noise?\n(3) What is the range resolution of a 1 μs pulse width? At a pulse repetition frequency (PRF) of 1 kHz, what is the maximum unambiguous range? Why cannot unmodulated CW radar directly measure range, and how does FMCW radar measure range?\n(4) A target has radial velocity 300 m/s and wavelength 0.1 m; what is the Doppler frequency shift? At a PRF of 1 kHz, what is the first blind speed?\n(5) A linear FM (chirp) pulse has 10 MHz bandwidth and 100 μs duration. What are the range resolution and compression ratio after pulse compression? What role does matched filtering play here?\n(6) How much SNR improvement does coherent integration of 16 pulses provide? What problem does Constant False Alarm Rate (CFAR) detection solve?\n(7) How does Moving Target Indication (MTI) suppress stationary clutter? How does pulse-Doppler radar differ from it?\n(8) For a phased array with half-wavelength spacing to steer the beam 30° off broadside, what is the phase shift between adjacent elements? Roughly what fraction of the antenna length is the azimuth resolution of stripmap synthetic aperture radar (SAR)?",
+    "answer": "(1) R_max = [P_tG²λ²σ/((4π)³S_min)]^(1/4) ≈ 474 km (λ = 0.1 m, G = 10⁴). Echo power is inversely proportional to R⁴, so doubling the range reduces echo power to 1/16.\n(2) It depends on target size, shape, material, aspect angle, as well as radar frequency and polarization. Noise originates inside the receiver and is independent of targets; clutter consists of echoes from unwanted objects such as ground, sea, or rain, with its own spatial and Doppler distribution.\n(3) ΔR = cτ/2 = 150 m; R_u = c/(2·PRF) = 150 km. Unmodulated CW has no timing reference to measure round-trip delay; FMCW varies the transmit frequency linearly, so the beat frequency between the echo and transmit signal is proportional to range.\n(4) f_d = 2v/λ = 6 kHz. Blind speeds v = nλ·PRF/2; the first is 50 m/s.\n(5) ΔR = c/(2B) = 15 m; compression ratio Bτ = 1000 (30 dB). Matched filtering compresses the long pulse's energy into a narrow peak, retaining the long pulse's energy (detection range) while achieving the resolution of the wide bandwidth.\n(6) 10lg16 ≈ 12 dB. Clutter and noise levels vary with the environment, so a fixed threshold causes uncontrolled false alarm rates; CFAR estimates background power from neighboring range cells and adapts the threshold to keep the false alarm rate constant.\n(7) Stationary clutter echoes have constant phase from pulse to pulse, so subtracting adjacent pulses (delay-line canceler) cancels them while preserving moving targets whose phase changes. Pulse-Doppler uses a higher PRF and applies an FFT over a train of pulses to separate targets from clutter in the Doppler domain while also measuring velocity.\n(8) Δφ = kd·sinθ = π × 0.5 = 90°. About half the antenna length (D/2), independent of range.",
+    "covers": [
+      "The Radar Range Equation",
+      "Radar Cross Section and Clutter",
+      "Pulsed Radar and Continuous-Wave Radar",
+      "Range and Doppler Measurement",
+      "Pulse Compression",
+      "Matched Filtering and Detection",
+      "Moving Target Indication and Pulse-Doppler",
+      "Overview of Phased Array and Synthetic Aperture Radar"
+    ],
+    "uses_prereqs": [
+      "E.2.1",
+      "M.6.1",
+      "E.1.1"
+    ]
+  },
+  {
+    "id": "E.1.8",
+    "level": "D3",
+    "time_min": 50,
+    "question": "Take c = 3×10⁸ m/s and Earth's gravitational constant GM = 3.986×10¹⁴ m³/s².\n(1) Why are ECEF coordinates, WGS-84, and GPS Time fundamental to satellite navigation? How much pseudorange error does a 1 μs receiver clock bias cause?\n(2) A GPS satellite orbit has semi-major axis ≈ 26 560 km. Use Kepler's third law to find its orbital period. What does the broadcast ephemeris provide, and why is precise ephemeris still needed?\n(3) What are pseudorange and carrier-phase observables respectively? Roughly how many meters is one C/A code chip, and what is the L1 (1575.42 MHz) carrier wavelength? Why does carrier phase have high precision yet suffer from integer ambiguity?\n(4) Why are at least 4 satellites required for positioning? Write the linearized least-squares solution. With PDOP = 2 and UERE = 5 m, roughly what is the positioning error?\n(5) Among ionospheric delay, tropospheric delay, multipath, and satellite clock error, which can be eliminated by dual-frequency observations and which can be canceled by differential positioning? Why can RTK achieve centimeter-level accuracy?\n(6) A receiver performs 'acquisition' before 'tracking'. Over which two dimensions does acquisition search? At a maximum satellite radial velocity of ~800 m/s, roughly how large is the L1 Doppler shift? What do the code tracking loop and carrier tracking loop track respectively?\n(7) Why do inertial navigation errors accumulate over time? How do GNSS and INS complement each other in integrated navigation, and what filter is commonly used?",
+    "answer": "(1) Satellite positions, user position, and time must all be expressed in unified coordinate and time frames; pseudorange is fundamentally travel-time difference multiplied by the speed of light. 1 μs × c = 300 m.\n(2) T = 2π√(a³/GM) ≈ 11.97 hours (about half a sidereal day). Broadcast ephemeris provides orbital parameters and satellite clock models in real time at meter-level accuracy; precise ephemeris provides centimeter-level orbits and clocks post-processed or near-real-time for high-precision positioning.\n(3) Pseudorange is the signal transmit-to-receive time difference times c (including clock bias); carrier phase is the phase difference between the received carrier and a local replica. Chip length c/1.023 MHz ≈ 293 m; L1 wavelength ≈ 19 cm. Phase measurement precision is about 1% of a wavelength (millimeter-level), but the receiver only measures the fractional cycle, leaving the initial integer number of cycles unknown.\n(4) There are 4 unknowns: 3D position and receiver clock bias. Linearizing about an approximate position gives Δρ = HΔx, with Δx = (HᵀH)⁻¹HᵀΔρ (inserting weight matrix W for weighted LS). Error ≈ PDOP × UERE = 10 m.\n(5) Ionospheric delay is inversely proportional to frequency squared, so dual-frequency combinations eliminate its first-order effect; ionospheric, tropospheric, satellite clock, and ephemeris errors are highly correlated between two nearby stations and cancel in differential mode; multipath and receiver noise cannot be eliminated by differential positioning. RTK uses carrier-phase differencing and resolves the integer ambiguities in real time, exploiting millimeter-precision carrier phase.\n(6) Two-dimensional search over code phase (code delay) and carrier frequency (Doppler). f_d = v/λ ≈ 800/0.19 ≈ 4.2 kHz. The delay-locked loop (DLL) tracks code phase (yielding pseudorange), while a phase-locked loop (PLL) or frequency-locked loop (FLL) tracks carrier phase and frequency (yielding carrier phase and Doppler).\n(7) INS integrates accelerometer and gyroscope outputs, so biases and noise are integrated into position errors that grow over time (with higher powers of time). GNSS has good long-term accuracy but low update rate and vulnerability to blockage, whereas INS has high short-term precision, fast updates, and no external signal dependence; a Kalman filter fuses them, using GNSS measurements to correct INS errors.",
+    "covers": [
+      "Coordinate Systems and Time Systems",
+      "Satellite Orbits and Ephemerides",
+      "Pseudorange and Carrier-Phase Measurements",
+      "Positioning Solutions and Dilution of Precision",
+      "Error Sources and Differential Positioning",
+      "Receiver Signal Acquisition and Tracking",
+      "Inertial Navigation and Integrated Navigation"
+    ],
+    "uses_prereqs": [
+      "M.3.1",
+      "N.1.1"
+    ]
+  },
+  {
+    "id": "E.1.9",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) In thermal equilibrium at 1 μm wavelength and 300 K, what is the approximate ratio of stimulated emission to spontaneous emission? Why must a laser achieve population inversion? Which is easier to invert, a three-level or four-level system?\n(2) For a resonator with two mirrors spaced 30 cm apart, what is the longitudinal mode spacing? A He-Ne laser has a gain bandwidth of ~1.5 GHz; roughly how many longitudinal modes can oscillate simultaneously? What are the characteristics of the TEM₀₀ transverse mode?\n(3) A 633 nm Gaussian beam has waist radius 0.5 mm. What are its Rayleigh range and far-field half-angle divergence? How can the divergence angle be reduced?\n(4) A cavity of length 0.3 m has one 100% mirror and one 98% mirror; neglecting other losses, what is the threshold gain coefficient? What effect does gain saturation have on output power? Write the form of the rate equations for a four-level laser.\n(5) What kind of pulses do Q-switching and mode-locking produce respectively? If a laser with 120 GHz gain bandwidth is mode-locked, roughly what order of magnitude is the pulse width? What determines the repetition rate of mode-locked pulses?\n(6) Compare the wavelengths and typical applications of He-Ne, CO₂, Nd:YAG, semiconductor, and fiber lasers.\n(7) How do electro-optic modulation (Pockels effect) and acousto-optic deflection work respectively?",
+    "answer": "(1) hν/kT ≈ 1.24 eV/0.0259 eV ≈ 48, ratio 1/(e⁴⁸ − 1) ≈ 1.5×10⁻²¹, so stimulated emission is negligible. Only when the upper level has more population than the lower level can stimulated emission exceed absorption to yield net gain. A four-level system has a nearly empty lower laser level, making inversion much easier.\n(2) Δν = c/(2L) = 500 MHz; 1.5 GHz/0.5 GHz ≈ 3 longitudinal modes. TEM₀₀ has a Gaussian transverse profile, minimum divergence, and can be focused to the smallest spot size.\n(3) z_R = πw₀²/λ ≈ 1.24 m; θ = λ/(πw₀) ≈ 0.40 mrad. Expanding the beam waist first with a beam expander reduces divergence inversely with the expansion ratio.\n(4) g_th = (1/2L)ln(1/(R₁R₂)) ≈ 0.034 m⁻¹. Gain decreases as intracavity intensity rises until it equals loss, stabilizing the output power at a steady value. dN₂/dt = R_p − N₂/τ − (σc/n)φN₂, dφ/dt = (σc/n)N₂φ − φ/τ_c (plus a small spontaneous emission term), describing the inverted population and intracavity photon density respectively.\n(5) Q-switching initially keeps cavity Q low to build up inversion and then opens suddenly, producing a single giant nanosecond pulse with high peak power; mode-locking locks the phases of multiple longitudinal modes to produce a picosecond-to-femtosecond pulse train. Pulse width is on the order of 1/Δν ≈ 8 ps. Repetition rate equals the longitudinal mode spacing c/(2L).\n(6) He-Ne 633 nm (alignment, interferometry, teaching); CO₂ 10.6 μm (cutting, welding); Nd:YAG 1064 nm (industrial processing, 532 nm when frequency-doubled); semiconductor 0.4–1.6 μm (optical communications, storage, pumping); fiber lasers typically 1–2 μm (high-power material processing, communications).\n(7) An electro-optic crystal's refractive index varies linearly with applied electric field, shifting light's phase or polarization—combined with a polarizer this gives intensity modulation; ultrasonic waves in an acousto-optic device form a moving refractive-index grating that Bragg-diffracts light, where changing the acoustic frequency changes the deflection angle.",
+    "covers": [
+      "Stimulated Emission and Population Inversion",
+      "Optical Resonators and Modes",
+      "Gaussian Beams",
+      "Gain Saturation and Laser Rate Equations",
+      "Q-Switching and Mode-Locking",
+      "Typical Lasers",
+      "Laser Modulation and Deflection",
+      "Overview of Laser Applications"
+    ],
+    "uses_prereqs": [
+      "N.1.3"
+    ]
+  }
 ]

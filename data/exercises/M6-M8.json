@@ -1,170 +1,395 @@
 [
   {
-    "id": "M.6.1", "level": "D1", "time_min": 40,
-    "question": "(1) 掷两颗均匀骰子，点数和为 7 的概率是多少？已知至少有一颗是 6，点数和为 7 的条件概率是多少？\n(2) 某病患病率 1%，检测灵敏度 95%（患病者检测阳性的概率），特异度 90%（未患病者检测阴性的概率）。一个人检测阳性，他真正患病的概率是多少？\n(3) X ~ Exp(λ = 2)。求 P(X > 1)、E[X]、Var(X)，并验证无记忆性 P(X > 3 | X > 2) = P(X > 1)。\n(4) 掷均匀硬币 100 次，用中心极限定理（加连续性修正）近似 P(正面次数 ≥ 60)。（可选：写程序模拟 10⁵ 次核对。）",
-    "answer": "(1) 和为 7 的结果有 6 种，概率 6/36 = 1/6。至少一颗 6 的结果有 11 种，其中和为 7 的是 (1,6)、(6,1)，条件概率 2/11。\n(2) 全概率：P(+) = 0.01×0.95 + 0.99×0.10 = 0.1085。贝叶斯：P(病 | +) = 0.0095/0.1085 ≈ 0.088，即只有约 8.8%——患病率低时阳性多半是假阳性。\n(3) P(X > 1) = e^(−2) ≈ 0.135；E[X] = 1/λ = 0.5；Var(X) = 1/λ² = 0.25。P(X > 3 | X > 2) = e^(−6)/e^(−4) = e^(−2) = P(X > 1)。\n(4) 次数 S ~ B(100, 0.5)，均值 50、标准差 5。P(S ≥ 60) ≈ P(Z ≥ (59.5 − 50)/5) = P(Z ≥ 1.9) ≈ 0.0287（精确二项值约 0.0284；不做连续性修正得 0.0228，偏差更大）。",
-    "covers": ["条件概率与贝叶斯公式", "常用分布、期望与方差", "无记忆性", "中心极限定理"],
-    "uses_prereqs": ["M.1.3"]
+    "id": "M.6.1",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Roll two fair dice; what is the probability that the sum is 7? Given that at least one die shows 6, what is the conditional probability that the sum is 7?\n(2) A disease has prevalence 1%, test sensitivity 95% (probability a diseased person tests positive), and specificity 90% (probability a healthy person tests negative). If someone tests positive, what is the probability they actually have the disease?\n(3) Let X ~ Exp(λ = 2). Find P(X > 1), E[X], and Var(X), and verify the memoryless property P(X > 3 | X > 2) = P(X > 1).\n(4) Flip a fair coin 100 times; use the Central Limit Theorem (with continuity correction) to approximate P(number of heads ≥ 60). (Optional: simulate 10⁵ trials in code to verify.)",
+    "answer": "(1) There are 6 outcomes summing to 7, so the probability is 6/36 = 1/6. There are 11 outcomes with at least one 6, of which (1,6) and (6,1) sum to 7, so the conditional probability is 2/11.\n(2) Law of total probability: P(+) = 0.01×0.95 + 0.99×0.10 = 0.1085. Bayes' theorem: P(disease | +) = 0.0095/0.1085 ≈ 0.088, i.e., only about 8.8% — when prevalence is low, most positive tests are false positives.\n(3) P(X > 1) = e^(−2) ≈ 0.135; E[X] = 1/λ = 0.5; Var(X) = 1/λ² = 0.25. P(X > 3 | X > 2) = e^(−6)/e^(−4) = e^(−2) = P(X > 1).\n(4) Number of heads S ~ B(100, 0.5), with mean 50 and standard deviation 5. P(S ≥ 60) ≈ P(Z ≥ (59.5 − 50)/5) = P(Z ≥ 1.9) ≈ 0.0287 (exact binomial value is about 0.0284; without continuity correction one gets 0.0228, a larger error).",
+    "covers": [
+      "Conditional probability and Bayes' theorem",
+      "Common distributions, expectation, and variance",
+      "Memoryless property",
+      "Central Limit Theorem"
+    ],
+    "uses_prereqs": [
+      "M.1.3"
+    ]
   },
   {
-    "id": "M.6.2", "level": "D1", "time_min": 45,
-    "question": "某零件长度（mm）的 10 个样本：4.8, 5.1, 5.3, 4.9, 5.4, 5.0, 5.2, 4.7, 5.1, 5.5。设总体正态。\n(1) 求样本均值、样本标准差，并在 σ 未知时求总体均值 μ 的 95% 置信区间（t₀.₀₂₅,₉ = 2.262）。\n(2) 检验 H₀: μ = 5.3 对 H₁: μ ≠ 5.3（α = 0.05），写出 t 统计量和结论，并解释 p 值的含义。\n(3) X₁, …, Xₙ 独立同分布于 Poisson(λ)，求 λ 的最大似然估计，它是否无偏？\n(4) “μ 的 95% 置信区间”和“下一个零件长度的 95% 预测区间”分别是什么意思？哪个更宽，为什么？",
-    "answer": "(1) x̄ = 51.0/10 = 5.10。离差平方和 0.60，s² = 0.60/9 ≈ 0.0667，s ≈ 0.258。标准误 s/√10 ≈ 0.0816。置信区间 5.10 ± 2.262×0.0816 = [4.915, 5.285]。\n(2) t = (5.10 − 5.3)/0.0816 ≈ −2.45，|t| > 2.262，拒绝 H₀（双侧 p ≈ 0.037）。p 值：若 H₀ 为真，得到至少这么极端的统计量的概率；它不是“H₀ 为真的概率”。（也可看出 5.3 不在 (1) 的置信区间里，结论一致。）\n(3) 对数似然 ℓ(λ) = Σxᵢ ln λ − nλ − Σ ln xᵢ!，令 ℓ′ = Σxᵢ/λ − n = 0 得 λ̂ = x̄。E[x̄] = λ，无偏。\n(4) 置信区间估计的是固定未知参数 μ：重复抽样时约 95% 的区间覆盖 μ。预测区间针对一个新观测值，要同时考虑 μ 的估计误差和个体波动：x̄ ± t·s·√(1 + 1/n)，比置信区间 x̄ ± t·s·√(1/n) 宽得多。",
-    "covers": ["抽样分布与 t 置信区间", "假设检验与 p 值", "最大似然估计与无偏性", "区分置信区间与预测区间"],
-    "uses_prereqs": ["M.6.1"]
+    "id": "M.6.2",
+    "level": "D1",
+    "time_min": 45,
+    "question": "Ten sample measurements of a part's length (mm) are: 4.8, 5.1, 5.3, 4.9, 5.4, 5.0, 5.2, 4.7, 5.1, 5.5. Assume a normal population.\n(1) Find the sample mean and sample standard deviation, and construct a 95% confidence interval for the population mean μ when σ is unknown (t₀.₀₂₅,₉ = 2.262).\n(2) Test H₀: μ = 5.3 against H₁: μ ≠ 5.3 (α = 0.05); give the t-statistic and conclusion, and explain the meaning of the p-value.\n(3) Let X₁, …, Xₙ be i.i.d. Poisson(λ); find the maximum likelihood estimate of λ and determine whether it is unbiased.\n(4) What do \"95% confidence interval for μ\" and \"95% prediction interval for the next part's length\" mean respectively? Which one is wider, and why?",
+    "answer": "(1) x̄ = 51.0/10 = 5.10. Sum of squared deviations is 0.60, s² = 0.60/9 ≈ 0.0667, s ≈ 0.258. Standard error s/√10 ≈ 0.0816. Confidence interval: 5.10 ± 2.262×0.0816 = [4.915, 5.285].\n(2) t = (5.10 − 5.3)/0.0816 ≈ −2.45; since |t| > 2.262, reject H₀ (two-sided p ≈ 0.037). Meaning of p-value: the probability of observing a test statistic at least this extreme assuming H₀ is true; it is not \"the probability that H₀ is true\". (Note also that 5.3 lies outside the confidence interval in (1), consistent with rejecting H₀.)\n(3) Log-likelihood ℓ(λ) = Σxᵢ ln λ − nλ − Σ ln xᵢ!; setting ℓ′ = Σxᵢ/λ − n = 0 yields λ̂ = x̄. Since E[x̄] = λ, it is unbiased.\n(4) A confidence interval estimates the fixed unknown parameter μ: under repeated sampling, about 95% of such intervals cover μ. A prediction interval targets a single new observation and must account for both the estimation error of μ and individual variation: x̄ ± t·s·√(1 + 1/n), which is much wider than the confidence interval x̄ ± t·s·√(1/n).",
+    "covers": [
+      "Sampling distributions and t confidence intervals",
+      "Hypothesis testing and p-values",
+      "Maximum likelihood estimation and unbiasedness",
+      "Distinguishing confidence intervals from prediction intervals"
+    ],
+    "uses_prereqs": [
+      "M.6.1"
+    ]
   },
   {
-    "id": "M.6.2.1", "level": "D2", "time_min": 45,
-    "question": "(1) 硬币正面概率 θ 的先验为 Beta(2, 2)，抛 10 次得到 7 次正面。写出后验分布，求后验均值和 MAP 估计，并与最大似然估计比较。\n(2) 求后验预测概率：下一次抛出正面的概率。\n(3) 正态模型：观测 x₁, …, x₄ ~ N(μ, σ² = 4)，样本均值 x̄ = 3，先验 μ ~ N(0, 1)。用共轭更新求 μ 的后验均值和方差，并解释后验均值为什么落在先验均值和 x̄ 之间。\n(4) 写一个随机游走 Metropolis 采样器对 (1) 的后验抽样（提议 θ′ = θ + N(0, 0.1²)，超出 (0, 1) 直接拒绝），说明怎样用样本均值核对解析后验均值。",
-    "answer": "(1) Beta 先验与二项似然共轭：后验 Beta(2 + 7, 2 + 3) = Beta(9, 5)。后验均值 9/14 ≈ 0.643；MAP = (9 − 1)/(9 + 5 − 2) = 8/12 ≈ 0.667；MLE = 0.7。先验把估计往 0.5 拉。\n(2) P(下一次正面 | 数据) = E[θ | 数据] = 9/14 ≈ 0.643。\n(3) 先验精度 1，数据精度 n/σ² = 4/4 = 1，后验精度 2，后验方差 0.5；后验均值 = (1×0 + 1×3)/2 = 1.5。后验均值是先验均值与 x̄ 按精度加权的平均，所以落在两者之间，数据越多越靠近 x̄。\n(4) 目标对数密度 log p(θ) = 8 log θ + 4 log(1 − θ)（相差常数）。每步提议 θ′，以概率 min(1, p(θ′)/p(θ)) 接受。\n```python\nimport numpy as np\nrng = np.random.default_rng(0)\nlogp = lambda t: 8*np.log(t) + 4*np.log(1-t)\nt, xs = 0.5, []\nfor _ in range(50000):\n    p = t + 0.1*rng.standard_normal()\n    if 0 < p < 1 and np.log(rng.random()) < logp(p) - logp(t):\n        t = p\n    xs.append(t)\nprint(np.mean(xs[5000:]))   # ≈ 0.643\n```\n丢掉前面的预热样本后，样本均值应接近 9/14。",
-    "covers": ["共轭先验与后验", "后验均值、MAP 与 MLE", "后验预测", "MCMC 采样核对"],
-    "uses_prereqs": ["M.6.2"]
+    "id": "M.6.2.1",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) The prior for a coin's heads probability θ is Beta(2, 2), and 10 flips yield 7 heads. Write the posterior distribution, find the posterior mean and MAP estimate, and compare them with the MLE.\n(2) Find the posterior predictive probability that the next flip is heads.\n(3) Normal model: observations x₁, …, x₄ ~ N(μ, σ² = 4) with sample mean x̄ = 3 and prior μ ~ N(0, 1). Use conjugate updating to find the posterior mean and variance of μ, and explain why the posterior mean lies between the prior mean and x̄.\n(4) Write a random-walk Metropolis sampler for the posterior in (1) (propose θ′ = θ + N(0, 0.1²), rejecting immediately if outside (0, 1)), and explain how to check the analytic posterior mean using the sample mean.",
+    "answer": "(1) The Beta prior is conjugate to the binomial likelihood: posterior is Beta(2 + 7, 2 + 3) = Beta(9, 5). Posterior mean is 9/14 ≈ 0.643; MAP = (9 − 1)/(9 + 5 − 2) = 8/12 ≈ 0.667; MLE = 0.7. The prior pulls the estimate toward 0.5.\n(2) P(next flip is heads | data) = E[θ | data] = 9/14 ≈ 0.643.\n(3) Prior precision is 1, data precision is n/σ² = 4/4 = 1, so posterior precision is 2 and posterior variance is 0.5; posterior mean = (1×0 + 1×3)/2 = 1.5. The posterior mean is a precision-weighted average of the prior mean and x̄, so it lies between them and moves closer to x̄ as more data are collected.\n(4) Target log-density log p(θ) = 8 log θ + 4 log(1 − θ) (up to a constant). At each step propose θ′ and accept with probability min(1, p(θ′)/p(θ)).\n```python\nimport numpy as np\nrng = np.random.default_rng(0)\nlogp = lambda t: 8*np.log(t) + 4*np.log(1-t)\nt, xs = 0.5, []\nfor _ in range(50000):\n    p = t + 0.1*rng.standard_normal()\n    if 0 < p < 1 and np.log(rng.random()) < logp(p) - logp(t):\n        t = p\n    xs.append(t)\nprint(np.mean(xs[5000:]))   # ≈ 0.643\n```\nAfter discarding the initial burn-in samples, the sample mean should be close to 9/14.",
+    "covers": [
+      "Conjugate priors and posteriors",
+      "Posterior mean, MAP, and MLE",
+      "Posterior predictive distribution",
+      "MCMC sampling verification"
+    ],
+    "uses_prereqs": [
+      "M.6.2"
+    ]
   },
   {
-    "id": "M.6.2.2", "level": "D1", "time_min": 40,
-    "question": "数据 (x, y)：(1, 2)、(2, 3)、(3, 5)、(4, 4)、(5, 6)。\n(1) 求最小二乘回归直线 ŷ = b₀ + b₁x 和决定系数 R²。\n(2) 写出设计矩阵 X 和正规方程 XᵀXβ = Xᵀy，用它重新求出 (1) 的系数。\n(3) 某个回归的残差图呈“漏斗形”（x 越大残差越分散），说明违反了哪个假设、会影响什么，并给出一种处理办法。\n(4) 解释 b₁ 的含义；如果数据来自观察而非实验，能否说“x 每增加 1 导致 y 增加 b₁”？",
-    "answer": "(1) x̄ = 3，ȳ = 4，Sxy = Σ(x − x̄)(y − ȳ) = 9，Sxx = 10。b₁ = 0.9，b₀ = 4 − 0.9×3 = 1.3。残差 −0.2, −0.1, 1.0, −0.9, 0.2，SSE = 1.90，SST = 10，R² = 1 − 0.19 = 0.81。\n(2) X 的第一列全为 1，第二列为 x。XᵀX = [[5, 15], [15, 55]]，Xᵀy = (20, 69)。解得 β = (1.3, 0.9)，与 (1) 一致。\n(3) 违反同方差假设（异方差）。系数估计仍无偏，但标准误、置信区间和检验不再可靠。可以对 y 做对数等变换、用加权最小二乘，或改用稳健（异方差一致）标准误。\n(4) b₁ 表示 x 每大 1 个单位，y 的平均值大约高 0.9。观察数据只能说明关联：可能有混杂变量同时影响 x 和 y，所以不能直接下因果结论。",
-    "covers": ["最小二乘与 R²", "矩阵形式与正规方程", "残差诊断", "系数解释与相关≠因果"],
-    "uses_prereqs": ["M.6.2", "M.3.1"]
+    "id": "M.6.2.2",
+    "level": "D1",
+    "time_min": 40,
+    "question": "Data (x, y): (1, 2), (2, 3), (3, 5), (4, 4), (5, 6).\n(1) Find the least-squares regression line ŷ = b₀ + b₁x and the coefficient of determination R².\n(2) Write the design matrix X and the normal equations XᵀXβ = Xᵀy, and use them to recompute the coefficients from (1).\n(3) If the residual plot of a regression shows a \"funnel shape\" (residuals become more spread out as x increases), which assumption is violated, what does it affect, and what is one way to address it?\n(4) Interpret the meaning of b₁; if the data come from observation rather than an experiment, can we say \"each 1-unit increase in x causes y to increase by b₁\"?",
+    "answer": "(1) x̄ = 3, ȳ = 4, Sxy = Σ(x − x̄)(y − ȳ) = 9, Sxx = 10. b₁ = 0.9, b₀ = 4 − 0.9×3 = 1.3. Residuals −0.2, −0.1, 1.0, −0.9, 0.2, SSE = 1.90, SST = 10, R² = 1 − 0.19 = 0.81.\n(2) The first column of X is all 1s and the second column is x. XᵀX = [[5, 15], [15, 55]], Xᵀy = (20, 69). Solving gives β = (1.3, 0.9), consistent with (1).\n(3) The homoscedasticity assumption is violated (heteroscedasticity). Coefficient estimates remain unbiased, but standard errors, confidence intervals, and hypothesis tests are no longer reliable. One can transform y (e.g., logarithm), use weighted least squares, or use robust (heteroscedasticity-consistent) standard errors.\n(4) b₁ means that for every 1-unit increase in x, the average value of y is higher by about 0.9. Observational data only show association: confounding variables may simultaneously affect both x and y, so we cannot directly draw a causal conclusion.",
+    "covers": [
+      "Least squares and R²",
+      "Matrix form and normal equations",
+      "Residual diagnostics",
+      "Coefficient interpretation and correlation ≠ causation"
+    ],
+    "uses_prereqs": [
+      "M.6.2",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.6.2.3", "level": "D2", "time_min": 50,
-    "question": "(1) 用潜在结果 Y(1)、Y(0) 说明：为什么随机分组能无偏地估计平均处理效应 ATE = E[Y(1) − Y(0)]，而观察数据一般不能？\n(2) 两种治疗在轻症和重症病人中的治愈数据：治疗 A：轻症 81/87，重症 192/263；治疗 B：轻症 234/270，重症 55/80。分别计算各层和合并后的治愈率，解释为什么结论相反。\n(3) 设病情 Z 同时影响治疗选择 T 和结果 Y。画出因果图，写出后门调整公式 P(Y | do(T = t)) = Σ_z P(Y | T = t, Z = z)P(Z = z)，用 (2) 的数据计算两种治疗调整后的治愈率，并据此给出结论。\n(4) A/B 测试：基线转化率 10%，希望能检测到提升到 12%，α = 0.05（双侧）、功效 80%。用 n ≈ (z_{α/2} + z_β)²[p₁(1 − p₁) + p₂(1 − p₂)]/(p₁ − p₂)² 估算每组样本量（z₀.₀₂₅ = 1.96，z₀.₂ = 0.84）。",
-    "answer": "(1) 随机化使处理分配 T 与潜在结果 (Y(1), Y(0)) 独立，于是 E[Y | T = 1] = E[Y(1)]、E[Y | T = 0] = E[Y(0)]，两组均值之差就是 ATE。观察数据中，选择处理的人可能本来就不同（混杂），组间差异混入了选择偏差。\n(2) A：轻症 93.1%，重症 73.0%，合并 273/350 = 78.0%。B：轻症 86.7%，重症 68.8%，合并 289/350 = 82.6%。A 在每层都更好，合并后却更差：A 主要用在难治的重症上（263 vs 80），病情这个混杂变量在合并时扭曲了比较（辛普森悖论）。\n(3) 因果图 Z → T、Z → Y、T → Y，Z 打开了一条后门路径，需要对 Z 调整。P(轻症) = 357/700 = 0.51，P(重症) = 0.49。A：0.931×0.51 + 0.730×0.49 ≈ 0.833；B：0.867×0.51 + 0.688×0.49 ≈ 0.779。调整后 A 更好，应看分层（调整后）的结论。\n(4) n ≈ (1.96 + 0.84)² × (0.09 + 0.1056)/0.02² ≈ 7.84 × 0.1956/0.0004 ≈ 3830，每组约 3800–3900 人（用精确分位数算得约 3838）。",
-    "covers": ["潜在结果框架与随机化", "混杂与辛普森悖论", "因果图与后门调整", "实验的样本量与功效"],
-    "uses_prereqs": ["M.6.2"]
+    "id": "M.6.2.3",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Using potential outcomes Y(1) and Y(0), explain why random assignment estimates the average treatment effect ATE = E[Y(1) − Y(0)] unbiasedly, whereas observational data generally do not.\n(2) Recovery data for two treatments across mild and severe patients: Treatment A: mild 81/87, severe 192/263; Treatment B: mild 234/270, severe 55/80. Compute the recovery rates within each stratum and overall (pooled), and explain why the conclusions reverse.\n(3) Suppose disease severity Z simultaneously affects treatment choice T and outcome Y. Draw the causal graph, write the backdoor adjustment formula P(Y | do(T = t)) = Σ_z P(Y | T = t, Z = z)P(Z = z), use the data from (2) to compute the adjusted recovery rates for both treatments, and state your conclusion.\n(4) A/B test: baseline conversion rate is 10%, aiming to detect an increase to 12%, with α = 0.05 (two-sided) and 80% power. Use n ≈ (z_{α/2} + z_β)²[p₁(1 − p₁) + p₂(1 − p₂)]/(p₁ − p₂)² to estimate the sample size per group (z₀.₀₂₅ = 1.96, z₀.₂ = 0.84).",
+    "answer": "(1) Randomization makes treatment assignment T independent of the potential outcomes (Y(1), Y(0)), so E[Y | T = 1] = E[Y(1)] and E[Y | T = 0] = E[Y(0)], and the difference in group means equals the ATE. In observational data, people who choose the treatment may differ systematically beforehand (confounding), so the difference between groups mixes in selection bias.\n(2) A: mild 93.1%, severe 73.0%, pooled 273/350 = 78.0%. B: mild 86.7%, severe 68.8%, pooled 289/350 = 82.6%. A is better in every stratum yet worse when pooled: A was mainly assigned to harder-to-treat severe cases (263 vs 80), so the confounder (disease severity) distorts the comparison upon pooling (Simpson's paradox).\n(3) Causal graph: Z → T, Z → Y, T → Y; Z opens a backdoor path, so we must adjust for Z. P(mild) = 357/700 = 0.51, P(severe) = 0.49. A: 0.931×0.51 + 0.730×0.49 ≈ 0.833; B: 0.867×0.51 + 0.688×0.49 ≈ 0.779. After adjustment, A is better; we should rely on the stratified (adjusted) conclusion.\n(4) n ≈ (1.96 + 0.84)² × (0.09 + 0.1056)/0.02² ≈ 7.84 × 0.1956/0.0004 ≈ 3830, about 3800–3900 per group (using exact quantiles gives about 3838).",
+    "covers": [
+      "Potential outcomes framework and randomization",
+      "Confounding and Simpson's paradox",
+      "Causal graphs and backdoor adjustment",
+      "Sample size and power in experiments"
+    ],
+    "uses_prereqs": [
+      "M.6.2"
+    ]
   },
   {
-    "id": "M.6.2.4", "level": "D3", "time_min": 55,
-    "question": "(1) 线性回归中 p > n（特征数多于样本数）时，XᵀX 为什么不可逆？写出岭回归解 β̂ = (XᵀX + λI)⁻¹Xᵀy，证明 λ > 0 时矩阵可逆。\n(2) Lasso 目标 ½‖y − Xβ‖² + λ‖β‖₁，在正交设计 XᵀX = I 下，记 z = Xᵀy。推导 β̂ⱼ = sign(zⱼ)·max(|zⱼ| − λ, 0)（软阈值），并说明 Lasso 为什么会产生稀疏解。\n(3) 有限假设类 |H| = 1000，0-1 损失。用 Hoeffding 不等式加联合界：要以至少 95% 的概率保证所有 h ∈ H 的训练误差与真实误差之差都不超过 0.05，需要多少样本？（P(|R̂ − R| > ε) ≤ 2e^(−2nε²)）\n(4) 求 VC 维：一维阈值分类器 h_a(x) = 1[x ≥ a]；区间分类器 h_{a,b}(x) = 1[a ≤ x ≤ b]。",
-    "answer": "(1) rank(XᵀX) = rank(X) ≤ n < p，p×p 矩阵不满秩，不可逆。对任意 v ≠ 0，vᵀ(XᵀX + λI)v = ‖Xv‖² + λ‖v‖² > 0，矩阵正定，所以可逆。\n(2) 展开：½‖y‖² − βᵀz + ½‖β‖² + λΣ|βⱼ|，各坐标分离为 ½βⱼ² − zⱼβⱼ + λ|βⱼ|。βⱼ ≠ 0 时求导得 βⱼ = zⱼ − λ·sign(βⱼ)，只有 |zⱼ| > λ 时才有解；|zⱼ| ≤ λ 时由次梯度条件 0 ∈ −zⱼ + λ[−1, 1] 得 βⱼ = 0。合起来就是软阈值。ℓ₁ 罚在 0 处不可导，系数小于阈值时被精确压到 0，因此解稀疏。\n(3) 联合界：P(∃h, |R̂ − R| > ε) ≤ 2|H|e^(−2nε²) ≤ δ ⇒ n ≥ ln(2|H|/δ)/(2ε²) = ln(40000)/0.005 ≈ 2120。\n(4) 阈值：能打散任意 1 个点；2 个点 x₁ < x₂ 无法实现标签 (1, 0)，VC 维 = 1。区间：能打散任意 2 个点；3 个点 x₁ < x₂ < x₃ 无法实现 (1, 0, 1)，VC 维 = 2。",
-    "covers": ["高维回归与岭回归", "Lasso 与稀疏性", "一致收敛与样本复杂度", "VC 维"],
-    "uses_prereqs": ["M.6.2", "M.3.1"]
+    "id": "M.6.2.4",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) In linear regression when p > n (more features than samples), why is XᵀX non-invertible? Write the ridge regression solution β̂ = (XᵀX + λI)⁻¹Xᵀy and prove that the matrix is invertible when λ > 0.\n(2) For the Lasso objective ½‖y − Xβ‖² + λ‖β‖₁ under an orthogonal design XᵀX = I, let z = Xᵀy. Derive β̂ⱼ = sign(zⱼ)·max(|zⱼ| − λ, 0) (soft thresholding), and explain why Lasso produces sparse solutions.\n(3) Finite hypothesis class |H| = 1000 with 0-1 loss. Using Hoeffding's inequality and a union bound, how many samples are needed to guarantee with probability at least 95% that the difference between training error and true error is at most 0.05 for all h ∈ H? (P(|R̂ − R| > ε) ≤ 2e^(−2nε²))\n(4) Find the VC dimension of: 1D threshold classifiers h_a(x) = 1[x ≥ a]; interval classifiers h_{a,b}(x) = 1[a ≤ x ≤ b].",
+    "answer": "(1) rank(XᵀX) = rank(X) ≤ n < p, so the p×p matrix is not full rank and hence non-invertible. For any v ≠ 0, vᵀ(XᵀX + λI)v = ‖Xv‖² + λ‖v‖² > 0; the matrix is positive definite and therefore invertible.\n(2) Expanding gives ½‖y‖² − βᵀz + ½‖β‖² + λΣ|βⱼ|, separating by coordinate into ½βⱼ² − zⱼβⱼ + λ|βⱼ|. When βⱼ ≠ 0, differentiating gives βⱼ = zⱼ − λ·sign(βⱼ), which has a solution only when |zⱼ| > λ; when |zⱼ| ≤ λ, the subgradient condition 0 ∈ −zⱼ + λ[−1, 1] gives βⱼ = 0. Together this yields soft thresholding. The ℓ₁ penalty is non-differentiable at 0, shrinking coefficients below the threshold to exactly 0, producing sparse solutions.\n(3) Union bound: P(∃h, |R̂ − R| > ε) ≤ 2|H|e^(−2nε²) ≤ δ ⇒ n ≥ ln(2|H|/δ)/(2ε²) = ln(40000)/0.005 ≈ 2120.\n(4) Threshold: can shatter any 1 point; for 2 points x₁ < x₂, the labeling (1, 0) cannot be realized, so VC dimension = 1. Interval: can shatter any 2 points; for 3 points x₁ < x₂ < x₃, (1, 0, 1) cannot be realized, so VC dimension = 2.",
+    "covers": [
+      "High-dimensional regression and ridge regression",
+      "Lasso and sparsity",
+      "Uniform convergence and sample complexity",
+      "VC dimension"
+    ],
+    "uses_prereqs": [
+      "M.6.2",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.6.3", "level": "D2", "time_min": 45,
-    "question": "(1) 顾客按强度 λ = 3（人/小时）的 Poisson 过程到达。求 1 小时内恰好来 2 人的概率；相邻两次到达间隔的分布和均值；2 小时内至少来 1 人的概率。\n(2) 简单对称随机游走 Sₙ = X₁ + … + Xₙ，Xᵢ 独立且取 ±1 各一半概率。求 E[Sₙ]、Var(Sₙ)；证明 Sₙ 和 Sₙ² − n 都是鞅。\n(3) 赌徒从 3 元开始，每局输赢 1 元各一半概率，到 0 元或 10 元时停止。用鞅的可选停止定理求最终到达 10 元的概率。\n(4) X(t) = A cos(ωt) + B sin(ωt)，A、B 独立且都服从 N(0, 1)。求均值函数和自协方差函数，判断它是否宽平稳。",
-    "answer": "(1) P(N(1) = 2) = e^(−3)·3²/2! = 4.5e^(−3) ≈ 0.224。间隔服从 Exp(3)，均值 1/3 小时 = 20 分钟。P(N(2) ≥ 1) = 1 − e^(−6) ≈ 0.9975。\n(2) E[Sₙ] = 0，Var(Sₙ) = n。E[Sₙ₊₁ | Fₙ] = Sₙ + E[Xₙ₊₁] = Sₙ。E[Sₙ₊₁² − (n + 1) | Fₙ] = Sₙ² + 2SₙE[Xₙ₊₁] + 1 − n − 1 = Sₙ² − n，两者都是鞅。\n(3) 停时 τ 有界期望，Sτ 有界，可选停止定理给出 E[S_τ] = S₀ = 3。S_τ 取 10（概率 p）或 0，10p = 3，p = 0.3。\n(4) E[X(t)] = 0。Cov(X(s), X(t)) = cos ωs·cos ωt + sin ωs·sin ωt = cos(ω(t − s))，只依赖时间差，且方差有限，所以宽平稳。",
-    "covers": ["Poisson 过程", "随机游走与鞅", "可选停止定理", "平稳性"],
-    "uses_prereqs": ["M.6.1"]
+    "id": "M.6.3",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Customers arrive according to a Poisson process with rate λ = 3 (per hour). Find the probability of exactly 2 arrivals in 1 hour; the distribution and mean of the interarrival time; and the probability of at least 1 arrival in 2 hours.\n(2) Simple symmetric random walk Sₙ = X₁ + … + Xₙ, where Xᵢ are independent and take ±1 each with probability 1/2. Find E[Sₙ] and Var(Sₙ); prove that both Sₙ and Sₙ² − n are martingales.\n(3) A gambler starts with 3 dollars, wins or loses 1 dollar per round with equal probability 1/2, and stops upon reaching 0 dollars or 10 dollars. Use the optional stopping theorem for martingales to find the probability of eventually reaching 10 dollars.\n(4) X(t) = A cos(ωt) + B sin(ωt), where A and B are independent and both follow N(0, 1). Find the mean function and autocovariance function, and determine whether it is wide-sense stationary.",
+    "answer": "(1) P(N(1) = 2) = e^(−3)·3²/2! = 4.5e^(−3) ≈ 0.224. Interarrival times follow Exp(3) with mean 1/3 hour = 20 minutes. P(N(2) ≥ 1) = 1 − e^(−6) ≈ 0.9975.\n(2) E[Sₙ] = 0, Var(Sₙ) = n. E[Sₙ₊₁ | Fₙ] = Sₙ + E[Xₙ₊₁] = Sₙ. E[Sₙ₊₁² − (n + 1) | Fₙ] = Sₙ² + 2SₙE[Xₙ₊₁] + 1 − n − 1 = Sₙ² − n, so both are martingales.\n(3) The stopping time τ has finite expectation and Sτ is bounded, so the optional stopping theorem gives E[S_τ] = S₀ = 3. S_τ takes value 10 (with probability p) or 0, so 10p = 3, giving p = 0.3.\n(4) E[X(t)] = 0. Cov(X(s), X(t)) = cos ωs·cos ωt + sin ωs·sin ωt = cos(ω(t − s)), which depends only on the time lag and has finite variance, so it is wide-sense stationary.",
+    "covers": [
+      "Poisson processes",
+      "Random walks and martingales",
+      "Optional stopping theorem",
+      "Stationarity"
+    ],
+    "uses_prereqs": [
+      "M.6.1"
+    ]
   },
   {
-    "id": "M.6.3.1", "level": "D2", "time_min": 40,
-    "question": "(1) 天气马尔可夫链：状态 {晴, 雨}，转移矩阵 P = [[0.8, 0.2], [0.4, 0.6]]（行是今天，列是明天）。今天晴，后天下雨的概率是多少？求平稳分布。\n(2) 这条链是否不可约、非周期？据此说明 Pⁿ 为什么会收敛到每一行都等于平稳分布的矩阵。\n(3) 三状态链 P = [[0, 1, 0], [0.5, 0, 0.5], [0, 1, 0]]。它的周期是多少？有没有平稳分布？Pⁿ 收敛吗？\n(4) 吸收链：状态 0、1、2、3，0 和 3 是吸收态，在 1、2 时每步以 1/2 的概率左移或右移。求从状态 1 出发到被吸收的期望步数。",
-    "answer": "(1) P²[晴→雨] = 0.8×0.2 + 0.2×0.6 = 0.28。平稳分布满足 π晴×0.2 = π雨×0.4，得 π = (2/3, 1/3)。\n(2) 两个状态互相可达，不可约；P[晴→晴] > 0，存在自环，非周期。有限、不可约、非周期的链是遍历的，Pⁿ 的每一行都收敛到唯一的平稳分布（P⁵⁰ 的第一行已约为 (0.667, 0.333)）。\n(3) 状态 1 只能在偶数步回到自己（1→0→1 或 1→2→1），周期为 2。平稳分布 π = (1/4, 1/2, 1/4) 存在（验证 πP = π），但 Pⁿ 在两个矩阵之间来回振荡，不收敛。\n(4) 设 t₁、t₂ 为期望步数：t₁ = 1 + ½t₂（左移即被吸收），t₂ = 1 + ½t₁。解得 t₁ = 2（与赌徒破产公式 k(N − k) = 1×2 一致）。",
-    "covers": ["转移矩阵与多步转移", "平稳分布", "不可约性、周期性与收敛", "吸收时间"],
-    "uses_prereqs": ["M.6.3", "M.3.1"]
+    "id": "M.6.3.1",
+    "level": "D2",
+    "time_min": 40,
+    "question": "(1) Weather Markov chain: states {Sunny, Rainy}, transition matrix P = [[0.8, 0.2], [0.4, 0.6]] (rows are today, columns are tomorrow). If today is sunny, what is the probability it rains the day after tomorrow? Find the stationary distribution.\n(2) Is this chain irreducible and aperiodic? Use this to explain why Pⁿ converges to a matrix whose every row equals the stationary distribution.\n(3) Three-state chain P = [[0, 1, 0], [0.5, 0, 0.5], [0, 1, 0]]. What is its period? Does it have a stationary distribution? Does Pⁿ converge?\n(4) Absorbing chain: states 0, 1, 2, 3, where 0 and 3 are absorbing states, and from states 1 and 2 each step moves left or right with probability 1/2. Find the expected number of steps to absorption starting from state 1.",
+    "answer": "(1) P²[Sunny→Rainy] = 0.8×0.2 + 0.2×0.6 = 0.28. The stationary distribution satisfies π_Sunny×0.2 = π_Rainy×0.4, giving π = (2/3, 1/3).\n(2) Both states can reach each other, so it is irreducible; P[Sunny→Sunny] > 0 gives a self-loop, so it is aperiodic. A finite, irreducible, aperiodic chain is ergodic, so every row of Pⁿ converges to the unique stationary distribution (the first row of P⁵⁰ is already about (0.667, 0.333)).\n(3) State 1 can only return to itself in an even number of steps (1→0→1 or 1→2→1), so the period is 2. A stationary distribution π = (1/4, 1/2, 1/4) exists (verify πP = π), but Pⁿ oscillates between two matrices and does not converge.\n(4) Let t₁ and t₂ be the expected steps to absorption: t₁ = 1 + ½t₂ (moving left results in immediate absorption), t₂ = 1 + ½t₁. Solving gives t₁ = 2 (matching the gambler's ruin formula k(N − k) = 1×2).",
+    "covers": [
+      "Transition matrices and multi-step transitions",
+      "Stationary distributions",
+      "Irreducibility, periodicity, and convergence",
+      "Absorption time"
+    ],
+    "uses_prereqs": [
+      "M.6.3",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.6.3.2", "level": "D4", "time_min": 60,
-    "question": "Wₜ 为标准布朗运动。\n(1) 用 Itô 公式求 d(Wₜ²)，由此推出 ∫₀ᵗ W_s dW_s = (Wₜ² − t)/2，并说明它与普通微积分结果 Wₜ²/2 不同的原因。\n(2) 几何布朗运动 dSₜ = μSₜ dt + σSₜ dWₜ：用 Itô 公式求 d(ln Sₜ)，写出 Sₜ 的显式解和 E[Sₜ]。\n(3) Ornstein–Uhlenbeck 过程 dXₜ = −θXₜ dt + σ dWₜ（θ > 0），X₀ = x₀。求 E[Xₜ]、Var(Xₜ) 和 t → ∞ 时的平稳分布。\n(4) 用 Euler–Maruyama 法模拟 (2)（μ = 0.05，σ = 0.2，S₀ = 1，T = 1，步长 0.01，10⁴ 条路径）。写出更新公式，说明样本均值应当接近什么、误差大约多大。",
-    "answer": "(1) f(w) = w²，Itô 公式 df = f′dW + ½f″(dW)² = 2W dW + dt。积分得 Wₜ² = 2∫W dW + t，即 ∫₀ᵗ W dW = (Wₜ² − t)/2。差别来自二次变差 (dW)² = dt：布朗运动路径的二次变差不为 0，泰勒展开的二阶项不能丢。\n(2) d ln S = dS/S − ½(dS)²/S² = (μ − σ²/2)dt + σ dW。Sₜ = S₀ exp((μ − σ²/2)t + σWₜ)。由 E[e^(σWₜ)] = e^(σ²t/2)，E[Sₜ] = S₀e^(μt)。\n(3) d(e^(θt)Xₜ) = σe^(θt)dWₜ，Xₜ = x₀e^(−θt) + σ∫₀ᵗ e^(−θ(t−s)) dW_s。E[Xₜ] = x₀e^(−θt)；由 Itô 等距，Var(Xₜ) = σ²(1 − e^(−2θt))/(2θ)。平稳分布 N(0, σ²/(2θ))。\n(4) S_{k+1} = S_k + μS_kΔt + σS_k√Δt·Z_k，Z_k ~ N(0, 1)。样本均值应接近 E[S₁] = e^(0.05) ≈ 1.0513；S₁ 的标准差约 0.21，10⁴ 条路径的蒙特卡洛标准误约 0.002，另有 O(Δt) 的离散化偏差。",
-    "covers": ["Itô 公式与二次变差", "几何布朗运动", "线性 SDE（OU 过程）", "SDE 数值模拟"],
-    "uses_prereqs": ["M.6.3", "M.1.6.1"]
+    "id": "M.6.3.2",
+    "level": "D4",
+    "time_min": 60,
+    "question": "Let Wₜ be standard Brownian motion.\n(1) Use Itô's formula to find d(Wₜ²), deduce ∫₀ᵗ W_s dW_s = (Wₜ² − t)/2, and explain why this differs from the ordinary calculus result Wₜ²/2.\n(2) Geometric Brownian motion dSₜ = μSₜ dt + σSₜ dWₜ: use Itô's formula to find d(ln Sₜ), and write the explicit solution for Sₜ and E[Sₜ].\n(3) Ornstein–Uhlenbeck process dXₜ = −θXₜ dt + σ dWₜ (θ > 0), X₀ = x₀. Find E[Xₜ], Var(Xₜ), and the stationary distribution as t → ∞.\n(4) Simulate (2) using the Euler–Maruyama method (μ = 0.05, σ = 0.2, S₀ = 1, T = 1, step size 0.01, 10⁴ paths). Write the update formula and state what the sample mean should be close to and roughly how large the error is.",
+    "answer": "(1) With f(w) = w², Itô's formula gives df = f′dW + ½f″(dW)² = 2W dW + dt. Integrating gives Wₜ² = 2∫W dW + t, so ∫₀ᵗ W dW = (Wₜ² − t)/2. The difference comes from quadratic variation (dW)² = dt: the quadratic variation of Brownian motion paths is nonzero, so the second-order Taylor term cannot be dropped.\n(2) d ln S = dS/S − ½(dS)²/S² = (μ − σ²/2)dt + σ dW. Sₜ = S₀ exp((μ − σ²/2)t + σWₜ). Since E[e^(σWₜ)] = e^(σ²t/2), E[Sₜ] = S₀e^(μt).\n(3) d(e^(θt)Xₜ) = σe^(θt)dWₜ, so Xₜ = x₀e^(−θt) + σ∫₀ᵗ e^(−θ(t−s)) dW_s. E[Xₜ] = x₀e^(−θt); by Itô isometry, Var(Xₜ) = σ²(1 − e^(−2θt))/(2θ). Stationary distribution: N(0, σ²/(2θ)).\n(4) S_{k+1} = S_k + μS_kΔt + σS_k√Δt·Z_k, Z_k ~ N(0, 1). The sample mean should be close to E[S₁] = e^(0.05) ≈ 1.0513; the standard deviation of S₁ is about 0.21, so the Monte Carlo standard error over 10⁴ paths is about 0.002, plus an O(Δt) discretization bias.",
+    "covers": [
+      "Itô's formula and quadratic variation",
+      "Geometric Brownian motion",
+      "Linear SDEs (OU process)",
+      "Numerical simulation of SDEs"
+    ],
+    "uses_prereqs": [
+      "M.6.3",
+      "M.1.6.1"
+    ]
   },
   {
-    "id": "M.6.4", "level": "D2", "time_min": 25,
-    "question": "(1) AR(1) 模型 Xₜ = 0.6Xₜ₋₁ + εₜ，εₜ 是均值 0、方差 1 的白噪声。写出因果平稳解的条件，求平稳时的均值、方差和自相关函数 ρ(k)。\n(2) 已知 X₁₀₀ = 2，求 X₁₀₁ 和 X₁₀₂ 的预测值（一步、两步），以及一步预测误差的方差。",
-    "answer": "(1) 平稳条件 |φ| < 1（这里 0.6）。均值 0；方差 γ(0) = σ²/(1 − φ²) = 1/0.64 = 1.5625；ρ(k) = 0.6^|k|。\n(2) X̂₁₀₁ = 0.6×2 = 1.2，X̂₁₀₂ = 0.6²×2 = 0.72；一步预测误差就是 ε₁₀₁，方差 1。",
-    "covers": ["AR 模型与平稳性", "自相关与预测"],
-    "uses_prereqs": ["M.6.2.2"]
+    "id": "M.6.4",
+    "level": "D2",
+    "time_min": 25,
+    "question": "(1) AR(1) model Xₜ = 0.6Xₜ₋₁ + εₜ, where εₜ is white noise with mean 0 and variance 1. Write the condition for a causal stationary solution, and find the stationary mean, variance, and autocorrelation function ρ(k).\n(2) Given X₁₀₀ = 2, find the 1-step and 2-step forecasts for X₁₀₁ and X₁₀₂, as well as the 1-step forecast error variance.",
+    "answer": "(1) Stationarity condition: |φ| < 1 (here 0.6). Mean 0; variance γ(0) = σ²/(1 − φ²) = 1/0.64 = 1.5625; ρ(k) = 0.6^|k|.\n(2) X̂₁₀₁ = 0.6×2 = 1.2, X̂₁₀₂ = 0.6²×2 = 0.72; the 1-step forecast error is simply ε₁₀₁, with variance 1.",
+    "covers": [
+      "AR models and stationarity",
+      "Autocorrelation and forecasting"
+    ],
+    "uses_prereqs": [
+      "M.6.2.2"
+    ]
   },
   {
-    "id": "M.6.5", "level": "D1", "time_min": 40,
-    "question": "(1) 信源有 4 个符号 A、B、C、D，概率分别为 1/2、1/4、1/8、1/8。求信源熵 H（以 bit 为单位）。\n(2) 为它构造 Huffman 码，求平均码长，并与熵比较。\n(3) 二元对称信道的错误概率 p = 0.1，求信道容量 C = 1 − H(p)。\n(4) (7, 4) 汉明码的最小距离是 3，它能纠正几位错误？再计算 P = (1/2, 1/2) 与 Q = (3/4, 1/4) 的 KL 散度 D(P‖Q)（以 bit 为单位），并说明它为什么不对称。",
-    "answer": "(1) H = ½×1 + ¼×2 + ⅛×3 + ⅛×3 = 1.75 bit。\n(2) 合并最小的 C、D，再与 B 合并，最后与 A 合并：A = 0，B = 10，C = 110，D = 111。平均码长 = ½×1 + ¼×2 + ⅛×3×2 = 1.75 = H（概率都是 2 的负整数次幂时 Huffman 码恰好达到熵）。\n(3) H(0.1) = −0.1 log₂0.1 − 0.9 log₂0.9 ≈ 0.469，C ≈ 0.531 bit/次。\n(4) 最小距离 d 能纠正 ⌊(d − 1)/2⌋ = 1 位错误。D(P‖Q) = ½ log₂(0.5/0.75) + ½ log₂(0.5/0.25) ≈ −0.292 + 0.5 = 0.208 bit。D(Q‖P) 按 Q 的权重计算，一般不同，所以 KL 散度不是距离。",
-    "covers": ["信息熵", "Huffman 编码与信源编码定理", "信道容量", "纠错码与 KL 散度"],
-    "uses_prereqs": ["M.6.1"]
+    "id": "M.6.5",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) A source has 4 symbols A, B, C, D with probabilities 1/2, 1/4, 1/8, 1/8, respectively. Find the source entropy H (in bits).\n(2) Construct a Huffman code for it, find the average code length, and compare it with the entropy.\n(3) A binary symmetric channel has error probability p = 0.1. Find the channel capacity C = 1 − H(p).\n(4) The (7, 4) Hamming code has minimum distance 3; how many bit errors can it correct? Also compute the KL divergence D(P‖Q) (in bits) between P = (1/2, 1/2) and Q = (3/4, 1/4), and explain why it is asymmetric.",
+    "answer": "(1) H = ½×1 + ¼×2 + ⅛×3 + ⅛×3 = 1.75 bits.\n(2) Merge the smallest C and D, then merge with B, and finally with A: A = 0, B = 10, C = 110, D = 111. Average code length = ½×1 + ¼×2 + ⅛×3×2 = 1.75 = H (when all probabilities are negative integer powers of 2, Huffman coding achieves the entropy exactly).\n(3) H(0.1) = −0.1 log₂0.1 − 0.9 log₂0.9 ≈ 0.469, so C ≈ 0.531 bits/use.\n(4) Minimum distance d can correct ⌊(d − 1)/2⌋ = 1 error. D(P‖Q) = ½ log₂(0.5/0.75) + ½ log₂(0.5/0.25) ≈ −0.292 + 0.5 = 0.208 bits. D(Q‖P) weights by Q instead and is generally different, so KL divergence is not a metric.",
+    "covers": [
+      "Information entropy",
+      "Huffman coding and the source coding theorem",
+      "Channel capacity",
+      "Error-correcting codes and KL divergence"
+    ],
+    "uses_prereqs": [
+      "M.6.1"
+    ]
   },
   {
-    "id": "M.6.6", "level": "D2", "time_min": 40,
-    "question": "(1) M/M/1 排队：顾客到达率 λ = 8 人/小时，服务率 μ = 10 人/小时。求利用率 ρ、系统内平均人数 L、平均逗留时间 W，并验证 Little 定律 L = λW。\n(2) 到达率升到 9.5 人/小时后 W 是多少？解释为什么利用率接近 1 时等待时间会急剧增加。\n(3) 一台 Web 服务器在 60 秒的观测期内完成了 1200 个请求，其间 CPU 忙了 36 秒；每个请求平均访问磁盘 3 次，磁盘每次服务时间 15 毫秒。求系统吞吐量 X、CPU 利用率和每个请求的 CPU 服务需求；用强制流定律求磁盘吞吐量、磁盘利用率和磁盘服务需求。哪个设备是瓶颈？系统吞吐量最多能到多少？",
-    "answer": "(1) ρ = λ/μ = 0.8；L = ρ/(1 − ρ) = 4 人；W = 1/(μ − λ) = 0.5 小时。λW = 8×0.5 = 4 = L。\n(2) W = 1/(10 − 9.5) = 2 小时，是原来的 4 倍。W = 1/(μ(1 − ρ)) 与 1 − ρ 成反比，ρ → 1 时趋于无穷：随机到达的波动没有富余服务能力去消化。\n(3) X = 1200 / 60 = 20 个/秒。CPU 利用率 U = 36 / 60 = 0.6，服务需求 D_CPU = U / X = 0.03 秒。强制流定律：磁盘吞吐量 = 访问次数 × X = 3 × 20 = 60 次/秒；磁盘利用率 = 60 × 0.015 = 0.9；磁盘服务需求 D_disk = 3 × 0.015 = 0.045 秒。服务需求最大的磁盘是瓶颈（利用率也最高），吞吐量上界 X ≤ 1 / D_max = 1 / 0.045 ≈ 22.2 个/秒。",
-    "covers": ["M/M/1 排队指标", "Little 定律与利用率", "操作定律与瓶颈分析"],
-    "uses_prereqs": ["M.6.1"]
+    "id": "M.6.6",
+    "level": "D2",
+    "time_min": 40,
+    "question": "(1) M/M/1 queue: customer arrival rate λ = 8/hour, service rate μ = 10/hour. Find the utilization ρ, mean number of customers in the system L, and mean sojourn time W, and verify Little's law L = λW.\n(2) When the arrival rate increases to 9.5/hour, what is W? Explain why waiting time grows sharply as utilization approaches 1.\n(3) A web server completes 1200 requests during a 60 s observation period, during which the CPU is busy for 36 s; each request accesses the disk 3 times on average, with each disk service taking 15 ms. Find the system throughput X, CPU utilization, and CPU service demand per request; use the forced flow law to find disk throughput, disk utilization, and disk service demand. Which device is the bottleneck, and what is the maximum possible system throughput?",
+    "answer": "(1) ρ = λ/μ = 0.8; L = ρ/(1 − ρ) = 4 customers; W = 1/(μ − λ) = 0.5 hours. λW = 8×0.5 = 4 = L.\n(2) W = 1/(10 − 9.5) = 2 hours, 4 times as large. W = 1/(μ(1 − ρ)) is inversely proportional to 1 − ρ and blows up as ρ → 1: there is no slack service capacity left to absorb fluctuations in random arrivals.\n(3) X = 1200 / 60 = 20 req/s. CPU utilization U = 36 / 60 = 0.6, service demand D_CPU = U / X = 0.03 s. Forced flow law: disk throughput = visit count × X = 3 × 20 = 60 ops/s; disk utilization = 60 × 0.015 = 0.9; disk service demand D_disk = 3 × 0.015 = 0.045 s. The disk has the largest service demand (and highest utilization) and is the bottleneck; the throughput upper bound is X ≤ 1 / D_max = 1 / 0.045 ≈ 22.2 req/s.",
+    "covers": [
+      "M/M/1 queue metrics",
+      "Little's law and utilization",
+      "Operational laws and bottleneck analysis"
+    ],
+    "uses_prereqs": [
+      "M.6.1"
+    ]
   },
   {
-    "id": "M.7.1", "level": "D1", "time_min": 40,
-    "question": "工厂生产产品 A、B，每件利润分别是 4 和 3（百元）。A 受设备限制每天最多 5 件，B 受市场限制每天最多 8 件，两者共用工时：A 每件 2 小时、B 每件 1 小时，每天共 14 小时。\n(1) 建立线性规划模型，用图解法求最优产量和最大利润。\n(2) 写出对偶问题，用互补松弛条件求对偶最优解，解释每个对偶变量（影子价格）的经济含义。\n(3) 如果每天工时从 14 增加到 15，最大利润变为多少？与影子价格一致吗？\n(4) 用 scipy.optimize.linprog 求解 (1) 并核对（写出代码）。",
-    "answer": "(1) max 4x + 3y，s.t. x ≤ 5，y ≤ 8，2x + y ≤ 14，x, y ≥ 0。可行域顶点 (0,0)、(5,0)、(5,4)、(3,8)、(0,8)，目标值 0、20、32、36、24。最优 x = 3、y = 8，利润 36。\n(2) 对偶：min 5u₁ + 8u₂ + 14u₃，s.t. u₁ + 2u₃ ≥ 4，u₂ + u₃ ≥ 3，u ≥ 0。x = 3 < 5，第一个约束不紧 ⇒ u₁ = 0；x > 0 ⇒ u₁ + 2u₃ = 4 ⇒ u₃ = 2；y > 0 ⇒ u₂ + u₃ = 3 ⇒ u₂ = 1。对偶目标 8 + 28 = 36，与原问题相等。影子价格：多一个工时多赚 2，B 的市场上限放宽 1 件多赚 1，A 的设备上限没用满，价值 0。\n(3) 新最优 x = 3.5、y = 8，利润 38，增加 2，与 u₃ = 2 一致（最优基不变的范围内成立）。\n(4)\n```python\nfrom scipy.optimize import linprog\nres = linprog([-4, -3], A_ub=[[1, 0], [0, 1], [2, 1]], b_ub=[5, 8, 14])\nprint(res.x, -res.fun, -res.ineqlin.marginals)   # [3. 8.] 36.0 [0. 1. 2.]\n```",
-    "covers": ["线性规划建模", "图解法与顶点最优", "对偶与互补松弛", "灵敏度分析（影子价格）"],
-    "uses_prereqs": ["M.3.1"]
+    "id": "M.7.1",
+    "level": "D1",
+    "time_min": 40,
+    "question": "A factory produces products A and B with profits of 4 and 3 (hundred yuan) per unit, respectively. Equipment limits A to at most 5 units per day, market demand limits B to at most 8 units per day, and both share labor hours: A takes 2 hours per unit, B takes 1 hour per unit, with 14 hours available per day.\n(1) Formulate a linear programming model and use the graphical method to find the optimal output and maximum profit.\n(2) Write the dual problem, use complementary slackness to find the dual optimal solution, and interpret the economic meaning of each dual variable (shadow price).\n(3) If daily labor hours increase from 14 to 15, what is the new maximum profit? Does it match the shadow price?\n(4) Use scipy.optimize.linprog to solve (1) and verify the result (write the code).",
+    "answer": "(1) max 4x + 3y, s.t. x ≤ 5, y ≤ 8, 2x + y ≤ 14, x, y ≥ 0. Feasible region vertices: (0,0), (5,0), (5,4), (3,8), (0,8), with objective values 0, 20, 32, 36, 24. Optimal solution x = 3, y = 8, profit 36.\n(2) Dual: min 5u₁ + 8u₂ + 14u₃, s.t. u₁ + 2u₃ ≥ 4, u₂ + u₃ ≥ 3, u ≥ 0. Since x = 3 < 5, the first constraint is slack ⇒ u₁ = 0; x > 0 ⇒ u₁ + 2u₃ = 4 ⇒ u₃ = 2; y > 0 ⇒ u₂ + u₃ = 3 ⇒ u₂ = 1. Dual objective 8 + 28 = 36, matching the primal. Shadow prices: 1 extra labor hour yields 2 more in profit, relaxing B's market cap by 1 unit yields 1 more, and A's equipment capacity is not exhausted so its value is 0.\n(3) New optimum x = 3.5, y = 8, profit 38, an increase of 2, matching u₃ = 2 (valid within the range where the optimal basis remains unchanged).\n(4)\n```python\nfrom scipy.optimize import linprog\nres = linprog([-4, -3], A_ub=[[1, 0], [0, 1], [2, 1]], b_ub=[5, 8, 14])\nprint(res.x, -res.fun, -res.ineqlin.marginals)   # [3. 8.] 36.0 [0. 1. 2.]\n```",
+    "covers": [
+      "Linear programming modeling",
+      "Graphical method and vertex optimality",
+      "Duality and complementary slackness",
+      "Sensitivity analysis (shadow prices)"
+    ],
+    "uses_prereqs": [
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.7.2", "level": "D2", "time_min": 50,
-    "question": "(1) 判断凸性并说明理由：a) f(x) = eˣ + x²；b) f(x, y) = x² + xy + y²；c) f(x) = ln x（x > 0）是凸还是凹；d) 集合 {x : ‖x‖₂ ≤ 1} 与 {(x₁, x₂) : x₁x₂ ≥ 1, x₁ > 0, x₂ > 0} 是否为凸集。\n(2) 用拉格朗日乘子求 min x² + y²，s.t. x + 2y = 5，并给出几何解释。\n(3) 写出 min (x − 2)² + (y − 1)²，s.t. x + y ≤ 1 的 KKT 条件并求解（包括乘子）。\n(4) 用 CVXPY 解 (3)，读出约束的对偶变量，与 (3) 的乘子核对（写出代码）。",
-    "answer": "(1) a) 凸，两个凸函数之和；b) Hessian [[2, 1], [1, 2]] 正定，凸；c) (ln x)″ = −1/x² < 0，凹；d) 单位球是凸集（范数的下水平集）；x₁x₂ ≥ 1 等价于 √(x₁x₂) ≥ 1，几何平均在正象限是凹函数，其上水平集是凸集，所以也是凸集。\n(2) L = x² + y² − ν(x + 2y − 5)：2x = ν，2y = 2ν ⇒ y = 2x，代入约束得 x = 1、y = 2，最优值 5，ν = 2。几何上是原点到直线 x + 2y = 5 的最近点（距离 √5）。\n(3) KKT：2(x − 2) + λ = 0，2(y − 1) + λ = 0，λ ≥ 0，x + y ≤ 1，λ(x + y − 1) = 0。无约束最优点 (2, 1) 违反约束，所以约束紧：x + y = 1，且 x − 2 = y − 1 ⇒ x = 1、y = 0，λ = 2 ≥ 0。最优值 2。\n(4)\n```python\nimport cvxpy as cp\nx = cp.Variable(2)\ncon = [x[0] + x[1] <= 1]\nprob = cp.Problem(cp.Minimize(cp.sum_squares(x - [2, 1])), con)\nprob.solve()\nprint(x.value, prob.value, con[0].dual_value)   # [1, 0] 2.0 2.0\n```",
-    "covers": ["凸集与凸函数判别", "等式约束与拉格朗日乘子", "KKT 条件", "用求解器建模并检查对偶"],
-    "uses_prereqs": ["M.3.1", "M.1.4.1"]
+    "id": "M.7.2",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Determine convexity and justify: a) f(x) = eˣ + x²; b) f(x, y) = x² + xy + y²; c) is f(x) = ln x (x > 0) convex or concave; d) are the sets {x : ‖x‖₂ ≤ 1} and {(x₁, x₂) : x₁x₂ ≥ 1, x₁ > 0, x₂ > 0} convex sets?\n(2) Use Lagrange multipliers to solve min x² + y², s.t. x + 2y = 5, and give a geometric interpretation.\n(3) Write the KKT conditions for min (x − 2)² + (y − 1)², s.t. x + y ≤ 1 and solve them (including the multiplier).\n(4) Solve (3) using CVXPY, extract the constraint's dual variable, and verify it against the multiplier in (3) (write the code).",
+    "answer": "(1) a) Convex, sum of two convex functions; b) Hessian [[2, 1], [1, 2]] is positive definite, so convex; c) (ln x)″ = −1/x² < 0, concave; d) the unit ball is convex (sublevel set of a norm); x₁x₂ ≥ 1 is equivalent to √(x₁x₂) ≥ 1, and since the geometric mean is concave on the positive quadrant, its superlevel set is convex, so this set is also convex.\n(2) L = x² + y² − ν(x + 2y − 5): 2x = ν, 2y = 2ν ⇒ y = 2x; substituting into the constraint gives x = 1, y = 2, optimal value 5, ν = 2. Geometrically, this is the closest point on the line x + 2y = 5 to the origin (distance √5).\n(3) KKT: 2(x − 2) + λ = 0, 2(y − 1) + λ = 0, λ ≥ 0, x + y ≤ 1, λ(x + y − 1) = 0. The unconstrained optimum (2, 1) violates the constraint, so the constraint is active: x + y = 1 and x − 2 = y − 1 ⇒ x = 1, y = 0, λ = 2 ≥ 0. Optimal value 2.\n(4)\n```python\nimport cvxpy as cp\nx = cp.Variable(2)\ncon = [x[0] + x[1] <= 1]\nprob = cp.Problem(cp.Minimize(cp.sum_squares(x - [2, 1])), con)\nprob.solve()\nprint(x.value, prob.value, con[0].dual_value)   # [1, 0] 2.0 2.0\n```",
+    "covers": [
+      "Identifying convex sets and convex functions",
+      "Equality constraints and Lagrange multipliers",
+      "KKT conditions",
+      "Modeling with a solver and checking duals"
+    ],
+    "uses_prereqs": [
+      "M.3.1",
+      "M.1.4.1"
+    ]
   },
   {
-    "id": "M.7.3", "level": "D2", "time_min": 45,
-    "question": "(1) f(x) = x⁴ − 4x² + x。求所有驻点（可数值求解），用二阶导数判断局部极小 / 极大，找出全局最小点。\n(2) f(x, y) = x² − y²：原点是什么类型的驻点？梯度下降从 (1, 0) 出发会收敛到哪里？从 (1, 10⁻⁶) 出发呢？\n(3) 对 (1) 用梯度下降（步长 0.01）分别从 x₀ = 2 和 x₀ = −2 出发，各收敛到哪里？为什么不同？给出一种简单的找全局最优的策略。\n(4) 写出牛顿法用于 (1) 的迭代公式。在 f″(x) < 0 的区域牛顿法会出什么问题？怎么修正？",
-    "answer": "(1) f′(x) = 4x³ − 8x + 1 = 0 的三个实根约为 −1.473、0.126、1.347。f″(x) = 12x² − 8：在 −1.473 处 > 0（局部极小，f ≈ −5.444），0.126 处 < 0（局部极大），1.347 处 > 0（局部极小，f ≈ −2.619）。全局最小在 x ≈ −1.473。\n(2) Hessian diag(2, −2) 不定，原点是鞍点。从 (1, 0) 出发，y 方向梯度一直为 0，迭代沿 x 轴收敛到鞍点。从 (1, 10⁻⁶) 出发，y 分量每步乘以 (1 + 2η) 被放大，最终远离鞍点（这个函数无下界，y → ±∞）。\n(3) x₀ = 2 收敛到局部极小 1.347，x₀ = −2 收敛到全局极小 −1.473：梯度下降只会走到所在“盆地”的底部。简单策略：多起点（随机重启）后取最好的结果，或者模拟退火等带随机扰动的方法。\n(4) x_{k+1} = x_k − f′(x_k)/f″(x_k)。f″ < 0 时这一步不是下降方向，会走向极大值或鞍点。修正：把 f″ 换成 max(f″, δ) 或 |f″| + δ（正则化 / 信赖域），并配合线搜索保证函数值下降。",
-    "covers": ["局部最优与全局最优", "鞍点", "初值依赖与多起点策略", "二阶方法在非凸区域的问题"],
-    "uses_prereqs": ["M.7.2", "M.1.4.1"]
+    "id": "M.7.3",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) f(x) = x⁴ − 4x² + x. Find all stationary points (numerically if needed), use the second derivative to classify local minima/maxima, and identify the global minimum.\n(2) f(x, y) = x² − y²: what type of stationary point is the origin? Where does gradient descent converge starting from (1, 0)? What about starting from (1, 10⁻⁶)?\n(3) Apply gradient descent (step size 0.01) to (1) starting from x₀ = 2 and x₀ = −2; where does each converge and why do they differ? Give a simple strategy for finding the global optimum.\n(4) Write Newton's method update for (1). What goes wrong with Newton's method in regions where f″(x) < 0, and how can it be fixed?",
+    "answer": "(1) The three real roots of f′(x) = 4x³ − 8x + 1 = 0 are approximately −1.473, 0.126, and 1.347. f″(x) = 12x² − 8: > 0 at −1.473 (local minimum, f ≈ −5.444), < 0 at 0.126 (local maximum), > 0 at 1.347 (local minimum, f ≈ −2.619). The global minimum is at x ≈ −1.473.\n(2) The Hessian diag(2, −2) is indefinite, so the origin is a saddle point. Starting from (1, 0), the gradient in the y-direction remains 0, so iterates converge along the x-axis to the saddle point. Starting from (1, 10⁻⁶), the y-component is multiplied by (1 + 2η) at each step and amplified, eventually escaping the saddle point (this function is unbounded below, y → ±∞).\n(3) x₀ = 2 converges to the local minimum 1.347, while x₀ = −2 converges to the global minimum −1.473: gradient descent only reaches the bottom of the \"basin\" it starts in. Simple strategy: multi-start (random restarts) taking the best result, or methods with stochastic perturbation such as simulated annealing.\n(4) x_{k+1} = x_k − f′(x_k)/f″(x_k). When f″ < 0, the step is not a descent direction and moves toward a maximum or saddle point. Fix: replace f″ with max(f″, δ) or |f″| + δ (regularization / trust region), paired with line search to ensure function decrease.",
+    "covers": [
+      "Local optima vs. global optima",
+      "Saddle points",
+      "Initialization dependence and multi-start strategies",
+      "Issues with second-order methods in nonconvex regions"
+    ],
+    "uses_prereqs": [
+      "M.7.2",
+      "M.1.4.1"
+    ]
   },
   {
-    "id": "M.7.4", "level": "D2", "time_min": 45,
-    "question": "(1) 目标 F(w) = (1/n)Σᵢ fᵢ(w)。写出全梯度下降和随机梯度下降（SGD）的更新式，说明 SGD 的随机梯度为什么是 ∇F 的无偏估计。\n(2) 一维问题 fᵢ(w) = ½(w − aᵢ)²，a = (1, 2, 3, 4, 10)。求 F 的最小值点。从 w₀ = 0 出发，第 k 步（k = 0, 1, 2, …）用步长 η_k = 1/(k + 1) 并均匀随机抽一个 aᵢ，证明 w_k 恰好是前 k 次抽到的 a 的平均值。\n(3) 为什么固定步长的 SGD 不会收敛到精确最优点，而是在附近振荡？方差缩减方法（如 SVRG）是怎么解决的？\n(4) 编程：对一个线性回归问题分别用批量大小 1、16 和全量做梯度下降，画出“损失–处理的样本数”曲线，说明你预期看到什么。",
-    "answer": "(1) GD：w ← w − η∇F(w)。SGD：均匀随机抽 i，w ← w − η∇fᵢ(w)。E[∇fᵢ(w)] = (1/n)Σ∇fᵢ(w) = ∇F(w)，所以无偏。\n(2) F′(w) = (1/n)Σ(w − aᵢ) = 0 ⇒ w* = ā = 4。更新 w_{k+1} = w_k − (1/(k + 1))(w_k − a_{iₖ}) = (k/(k + 1))w_k + a_{iₖ}/(k + 1)。k = 0 时 w₁ = a_{i₀}；若 w_k 是前 k 个样本的平均，则 w_{k+1} = (k·w_k + a_{iₖ})/(k + 1) 正是前 k + 1 个的平均。由大数定律，w_k → 4。\n(3) 在最优点 ∇F = 0，但单个 ∇fᵢ 不为 0，随机梯度的方差不会消失，固定步长下迭代在 w* 附近以与 η·方差相当的幅度振荡。办法是让步长递减，或用 SVRG：用控制变量 ∇fᵢ(w) − ∇fᵢ(w̃) + ∇F(w̃) 代替 ∇fᵢ(w)，它仍然无偏，且 w、w̃ 接近 w* 时方差趋于 0，可以用固定步长线性收敛。\n(4) 按“处理的样本数”计：批量 1 最初下降最快但曲线噪声大，最后在最优值附近抖动；全量每步最稳但每步代价是 n 个样本，前期最慢；批量 16 居中，噪声小、还能利用向量化，实践中通常最划算。",
-    "covers": ["随机梯度与无偏性", "随机逼近（递减步长）", "方差与方差缩减", "批量大小的取舍"],
-    "uses_prereqs": ["M.7.2"]
+    "id": "M.7.4",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Objective F(w) = (1/n)Σᵢ fᵢ(w). Write the update rules for full gradient descent and stochastic gradient descent (SGD), and explain why the stochastic gradient in SGD is an unbiased estimator of ∇F.\n(2) 1D problem fᵢ(w) = ½(w − aᵢ)², a = (1, 2, 3, 4, 10). Find the minimizer of F. Starting from w₀ = 0, at step k (k = 0, 1, 2, …) use step size η_k = 1/(k + 1) and draw an aᵢ uniformly at random; prove that w_k is exactly the average of the first k sampled values of a.\n(3) Why does constant-step-size SGD fail to converge to the exact optimum and instead oscillate around it? How do variance reduction methods (such as SVRG) address this?\n(4) Programming: run gradient descent on a linear regression problem with batch sizes 1, 16, and full batch, plot the \"loss vs. number of samples processed\" curve, and describe what you expect to see.",
+    "answer": "(1) GD: w ← w − η∇F(w). SGD: draw i uniformly at random, w ← w − η∇fᵢ(w). E[∇fᵢ(w)] = (1/n)Σ∇fᵢ(w) = ∇F(w), so it is unbiased.\n(2) F′(w) = (1/n)Σ(w − aᵢ) = 0 ⇒ w* = ā = 4. Update: w_{k+1} = w_k − (1/(k + 1))(w_k − a_{iₖ}) = (k/(k + 1))w_k + a_{iₖ}/(k + 1). At k = 0, w₁ = a_{i₀}; if w_k is the average of the first k samples, then w_{k+1} = (k·w_k + a_{iₖ})/(k + 1) is the average of the first k + 1 samples. By the law of large numbers, w_k → 4.\n(3) At the optimum ∇F = 0, but individual ∇fᵢ are nonzero, so the variance of the stochastic gradient does not vanish; with a constant step size, iterates oscillate around w* with amplitude proportional to η·variance. Solutions include diminishing step sizes, or SVRG: replacing ∇fᵢ(w) with the control variate ∇fᵢ(w) − ∇fᵢ(w̃) + ∇F(w̃), which remains unbiased and has variance tending to 0 as w, w̃ → w*, enabling linear convergence with a constant step size.\n(4) Measured by \"number of samples processed\": batch size 1 drops fastest initially but has a noisy curve and fluctuates around the optimum at the end; full batch is smoothest per step but costs n samples per step, making it slowest early on; batch size 16 sits in between, with low noise and vectorization benefits, making it usually the most cost-effective in practice.",
+    "covers": [
+      "Stochastic gradients and unbiasedness",
+      "Stochastic approximation (diminishing step size)",
+      "Variance and variance reduction",
+      "Batch size trade-offs"
+    ],
+    "uses_prereqs": [
+      "M.7.2"
+    ]
   },
   {
-    "id": "M.7.5", "level": "D2", "time_min": 50,
-    "question": "(1) 0-1 背包：容量 10，物品（重量，价值）为 ①(5, 10)、②(4, 40)、③(6, 30)、④(3, 50)。写出整数规划模型，并用动态规划求最优解。\n(2) 用 LP 松弛加分支定界解 (1)：求根节点 LP 松弛的最优值（按价值密度贪心，允许取分数），说明下一步对哪个变量分支、两个子问题的界各是多少。\n(3) 4 个城市 A、B、C、D，距离 AB = 1，BC = 1，CD = 10，DA = 2，AC = 3，BD = 3。用最近邻启发式从 A 出发构造回路，与最优回路比较。\n(4) 顶点覆盖的 2-近似算法：反复取一条未被覆盖的边，把两个端点都加入覆盖（即取一个极大匹配的所有端点）。证明它的结果不超过最优解的 2 倍。",
-    "answer": "(1) max 10x₁ + 40x₂ + 30x₃ + 50x₄，s.t. 5x₁ + 4x₂ + 6x₃ + 3x₄ ≤ 10，xᵢ ∈ {0, 1}。动态规划 dp[c] = 容量 c 下的最大价值，逐个物品倒序更新；最优选 ②④，重量 7，价值 90（剩余容量 3 放不下任何其他物品）。\n(2) 价值密度：④ 16.7、② 10、③ 5、① 2。依次取 ④、②（已用 7），③ 只能取 3/6 = 0.5，LP 界 = 50 + 40 + 15 = 105。对分数变量 x₃ 分支：x₃ = 0 时依次取 ④、②，再取 ① 的 3/5，界 = 50 + 40 + 6 = 96；x₃ = 1 时剩余容量 4，取 ④ 后剩 1，取 ② 的 1/4，界 = 30 + 50 + 10 = 90。x₃ = 1 分支的界 90 不超过已知整数解 90，可以剪掉；继续搜索 x₃ = 0 分支，最终证明 90 最优。\n(3) 最近邻：A→B(1)→C(1)→D(10)→A(2)，总长 14。4 个城市只有 3 条不同回路：ABCDA = 14，ABDCA = 1 + 3 + 10 + 3 = 17，ACBDA = 3 + 1 + 3 + 2 = 9。最优 9，贪心比最优长约 56%。\n(4) 算法取到的边互不相交，构成匹配 M，输出 |C| = 2|M|。任何顶点覆盖都必须在每条匹配边上至少选一个端点，且这些边互不相交，所以 OPT ≥ |M|，于是 |C| ≤ 2·OPT。C 确实是覆盖：若还有边两端都不在 C 里，算法就会继续选它。",
-    "covers": ["整数规划建模", "动态规划", "LP 松弛与分支定界", "启发式方法", "近似算法"],
-    "uses_prereqs": ["M.7.1"]
+    "id": "M.7.5",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) 0-1 knapsack: capacity 10, items (weight, value) are ①(5, 10), ②(4, 40), ③(6, 30), ④(3, 50). Write the integer programming model and find the optimal solution using dynamic programming.\n(2) Solve (1) using LP relaxation with branch and bound: find the optimal value of the root LP relaxation (greedy by value density, allowing fractions), and state which variable to branch on next and what the bounds of the two subproblems are.\n(3) 4 cities A, B, C, D with distances AB = 1, BC = 1, CD = 10, DA = 2, AC = 3, BD = 3. Construct a tour starting from A using the nearest-neighbor heuristic and compare it with the optimal tour.\n(4) 2-approximation algorithm for vertex cover: repeatedly pick an uncovered edge and add both endpoints to the cover (i.e., take all endpoints of a maximal matching). Prove that its output is at most 2 times the optimal solution.",
+    "answer": "(1) max 10x₁ + 40x₂ + 30x₃ + 50x₄, s.t. 5x₁ + 4x₂ + 6x₃ + 3x₄ ≤ 10, xᵢ ∈ {0, 1}. Dynamic programming dp[c] = maximum value at capacity c, updating backward item by item; optimal choice is ②④ with weight 7 and value 90 (remaining capacity 3 cannot fit any other item).\n(2) Value densities: ④ 16.7, ② 10, ③ 5, ① 2. Taking ④ and ② (weight 7 used), ③ can take 3/6 = 0.5, giving LP bound = 50 + 40 + 15 = 105. Branch on fractional variable x₃: when x₃ = 0, take ④, ②, and 3/5 of ①, bound = 50 + 40 + 6 = 96; when x₃ = 1, remaining capacity is 4, take ④ leaving 1, and 1/4 of ②, bound = 30 + 50 + 10 = 90. The x₃ = 1 branch bound 90 does not exceed the known integer solution 90 and can be pruned; continuing on x₃ = 0 eventually proves 90 is optimal.\n(3) Nearest neighbor: A→B(1)→C(1)→D(10)→A(2), total length 14. There are only 3 distinct tours on 4 cities: ABCDA = 14, ABDCA = 1 + 3 + 10 + 3 = 17, ACBDA = 3 + 1 + 3 + 2 = 9. Optimal is 9; the greedy tour is about 56% longer than optimal.\n(4) The edges selected by the algorithm are vertex-disjoint and form a matching M, outputting |C| = 2|M|. Any vertex cover must pick at least one endpoint from each edge in M, and these edges are disjoint, so OPT ≥ |M|, hence |C| ≤ 2·OPT. C is indeed a cover: if any edge had neither endpoint in C, the algorithm would have continued and picked it.",
+    "covers": [
+      "Integer programming modeling",
+      "Dynamic programming",
+      "LP relaxation and branch and bound",
+      "Heuristic methods",
+      "Approximation algorithms"
+    ],
+    "uses_prereqs": [
+      "M.7.1"
+    ]
   },
   {
-    "id": "M.7.6", "level": "D3", "time_min": 50,
-    "question": "(1) 囚徒困境（收益为（甲，乙））：都合作 (−1, −1)；甲合作乙背叛 (−3, 0)；甲背叛乙合作 (0, −3)；都背叛 (−2, −2)。求纯策略纳什均衡，说明它为什么不是帕累托最优。\n(2) 匹配硬币：两人同时出正或反，相同则甲得 1、乙得 −1，不同则相反。求混合策略纳什均衡和甲的期望收益。\n(3) 第二价格密封拍卖（Vickrey 拍卖）：出价最高者赢，支付第二高的出价。证明对估值为 v 的竞买人，如实出价 b = v 是弱占优策略。\n(4) 序贯博弈：进入者先选“进入 / 不进入”，若进入，在位者再选“斗争 / 容纳”。收益（进入者，在位者）：不进入 (0, 5)；进入后斗争 (−1, 1)；进入后容纳 (2, 2)。用逆向归纳求子博弈完美均衡；再指出一个靠“不可置信威胁”维持的纳什均衡。",
-    "answer": "(1) 对每个人，无论对方怎么做，背叛都更好（0 > −1，−2 > −3），背叛是严格占优策略，唯一纳什均衡是（背叛，背叛），收益 (−2, −2)。（合作，合作）让两人都更好 (−1, −1)，所以均衡不是帕累托最优。\n(2) 唯一均衡是双方都以 1/2 的概率出正：这样对方出正或出反的期望收益相同，没人有动机偏离。甲的期望收益为 0。\n(3) 设其他人的最高出价为 p。如实出价时，v > p 则赢并得 v − p > 0，v < p 则输得 0，都是可能结果中最好的。改报 b > v：只有当 v < p < b 时结果改变，此时赢了却付 p > v，收益为负，更差。改报 b < v：只有当 b < p < v 时结果改变，此时本来能赚 v − p > 0 却输了，更差。其余情况结果不变，所以如实出价弱占优。\n(4) 逆向归纳：进入后在位者容纳得 2 > 斗争得 1，会选容纳；预见到这一点，进入者进入得 2 > 0，选进入。子博弈完美均衡：（进入，容纳），收益 (2, 2)。纳什均衡（不进入，若进入就斗争）：给定在位者威胁斗争，进入者不进入（0 > −1）；在位者的威胁不会被执行，偏离也不得益，所以是纳什均衡，但“斗争”在进入后的子博弈里不是最优反应，属于不可置信威胁。",
-    "covers": ["纳什均衡与占优策略", "混合策略均衡", "机制设计（Vickrey 拍卖）", "序贯博弈与子博弈完美均衡"],
-    "uses_prereqs": ["M.6.1"]
+    "id": "M.7.6",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Prisoner's Dilemma (payoffs as (Player A, Player B)): both cooperate (−1, −1); A cooperates, B defects (−3, 0); A defects, B cooperates (0, −3); both defect (−2, −2). Find the pure-strategy Nash equilibrium and explain why it is not Pareto optimal.\n(2) Matching Pennies: two players simultaneously choose Heads or Tails; if they match, Player A gets 1 and Player B gets −1, otherwise the reverse. Find the mixed-strategy Nash equilibrium and Player A's expected payoff.\n(3) Second-price sealed-bid auction (Vickrey auction): the highest bidder wins and pays the second-highest bid. Prove that for a bidder with valuation v, bidding truthfully b = v is a weakly dominant strategy.\n(4) Sequential game: the entrant first chooses \"Enter / Stay Out\"; if Enter, the incumbent chooses \"Fight / Accommodate\". Payoffs (Entrant, Incumbent): Stay Out (0, 5); Enter then Fight (−1, 1); Enter then Accommodate (2, 2). Use backward induction to find the subgame perfect equilibrium; also identify a Nash equilibrium sustained by a \"non-credible threat\".",
+    "answer": "(1) For each player, regardless of what the other does, defecting is better (0 > −1, −2 > −3), so defecting is a strictly dominant strategy and the unique Nash equilibrium is (Defect, Defect) with payoff (−2, −2). (Cooperate, Cooperate) makes both better off at (−1, −1), so the equilibrium is not Pareto optimal.\n(2) The unique equilibrium is for both players to choose Heads with probability 1/2: then the opponent gets the same expected payoff from Heads or Tails and has no incentive to deviate. Player A's expected payoff is 0.\n(3) Let p be the highest bid among all other bidders. When bidding truthfully, if v > p you win and get v − p > 0; if v < p you lose and get 0—both are the best possible outcomes. Overbidding b > v: the outcome changes only if v < p < b, in which case you win and pay p > v for a negative payoff (worse). Underbidding b < v: the outcome changes only if b < p < v, in which case you lose instead of earning v − p > 0 (worse). In all other cases the outcome is unchanged, so truthful bidding is weakly dominant.\n(4) Backward induction: after entry, the incumbent gets 2 from Accommodate > 1 from Fight, so it chooses Accommodate; anticipating this, the entrant gets 2 > 0 by entering, so it chooses Enter. Subgame perfect equilibrium: (Enter, Accommodate) with payoff (2, 2). Nash equilibrium (Stay Out, Fight if Enter): given the incumbent's threat to fight, the entrant stays out (0 > −1); the threat is never triggered and neither benefits by deviating, so it is a Nash equilibrium, but \"Fight\" is not a best response in the post-entry subgame and is a non-credible threat.",
+    "covers": [
+      "Nash equilibrium and dominant strategies",
+      "Mixed-strategy equilibrium",
+      "Mechanism design (Vickrey auction)",
+      "Sequential games and subgame perfect equilibrium"
+    ],
+    "uses_prereqs": [
+      "M.6.1"
+    ]
   },
   {
-    "id": "M.8.1", "level": "D2", "time_min": 45,
-    "question": "(1) 在 IEEE 双精度浮点下，为什么 0.1 + 0.2 == 0.3 的结果是 False？机器精度 ε ≈ 2.2×10⁻¹⁶ 表示什么？\n(2) A = [[1, 1], [1, 1.0001]]，b = (2, 2.0001) 时解为 (1, 1)。求 κ∞(A)。把 b 改为 (2, 2.0002) 后，解变成多少？用条件数解释发生了什么。\n(3) 对 A = [[2, 1], [4, 3]] 做 LU 分解（不选主元），用它解 Ax = (3, 7)。\n(4) 编程：用 Jacobi 迭代解 [[4, 1], [2, 5]]x = (9, 13)，从 0 开始迭代 20 步，与精确解比较；说明严格对角占优为什么保证 Jacobi 迭代收敛。",
-    "answer": "(1) 0.1、0.2 在二进制下是无限循环小数，存储时都被舍入；两次舍入误差相加后的结果与 0.3 的舍入值差一个最低位。ε 是 1 与下一个可表示浮点数的间距，即单次舍入的相对误差上界约 ε/2。比较浮点数应使用 |a − b| ≤ tol。\n(2) det A = 0.0001，A⁻¹ = 10⁴·[[1.0001, −1], [−1, 1]]。‖A‖∞ = 2.0001，‖A⁻¹‖∞ = 20001，κ∞ ≈ 4.0×10⁴。新的 b 给出 0.0001y = 0.0002，y = 2、x = 0，解从 (1, 1) 变成 (0, 2)。b 的相对变化只有约 5×10⁻⁵，乘以 κ ≈ 4×10⁴ 后，解的相对变化可达 O(1)：病态问题会把数据误差放大 κ 倍。\n(3) L = [[1, 0], [2, 1]]，U = [[2, 1], [0, 1]]。Ly = b ⇒ y = (3, 1)；Ux = y ⇒ x₂ = 1，x₁ = (3 − 1)/2 = 1。\n(4) 精确解 x = 16/9 ≈ 1.7778，y = 17/9 ≈ 1.8889，20 步 Jacobi 已与它一致到小数点后 8 位。\n```python\nimport numpy as np\nA, b = np.array([[4., 1], [2, 5]]), np.array([9., 13])\nD, R = np.diag(A), A - np.diag(np.diag(A))\nx = np.zeros(2)\nfor _ in range(20):\n    x = (b - R @ x) / D\n```\n迭代矩阵 G = −D⁻¹R 的 ∞-范数 = max(1/4, 2/5) = 0.4 < 1，误差每步至少缩小为 0.4 倍，所以收敛；严格对角占优一般地保证 ‖G‖∞ < 1。",
-    "covers": ["浮点数与舍入误差", "条件数与病态问题", "直接法（LU 分解）", "迭代法（Jacobi）与收敛条件"],
-    "uses_prereqs": ["M.3.1"]
+    "id": "M.8.1",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) In IEEE double-precision floating point, why does 0.1 + 0.2 == 0.3 evaluate to False? What does machine epsilon ε ≈ 2.2×10⁻¹⁶ represent?\n(2) For A = [[1, 1], [1, 1.0001]] and b = (2, 2.0001), the solution is (1, 1). Find κ∞(A). If b is changed to (2, 2.0002), what does the solution become? Use the condition number to explain what happened.\n(3) Perform LU factorization (without pivoting) on A = [[2, 1], [4, 3]], and use it to solve Ax = (3, 7).\n(4) Programming: solve [[4, 1], [2, 5]]x = (9, 13) using Jacobi iteration starting from 0 for 20 steps, and compare with the exact solution; explain why strict diagonal dominance guarantees convergence of Jacobi iteration.",
+    "answer": "(1) 0.1 and 0.2 are non-terminating repeating fractions in binary and are rounded upon storage; the sum of the two rounded values differs from the rounded value of 0.3 in the least significant bit. ε is the gap between 1 and the next representable floating-point number, so the relative error bound of a single rounding is about ε/2. Floating-point comparisons should use |a − b| ≤ tol.\n(2) det A = 0.0001, A⁻¹ = 10⁴·[[1.0001, −1], [−1, 1]]. ‖A‖∞ = 2.0001, ‖A⁻¹‖∞ = 20001, κ∞ ≈ 4.0×10⁴. The new b gives 0.0001y = 0.0002, so y = 2, x = 0; the solution jumps from (1, 1) to (0, 2). The relative change in b is only about 5×10⁻⁵, and multiplying by κ ≈ 4×10⁴ yields an O(1) relative change in the solution: an ill-conditioned problem amplifies data errors by a factor of κ.\n(3) L = [[1, 0], [2, 1]], U = [[2, 1], [0, 1]]. Ly = b ⇒ y = (3, 1); Ux = y ⇒ x₂ = 1, x₁ = (3 − 1)/2 = 1.\n(4) Exact solution x = 16/9 ≈ 1.7778, y = 17/9 ≈ 1.8889; 20 Jacobi steps already match to 8 decimal places.\n```python\nimport numpy as np\nA, b = np.array([[4., 1], [2, 5]]), np.array([9., 13])\nD, R = np.diag(A), A - np.diag(np.diag(A))\nx = np.zeros(2)\nfor _ in range(20):\n    x = (b - R @ x) / D\n```\nThe ∞-norm of the iteration matrix G = −D⁻¹R is max(1/4, 2/5) = 0.4 < 1, so the error shrinks by at least a factor of 0.4 per step and thus converges; strict diagonal dominance generally guarantees ‖G‖∞ < 1.",
+    "covers": [
+      "Floating-point numbers and rounding error",
+      "Condition number and ill-conditioned problems",
+      "Direct methods (LU factorization)",
+      "Iterative methods (Jacobi) and convergence conditions"
+    ],
+    "uses_prereqs": [
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.8.2", "level": "D2", "time_min": 45,
-    "question": "(1) 求过点 (0, 1)、(1, 3)、(2, 2) 的二次插值多项式（用牛顿差商或拉格朗日形式）。\n(2) 用复合梯形公式（n = 4）和复合辛普森公式（n = 4）计算 ∫₀¹ eˣ dx，分别与精确值 e − 1 比较误差。\n(3) 在 [−1, 1] 上用等距节点对 f(x) = 1/(1 + 25x²) 做高次多项式插值，会出现什么现象？给出两种补救办法。\n(4) 复合梯形公式的误差是 O(h²)。h 减半时误差大约变为原来的几分之一？用 n = 2 和 n = 4 的梯形结果验证，并做一次 Richardson 外推，看看得到的值和误差。",
-    "answer": "(1) 差商：f[0] = 1，f[0,1] = 2，f[1,2] = −1，f[0,1,2] = (−1 − 2)/2 = −1.5。p(x) = 1 + 2x − 1.5x(x − 1) = 1 + 3.5x − 1.5x²，验证 p(2) = 2。\n(2) 精确值 1.718282。梯形 T₄ ≈ 1.727222，误差约 8.9×10⁻³；辛普森 S₄ ≈ 1.718319，误差约 3.7×10⁻⁵，高出两个数量级（辛普森误差为 O(h⁴)）。\n(3) 龙格现象：节点越多，区间两端附近的插值多项式振荡越剧烈，误差不降反升。补救：改用切比雪夫节点（端点附近更密），或用分段低次插值 / 三次样条。\n(4) 误差约为原来的 1/4。T₂ 误差约 0.0356，T₄ 误差约 0.0089，比值约 3.99。Richardson 外推 (4T₄ − T₂)/3 ≈ 1.718319，误差约 3.7×10⁻⁵——恰好就是辛普森公式的结果。",
-    "covers": ["多项式插值", "数值积分（梯形、辛普森）", "插值误差与龙格现象", "误差阶与 Richardson 外推"],
-    "uses_prereqs": ["M.1.3"]
+    "id": "M.8.2",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Find the quadratic interpolating polynomial passing through (0, 1), (1, 3), (2, 2) (using Newton divided differences or Lagrange form).\n(2) Compute ∫₀¹ eˣ dx using the composite trapezoidal rule (n = 4) and composite Simpson's rule (n = 4), and compare their errors against the exact value e − 1.\n(3) What phenomenon occurs when doing high-degree polynomial interpolation of f(x) = 1/(1 + 25x²) on [−1, 1] with equispaced nodes? Give two remedies.\n(4) The error of the composite trapezoidal rule is O(h²). By roughly what factor does the error change when h is halved? Verify using the trapezoidal results for n = 2 and n = 4, and perform one step of Richardson extrapolation to check the resulting value and error.",
+    "answer": "(1) Divided differences: f[0] = 1, f[0,1] = 2, f[1,2] = −1, f[0,1,2] = (−1 − 2)/2 = −1.5. p(x) = 1 + 2x − 1.5x(x − 1) = 1 + 3.5x − 1.5x², verifying p(2) = 2.\n(2) Exact value 1.718282. Trapezoidal T₄ ≈ 1.727222 with error ≈ 8.9×10⁻³; Simpson's S₄ ≈ 1.718319 with error ≈ 3.7×10⁻⁵, two orders of magnitude more accurate (Simpson's error is O(h⁴)).\n(3) Runge's phenomenon: as the number of nodes increases, the interpolating polynomial oscillates more violently near the endpoints and the error grows instead of shrinking. Remedies: switch to Chebyshev nodes (denser near endpoints), or use piecewise low-degree interpolation / cubic splines.\n(4) The error becomes roughly 1/4 of the original. T₂ error is ≈ 0.0356, T₄ error is ≈ 0.0089, ratio ≈ 3.99. Richardson extrapolation (4T₄ − T₂)/3 ≈ 1.718319, error ≈ 3.7×10⁻⁵—which is identical to Simpson's rule.",
+    "covers": [
+      "Polynomial interpolation",
+      "Numerical integration (trapezoidal, Simpson's)",
+      "Interpolation error and Runge's phenomenon",
+      "Order of error and Richardson extrapolation"
+    ],
+    "uses_prereqs": [
+      "M.1.3"
+    ]
   },
   {
-    "id": "M.8.3", "level": "D2", "time_min": 50,
-    "question": "(1) 对 y′ = −10y，y(0) = 1，用显式欧拉法分别以 h = 0.25 和 h = 0.05 走几步，结果为什么一个发散、一个衰减？推导显式欧拉法对这个方程的稳定条件。\n(2) 对同一方程用隐式欧拉法，写出迭代公式，说明它为什么对任何 h > 0 都稳定。\n(3) 一维热方程 u_t = u_xx 的显式有限差分格式（FTCS）：写出格式，并用 von Neumann 分析给出稳定条件 r = Δt/Δx² ≤ 1/2。\n(4) 改进欧拉法（Heun，二阶 Runge–Kutta）的局部截断误差和整体误差各是几阶？把步长减半，整体误差应缩小约多少倍？",
-    "answer": "(1) y_{n+1} = (1 − 10h)y_n。h = 0.25 时放大因子为 −1.5：1, −1.5, 2.25, −3.375, …，振荡发散；h = 0.05 时因子为 0.5：1, 0.5, 0.25, …，正确衰减。稳定要求 |1 − 10h| < 1，即 0 < h < 0.2。\n(2) y_{n+1} = y_n + h(−10y_{n+1}) ⇒ y_{n+1} = y_n/(1 + 10h)。对任意 h > 0，因子在 (0, 1) 内，所以无条件稳定（A-稳定），适合刚性问题。\n(3) u_i^{n+1} = u_i^n + r(u_{i+1}^n − 2u_i^n + u_{i−1}^n)。代入 u_i^n = gⁿe^{ikiΔx} 得放大因子 g = 1 − 4r sin²(kΔx/2)。要求对所有 k 有 |g| ≤ 1，最坏情况 sin² = 1 时 1 − 4r ≥ −1，即 r ≤ 1/2。\n(4) 局部截断误差 O(h³)，整体误差 O(h²)；步长减半，整体误差约缩小为 1/4。",
-    "covers": ["时间步进与稳定性", "显式与隐式方法", "有限差分与 von Neumann 分析", "收敛阶"],
-    "uses_prereqs": ["M.8.1", "M.2.1"]
+    "id": "M.8.3",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) For y′ = −10y, y(0) = 1, take a few steps of the explicit Euler method with h = 0.25 and h = 0.05; why does one diverge while the other decays? Derive the stability condition of explicit Euler for this equation.\n(2) Apply the implicit Euler method to the same equation, write the iteration formula, and explain why it is stable for any h > 0.\n(3) Explicit finite difference scheme (FTCS) for the 1D heat equation u_t = u_xx: write the scheme and use von Neumann analysis to derive the stability condition r = Δt/Δx² ≤ 1/2.\n(4) What are the orders of the local truncation error and global error of the improved Euler method (Heun's method, second-order Runge–Kutta)? If the step size is halved, by roughly what factor should the global error shrink?",
+    "answer": "(1) y_{n+1} = (1 − 10h)y_n. For h = 0.25, the amplification factor is −1.5: 1, −1.5, 2.25, −3.375, …, oscillating and diverging; for h = 0.05, the factor is 0.5: 1, 0.5, 0.25, …, decaying properly. Stability requires |1 − 10h| < 1, i.e., 0 < h < 0.2.\n(2) y_{n+1} = y_n + h(−10y_{n+1}) ⇒ y_{n+1} = y_n/(1 + 10h). For any h > 0, the factor lies in (0, 1), so it is unconditionally stable (A-stable) and well-suited for stiff problems.\n(3) u_i^{n+1} = u_i^n + r(u_{i+1}^n − 2u_i^n + u_{i−1}^n). Substituting u_i^n = gⁿe^{ikiΔx} gives the amplification factor g = 1 − 4r sin²(kΔx/2). Requiring |g| ≤ 1 for all k, the worst case sin² = 1 gives 1 − 4r ≥ −1, i.e., r ≤ 1/2.\n(4) Local truncation error is O(h³) and global error is O(h²); halving the step size shrinks the global error by roughly a factor of 4 (to 1/4).",
+    "covers": [
+      "Time stepping and stability",
+      "Explicit vs. implicit methods",
+      "Finite differences and von Neumann analysis",
+      "Order of convergence"
+    ],
+    "uses_prereqs": [
+      "M.8.1",
+      "M.2.1"
+    ]
   },
   {
-    "id": "M.8.4", "level": "D2", "time_min": 50,
-    "question": "(1) 在单位正方形内均匀撒 N 个点，用落入四分之一单位圆的比例估计 π。写出估计量、它的方差和标准误；要让标准误不超过 0.001，大约需要多少个点？\n(2) 估计 I = ∫₀¹ e^(−x²) dx：写出朴素蒙特卡洛估计量；再用对偶变量（同时用 U 和 1 − U）构造估计量，说明它的方差为什么更小。\n(3) 估计 P(Z > 4)（Z 是标准正态）：为什么朴素蒙特卡洛效率很低？用从 N(4, 1) 抽样再加权的重要性抽样写出估计量。\n(4) 对目标密度 π(x) ∝ e^(−x⁴) 用随机游走 Metropolis–Hastings 采样，写出接受概率；列出三种判断链是否混合良好的方法。",
-    "answer": "(1) π̂ = 4·(命中数/N)。单点命中概率 p = π/4，Var(π̂) = 16p(1 − p)/N ≈ 2.697/N，标准误 ≈ 1.64/√N。要求 1.64/√N ≤ 0.001，得 N ≈ 2.7×10⁶。蒙特卡洛误差按 1/√N 下降：精度提高 10 倍，样本要增加 100 倍。\n(2) 朴素估计 Î = (1/N)Σ e^(−Uᵢ²)，Uᵢ ~ U(0, 1)。对偶估计 (1/N)Σ [e^(−Uᵢ²) + e^(−(1−Uᵢ)²)]/2。被积函数在 [0, 1] 上单调递减，f(U) 与 f(1 − U) 负相关，平均后方差小于用 2N 个独立样本的朴素估计。\n(3) P(Z > 4) ≈ 3.17×10⁻⁵，平均每 3 万个样本才命中 1 次，相对误差极大。重要性抽样：Yᵢ ~ N(4, 1)，估计量 (1/N)Σ 1[Yᵢ > 4]·φ(Yᵢ)/φ(Yᵢ − 4) = (1/N)Σ 1[Yᵢ > 4]·e^(8 − 4Yᵢ)，约一半样本落在关心的区域，方差大大降低。\n(4) 对称提议 x′ = x + N(0, s²)，接受概率 α = min(1, π(x′)/π(x)) = min(1, e^(x⁴ − x′⁴))。判断混合：看迹图是否在整个支撑上来回游走、没有长时间停滞；看自相关函数衰减快慢；计算有效样本量（ESS）或多条链的 R̂（接近 1）。",
-    "covers": ["随机抽样估计与标准误", "方差缩减（对偶变量）", "重要性抽样", "MCMC 与混合诊断"],
-    "uses_prereqs": ["M.6.1", "P.1.1"]
+    "id": "M.8.4",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Scatter N points uniformly in the unit square and estimate π using the fraction falling inside the quarter unit circle. Write the estimator, its variance, and its standard error; roughly how many points are needed to make the standard error at most 0.001?\n(2) Estimate I = ∫₀¹ e^(−x²) dx: write the naive Monte Carlo estimator; then construct an estimator using antithetic variates (using both U and 1 − U) and explain why its variance is smaller.\n(3) Estimate P(Z > 4) (where Z is standard normal): why is naive Monte Carlo very inefficient? Write an importance sampling estimator that draws from N(4, 1) and reweights.\n(4) Sample from target density π(x) ∝ e^(−x⁴) using random-walk Metropolis–Hastings, write the acceptance probability, and list three ways to diagnose whether the chain is mixing well.",
+    "answer": "(1) π̂ = 4·(hits/N). Single-point hit probability p = π/4, Var(π̂) = 16p(1 − p)/N ≈ 2.697/N, standard error ≈ 1.64/√N. Requiring 1.64/√N ≤ 0.001 gives N ≈ 2.7×10⁶. Monte Carlo error decreases as 1/√N: improving accuracy by 10× requires 100× as many samples.\n(2) Naive estimator Î = (1/N)Σ e^(−Uᵢ²), Uᵢ ~ U(0, 1). Antithetic estimator (1/N)Σ [e^(−Uᵢ²) + e^(−(1−Uᵢ)²)]/2. Since the integrand is monotonically decreasing on [0, 1], f(U) and f(1 − U) are negatively correlated, so averaging them gives smaller variance than the naive estimator using 2N independent samples.\n(3) P(Z > 4) ≈ 3.17×10⁻⁵, so only 1 in ~30,000 samples hits on average, making relative error huge. Importance sampling: Yᵢ ~ N(4, 1), estimator (1/N)Σ 1[Yᵢ > 4]·φ(Yᵢ)/φ(Yᵢ − 4) = (1/N)Σ 1[Yᵢ > 4]·e^(8 − 4Yᵢ); roughly half the samples fall in the region of interest, greatly reducing variance.\n(4) With symmetric proposal x′ = x + N(0, s²), acceptance probability α = min(1, π(x′)/π(x)) = min(1, e^(x⁴ − x′⁴)). Mixing diagnostics: inspect trace plots for movement across the entire support without long stalls; check how fast the autocorrelation function decays; compute the effective sample size (ESS) or R̂ across multiple chains (close to 1).",
+    "covers": [
+      "Monte Carlo estimation and standard error",
+      "Variance reduction (antithetic variates)",
+      "Importance sampling",
+      "MCMC and mixing diagnostics"
+    ],
+    "uses_prereqs": [
+      "M.6.1",
+      "P.1.1"
+    ]
   },
   {
-    "id": "M.8.5", "level": "D2", "time_min": 45,
-    "question": "f(x₁, x₂) = x₁x₂ + sin x₁。\n(1) 画出计算图（中间变量 v₁ = x₁x₂，v₂ = sin x₁，f = v₁ + v₂），在点 (2, 3) 处用前向模式（种子 ẋ = (1, 0)）计算 ∂f/∂x₁，写出每个中间量的值和导数。\n(2) 用反向模式在一次反向传播中求出 ∇f(2, 3)，写出伴随量 v̄ 的传播过程。\n(3) 对 F: ℝⁿ → ℝᵐ，一次前向模式得到 Jacobian–向量积（JVP，雅可比的一列），一次反向模式得到向量–Jacobian 积（VJP，一行）。神经网络的损失函数（m = 1，n = 10⁶）该用哪种模式？为什么？\n(4) 用中心差分 (f(x + h) − f(x − h))/(2h) 检查 (2) 的梯度。h 太大和太小各有什么问题？h 大约取多少合适？",
-    "answer": "(1) v₁ = 6，v₂ = sin 2 ≈ 0.9093，f ≈ 6.9093。前向：v̇₁ = ẋ₁x₂ + x₁ẋ₂ = 3，v̇₂ = cos(x₁)·ẋ₁ ≈ −0.4161，ḟ = v̇₁ + v̇₂ ≈ 2.5839。\n(2) f̄ = 1 ⇒ v̄₁ = 1，v̄₂ = 1。x̄₁ = v̄₁·x₂ + v̄₂·cos x₁ = 3 + cos 2 ≈ 2.5839；x̄₂ = v̄₁·x₁ = 2。∇f(2, 3) ≈ (2.5839, 2)。\n(3) 用反向模式：完整梯度需要 m 次反向（这里 1 次），而前向需要 n 次（10⁶ 次）。代价是要保存前向的中间值（内存）。\n(4) h 太大：截断误差 O(h²) 主导；h 太小：f(x + h) 与 f(x − h) 几乎相等，相减时发生抵消，舍入误差约 ε/h 主导。双精度下 h ≈ ε^(1/3) ≈ 10⁻⁵ 左右较好，并用相对误差 |g_AD − g_FD|/max(|g_AD|, |g_FD|) 判断。",
-    "covers": ["计算图", "前向模式自动微分", "反向模式与伴随量", "JVP / VJP 的选择", "梯度验证"],
-    "uses_prereqs": ["M.1.4.1", "P.1.1"]
+    "id": "M.8.5",
+    "level": "D2",
+    "time_min": 45,
+    "question": "f(x₁, x₂) = x₁x₂ + sin x₁.\n(1) Draw the computational graph (intermediates v₁ = x₁x₂, v₂ = sin x₁, f = v₁ + v₂), and at (2, 3) use forward mode (seed ẋ = (1, 0)) to compute ∂f/∂x₁, writing the value and derivative of every intermediate.\n(2) Use reverse mode to compute ∇f(2, 3) in a single backward pass, showing the propagation of the adjoints v̄.\n(3) For F: ℝⁿ → ℝᵐ, one forward-mode pass computes a Jacobian–vector product (JVP, one column of the Jacobian) and one reverse-mode pass computes a vector–Jacobian product (VJP, one row). Which mode should be used for a neural network loss function (m = 1, n = 10⁶), and why?\n(4) Check the gradient from (2) using central differences (f(x + h) − f(x − h))/(2h). What are the problems when h is too large or too small, and roughly what value of h is appropriate?",
+    "answer": "(1) v₁ = 6, v₂ = sin 2 ≈ 0.9093, f ≈ 6.9093. Forward: v̇₁ = ẋ₁x₂ + x₁ẋ₂ = 3, v̇₂ = cos(x₁)·ẋ₁ ≈ −0.4161, ḟ = v̇₁ + v̇₂ ≈ 2.5839.\n(2) f̄ = 1 ⇒ v̄₁ = 1, v̄₂ = 1. x̄₁ = v̄₁·x₂ + v̄₂·cos x₁ = 3 + cos 2 ≈ 2.5839; x̄₂ = v̄₁·x₁ = 2. ∇f(2, 3) ≈ (2.5839, 2).\n(3) Use reverse mode: the full gradient takes m backward passes (here 1), whereas forward mode takes n passes (10⁶). The trade-off is having to store forward intermediate values (memory).\n(4) If h is too large: O(h²) truncation error dominates; if h is too small: f(x + h) and f(x − h) are nearly equal, causing catastrophic cancellation in subtraction so rounding error ~ ε/h dominates. In double precision, h ≈ ε^(1/3) ≈ 10⁻⁵ works well, checked via relative error |g_AD − g_FD|/max(|g_AD|, |g_FD|).",
+    "covers": [
+      "Computational graphs",
+      "Forward-mode automatic differentiation",
+      "Reverse-mode and adjoints",
+      "Choosing between JVP and VJP",
+      "Gradient checking"
+    ],
+    "uses_prereqs": [
+      "M.1.4.1",
+      "P.1.1"
+    ]
   },
   {
-    "id": "M.8.6", "level": "D2", "time_min": 55,
-    "question": "(1) 用欧几里得算法求有理数系数多项式 gcd(x³ − 1, x² − 1)。\n(2) 用 SymPy 完成并写出结果：化简 (x² − 1)/(x − 1)；展开 (x + y)⁵；求 ∫ x² sin x dx；解 x³ − 6x² + 11x − 6 = 0。\n(3) 计算机代数系统为什么用精确有理数运算？比较浮点计算 Σ_{k=1}^{10} 1/k 与精确有理数结果；说明“中间表达式膨胀”是什么问题。\n(4) 计算 det [[3, 1], [4, 2]] 的整数值和模 5 的值。说明“先在若干小素数下计算，再用中国剩余定理恢复整数结果”的模方法为什么可行，需要事先知道什么。\n(5) I = ⟨x² + y² − 1, x − y⟩ ⊂ ℂ[x, y]。求代数簇 V(I)，并在字典序 x > y 下写出 I 的约化 Gröbner 基（说明约化过程）。",
-    "answer": "(1) x³ − 1 = x·(x² − 1) + (x − 1)；x² − 1 = (x + 1)(x − 1) + 0，gcd = x − 1。\n(2)\n```python\nfrom sympy import symbols, cancel, expand, integrate, sin, solve\nx, y = symbols('x y')\ncancel((x**2 - 1)/(x - 1))            # x + 1\nexpand((x + y)**5)                      # x⁵ + 5x⁴y + 10x³y² + 10x²y³ + 5xy⁴ + y⁵\nintegrate(x**2*sin(x), x)               # −x²cos x + 2x sin x + 2cos x\nsolve(x**3 - 6*x**2 + 11*x - 6, x)      # [1, 2, 3]\n```\n注意化简 (x² − 1)/(x − 1) = x + 1 隐含了 x ≠ 1。\n(3) 精确运算不会累积舍入误差，相等判断和零判断才可靠（比如判断一个系数是否为 0）。Σ1/k 的精确值是 7381/2520，浮点得到 2.9289682539682538，只是近似。中间表达式膨胀：最终结果可能很小，但计算过程中的系数位数或项数爆炸性增长（如有理数系数的多项式欧几里得算法），需要模方法、子结式等算法控制。\n(4) det = 3×2 − 1×4 = 2，模 5 也是 2。行列式是矩阵元素的整系数多项式，模 p 运算与取模交换；只要所选素数之积大于 2×|det| 的上界（如 Hadamard 界），就能由各个余数用中国剩余定理唯一恢复带符号的整数结果。\n(5) 由 x − y 得 x = y，代入 2y² = 1，V(I) = {(1/√2, 1/√2), (−1/√2, −1/√2)}。用 x − y 约化 x² + y² − 1：x² → y²，得 2y² − 1。约化 Gröbner 基 {x − y, y² − 1/2}（两元首项 x、y² 互素，S 多项式约化为 0）。",
-    "covers": ["多项式算法（欧几里得 gcd）", "使用计算机代数系统", "精确运算与表达式膨胀", "模方法与中国剩余定理", "Gröbner 基"],
-    "uses_prereqs": ["F.1.2"]
+    "id": "M.8.6",
+    "level": "D2",
+    "time_min": 55,
+    "question": "(1) Use the Euclidean algorithm to compute gcd(x³ − 1, x² − 1) over the rational polynomials.\n(2) Complete the following in SymPy and write the results: simplify (x² − 1)/(x − 1); expand (x + y)⁵; compute ∫ x² sin x dx; solve x³ − 6x² + 11x − 6 = 0.\n(3) Why do computer algebra systems use exact rational arithmetic? Compare floating-point computation of Σ_{k=1}^{10} 1/k with the exact rational result, and explain what \"intermediate expression swell\" is.\n(4) Compute det [[3, 1], [4, 2]] over the integers and modulo 5. Explain why the modular method—\"compute modulo several small primes first, then recover the integer result via the Chinese remainder theorem\"—works, and what must be known in advance.\n(5) I = ⟨x² + y² − 1, x − y⟩ ⊂ ℂ[x, y]. Find the variety V(I), and write the reduced Gröbner basis of I under lexicographic order x > y (showing the reduction steps).",
+    "answer": "(1) x³ − 1 = x·(x² − 1) + (x − 1); x² − 1 = (x + 1)(x − 1) + 0, gcd = x − 1.\n(2)\n```python\nfrom sympy import symbols, cancel, expand, integrate, sin, solve\nx, y = symbols('x y')\ncancel((x**2 - 1)/(x - 1))            # x + 1\nexpand((x + y)**5)                      # x⁵ + 5x⁴y + 10x³y² + 10x²y³ + 5xy⁴ + y⁵\nintegrate(x**2*sin(x), x)               # −x²cos x + 2x sin x + 2cos x\nsolve(x**3 - 6*x**2 + 11*x - 6, x)      # [1, 2, 3]\n```\nNote that simplifying (x² − 1)/(x − 1) = x + 1 implicitly assumes x ≠ 1.\n(3) Exact arithmetic avoids accumulating rounding errors, making equality and zero testing reliable (e.g., deciding whether a coefficient is 0). The exact value of Σ1/k is 7381/2520, whereas floating point gives 2.9289682539682538, only an approximation. Intermediate expression swell: the final result may be small, yet coefficient bit lengths or term counts grow explosively during intermediate steps (as in the polynomial Euclidean algorithm over rationals), requiring modular methods, subresultants, etc. to control.\n(4) det = 3×2 − 1×4 = 2, which is also 2 mod 5. The determinant is an integer-coefficient polynomial in the matrix entries, so arithmetic commutes with reduction mod p; as long as the product of the chosen primes exceeds 2× an upper bound on |det| (such as Hadamard's bound), the Chinese remainder theorem uniquely recovers the signed integer result from the residues.\n(5) From x − y we get x = y; substituting into 2y² = 1 gives V(I) = {(1/√2, 1/√2), (−1/√2, −1/√2)}. Reducing x² + y² − 1 by x − y sends x² → y², yielding 2y² − 1. The reduced Gröbner basis is {x − y, y² − 1/2} (the leading terms x and y² are coprime, so the S-polynomial reduces to 0).",
+    "covers": [
+      "Polynomial algorithms (Euclidean gcd)",
+      "Using a computer algebra system",
+      "Exact arithmetic and expression swell",
+      "Modular methods and the Chinese remainder theorem",
+      "Gröbner bases"
+    ],
+    "uses_prereqs": [
+      "F.1.2"
+    ]
   }
 ]

@@ -1,172 +1,172 @@
 [
- {
-  "id": "P.4.1",
-  "level": "D1",
-  "time_min": 30,
-  "question": "(1) 为下面三个项目各选一种开发过程模型（瀑布、迭代增量、Scrum 式敏捷），每个用一两句话说明理由：\nA. 飞机刹车控制固件，需求由适航标准事先固定，每个阶段的文档都要接受第三方审查；\nB. 一家初创公司的社交 App，用户需求还在摸索，希望每两周看到可试用的版本；\nC. 一个大型政务系统，总体范围已明确，但要求分三期上线，每期交付一批可用模块。\n(2) 某 Scrum 团队冲刺长度为 2 周，前三个冲刺完成的故事点分别是 21、18、24。产品待办列表还剩 130 点。按平均速度估算还需要几个冲刺、几周？如果产品负责人要求 10 周内全部完成，团队应该和他讨论哪两类调整？\n(3) 项目经理想把团队从 4 人扩到 8 人来赶进度。两两之间都需要沟通时，沟通路径数从多少变成多少？据此解释为什么“加人不一定能加快进度”。\n(4) 下面每条实践主要是为了降低哪种风险？各写一句：a. 每次合并前都要求另一名成员做代码评审；b. 每天多次把代码合入主干并自动跑测试；c. 每个迭代结束都给客户演示可运行的软件。",
-  "answer": "(1) A 选瀑布（或带严格阶段评审的计划驱动模型）：需求稳定，且认证要求每阶段有完整文档与审查，阶段式推进最合适。B 选 Scrum 式敏捷：需求不确定，需要两周一次的可试用增量来获取反馈、调整待办列表。C 选迭代增量：总体范围明确，可预先规划并分三期交付，每期在前一期基础上增加功能。\n(2) 平均速度 = (21+18+24)/3 = 63/3 = 21 点/冲刺；130/21 ≈ 6.19，向上取整为 7 个冲刺，即 7×2 = 14 周。10 周只有 5 个冲刺，按平均速度约能完成 5×21 = 105 点，还差约 25 点。应讨论：① 缩减或重新排序范围（只做优先级最高的约 105 点）；② 调整时间或资源（延期，或在接受磨合成本的前提下增加人手），而不是要求团队靠加班“提速”。\n(3) 沟通路径数 n(n−1)/2：4 人时 4×3/2 = 6 条，8 人时 8×7/2 = 28 条。新人需要培训和熟悉代码，沟通协调成本随人数近似平方增长，所以项目后期加人往往不能按比例缩短工期，甚至会更慢（布鲁克斯定律）。\n(4) a. 降低缺陷和设计问题进入主干的风险，同时传播知识，避免只有一个人懂某段代码；b. 降低集成冲突长期累积、到后期才集中爆发的风险（持续集成，问题尽早暴露）；c. 降低做出来的东西不符合客户真实需求的风险（尽早获得反馈，及时纠偏）。",
-  "covers": [
-   "生命周期与过程模型选择",
-   "迭代/敏捷：冲刺与速度估算",
-   "团队规模与沟通成本",
-   "评审、持续集成、迭代演示等工程实践的目的"
-  ],
-  "uses_prereqs": [
-   "P.1.1"
-  ]
- },
- {
-  "id": "P.4.2",
-  "level": "D2",
-  "time_min": 45,
-  "question": "场景：为大学生做一个“校园二手书交易平台”。\n(1) 写出 3 条用户故事（作为……我想要……以便……），每条配 2 条 Given/When/Then 形式的验收标准。\n(2) 分别写 2 条功能需求和 2 条非功能需求；把“系统要快”改写成可以验证的非功能需求。\n(3) 建立领域模型：识别至少 5 个概念类（如用户、书、挂单、订单、评价），写出它们的关系和多重性。\n(4) 卖家希望匿名，买家希望看到卖家的信用——怎样协调这个需求冲突？用 MoSCoW 法给 6 个候选功能排优先级。",
-  "answer": "(1) 示例：① 作为卖家，我想拍照上架一本书并填写价格，以便尽快卖掉不用的教材。验收：Given 已登录，When 提交书名、ISBN、价格和至少 1 张照片，Then 挂单出现在“我的在售”且状态为“在售”；Given 价格为空，When 提交，Then 提示“请填写价格”且不创建挂单。② 作为买家，我想按课程名或 ISBN 搜索，以便找到指定教材。验收：Given 存在 ISBN 为 X 的在售书，When 搜索 X，Then 结果第一页包含它；Given 没有匹配，When 搜索，Then 显示“暂无结果”和订阅提醒入口。③ 作为买家，我想在交易完成后评价卖家，以便帮助别人判断信用。验收：Given 订单已完成，When 提交 1–5 星评分，Then 卖家信用分更新；Given 订单未完成，Then 评价按钮不可用。\n(2) 功能：用户可以发布、编辑、下架挂单；买家可以下单并与卖家站内沟通。非功能：校园网环境下搜索请求的 95 分位响应时间 ≤ 500 ms（这就是“要快”的可验证版本）；用户手机号只对交易双方可见，存储时加密。\n(3) 用户 1 —— 0..* 挂单（作为卖家）；书 1 —— 0..* 挂单（同一本书可被多人挂）；挂单 1 —— 0..1 订单；用户 1 —— 0..* 订单（作为买家）；订单 1 —— 0..2 评价（买卖双方各一条）；用户 1 —— 0..* 评价（作为被评价者）。\n(4) 协调：卖家对外显示昵称而不是真实身份，但平台展示由历史订单计算的信用分和评价数；真实身份只在平台内部实名认证时使用。MoSCoW：Must——发布挂单、搜索、下单；Should——站内消息、信用评价；Could——降价提醒订阅；Won't（本期不做）——在线支付担保。",
-  "covers": [
-   "用户故事与验收标准",
-   "功能与非功能需求",
-   "领域建模",
-   "需求冲突与优先级"
-  ],
-  "uses_prereqs": [
-   "P.4.1"
-  ]
- },
- {
-  "id": "P.4.3",
-  "level": "D2",
-  "time_min": 50,
-  "question": "下面的类同时负责读数据库、计算统计结果、按格式输出：\n```python\nclass ReportGenerator:\n    def generate(self, fmt):\n        rows = sqlite3.connect(\"sales.db\").execute(\"SELECT * FROM sales\").fetchall()\n        total = sum(r[2] for r in rows)\n        if fmt == \"html\":\n            return f\"<h1>Total {total}</h1>\"\n        elif fmt == \"csv\":\n            return f\"total,{total}\"\n        else:\n            raise ValueError(fmt)\n```\n(1) 它违反了哪些设计原则（单一职责、开闭原则等）？会带来什么维护问题？\n(2) 用策略模式重构输出格式部分，写出代码，并说明新增 PDF 格式时需要改哪些地方。\n(3) 用依赖倒置 + 依赖注入，让 ReportGenerator 在单元测试中不必连接真实数据库。\n(4) 观察者模式：股价变化时要通知多个显示组件。写出主题和观察者的接口，以及注册和通知的过程。\n(5) 用文字描述“下订单”用例的 UML 时序图，参与者为 OrderController、OrderService、Inventory、Payment。",
-  "answer": "(1) 单一职责：数据访问、业务计算、展示格式三种变化原因混在一个类里，改任何一项都要动它。开闭原则：每加一种格式都要修改 if 分支。依赖倒置：直接依赖具体的 sqlite3 和文件名，无法替换，测试必须准备真实数据库。\n(2)\n```python\nclass Formatter(Protocol):\n    def format(self, total: float) -> str: ...\nclass HtmlFormatter:\n    def format(self, total): return f\"<h1>Total {total}</h1>\"\nclass CsvFormatter:\n    def format(self, total): return f\"total,{total}\"\n\nclass ReportGenerator:\n    def __init__(self, repo, formatter: Formatter):\n        self.repo, self.formatter = repo, formatter\n    def generate(self):\n        total = sum(r.amount for r in self.repo.all_sales())\n        return self.formatter.format(total)\n```\n新增 PDF 只需写一个 PdfFormatter 类，在组装处传入，不改 ReportGenerator：对扩展开放、对修改关闭。\n(3) 定义抽象 SalesRepository（all_sales()），生产环境用 SqliteSalesRepository，测试时注入内存假实现：ReportGenerator(FakeRepo([Sale(amount=3), Sale(amount=4)]), CsvFormatter()).generate() == \"total,7\"。高层模块依赖抽象，具体实现由外部注入。\n(4)\n```python\nclass Observer(Protocol):\n    def update(self, symbol: str, price: float) -> None: ...\nclass Stock:\n    def __init__(self, symbol):\n        self.symbol, self._observers = symbol, []\n    def attach(self, o: Observer): self._observers.append(o)\n    def set_price(self, p):\n        self.price = p\n        for o in self._observers:\n            o.update(self.symbol, p)\n```\n显示组件实现 update 并调用 attach 注册；价格变化时主题逐个通知。主题不需要知道观察者的具体类型。\n(5) OrderController → OrderService：placeOrder(cart)；OrderService → Inventory：reserve(items)，返回成功；OrderService → Payment：charge(amount)，返回成功；OrderService → Inventory：commit(reservation)；OrderService → OrderController：返回 orderId。可选分支：charge 失败时 OrderService → Inventory：release(reservation)，向 Controller 返回失败。",
-  "covers": [
-   "设计原则（SOLID）",
-   "策略模式与重构",
-   "依赖注入与可测试性",
-   "观察者模式",
-   "UML 时序图"
-  ],
-  "uses_prereqs": [
-   "P.1.2"
-  ]
- },
- {
-  "id": "P.4.4",
-  "level": "D2",
-  "time_min": 50,
-  "question": "(1) 比较分层架构、微服务架构、事件驱动架构的优缺点。一个 5 人团队的初创电商应该选哪种？为什么？\n(2) 为“下单接口在峰值 1000 次/秒时，99% 的请求在 300 ms 内返回”写出完整的质量属性场景（来源、刺激、环境、制品、响应、响应度量），并列出两种以上能满足它的架构策略。\n(3) 购物车服务部署在两个数据中心。发生网络分区时选 CP 还是 AP？两种选择下用户分别会看到什么？\n(4) 写一份简短的架构决策记录（ADR）：订单数据用 PostgreSQL 还是 MongoDB（背景、决策、后果）。",
-  "answer": "(1) 分层架构：结构简单、易于理解和部署，但各层耦合在一个部署单元里，规模大了以后难以独立扩展。微服务：按业务能力拆分、可独立部署和扩展、技术栈灵活，但带来分布式复杂度（网络故障、数据一致性、监控、运维），需要成熟的 DevOps。事件驱动：生产者和消费者松耦合、易于扩展和异步处理，但流程分散，难以追踪和调试，只能做到最终一致。5 人初创团队建议用模块化的单体（内部分层、按业务划清模块边界）：交付快、运维简单；等出现明确的独立扩展需求时，再沿模块边界拆出服务。\n(2) 来源：用户客户端；刺激：下单请求；环境：促销高峰，1000 次/秒；制品：订单服务及其数据库；响应：请求被处理并返回订单号；度量：99 分位延迟 ≤ 300 ms，错误率 < 0.1%。策略：无状态服务 + 负载均衡水平扩展；商品、库存信息读缓存；扣库存等耗时步骤放进消息队列异步处理（先返回“处理中”）；数据库读写分离、连接池；限流和降级保护核心链路。\n(3) CP：分区期间为保证一致，少数派一侧拒绝写入，用户看到“暂时无法加入购物车”。AP：两边都继续接受写入，用户能正常操作，但两个数据中心的购物车暂时不一致，分区恢复后合并（例如取并集，可能出现删掉的商品又回来了）。购物车通常选 AP，因为可用性带来的收入比短暂不一致的代价更重要；支付、扣款这类则选 CP。\n(4) ADR-007 订单存储。背景：订单包含订单头和明细行，需要事务（扣库存与创建订单要原子）、按用户和时间查询，以及财务报表；团队熟悉 SQL。决策：使用 PostgreSQL，可变的扩展属性用 JSONB 列存放。后果：获得 ACID 事务、外键约束和成熟的报表查询能力；表结构变更需要迁移脚本；单机写入能力有上限，未来可通过分区表或按用户分库扩展。",
-  "covers": [
-   "架构风格对比",
-   "质量属性场景与架构策略",
-   "分布式权衡（CAP）",
-   "架构决策记录"
-  ],
-  "uses_prereqs": [
-   "P.4.3"
-  ]
- },
- {
-  "id": "P.4.5",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 函数 classify_triangle(a, b, c) 返回“等边”“等腰”“不等边”或“非法”。用等价类划分和边界值分析设计至少 8 个测试用例，说明每个用例代表哪一类。\n(2) 用 pytest 写出其中 4 个测试（可用 @pytest.mark.parametrize），说明 Arrange–Act–Assert 结构。\n(3) 对语句 if (a > 0 && b > 0) { … }，语句覆盖、分支覆盖、条件覆盖、MC/DC 各最少需要哪些测试输入？\n(4) 测试金字塔中单元测试、集成测试、端到端测试应该怎样分配？什么是 mock？过度使用 mock 有什么风险？\n(5) 系统平均无故障时间 MTBF = 500 小时，平均修复时间 MTTR = 2 小时，可用性是多少？要达到 99.99% 的可用性，一年最多能停机多久？",
-  "answer": "(1) 有效类：等边 (3, 3, 3)；等腰三种位置 (3, 3, 4)、(3, 4, 3)、(4, 3, 3)；不等边 (3, 4, 5)。无效类：有边 ≤ 0 (0, 4, 5)、(−1, 4, 5)；违反三角不等式 (1, 2, 5)。边界：两边之和恰好等于第三边 (1, 2, 3)，应判“非法”（退化三角形）；刚好满足 (2, 2, 3)。\n(2)\n```python\nimport pytest\n@pytest.mark.parametrize(\"a,b,c,expected\", [\n    (3, 3, 3, \"等边\"),\n    (3, 4, 3, \"等腰\"),\n    (3, 4, 5, \"不等边\"),\n    (1, 2, 3, \"非法\"),\n])\ndef test_classify(a, b, c, expected):\n    # Arrange：参数已经准备好；Act：调用被测函数\n    result = classify_triangle(a, b, c)\n    # Assert：检查结果\n    assert result == expected\n```\n(3) 语句覆盖：(1, 1)，让 if 内语句执行一次。分支覆盖：(1, 1) 为真，(−1, 1) 为假。条件覆盖：每个原子条件都取过真和假，如 (1, −1) 与 (−1, 1)（注意这两个用例的判定结果都为假，所以条件覆盖不保证分支覆盖）。MC/DC：(1, 1) → 真；(−1, 1) → 假，只改变 a 就改变结果；(1, −1) → 假，只改变 b 就改变结果。共 3 个用例。\n(4) 金字塔：大量快速、稳定的单元测试，适量的集成测试（真实数据库、服务之间的交互），少量覆盖关键用户流程的端到端测试（慢、脆弱、维护成本高）。mock 是用可编程的替身代替真实依赖，用来隔离被测单元、模拟错误情况。过度 mock 会让测试与实现细节耦合（重构就失败），而且 mock 的行为可能与真实依赖不一致，测试全部通过、线上照样出错。\n(5) A = MTBF / (MTBF + MTTR) = 500/502 ≈ 99.60%。99.99% 意味着每年停机不超过 0.0001 × 8760 h ≈ 0.876 h ≈ 52.6 分钟。",
-  "covers": [
-   "测试用例设计（等价类、边界值）",
-   "单元测试",
-   "覆盖准则",
-   "测试策略与 mock",
-   "可靠性指标"
-  ],
-  "uses_prereqs": [
-   "P.1.1"
-  ]
- },
- {
-  "id": "P.4.6",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) Lehman 演化定律里的“持续变更”和“复杂度递增”是什么意思？为什么软件需要持续重构？\n(2) 下列代码坏味各用什么重构手法处理：长方法、重复代码、过长参数列表、发散式变化（一个类因多种原因被修改）、霰弹式修改（一个改动要改很多类）？\n(3) 团队为赶上线跳过了测试，并把配置写死在代码里。用技术债象限（鲁莽 / 谨慎 × 故意 / 无意）归类，并提出一个可执行的偿还计划。\n(4) 一段没有测试的遗留代码需要修改其中一个函数，怎样安全地改？解释特征测试（characterization test）、接缝（seam）和绞杀者模式（strangler fig）。\n(5) 怎样安全地废弃一个被很多服务调用的 API？",
-  "answer": "(1) 持续变更：被使用的软件必须不断修改以适应环境，否则会逐渐失去用处。复杂度递增：随着不断修改，结构会退化、复杂度上升，除非专门投入工作去降低它。因此重构不是一次性的工作，而要作为日常开发的一部分，控制演化带来的熵增。\n(2) 长方法 → 提取函数；重复代码 → 提取函数 / 提取父类或公共模块；过长参数列表 → 引入参数对象或直接传入整个对象；发散式变化 → 按变化原因拆分类（提取类）；霰弹式修改 → 把分散的逻辑移到同一个模块（搬移函数、内联类）。\n(3) 为赶工期明知而为，属于“谨慎且故意”（如果是不知道测试的重要性则属于“鲁莽”）。计划：把债务登记进待办列表并估算代价；每个迭代固定留出约 15–20% 的时间偿还；先给最常修改、最关键的模块补测试，把硬编码的配置抽到配置文件或环境变量；规定新代码必须带测试（在 CI 中设覆盖率门槛）；用缺陷率、修改前置时间等指标跟踪效果。\n(4) 先写特征测试：不判断对错，只记录当前的实际行为，作为安全网。找接缝：在不修改调用方的前提下替换依赖的位置（如把直接 new 出来的对象改成参数传入），以便在测试中隔离依赖。再在测试保护下小步修改和重构。绞杀者模式：要替换整个老系统时，在其前面放一个路由层，把功能逐个用新实现接管，老系统逐步萎缩直到下线，避免一次性重写的风险。\n(5) 新增 v2 接口并保持 v1 可用；把 v1 标记为弃用（文档、响应头 Deprecation / Sunset、日志告警），公布下线日期；监控 v1 的调用量和调用方，主动联系仍在使用的团队并提供迁移指南或工具；调用量降到 0（或到达截止日期并获得批准）后再下线，下线前可以先做短时间的“限流 / 故意失败”演练。",
-  "covers": [
-   "软件演化规律",
-   "代码坏味与重构",
-   "技术债管理",
-   "遗留代码的安全修改",
-   "API 弃用"
-  ],
-  "uses_prereqs": [
-   "P.4.1"
-  ]
- },
- {
-  "id": "P.5.1",
-  "level": "D2",
-  "time_min": 50,
-  "question": "(1) 从在浏览器地址栏输入 URL 到页面显示出来，依次经过哪些步骤？\n(2) 写一个最小的 HTML + JavaScript 页面：一个输入框和一个按钮，点击后用 fetch 调用 GET /api/greet?name=…，把返回的 JSON 中的 message 显示在页面上；再用 Flask 或 Express 写出对应的后端接口。\n(3) GET 和 POST 有什么区别？说明状态码 200、201、301、304、400、401、403、404、500 的含义。按 REST 风格，“删除 id 为 5 的文章”应该发什么请求？\n(4) Cookie + 服务端 Session 与 JWT 两种登录状态方案有什么区别？什么是同源策略？CORS 解决什么问题？\n(5) 列出三种缩短首屏加载时间的方法。",
-  "answer": "(1) 解析 URL → DNS 查询得到 IP（依次查浏览器缓存、系统缓存、递归解析）→ 建立 TCP 连接（HTTPS 还要 TLS 握手）→ 发送 HTTP 请求 → 服务器处理并返回响应 → 浏览器解析 HTML 构建 DOM，解析 CSS 构建 CSSOM，下载并执行 JS → 合成渲染树、布局、绘制，页面显示。\n(2)\n```html\n<input id=\"name\"><button id=\"go\">问好</button><p id=\"out\"></p>\n<script>\ndocument.getElementById(\"go\").onclick = async () => {\n  const name = encodeURIComponent(document.getElementById(\"name\").value);\n  const res = await fetch(`/api/greet?name=${name}`);\n  const data = await res.json();\n  document.getElementById(\"out\").textContent = data.message;\n};\n</script>\n```\n```python\nfrom flask import Flask, request, jsonify\napp = Flask(__name__)\n@app.get(\"/api/greet\")\ndef greet():\n    return jsonify(message=f\"Hello, {request.args.get('name', 'world')}!\")\n```\n用 textContent 而不是 innerHTML，避免把用户输入当作 HTML 执行（XSS）。\n(3) GET 用来获取资源，应当安全、幂等，参数在 URL 中，可被缓存；POST 用来提交数据或创建资源，数据在请求体中，不幂等。200 成功；201 已创建；301 永久重定向；304 未修改（使用缓存）；400 请求有误；401 未认证；403 已认证但无权限；404 资源不存在；500 服务器内部错误。删除文章：DELETE /articles/5，成功返回 204 或 200。\n(4) Session：服务端保存会话数据，Cookie 里只放会话 ID，可以随时在服务端注销，但需要共享会话存储才能横向扩展。JWT：把签名过的用户信息直接交给客户端，服务端无状态、易扩展，但签发后在过期前难以撤销，令牌也较大。同源策略：浏览器禁止页面脚本读取不同源（协议、域名、端口任一不同）的响应。CORS 让服务器通过 Access-Control-Allow-Origin 等响应头声明允许哪些来源跨域访问。\n(5) 压缩并合并资源、对图片使用现代格式和懒加载；用 CDN 和 HTTP 缓存（带内容哈希的文件名 + 长缓存时间）；代码分割，只加载首屏需要的 JS，把非关键脚本设为 defer / async；对首屏内容做服务端渲染或静态生成。",
-  "covers": [
-   "Web 请求的完整流程",
-   "前后端基本开发",
-   "HTTP 与 REST",
-   "会话、同源策略与 CORS",
-   "前端性能"
-  ],
-  "uses_prereqs": [
-   "P.1.1"
-  ]
- },
- {
-  "id": "P.5.2",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 比较原生开发（Swift / Kotlin）、跨平台框架（Flutter、React Native）和桌面框架（Electron、Qt）的优缺点。\n(2) 写出 Android Activity 的生命周期回调顺序（onCreate、onStart、onResume、onPause、onStop、onDestroy）。旋转屏幕时会发生什么？应该怎样保存界面状态？\n(3) 用 Jetpack Compose 或 Flutter 写一个计数器界面：一个显示数字的文本、两个按钮（+1 和重置）。解释声明式 UI 中“状态驱动界面”是什么意思。\n(4) 移动端特有的约束有哪些？为“离线也能用的待办清单”设计数据同步策略。\n(5) Electron 应用为什么体积大、内存占用高？安全上要注意哪些设置？",
-  "answer": "(1) 原生：性能和平台体验最好，能第一时间使用新的系统 API，但 iOS 和 Android 要各写一套。Flutter：自绘引擎、一套 Dart 代码、各平台界面一致，包体积较大，平台特性要通过插件调用。React Native：用 JavaScript / React，调用原生组件，Web 团队上手快，需要处理桥接层的性能和兼容问题。Electron：用 Web 技术写桌面应用，开发快，但体积大、占内存。Qt：C++ 原生性能、跨平台，学习成本较高，有商业授权方面的考虑。\n(2) 启动：onCreate → onStart → onResume；切到后台：onPause → onStop；销毁：onDestroy。旋转屏幕属于配置变化，默认会销毁并重建 Activity，普通成员变量里的状态丢失。可以把界面状态放进 ViewModel（配置变化后仍保留），少量需要在进程被杀后恢复的状态写进 onSaveInstanceState / SavedStateHandle，持久数据存数据库。\n(3) Compose：\n```kotlin\n@Composable\nfun Counter() {\n    var count by rememberSaveable { mutableStateOf(0) }\n    Column {\n        Text(\"Count: $count\")\n        Button(onClick = { count++ }) { Text(\"+1\") }\n        Button(onClick = { count = 0 }) { Text(\"重置\") }\n    }\n}\n```\n界面是“状态 → UI”的函数：代码只描述在当前状态下界面长什么样，状态改变后框架自动重组受影响的部分，不需要手动找到控件去修改。\n(4) 约束：网络不稳定或断开、电量和流量有限、内存小、需要申请权限、应用随时可能被系统杀掉。离线待办：本地数据库是唯一的读写来源，界面只读本地；每次修改写入本地并记录一条待同步的操作（带时间戳或版本号）；联网后在后台批量上传，再拉取服务器的增量变更；冲突按“最后写入者胜”或字段级合并处理（复杂场景可用 CRDT）；同步任务交给 WorkManager 之类的系统调度，在有网络、充电时执行。\n(5) 每个 Electron 应用都打包了一个完整的 Chromium 和 Node.js 运行时（安装包常常超过 100 MB），每个窗口还是一个独立的渲染进程。安全：渲染进程关闭 nodeIntegration，打开 contextIsolation 和 sandbox，通过 preload 脚本用 contextBridge 只暴露必要的接口；不加载远程不可信内容；设置内容安全策略（CSP）；对 IPC 消息做参数校验。",
-  "covers": [
-   "客户端技术选型",
-   "应用生命周期与状态保存",
-   "声明式 UI",
-   "离线与同步",
-   "桌面应用的体积与安全"
-  ],
-  "uses_prereqs": [
-   "P.1.1"
-  ]
- },
- {
-  "id": "P.5.3",
-  "level": "D2",
-  "time_min": 55,
-  "question": "(1) 写一个 GitHub Actions 工作流：每次 push 到 main 时安装 Python 依赖、运行测试，测试通过后构建 Docker 镜像。\n(2) 持续集成、持续交付、持续部署三者有什么区别？什么是蓝绿部署和金丝雀发布？\n(3) 某服务的 SLO 是“月可用性 99.9%”。按 30 天计，一个月的错误预算是多少分钟？本月已经用掉 30 分钟，还剩多少？预算用完后团队应该怎么做？\n(4) 可观测性的三大支柱是什么？为什么基于 SLO 燃烧速率的告警比“CPU 使用率 > 80%”的告警更好？\n(5) 可复现构建：要让同一份源码两次构建得到逐字节相同的产物，需要控制哪些因素？为什么它能帮助发现被篡改的构建？\n(6) pip install --require-hashes 和 npm ci 分别做了什么？SBOM（软件物料清单）有什么用？",
-  "answer": "(1)\n```yaml\nname: ci\non:\n  push:\n    branches: [main]\njobs:\n  test-and-build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - run: pip install -r requirements.txt\n      - run: pytest -q\n      - run: docker build -t myapp:${{ github.sha }} .\n```\n后一步只有前面全部成功才会执行。\n(2) 持续集成：开发者频繁把代码合入主干，每次合入都自动构建和测试。持续交付：在 CI 的基础上，主干始终处于可发布状态，发布到生产只需人工点一下。持续部署：通过所有检查的变更自动发布到生产，不需要人工审批。蓝绿部署：同时保留新旧两套环境，切换流量即可上线，回滚只需切回。金丝雀发布：先把新版本放给一小部分流量（如 5%），观察指标正常后再逐步放大。\n(3) 30 × 24 × 60 × 0.1% = 43.2 分钟；还剩 13.2 分钟。预算用完时冻结新功能发布（只允许修复和可靠性改进），把工程精力转向稳定性，直到下个统计周期或预算恢复。\n(4) 日志、指标、链路追踪。CPU 高不一定影响用户（也可能是批处理在跑），CPU 正常也不代表用户没问题；SLO 燃烧速率直接衡量用户感受到的错误和延迟消耗预算的速度，例如 1 小时内消耗了月预算的 2% 就呼叫值班。这样告警更少、更准，每条都对应真实的用户影响。\n(5) 需要控制：时间戳（用 SOURCE_DATE_EPOCH 固定）、文件和归档内条目的顺序、构建路径、区域和时区设置、编译器等工具链的版本、所有依赖的确切版本，以及构建过程中的随机性（如随机种子、并行构建导致的顺序差异）。可以由多方独立构建并比较哈希：如果官方发布的二进制与独立重建的结果不一致，说明源码、依赖、环境或构建过程仍有差异，需要调查；不一致本身不能证明存在恶意篡改。\n(6) --require-hashes 要求每个依赖都锁定版本并附带哈希，下载后校验，哈希不符就拒绝安装。npm ci 严格按 package-lock.json 安装（不修改锁文件，与 package.json 不一致时直接报错），并校验 integrity 字段。SBOM 列出软件包含的所有组件、版本和来源，出现新漏洞（如 Log4Shell）时可以快速查出哪些产品受影响，也用于许可证合规审查。",
-  "covers": [
-   "CI/CD 流水线",
-   "发布策略",
-   "SLO 与错误预算",
-   "可观测性与告警",
-   "可复现构建",
-   "依赖锁定与 SBOM"
-  ],
-  "uses_prereqs": [
-   "P.1.1",
-   "P.2.4"
-  ]
- },
- {
-  "id": "P.5.5",
-  "level": "D2",
-  "time_min": 50,
-  "question": "(1) 固定时间步长的游戏循环：物理每步 dt = 1/60 s，用累加器（accumulator）驱动。连续三帧的实际耗时都是 25 ms，每帧各执行几次物理步？三帧后累加器剩多少？渲染时的插值系数 α 是多少？为什么物理要用固定步长，又要怎样防止“死亡螺旋”？\n(2) 轴对齐包围盒 A：x ∈ [0, 2]，y ∈ [0, 1]；B：x ∈ [1.5, 3]，y ∈ [0.8, 2]。判断是否相交；若相交，按最小穿透方向求把 B 推开的分离向量。\n(3) 一个角色同时需要“可渲染、可碰撞、受玩家控制、会播放动画”。用深层继承树（如 Character → Player → AnimatedPlayer）会遇到什么问题？组件 / ECS 架构怎样组织这些能力？为什么 ECS 把同类组件连续存放？\n(4) 目标 60 fps 时每帧预算多少毫秒？渲染 9 ms、物理 4 ms、AI 2 ms，玩法逻辑和音频还剩多少？目标改成 120 fps 时预算是多少？\n(5) 场景图：父节点位于世界坐标 (10, 0)，逆时针旋转 90°；子节点相对父节点的局部位置 (2, 0)、无额外旋转；孙节点相对子节点的局部位置 (0, 1)。求子节点和孙节点的世界坐标。",
-  "answer": "(1) dt ≈ 16.67 ms。第 1 帧累加器 25 → 走 1 步，剩 8.33；第 2 帧 8.33 + 25 = 33.33 → 走 2 步，剩 0；第 3 帧 25 → 走 1 步，剩 8.33 ms。三帧共 4 步，α = 8.33 / 16.67 = 0.5，渲染时在上一个和当前物理状态之间按 0.5 插值。固定步长让物理积分稳定、结果可复现（同样的输入得到同样的模拟，便于联网同步和回放）；可变步长在卡顿时一步跨得很大，容易穿透或数值爆炸。死亡螺旋：一帧太慢 → 累加器变大 → 要补的物理步更多 → 下一帧更慢；办法是给每帧最多执行的步数或累加器设上限，超出部分丢弃（游戏会短暂变慢，但不会卡死）。\n(2) x 方向重叠 min(2, 3) − max(0, 1.5) = 0.5，y 方向重叠 min(1, 2) − max(0, 0.8) = 0.2，两个方向都大于 0，相交。最小穿透在 y 方向（0.2 < 0.5），B 的中心在 A 上方，把 B 沿 +y 推 0.2，分离向量 (0, 0.2)。\n(3) 深层继承把能力绑死在类层次上：想要“会动画但不受玩家控制的 NPC”就得复制代码或再开分支，菱形继承、基类越来越臃肿，运行时也不能增减能力。组件架构让实体只是一个 ID，能力拆成独立组件（Transform、Render、Collider、PlayerInput、Animator），按需挂载；ECS 再把逻辑放进系统，每个系统遍历拥有特定组件组合的实体（如渲染系统遍历 Transform + Render）。同类组件连续存放在数组里，系统按顺序遍历时缓存命中率高、便于批处理和并行，这是“面向数据”的设计。\n(4) 60 fps：1000 / 60 ≈ 16.67 ms，剩 16.67 − 9 − 4 − 2 = 1.67 ms。120 fps：约 8.33 ms。\n(5) 逆时针旋转 90° 把 (x, y) 变成 (−y, x)。子节点：(10, 0) + R(2, 0) = (10, 0) + (0, 2) = (10, 2)。孙节点继承父节点的旋转：(10, 2) + R(0, 1) = (10, 2) + (−1, 0) = (9, 2)。",
-  "covers": [
-   "固定时间步长的游戏循环",
-   "AABB 碰撞检测与分离",
-   "组件 / ECS 架构",
-   "帧时间预算",
-   "场景图变换层级"
-  ],
-  "uses_prereqs": [
-   "F.1.1",
-   "M.4.1"
-  ]
- }
+  {
+    "id": "P.4.1",
+    "level": "D1",
+    "time_min": 30,
+    "question": "(1) Choose a development process model (waterfall, iterative-incremental, or Scrum-style agile) for each of the following three projects, and explain your reason in one or two sentences each:\nA. Aircraft brake control firmware, where requirements are fixed upfront by airworthiness standards and documentation at every stage must undergo third-party review;\nB. A startup's social app, where user needs are still being explored and stakeholders want to see a usable build every two weeks;\nC. A large government system, where overall scope is clear, but rollout is required in three phases, each delivering a batch of usable modules.\n(2) A Scrum team has a 2-week sprint length, and completed 21, 18, and 24 story points in the first three sprints. There are 130 points remaining in the product backlog. Based on average velocity, how many more sprints and weeks are needed? If the product owner demands everything be finished within 10 weeks, which two categories of adjustments should the team discuss with them?\n(3) A project manager wants to expand a team from 4 to 8 people to catch up on schedule. When everyone must communicate pairwise with everyone else, from how many to how many do communication paths increase? Use this to explain why \"adding people does not necessarily speed up a project.\"\n(4) Which risk does each practice primarily mitigate? Write one sentence each: a. requiring another member to do a code review before every merge; b. merging code into the main branch multiple times a day and running automated tests; c. demonstrating working software to the customer at the end of every iteration.",
+    "answer": "(1) A: Waterfall (or a plan-driven model with strict stage-gate reviews): requirements are stable and certification demands complete documentation and review at each stage, so sequential phase progression fits best. B: Scrum-style agile: requirements are uncertain and biweekly usable increments are needed to gather feedback and adjust the backlog. C: Iterative-incremental: overall scope is clear and can be planned upfront and delivered in three phases, each adding features on top of the previous one.\n(2) Average velocity = (21+18+24)/3 = 63/3 = 21 points/sprint; 130/21 ≈ 6.19, rounded up to 7 sprints, i.e., 7×2 = 14 weeks. 10 weeks is only 5 sprints, which at average velocity can complete about 5×21 = 105 points, leaving roughly 25 points short. Discuss: ① reducing or reprioritizing scope (implementing only the highest-priority ~105 points); ② adjusting timeline or resources (extending the deadline, or adding staff while accepting ramp-up overhead), rather than demanding the team \"speed up\" via overtime.\n(3) Number of communication paths n(n−1)/2: with 4 people, 4×3/2 = 6 paths; with 8 people, 8×7/2 = 28 paths. Newcomers need training and time to learn the codebase, and communication/coordination overhead grows roughly quadratically with headcount, so adding people late in a project often fails to shrink the schedule proportionally and can make it even slower (Brooks's law).\n(4) a. Mitigates the risk of defects and design issues entering the main branch, while spreading knowledge so no single person is the only one who understands a piece of code; b. Mitigates the risk of integration conflicts accumulating over time and erupting together late in the project (continuous integration exposes issues early); c. Mitigates the risk that what is built does not match the customer's real needs (early feedback enables timely course correction).",
+    "covers": [
+      "Lifecycle and process model selection",
+      "Iterative/Agile: sprint and velocity estimation",
+      "Team size and communication cost",
+      "Purpose of engineering practices such as code review, CI, and iteration demos"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
+  },
+  {
+    "id": "P.4.2",
+    "level": "D2",
+    "time_min": 45,
+    "question": "Scenario: build a \"campus used-textbook trading platform\" for university students.\n(1) Write 3 user stories (As a..., I want..., so that...), each paired with 2 acceptance criteria in Given/When/Then format.\n(2) Write 2 functional requirements and 2 non-functional requirements respectively; rewrite \"the system must be fast\" into a verifiable non-functional requirement.\n(3) Build a domain model: identify at least 5 conceptual classes (e.g., User, Book, Listing, Order, Review) and write their relationships and multiplicities.\n(4) Sellers want anonymity while buyers want to see sellers' reputation—how do you reconcile this requirement conflict? Prioritize 6 candidate features using the MoSCoW method.",
+    "answer": "(1) Examples: ① As a seller, I want to take a photo to list a book and enter a price, so that I can quickly sell unused textbooks. Acceptance: Given logged in, When submitting title, ISBN, price, and at least 1 photo, Then the listing appears in \"My Listings\" with status \"On Sale\"; Given price is empty, When submitting, Then prompt \"Please enter a price\" and do not create a listing. ② As a buyer, I want to search by course name or ISBN, so that I can find a specific textbook. Acceptance: Given an active listing with ISBN X exists, When searching for X, Then the first page of results includes it; Given no matches, When searching, Then display \"No results\" and an alert subscription option. ③ As a buyer, I want to rate the seller after a transaction completes, so that I can help others judge trustworthiness. Acceptance: Given the order is completed, When submitting a 1–5 star rating, Then the seller's reputation score updates; Given the order is incomplete, Then the review button is disabled.\n(2) Functional: users can publish, edit, and delist listings; buyers can place orders and message sellers on the platform. Non-functional: under the campus network, the 95th-percentile response time for search requests ≤ 500 ms (the verifiable version of \"must be fast\"); user phone numbers are visible only to the two parties in a transaction and encrypted at rest.\n(3) User 1 —— 0..* Listing (as seller); Book 1 —— 0..* Listing (the same book can be listed by multiple people); Listing 1 —— 0..1 Order; User 1 —— 0..* Order (as buyer); Order 1 —— 0..2 Review (at most one each from buyer and seller); User 1 —— 0..* Review (as reviewee).\n(4) Reconciliation: sellers display a nickname publicly instead of their real identity, while the platform shows a reputation score and review count computed from past orders; real identity is only used internally for real-name verification. MoSCoW: Must — publish listings, search, place orders; Should — in-app messaging, reputation reviews; Could — price-drop alert subscriptions; Won't (not in this release) — online escrow payment.",
+    "covers": [
+      "User stories and acceptance criteria",
+      "Functional and non-functional requirements",
+      "Domain modeling",
+      "Requirement conflicts and prioritization"
+    ],
+    "uses_prereqs": [
+      "P.4.1"
+    ]
+  },
+  {
+    "id": "P.4.3",
+    "level": "D2",
+    "time_min": 50,
+    "question": "The following class simultaneously handles reading the database, computing statistics, and formatting output:\n```python\nclass ReportGenerator:\n    def generate(self, fmt):\n        rows = sqlite3.connect(\"sales.db\").execute(\"SELECT * FROM sales\").fetchall()\n        total = sum(r[2] for r in rows)\n        if fmt == \"html\":\n            return f\"<h1>Total {total}</h1>\"\n        elif fmt == \"csv\":\n            return f\"total,{total}\"\n        else:\n            raise ValueError(fmt)\n```\n(1) Which design principles (Single Responsibility, Open–Closed, etc.) does it violate? What maintenance problems does this cause?\n(2) Refactor the output formatting part using the Strategy pattern, write the code, and explain what needs to change when adding a PDF format.\n(3) Use Dependency Inversion + Dependency Injection so ReportGenerator does not need to connect to a real database in unit tests.\n(4) Observer pattern: multiple display components must be notified when a stock price changes. Write the subject and observer interfaces, plus the registration and notification flow.\n(5) Describe in text a UML sequence diagram for the \"place order\" use case with participants OrderController, OrderService, Inventory, and Payment.",
+    "answer": "(1) Single Responsibility: three reasons to change—data access, business computation, and presentation format—are mixed into one class, so changing any one requires modifying it. Open–Closed: adding each new format requires editing the if branches. Dependency Inversion: it depends directly on concrete sqlite3 and a filename, which cannot be swapped out, forcing tests to prepare a real database.\n(2)\n```python\nclass Formatter(Protocol):\n    def format(self, total: float) -> str: ...\nclass HtmlFormatter:\n    def format(self, total): return f\"<h1>Total {total}</h1>\"\nclass CsvFormatter:\n    def format(self, total): return f\"total,{total}\"\n\nclass ReportGenerator:\n    def __init__(self, repo, formatter: Formatter):\n        self.repo, self.formatter = repo, formatter\n    def generate(self):\n        total = sum(r.amount for r in self.repo.all_sales())\n        return self.formatter.format(total)\n```\nAdding PDF only requires writing a PdfFormatter class and passing it in at composition time without modifying ReportGenerator: open for extension, closed for modification.\n(3) Define an abstraction SalesRepository (all_sales()), use SqliteSalesRepository in production, and inject an in-memory fake in tests: ReportGenerator(FakeRepo([Sale(amount=3), Sale(amount=4)]), CsvFormatter()).generate() == \"total,7\". High-level modules depend on abstractions, and concrete implementations are injected from outside.\n(4)\n```python\nclass Observer(Protocol):\n    def update(self, symbol: str, price: float) -> None: ...\nclass Stock:\n    def __init__(self, symbol):\n        self.symbol, self._observers = symbol, []\n    def attach(self, o: Observer): self._observers.append(o)\n    def set_price(self, p):\n        self.price = p\n        for o in self._observers:\n            o.update(self.symbol, p)\n```\nDisplay components implement update and call attach to register; when the price changes, the subject notifies each one. The subject does not need to know the concrete types of the observers.\n(5) OrderController → OrderService: placeOrder(cart); OrderService → Inventory: reserve(items), returns success; OrderService → Payment: charge(amount), returns success; OrderService → Inventory: commit(reservation); OrderService → OrderController: returns orderId. Alternative branch: if charge fails, OrderService → Inventory: release(reservation), and returns failure to Controller.",
+    "covers": [
+      "Design principles (SOLID)",
+      "Strategy pattern and refactoring",
+      "Dependency injection and testability",
+      "Observer pattern",
+      "UML sequence diagram"
+    ],
+    "uses_prereqs": [
+      "P.1.2"
+    ]
+  },
+  {
+    "id": "P.4.4",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Compare the pros and cons of layered architecture, microservices architecture, and event-driven architecture. Which should a 5-person e-commerce startup choose, and why?\n(2) Write a complete quality attribute scenario (source, stimulus, environment, artifact, response, response measure) for \"at peak 1000 requests/second on the order-placement API, 99% of requests return within 300 ms,\" and list at least two architectural tactics to satisfy it.\n(3) A shopping cart service is deployed across two data centers. During a network partition, do you choose CP or AP? What do users see under each choice?\n(4) Write a short Architecture Decision Record (ADR): PostgreSQL vs. MongoDB for order data (context, decision, consequences).",
+    "answer": "(1) Layered architecture: simple structure, easy to understand and deploy, but layers are coupled in one deployment unit and hard to scale independently at large scale. Microservices: decomposed by business capability, independently deployable and scalable, flexible tech stacks, but introduces distributed complexity (network failures, data consistency, monitoring, operations) and requires mature DevOps. Event-driven: producers and consumers are loosely coupled, easy to scale and process asynchronously, but flows are scattered, hard to trace and debug, and provide only eventual consistency. A 5-person startup is advised to use a modular monolith (internally layered with clear business module boundaries): fast delivery and simple ops; when clear independent scaling needs emerge later, services can be extracted along module boundaries.\n(2) Source: user client; Stimulus: order-placement request; Environment: promotional peak, 1000 requests/s; Artifact: order service and its database; Response: request is processed and returns an order ID; Measure: 99th-percentile latency ≤ 300 ms, error rate < 0.1%. Tactics: stateless services + load balancer horizontal scaling; read caching for product and inventory info; offloading slow steps like inventory deduction to a message queue for async processing (returning \"processing\" first); database read-write splitting and connection pooling; rate limiting and graceful degradation to protect the critical path.\n(3) CP: during a partition, to preserve consistency, the minority side rejects writes, and users see \"temporarily unable to add to cart.\" AP: both sides continue accepting writes and users can operate normally, though the carts in the two data centers are temporarily inconsistent and are merged after partition recovery (e.g., set union, where deleted items might reappear). Shopping carts usually choose AP because revenue from availability outweighs the cost of brief inconsistency; payments and debits choose CP.\n(4) ADR-007 Order Storage. Context: orders consist of order headers and line items, requiring transactions (atomic inventory deduction and order creation), queries by user and time, and financial reporting; the team is familiar with SQL. Decision: use PostgreSQL, storing variable extension attributes in a JSONB column. Consequences: gains ACID transactions, foreign key constraints, and mature reporting queries; schema changes require migration scripts; single-node write capacity has an upper limit, which can later be scaled via partitioned tables or sharding by user.",
+    "covers": [
+      "Comparison of architectural styles",
+      "Quality attribute scenarios and architectural tactics",
+      "Distributed trade-offs (CAP)",
+      "Architecture Decision Records"
+    ],
+    "uses_prereqs": [
+      "P.4.3"
+    ]
+  },
+  {
+    "id": "P.4.5",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) The function classify_triangle(a, b, c) returns \"equilateral\", \"isosceles\", \"scalene\", or \"invalid\". Use equivalence class partitioning and boundary value analysis to design at least 8 test cases, stating which class each represents.\n(2) Write 4 of them in pytest (using @pytest.mark.parametrize if desired), and explain the Arrange–Act–Assert structure.\n(3) For the statement if (a > 0 && b > 0) { … }, what are the minimum test inputs needed for statement coverage, branch coverage, condition coverage, and MC/DC respectively?\n(4) How should unit tests, integration tests, and end-to-end tests be distributed in the testing pyramid? What is a mock? What are the risks of overusing mocks?\n(5) A system has mean time between failures MTBF = 500 hours and mean time to repair MTTR = 2 hours; what is its availability? To reach 99.99% availability, what is the maximum downtime allowed per year?",
+    "answer": "(1) Valid classes: equilateral (3, 3, 3); isosceles in three positions (3, 3, 4), (3, 4, 3), (4, 3, 3); scalene (3, 4, 5). Invalid classes: side ≤ 0 such as (0, 4, 5), (−1, 4, 5); violates triangle inequality (1, 2, 5). Boundaries: sum of two sides equals the third side (1, 2, 3), should be classified as \"invalid\" (degenerate triangle); barely satisfies inequality (2, 2, 3).\n(2)\n```python\nimport pytest\n@pytest.mark.parametrize(\"a,b,c,expected\", [\n    (3, 3, 3, \"equilateral\"),\n    (3, 4, 3, \"isosceles\"),\n    (3, 4, 5, \"scalene\"),\n    (1, 2, 3, \"invalid\"),\n])\ndef test_classify(a, b, c, expected):\n    # Arrange: parameters are ready; Act: call the function under test\n    result = classify_triangle(a, b, c)\n    # Assert: check the result\n    assert result == expected\n```\n(3) Statement coverage: (1, 1), executing the statement inside if once. Branch coverage: (1, 1) for true, (−1, 1) for false. Condition coverage: each atomic condition takes both true and false, e.g., (1, −1) and (−1, 1) (note both cases make the overall decision false, so condition coverage does not guarantee branch coverage). MC/DC: (1, 1) → true; (−1, 1) → false, changing only a flips the outcome; (1, −1) → false, changing only b flips the outcome. 3 cases total.\n(4) Pyramid: a large base of fast, stable unit tests, a moderate layer of integration tests (real databases, interactions between services), and a small number of end-to-end tests covering key user flows (slow, brittle, high maintenance cost). A mock is a programmable test double replacing a real dependency to isolate the unit under test and simulate error conditions. Over-mocking couples tests to implementation details (breaking on refactoring), and mock behavior can diverge from the real dependency so all tests pass while production still breaks.\n(5) A = MTBF / (MTBF + MTTR) = 500/502 ≈ 99.60%. 99.99% means annual downtime of at most 0.0001 × 8760 h ≈ 0.876 h ≈ 52.6 minutes.",
+    "covers": [
+      "Test case design (equivalence classes, boundary values)",
+      "Unit testing",
+      "Coverage criteria",
+      "Testing strategy and mocking",
+      "Reliability metrics"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
+  },
+  {
+    "id": "P.4.6",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) What do \"continuing change\" and \"increasing complexity\" mean in Lehman's laws of evolution? Why does software need continuous refactoring?\n(2) Which refactoring technique addresses each of these code smells: Long Method, Duplicated Code, Long Parameter List, Divergent Change (one class modified for multiple reasons), and Shotgun Surgery (one change requires editing many classes)?\n(3) A team skipped tests and hardcoded configuration to meet a launch deadline. Classify this in the technical debt quadrant (reckless / prudent × deliberate / inadvertent) and propose an actionable repayment plan.\n(4) A function in untested legacy code needs modification—how do you change it safely? Explain characterization test, seam, and strangler fig pattern.\n(5) How do you safely deprecate an API called by many services?",
+    "answer": "(1) Continuing change: a software system in use must be continually adapted to its environment, or it becomes progressively less useful. Increasing complexity: as it is continually modified, its structure deteriorates and complexity rises unless work is dedicated to reducing it. Thus refactoring is not a one-time effort, but part of daily development to control entropy growth from evolution.\n(2) Long Method → Extract Function; Duplicated Code → Extract Function / Pull Up Method or extract a shared module; Long Parameter List → Introduce Parameter Object or pass the whole object; Divergent Change → split the class by reasons to change (Extract Class); Shotgun Surgery → move scattered logic into a single module (Move Function, Inline Class).\n(3) Knowingly taking a shortcut to hit a deadline is \"prudent and deliberate\" (if unaware of the importance of tests, it is \"reckless\"). Plan: register the debt in the backlog and estimate its cost; reserve a fixed ~15–20% of each iteration to pay it down; first add tests to the most frequently modified and critical modules, and extract hardcoded settings into config files or environment variables; mandate tests for new code (enforce coverage gates in CI); track impact via defect rates and change lead time.\n(4) First write characterization tests: do not judge correctness, just record current actual behavior as a safety net. Find seams: places where a dependency can be swapped without modifying callers (e.g., turning an inline new object into a passed parameter) to isolate dependencies in tests. Then make small modifications and refactorings under test protection. Strangler fig pattern: when replacing an entire legacy system, place a routing layer in front of it and take over features one by one with new implementations, letting the old system shrink until retirement without the risk of a big-bang rewrite.\n(5) Introduce a v2 endpoint while keeping v1 available; mark v1 as deprecated (docs, Deprecation / Sunset response headers, log warnings) and announce a sunset date; monitor v1 traffic and callers, proactively contacting remaining teams with migration guides or tooling; retire v1 only after traffic drops to 0 (or after the deadline with approval), optionally running brief \"rate-limiting / intentional failure\" brownout drills beforehand.",
+    "covers": [
+      "Laws of software evolution",
+      "Code smells and refactoring",
+      "Technical debt management",
+      "Safe modification of legacy code",
+      "API deprecation"
+    ],
+    "uses_prereqs": [
+      "P.4.1"
+    ]
+  },
+  {
+    "id": "P.5.1",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) From typing a URL in the browser address bar to displaying the page, what steps occur in order?\n(2) Write a minimal HTML + JavaScript page: an input box and a button that on click uses fetch to call GET /api/greet?name=… and displays the returned JSON's message on the page; then write the corresponding backend endpoint using Flask or Express.\n(3) What is the difference between GET and POST? Explain the meanings of status codes 200, 201, 301, 304, 400, 401, 403, 404, and 500. In REST style, what request should be sent to \"delete the article with id 5\"?\n(4) What is the difference between Cookie + server-side Session and JWT for login state? What is the same-origin policy? What problem does CORS solve?\n(5) List three methods to reduce first-screen load time.",
+    "answer": "(1) Parse URL → DNS lookup for IP (checking browser cache, OS cache, then recursive resolution) → establish TCP connection (plus TLS handshake for HTTPS) → send HTTP request → server processes and returns response → browser parses HTML to build DOM, parses CSS to build CSSOM, downloads and executes JS → constructs render tree, layout, paint, and displays the page.\n(2)\n```html\n<input id=\"name\"><button id=\"go\">Greet</button><p id=\"out\"></p>\n<script>\ndocument.getElementById(\"go\").onclick = async () => {\n  const name = encodeURIComponent(document.getElementById(\"name\").value);\n  const res = await fetch(`/api/greet?name=${name}`);\n  const data = await res.json();\n  document.getElementById(\"out\").textContent = data.message;\n};\n</script>\n```\n```python\nfrom flask import Flask, request, jsonify\napp = Flask(__name__)\n@app.get(\"/api/greet\")\ndef greet():\n    return jsonify(message=f\"Hello, {request.args.get('name', 'world')}!\")\n```\nUse textContent rather than innerHTML to avoid executing user input as HTML (XSS).\n(3) GET retrieves resources, should be safe and idempotent, passes parameters in the URL, and can be cached; POST submits data or creates resources, carries data in the request body, and is not idempotent. 200 OK; 201 Created; 301 Moved Permanently; 304 Not Modified (use cache); 400 Bad Request; 401 Unauthorized (unauthenticated); 403 Forbidden (authenticated without permission); 404 Not Found; 500 Internal Server Error. Delete article: DELETE /articles/5, returning 204 or 200 on success.\n(4) Session: the server stores session data and the Cookie only holds a session ID; it can be revoked anytime on the server, but requires shared session storage to scale horizontally. JWT: signed user info is handed directly to the client, making the server stateless and easy to scale, but tokens are hard to revoke before expiration and are larger. Same-origin policy: browsers forbid page scripts from reading responses from a different origin (any difference in protocol, domain, or port). CORS lets servers declare which origins may access across origins via headers like Access-Control-Allow-Origin.\n(5) Minify and bundle assets, and use modern image formats with lazy loading; use a CDN and HTTP caching (content-hashed filenames + long cache lifetimes); code splitting to load only JS needed for above-the-fold rendering and mark non-critical scripts defer / async; use server-side rendering or static generation for initial-view content.",
+    "covers": [
+      "End-to-end flow of a Web request",
+      "Basic frontend and backend development",
+      "HTTP and REST",
+      "Sessions, same-origin policy, and CORS",
+      "Frontend performance"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
+  },
+  {
+    "id": "P.5.2",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Compare the pros and cons of native development (Swift / Kotlin), cross-platform frameworks (Flutter, React Native), and desktop frameworks (Electron, Qt).\n(2) Write the Android Activity lifecycle callback order (onCreate, onStart, onResume, onPause, onStop, onDestroy). What happens when rotating the screen? How should UI state be preserved?\n(3) Write a counter UI in Jetpack Compose or Flutter: a text displaying the count and two buttons (+1 and Reset). Explain what \"state-driven UI\" means in declarative UI.\n(4) What constraints are unique to mobile platforms? Design a data synchronization strategy for an \"offline-capable to-do list.\"\n(5) Why do Electron apps have large bundle sizes and high memory usage? What security settings must be observed?",
+    "answer": "(1) Native: best performance and platform feel, immediate access to new OS APIs, but requires writing separate codebases for iOS and Android. Flutter: self-drawn rendering engine, single Dart codebase, consistent UI across platforms, larger binary size, platform features require plugins. React Native: uses JavaScript / React and native widgets, fast onboarding for Web teams, must handle bridge performance and compatibility issues. Electron: builds desktop apps with Web tech, fast development, but large size and high memory usage. Qt: C++ native performance and cross-platform, steeper learning curve, commercial licensing considerations.\n(2) Launch: onCreate → onStart → onResume; backgrounded: onPause → onStop; destroyed: onDestroy. Screen rotation is a configuration change, which by default destroys and recreates the Activity, losing state in ordinary member fields. Store UI state in a ViewModel (survives configuration changes), save small state needed after process death in onSaveInstanceState / SavedStateHandle, and persist durable data in a database.\n(3) Compose:\n```kotlin\n@Composable\nfun Counter() {\n    var count by rememberSaveable { mutableStateOf(0) }\n    Column {\n        Text(\"Count: $count\")\n        Button(onClick = { count++ }) { Text(\"+1\") }\n        Button(onClick = { count = 0 }) { Text(\"Reset\") }\n    }\n}\n```\nThe UI is a function \"state → UI\": code only describes what the interface looks like under the current state, and when state changes the framework automatically recomposes affected parts without manually locating and mutating widgets.\n(4) Constraints: unstable or disconnected networks, limited battery and cellular data, small memory, runtime permission requests, and the app can be killed by the OS at any time. Offline to-do: the local database is the single source of truth for reads and writes, and the UI only reads locally; every edit writes locally and records a pending sync operation (with timestamp or version); when online, upload in batches in the background and pull incremental server changes; resolve conflicts via last-write-wins or field-level merge (CRDTs for complex cases); schedule sync with WorkManager to run when network is available and charging.\n(5) Every Electron app bundles a full Chromium and Node.js runtime (installers often exceed 100 MB), and each window runs a separate renderer process. Security: disable nodeIntegration in renderer processes, enable contextIsolation and sandbox, expose only necessary APIs via contextBridge in preload scripts; do not load untrusted remote content; configure a Content Security Policy (CSP); validate parameters of IPC messages.",
+    "covers": [
+      "Client technology selection",
+      "App lifecycle and state preservation",
+      "Declarative UI",
+      "Offline support and synchronization",
+      "Desktop app size and security"
+    ],
+    "uses_prereqs": [
+      "P.1.1"
+    ]
+  },
+  {
+    "id": "P.5.3",
+    "level": "D2",
+    "time_min": 55,
+    "question": "(1) Write a GitHub Actions workflow: on every push to main, install Python dependencies, run tests, and build a Docker image if tests pass.\n(2) What are the differences among Continuous Integration, Continuous Delivery, and Continuous Deployment? What are blue-green deployment and canary release?\n(3) A service has a monthly availability SLO of 99.9%. Assuming a 30-day month, what is the monthly error budget in minutes? If 30 minutes have already been spent this month, how much remains? What should the team do once the budget is exhausted?\n(4) What are the three pillars of observability? Why is alerting based on SLO burn rate better than \"CPU usage > 80%\"?\n(5) Reproducible builds: to produce byte-for-byte identical artifacts from two builds of the same source code, what factors must be controlled? Why does it help detect tampered builds?\n(6) What do pip install --require-hashes and npm ci do respectively? What is an SBOM (Software Bill of Materials) used for?",
+    "answer": "(1)\n```yaml\nname: ci\non:\n  push:\n    branches: [main]\njobs:\n  test-and-build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - run: pip install -r requirements.txt\n      - run: pytest -q\n      - run: docker build -t myapp:${{ github.sha }} .\n```\nSubsequent steps run only if all preceding steps succeed.\n(2) Continuous Integration: developers frequently merge code into the main branch, with every merge automatically built and tested. Continuous Delivery: on top of CI, main is always in a releasable state, and deploying to production requires just a manual click. Continuous Deployment: changes passing all checks are automatically deployed to production without manual approval. Blue-green deployment: maintain two environments (old and new) simultaneously and switch traffic to go live, rolling back simply by switching back. Canary release: expose the new version to a small slice of traffic (e.g., 5%) first, and gradually expand after verifying metrics.\n(3) 30 × 24 × 60 × 0.1% = 43.2 minutes; 13.2 minutes remain. When the budget is exhausted, freeze new feature releases (allowing only bug fixes and reliability improvements) and shift engineering effort to stability until the next window or budget recovery.\n(4) Logs, metrics, traces. High CPU does not necessarily affect users (e.g., batch jobs running), nor does normal CPU mean users have no issues; SLO burn rate directly measures how fast user-experienced errors and latency consume the budget, e.g., paging on-call if 2% of the monthly budget is burned within 1 hour. This yields fewer, more accurate alerts, each tied to real user impact.\n(5) Control: timestamps (pinned via SOURCE_DATE_EPOCH), ordering of files and archive entries, build paths, locale and timezone settings, exact versions of compilers and toolchains, exact versions of all dependencies, and sources of randomness during builds (e.g., random seeds, ordering nondeterminism from parallel builds). Multiple independent parties can rebuild and compare hashes: if an official binary differs from an independent rebuild, the source, dependencies, environment, or build process still has discrepancies requiring investigation; a mismatch by itself does not prove malicious tampering.\n(6) --require-hashes requires every dependency to have a pinned version and hash, verifying after download and aborting on mismatch. npm ci installs strictly from package-lock.json (never modifying the lockfile and failing if it diverges from package.json) and verifies integrity fields. An SBOM lists all components, versions, and origins included in software; when a new vulnerability (like Log4Shell) appears, affected products can be quickly identified, and it also supports license compliance audits.",
+    "covers": [
+      "CI/CD pipelines",
+      "Release strategies",
+      "SLOs and error budgets",
+      "Observability and alerting",
+      "Reproducible builds",
+      "Dependency locking and SBOM"
+    ],
+    "uses_prereqs": [
+      "P.1.1",
+      "P.2.4"
+    ]
+  },
+  {
+    "id": "P.5.5",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Fixed-timestep game loop: physics runs at dt = 1/60 s driven by an accumulator. Three consecutive frames each take 25 ms in wall time; how many physics steps execute in each frame? How much remains in the accumulator after three frames? What is the rendering interpolation factor α? Why should physics use a fixed timestep, and how do you prevent the \"spiral of death\"?\n(2) Axis-aligned bounding boxes A: x ∈ [0, 2], y ∈ [0, 1]; B: x ∈ [1.5, 3], y ∈ [0.8, 2]. Determine whether they intersect; if so, find the minimum-penetration separation vector that pushes B out.\n(3) A character needs to be \"renderable, collidable, player-controlled, and animated.\" What problems arise with a deep inheritance tree (e.g., Character → Player → AnimatedPlayer)? How does a component / ECS architecture organize these capabilities? Why does ECS store components of the same type contiguously?\n(4) At a target of 60 fps, what is the budget per frame in milliseconds? If rendering takes 9 ms, physics 4 ms, and AI 2 ms, how much remains for gameplay logic and audio? What is the budget when targeting 120 fps?\n(5) Scene graph: parent node is at world coordinates (10, 0) rotated 90° counterclockwise; child node is at local position (2, 0) relative to parent with no extra rotation; grandchild node is at local position (0, 1) relative to child. Find the world coordinates of the child and grandchild.",
+    "answer": "(1) dt ≈ 16.67 ms. Frame 1: accumulator 25 → 1 step, 8.33 left; Frame 2: 8.33 + 25 = 33.33 → 2 steps, 0 left; Frame 3: 25 → 1 step, 8.33 ms left. 4 steps total across three frames, α = 8.33 / 16.67 = 0.5, so rendering interpolates by 0.5 between the previous and current physics states. A fixed timestep keeps physics integration stable and deterministic/reproducible (same inputs produce the same simulation, aiding netcode sync and replays); variable timesteps take huge steps during hitches, risking tunneling or numerical instability. Spiral of death: one slow frame → larger accumulator → more catch-up physics steps → next frame is even slower; prevent this by capping max steps per frame or clamping the accumulator and discarding excess (the game slows briefly instead of freezing).\n(2) x-overlap min(2, 3) − max(0, 1.5) = 0.5, y-overlap min(1, 2) − max(0, 0.8) = 0.2; both > 0, so they intersect. Minimum penetration is along y (0.2 < 0.5), and B's center is above A, so push B along +y by 0.2: separation vector (0, 0.2).\n(3) Deep inheritance locks capabilities into a rigid hierarchy: wanting an \"animated NPC not controlled by the player\" forces code duplication or awkward branches, leading to diamond inheritance, bloated base classes, and inability to add/remove capabilities at runtime. Component architecture makes an entity just an ID and splits capabilities into independent components (Transform, Render, Collider, PlayerInput, Animator) attached as needed; ECS puts logic into systems, each iterating over entities possessing a specific set of components (e.g., render system iterates Transform + Render). Storing components of the same type contiguously in arrays gives high cache hit rates during sequential system iteration and aids batching and parallelism—this is \"data-oriented\" design.\n(4) 60 fps: 1000 / 60 ≈ 16.67 ms, remaining 16.67 − 9 − 4 − 2 = 1.67 ms. 120 fps: approx. 8.33 ms.\n(5) A 90° counterclockwise rotation maps (x, y) to (−y, x). Child: (10, 0) + R(2, 0) = (10, 0) + (0, 2) = (10, 2). Grandchild inherits parent's rotation: (10, 2) + R(0, 1) = (10, 2) + (−1, 0) = (9, 2).",
+    "covers": [
+      "Fixed-timestep game loop",
+      "AABB collision detection and separation",
+      "Component / ECS architecture",
+      "Frame time budget",
+      "Scene graph transform hierarchy"
+    ],
+    "uses_prereqs": [
+      "F.1.1",
+      "M.4.1"
+    ]
+  }
 ]

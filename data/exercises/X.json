@@ -1,160 +1,160 @@
 [
- {
-  "id": "X.1.3",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 一个典型的自动驾驶软件栈可以分成感知、定位、预测、规划、控制五个模块。分别写出每个模块的输入和输出。\n(2) 摄像头、激光雷达、毫米波雷达各自的优势和短板是什么？为什么要做传感器融合？用一句话说明卡尔曼滤波在融合中做了什么。\n(3) 车速 72 km/h，系统从发现障碍到开始制动的总延迟为 0.5 s，制动减速度为 6 m/s²。从发现障碍到停下，车共行驶多少米？\n(4) 纯追踪（pure pursuit）控制：轴距 L = 2.5 m，预瞄距离 l_d = 8 m，预瞄点在车辆坐标系中的横向偏移 y = 1.2 m。曲率 κ = 2y / l_d²，前轮转角 δ = arctan(L·κ)。求 κ 和 δ（单位：度）。\n(5) ISO 26262（功能安全）和 ISO 21448（SOTIF，预期功能安全）分别针对什么问题？为什么单靠“实车累计里程”不足以证明安全，还需要仿真和基于场景的测试？",
-  "answer": "(1) 感知：输入传感器原始数据（图像、点云、雷达回波），输出检测到的目标（位置、尺寸、类别、速度）、车道线、可行驶区域。定位：输入 GNSS/IMU/轮速计、激光或视觉特征与高精地图，输出车辆在地图中的位姿。预测：输入目标的历史轨迹和地图上下文，输出其他交通参与者未来几秒的轨迹（常带多种可能和概率）。规划：输入定位、预测结果、地图和导航目标，输出一条满足交规、舒适、无碰撞的参考轨迹（路径 + 速度）。控制：输入参考轨迹和当前车辆状态，输出方向盘转角、油门、制动指令。\n(2) 摄像头：有颜色和纹理，能识别交通灯和标志，成本低；但测距差，受光照和天气影响大。激光雷达：测距精确、三维结构好；成本较高，雨雾中性能下降，没有颜色。毫米波雷达：直接测速度（多普勒）、雨雾中稳定、探测距离远；分辨率低、难分类。融合可以互补短板，并在单一传感器失效时保留冗余。卡尔曼滤波按各个测量的不确定性（协方差）加权，把运动模型的预测和多个传感器的观测合成一个更准确的状态估计。\n(3) v = 72/3.6 = 20 m/s。延迟段：20 × 0.5 = 10 m；制动段：v²/(2a) = 400/12 ≈ 33.33 m；共约 43.33 m。\n(4) κ = 2 × 1.2 / 64 = 0.0375 m⁻¹（转弯半径约 26.7 m）；δ = arctan(2.5 × 0.0375) = arctan(0.09375) ≈ 5.36°。\n(5) ISO 26262 针对电子电气系统的故障（硬件随机失效、软件和设计上的系统性错误），要求通过危害分析定级（ASIL），并按等级落实开发流程和安全机制。SOTIF 针对系统没有故障、但功能本身存在不足的情况，例如感知算法在逆光或罕见场景下误判，以及驾驶员可合理预见的误用。实车里程不足的原因：危险事件极其稀少，要达到统计上足够的置信度需要的里程数大到不现实；而且大部分里程是平淡路况，覆盖不到边缘场景。所以要用仿真批量生成和变异关键场景（cut-in、鬼探头、恶劣天气），配合场地测试和基于场景的覆盖度论证。",
-  "covers": [
-   "自动驾驶软件栈",
-   "传感器融合",
-   "停车距离与时延",
-   "路径跟踪控制",
-   "安全标准与验证"
-  ],
-  "uses_prereqs": [
-   "M.3.1",
-   "M.6.1"
-  ]
- },
- {
-  "id": "X.2.1",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 用 Needleman–Wunsch 全局比对序列 GATC 和 GAC，打分：匹配 +1，错配 −1，空位 −1。写出动态规划矩阵、最优得分和一个最优比对。\n(2) BLAST 为什么比对整个数据库做动态规划快得多？它报告的 E 值是什么意思？同一条查询序列换到大 10 倍的数据库上，同样得分的命中 E 值怎么变？\n(3) 用隐马尔可夫模型（HMM）识别基因组中的 CpG 岛：隐状态、观测、发射概率、转移概率分别是什么？用哪个算法求最可能的状态序列？\n(4) 差异表达分析中 5 个基因的 p 值为 0.002、0.012、0.024、0.045、0.30。分别用 Bonferroni 校正（α = 0.05）和 Benjamini–Hochberg 方法（FDR q = 0.05）判断哪些显著，并解释两种方法控制的错误率有何不同。\n(5) 用 k = 3 的 de Bruijn 图组装短读：读段为 ATGG、TGGC、GGCA。写出所有 3-mer、图中的节点（2-mer）和边，并给出组装出的序列。",
-  "answer": "(1) 行为 GATC 的前缀（含空），列为 GAC 的前缀：\n      -   G   A   C\n  -   0  −1  −2  −3\n  G  −1   1   0  −1\n  A  −2   0   2   1\n  T  −3  −1   1   1\n  C  −4  −2   0   2\n最优得分为 2，比对为 GATC / GA-C（三个匹配 +3，一个空位 −1）。\n(2) BLAST 先在查询中取短的种子词，用索引在数据库中快速找到精确或高分命中，再只在这些位置向两侧延伸、打分，避免了对每条库序列做完整的 O(mn) 动态规划。代价是它是启发式算法，可能漏掉没有种子命中的弱相似。E 值是在同样大小的随机数据库中，期望偶然出现得分不低于该值的命中数，越小越可信。E ≈ K·m·n·e^(−λS) 与数据库长度 n 成正比，数据库大 10 倍，E 值约大 10 倍。\n(3) 隐状态：每个位置“在 CpG 岛内 / 不在岛内”（细化模型可为 A+、C+、G+、T+、A−…八个状态）。观测：碱基序列 A/C/G/T。发射概率：岛内 C、G 比例高、CG 二核苷酸多；岛外 CG 少。转移概率：岛内与岛外之间切换的概率，以及在同一区域内继续停留的概率。用 Viterbi 算法（动态规划）求最可能状态路径；如要每个位置在岛内的后验概率，用前向-后向算法。\n(4) Bonferroni 阈值 0.05/5 = 0.01：只有 0.002 显著。BH：排序后第 k 个与 k/5 × 0.05 比较，阈值依次为 0.01、0.02、0.03、0.04、0.05；0.002 ≤ 0.01，0.012 ≤ 0.02，0.024 ≤ 0.03，0.045 > 0.04，0.30 > 0.05；满足条件的最大 k = 3，所以前三个显著。Bonferroni 控制族错误率（至少出现一个假阳性的概率），很保守；BH 控制错误发现率（宣布显著的结果中假阳性的期望比例），在成千上万个基因同时检验时检出力高得多。\n(5) 3-mer：ATG、TGG、GGC、GCA（重复的只保留一条边）。节点：AT、TG、GG、GC、CA。边：AT→TG（ATG）、TG→GG（TGG）、GG→GC（GGC）、GC→CA（GCA）。沿欧拉路径走一遍，得到 ATGGCA。",
-  "covers": [
-   "序列比对动态规划",
-   "BLAST 与 E 值",
-   "HMM 序列标注",
-   "多重检验校正",
-   "基因组组装"
-  ],
-  "uses_prereqs": [
-   "F.1.2",
-   "M.6.1"
-  ]
- },
- {
-  "id": "X.2.2",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 某股票价格依次为 100、110、99。分别计算两期的简单收益率和对数收益率，以及整段的对数收益率。为什么建模时常用对数收益率？\n(2) 两只资产各投 50%：期望年收益 8% 和 12%，年波动率 10% 和 20%，相关系数 0.2。求组合的期望收益和波动率。和两只资产波动率的加权平均相比，说明分散化的作用。\n(3) 一个 100 万元的组合，日收益近似正态，均值取 0，日波动率 2%。求 99% 置信水平下的一日参数法 VaR（z₀.₉₉ ≈ 2.33）。VaR 有哪些局限？\n(4) 单期二叉树：股票现价 100，下一期上涨到 120 或下跌到 80，无风险利率取 0。求执行价为 100 的欧式看涨期权价格，并说明风险中性概率怎么来。\n(5) 回测交易策略时，举出三种常见偏差及避免方法。",
-  "answer": "(1) 简单收益：110/100 − 1 = 10%；99/110 − 1 = −10%。对数收益：ln(1.1) ≈ 0.0953；ln(0.9) ≈ −0.1054；整段 ln(99/100) ≈ −0.0101，正好等于两期对数收益之和。对数收益率在时间上可以直接相加，便于多期累计和统计建模；价格服从几何布朗运动时对数收益近似正态；而简单收益 +10%、−10% 相加为 0，会误以为没有亏损。\n(2) 期望收益 = 0.5 × 8% + 0.5 × 12% = 10%。方差 = 0.5² × 0.1² + 0.5² × 0.2² + 2 × 0.5 × 0.5 × 0.2 × 0.1 × 0.2 = 0.0025 + 0.01 + 0.002 = 0.0145，波动率 ≈ 12.04%。两只资产波动率的加权平均为 15%；因为相关系数小于 1，组合波动率低于加权平均，这就是分散化的作用。\n(3) VaR = 2.33 × 2% × 1,000,000 = 46,600 元：在正常市场下，一天内损失超过 46,600 元的概率约为 1%。局限：没有说明超过 VaR 时会亏多少（尾部风险，可以用 ES/CVaR 补充）；正态假设低估了厚尾和极端事件；依赖历史波动率；对非线性头寸（期权）近似较差；不满足次可加性，分散化后的 VaR 可能反而更大。\n(4) 构造股票和无风险资产的组合复制期权，可以推出风险中性概率 q = (1 + r − d)/(u − d) = (1 − 0.8)/(1.2 − 0.8) = 0.5。到期收益：上涨 120 − 100 = 20，下跌 0。期权价格 = [0.5 × 20 + 0.5 × 0]/(1 + 0) = 10。q 不是真实的上涨概率，而是使股票的折现期望价格等于现价的概率，定价由无套利条件决定。\n(5) 前视偏差：特征必须只使用当时已知的信息，按时间划分训练/测试。幸存者偏差：保留退市或失败样本，使用当时可得的完整标的集合。数据窥探/多重尝试：把选择策略的过程也纳入验证，保留独立的样本外测试，报告尝试次数并考虑交易成本；样本外成功也不保证未来收益。",
-  "covers": [
-   "收益率",
-   "组合风险",
-   "VaR",
-   "风险中性定价",
-   "回测偏差"
-  ],
-  "uses_prereqs": [
-   "M.6.2",
-   "M.3.1"
-  ]
- },
- {
-  "id": "X.2.3",
-  "level": "D2",
-  "time_min": 40,
-  "question": "(1) 学校想用学习平台的点击数据预测哪些学生可能挂科，并提前干预。列出至少三条伦理或隐私上要注意的问题，以及对应的做法。\n(2) 贝叶斯知识追踪（BKT）：某学生掌握某知识点的先验 P(L₀) = 0.3，学习概率 T = 0.1，失误 s = 0.1，猜对 g = 0.2。他答对了一题。求他答对的概率、观察到答对后的掌握概率，以及进入下一题前的掌握概率。\n(3) 项目反应理论（IRT）两参数模型 P(答对) = 1/(1 + e^(−a(θ − b)))。题目区分度 a = 1.25，难度 b = −0.2，学生能力 θ = 0.6。求答对概率。a 增大时曲线怎样变化？\n(4) 要评估一个新的智能辅导系统是否提高成绩。为什么不能直接比较“自愿使用的学生”和“没用的学生”？如果按班级而不是按学生随机分组，叫什么设计？为什么常这样做？分析时要注意什么？\n(5) 智能辅导系统（ITS）通常由哪四个部分组成？各负责什么？",
-  "answer": "(1) 隐私与知情同意：告知学生采集了什么数据、用于什么目的，只采集需要的数据，并遵守 FERPA、GDPR 等规定。偏见与公平：模型可能对某些群体（如第一代大学生、非母语学生）的误报率更高，要分群体评估误差。标签与自我实现：被标为“高风险”可能影响教师态度和学生的自我认知，因此预测结果只作为支持性干预的依据，不用于惩罚或分流。可解释与申诉：学生和教师应能了解预警的依据并提出异议。数据安全：控制访问权限、去标识化，并规定保存期限。\n(2) P(答对) = P(L)(1 − s) + (1 − P(L))g = 0.3 × 0.9 + 0.7 × 0.2 = 0.41。后验 P(L | 答对) = 0.27/0.41 ≈ 0.6585。学习转移：P(L₁) = 0.6585 + (1 − 0.6585) × 0.1 ≈ 0.6927。\n(3) a(θ − b) = 1.25 × 0.8 = 1.0，P = 1/(1 + e^(−1)) ≈ 0.731。a 越大，曲线在 θ = b 附近越陡，题目越能区分能力略高于和略低于 b 的学生。\n(4) 自愿使用者本身可能更有动机、基础更好，存在选择偏差，成绩差异不能归因于系统。按班级随机叫整群随机（cluster-randomized）设计。原因：系统常常以班级为单位部署；同班学生会互相交流，按个人随机会造成组间“污染”。分析时要用多层模型或聚类稳健标准误，考虑班内相关（ICC），不能把学生当作独立样本；有效样本量比学生人数小，需要足够多的班级。\n(5) 领域模型：表示要教的知识和技能、解题步骤。学生模型：估计学生当前掌握了哪些知识（例如用 BKT）、常见错误。教学模型：根据学生模型决定下一步做什么，如给提示、选题、反馈。用户界面：呈现问题、接收作答、展示反馈。",
-  "covers": [
-   "学习分析伦理",
-   "知识追踪",
-   "项目反应理论",
-   "教育实验设计",
-   "智能辅导系统结构"
-  ],
-  "uses_prereqs": [
-   "M.6.2"
-  ]
- },
- {
-  "id": "X.2.4",
-  "level": "D2",
-  "time_min": 40,
-  "question": "(1) 阅读下面的 FHIR 资源，回答：这是什么资源类型？测的是什么、用的是哪个编码体系？数值和单位是多少？属于哪位患者？\n{\"resourceType\": \"Observation\", \"status\": \"final\", \"code\": {\"coding\": [{\"system\": \"http://loinc.org\", \"code\": \"2339-0\", \"display\": \"Glucose [Mass/volume] in Blood\"}]}, \"subject\": {\"reference\": \"Patient/123\"}, \"effectiveDateTime\": \"2026-03-01T08:30:00Z\", \"valueQuantity\": {\"value\": 6.1, \"unit\": \"mmol/L\"}}\n(2) ICD-10、SNOMED CT、LOINC 分别主要用于编码什么？各举一个使用场景。\n(3) 某筛查试验灵敏度 90%，特异度 95%，人群患病率 2%。求阳性预测值（PPV）。结果说明了什么？\n(4) 要把一批电子病历交给外部团队做研究，按 HIPAA，有哪两种去标识化路径？列出至少五类需要移除的标识符。去标识化之后还有什么风险？\n(5) 一个在 A 医院开发的败血症预警模型，内部验证 AUC = 0.85，准备在 B 医院使用。为什么必须做外部验证？验证时除了 AUC 还应看什么？",
-  "answer": "(1) Observation（观察或检验结果），状态为 final。测的是血液葡萄糖浓度，编码体系为 LOINC，代码 2339-0。数值 6.1 mmol/L，测量时间 2026-03-01 08:30（UTC）。属于 Patient/123 这位患者（通过引用指向 Patient 资源）。\n(2) ICD-10：疾病和诊断的分类编码，用于病案首页、医保结算、死因统计和流行病学统计。SNOMED CT：细粒度的临床术语体系，可以表达症状、诊断、操作、身体部位及其之间的关系，用于电子病历中的临床记录和临床决策支持。LOINC：检验项目和临床观察的名称编码，用于在不同医院、实验室之间交换和汇总检验结果（例如“血糖”到底指哪种标本和方法）。\n(3) 设 10,000 人：患者 200 人，真阳性 180；非患者 9,800 人，假阳性 490。PPV = 180/(180 + 490) ≈ 26.9%。说明在低患病率人群中，即使灵敏度和特异度都不低，大部分阳性也是假阳性，阳性结果需要确认性检查，不能直接诊断。\n(4) 两种路径：安全港（Safe Harbor），移除规定的 18 类标识符；专家判定（Expert Determination），由统计专家评估再识别风险足够低。标识符举例：姓名；比州小的地理区划（街道地址、邮编的大部分）；与个人直接相关的日期（出生、入院、出院日期，年份除外）；电话号码、电子邮箱；社保号、病历号、医保号；设备序列号、IP 地址、URL；人脸照片、指纹等生物特征。剩余风险：准标识符（年龄、性别、罕见病、地区）组合后仍可能再识别；临床自由文本中可能藏有姓名；与外部数据链接也可能识别个人。所以还需要数据使用协议和访问控制。\n(5) 两家医院的患者构成、诊疗流程、检验频率、编码习惯和电子病历系统不同（数据集偏移），模型可能学到了 A 医院特有的模式，换到 B 医院性能下降。除了区分度 AUC，还应看：校准（预测风险与实际发生率是否一致，例如看校准曲线）；在选定阈值下的灵敏度、PPV 和每天的报警次数（报警疲劳）；各亚群的表现是否公平；临床效用（决策曲线分析）；上线后要持续监控性能漂移。",
-  "covers": [
-   "FHIR 数据结构",
-   "医学术语与编码体系",
-   "诊断试验指标",
-   "去标识化与隐私",
-   "临床模型外部验证"
-  ],
-  "uses_prereqs": [
-   "D.1.1"
-  ]
- },
- {
-  "id": "X.2.5",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) 为什么不能直接用经纬度坐标差（单位：度）计算距离或面积？Web Mercator 投影在高纬度地区有什么问题？做面积统计时应该选什么类型的投影？\n(2) 用 Haversine 公式计算北京（39.90°N, 116.40°E）到上海（31.23°N, 121.47°E）的大圆距离（地球半径取 6371 km）。\n(3) 有一个诊所点位文件和一个行政区多边形文件，要统计每个区有多少家诊所。用 GeoPandas 写出关键步骤，并说明事先要检查什么。\n(4) 4 个区域排成一行（1–2–3–4），相邻的区域互为邻居，空间权重取 0/1（不做行标准化）。观测值 x = (1, 2, 3, 4)。计算全局 Moran's I，和空间随机时的期望值 −1/(n − 1) 比较，说明是正还是负空间自相关。",
-  "answer": "(1) 经度一度对应的地面距离随纬度变化（约 111 km × cos 纬度），在赤道约 111 km，在 60° 纬度只有一半左右，所以“度”不是均匀的长度单位，面积就更不准。Web Mercator 是保角投影，形状局部正确，但面积随纬度急剧放大（格陵兰看起来和非洲差不多大），不适合比较面积和距离。面积统计应选等积投影（如 Albers、Lambert 等积），或使用当地合适的投影坐标系（如对应的 UTM 带）。\n(2) Δφ = 8.67°，Δλ = 5.07°。h = sin²(Δφ/2) + cos φ₁ cos φ₂ sin²(Δλ/2)，d = 2R·arcsin(√h) ≈ 1067 km。\n(3) clinics = gpd.read_file(\"clinics.geojson\")；districts = gpd.read_file(\"districts.shp\")；先检查两者的 CRS，不同则用 clinics = clinics.to_crs(districts.crs) 统一；joined = gpd.sjoin(clinics, districts, how=\"inner\", predicate=\"within\")；counts = joined.groupby(\"district_name\").size()，再与 districts 合并，没有诊所的区补 0。要检查：坐标系是否一致；几何是否有效（自相交多边形可用 make_valid 或 buffer(0) 修复）；落在边界上或区外的点如何处理；有没有重复点位。\n(4) 均值 2.5，离差 z = (−1.5, −0.5, 0.5, 1.5)，Σz² = 5。权重之和 S₀ = 6（3 对邻居，每对两个方向）。ΣΣ wᵢⱼ zᵢ zⱼ = 2 × (0.75 − 0.25 + 0.75) = 2.5。I = (n / S₀) × 2.5 / 5 = (4/6) × 0.5 = 1/3 ≈ 0.333。期望值 −1/3，I 明显更大，是正空间自相关：相邻区域的值相近（从小到大依次排列）。",
-  "covers": [
-   "地图投影",
-   "球面距离",
-   "空间连接",
-   "全局空间自相关（Moran's I）"
-  ],
-  "uses_prereqs": [
-   "D.3.1"
-  ]
- },
- {
-  "id": "X.3.1",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 单个量子比特初态 |0⟩，经过 Hadamard 门 H = (1/√2)[[1, 1], [1, −1]]。写出末态，以及在计算基下测得 0 和 1 的概率。再作用一次 H，结果是什么？\n(2) 两个量子比特初态 |00⟩，先对第一个比特作用 H，再以第一个比特为控制位作用 CNOT。写出每一步的态。测量两个比特，可能得到哪些结果、概率各多少？这个末态为什么不能写成两个单比特态的张量积？\n(3) Grover 搜索：N = 4 个元素中有 1 个目标（设为第 3 个）。从均匀叠加态出发，作用一次“预言机 + 关于平均值的反射”。逐步写出四个振幅，并求测得目标的概率。\n(4) 为什么量子门必须是幺正矩阵？用线性论证说明为什么不存在能复制任意未知量子态的操作（不可克隆定理）。\n(5) 三比特重复码 |0⟩ → |000⟩，|1⟩ → |111⟩，用于纠正单个比特翻转（X 错误）。测量 Z₁Z₂ 和 Z₂Z₃ 两个校验量，写出四种校验结果分别对应的错误位置和纠正操作。为什么测量校验量不会破坏被编码的叠加态？",
-  "answer": "(1) H|0⟩ = (|0⟩ + |1⟩)/√2，测得 0 和 1 的概率各为 |1/√2|² = 1/2。再作用一次：H² = I，回到 |0⟩，测量必得 0。这说明叠加不是“随机混合”，振幅可以发生干涉。\n(2) H 之后：(|0⟩ + |1⟩)/√2 ⊗ |0⟩ = (|00⟩ + |10⟩)/√2；CNOT 之后：(|00⟩ + |11⟩)/√2（Bell 态）。测量结果 00 和 11 各占概率 1/2，01 和 10 的概率为 0，两个比特的结果总是相同。若能写成 (a|0⟩ + b|1⟩) ⊗ (c|0⟩ + d|1⟩)，则 ac = bd = 1/√2，但 ad = bc = 0，于是 a、d 中至少有一个为 0，与 ac ≠ 0、bd ≠ 0 矛盾，所以这是纠缠态。\n(3) 初始：每个振幅 1/2，即 (1/2, 1/2, 1/2, 1/2)。预言机翻转目标的符号：(1/2, 1/2, −1/2, 1/2)。平均值 = (1/2 × 3 − 1/2)/4 = 1/4。关于平均值反射 a → 2 × 平均 − a：非目标 2/4 − 1/2 = 0，目标 2/4 + 1/2 = 1，结果为 (0, 0, 1, 0)。测得目标的概率为 1，只需一次迭代；一般情况下大约需要 (π/4)√N 次迭代。\n(4) 量子态的总概率（向量的范数）必须保持为 1，而封闭系统的演化是可逆的，保持内积和范数的线性变换正是幺正变换（U†U = I）。不可克隆：假设存在 U 使 U|ψ⟩|0⟩ = |ψ⟩|ψ⟩ 对所有 |ψ⟩ 成立。取 |0⟩ 和 |1⟩，则 U|0⟩|0⟩ = |00⟩，U|1⟩|0⟩ = |11⟩。对 |+⟩ = (|0⟩ + |1⟩)/√2，由线性得 U|+⟩|0⟩ = (|00⟩ + |11⟩)/√2，而克隆要求得到 |+⟩|+⟩ = (|00⟩ + |01⟩ + |10⟩ + |11⟩)/2，二者不相等，矛盾。（也可以用内积论证：幺正变换保内积，要求 ⟨ψ|φ⟩ = ⟨ψ|φ⟩²，所以只能克隆彼此正交或相同的态。）\n(5) 校验结果 (Z₁Z₂, Z₂Z₃)：(+1, +1) 无错误，不操作；(−1, +1) 第 1 位翻转，对第 1 位作用 X；(−1, −1) 第 2 位翻转，对第 2 位作用 X；(+1, −1) 第 3 位翻转，对第 3 位作用 X。校验量只比较比特之间是否相同，不测量每个比特本身是 0 还是 1；对 α|000⟩ + β|111⟩ 及其单比特翻转版本，两个分量给出相同的校验结果，所以测量不会区分 α 和 β 所在的分量，叠加的系数得以保留。",
-  "covers": [
-   "量子态与测量",
-   "纠缠与 Bell 态",
-   "Grover 算法",
-   "幺正性与不可克隆",
-   "量子纠错入门"
-  ],
-  "uses_prereqs": [
-   "M.3.1",
-   "M.6.1"
-  ]
- },
- {
-  "id": "X.3.2",
-  "level": "D2",
-  "time_min": 40,
-  "question": "(1) 区块链中每个区块头都包含上一个区块的哈希。有人修改了第 k 个区块里的一笔交易，会发生什么？为什么篡改越早的区块越难？\n(2) 工作量证明（PoW）要求区块头哈希的前 20 位二进制全是 0。假设哈希输出均匀随机，期望要尝试多少次？算力为每秒 100 万次哈希时，期望需要多久？全网算力翻倍后，系统怎样保持出块间隔稳定？\n(3) 什么是 51% 攻击？攻击者能做什么、不能做什么？为什么交易所常要求等待若干个确认？和 PoW 相比，权益证明（PoS）靠什么约束验证者作恶？\n(4) 用伪代码写一个简单的托管（escrow）合约：买家存入款项；买家确认收货后，卖家可以提取。说明为什么要按“检查—修改状态—外部调用”的顺序写，以及顺序写反会出现什么问题。\n(5) 一个区块里有 1024 笔交易，组织成 Merkle 树。轻节点要验证某笔交易在区块中，需要哪些数据？证明中包含多少个哈希？",
-  "answer": "(1) 修改交易后，第 k 个区块的 Merkle 根和区块哈希都会变，第 k+1 个区块中记录的“上一区块哈希”就对不上，链从第 k 个区块处断开；要让篡改被接受，必须重新计算第 k 个及之后所有区块（在 PoW 中，要重新完成这些区块的工作量），并且追上、超过诚实链的累计工作量。区块越早，后面需要重做的区块越多，所以越难。\n(2) 每次尝试成功的概率为 2⁻²⁰，期望尝试次数 2²⁰ = 1,048,576 次；在每秒 10⁶ 次的算力下，期望约 1.05 秒（实际耗时服从指数分布，波动很大）。系统定期根据最近一段时间的实际出块速度调整难度目标：算力翻倍，就把目标调得更难（大约多要求 1 位前导零，或把目标值减半），出块间隔回到设计值（比特币约为 10 分钟，每 2016 个区块调整一次）。\n(3) 攻击者掌握超过一半的算力，就能比诚实网络更快地延长一条私下的链，然后公布它以替换公开链。可以做的事：双花（先付款并得到商品，再用不包含这笔付款的长链替换），审查或排除特定交易。不能做的事：伪造别人的签名、花别人的钱，凭空增发超出规则的币（违反规则的区块会被其他节点拒绝）。确认数越多，攻击者要追上的区块越多，在算力少于一半时成功概率随确认数指数下降，所以大额交易要等更多确认。PoS 中验证者需要质押代币，作恶（例如对同一高度签署两个冲突的区块）会被罚没质押，用经济损失约束行为，而不是靠消耗电力。\n(4) 伪代码：\nstate: buyer, seller, amount, deposited = false, confirmed = false, paid = false\ndeposit(): require(caller == buyer and not deposited and value == amount); deposited = true\nconfirm(): require(caller == buyer and deposited); confirmed = true\nwithdraw(): require(caller == seller and confirmed and not paid); paid = true; transfer(seller, amount)\n顺序：先用 require 检查前提，再修改状态（paid = true），最后才做外部转账。如果先转账、后改状态，转账会调用接收方的代码，接收方可以在状态更新之前再次调用 withdraw（重入），通过检查后被重复支付。先改状态，第二次调用时 not paid 不成立，就会被拒绝。也可以再加重入锁，或者改成“记账后由对方自己提取”的模式。\n(5) 需要：区块头（其中含 Merkle 根）、这笔交易（或它的哈希），以及从该叶子到根的路径上每一层的兄弟节点哈希（Merkle 证明）。1024 = 2¹⁰，树高 10 层，所以证明包含 10 个哈希。轻节点从叶子开始依次与兄弟哈希拼接、计算哈希，最后与区块头中的 Merkle 根比较是否相同，不需要下载整个区块。",
-  "covers": [
-   "哈希链与防篡改",
-   "工作量证明与难度调整",
-   "共识安全与确认",
-   "智能合约安全写法",
-   "Merkle 证明"
-  ],
-  "uses_prereqs": [
-   "C.1.1",
-   "P.2.2"
-  ]
- },
- {
-  "id": "X.3.3",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 用物理信息神经网络（PINN）求解 u'(t) = −k·u(t)，u(0) = 1，t ∈ [0, 2]，k 已知。网络为 u_θ(t)。写出损失函数（残差项和初值项各是什么、在哪些点上计算），并说明导数 u_θ'(t) 是怎么得到的。\n(2) 神经 ODE 用 dh/dt = f_θ(h, t) 描述隐藏状态的连续演化。训练时用伴随方法计算梯度，相比直接对 ODE 求解器的每一步反向传播，它在内存上有什么好处？代价是什么？\n(3) 残差网络的一层 h_{n+1} = h_n + f(h_n)。它和求解 ODE 的显式 Euler 方法有什么对应关系？步长是多少？\n(4) 反问题：观测到 u(0) = 1、u(1) = 0.6、u(2) = 0.37，已知 u(t) = e^{−kt}。取对数后用过原点的最小二乘估计 k。如果数据噪声很大，或者要从少量观测中估计一个函数（而不是一个参数），会出现什么问题？通常怎么处理？\n(5) 神经算子（例如 Fourier Neural Operator）学的是什么映射？和普通的“输入向量 → 输出向量”神经网络相比有什么特点？把这类代理模型用于科学计算时，应该怎样验证它？",
-  "answer": "(1) 在 [0, 2] 上取一批配点 t₁…t_N（可以是随机的或均匀的），L(θ) = (1/N) Σᵢ (u_θ'(tᵢ) + k·u_θ(tᵢ))² + λ·(u_θ(0) − 1)²。第一项要求网络在配点上满足方程（物理残差），第二项要求满足初值，λ 平衡两项的权重；如果还有观测数据，可以再加一项数据拟合误差。u_θ'(t) 由自动微分对网络输出关于输入 t 求导得到（不是有限差分），并且对 θ 求梯度时要穿过这个导数再反传一次。\n(2) 直接反传要保存求解器每一个中间步的激活，内存随步数线性增长。伴随方法在反向时从终点出发，求解一个伴随 ODE，同时把状态沿时间倒着重新积分出来，只需常数级的内存（与步数无关）。代价：反向时要再解一次 ODE，计算量更大；倒着重新积分的状态与前向的不完全相同，会带来数值误差，对刚性或混沌系统可能不稳定；自适应步长还会让训练时间难以预测。\n(3) 显式 Euler：h(t + Δt) ≈ h(t) + Δt·f(h(t))。残差层就是 Δt = 1 的一步 Euler，层数对应时间步；神经 ODE 可以看作层数趋于无穷、步长趋于 0 的极限。\n(4) ln u = −k t：t = 0、1、2 对应 ln u = 0、−0.511、−0.994。k = −Σ tᵢ ln uᵢ / Σ tᵢ² = (0.511 + 2 × 0.994)/(1 + 4) ≈ 2.499/5 ≈ 0.50。问题：反问题常常是不适定的，解不唯一或对噪声敏感，小的数据误差会放大成参数的大误差；要从少量观测中估计整个函数（如空间变化的系数），未知量比数据多。处理：加入正则化（Tikhonov、平滑或稀疏先验）、用贝叶斯方法给出不确定性；增加或设计更有信息量的观测；利用物理约束缩小解空间；在合成数据上检验能否恢复已知的真值。\n(5) 神经算子学习的是函数到函数的映射，例如从初始条件或系数场 a(x) 映射到 PDE 的解 u(x)，而不是固定长度向量之间的映射。特点：一次训练可以用于整个参数族的问题；在一定程度上与离散分辨率无关（FNO 在傅里叶空间做积分核运算，可以在不同网格上求值）；推理比传统数值求解快几个数量级。验证：在训练分布之外的参数和初边值上测试（外推往往是短板）；与高精度数值求解器比较误差，包括误差随时间的累积；检查守恒律（质量、能量）和边界条件是否满足；关注下游真正关心的量（如峰值、通量）而不只是平均误差；报告不确定性，并保留回退到数值求解器的机制。",
-  "covers": [
-   "物理信息神经网络",
-   "神经 ODE 与伴随方法",
-   "残差网络与 Euler 法",
-   "反问题与正则化",
-   "神经算子与验证"
-  ],
-  "uses_prereqs": [
-   "M.1.3",
-   "M.3.1"
-  ]
- }
+  {
+    "id": "X.1.3",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) A typical autonomous driving software stack is divided into five modules: perception, localization, prediction, planning, and control. State the inputs and outputs of each module.\n(2) What are the respective strengths and weaknesses of cameras, LiDAR, and millimeter-wave radar? Why perform sensor fusion? Explain in one sentence what a Kalman filter does in fusion.\n(3) A vehicle travels at 72 km/h, total system latency from obstacle detection to braking onset is 0.5 s, and braking deceleration is 6 m/s². How many meters does the vehicle travel from obstacle detection to a complete stop?\n(4) Pure pursuit control: wheelbase L = 2.5 m, lookahead distance l_d = 8 m, lateral offset of lookahead point in the vehicle frame y = 1.2 m. Curvature κ = 2y / l_d², front-wheel steering angle δ = arctan(L·κ). Find κ and δ (in degrees).\n(5) What problems do ISO 26262 (functional safety) and ISO 21448 (SOTIF, Safety of the Intended Functionality) each address? Why are \"real-world accumulated miles\" alone insufficient to prove safety, requiring simulation and scenario-based testing as well?",
+    "answer": "(1) Perception: takes raw sensor data (images, point clouds, radar returns) and outputs detected objects (position, dimensions, class, velocity), lane markings, and drivable area. Localization: takes GNSS/IMU/wheel odometry, LiDAR or visual features, and HD maps, and outputs vehicle pose in the map. Prediction: takes target historical trajectories and map context, and outputs future trajectories over the next few seconds for other road users (often multimodal with probabilities). Planning: takes localization, predictions, map, and navigation goal, and outputs a reference trajectory (path + velocity profile) that is legal, comfortable, and collision-free. Control: takes the reference trajectory and current vehicle state, and outputs steering angle, throttle, and brake commands.\n(2) Cameras: capture color and texture, recognize traffic lights and signs, low cost; poor range estimation and heavily affected by lighting and weather. LiDAR: accurate ranging and 3D geometry; higher cost, degrades in rain/fog, lacks color. Millimeter-wave radar: measures velocity directly (Doppler), stable in rain/fog, long range; low resolution and poor classification. Fusion combines complementary strengths and preserves redundancy if one sensor fails. A Kalman filter weights each measurement by its uncertainty (covariance) to fuse motion-model predictions with multiple sensor observations into a more accurate state estimate.\n(3) v = 72/3.6 = 20 m/s. Latency phase: 20 × 0.5 = 10 m; braking phase: v²/(2a) = 400/12 ≈ 33.33 m; total ≈ 43.33 m.\n(4) κ = 2 × 1.2 / 64 = 0.0375 m⁻¹ (turning radius ≈ 26.7 m); δ = arctan(2.5 × 0.0375) = arctan(0.09375) ≈ 5.36°.\n(5) ISO 26262 addresses faults in electrical/electronic systems (random hardware failures and systematic software/design errors), requiring hazard analysis to assign ASIL levels and corresponding development processes and safety mechanisms. SOTIF addresses performance insufficiencies when the system has no faults—such as perception misclassifications under glare or rare scenarios, plus reasonably foreseeable driver misuse. Real-world mileage alone is insufficient because hazardous events are exceedingly rare, making the mileage needed for statistical confidence impractically huge, while most driving is routine and misses edge cases. Hence simulation is used to generate and mutate critical scenarios (cut-ins, sudden pedestrian crossings, adverse weather) alongside proving-ground tests and scenario-based coverage arguments.",
+    "covers": [
+      "Autonomous Driving Software Stack",
+      "Sensor Fusion",
+      "Stopping Distance and Latency",
+      "Path-Tracking Control",
+      "Safety Standards and Verification"
+    ],
+    "uses_prereqs": [
+      "M.3.1",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "X.2.1",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Perform global alignment of sequences GATC and GAC using Needleman–Wunsch with scoring: match +1, mismatch −1, gap −1. Write the DP matrix, the optimal score, and one optimal alignment.\n(2) Why is BLAST much faster than running dynamic programming against an entire database? What does the E-value it reports mean? If the same query sequence is searched against a database 10 times larger, how does the E-value of a hit with the same score change?\n(3) When using a Hidden Markov Model (HMM) to identify CpG islands in a genome, what are the hidden states, observations, emission probabilities, and transition probabilities? Which algorithm finds the most probable state sequence?\n(4) In differential expression analysis, 5 genes have p-values 0.002, 0.012, 0.024, 0.045, 0.30. Determine which are significant under Bonferroni correction (α = 0.05) and under the Benjamini–Hochberg procedure (FDR q = 0.05), and explain the difference in error rates controlled by the two methods.\n(5) Assemble short reads using a de Bruijn graph with k = 3: the reads are ATGG, TGGC, GGCA. List all 3-mers, graph nodes (2-mers), and edges, and give the assembled sequence.",
+    "answer": "(1) Rows are prefixes of GATC (including empty), columns are prefixes of GAC:\n      -   G   A   C\n  -   0  −1  −2  −3\n  G  −1   1   0  −1\n  A  −2   0   2   1\n  T  −3  −1   1   1\n  C  −4  −2   0   2\nOptimal score is 2, with alignment GATC / GA-C (three matches +3, one gap −1).\n(2) BLAST first extracts short seed words from the query, uses an index to quickly locate exact or high-scoring hits in the database, and extends and scores only around those loci, avoiding full O(mn) dynamic programming on every database sequence. The tradeoff is that it is heuristic and may miss weak similarities lacking seed hits. The E-value is the expected number of hits with a score at least as high occurring by chance in a random database of the same size—smaller is more significant. Since E ≈ K·m·n·e^(−λS) is proportional to database length n, a 10× larger database yields roughly a 10× larger E-value.\n(3) Hidden states: whether each position is \"inside a CpG island / outside an island\" (a refined model uses eight states: A+, C+, G+, T+, A−, ...). Observations: nucleotide sequence A/C/G/T. Emission probabilities: higher C and G proportions and more CG dinucleotides inside islands; fewer CGs outside. Transition probabilities: probabilities of switching between inside and outside vs. staying in the same region. The Viterbi algorithm (dynamic programming) computes the most likely state path; to obtain posterior probabilities at each position, use the forward-backward algorithm.\n(4) Bonferroni threshold 0.05/5 = 0.01: only 0.002 is significant. BH: compare the k-th sorted p-value against k/5 × 0.05 (thresholds 0.01, 0.02, 0.03, 0.04, 0.05); 0.002 ≤ 0.01, 0.012 ≤ 0.02, 0.024 ≤ 0.03, 0.045 > 0.04, 0.30 > 0.05; the largest satisfying k is 3, so the first three are significant. Bonferroni controls the family-wise error rate (probability of at least one false positive) and is very conservative; BH controls the false discovery rate (expected proportion of false positives among declared discoveries), offering much higher power when testing thousands of genes simultaneously.\n(5) 3-mers: ATG, TGG, GGC, GCA (duplicates kept as one edge). Nodes: AT, TG, GG, GC, CA. Edges: AT→TG (ATG), TG→GG (TGG), GG→GC (GGC), GC→CA (GCA). Following the Eulerian path yields ATGGCA.",
+    "covers": [
+      "Sequence Alignment Dynamic Programming",
+      "BLAST and E-value",
+      "HMM Sequence Labeling",
+      "Multiple Testing Correction",
+      "Genome Assembly"
+    ],
+    "uses_prereqs": [
+      "F.1.2",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "X.2.2",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) A stock's price sequence is 100, 110, 99. Compute the simple returns and log returns for both periods, as well as the log return over the entire span. Why are log returns commonly used in modeling?\n(2) A portfolio allocates 50% each to two assets with expected annual returns 8% and 12%, annual volatilities 10% and 20%, and correlation 0.2. Compute the portfolio's expected return and volatility. Compare with the weighted average of the two assets' volatilities to explain the effect of diversification.\n(3) A 1,000,000 RMB portfolio has approximately normal daily returns with mean 0 and daily volatility 2%. Compute the 1-day parametric VaR at the 99% confidence level (z₀.₉₉ ≈ 2.33). What are the limitations of VaR?\n(4) One-period binomial tree: current stock price is 100, moving up to 120 or down to 80 next period, with risk-free rate 0. Find the price of a European call option with strike 100, and explain where the risk-neutral probability comes from.\n(5) Name three common biases in backtesting trading strategies and how to avoid them.",
+    "answer": "(1) Simple returns: 110/100 − 1 = 10%; 99/110 − 1 = −10%. Log returns: ln(1.1) ≈ 0.0953; ln(0.9) ≈ −0.1054; full span ln(99/100) ≈ −0.0101, which equals the sum of the two period log returns. Log returns are time-additive, simplifying multi-period compounding and statistical modeling; when prices follow geometric Brownian motion, log returns are approximately normal; by contrast, simple returns +10% and −10% sum to 0, misleadingly suggesting no loss.\n(2) Expected return = 0.5 × 8% + 0.5 × 12% = 10%. Variance = 0.5² × 0.1² + 0.5² × 0.2² + 2 × 0.5 × 0.5 × 0.2 × 0.1 × 0.2 = 0.0025 + 0.01 + 0.002 = 0.0145, so volatility ≈ 12.04%. The weighted average of individual volatilities is 15%; because correlation is below 1, portfolio volatility is lower than the weighted average—this is the diversification effect.\n(3) VaR = 2.33 × 2% × 1,000,000 = 46,600 RMB: under normal market conditions, there is roughly a 1% probability of losing more than 46,600 RMB in one day. Limitations: it does not say how large losses are when VaR is exceeded (tail risk, complemented by ES/CVaR); normality underestimates fat tails and extreme events; relies on historical volatility; poorly approximates nonlinear positions (options); fails subadditivity, so diversified VaR can sometimes be higher.\n(4) Replicating the option with a portfolio of stock and risk-free asset yields the risk-neutral probability q = (1 + r − d)/(u − d) = (1 − 0.8)/(1.2 − 0.8) = 0.5. Payoff at maturity: up 120 − 100 = 20, down 0. Option price = [0.5 × 20 + 0.5 × 0]/(1 + 0) = 10. q is not the real-world probability of an upward move, but the probability making the stock's discounted expected price equal its current price; pricing is dictated by no-arbitrage.\n(5) Look-ahead bias: features must only use information available at the time, with chronological train/test splits. Survivorship bias: retain delisted or failed assets and use the point-in-time investable universe. Data snooping / multiple testing: include the strategy selection process in validation, hold out an independent out-of-sample set, report trial counts, and account for transaction costs; out-of-sample success still does not guarantee future returns.",
+    "covers": [
+      "Returns",
+      "Portfolio Risk",
+      "VaR",
+      "Risk-Neutral Pricing",
+      "Backtesting Biases"
+    ],
+    "uses_prereqs": [
+      "M.6.2",
+      "M.3.1"
+    ]
+  },
+  {
+    "id": "X.2.3",
+    "level": "D2",
+    "time_min": 40,
+    "question": "(1) A school wants to use clickstream data from a learning platform to predict which students are at risk of failing and intervene early. List at least three ethical or privacy issues to watch for and corresponding practices.\n(2) Bayesian Knowledge Tracing (BKT): a student's prior mastery probability of a skill is P(L₀) = 0.3, learning rate T = 0.1, slip s = 0.1, guess g = 0.2. The student answers a question correctly. Find the probability of answering correctly, the posterior mastery probability given the correct answer, and the mastery probability before the next question.\n(3) Item Response Theory (IRT) 2PL model: P(correct) = 1/(1 + e^(−a(θ − b))). Item discrimination a = 1.25, difficulty b = −0.2, student ability θ = 0.6. Compute the probability of a correct response. How does the curve change as a increases?\n(4) To evaluate whether a new intelligent tutoring system improves scores, why can't you directly compare \"students who voluntarily used it\" against \"students who didn't\"? If randomization is done by classroom rather than by student, what is that design called, why is it often used, and what must be accounted for during analysis?\n(5) What four components typically make up an Intelligent Tutoring System (ITS), and what is each responsible for?",
+    "answer": "(1) Privacy and informed consent: inform students what data is collected and for what purpose, practice data minimization, and comply with FERPA, GDPR, etc. Bias and fairness: models may show higher false-positive rates for certain groups (e.g., first-generation or non-native-speaking students), so evaluate error rates across subgroups. Labeling and self-fulfilling prophecy: being flagged \"high risk\" can bias teacher expectations and student self-perception, so predictions must guide supportive interventions rather than punitive tracking. Explainability and recourse: students and instructors should understand alert rationales and be able to appeal. Data security: enforce access controls, de-identification, and retention limits.\n(2) P(correct) = P(L)(1 − s) + (1 − P(L))g = 0.3 × 0.9 + 0.7 × 0.2 = 0.41. Posterior P(L | correct) = 0.27/0.41 ≈ 0.6585. Learning transition: P(L₁) = 0.6585 + (1 − 0.6585) × 0.1 ≈ 0.6927.\n(3) a(θ − b) = 1.25 × 0.8 = 1.0, P = 1/(1 + e^(−1)) ≈ 0.731. Larger a makes the curve steeper around θ = b, sharpening discrimination between students slightly above and slightly below b.\n(4) Voluntary users may have higher motivation and stronger backgrounds, creating selection bias so score differences cannot be attributed to the system. Randomizing by classroom is called a cluster-randomized design. Reasons: systems are often deployed at the class level, and classmates interact, so individual randomization causes spillover/contamination between groups. Analysis must use multilevel models or cluster-robust standard errors accounting for intraclass correlation (ICC) rather than treating students as independent samples; effective sample size is smaller than student headcount, requiring enough classrooms.\n(5) Domain model: represents the knowledge, skills, and problem-solving steps to teach. Student model: estimates what the student currently masters (e.g., via BKT) and common misconceptions. Pedagogical (tutoring) model: uses the student model to decide the next action, such as hints, problem selection, or feedback. User interface: presents problems, captures responses, and displays feedback.",
+    "covers": [
+      "Learning Analytics Ethics",
+      "Knowledge Tracing",
+      "Item Response Theory",
+      "Educational Experiment Design",
+      "Intelligent Tutoring System Architecture"
+    ],
+    "uses_prereqs": [
+      "M.6.2"
+    ]
+  },
+  {
+    "id": "X.2.4",
+    "level": "D2",
+    "time_min": 40,
+    "question": "(1) Read the FHIR resource below and answer: what resource type is it? What is measured and under which coding system? What are the value and unit? Which patient does it belong to?\n{\"resourceType\": \"Observation\", \"status\": \"final\", \"code\": {\"coding\": [{\"system\": \"http://loinc.org\", \"code\": \"2339-0\", \"display\": \"Glucose [Mass/volume] in Blood\"}]}, \"subject\": {\"reference\": \"Patient/123\"}, \"effectiveDateTime\": \"2026-03-01T08:30:00Z\", \"valueQuantity\": {\"value\": 6.1, \"unit\": \"mmol/L\"}}\n(2) What are ICD-10, SNOMED CT, and LOINC each primarily used to encode? Give one use case for each.\n(3) A screening test has sensitivity 90% and specificity 95% in a population with 2% prevalence. Compute the positive predictive value (PPV). What does the result illustrate?\n(4) When sharing electronic health records with an external research team under HIPAA, what are the two de-identification pathways? List at least five categories of identifiers that must be removed. What residual risks remain after de-identification?\n(5) A sepsis early-warning model developed at Hospital A achieved internal validation AUC = 0.85 and is slated for deployment at Hospital B. Why is external validation mandatory? Beyond AUC, what else should be evaluated?",
+    "answer": "(1) `Observation`, with status `final`. It measures blood glucose concentration using the LOINC coding system, code `2339-0`. Value is 6.1 mmol/L, measured at 2026-03-01 08:30 (UTC). It belongs to `Patient/123` (referenced via the `Patient` resource).\n(2) ICD-10: classification codes for diseases and diagnoses, used in discharge summaries, insurance billing, mortality statistics, and epidemiology. SNOMED CT: granular clinical terminology capturing symptoms, diagnoses, procedures, body sites, and relationships among them, used in EHR clinical documentation and clinical decision support. LOINC: standardized names and codes for lab tests and clinical observations, used to exchange and aggregate lab results across hospitals and laboratories (e.g., specifying exact specimen and method for \"blood glucose\").\n(3) Assume 10,000 people: 200 diseased (180 true positives) and 9,800 non-diseased (490 false positives). PPV = 180/(180 + 490) ≈ 26.9%. This shows that in low-prevalence populations, even with high sensitivity and specificity, most positives are false positives, so positive screens require confirmatory testing rather than direct diagnosis.\n(4) Two pathways: Safe Harbor (removing 18 specified identifier classes) and Expert Determination (a statistician certifies re-identification risk is sufficiently small). Example identifiers: names; geographic subdivisions smaller than a state (street addresses, most of ZIP codes); dates directly tied to an individual (birth, admission, discharge dates except year); phone numbers and email addresses; SSNs, medical record numbers, health plan numbers; device serials, IP addresses, URLs; biometric identifiers such as full-face photos and fingerprints. Residual risks: combinations of quasi-identifiers (age, gender, rare disease, region) can still re-identify individuals; clinical free text may harbor names; linkage with external datasets can re-identify subjects. Data use agreements and access controls are still required.\n(5) The two hospitals differ in patient demographics, care workflows, testing frequency, coding habits, and EHR systems (dataset shift); the model may have learned Hospital A–specific patterns that degrade at Hospital B. Beyond discrimination (AUC), evaluate: calibration (whether predicted risks match observed incidence, e.g., calibration curves); sensitivity, PPV, and daily alert volume at the chosen threshold (alert fatigue); fairness across subgroups; clinical utility (decision curve analysis); and ongoing post-deployment drift monitoring.",
+    "covers": [
+      "FHIR Data Structure",
+      "Medical Terminology and Coding Systems",
+      "Diagnostic Test Metrics",
+      "De-identification and Privacy",
+      "External Validation of Clinical Models"
+    ],
+    "uses_prereqs": [
+      "D.1.1"
+    ]
+  },
+  {
+    "id": "X.2.5",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Why can't you compute distances or areas directly from differences in latitude/longitude (in degrees)? What problem does the Web Mercator projection have at high latitudes? What type of projection should be chosen for area statistics?\n(2) Use the Haversine formula to compute the great-circle distance between Beijing (39.90°N, 116.40°E) and Shanghai (31.23°N, 121.47°E) (take Earth radius as 6371 km).\n(3) Given a point file of clinics and a polygon file of administrative districts, you need to count how many clinics fall in each district. Write the key steps using GeoPandas and explain what checks must be run beforehand.\n(4) Four regions are arranged in a line (1–2–3–4), where adjacent regions are neighbors with binary 0/1 spatial weights (not row-standardized). Observed values are x = (1, 2, 3, 4). Compute global Moran's I, compare it with the expected value −1/(n − 1) under spatial randomness, and state whether it shows positive or negative spatial autocorrelation.",
+    "answer": "(1) Ground distance per degree of longitude varies with latitude (roughly 111 km × cos latitude)—about 111 km at the equator and roughly half that at 60° latitude—so degrees are not uniform length units, and area is even more distorted. Web Mercator is conformal, preserving local shapes, but dramatically inflates areas toward the poles (Greenland looks nearly as large as Africa), making it unsuitable for comparing areas or distances. Area statistics should use an equal-area projection (e.g., Albers or Lambert Equal-Area) or an appropriate local projected CRS (such as the corresponding UTM zone).\n(2) Δφ = 8.67°, Δλ = 5.07°. h = sin²(Δφ/2) + cos φ₁ cos φ₂ sin²(Δλ/2), d = 2R·arcsin(√h) ≈ 1067 km.\n(3) `clinics = gpd.read_file(\"clinics.geojson\")`; `districts = gpd.read_file(\"districts.shp\")`; check both CRSs first and unify if different via `clinics = clinics.to_crs(districts.crs)`; `joined = gpd.sjoin(clinics, districts, how=\"inner\", predicate=\"within\")`; `counts = joined.groupby(\"district_name\").size()`, then merge back with `districts` filling missing districts with 0. Pre-checks: CRS consistency; valid geometries (fix self-intersecting polygons with `make_valid` or `buffer(0)`); how points on boundaries or outside districts are handled; duplicate point records.\n(4) Mean 2.5, deviations z = (−1.5, −0.5, 0.5, 1.5), Σz² = 5. Sum of weights S₀ = 6 (3 neighbor pairs, both directions). ΣΣ wᵢⱼ zᵢ zⱼ = 2 × (0.75 − 0.25 + 0.75) = 2.5. I = (n / S₀) × 2.5 / 5 = (4/6) × 0.5 = 1/3 ≈ 0.333. Expected value is −1/3; I is substantially larger, indicating positive spatial autocorrelation: neighboring regions have similar values (increasing monotonically along the line).",
+    "covers": [
+      "Map Projections",
+      "Spherical Distance",
+      "Spatial Join",
+      "Global Spatial Autocorrelation (Moran's I)"
+    ],
+    "uses_prereqs": [
+      "D.3.1"
+    ]
+  },
+  {
+    "id": "X.3.1",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) A single qubit starts in |0⟩ and passes through a Hadamard gate H = (1/√2)[[1, 1], [1, −1]]. Write the final state and the probabilities of measuring 0 and 1 in the computational basis. What happens if H is applied a second time?\n(2) Two qubits start in |00⟩; apply H to the first qubit, then CNOT with the first qubit as control. Write the state after each step. What measurement outcomes and probabilities are possible? Why can't this final state be written as a tensor product of two single-qubit states?\n(3) Grover search: N = 4 items with 1 target (say the 3rd). Starting from the uniform superposition, apply one iteration of \"oracle + inversion about the mean\". Write all four amplitudes step by step and find the probability of measuring the target.\n(4) Why must quantum gates be unitary matrices? Use a linearity argument to prove no operation can copy an arbitrary unknown quantum state (no-cloning theorem).\n(5) Three-qubit bit-flip repetition code |0⟩ → |000⟩, |1⟩ → |111⟩, correcting a single bit-flip (X error). Measure the two syndromes Z₁Z₂ and Z₂Z₃, list the error location and recovery operation for each of the four syndrome outcomes, and explain why measuring the syndromes does not destroy the encoded superposition.",
+    "answer": "(1) H|0⟩ = (|0⟩ + |1⟩)/√2; probabilities of measuring 0 and 1 are each |1/√2|² = 1/2. Applying H again: H² = I, returning to |0⟩, so measurement yields 0 with certainty. This shows superposition is not a \"probabilistic mixture\"—amplitudes interfere.\n(2) After H: (|0⟩ + |1⟩)/√2 ⊗ |0⟩ = (|00⟩ + |10⟩)/√2; after CNOT: (|00⟩ + |11⟩)/√2 (Bell state). Measurement yields 00 and 11 with probability 1/2 each, and 01 and 10 with probability 0; the two qubits always agree. If it could be written as (a|0⟩ + b|1⟩) ⊗ (c|0⟩ + d|1⟩), then ac = bd = 1/√2 while ad = bc = 0, forcing at least one of a, d to be 0, contradicting ac ≠ 0 and bd ≠ 0; hence it is entangled.\n(3) Initial: all amplitudes 1/2, i.e., (1/2, 1/2, 1/2, 1/2). Oracle flips the target's sign: (1/2, 1/2, −1/2, 1/2). Mean = (1/2 × 3 − 1/2)/4 = 1/4. Inversion about the mean a → 2 × mean − a: non-targets 2/4 − 1/2 = 0, target 2/4 + 1/2 = 1, giving (0, 0, 1, 0). The target is measured with probability 1 after just one iteration; in general, roughly (π/4)√N iterations are needed.\n(4) Total probability (vector norm) of a quantum state must stay 1, and closed-system evolution is reversible; linear transformations preserving inner products and norms are precisely unitary transformations (U†U = I). No-cloning: suppose U satisfies U|ψ⟩|0⟩ = |ψ⟩|ψ⟩ for all |ψ⟩. Taking |0⟩ and |1⟩ gives U|0⟩|0⟩ = |00⟩ and U|1⟩|0⟩ = |11⟩. For |+⟩ = (|0⟩ + |1⟩)/√2, linearity gives U|+⟩|0⟩ = (|00⟩ + |11⟩)/√2, whereas cloning requires |+⟩|+⟩ = (|00⟩ + |01⟩ + |10⟩ + |11⟩)/2; they are unequal, a contradiction. (Alternatively via inner products: unitarity preserves inner products, requiring ⟨ψ|φ⟩ = ⟨ψ|φ⟩², so only orthogonal or identical states can be cloned.)\n(5) Syndromes (Z₁Z₂, Z₂Z₃): (+1, +1) no error, do nothing; (−1, +1) bit 1 flipped, apply X to qubit 1; (−1, −1) bit 2 flipped, apply X to qubit 2; (+1, −1) bit 3 flipped, apply X to qubit 3. The syndromes only check parity (whether adjacent bits agree) without measuring whether each qubit is 0 or 1; for α|000⟩ + β|111⟩ and any single-bit-flipped version, both branches produce identical syndrome outcomes, so measurement does not distinguish the α and β components and the superposition coefficients remain intact.",
+    "covers": [
+      "Quantum States and Measurement",
+      "Entanglement and Bell States",
+      "Grover's Algorithm",
+      "Unitarity and No-Cloning",
+      "Introduction to Quantum Error Correction"
+    ],
+    "uses_prereqs": [
+      "M.3.1",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "X.3.2",
+    "level": "D2",
+    "time_min": 40,
+    "question": "(1) In a blockchain, each block header includes the hash of the previous block. If someone modifies a transaction in block k, what happens? Why is it harder to tamper with earlier blocks?\n(2) Proof of Work (PoW) requires the block header hash to begin with 20 leading binary zeros. Assuming uniform random hash outputs, how many attempts are expected? At a hash rate of 1 million hashes per second, how long does this take on average? When total network hash rate doubles, how does the system keep the block interval stable?\n(3) What is a 51% attack? What can and cannot an attacker do? Why do exchanges often wait for multiple confirmations? Compared with PoW, what deters validators from misbehaving in Proof of Stake (PoS)?\n(4) Write pseudocode for a simple escrow contract: the buyer deposits funds; after the buyer confirms receipt, the seller can withdraw. Explain why it must follow the \"checks–effects–interactions\" pattern and what goes wrong if the order is reversed.\n(5) A block contains 1,024 transactions organized in a Merkle tree. What data does a light client need to verify that a specific transaction is in the block? How many hashes are included in the proof?",
+    "answer": "(1) Modifying the transaction changes block k's Merkle root and block hash, breaking the \"previous block hash\" link stored in block k+1 and severing the chain from block k onward. To make the alteration accepted, the attacker must recompute block k and every subsequent block (redoing their PoW work) and overtake the honest chain's cumulative work. Earlier blocks have more trailing blocks to redo, making tampering exponentially harder.\n(2) Each attempt succeeds with probability 2⁻²⁰, so expected attempts are 2²⁰ = 1,048,576; at 10⁶ hashes/s, expected time is ~1.05 s (actual time follows an exponential distribution with high variance). The system periodically adjusts the difficulty target based on recent block intervals: when hash rate doubles, it tightens the target (roughly 1 more leading zero bit, or halving the target threshold) to restore the target block time (Bitcoin targets ~10 minutes, adjusting every 2016 blocks).\n(3) An attacker controlling over half the hash power can extend a private chain faster than the honest network and publish it to replace the public chain. Can do: double-spend (pay, receive goods, then replace with a longer chain omitting the payment) and censor/exclude specific transactions. Cannot do: forge others' signatures, spend others' coins, or mint coins beyond protocol rules (invalid blocks are rejected by other nodes). More confirmations mean more blocks to catch up; with <50% hash power, success probability drops exponentially with confirmations, so large transfers await more confirmations. In PoS, validators stake tokens, and equivocation (e.g., signing two conflicting blocks at the same height) triggers slashing of staked funds—enforcing honesty via economic penalties rather than electricity expenditure.\n(4) Pseudocode:\n`state: buyer, seller, amount, deposited = false, confirmed = false, paid = false`\n`deposit(): require(caller == buyer and not deposited and value == amount); deposited = true`\n`confirm(): require(caller == buyer and deposited); confirmed = true`\n`withdraw(): require(caller == seller and confirmed and not paid); paid = true; transfer(seller, amount)`\nOrder: check preconditions with `require`, update state (`paid = true`), and only then perform the external transfer. If transfer happens before state update, the transfer invokes recipient code, which can call `withdraw` again (reentrancy) before `paid` becomes `true`, passing the check and draining funds repeatedly. Updating state first causes the reentrant call to fail `not paid`. One can also add a reentrancy guard or switch to a pull-payment pattern.\n(5) Required: block header (containing the Merkle root), the transaction (or its hash), and the sibling hashes at each level along the path from that leaf to the root (the Merkle proof). Since 1024 = 2¹⁰, the tree has 10 levels, so the proof contains 10 hashes. The light client hashes upward from the leaf by concatenating each sibling hash and compares the result with the header's Merkle root, without downloading the whole block.",
+    "covers": [
+      "Hash Chains and Tamper Evidence",
+      "Proof of Work and Difficulty Adjustment",
+      "Consensus Security and Confirmations",
+      "Secure Smart Contract Patterns",
+      "Merkle Proofs"
+    ],
+    "uses_prereqs": [
+      "C.1.1",
+      "P.2.2"
+    ]
+  },
+  {
+    "id": "X.3.3",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Solve `u'(t) = −k·u(t)`, `u(0) = 1`, `t ∈ [0, 2]` with known `k` using a Physics-Informed Neural Network (PINN) `u_θ(t)`. Write the loss function (identifying the residual term, initial-condition term, and evaluation points) and explain how the derivative `u_θ'(t)` is obtained.\n(2) A Neural ODE models continuous hidden-state evolution via `dh/dt = f_θ(h, t)`. What memory advantage does the adjoint method offer during training compared with backpropagating directly through every ODE solver step, and what are its costs?\n(3) A residual network layer computes `h_{n+1} = h_n + f(h_n)`. How does this correspond to the explicit Euler method for solving ODEs, and what is the step size?\n(4) Inverse problem: observations are `u(0) = 1`, `u(1) = 0.6`, `u(2) = 0.37` for `u(t) = e^{−kt}`. Take logarithms and estimate `k` via least squares through the origin. What goes wrong if the data is very noisy or if you must recover an entire function (rather than one parameter) from sparse observations, and how is this typically handled?\n(5) What mapping does a neural operator (e.g., Fourier Neural Operator) learn, and how does it differ from standard \"input vector → output vector\" neural networks? When deploying such surrogate models in scientific computing, how should they be validated?",
+    "answer": "(1) Sample collocation points t₁…t_N on `[0, 2]` (randomly or uniformly): `L(θ) = (1/N) Σᵢ (u_θ'(tᵢ) + k·u_θ(tᵢ))² + λ·(u_θ(0) − 1)²`. The first term enforces the governing equation at collocation points (physics residual), the second enforces the initial condition, and `λ` balances their weights; if observational data exists, a data-fitting term can be added. `u_θ'(t)` is computed via automatic differentiation of the network output with respect to input `t` (not finite differences), and computing gradients w.r.t. `θ` differentiates back through that derivative.\n(2) Direct backpropagation must store activations from every intermediate solver step, making memory grow linearly with step count. The adjoint method integrates an adjoint ODE backward from the endpoint while reconstructing the state backward in time, requiring O(1) memory independent of step count. Costs: solving another ODE during the backward pass increases compute; backward state reconstruction diverges slightly from the forward trajectory due to numerical error and can be unstable for stiff or chaotic systems; adaptive step sizes make training time less predictable.\n(3) Explicit Euler: `h(t + Δt) ≈ h(t) + Δt·f(h(t))`. A residual layer is one Euler step with `Δt = 1`, where depth corresponds to time steps; a Neural ODE is the continuous limit as depth goes to infinity and step size goes to 0.\n(4) `ln u = −k t`: for `t = 0, 1, 2`, `ln u = 0, −0.511, −0.994`. `k = −Σ tᵢ ln uᵢ / Σ tᵢ² = (0.511 + 2 × 0.994)/(1 + 4) ≈ 2.499/5 ≈ 0.50`. Issues: inverse problems are often ill-posed—solutions may be non-unique or sensitive to noise, amplifying small data errors into large parameter errors; recovering an entire function (e.g., spatially varying coefficients) from sparse observations leaves more unknowns than measurements. Handling: add regularization (Tikhonov, smoothness, or sparsity priors) or Bayesian inference to quantify uncertainty; collect or design more informative measurements; constrain the solution space with physics; verify recovery on synthetic benchmarks with known ground truth.\n(5) A neural operator learns a function-to-function mapping—for example, mapping initial conditions or coefficient fields `a(x)` to PDE solutions `u(x)`—rather than fixed-length vector mappings. Characteristics: trained once for a whole family of parameters; largely discretization-invariant (FNO performs integral kernel operations in Fourier space and can be evaluated on different grids); inference is orders of magnitude faster than numerical solvers. Validation: test on out-of-distribution parameters and initial/boundary conditions (extrapolation is often weak); compare error against high-precision numerical solvers including error accumulation over time; verify conservation laws (mass, energy) and boundary conditions; track downstream quantities of interest (peaks, fluxes) rather than only mean error; report uncertainty and maintain a fallback to numerical solvers.",
+    "covers": [
+      "Physics-Informed Neural Networks",
+      "Neural ODEs and the Adjoint Method",
+      "Residual Networks and Euler's Method",
+      "Inverse Problems and Regularization",
+      "Neural Operators and Verification"
+    ],
+    "uses_prereqs": [
+      "M.1.3",
+      "M.3.1"
+    ]
+  }
 ]

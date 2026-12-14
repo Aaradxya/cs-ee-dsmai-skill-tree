@@ -1,83 +1,192 @@
 [
- {
-  "id": "H.1.4",
-  "level": "D2",
-  "time_min": 55,
-  "question": "取热电压 V_T = 25 mV，硅二极管导通压降 0.7 V。\n(1) 5 V 电源经 1 kΩ 电阻给硅二极管正向供电，用恒压降模型求电流。峰值 10 V 的正弦经半波整流（同一二极管）后输出峰值是多少？\n(2) 共射放大器：β = 100，I_C = 1 mA，R_C = 4 kΩ，忽略厄利效应。求 g_m、r_π 和空载电压增益；接 4 kΩ 负载后增益变为多少？共源放大器 I_D = 0.5 mA、过驱动电压 0.2 V、R_D = 10 kΩ，增益是多少？\n(3) 电阻负载的 BJT 差分对，每管 I_C = 0.5 mA，R_C = 10 kΩ，尾电流源输出电阻 R_EE = 50 kΩ。求双端输出差模增益、单端输出差模增益、单端共模增益和共模抑制比（dB）。\n(4) 用电流镜作有源负载：两管的输出电阻都是 r_o = V_A/I_C，V_A = 100 V、I_C = 1 mA。求 r_o 和有源负载共射级的增益（g_m 取 (2) 的值）。为什么有源负载能大幅提高增益？\n(5) 某放大级增益 −100，C_μ = 2 pF，C_π = 10 pF，信号源内阻 1 kΩ。用密勒定理求输入端等效电容和上限截止频率。\n(6) 开环增益 A = 10⁴，反馈系数 β = 0.01。求闭环增益。若 A 下降一半，闭环增益变化百分之几？说明负反馈的代价。\n(7) 乙类互补推挽功放的最大理论效率是多少？为什么会有交越失真，甲乙类怎样消除？\n(8) RC 文氏桥振荡器 R = 10 kΩ、C = 10 nF，振荡频率是多少？起振要求放大器增益至少多少？12 V 输入经限流电阻给 5.1 V 稳压管稳压，负载电流 10 mA，要求稳压管至少流过 5 mA，限流电阻取多大？",
-  "answer": "(1) I = (5 − 0.7)/1 kΩ = 4.3 mA（用指数模型迭代得 0.67 V、4.33 mA，相差很小）。整流输出峰值 10 − 0.7 = 9.3 V。\n(2) g_m = I_C/V_T = 40 mS，r_π = β/g_m = 2.5 kΩ，A_v = −g_mR_C = −160；接负载后 −g_m(R_C∥R_L) = −40 mS × 2 kΩ = −80。共源 g_m = 2I_D/V_ov = 5 mS，A_v = −5 mS × 10 kΩ = −50。\n(3) g_m = 20 mS，双端差模增益 g_mR_C = 200，单端 100。单端共模增益 ≈ −R_C/(2R_EE) = −0.1。CMRR = 100/0.1 = 1000，即 60 dB。\n(4) r_o = 100 V/1 mA = 100 kΩ；增益 −g_m(r_o∥r_o) = −40 mS × 50 kΩ = −2000。电流源的小信号电阻很大而直流压降不大，相当于不费电源电压就得到了很大的负载电阻。\n(5) C_M = C_μ(1 + 100) = 202 pF，输入总电容 212 pF，f_H ≈ 1/(2π × 1 kΩ × 212 pF) ≈ 751 kHz。\n(6) A_f = A/(1 + Aβ) = 10⁴/101 ≈ 99.0。A 降到 5000 时 A_f = 5000/51 ≈ 98.0，只变化约 0.98%。代价是增益从 10⁴ 降到约 100（降低了 1 + Aβ 倍）。\n(7) η_max = π/4 ≈ 78.5%（甲类电阻负载只有 25%）。两管在输出过零附近都有约 0.7 V 的死区；甲乙类给两管加一点静态偏置（二极管或 V_BE 倍增器），让它们在过零处都微导通。\n(8) f = 1/(2πRC) ≈ 1.59 kHz；文氏网络在该频率衰减为 1/3、相移为零，所以放大器增益至少为 3。R = (12 − 5.1)/(10 + 5) mA = 460 Ω。",
-  "covers": ["二极管电路", "BJT与MOSFET放大电路", "差分放大器", "电流源与有源负载", "频率响应", "负反馈", "功率放大器", "振荡器与稳压电源"],
-  "uses_prereqs": ["H.1.1", "H.1.3"]
- },
- {
-  "id": "H.1.5",
-  "level": "D1",
-  "time_min": 45,
-  "question": "(1) 用数字电压表对同一电压测 10 次（V）：10.02、9.98、10.01、10.00、9.99、10.03、9.97、10.00、10.02、9.98。求平均值、实验标准差和平均值的 A 类标准不确定度。说明书给出的误差限为 ±0.02 V（按均匀分布），求 B 类标准不确定度、合成标准不确定度和 k = 2 的扩展不确定度，写出测量结果。\n(2) 10 V 电源接两个 1 MΩ 的串联电阻，用输入电阻 10 MΩ 的万用表测下面那个电阻两端的电压。读数是多少？这种误差叫什么，怎么减小？测电流时电流表应该串联还是并联，为什么它的内阻要小？\n(3) 示波器带宽 100 MHz，它自身的上升时间约是多少？测一个上升时间 5 ns 的信号，屏幕上看到的上升时间约是多少？为什么要用 10× 探头并先做探头补偿？边沿触发的“触发电平”和“触发沿”各决定什么？\n(4) 信号发生器输出阻抗 50 Ω，面板设为 1 Vpp（按 50 Ω 负载标定）。把它接到示波器的 1 MΩ 输入上，实际看到多少？\n(5) 用逻辑分析仪抓 10 MHz 的 SPI 时钟，采样率至少要多高才能看清时序（按每个周期至少 4 个采样点）？定时分析和状态分析有什么区别？\n(6) 1 Vrms 的正弦加在 50 Ω 负载上，功率是多少 dBm？频谱分析仪的分辨率带宽（RBW）设为 1 kHz 时，室温热噪声底是多少 dBm（不计仪器噪声系数）？把 RBW 减小 10 倍，噪声底怎样变？\n(7) 10 μF 的电容在 1 kHz 下的理想阻抗是多少？LCR 表为什么要报告 ESR 或损耗因数 D？\n(8) 用 SCPI 命令让一台程控万用表测一次直流电压，命令大致怎么写？GPIB、USBTMC、LXI 是什么？",
-  "answer": "(1) 平均 10.000 V；s = 0.020 V；u_A = s/√10 ≈ 0.0063 V。u_B = 0.02/√3 ≈ 0.0115 V。u_c = √(u_A² + u_B²) ≈ 0.0132 V，U = 2u_c ≈ 0.026 V。结果写作 (10.000 ± 0.026) V，k = 2。\n(2) 1 MΩ ∥ 10 MΩ ≈ 0.909 MΩ，读数 10 × 0.909/1.909 ≈ 4.76 V，而真值 5 V。这是仪表的负载效应（系统误差），用输入阻抗更高的表或按已知输入电阻修正。电流表串联在回路里，内阻要远小于回路电阻才不改变被测电流。\n(3) t_r ≈ 0.35/BW = 3.5 ns；看到的约 √(5² + 3.5²) ≈ 6.1 ns。10× 探头输入电容小、对电路负载轻，补偿使探头分压在高低频都一致，否则方波边沿会过冲或变圆。触发电平决定信号穿过哪个电压时开始一次扫描，触发沿决定是上升还是下降时穿过，二者共同让波形稳定。\n(4) 约 2 Vpp：信号源内部的开路电压是 2 Vpp，接 50 Ω 负载时一半压在内阻上，接高阻时几乎全部出现在输入端。\n(5) 至少 40 MS/s。定时分析用内部时钟等间隔采样，看信号之间的时间关系；状态分析用被测电路自己的时钟沿采样，看每个时钟沿上的数据。\n(6) P = 1²/50 = 20 mW ≈ 13.0 dBm。噪声底 ≈ −174 dBm/Hz + 10lg(1000) = −144 dBm。RBW 减小 10 倍，噪声底下降 10 dB，但扫描变慢。\n(7) |Z| = 1/(2πfC) ≈ 15.9 Ω。实际电容有等效串联电阻和损耗，ESR 或 D = ESR/X_C 反映它离理想电容有多远，影响滤波和发热。\n(8) 例如发送 `MEAS:VOLT:DC?`，仪器返回读数。GPIB（IEEE-488）是传统的仪器并行总线，USBTMC 是 USB 上的测试与测量类，LXI 是基于以太网的仪器标准；上层都可以用 SCPI 命令和 VISA 库编程。",
-  "covers": ["测量误差与不确定度", "万用表与电压电流测量", "示波器与触发", "信号发生器", "逻辑分析仪", "频谱分析仪", "阻抗与LCR测量", "自动测试与仪器总线"],
-  "uses_prereqs": ["H.1.1", "M.6.1"]
- },
- {
-  "id": "H.2.6",
-  "level": "D3",
-  "time_min": 60,
-  "question": "NMOS 用平方律模型：μₙC_ox = 200 μA/V²，λ = 0.1 V⁻¹，室温 kT = 4.14×10⁻²¹ J。\n(1) W/L = 10、过驱动电压 0.2 V（饱和区），求 I_D、g_m、r_o 和本征增益 g_m r_o。\n(2) 用同样的管子作共源级，负载是输出电阻相同的 PMOS 电流源。求小信号增益。改成电流镜负载的五管差分对（差分输入、单端输出），增益是多少？\n(3) 电流镜参考管 W/L = 10，输出管 W/L = 40，参考电流 20 μA，输出电流是多少？如果两管 V_DS 不同，为什么实际输出电流有误差，共源共栅电流镜怎样改善？\n(4) (2) 的共源级输出端接 1 pF 负载。主极点频率和增益带宽积各是多少？\n(5) 两级运放用密勒补偿：第一级 g_m1 = 0.4 mS，补偿电容 C_c = 2 pF。增益带宽积是多少？负载电容 5 pF，为得到约 60° 相位裕度（非主极点放在约 2.2 倍增益带宽处，右半平面零点已用调零电阻抵消），第二级 g_m2 至少多大？\n(6) 10 kΩ 电阻的热噪声电压谱密度是多少？g_m = 0.4 mS 的 MOS 管等效输入热噪声谱密度是多少（γ = 2/3）？1 pF 采样电容上的 kT/C 噪声电压有效值是多少？\n(7) 带隙基准：V_BE 温度系数约 −2 mV/K，两只发射极面积比 8:1 的晶体管产生的 ΔV_BE 温度系数是多少？要零温漂需要把 ΔV_BE 放大多少倍？输出电压大约是多少？\n(8) 开关电容以 1 MHz 切换 1 pF 电容，等效电阻是多少？10 位 SAR ADC 和 10 位 Flash ADC 各需要几次比较或几个比较器？",
-  "answer": "(1) I_D = ½μₙC_ox(W/L)V_ov² = 40 μA；g_m = 2I_D/V_ov = 0.4 mS；r_o = 1/(λI_D) = 250 kΩ；g_m r_o = 100。\n(2) A = −g_m(r_on∥r_op) = −0.4 mS × 125 kΩ = −50。电流镜负载差分对单端输出增益同为 g_m(r_o2∥r_o4) ≈ 50（镜像把两侧电流都送到输出）。\n(3) I_out = 20 μA × 40/10 = 80 μA。沟道长度调制使 I_D 随 V_DS 变，两管 V_DS 不同就失配；共源共栅镜把输出管的 V_DS 钉住并把输出电阻提高约 g_m r_o 倍。\n(4) f_p = 1/(2π × 125 kΩ × 1 pF) ≈ 1.27 MHz；GBW = g_m/(2πC_L) ≈ 63.7 MHz（= 50 × 1.27 MHz）。\n(5) GBW = g_m1/(2πC_c) ≈ 31.8 MHz。p₂ ≈ g_m2/(2πC_L) ≥ 2.2 GBW，得 g_m2 ≥ 2.2 g_m1 C_L/C_c = 2.2 mS。\n(6) √(4kTR) ≈ 12.9 nV/√Hz；√(4kTγ/g_m) ≈ 5.3 nV/√Hz；√(kT/C) ≈ 64 μV。\n(7) d(ΔV_BE)/dT = (k/q)ln8 ≈ 0.179 mV/K；需要放大约 2/0.179 ≈ 11.2 倍；输出约 1.2 V（接近硅带隙电压）。\n(8) R_eq = 1/(fC) = 1 MΩ。SAR 逐位比较 10 次（一个比较器），Flash 需要 2¹⁰ − 1 = 1023 个比较器、一次比较完成。",
-  "covers": ["MOS器件模型与小信号分析", "单级与差分放大器", "电流镜与偏置", "频率响应与稳定性", "运算放大器设计与补偿", "噪声分析", "带隙基准", "开关电容与数据转换器概述"],
-  "uses_prereqs": ["H.1.4", "H.2.5"]
- },
- {
-  "id": "H.2.7",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 为什么芯片要在洁净室里制造？为什么硅片多用 (100) 晶向？\n(2) 用 Deal–Grove 模型 x² + Ax = B(t + τ) 估算氧化时间：A = 0.1 μm，B = 0.5 μm²/h，τ = 0，要长 0.5 μm 氧化层需要多久？干氧和湿氧在速度和质量上有什么区别？\n(3) ArF 浸没式光刻：λ = 193 nm，NA = 1.35，k₁ = 0.3，k₂ = 0.5。按瑞利判据求分辨率和焦深。提高 NA 的代价是什么？\n(4) 刻蚀 500 nm 氧化层，速率 100 nm/min，下层硅的刻蚀速率 5 nm/min。选择比是多少？过刻 10% 需要多久、会损失多少硅？为什么栅极图形要用各向异性的干法刻蚀？\n(5) 恒定表面浓度扩散：C_s = 10²⁰ cm⁻³，衬底 10¹⁶ cm⁻³，D = 10⁻¹³ cm²/s，扩散 1 小时，求结深（C = C_s·erfc(x/2√(Dt))）。离子注入剂量 10¹⁵ cm⁻²、投影射程 0.1 μm、标准偏差 0.04 μm，峰值浓度是多少？注入后为什么要退火？\n(6) CVD 和 PVD（溅射）在台阶覆盖上有什么区别？\n(7) 铜互连为什么用大马士革工艺加化学机械抛光，而不是像铝那样先淀积再刻蚀？\n(8) 按顺序列出一条简化 CMOS 工艺的主要步骤（从阱到第一层金属）。缺陷密度 0.1 cm⁻²，用泊松模型 Y = e^(−DA) 估算面积 1 cm² 和 2 cm² 芯片的良率。",
-  "answer": "(1) 颗粒落在图形上就会造成短路或断路，线宽越小越敏感；(100) 面界面态密度低，MOS 器件性能好，且便于沿解理面划片。\n(2) t = (x² + Ax)/B = (0.25 + 0.05)/0.5 = 0.6 h。干氧慢但氧化层致密、缺陷少，用于栅氧；湿氧（水汽）快得多，用于厚的场氧或隔离层。\n(3) R = k₁λ/NA ≈ 42.9 nm；DOF = k₂λ/NA² ≈ 52.9 nm。NA 越大分辨率越高，但焦深按 NA² 缩小，对硅片平整度和对焦要求更高。\n(4) 选择比 100/5 = 20。过刻 50 nm 用时 0.5 min，期间硅损失约 2.5 nm。湿法各向同性会横向钻蚀，线条变细变形；等离子体干法可以做到近似垂直的侧壁。\n(5) erfc(u) = 10⁻⁴，u ≈ 2.75；√(Dt) ≈ 1.90×10⁻⁵ cm，x_j = 2u√(Dt) ≈ 1.04 μm。峰值浓度 = 剂量/(√(2π)ΔR_p) ≈ 1.0×10²⁰ cm⁻³。退火修复注入造成的晶格损伤并激活杂质（让它们进入替位位置）。\n(6) CVD 是气相反应，在台阶侧壁和底部也能淀积，台阶覆盖好；溅射是近似直线入射，侧壁和深孔底部覆盖差。\n(7) 铜没有容易挥发的卤化物，难以干法刻蚀，而且容易扩散进硅和氧化层。大马士革先在介质里刻出沟槽，淀积阻挡层和铜填满，再用 CMP 磨掉表面多余的铜。\n(8) 阱注入 → 浅槽隔离（STI）→ 栅氧化 → 多晶硅栅淀积与刻蚀 → 轻掺杂漏（LDD）注入 → 侧墙 → 源漏注入与退火 → 硅化物 → 介质层与接触孔 → 第一层金属。Y = e^(−0.1) ≈ 90.5%，e^(−0.2) ≈ 81.9%：面积越大良率越低。",
-  "covers": ["晶圆与洁净室", "氧化", "光刻", "刻蚀", "扩散与离子注入", "薄膜沉积", "金属化与化学机械抛光", "CMOS工艺集成", "良率与工艺监控"],
-  "uses_prereqs": ["N.1.2", "N.2.2"]
- },
- {
-  "id": "H.2.8",
-  "level": "D3",
-  "time_min": 60,
-  "question": "(1) 化简 F(a,b,c) = Σm(0,1,2,5,6,7)，给出最简与或式。最简式唯一吗？逻辑综合工具为什么把问题分成两级最小化和多级优化？\n(2) 技术映射：把一个布尔网络先分解成 NAND2 和反相器组成的“主题图”，再用单元库的模式去覆盖。为什么对树形结构可以用动态规划求最小面积覆盖？\n(3) 图有 6 个顶点、8 条边：(1,2)(1,3)(2,3)(3,4)(4,5)(4,6)(5,6)(2,5)。初始划分 A = {1,2,4}、B = {3,5,6}，割边数是多少？按 Kernighan–Lin，交换 3 和 4 的增益是多少？交换后割边数是多少？\n(4) 一个线网连接 (1,1)、(4,2)、(2,5) 三个引脚，它的半周长线长（HPWL）是多少？为什么二次布局能用求解线性方程组得到初始位置？\n(5) 说明 Lee 迷宫布线算法的基本步骤，它为什么一定能找到最短路径（如果存在）？\n(6) 静态时序分析：输入 a 在 0 ns、b 在 0.5 ns 到达。门 g1 = f(a,b) 延时 1 ns，g2 = f(g1,b) 延时 2 ns，g3 = f(a) 延时 1.5 ns，out = f(g2,g3) 延时 1 ns。求各节点到达时间。时钟周期 5 ns、建立时间 0.3 ns，松弛量是多少？关键路径是哪条？\n(7) 5 V 电源经 1 kΩ 电阻接二极管（I_S = 10⁻¹⁴ A，V_T = 25 mV）。写出节点方程，说明电路仿真器怎样用牛顿–拉夫逊法迭代求解，并求出结果。\n(8) DRC 和 LVS 各检查什么？",
-  "answer": "(1) F = a′b′ + bc′ + ac，也可以写成 a′c′ + b′c + ab，两种都是 3 个乘积项，最简式不唯一（循环覆盖）。两级问题有精确算法（Quine–McCluskey、Espresso 启发式），但实际电路是多级的，多级优化（提取公因子、分解）才能真正减面积和延时。\n(2) 把网络划成树后，每个节点的最优覆盖只依赖它的子树：对每个节点枚举能匹配到它的库单元，代价 = 单元面积 + 各输入子树的最优代价，自底向上算一遍即可。\n(3) 初始割边：(1,3)(2,3)(3,4)(4,5)(4,6)(2,5)，共 6 条。顶点 3 的增益 D₃ = 外部 3 − 内部 0 = 3，D₄ = 3，交换增益 g = D₃ + D₄ − 2w(3,4) = 4。交换后 A = {1,2,3}、B = {4,5,6}，割边只剩 (3,4)(2,5)，共 2 条。\n(4) HPWL = (4 − 1) + (5 − 1) = 7。把线长写成坐标差的平方和，它是坐标的凸二次函数，求导等于零就是一个线性方程组（固定 I/O 引脚作为边界条件）。\n(5) 从源点开始按 BFS 给相邻空格编号 1、2、3……直到碰到目标点，再从目标沿编号递减回溯得到路径。BFS 按距离一层层扩展，第一次到达目标时的层数就是最短距离。\n(6) AT(g1) = max(0, 0.5) + 1 = 1.5；AT(g2) = max(1.5, 0.5) + 2 = 3.5；AT(g3) = 0 + 1.5 = 1.5；AT(out) = max(3.5, 1.5) + 1 = 4.5 ns。要求到达时间 5 − 0.3 = 4.7 ns，松弛 0.2 ns。关键路径 b → g1 → g2 → out。\n(7) (5 − v)/R − I_S(e^(v/V_T) − 1) = 0。仿真器把二极管在当前电压处线性化成“电导 + 电流源”的伴随模型，解一次线性节点方程得到新电压，重复直到收敛。结果 v ≈ 0.670 V，I ≈ 4.33 mA。\n(8) DRC 检查版图几何规则（最小线宽、间距、包围等）；LVS 从版图提取出电路网表，和原理图网表逐器件、逐连线比对是否一致。",
-  "covers": ["逻辑综合与布尔优化", "技术映射", "电路划分", "布局", "布线", "静态时序分析", "电路仿真算法", "物理验证"],
-  "uses_prereqs": ["F.1.2", "H.1.2"]
- },
- {
-  "id": "H.2.9",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 一个 SoC 里通常有哪些模块？为什么要做 IP 复用，复用一个第三方 IP 要先看它的哪些文档和接口？\n(2) 处理器、DMA 和一个图像加速器挂在同一条片上总线上。哪些是主设备、哪些是从设备？加速器怎样通知处理器“算完了”？\n(3) AXI 有哪五个通道？VALID/READY 握手中，一次传输在什么条件下发生？为什么协议规定 VALID 不能等待 READY？64 位数据总线跑 200 MHz，峰值带宽是多少？如果每次 16 拍突发都要额外 4 个周期的地址和等待开销，有效带宽是多少？\n(4) 4×4 网格片上网络用 XY 路由，从 (0,0) 到 (3,2) 要经过几跳？均匀随机流量下平均跳数是多少？它的对分带宽是几条链路？为什么核数多时用片上网络代替共享总线？\n(5) 处理器逐字拷贝 1 MB 数据和用 DMA 拷贝，有什么区别？DMA 拷贝时为什么要关心缓存一致性？\n(6) 跨时钟域的单比特信号为什么要用两级触发器同步？多比特计数器跨时钟域时为什么要先转成格雷码？十进制 5 的格雷码是什么？\n(7) 关断一个电源域时要加哪些单元？时钟门控和电源门控分别省的是哪部分功耗？\n(8) 一个算法 60% 的时间可以交给加速器、加速 10 倍，整体加速比是多少？这说明软硬件划分时应该先做什么？SoC 流片前为什么要做 FPGA 原型？",
-  "answer": "(1) 处理器核、缓存、片上存储、DMA、加速器、外设（UART、SPI、GPIO 等）、存储控制器、时钟复位与电源管理、互连。IP 复用缩短开发周期、降低风险；要先看接口协议、时序与时钟要求、寄存器手册、验证环境和交付形式（软核 RTL 还是硬核版图）。\n(2) 处理器和 DMA（以及需要主动读写内存的加速器）是主设备，存储控制器、外设寄存器是从设备；加速器完成后置状态寄存器并发中断，处理器读状态或响应中断。\n(3) 写地址、写数据、写响应、读地址、读数据。VALID 与 READY 同时为高的时钟沿上完成一次传输；如果 VALID 等 READY、而对方又等 VALID 才给 READY，就会死锁。峰值 8 B × 200 MHz = 1.6 GB/s；有效 1.6 × 16/20 = 1.28 GB/s。\n(4) XY 路由先走 x 方向 3 跳再走 y 方向 2 跳，共 5 跳。k×k 网格均匀流量平均距离 2(k² − 1)/(3k) = 2.5 跳。对分带宽 4 条链路（切开中间一列）。共享总线同一时刻只能一对主从通信、导线随规模变长，片上网络可以多路并发、线短且可扩展。\n(5) 处理器拷贝要执行大量加载和存储指令，占满 CPU；DMA 由硬件搬运，处理器可以同时做别的事，只在开始配置、结束处理中断。DMA 直接读写内存，处理器缓存里可能有旧数据或未写回的数据，要用一致性互连，或在软件里先清除/作废缓存。\n(6) 第一级触发器可能进入亚稳态，留一个周期让它稳定下来再给第二级，失败概率随等待时间指数下降。普通二进制计数一次可能有多位同时变化，被采样时可能得到完全错误的值；格雷码相邻值只差一位，最坏只差一个计数。5 的格雷码是 111。\n(7) 隔离单元（防止关断域输出浮空影响其他域）、电平转换单元（电压不同时）、保持寄存器（需要保存状态时）和电源开关。时钟门控省动态翻转功耗，电源门控省静态漏电功耗。\n(8) 1/(0.4 + 0.6/10) ≈ 2.17 倍。先做性能剖析，找出真正占时间的部分再决定加速什么，不能只看单项加速倍数。FPGA 原型能以接近真实的速度跑完整软件，提前发现软硬件接口和系统级问题，比仿真快几个数量级。",
-  "covers": ["片上系统架构与IP复用", "处理器与加速器集成", "片上总线与AXI协议", "片上网络", "存储子系统与DMA", "时钟与电源域", "软硬件协同设计", "SoC验证与原型"],
-  "uses_prereqs": ["H.1.2", "C.1.2"]
- },
- {
-  "id": "H.2.10",
-  "level": "D3",
-  "time_min": 50,
-  "question": "(1) 把一个结构的所有尺寸缩小到 1/10，质量、表面积相关的力（如静电力、表面张力）各变为原来的几分之几？为什么微尺度下表面效应比惯性重要？\n(2) 用 KOH 各向异性腐蚀 (100) 硅片，侧壁是 (111) 面，与表面夹角 54.74°。要腐蚀穿 500 μm 厚的硅片，背面开口要比正面开口宽多少？表面微加工和体硅微加工的区别是什么？\n(3) 硅悬臂梁 E = 169 GPa、密度 2330 kg/m³，宽 10 μm、厚 2 μm、长 200 μm。用 k = Ewt³/(4L³) 求端部刚度；取等效质量 0.24 倍梁质量，求一阶谐振频率。它在 1g 加速度下端部静态位移是多少？\n(4) 平行板静电执行器：极板面积 (100 μm)²，初始间隙 2 μm，弹簧刚度 1 N/m。吸合（pull-in）发生在间隙减小到多少时？吸合电压是多少？\n(5) 静电、压阻、电容三种换能方式各适合做什么？压阻式压力传感器为什么常把四个电阻接成惠斯通电桥？\n(6) 振动式陀螺仪怎样利用科里奥利力测角速度？为什么陀螺仪常要真空封装？\n(7) 电容式加速度计为什么做成差分结构？读出电路测的是什么量？",
-  "answer": "(1) 质量按 L³ 缩小到 1/1000，面积类的力按 L² 缩小到 1/100。尺寸越小，表面力与体积力之比按 1/L 增大，所以微结构里粘附、静电、阻尼比重力和惯性更重要。\n(2) 每侧多出 d/tan54.74° ≈ 0.707d，两侧共 2 × 500 × 0.707 ≈ 707 μm，即背面开口要比正面的目标宽度宽约 707 μm。体硅微加工从衬底本身刻出结构；表面微加工在衬底表面淀积结构层和牺牲层，再释放牺牲层得到悬空结构。\n(3) k = 169×10⁹ × 10×10⁻⁶ × (2×10⁻⁶)³ / (4 × (200×10⁻⁶)³) ≈ 0.42 N/m；m = 2330 × 10 × 2 × 200 μm³ ≈ 9.3×10⁻¹² kg；f = (1/2π)√(k/0.24m) ≈ 69 kHz。1g 下 x = mg/k ≈ 0.22 nm。\n(4) 平行板静电力随间隙平方反比增大，弹簧力线性，位移超过初始间隙的 1/3 后失稳，即间隙减到 2/3 × 2 ≈ 1.33 μm 时吸合。V_PI = √(8kg₀³/(27ε₀A)) ≈ 5.2 V。\n(5) 静电适合低功耗驱动（微镜、开关）；压阻工艺简单、输出大，适合压力和加速度检测；电容灵敏度高、温漂小，适合高精度惯性传感器。电桥把四个电阻的变化相加、把温度引起的共同变化抵消，输出差分电压。\n(6) 驱动质量块沿 x 方向振动，绕 z 轴的角速度产生沿 y 方向的科里奥利力 2mΩ×v，检测 y 方向的振幅就得到角速度。真空降低空气阻尼，品质因数高，驱动幅度大、灵敏度高。\n(7) 质量块在两个固定电极之间，一边电容增大另一边减小，差分输出对位移线性度更好、灵敏度加倍，并抵消共同的干扰。读出电路（电荷放大器或开关电容电路）测的是两个电容之差。",
-  "covers": ["微尺度效应与缩放规律", "体硅与表面微加工", "MEMS材料", "静电与压阻与电容换能", "微机械结构力学", "加速度计与陀螺仪", "压力与麦克风传感器", "封装与读出电路"],
-  "uses_prereqs": ["N.1.2", "N.1.1"]
- },
- {
-  "id": "H.4.5",
-  "level": "D2",
-  "time_min": 45,
-  "question": "(1) PLC 的一个扫描周期包括哪几个阶段？扫描周期 10 ms，一个只持续 5 ms 的输入脉冲可能会怎样？怎么解决？\n(2) 画出电动机“启动—保持—停止”的梯形图（启动按钮常开、停止按钮常闭接线），写出对应的逻辑表达式。为什么停止按钮在现场要接常闭触点？\n(3) 时基 100 ms 的接通延时定时器（TON）要延时 5 s，预设值是多少？输入在计时中途断开会怎样？\n(4) 传送带每过一个瓶子传感器给一个脉冲，满 12 个瓶子装一箱并推出。用加计数器怎样实现？计数器要在什么时候复位？\n(5) 一个水箱灌装流程：按启动后开进水阀，液位到高位后关阀并启动搅拌 10 s，然后开出水阀，液位到低位后关阀回到初始状态。画出顺序功能图（SFC）的步和转移条件。\n(6) NPN 输出型接近开关应接到漏型还是源型输入模块？24 V 直流输入回路怎样形成电流？\n(7) Modbus RTU 读保持寄存器用哪个功能码？一帧里有哪些字段？PROFINET、EtherCAT 这类工业以太网和普通以太网相比强调什么？\n(8) HMI 和 SCADA 各做什么？为什么急停回路不能只靠 PLC 程序实现？",
-  "answer": "(1) 输入采样（把输入映像刷新）→ 执行用户程序 → 输出刷新（以及通信和自诊断）。脉冲短于扫描周期时，可能刚好落在两次输入采样之间而被漏掉；用高速计数器或中断输入、或缩短扫描周期。\n(2) M = (START + M)·STOP′：启动常开与自锁触点 M 并联，再串联停止触点。现场停止按钮接常闭，正常时输入为 1，按下或断线时都变为 0 使电机停下，这是故障安全接法（程序里因此用常开指令读取它）。\n(3) 预设值 5 s/0.1 s = 50。TON 输入断开时当前值清零，下一次接通重新计时（需要保持计时的场合用保持型定时器 TONR）。\n(4) 传感器上升沿接 CTU 计数输入，预设值 12；计数到 12 时输出驱动推箱气缸，推箱动作完成（或下一个周期开始）时复位计数器。\n(5) 步 0 初始 —(启动)→ 步 1 开进水阀 —(高液位)→ 步 2 关进水阀、启动搅拌并开始计时 —(定时 10 s 到)→ 步 3 停搅拌、开出水阀 —(低液位)→ 回到步 0。每一步只在转移条件成立时激活下一步，并复位当前步。\n(6) NPN 型传感器导通时把信号线拉到 0 V，相当于输出“吸”电流，应接源型（source）输入模块，输入公共端接 +24 V；电流从 +24 V 经输入光耦流入传感器再到 0 V。（注意部分厂商对 sink/source 的叫法相反，要以模块接线图为准。）\n(7) 功能码 03。帧结构：从站地址、功能码、数据（起始寄存器地址、寄存器数量）、CRC 校验，帧之间靠至少 3.5 个字符时间的静默分隔。工业以太网强调确定的周期和抖动（实时性）、同步与冗余，普通以太网是尽力而为。\n(8) HMI 是现场的操作面板，显示状态、修改参数；SCADA 跨多台设备或多个站点做监视、报警、历史记录和远程控制。急停必须在 PLC 出故障、程序跑飞或通信中断时也能切断危险能量，所以用硬接线的安全回路或安全继电器、安全 PLC 实现，普通 PLC 程序只做监视和联锁辅助。",
-  "covers": ["PLC硬件结构与扫描周期", "梯形图与IEC 61131-3语言", "定时器与计数器", "顺序控制", "传感器与执行器接线", "工业现场总线", "HMI与SCADA", "安全联锁"],
-  "uses_prereqs": ["H.1.1", "H.1.2"]
- },
- {
-  "id": "H.4.6",
-  "level": "D3",
-  "time_min": 55,
-  "question": "(1) 对一个加热炉做阶跃测试：阀门开度从 40% 阶跃到 50%，出口温度从 50 ℃ 升到 70 ℃。曲线在 t = 2 min 才开始变化，在 t = 8 min 到达总变化量的 63.2%。用一阶加纯滞后（FOPDT）模型拟合，求增益 K、时间常数 τ 和纯滞后 θ。\n(2) 用 Ziegler–Nichols 反应曲线法整定 PID（K_c = 1.2τ/(Kθ)，T_i = 2θ，T_d = 0.5θ）。再用 SIMC 规则（K_c = τ/(K(τ_c + θ))，T_i = min(τ, 4(τ_c + θ))，取 τ_c = θ）整定 PI，比较两者。\n(3) 燃料气压力经常波动，影响炉温。设计一个串级控制方案，说明主回路和副回路各控制什么、为什么副回路要更快。\n(4) 进料流量变化是可测的主要扰动。前馈控制怎样补偿它？静态前馈增益怎样由扰动通道和控制通道的增益算出？什么叫比值控制？\n(5) 纯滞后大时 PID 为什么难调？Smith 预估器的思路是什么，它依赖什么？\n(6) 一个两输入两输出过程的稳态增益矩阵 K = [[2, 1.5], [1.5, 2]]。求相对增益阵 λ₁₁，应该怎样配对输入和输出？\n(7) DCS 的典型分层结构是什么？控制阀为什么要按“故障安全”选气开或气关？",
-  "answer": "(1) K = (70 − 50)/(50 − 40) = 2 ℃/%；θ = 2 min；τ = 8 − 2 = 6 min。\n(2) Z–N：K_c = 1.2 × 6/(2 × 2) = 1.8 %/℃，T_i = 4 min，T_d = 1 min。SIMC（τ_c = 2）：K_c = 6/(2 × 4) = 0.75 %/℃，T_i = min(6, 16) = 6 min。Z–N 更激进、响应快但振荡大，SIMC 更稳健、鲁棒性好。\n(3) 主回路控制炉出口温度，它的输出作为燃料气流量（或压力）的设定值；副回路用流量控制器快速调阀门。燃料气波动在副回路里几秒内就被消除，来不及影响温度；副回路要比主回路快几倍，主回路才能把它看成一个跟随良好的执行器。\n(4) 测得进料流量变化后，直接按模型提前改变燃料量，不等温度偏差出现。静态前馈增益 G_ff = −K_d/K_p（扰动通道增益除以控制通道增益取负），通常与反馈控制合用以消除模型误差。比值控制让一个流量按设定比例跟随另一个流量，例如燃料与空气配比。\n(5) 控制作用要等 θ 之后才见效，增益稍大就会振荡，只能调得很保守。Smith 预估器用过程模型预测“没有滞后时的输出”反馈给控制器，相当于把滞后移到回路外面；它依赖模型准确，尤其是滞后时间。\n(6) λ₁₁ = 1/(1 − k₁₂k₂₁/(k₁₁k₂₂)) = 1/(1 − 2.25/4) ≈ 2.29，λ₁₂ = 1 − λ₁₁ ≈ −1.29。应按对角配对（u₁ 控 y₁，u₂ 控 y₂），配对的相对增益为正；但 λ 远大于 1 说明两回路相互作用强，可能需要解耦。\n(7) 现场层（变送器、执行器、现场总线）→ 控制层（控制站，运行 PID 等功能块）→ 操作监控层（操作员站、工程师站）→ 管理层（生产调度、MES），各层之间用冗余网络连接。断气或断信号时阀门回到弹簧决定的位置，要让这个位置是安全状态，例如加热炉燃料阀选气开（失气关），冷却水阀选气关（失气开）。",
-  "covers": ["过程建模与阶跃响应辨识", "PID控制与参数整定", "串级控制", "前馈与比值控制", "时滞补偿", "多回路控制与解耦", "DCS与控制系统结构", "控制阀与过程检测仪表"],
-  "uses_prereqs": ["H.4.1", "H.3.3"]
- }
+  {
+    "id": "H.1.4",
+    "level": "D2",
+    "time_min": 55,
+    "question": "Assume thermal voltage V_T = 25 mV and silicon diode forward drop 0.7 V.\n(1) A 5 V supply forward-biases a silicon diode through a 1 kΩ resistor; find the current using the constant-voltage-drop model. What is the peak output voltage of a 10 V peak sine wave after half-wave rectification (with the same diode)?\n(2) Common-emitter amplifier: β = 100, I_C = 1 mA, R_C = 4 kΩ, neglecting the Early effect. Find g_m, r_π, and the unloaded voltage gain; what does the gain become with a 4 kΩ load connected? For a common-source amplifier with I_D = 0.5 mA, overdrive voltage 0.2 V, and R_D = 10 kΩ, what is the gain?\n(3) Resistor-loaded BJT differential pair with I_C = 0.5 mA per transistor, R_C = 10 kΩ, and tail current source output resistance R_EE = 50 kΩ. Find the differential-output differential gain, single-ended-output differential gain, single-ended common-mode gain, and CMRR (in dB).\n(4) Using a current mirror as an active load: both transistors have output resistance r_o = V_A/I_C, with V_A = 100 V and I_C = 1 mA. Find r_o and the gain of the actively loaded common-emitter stage (using g_m from (2)). Why does an active load greatly increase gain?\n(5) An amplifier stage has gain −100, C_μ = 2 pF, C_π = 10 pF, and source resistance 1 kΩ. Use Miller's theorem to find the equivalent input capacitance and upper cutoff frequency.\n(6) Open-loop gain A = 10⁴, feedback factor β = 0.01. Find the closed-loop gain. If A drops by half, by what percentage does the closed-loop gain change? State the trade-off of negative feedback.\n(7) What is the maximum theoretical efficiency of a Class-B complementary push-pull power amplifier? Why does crossover distortion occur, and how does Class-AB eliminate it?\n(8) An RC Wien-bridge oscillator has R = 10 kΩ and C = 10 nF; what is the oscillation frequency? What minimum amplifier gain is required for startup? A 12 V input regulates a 5.1 V Zener diode via a current-limiting resistor with a 10 mA load current, requiring at least 5 mA through the Zener; how large should the current-limiting resistor be?",
+    "answer": "(1) I = (5 − 0.7)/1 kΩ = 4.3 mA (iterating with the exponential model gives 0.67 V and 4.33 mA, very close). Rectified peak output is 10 − 0.7 = 9.3 V.\n(2) g_m = I_C/V_T = 40 mS, r_π = β/g_m = 2.5 kΩ, A_v = −g_mR_C = −160; with load attached, −g_m(R_C∥R_L) = −40 mS × 2 kΩ = −80. Common-source: g_m = 2I_D/V_ov = 5 mS, A_v = −5 mS × 10 kΩ = −50.\n(3) g_m = 20 mS; differential-output differential gain g_mR_C = 200, single-ended 100. Single-ended common-mode gain ≈ −R_C/(2R_EE) = −0.1. CMRR = 100/0.1 = 1000, i.e., 60 dB.\n(4) r_o = 100 V/1 mA = 100 kΩ; gain −g_m(r_o∥r_o) = −40 mS × 50 kΩ = −2000. A current source provides a large small-signal resistance without a large DC voltage drop, effectively giving a huge load resistance without wasting supply headroom.\n(5) C_M = C_μ(1 + 100) = 202 pF, total input capacitance 212 pF, f_H ≈ 1/(2π × 1 kΩ × 212 pF) ≈ 751 kHz.\n(6) A_f = A/(1 + Aβ) = 10⁴/101 ≈ 99.0. When A drops to 5000, A_f = 5000/51 ≈ 98.0, a change of only about 0.98%. The cost is that gain drops from 10⁴ to about 100 (reduced by a factor of 1 + Aβ).\n(7) η_max = π/4 ≈ 78.5% (Class-A resistive-load is only 25%). Both transistors have a dead zone of about 0.7 V near the zero crossing; Class-AB adds a small quiescent bias (via diodes or a V_BE multiplier) so both remain slightly conducting at zero crossing.\n(8) f = 1/(2πRC) ≈ 1.59 kHz; the Wien network attenuates by 1/3 with zero phase shift at that frequency, so the amplifier needs a gain of at least 3. R = (12 − 5.1)/(10 + 5) mA = 460 Ω.",
+    "covers": [
+      "Diode Circuits",
+      "BJT and MOSFET Amplifiers",
+      "Differential Amplifiers",
+      "Current Sources and Active Loads",
+      "Frequency Response",
+      "Negative Feedback",
+      "Power Amplifiers",
+      "Oscillators and Voltage Regulators"
+    ],
+    "uses_prereqs": [
+      "H.1.1",
+      "H.1.3"
+    ]
+  },
+  {
+    "id": "H.1.5",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) A digital voltmeter measures the same voltage 10 times (in V): 10.02, 9.98, 10.01, 10.00, 9.99, 10.03, 9.97, 10.00, 10.02, 9.98. Find the mean, experimental standard deviation, and Type A standard uncertainty of the mean. Given a datasheet error limit of ±0.02 V (assumed uniformly distributed), find the Type B standard uncertainty, combined standard uncertainty, and expanded uncertainty for k = 2, and write the measurement result.\n(2) A 10 V source feeds two 1 MΩ resistors in series, and a multimeter with 10 MΩ input resistance measures the voltage across the bottom resistor. What is the reading? What is this error called, and how can it be reduced? When measuring current, should an ammeter be connected in series or in parallel, and why must its internal resistance be small?\n(3) An oscilloscope has a 100 MHz bandwidth; approximately what is its own rise time? When measuring a signal with a 5 ns rise time, roughly what rise time is displayed on screen? Why use a 10× probe and perform probe compensation first? What do the \"trigger level\" and \"trigger edge\" determine in edge triggering?\n(4) A signal generator has 50 Ω output impedance and its front panel is set to 1 Vpp (calibrated for a 50 Ω load). When connected to a 1 MΩ oscilloscope input, what voltage is actually observed?\n(5) When capturing a 10 MHz SPI clock with a logic analyzer, at least how high must the sampling rate be to clearly see timing (assuming at least 4 samples per period)? What is the difference between timing analysis and state analysis?\n(6) A 1 Vrms sine wave is applied to a 50 Ω load; what is the power in dBm? When a spectrum analyzer's resolution bandwidth (RBW) is set to 1 kHz, what is the room-temperature thermal noise floor in dBm (ignoring instrument noise figure)? How does the noise floor change if RBW is reduced by a factor of 10?\n(7) What is the ideal impedance of a 10 μF capacitor at 1 kHz? Why do LCR meters report ESR or dissipation factor D?\n(8) Roughly how do you write a SCPI command to make a programmable multimeter take one DC voltage measurement? What are GPIB, USBTMC, and LXI?",
+    "answer": "(1) Mean 10.000 V; s = 0.020 V; u_A = s/√10 ≈ 0.0063 V. u_B = 0.02/√3 ≈ 0.0115 V. u_c = √(u_A² + u_B²) ≈ 0.0132 V, U = 2u_c ≈ 0.026 V. The result is written as (10.000 ± 0.026) V, k = 2.\n(2) 1 MΩ ∥ 10 MΩ ≈ 0.909 MΩ, so the reading is 10 × 0.909/1.909 ≈ 4.76 V, whereas the true value is 5 V. This is instrument loading effect (a systematic error), reduced by using a meter with higher input impedance or correcting using the known input resistance. An ammeter is connected in series in the loop; its internal resistance must be much smaller than the loop resistance so it does not alter the measured current.\n(3) t_r ≈ 0.35/BW = 3.5 ns; displayed rise time ≈ √(5² + 3.5²) ≈ 6.1 ns. A 10× probe has lower input capacitance and loads the circuit less; compensation matches the probe's voltage division at both low and high frequencies, otherwise square-wave edges overshoot or round off. Trigger level sets the voltage threshold the signal crosses to start a sweep, and trigger edge sets whether it crosses rising or falling; together they stabilize the waveform.\n(4) About 2 Vpp: the generator's internal open-circuit voltage is 2 Vpp, half of which drops across its internal impedance into a 50 Ω load, whereas nearly all of it appears across a high-impedance input.\n(5) At least 40 MS/s. Timing analysis samples at equal intervals using an internal clock to inspect timing relationships between signals; state analysis samples on clock edges of the circuit under test to inspect the data on each clock edge.\n(6) P = 1²/50 = 20 mW ≈ 13.0 dBm. Noise floor ≈ −174 dBm/Hz + 10lg(1000) = −144 dBm. Reducing RBW by a factor of 10 lowers the noise floor by 10 dB, at the cost of slower sweeps.\n(7) |Z| = 1/(2πfC) ≈ 15.9 Ω. Real capacitors have equivalent series resistance and dielectric losses; ESR or D = ESR/X_C shows how far the part deviates from ideal, affecting filtering and self-heating.\n(8) For example, send `MEAS:VOLT:DC?`, and the instrument returns the reading. GPIB (IEEE-488) is a legacy parallel instrument bus, USBTMC is the USB Test & Measurement Class, and LXI is an Ethernet-based instrument standard; all can be programmed at a higher level using SCPI commands and VISA libraries.",
+    "covers": [
+      "Measurement Error and Uncertainty",
+      "Multimeters and Voltage/Current Measurement",
+      "Oscilloscopes and Triggering",
+      "Signal Generators",
+      "Logic Analyzers",
+      "Spectrum Analyzers",
+      "Impedance and LCR Measurement",
+      "Automated Testing and Instrument Buses"
+    ],
+    "uses_prereqs": [
+      "H.1.1",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "H.2.6",
+    "level": "D3",
+    "time_min": 60,
+    "question": "Use the square-law NMOS model: μₙC_ox = 200 μA/V², λ = 0.1 V⁻¹, and room-temperature kT = 4.14×10⁻²¹ J.\n(1) With W/L = 10 and overdrive voltage 0.2 V (saturation region), find I_D, g_m, r_o, and the intrinsic gain g_m r_o.\n(2) Use the same transistor as a common-source stage loaded by a PMOS current source with the same output resistance. Find the small-signal gain. If reconfigured into a five-transistor differential pair with a current-mirror load (differential input, single-ended output), what is the gain?\n(3) A current mirror has reference device W/L = 10, output device W/L = 40, and reference current 20 μA; what is the output current? If the two devices have different V_DS, why is the actual output current inaccurate, and how does a cascode current mirror improve this?\n(4) A 1 pF load is connected to the output of the common-source stage in (2). What are the dominant pole frequency and gain-bandwidth product?\n(5) A two-stage op-amp uses Miller compensation: first stage g_m1 = 0.4 mS, compensation capacitor C_c = 2 pF. What is the gain-bandwidth product? With a 5 pF load capacitance, to achieve roughly 60° phase margin (placing the non-dominant pole at about 2.2× GBW, with the RHP zero canceled by a nulling resistor), what is the minimum g_m2 of the second stage?\n(6) What is the thermal noise voltage spectral density of a 10 kΩ resistor? What is the input-referred thermal noise spectral density of a MOSFET with g_m = 0.4 mS (γ = 2/3)? What is the RMS kT/C noise voltage on a 1 pF sampling capacitor?\n(7) Bandgap reference: V_BE has a temperature coefficient of about −2 mV/K; what is the temperature coefficient of ΔV_BE generated by two BJTs with an emitter-area ratio of 8:1? By what factor must ΔV_BE be amplified for zero temperature drift, and roughly what is the output voltage?\n(8) A switched capacitor toggles a 1 pF capacitor at 1 MHz; what is its equivalent resistance? How many comparisons or comparators do a 10-bit SAR ADC and a 10-bit Flash ADC each require?",
+    "answer": "(1) I_D = ½μₙC_ox(W/L)V_ov² = 40 μA; g_m = 2I_D/V_ov = 0.4 mS; r_o = 1/(λI_D) = 250 kΩ; g_m r_o = 100.\n(2) A = −g_m(r_on∥r_op) = −0.4 mS × 125 kΩ = −50. A current-mirror-loaded differential pair with single-ended output likewise has gain g_m(r_o2∥r_o4) ≈ 50 (the mirror combines currents from both sides into the output).\n(3) I_out = 20 μA × 40/10 = 80 μA. Channel-length modulation makes I_D depend on V_DS, causing mismatch when V_DS differs; a cascode mirror pins the output transistor's V_DS and boosts output resistance by roughly g_m r_o.\n(4) f_p = 1/(2π × 125 kΩ × 1 pF) ≈ 1.27 MHz; GBW = g_m/(2πC_L) ≈ 63.7 MHz (= 50 × 1.27 MHz).\n(5) GBW = g_m1/(2πC_c) ≈ 31.8 MHz. p₂ ≈ g_m2/(2πC_L) ≥ 2.2 GBW gives g_m2 ≥ 2.2 g_m1 C_L/C_c = 2.2 mS.\n(6) √(4kTR) ≈ 12.9 nV/√Hz; √(4kTγ/g_m) ≈ 5.3 nV/√Hz; √(kT/C) ≈ 64 μV.\n(7) d(ΔV_BE)/dT = (k/q)ln8 ≈ 0.179 mV/K; amplification required is about 2/0.179 ≈ 11.2×; output voltage is about 1.2 V (close to the silicon bandgap voltage).\n(8) R_eq = 1/(fC) = 1 MΩ. A SAR ADC performs 10 successive bit comparisons (1 comparator), whereas a Flash ADC needs 2¹⁰ − 1 = 1023 comparators in a single comparison step.",
+    "covers": [
+      "MOS Device Models and Small-Signal Analysis",
+      "Single-Stage and Differential Amplifiers",
+      "Current Mirrors and Biasing",
+      "Frequency Response and Stability",
+      "Operational Amplifier Design and Compensation",
+      "Noise Analysis",
+      "Bandgap References",
+      "Switched-Capacitor Circuits and Data Converter Overview"
+    ],
+    "uses_prereqs": [
+      "H.1.4",
+      "H.2.5"
+    ]
+  },
+  {
+    "id": "H.2.7",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) Why must chips be manufactured in cleanrooms? Why do silicon wafers mostly use the (100) crystal orientation?\n(2) Use the Deal–Grove model x² + Ax = B(t + τ) to estimate oxidation time: with A = 0.1 μm, B = 0.5 μm²/h, and τ = 0, how long does it take to grow a 0.5 μm oxide? How do dry and wet oxidation differ in growth rate and oxide quality?\n(3) ArF immersion lithography: λ = 193 nm, NA = 1.35, k₁ = 0.3, k₂ = 0.5. Find the resolution and depth of focus using the Rayleigh criteria. What is the cost of increasing NA?\n(4) Etching 500 nm of oxide at 100 nm/min, while the underlying silicon etches at 5 nm/min. What is the selectivity? For a 10% overetch, how long does it take and how much silicon is lost? Why must gate patterns use anisotropic dry etching?\n(5) Constant-surface-concentration diffusion: C_s = 10²⁰ cm⁻³, substrate 10¹⁶ cm⁻³, D = 10⁻¹³ cm²/s, diffused for 1 hour; find the junction depth (C = C_s·erfc(x/2√(Dt))). For ion implantation with dose 10¹⁵ cm⁻², projected range 0.1 μm, and straggle 0.04 μm, what is the peak concentration? Why is annealing required after implantation?\n(6) How do CVD and PVD (sputtering) differ in step coverage?\n(7) Why do copper interconnects use the damascene process with CMP instead of deposit-and-etch like aluminum?\n(8) List in order the main steps of a simplified CMOS process (from well formation to Metal 1). With defect density 0.1 cm⁻², use the Poisson yield model Y = e^(−DA) to estimate the yield of 1 cm² and 2 cm² dies.",
+    "answer": "(1) Particles landing on patterns cause shorts or opens, and sensitivity worsens as feature sizes shrink; the (100) plane has low interface-state density for good MOS performance and cleaves cleanly along crystal planes for dicing.\n(2) t = (x² + Ax)/B = (0.25 + 0.05)/0.5 = 0.6 h. Dry oxidation is slow but dense with fewer defects, used for gate oxides; wet oxidation (steam) is much faster and used for thick field or isolation oxides.\n(3) R = k₁λ/NA ≈ 42.9 nm; DOF = k₂λ/NA² ≈ 52.9 nm. Larger NA improves resolution, but DOF shrinks as NA², demanding tighter wafer flatness and focus control.\n(4) Selectivity is 100/5 = 20. A 50 nm overetch takes 0.5 min, during which about 2.5 nm of silicon is lost. Isotropic wet etching undercuts laterally, thinning and distorting lines; plasma dry etching achieves nearly vertical sidewalls.\n(5) erfc(u) = 10⁻⁴ gives u ≈ 2.75; √(Dt) ≈ 1.90×10⁻⁵ cm, so x_j = 2u√(Dt) ≈ 1.04 μm. Peak concentration = dose/(√(2π)ΔR_p) ≈ 1.0×10²⁰ cm⁻³. Annealing repairs implantation-induced crystal damage and activates dopants (moving them onto substitutional lattice sites).\n(6) CVD relies on gas-phase reactions and deposits well on sidewalls and bottoms, giving good step coverage; sputtering is roughly line-of-sight, giving poor coverage on sidewalls and deep trench/via bottoms.\n(7) Copper lacks volatile halides, making it hard to dry-etch, and it diffuses readily into silicon and oxide. Damascene etches trenches into the dielectric, deposits a barrier layer and fills with copper, then removes excess surface copper via CMP.\n(8) Well implant → shallow trench isolation (STI) → gate oxidation → polysilicon gate deposition and etch → lightly doped drain (LDD) implant → spacers → source/drain implant and anneal → silicide → dielectric and contact holes → Metal 1. Y = e^(−0.1) ≈ 90.5% and e^(−0.2) ≈ 81.9%: larger area gives lower yield.",
+    "covers": [
+      "Wafers and Cleanrooms",
+      "Oxidation",
+      "Photolithography",
+      "Etching",
+      "Diffusion and Ion Implantation",
+      "Thin-Film Deposition",
+      "Metallization and Chemical-Mechanical Polishing",
+      "CMOS Process Integration",
+      "Yield and Process Control"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "N.2.2"
+    ]
+  },
+  {
+    "id": "H.2.8",
+    "level": "D3",
+    "time_min": 60,
+    "question": "(1) Minimize F(a,b,c) = Σm(0,1,2,5,6,7) and give a minimal sum-of-products expression. Is the minimal expression unique? Why do logic synthesis tools split optimization into two-level minimization and multi-level optimization?\n(2) Technology mapping: decompose a Boolean network into a \"subject graph\" of NAND2s and inverters, then cover it using cell-library patterns. Why can dynamic programming find the minimum-area cover for tree structures?\n(3) A graph has 6 vertices and 8 edges: (1,2)(1,3)(2,3)(3,4)(4,5)(4,6)(5,6)(2,5). With initial partition A = {1,2,4}, B = {3,5,6}, what is the cut size? Under Kernighan–Lin, what is the gain of swapping 3 and 4, and what is the cut size after swapping?\n(4) A net connects three pins at (1,1), (4,2), and (2,5); what is its half-perimeter wirelength (HPWL)? Why can quadratic placement find initial locations by solving a linear system?\n(5) Explain the basic steps of Lee's maze-routing algorithm, and why it is guaranteed to find a shortest path (if one exists).\n(6) Static timing analysis: input a arrives at 0 ns and b at 0.5 ns. Gate g1 = f(a,b) has delay 1 ns, g2 = f(g1,b) has delay 2 ns, g3 = f(a) has delay 1.5 ns, and out = f(g2,g3) has delay 1 ns. Find the arrival time at each node. With clock period 5 ns and setup time 0.3 ns, what is the slack and which path is the critical path?\n(7) A 5 V source drives a diode (I_S = 10⁻¹⁴ A, V_T = 25 mV) through a 1 kΩ resistor. Write the nodal equation, explain how a circuit simulator solves it iteratively with Newton–Raphson, and find the solution.\n(8) What do DRC and LVS each check?",
+    "answer": "(1) F = a′b′ + bc′ + ac, or equivalently a′c′ + b′c + ab; both have 3 product terms, so the minimal form is not unique (cyclic cover). Two-level minimization has exact/near-exact algorithms (Quine–McCluskey, Espresso heuristics), whereas real circuits are multi-level, where multi-level optimization (common-factor extraction, decomposition) actually reduces area and delay.\n(2) Once the network is partitioned into trees, the optimal cover of each node depends only on its subtrees: at each node, enumerate matching library cells with cost = cell area + sum of optimal costs of input subtrees, computed bottom-up in one pass.\n(3) Initial cut edges: (1,3)(2,3)(3,4)(4,5)(4,6)(2,5), totaling 6. For vertex 3, D₃ = external 3 − internal 0 = 3; D₄ = 3; swap gain g = D₃ + D₄ − 2w(3,4) = 4. After swapping, A = {1,2,3} and B = {4,5,6}, leaving only cut edges (3,4)(2,5), totaling 2.\n(4) HPWL = (4 − 1) + (5 − 1) = 7. Expressing wirelength as a sum of squared coordinate differences yields a convex quadratic function of coordinates, whose zero-gradient condition is a system of linear equations (with fixed I/O pins providing boundary conditions).\n(5) Starting from the source, use BFS to label adjacent empty grid cells 1, 2, 3, ... until reaching the target, then backtrace from the target along decreasing labels to obtain the path. Because BFS expands layer by layer in distance, the first layer reaching the target is the shortest distance.\n(6) AT(g1) = max(0, 0.5) + 1 = 1.5; AT(g2) = max(1.5, 0.5) + 2 = 3.5; AT(g3) = 0 + 1.5 = 1.5; AT(out) = max(3.5, 1.5) + 1 = 4.5 ns. Required arrival time is 5 − 0.3 = 4.7 ns, so slack is 0.2 ns. Critical path: b → g1 → g2 → out.\n(7) (5 − v)/R − I_S(e^(v/V_T) − 1) = 0. The simulator linearizes the diode at the current voltage into a companion model (conductance in parallel with a current source), solves the linear nodal equations for the updated voltage, and repeats until convergence. Solution: v ≈ 0.670 V, I ≈ 4.33 mA.\n(8) DRC checks layout geometric rules (minimum width, spacing, enclosure, etc.); LVS extracts a circuit netlist from the layout and compares it device-by-device and net-by-net against the schematic netlist.",
+    "covers": [
+      "Logic Synthesis and Boolean Optimization",
+      "Technology Mapping",
+      "Circuit Partitioning",
+      "Placement",
+      "Routing",
+      "Static Timing Analysis",
+      "Circuit Simulation Algorithms",
+      "Physical Verification"
+    ],
+    "uses_prereqs": [
+      "F.1.2",
+      "H.1.2"
+    ]
+  },
+  {
+    "id": "H.2.9",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) What modules are typically found in an SoC? Why practice IP reuse, and what documentation and interfaces should be checked first when reusing third-party IP?\n(2) A processor, a DMA controller, and an image accelerator sit on the same on-chip bus. Which are masters and which are slaves? How does the accelerator notify the processor that it has \"finished computing\"?\n(3) What are the five channels of AXI? In the VALID/READY handshake, under what condition does a transfer occur? Why does the protocol forbid VALID from waiting on READY? A 64-bit data bus runs at 200 MHz; what is the peak bandwidth? If every 16-beat burst incurs 4 extra cycles of address and wait overhead, what is the effective bandwidth?\n(4) On a 4×4 mesh NoC with XY routing, how many hops does a packet take from (0,0) to (3,2)? What is the average hop count under uniform random traffic? How many links is its bisection bandwidth? Why replace a shared bus with an NoC as core counts grow?\n(5) What is the difference between a processor copying 1 MB word-by-word and using DMA? Why must cache coherence be considered during DMA transfers?\n(6) Why use a two-stage flip-flop synchronizer for single-bit signals crossing clock domains? Why convert multi-bit counters to Gray code before crossing clock domains? What is the Gray code for decimal 5?\n(7) What cells must be added when shutting down a power domain? Which components of power do clock gating and power gating each save?\n(8) An algorithm spends 60% of its time in a portion that can be offloaded to an accelerator with a 10× speedup; what is the overall speedup? What does this imply should be done first in hardware–software partitioning? Why build an FPGA prototype before SoC tape-out?",
+    "answer": "(1) Processor cores, caches, on-chip memory, DMA, accelerators, peripherals (UART, SPI, GPIO, etc.), memory controllers, clock/reset/power management, and interconnect. IP reuse shortens development cycles and lowers risk; first inspect interface protocols, timing and clock requirements, register maps, verification environments, and delivery format (soft RTL vs. hard macro layout).\n(2) The processor and DMA (as well as accelerators that actively read/write memory) are masters, while the memory controller and peripheral registers are slaves; when finished, the accelerator sets a status register and raises an interrupt, and the processor reads status or handles the interrupt.\n(3) Write Address, Write Data, Write Response, Read Address, Read Data. A transfer occurs on a clock edge when both VALID and READY are high; if VALID waited for READY while the receiver waited for VALID before asserting READY, deadlock would occur. Peak bandwidth is 8 B × 200 MHz = 1.6 GB/s; effective bandwidth is 1.6 × 16/20 = 1.28 GB/s.\n(4) XY routing takes 3 hops in x then 2 hops in y, totaling 5 hops. For a k×k mesh under uniform traffic, average distance is 2(k² − 1)/(3k) = 2.5 hops. Bisection bandwidth is 4 links (cutting across the middle column). A shared bus allows only one master–slave transaction at a time and wires lengthen with scale, whereas an NoC supports concurrent transfers with short, scalable links.\n(5) Processor copying executes many load/store instructions and ties up the CPU; DMA moves data in hardware so the processor can do other work, only configuring the transfer initially and handling the completion interrupt. Because DMA reads/writes memory directly, processor caches may hold stale or dirty data, requiring a coherent interconnect or explicit software cache clean/invalidate.\n(6) The first flip-flop may enter metastability, so waiting one cycle allows it to settle before the second stage samples it, reducing failure probability exponentially with wait time. Ordinary binary counters can flip multiple bits simultaneously, so sampling mid-transition can yield a completely bogus value; Gray code changes only one bit between adjacent values, so worst-case error is one count. The Gray code for 5 is 111.\n(7) Isolation cells (preventing floating outputs of a powered-off domain from corrupting other domains), level shifters (when voltages differ), retention registers (if state must be saved), and power switches. Clock gating saves dynamic switching power; power gating saves static leakage power.\n(8) 1/(0.4 + 0.6/10) ≈ 2.17×. Profile first to find where time is actually spent before deciding what to accelerate, rather than chasing high single-kernel speedups alone. An FPGA prototype runs full software at near-real speed, uncovering hardware–software interface and system-level bugs orders of magnitude faster than simulation.",
+    "covers": [
+      "SoC Architecture and IP Reuse",
+      "Processor and Accelerator Integration",
+      "On-Chip Buses and the AXI Protocol",
+      "Networks-on-Chip",
+      "Memory Subsystems and DMA",
+      "Clock and Power Domains",
+      "Hardware–Software Co-Design",
+      "SoC Verification and Prototyping"
+    ],
+    "uses_prereqs": [
+      "H.1.2",
+      "C.1.2"
+    ]
+  },
+  {
+    "id": "H.2.10",
+    "level": "D3",
+    "time_min": 50,
+    "question": "(1) If all dimensions of a structure are scaled down to 1/10, by what factor do its mass and surface-area-dependent forces (such as electrostatic force and surface tension) change? Why are surface effects more important than inertia at the microscale?\n(2) When anisotropically etching a (100) silicon wafer with KOH, the sidewalls are (111) planes inclined at 54.74° to the surface. To etch completely through a 500 μm thick wafer, how much wider must the backside opening be than the frontside target width? What is the difference between surface micromachining and bulk micromachining?\n(3) A silicon cantilever beam has E = 169 GPa, density 2330 kg/m³, width 10 μm, thickness 2 μm, and length 200 μm. Find its tip stiffness using k = Ewt³/(4L³); taking the effective mass as 0.24 times the beam mass, find the fundamental resonant frequency. What is its static tip displacement under 1g acceleration?\n(4) Parallel-plate electrostatic actuator: plate area (100 μm)², initial gap 2 μm, spring stiffness 1 N/m. At what reduced gap does pull-in occur? What is the pull-in voltage?\n(5) What applications suit each of electrostatic, piezoresistive, and capacitive transduction? Why do piezoresistive pressure sensors commonly connect four resistors in a Wheatstone bridge?\n(6) How does a vibratory gyroscope use the Coriolis force to measure angular rate? Why are gyroscopes often vacuum-packaged?\n(7) Why are capacitive accelerometers built as differential structures? What physical quantity does the readout circuit measure?",
+    "answer": "(1) Mass scales as L³ to 1/1000, while area-dependent forces scale as L² to 1/100. As size shrinks, the surface-to-volume force ratio grows as 1/L, making stiction, electrostatic forces, and damping dominate over gravity and inertia in microstructures.\n(2) Each side flares out by d/tan54.74° ≈ 0.707d, so across both sides 2 × 500 × 0.707 ≈ 707 μm; the backside opening must be roughly 707 μm wider than the frontside target width. Bulk micromachining carves structures out of the substrate itself; surface micromachining deposits structural and sacrificial layers on top of the substrate and releases the sacrificial layer to leave suspended structures.\n(3) k = 169×10⁹ × 10×10⁻⁶ × (2×10⁻⁶)³ / (4 × (200×10⁻⁶)³) ≈ 0.42 N/m; m = 2330 × 10 × 2 × 200 μm³ ≈ 9.3×10⁻¹² kg; f = (1/2π)√(k/0.24m) ≈ 69 kHz. Under 1g, x = mg/k ≈ 0.22 nm.\n(4) Because parallel-plate electrostatic force grows inversely with gap squared while spring force is linear, instability occurs once displacement exceeds 1/3 of the initial gap, i.e., pull-in occurs when the gap shrinks to 2/3 × 2 ≈ 1.33 μm. V_PI = √(8kg₀³/(27ε₀A)) ≈ 5.2 V.\n(5) Electrostatic transduction suits low-power actuation (micromirrors, switches); piezoresistive transduction is process-simple with large output, suiting pressure and acceleration sensing; capacitive transduction offers high sensitivity and low temperature drift, suiting high-precision inertial sensors. A Wheatstone bridge adds the resistance changes of all four gauges while canceling common temperature-induced shifts, producing a differential voltage output.\n(6) A proof mass is driven to oscillate along x; angular rate about the z-axis produces a Coriolis force 2mΩ×v along y, and sensing the y-direction oscillation amplitude yields the angular rate. Vacuum reduces air damping, giving a high quality factor, larger drive amplitude, and higher sensitivity.\n(7) With the proof mass between two fixed electrodes, one capacitance increases as the other decreases; differential readout improves linearity with displacement, doubles sensitivity, and cancels common-mode interference. The readout circuit (charge amplifier or switched-capacitor circuit) measures the difference between the two capacitances.",
+    "covers": [
+      "Microscale Effects and Scaling Laws",
+      "Bulk and Surface Micromachining",
+      "MEMS Materials",
+      "Electrostatic, Piezoresistive, and Capacitive Transduction",
+      "Micromechanical Structural Mechanics",
+      "Accelerometers and Gyroscopes",
+      "Pressure Sensors and Microphones",
+      "Packaging and Readout Circuits"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "N.1.1"
+    ]
+  },
+  {
+    "id": "H.4.5",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) What phases make up a PLC scan cycle? If the scan cycle is 10 ms, what can happen to an input pulse lasting only 5 ms, and how can this be resolved?\n(2) Draw the ladder diagram for a motor \"start–seal-in–stop\" circuit (normally open start button, normally closed stop button wired in the field), and write its Boolean logic expression. Why is the stop button wired as a normally closed contact in the field?\n(3) An on-delay timer (TON) with a 100 ms time base needs a 5 s delay; what is the preset value? What happens if the input turns off midway through timing?\n(4) A sensor on a conveyor outputs a pulse for each bottle passing by, and every 12 bottles are packed into a box and pushed out. How is this implemented with an up-counter, and when should the counter be reset?\n(5) A tank-filling sequence: pressing Start opens the inlet valve; upon reaching the high level, the inlet valve closes and the mixer runs for 10 s; then the outlet valve opens; upon reaching the low level, the outlet valve closes and the system returns to the initial state. Sketch the steps and transition conditions of the Sequential Function Chart (SFC).\n(6) Should an NPN-output proximity switch be wired to a sinking or sourcing input module? How does current flow in the 24 V DC input loop?\n(7) Which function code does Modbus RTU use to read holding registers, and what fields are in a frame? What do industrial Ethernets such as PROFINET and EtherCAT emphasize compared to standard Ethernet?\n(8) What do HMI and SCADA each do? Why must an emergency-stop circuit not rely solely on a PLC program?",
+    "answer": "(1) Input scan (updating the input image table) → program execution → output update (plus communication and self-diagnostics). A pulse shorter than the scan cycle may fall between two input scans and be missed; resolve this using high-speed counters, interrupt inputs, or a shorter scan cycle.\n(2) M = (START + M)·STOP′: the NO start contact is in parallel with the seal-in contact M, and in series with the stop contact. Wiring the field stop button as normally closed keeps the input at 1 during normal operation and drops it to 0 if pressed or if the wire breaks—a fail-safe design (in the PLC program it is therefore read with a normally open contact instruction).\n(3) Preset = 5 s / 0.1 s = 50. When a TON's input drops, its accumulated value resets to zero and restarts from zero on the next rising input (use a retentive timer TONR if accumulated time must be preserved).\n(4) Feed the rising edge of the sensor into a CTU counter with preset 12; when count reaches 12, the output triggers the pusher cylinder, and the counter is reset when the push completes (or at the start of the next cycle).\n(5) Step 0 Initial —(Start)→ Step 1 Open inlet valve —(High level)→ Step 2 Close inlet valve, run mixer and start timer —(10 s elapsed)→ Step 3 Stop mixer, open outlet valve —(Low level)→ back to Step 0. Each transition activates the next step and deactivates the current step when its condition becomes true.\n(6) An NPN sensor pulls the signal line to 0 V when conducting (sinking current at its output), so it connects to a sourcing input module whose common is tied to +24 V; current flows from +24 V through the input optocoupler into the sensor and to 0 V. (Note that some vendors invert the sink/source naming convention, so always verify against the module wiring diagram.)\n(7) Function code 03. Frame fields: slave address, function code, data (starting register address, register count), and CRC check, separated between frames by at least 3.5 character times of silence. Industrial Ethernet emphasizes deterministic cycle time and low jitter (real-time behavior), synchronization, and redundancy, whereas standard Ethernet is best-effort.\n(8) HMI is a local operator panel for viewing status and adjusting parameters; SCADA supervises multiple machines or sites with monitoring, alarms, historians, and remote control. Emergency stop must cut hazardous energy even if the PLC fails, crashes, or loses communication, so it is implemented with hardwired safety circuits, safety relays, or a safety PLC, with the standard PLC program providing monitoring and auxiliary interlocks only.",
+    "covers": [
+      "PLC Hardware Architecture and Scan Cycle",
+      "Ladder Logic and IEC 61131-3 Languages",
+      "Timers and Counters",
+      "Sequential Control",
+      "Sensor and Actuator Wiring",
+      "Industrial Fieldbuses",
+      "HMI and SCADA",
+      "Safety Interlocks"
+    ],
+    "uses_prereqs": [
+      "H.1.1",
+      "H.1.2"
+    ]
+  },
+  {
+    "id": "H.4.6",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) A step test is performed on a furnace: valve opening steps from 40% to 50%, and outlet temperature rises from 50 ℃ to 70 ℃. The response begins changing at t = 2 min and reaches 63.2% of the total change at t = 8 min. Fit a First-Order Plus Dead Time (FOPDT) model and find the gain K, time constant τ, and dead time θ.\n(2) Tune a PID controller using the Ziegler–Nichols reaction-curve method (K_c = 1.2τ/(Kθ), T_i = 2θ, T_d = 0.5θ). Also tune a PI controller using the SIMC rule (K_c = τ/(K(τ_c + θ)), T_i = min(τ, 4(τ_c + θ)), with τ_c = θ), and compare the two.\n(3) Fuel-gas pressure fluctuates frequently and disturbs furnace temperature. Design a cascade control scheme, stating what the primary and secondary loops each control and why the secondary loop must be faster.\n(4) Feed flow variation is a measurable major disturbance. How does feedforward control compensate for it? How is the static feedforward gain calculated from the disturbance-channel and control-channel gains? What is ratio control?\n(5) Why is PID hard to tune when dead time is large? What is the idea behind a Smith predictor, and what does it depend on?\n(6) A two-input, two-output process has steady-state gain matrix K = [[2, 1.5], [1.5, 2]]. Compute the Relative Gain Array element λ₁₁, and determine how inputs and outputs should be paired.\n(7) What is the typical hierarchical architecture of a DCS? Why are control valves selected as air-to-open or air-to-close on a \"fail-safe\" basis?",
+    "answer": "(1) K = (70 − 50)/(50 − 40) = 2 ℃/%; θ = 2 min; τ = 8 − 2 = 6 min.\n(2) Z–N: K_c = 1.2 × 6/(2 × 2) = 1.8 %/℃, T_i = 4 min, T_d = 1 min. SIMC (τ_c = 2): K_c = 6/(2 × 4) = 0.75 %/℃, T_i = min(6, 16) = 6 min. Z–N is more aggressive with faster response but larger oscillation, whereas SIMC is smoother and more robust.\n(3) The primary loop controls furnace outlet temperature and outputs the setpoint for fuel-gas flow (or pressure); the secondary loop uses a flow controller to adjust the valve rapidly. Fuel pressure fluctuations are rejected within seconds in the secondary loop before affecting temperature; the secondary loop must be several times faster than the primary loop so the primary sees it as a well-behaved actuator.\n(4) Upon measuring a feed-flow change, feedforward immediately adjusts fuel flow using a process model without waiting for a temperature error. Static feedforward gain G_ff = −K_d/K_p (minus the disturbance gain divided by the process gain), usually combined with feedback to eliminate model mismatch. Ratio control keeps one flow proportional to another at a set ratio, such as fuel-to-air ratio.\n(5) Control action takes θ time before its effect appears, so any moderate gain induces oscillation and tuning must be conservative. A Smith predictor uses a process model to predict the \"delay-free output\" for feedback, effectively moving dead time outside the loop; it relies on an accurate model, especially the dead time.\n(6) λ₁₁ = 1/(1 − k₁₂k₂₁/(k₁₁k₂₂)) = 1/(1 − 2.25/4) ≈ 2.29, and λ₁₂ = 1 − λ₁₁ ≈ −1.29. Pair diagonally (u₁ controls y₁, u₂ controls y₂) where relative gain is positive; however, λ much larger than 1 indicates strong interaction between loops, so decoupling may be needed.\n(7) Field level (transmitters, actuators, fieldbus) → control level (controllers running PID and function blocks) → operations/supervisory level (operator stations, engineering stations) → management level (production scheduling, MES), linked by redundant networks. Upon air or signal loss, a spring drives the valve to a predetermined position that must be safe—for example, air-to-open (fail-closed) for a furnace fuel valve and air-to-close (fail-open) for a cooling-water valve.",
+    "covers": [
+      "Process Modeling and Step-Response Identification",
+      "PID Control and Tuning",
+      "Cascade Control",
+      "Feedforward and Ratio Control",
+      "Dead-Time Compensation",
+      "Multiloop Control and Decoupling",
+      "DCS and Control System Architecture",
+      "Control Valves and Process Instrumentation"
+    ],
+    "uses_prereqs": [
+      "H.4.1",
+      "H.3.3"
+    ]
+  }
 ]

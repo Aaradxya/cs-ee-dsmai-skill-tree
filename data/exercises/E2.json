@@ -1,47 +1,111 @@
 [
- {
-  "id": "E.2.1",
-  "level": "D2",
-  "time_min": 60,
-  "question": "(1) 系统 y[n] = x[n] + 0.5y[n−1]（初始静止）是不是线性、时不变、因果、稳定的？求单位脉冲响应。\n(2) 求它的系统函数 H(z) 和收敛域。用部分分式求 X(z) = 1/((1 − 0.5z⁻¹)(1 − 0.25z⁻¹))（|z| > 0.5）的反变换，并用前两项验证。\n(3) x[n] = [1, 1, 1, 1]，求 4 点 DFT。把它补零到 8 点再做 DFT，多出来的点是什么？DTFT 和 DFT 是什么关系？\n(4) 1024 点 DFT 直接计算约需多少次复数乘法？基 2 FFT 呢？\n(5) 信号含 1 kHz 和 3 kHz 两个正弦，以 4 kHz 采样。采样后会看到哪些频率？为什么？理想重建要用什么滤波器？\n(6) 用窗函数法设计线性相位 FIR 低通，过渡带宽 0.05（以采样频率归一化），用汉明窗（N ≈ 3.3/Δf）大约需要多少阶？线性相位要求冲激响应满足什么条件？\n(7) 用双线性变换设计 IIR 低通：采样率 8 kHz，数字截止频率 1 kHz。模拟原型的截止频率要预畸变成多少 rad/s？不预畸变会怎样？IIR 和 FIR 各有什么优缺点？\n(8) 把采样率从 48 kHz 降到 12 kHz，抽取之前要做什么？多相结构为什么能省计算？\n(9) 采样率 8 kHz、做 1024 点 FFT，频率分辨率（每个频点间隔）是多少？加窗为什么能减少频谱泄漏，代价是什么？",
-  "answer": "(1) 线性、时不变（差分方程常系数）、因果（只用当前和过去的值）；h[n] = 0.5ⁿu[n]，Σ|h| = 2 有限，稳定。\n(2) H(z) = 1/(1 − 0.5z⁻¹)，|z| > 0.5。X(z) = 2/(1 − 0.5z⁻¹) − 1/(1 − 0.25z⁻¹)，x[n] = (2·0.5ⁿ − 0.25ⁿ)u[n]。验证：x[0] = 2 − 1 = 1，x[1] = 1 − 0.25 = 0.75，与两个序列卷积 0.5ⁿ * 0.25ⁿ 的前两项 1、0.75 一致。\n(3) X[k] = [4, 0, 0, 0]。补零到 8 点得到的是同一个 DTFT 在 8 个等间隔频率上的采样，多出来的点是原来 4 点之间的插值，并不提高真正的分辨率。DFT 是有限长序列 DTFT 在 ω = 2πk/N 上的采样。\n(4) 直接计算 N² ≈ 1.05×10⁶ 次；FFT 约 (N/2)log₂N = 5120 次。\n(5) 3 kHz 高于奈奎斯特频率 2 kHz，混叠到 4 − 3 = 1 kHz，和真正的 1 kHz 分不开，只能看到 1 kHz。理想重建用截止在 f_s/2 的理想低通（sinc 插值）。\n(6) N ≈ 3.3/0.05 ≈ 66 阶。线性相位要求 h[n] 对称或反对称（h[n] = ±h[N−1−n]）。\n(7) Ω_c = (2/T)tan(ω_c/2) = 2 × 8000 × tan(π/8) ≈ 6627 rad/s（直接用 2π × 1000 ≈ 6283 rad/s 会使数字截止频率偏低）。双线性变换把整个模拟频率轴非线性地压缩到 −π…π。IIR 阶数低、计算少，但相位非线性、可能不稳定；FIR 总是稳定、可以严格线性相位，但阶数高。\n(8) 先用截止在 π/4（6 kHz）的低通滤波器防止混叠，再每 4 个样本取 1 个。多相结构把滤波器拆成 4 个子滤波器，只计算最终保留下来的输出，运算量约降为 1/4。\n(9) 8000/1024 ≈ 7.8 Hz。矩形截断相当于频域与 sinc 卷积，旁瓣高；平滑的窗降低旁瓣、减少泄漏，代价是主瓣变宽、分辨率变差。",
-  "covers": ["离散时间信号与系统", "z变换", "DTFT与DFT", "快速傅里叶变换", "采样与重建", "FIR滤波器设计", "IIR滤波器设计", "多速率信号处理", "谱分析与窗函数"],
-  "uses_prereqs": ["H.1.3", "M.1.8"]
- },
- {
-  "id": "E.2.2",
-  "level": "D3",
-  "time_min": 60,
-  "question": "(1) x[n] = A cos(ω₀n + φ)，φ 在 [0, 2π) 均匀分布。它是广义平稳的吗？求自相关函数和功率谱。\n(2) 方差为 1 的白噪声通过 FIR 滤波器 h = [1, 1]。求输出的自相关函数 R(0)、R(±1) 和功率谱 S(ω)。\n(3) 观测 x[n] = A + w[n]，n = 0…99，w 是方差 4 的高斯白噪声。求 A 的最大似然估计、它的方差，以及克拉美-罗下界。这个估计有效吗？\n(4) 用最小二乘拟合 y[n] = θx[n] + 噪声，写出 θ 的估计式。最小二乘和最大似然在什么条件下一致？\n(5) 信号 s 方差 4，加独立噪声 v 方差 1，观测 x = s + v（均值都为 0）。线性最小均方误差估计 ŝ = kx 中 k 取多少？最小均方误差是多少？这就是一个最简单的维纳滤波器。\n(6) 一维随机游走 x_k = x_{k−1} + w_k（Q = 1），观测 z_k = x_k + v_k（R = 1）。求卡尔曼滤波稳态的预测协方差、更新后协方差和卡尔曼增益。\n(7) 在方差为 1 的白高斯噪声中检测幅度为 1、长度 4 的已知信号（全 1）。用奈曼-皮尔逊准则，虚警率 0.01 时门限设在哪里？检测概率是多少？\n(8) 已知信号 s = [1, 2, 3]，匹配滤波器的冲激响应是什么？噪声方差为 1 时输出最大信噪比是多少？为什么匹配滤波器能使信噪比最大？",
-  "answer": "(1) 均值 0，E[x[n]x[n+k]] = (A²/2)cos(ω₀k) 只与 k 有关，是广义平稳的。功率谱是 ±ω₀ 处强度各为 πA²/2 的冲激（以 2π 为周期）。\n(2) y[n] = w[n] + w[n−1]，R(0) = 2，R(±1) = 1，其余为 0；S(ω) = 2 + 2cosω = |1 + e^(−jω)|²。\n(3) Â = 样本均值，Var = σ²/N = 0.04；CRLB = σ²/N = 0.04，达到下界，是有效估计。\n(4) θ̂ = Σx[n]y[n]/Σx[n]²。噪声是独立同分布的零均值高斯时，最大似然就是最小二乘。\n(5) k = σ_s²/(σ_s² + σ_v²) = 0.8；MMSE = σ_s²σ_v²/(σ_s² + σ_v²) = 0.8。\n(6) 稳态满足 P = (P + 1)·1/(P + 2)，即 P² + P − 1 = 0，更新后 P ≈ 0.618；预测协方差 P⁻ = P + 1 ≈ 1.618；K = P⁻/(P⁻ + R) ≈ 0.618。\n(7) 检测统计量 T = Σx[n]，H₀ 下 T ~ N(0, 4)，H₁ 下 T ~ N(4, 4)。标准化后门限 Q⁻¹(0.01) ≈ 2.326，即 T > 2 × 2.326 ≈ 4.65；偏转系数 d = 4/2 = 2，P_D = Q(2.326 − 2) ≈ 0.37。\n(8) h[n] = s[N−1−n] = [3, 2, 1]；输出峰值等于信号能量 14，最大信噪比 E/σ² = 14。由柯西-施瓦茨不等式，输出信噪比 ≤ E/σ²，当滤波器与信号的时间反转成比例时取等号。",
-  "covers": ["随机信号的相关与功率谱", "线性系统对随机信号的响应", "参数估计与克拉美-罗界", "最大似然与最小二乘估计", "维纳滤波", "卡尔曼滤波", "假设检验与信号检测", "匹配滤波"],
-  "uses_prereqs": ["M.6.1", "M.3.1", "H.1.3"]
- },
- {
-  "id": "E.2.3",
-  "level": "D2",
-  "time_min": 55,
-  "question": "(1) 画出数字通信系统的模型框图。电话信道带宽 3 kHz、信噪比 30 dB，香农信道容量是多少？\n(2) 4 kHz 的语音分别用 AM、DSB-SC、SSB 调制，各需要多少带宽？AM 为什么可以用简单的包络检波，DSB-SC 为什么必须相干解调？\n(3) 290 K 下 1 MHz 带宽内的热噪声功率是多少 dBm？加性高斯白噪声信道模型假设了什么？\n(4) 什么是码间干扰？理想低通信道带宽 B 时无码间干扰的最高码元速率是多少（奈奎斯特准则）？用滚降系数 0.25 的升余弦滤波器传 1 MBaud，需要多少带宽？眼图张开说明什么？\n(5) 16-QAM 以 1 MBaud 传输，比特率是多少？BPSK 在 E_b/N₀ = 9.6 dB 时误比特率约是多少（P_b = Q(√(2E_b/N₀))）？QPSK 的误比特率和 BPSK 相比如何，频谱效率呢？\n(6) 为什么最佳接收机可以由匹配滤波器加采样判决构成？它最大化的是什么？\n(7) 接收机要做哪几种同步？说出一种载波恢复电路。\n(8) (7,4) 汉明码的码率和最小码距各是多少？能纠正几个错误、检测几个错误？",
-  "answer": "(1) 信源 → 信源编码 → 信道编码 → 调制 → 信道（加噪声）→ 解调 → 信道译码 → 信源译码 → 信宿。C = B log₂(1 + S/N) = 3000 × log₂1001 ≈ 29.9 kb/s。\n(2) AM 8 kHz，DSB-SC 8 kHz，SSB 4 kHz。AM 含大载波，包络就是 1 + m(t)，检波器只需跟踪包络；DSB-SC 没有载波，包络是 |m(t)|，要用同频同相的本地载波相乘再低通。\n(3) kTB ≈ −174 dBm/Hz + 60 dB ≈ −114 dBm。AWGN 假设噪声与信号相加、功率谱在带内平坦、幅度服从零均值高斯分布、与信号独立。\n(4) 前后码元的脉冲拖尾在判决时刻叠加到当前码元上。最高码元速率 2B。升余弦带宽 (1 + α)R_s/2 = 625 kHz。眼图张开越大，抗噪声和定时误差的余量越大。\n(5) 4 Mb/s。P_b ≈ Q(√(2 × 9.12)) ≈ 1.0×10⁻⁵。QPSK 相当于两路正交的 BPSK，误比特率与 BPSK 相同，但同样带宽下比特率翻倍。\n(6) 在加性白高斯噪声里，接收信号的充分统计量是它与各候选波形的相关值，匹配滤波器在采样时刻输出的正是这个相关值；它使采样时刻的输出信噪比最大，在此基础上做最大似然判决误码率最小。\n(7) 载波同步（频率和相位）、位（码元）同步、帧同步。载波恢复可以用科斯塔斯环（同相与正交两路相乘后控制压控振荡器）。\n(8) 码率 4/7，d_min = 3，能纠 1 个错或检测 2 个错。",
-  "covers": ["通信系统模型", "模拟调制", "信道与噪声", "基带传输与码间干扰", "奈奎斯特准则", "数字调制", "最佳接收与匹配滤波", "误码率分析", "同步", "信道编码初步"],
-  "uses_prereqs": ["H.1.3", "M.6.1"]
- },
- {
-  "id": "E.2.4",
-  "level": "D3",
-  "time_min": 60,
-  "question": "取 c = 3×10⁸ m/s。\n(1) 2 GHz 信号在自由空间传 1 km，路径损耗是多少 dB？如果实际环境用对数距离模型、路径损耗指数 3.5，从 100 m 到 1 km 损耗增加多少？阴影衰落通常用什么分布描述？\n(2) 某信道均方根时延扩展 2 μs，相干带宽约是多少（取 1/(5σ_τ)）？终端以 108 km/h 运动、载频 2 GHz，最大多普勒频移和相干时间（0.423/f_D）各是多少？什么叫频率选择性衰落和快衰落？\n(3) BPSK 在瑞利衰落下平均误比特率 P_b = (1 − √(γ/(1+γ)))/2。平均信噪比 20 dB 时是多少？与高信噪比近似 1/(4γ) 比较。两支路最大比合并后是多少？这说明分集的什么作用？\n(4) 20 MHz 带宽、64 个子载波的 OFDM，子载波间隔和有用符号长度是多少？循环前缀起什么作用，长度要满足什么条件？\n(5) 高信噪比下 MIMO 容量随天线数怎样增长？4×4 MIMO 在 20 dB 时容量约是单天线的几倍（用 min(N_t,N_r)·log₂SNR 粗估，单天线用 log₂(1+SNR)）？空间复用和空间分集有什么区别？\n(6) FDMA、TDMA、CDMA、OFDMA 分别按什么划分用户？\n(7) 蜂窝系统簇大小 N = 7，只考虑第一圈 6 个同频干扰小区、路径损耗指数 4，信干比约是多少 dB？簇越小会怎样？\n(8) 4G LTE 和 5G NR 的物理层在波形、子载波间隔和多天线上各有什么特点？",
-  "answer": "(1) λ = 0.15 m，FSPL = 20lg(4πd/λ) ≈ 98.5 dB。增加 10 × 3.5 × lg10 = 35 dB。阴影衰落用对数正态分布。\n(2) B_c ≈ 1/(5 × 2 μs) = 100 kHz；v = 30 m/s，f_D = v/λ = 200 Hz，T_c ≈ 2.1 ms。信号带宽大于相干带宽时不同频率衰落不同，即频率选择性衰落（会造成码间干扰）；符号周期大于相干时间时信道在一个符号内就变化，即快衰落。\n(3) γ = 100，P_b ≈ 2.48×10⁻³，近似 1/(4γ) = 2.5×10⁻³（AWGN 下同样信噪比误码率小到可忽略）。二分集 MRC 后约 1.84×10⁻⁵（近似 3/(16γ²) ≈ 1.9×10⁻⁵），误码率随信噪比的下降斜率从 1 变为 2。\n(4) 间隔 20 MHz/64 = 312.5 kHz，符号长 3.2 μs。循环前缀把线性卷积变成循环卷积，消除符号间和子载波间干扰，长度要大于信道最大时延扩展。\n(5) 容量约随 min(N_t, N_r) 线性增长。4 × log₂100 ≈ 26.6 b/s/Hz，单天线 log₂101 ≈ 6.66，约 4 倍。空间复用在不同天线上发不同数据流以提高速率；空间分集发同一数据的多个副本以提高可靠性。\n(6) FDMA 按频率，TDMA 按时隙，CDMA 按扩频码，OFDMA 按子载波（和时间）组成的资源块。\n(7) S/I = (√(3N))⁴/6 = 21²/6 ≈ 73.5，约 18.7 dB。簇越小频谱复用率越高、容量越大，但同频小区越近，干扰越强。\n(8) LTE 下行 OFDMA、上行 SC-FDMA，子载波间隔固定 15 kHz，支持最多 8 层 MIMO；NR 下行和上行都可用 CP-OFDM，子载波间隔 15×2^μ kHz 可选（15–240 kHz），支持毫米波、大规模 MIMO 和波束管理。",
-  "covers": ["无线信道与路径损耗", "多径衰落与多普勒", "分集技术", "OFDM", "MIMO", "多址接入", "蜂窝系统与频率复用", "4G/5G物理层概述"],
-  "uses_prereqs": ["E.2.3", "M.3.1"]
- },
- {
-  "id": "E.2.5",
-  "level": "D3",
-  "time_min": 55,
-  "question": "(1) 两抽头自适应滤波器，输入相关矩阵 R = [[1, 0.5], [0.5, 1]]，互相关向量 p = [0.5, 0.25]ᵀ，期望信号方差 1。求维纳解 w₀ 和最小均方误差。正交原理说的是什么？\n(2) 用最速下降法迭代，步长 μ 取多大才收敛？取 μ = 0.05 时最慢模态的时间常数约是多少次迭代（1/(2μλ_min)）？\n(3) 写出 LMS 的更新公式。为什么说它用瞬时梯度代替真实梯度？用 tr(R) 给出一个保守的步长上限；μ = 0.05 时失调量约是多少（M ≈ μ·tr(R)/2）？步长大小怎样在收敛速度和稳态误差之间折中？\n(4) 归一化 LMS 与 LMS 的区别是什么？RLS 的遗忘因子 λ = 0.99 时有效记忆长度约多少个样本？RLS 比 LMS 收敛快的代价是什么？\n(5) 格型滤波器的反射系数有什么意义？为什么格型结构适合阶数递推？\n(6) 分别说明自适应噪声对消、信道均衡、系统辨识和回声消除中，参考输入和期望信号各是什么。",
-  "answer": "(1) det R = 0.75，R⁻¹ = (1/0.75)[[1, −0.5], [−0.5, 1]]，w₀ = R⁻¹p = [0.5, 0]ᵀ。J_min = σ_d² − pᵀw₀ = 1 − 0.25 = 0.75。正交原理：最优时估计误差与每个输入都不相关（E[e·u] = 0）。\n(2) R 的特征值 1.5 和 0.5，要求 0 < μ < 2/λ_max ≈ 1.33。τ ≈ 1/(2 × 0.05 × 0.5) = 20 次迭代。\n(3) w(n+1) = w(n) + μe(n)u(n)，e(n) = d(n) − wᵀ(n)u(n)。真实梯度 −2(p − Rw) 要用统计量，LMS 用单个样本的 −2e(n)u(n) 当作它的无偏估计。保守上限 μ < 2/tr(R) = 1；M ≈ 0.05 × 2/2 = 0.05，即稳态多出 5% 的最小均方误差。步长大收敛快但失调大，步长小反之。\n(4) NLMS 用输入功率归一化步长 μ/(ε + ‖u‖²)，对输入幅度变化不敏感。有效记忆 1/(1 − λ) = 100 个样本。RLS 每步要更新逆相关矩阵，计算量 O(M²)（LMS 是 O(M)），且数值稳定性需要注意。\n(5) 反射系数是前后向预测误差的偏相关系数，|k| < 1 保证稳定。每增加一级只需在原结构后面加一节，前面的系数不变，所以可以逐阶增加阶数。\n(6) 噪声对消：参考输入是与噪声相关、与信号无关的噪声参考，期望信号是含噪信号，误差输出就是去噪后的信号。均衡：输入是接收信号，期望信号是训练序列（或判决值）。系统辨识：输入同时送给未知系统和自适应滤波器，期望信号是未知系统输出。回声消除：参考是远端语音，期望信号是麦克风信号（含回声），误差是去掉回声后的近端语音。",
-  "covers": ["维纳滤波与正交原理", "最速下降法", "LMS算法及其收敛性", "归一化LMS", "RLS算法", "格型滤波器", "自适应噪声对消与均衡", "系统辨识与回声消除应用"],
-  "uses_prereqs": ["E.2.1", "M.6.1"]
- }
+  {
+    "id": "E.2.1",
+    "level": "D2",
+    "time_min": 60,
+    "question": "(1) Is the system y[n] = x[n] + 0.5y[n−1] (initially at rest) linear, time-invariant, causal, and stable? Find its unit impulse response.\n(2) Find its system function H(z) and region of convergence. Use partial fractions to find the inverse transform of X(z) = 1/((1 − 0.5z⁻¹)(1 − 0.25z⁻¹)) (|z| > 0.5), and verify using the first two terms.\n(3) For x[n] = [1, 1, 1, 1], find the 4-point DFT. If you zero-pad it to 8 points and take the DFT, what are the extra points? How are the DTFT and DFT related?\n(4) Roughly how many complex multiplications are needed to compute a 1024-point DFT directly? What about a radix-2 FFT?\n(5) A signal containing 1 kHz and 3 kHz sinusoids is sampled at 4 kHz. What frequencies will appear after sampling, and why? What filter is required for ideal reconstruction?\n(6) To design a linear-phase FIR low-pass filter using the window method with transition bandwidth 0.05 (normalized to the sampling frequency) and a Hamming window (N ≈ 3.3/Δf), roughly what filter order is needed? What condition must the impulse response satisfy for linear phase?\n(7) To design an IIR low-pass filter using the bilinear transform with sampling rate 8 kHz and digital cutoff frequency 1 kHz, to what value in rad/s must the analog prototype cutoff frequency be prewarped? What happens without prewarping? What are the pros and cons of IIR vs. FIR filters?\n(8) When reducing a sampling rate from 48 kHz to 12 kHz, what must be done before decimation? Why do polyphase structures save computation?\n(9) At an 8 kHz sampling rate, a 1024-point FFT is computed; what is the frequency resolution (bin spacing)? Why does windowing reduce spectral leakage, and at what cost?",
+    "answer": "(1) Linear, time-invariant (constant-coefficient difference equation), causal (uses only current and past values); h[n] = 0.5ⁿu[n], Σ|h| = 2 < ∞, so stable.\n(2) H(z) = 1/(1 − 0.5z⁻¹), |z| > 0.5. X(z) = 2/(1 − 0.5z⁻¹) − 1/(1 − 0.25z⁻¹), x[n] = (2·0.5ⁿ − 0.25ⁿ)u[n]. Verification: x[0] = 2 − 1 = 1, x[1] = 1 − 0.25 = 0.75, matching the first two terms 1 and 0.75 of the convolution 0.5ⁿ * 0.25ⁿ.\n(3) X[k] = [4, 0, 0, 0]. Zero-padding to 8 points samples the exact same DTFT at 8 equally spaced frequencies; the extra points interpolate between the original 4 points without increasing true resolution. The DFT samples the DTFT of a finite-length sequence at ω = 2πk/N.\n(4) Direct computation: N² ≈ 1.05×10⁶; FFT: roughly (N/2)log₂N = 5120.\n(5) 3 kHz is above the 2 kHz Nyquist frequency and aliases to 4 − 3 = 1 kHz, becoming indistinguishable from the true 1 kHz component, so only 1 kHz is observed. Ideal reconstruction uses an ideal low-pass filter with cutoff at f_s/2 (sinc interpolation).\n(6) N ≈ 3.3/0.05 ≈ 66th order. Linear phase requires h[n] to be symmetric or antisymmetric (h[n] = ±h[N−1−n]).\n(7) Ω_c = (2/T)tan(ω_c/2) = 2 × 8000 × tan(π/8) ≈ 6627 rad/s (using 2π × 1000 ≈ 6283 rad/s directly makes the digital cutoff too low). The bilinear transform nonlinearly compresses the entire analog frequency axis into −π…π. IIR filters have lower order and less computation, but nonlinear phase and potential instability; FIR filters are always stable and can have exact linear phase, at the cost of higher order.\n(8) First apply a low-pass anti-aliasing filter with cutoff at π/4 (6 kHz), then keep 1 out of every 4 samples. Polyphase decomposition splits the filter into 4 subfilters so only the retained output samples are computed, reducing computation to about 1/4.\n(9) 8000/1024 ≈ 7.8 Hz. Rectangular truncation corresponds to convolving with a sinc in frequency, which has high sidelobes; smooth windows lower sidelobes to reduce leakage, at the cost of a wider main lobe and worse frequency resolution.",
+    "covers": [
+      "Discrete-Time Signals and Systems",
+      "z-Transform",
+      "DTFT and DFT",
+      "Fast Fourier Transform",
+      "Sampling and Reconstruction",
+      "FIR Filter Design",
+      "IIR Filter Design",
+      "Multirate Signal Processing",
+      "Spectral Analysis and Window Functions"
+    ],
+    "uses_prereqs": [
+      "H.1.3",
+      "M.1.8"
+    ]
+  },
+  {
+    "id": "E.2.2",
+    "level": "D3",
+    "time_min": 60,
+    "question": "(1) Let x[n] = A cos(ω₀n + φ) where φ is uniformly distributed on [0, 2π). Is it wide-sense stationary (WSS)? Find its autocorrelation function and power spectrum.\n(2) White noise of variance 1 passes through an FIR filter h = [1, 1]. Find the output autocorrelation R(0), R(±1), and power spectrum S(ω).\n(3) Observations are x[n] = A + w[n], n = 0…99, where w is white Gaussian noise of variance 4. Find the maximum likelihood estimator of A, its variance, and the Cramér–Rao lower bound (CRLB). Is this estimator efficient?\n(4) Fit y[n] = θx[n] + noise by least squares and write the estimator for θ. Under what conditions do least squares and maximum likelihood coincide?\n(5) Signal s has variance 4, independent noise v has variance 1, and observation is x = s + v (both zero-mean). In the linear MMSE estimator ŝ = kx, what is k? What is the minimum mean-square error? This is the simplest Wiener filter.\n(6) Consider a 1D random walk x_k = x_{k−1} + w_k (Q = 1) with observations z_k = x_k + v_k (R = 1). Find the steady-state predicted covariance, updated covariance, and Kalman gain.\n(7) Detect a known signal of amplitude 1 and length 4 (all 1s) in white Gaussian noise of variance 1. Using the Neyman–Pearson criterion with false alarm rate 0.01, where should the threshold be set? What is the detection probability?\n(8) For a known signal s = [1, 2, 3], what is the impulse response of the matched filter? When noise variance is 1, what is the maximum output SNR? Why does a matched filter maximize SNR?",
+    "answer": "(1) Mean is 0, and E[x[n]x[n+k]] = (A²/2)cos(ω₀k) depends only on k, so it is WSS. The power spectrum consists of impulses of strength πA²/2 each at ±ω₀ (periodic with period 2π).\n(2) y[n] = w[n] + w[n−1], so R(0) = 2, R(±1) = 1, and 0 otherwise; S(ω) = 2 + 2cosω = |1 + e^(−jω)|².\n(3) Â = sample mean, Var = σ²/N = 0.04; CRLB = σ²/N = 0.04, achieving the bound, so it is efficient.\n(4) θ̂ = Σx[n]y[n]/Σx[n]². When the noise is i.i.d. zero-mean Gaussian, maximum likelihood is identical to least squares.\n(5) k = σ_s²/(σ_s² + σ_v²) = 0.8; MMSE = σ_s²σ_v²/(σ_s² + σ_v²) = 0.8.\n(6) Steady state satisfies P = (P + 1)·1/(P + 2), i.e., P² + P − 1 = 0, giving updated covariance P ≈ 0.618; predicted covariance P⁻ = P + 1 ≈ 1.618; K = P⁻/(P⁻ + R) ≈ 0.618.\n(7) Test statistic T = Σx[n]: under H₀, T ~ N(0, 4); under H₁, T ~ N(4, 4). Normalized threshold Q⁻¹(0.01) ≈ 2.326, so T > 2 × 2.326 ≈ 4.65; deflection coefficient d = 4/2 = 2, P_D = Q(2.326 − 2) ≈ 0.37.\n(8) h[n] = s[N−1−n] = [3, 2, 1]; peak output equals signal energy 14, maximum SNR E/σ² = 14. By the Cauchy–Schwarz inequality, output SNR ≤ E/σ², with equality when the filter is proportional to the time-reversed signal.",
+    "covers": [
+      "Correlation and Power Spectrum of Random Signals",
+      "Response of Linear Systems to Random Signals",
+      "Parameter Estimation and the Cramér–Rao Bound",
+      "Maximum Likelihood and Least Squares Estimation",
+      "Wiener Filtering",
+      "Kalman Filtering",
+      "Hypothesis Testing and Signal Detection",
+      "Matched Filtering"
+    ],
+    "uses_prereqs": [
+      "M.6.1",
+      "M.3.1",
+      "H.1.3"
+    ]
+  },
+  {
+    "id": "E.2.3",
+    "level": "D2",
+    "time_min": 55,
+    "question": "(1) Sketch the block diagram of a digital communication system. A telephone channel has 3 kHz bandwidth and 30 dB SNR; what is its Shannon channel capacity?\n(2) A 4 kHz voice signal is modulated using AM, DSB-SC, and SSB respectively. How much bandwidth does each require? Why can AM use simple envelope detection while DSB-SC requires coherent demodulation?\n(3) What is the thermal noise power in a 1 MHz bandwidth at 290 K in dBm? What does the additive white Gaussian noise (AWGN) channel model assume?\n(4) What is intersymbol interference (ISI)? For an ideal low-pass channel of bandwidth B, what is the maximum ISI-free symbol rate (Nyquist criterion)? How much bandwidth is needed to transmit 1 MBaud using a raised-cosine filter with roll-off factor 0.25? What does eye-diagram opening indicate?\n(5) 16-QAM transmits at 1 MBaud; what is the bit rate? What is the approximate bit error rate of BPSK at E_b/N₀ = 9.6 dB (P_b = Q(√(2E_b/N₀)))? How do QPSK's BER and spectral efficiency compare with BPSK?\n(6) Why can an optimal receiver be constructed from a matched filter followed by a sampler and decision device? What does it maximize?\n(7) What types of synchronization must a receiver perform? Name one carrier recovery circuit.\n(8) What are the code rate and minimum Hamming distance of a (7,4) Hamming code? How many errors can it correct and how many can it detect?",
+    "answer": "(1) Source → Source Encoder → Channel Encoder → Modulator → Channel (plus noise) → Demodulator → Channel Decoder → Source Decoder → Sink. C = B log₂(1 + S/N) = 3000 × log₂1001 ≈ 29.9 kb/s.\n(2) AM: 8 kHz, DSB-SC: 8 kHz, SSB: 4 kHz. AM includes a large carrier so the envelope is 1 + m(t) and an envelope detector simply tracks it; DSB-SC has no carrier so its envelope is |m(t)|, requiring multiplication by a synchronized in-phase local carrier followed by low-pass filtering.\n(3) kTB ≈ −174 dBm/Hz + 60 dB ≈ −114 dBm. AWGN assumes noise adds linearly to the signal, has a flat power spectral density across the band, has zero-mean Gaussian amplitude, and is independent of the signal.\n(4) Pulse tails from adjacent symbols overlap onto the current symbol at the sampling instant. Maximum symbol rate is 2B. Raised-cosine bandwidth is (1 + α)R_s/2 = 625 kHz. A wider eye opening indicates greater margin against noise and timing errors.\n(5) 4 Mb/s. P_b ≈ Q(√(2 × 9.12)) ≈ 1.0×10⁻⁵. QPSK acts like two orthogonal BPSK streams, achieving the same BER as BPSK while doubling the bit rate in the same bandwidth.\n(6) In AWGN, the sufficient statistics of the received signal are its correlations with each candidate waveform, which the matched filter outputs at the sampling instant; it maximizes the output SNR at the sampling instant, minimizing error probability under maximum-likelihood decision.\n(7) Carrier synchronization (frequency and phase), bit (symbol) synchronization, and frame synchronization. Carrier recovery can use a Costas loop (multiplying in-phase and quadrature branches to drive a VCO).\n(8) Code rate 4/7, d_min = 3; it can correct 1 error or detect 2 errors.",
+    "covers": [
+      "Communication System Model",
+      "Analog Modulation",
+      "Channels and Noise",
+      "Baseband Transmission and Intersymbol Interference",
+      "Nyquist Criterion",
+      "Digital Modulation",
+      "Optimal Reception and Matched Filtering",
+      "Bit Error Rate Analysis",
+      "Synchronization",
+      "Introduction to Channel Coding"
+    ],
+    "uses_prereqs": [
+      "H.1.3",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "E.2.4",
+    "level": "D3",
+    "time_min": 60,
+    "question": "Take c = 3×10⁸ m/s.\n(1) A 2 GHz signal propagates 1 km in free space; what is the path loss in dB? If a practical environment follows a log-distance model with path-loss exponent 3.5, how much additional loss occurs from 100 m to 1 km? What distribution typically models shadowing?\n(2) A channel has RMS delay spread 2 μs; what is its approximate coherence bandwidth (take 1/(5σ_τ))? If a terminal moves at 108 km/h at a 2 GHz carrier, what are the maximum Doppler shift and coherence time (0.423/f_D)? What are frequency-selective fading and fast fading?\n(3) The average BER of BPSK in Rayleigh fading is P_b = (1 − √(γ/(1+γ)))/2. What is it at an average SNR of 20 dB? Compare with the high-SNR approximation 1/(4γ). What is it with 2-branch maximal-ratio combining (MRC)? What does this show about the effect of diversity?\n(4) An OFDM system has 20 MHz bandwidth and 64 subcarriers. What are the subcarrier spacing and useful symbol duration? What role does the cyclic prefix play, and what condition must its length satisfy?\n(5) How does MIMO capacity scale with the number of antennas at high SNR? Roughly how many times higher is 4×4 MIMO capacity at 20 dB compared to a single antenna (approximate with min(N_t,N_r)·log₂SNR for MIMO and log₂(1+SNR) for SISO)? How do spatial multiplexing and spatial diversity differ?\n(6) By what dimension do FDMA, TDMA, CDMA, and OFDMA separate users respectively?\n(7) In a cellular system with cluster size N = 7, considering only the first tier of 6 co-channel interfering cells and path-loss exponent 4, what is the approximate signal-to-interference ratio (S/I) in dB? What happens if the cluster size is made smaller?\n(8) What are the key physical-layer characteristics of 4G LTE and 5G NR in terms of waveforms, subcarrier spacing, and multi-antenna support?",
+    "answer": "(1) λ = 0.15 m, FSPL = 20lg(4πd/λ) ≈ 98.5 dB. Increase is 10 × 3.5 × lg10 = 35 dB. Shadowing is modeled by a log-normal distribution.\n(2) B_c ≈ 1/(5 × 2 μs) = 100 kHz; v = 30 m/s, f_D = v/λ = 200 Hz, T_c ≈ 2.1 ms. When signal bandwidth exceeds coherence bandwidth, different frequencies fade differently, causing frequency-selective fading (and ISI); when symbol period exceeds coherence time, the channel changes within one symbol, causing fast fading.\n(3) γ = 100, P_b ≈ 2.48×10⁻³, approximation 1/(4γ) = 2.5×10⁻³ (under AWGN at the same SNR, BER would be negligibly small). With 2-branch MRC it drops to ~1.84×10⁻⁵ (approx. 3/(16γ²) ≈ 1.9×10⁻⁵), changing the BER vs. SNR slope from 1 to 2.\n(4) Spacing 20 MHz/64 = 312.5 kHz, symbol duration 3.2 μs. The cyclic prefix turns linear convolution into circular convolution, eliminating ISI and ICI; its length must exceed the channel's maximum delay spread.\n(5) Capacity grows roughly linearly with min(N_t, N_r). 4 × log₂100 ≈ 26.6 b/s/Hz vs. SISO log₂101 ≈ 6.66, about 4×. Spatial multiplexing sends independent data streams on different antennas to increase rate; spatial diversity sends copies of the same data to improve reliability.\n(6) FDMA by frequency, TDMA by time slots, CDMA by spreading codes, and OFDMA by resource blocks of subcarriers (and time).\n(7) S/I = (√(3N))⁴/6 = 21²/6 ≈ 73.5, about 18.7 dB. A smaller cluster increases frequency reuse and capacity, but brings co-channel cells closer and worsens interference.\n(8) LTE uses OFDMA on the downlink and SC-FDMA on the uplink, fixed 15 kHz subcarrier spacing, and up to 8-layer MIMO; NR supports CP-OFDM on both downlink and uplink, flexible subcarrier spacing 15×2^μ kHz (15–240 kHz), millimeter-wave bands, massive MIMO, and beam management.",
+    "covers": [
+      "Wireless Channels and Path Loss",
+      "Multipath Fading and Doppler",
+      "Diversity Techniques",
+      "OFDM",
+      "MIMO",
+      "Multiple Access",
+      "Cellular Systems and Frequency Reuse",
+      "Overview of 4G/5G Physical Layer"
+    ],
+    "uses_prereqs": [
+      "E.2.3",
+      "M.3.1"
+    ]
+  },
+  {
+    "id": "E.2.5",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) A 2-tap adaptive filter has input correlation matrix R = [[1, 0.5], [0.5, 1]], cross-correlation vector p = [0.5, 0.25]ᵀ, and desired-signal variance 1. Find the Wiener solution w₀ and the minimum mean-square error. What does the orthogonality principle state?\n(2) Using steepest descent iteration, what range of step size μ ensures convergence? For μ = 0.05, roughly how many iterations is the time constant of the slowest mode (1/(2μλ_min))?\n(3) Write the LMS update equation. Why is it said to replace the true gradient with an instantaneous gradient? Give a conservative upper bound on the step size using tr(R); at μ = 0.05, what is the approximate misadjustment (M ≈ μ·tr(R)/2)? How does step size trade off convergence speed against steady-state error?\n(4) How does Normalized LMS (NLMS) differ from LMS? For RLS with forgetting factor λ = 0.99, what is the approximate effective memory length in samples? What is the cost of RLS's faster convergence compared to LMS?\n(5) What is the significance of reflection coefficients in a lattice filter? Why is the lattice structure well-suited for order recursion?\n(6) State what the reference input and desired signal are in adaptive noise cancellation, channel equalization, system identification, and echo cancellation respectively.",
+    "answer": "(1) det R = 0.75, R⁻¹ = (1/0.75)[[1, −0.5], [−0.5, 1]], w₀ = R⁻¹p = [0.5, 0]ᵀ. J_min = σ_d² − pᵀw₀ = 1 − 0.25 = 0.75. Orthogonality principle: at the optimum, the estimation error is uncorrelated with every input (E[e·u] = 0).\n(2) Eigenvalues of R are 1.5 and 0.5, requiring 0 < μ < 2/λ_max ≈ 1.33. τ ≈ 1/(2 × 0.05 × 0.5) = 20 iterations.\n(3) w(n+1) = w(n) + μe(n)u(n), e(n) = d(n) − wᵀ(n)u(n). The true gradient −2(p − Rw) requires ensemble statistics, whereas LMS uses the single-sample −2e(n)u(n) as an unbiased instantaneous estimate. Conservative bound μ < 2/tr(R) = 1; M ≈ 0.05 × 2/2 = 0.05, i.e., 5% excess MSE in steady state. Larger step size gives faster convergence but larger misadjustment; smaller step size does the opposite.\n(4) NLMS normalizes the step size by input power μ/(ε + ‖u‖²), making it insensitive to input amplitude scaling. Effective memory is 1/(1 − λ) = 100 samples. RLS updates the inverse correlation matrix at every step, costing O(M²) operations (vs. O(M) for LMS) and requiring care for numerical stability.\n(5) Reflection coefficients are partial correlation coefficients between forward and backward prediction errors; |k| < 1 guarantees stability. Increasing filter order simply appends one more section without changing the earlier coefficients, enabling order-recursive updates.\n(6) Noise cancellation: input is a noise reference correlated with the noise but uncorrelated with the signal, desired signal is the noisy signal, and error output is the denoised signal. Equalization: input is the received signal, desired signal is a training sequence (or slicer decisions). System identification: the same input drives both the unknown system and adaptive filter, desired signal is the unknown system's output. Echo cancellation: reference is far-end speech, desired signal is the microphone signal (containing echo), and error is the echo-free near-end speech.",
+    "covers": [
+      "Wiener Filtering and the Orthogonality Principle",
+      "Steepest Descent Method",
+      "LMS Algorithm and Its Convergence",
+      "Normalized LMS",
+      "RLS Algorithm",
+      "Lattice Filters",
+      "Adaptive Noise Cancellation and Equalization",
+      "System Identification and Echo Cancellation Applications"
+    ],
+    "uses_prereqs": [
+      "E.2.1",
+      "M.6.1"
+    ]
+  }
 ]

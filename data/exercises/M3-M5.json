@@ -1,107 +1,241 @@
 [
   {
-    "id": "M.3.1", "level": "D1", "time_min": 45,
-    "question": "(1) 用高斯消元解方程组：x + 2y + z = 4，2x + 5y + 3z = 9，x + 3y + 3z = 6。\n(2) A = [[1, 2, 3], [2, 4, 6], [1, 0, 1]]。求 rank A 和零空间 N(A) 的一组基。\n(3) B = [[2, 1], [1, 2]]。求特征值和单位特征向量，写出正交对角化 B = QΛQᵀ。\n(4) 求 b = (1, 2, 2) 在 u = (1, 0, 1) 方向上的正交投影 p，以及 e = b − p，验证 e 与 u 正交。",
-    "answer": "(1) 第二式减 2 倍第一式：y + z = 1；第三式减第一式：y + 2z = 2。得 z = 1，y = 0，x = 4 − 0 − 1 = 3。解 (3, 0, 1)，代回三式均成立。\n(2) 第二行是第一行的 2 倍，消元后剩两个独立行：x + 2y + 3z = 0、x + z = 0，rank A = 2。由 x = −z、y = −z，零空间基为 (−1, −1, 1)（维数 = 3 − 2 = 1）。\n(3) det(B − λI) = (2 − λ)² − 1 = 0，λ = 3、1。λ = 3：q₁ = (1, 1)/√2；λ = 1：q₂ = (1, −1)/√2。Q = [q₁ q₂]，Λ = diag(3, 1)，B = QΛQᵀ。\n(4) p = (b·u / u·u)·u = (3/2)(1, 0, 1) = (1.5, 0, 1.5)；e = (−0.5, 2, 0.5)；e·u = −0.5 + 0.5 = 0，正交。",
-    "covers": ["线性方程组与高斯消元", "秩与零空间", "特征值与正交对角化", "内积与正交投影"],
+    "id": "M.3.1",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) Solve the linear system by Gaussian elimination: x + 2y + z = 4, 2x + 5y + 3z = 9, x + 3y + 3z = 6.\n(2) A = [[1, 2, 3], [2, 4, 6], [1, 0, 1]]. Find rank A and a basis for the null space N(A).\n(3) B = [[2, 1], [1, 2]]. Find the eigenvalues and unit eigenvectors, and write the orthogonal diagonalization B = QΛQᵀ.\n(4) Find the orthogonal projection p of b = (1, 2, 2) onto the direction u = (1, 0, 1), compute e = b − p, and verify that e is orthogonal to u.",
+    "answer": "(1) Subtract 2 times the first equation from the second: y + z = 1; subtract the first from the third: y + 2z = 2. This gives z = 1, y = 0, and x = 4 − 0 − 1 = 3. Solution: (3, 0, 1), which satisfies all three equations.\n(2) The second row is 2 times the first row, leaving two independent rows after elimination: x + 2y + 3z = 0 and x + z = 0, so rank A = 2. From x = −z and y = −z, a basis for the null space is (−1, −1, 1) (dimension = 3 − 2 = 1).\n(3) det(B − λI) = (2 − λ)² − 1 = 0, so λ = 3, 1. For λ = 3: q₁ = (1, 1)/√2; for λ = 1: q₂ = (1, −1)/√2. Q = [q₁ q₂], Λ = diag(3, 1), B = QΛQᵀ.\n(4) p = (b·u / u·u)·u = (3/2)(1, 0, 1) = (1.5, 0, 1.5); e = (−0.5, 2, 0.5); e·u = −0.5 + 0.5 = 0, orthogonal.",
+    "covers": [
+      "Linear systems and Gaussian elimination",
+      "Rank and null space",
+      "Eigenvalues and orthogonal diagonalization",
+      "Inner product and orthogonal projection"
+    ],
     "uses_prereqs": []
   },
   {
-    "id": "M.3.2", "level": "D2", "time_min": 45,
-    "question": "A = [[3, 0], [4, 5]]。\n(1) 求 ‖A‖₁、‖A‖∞ 和 Frobenius 范数 ‖A‖_F。\n(2) 由 AᵀA 的特征值求 A 的奇异值、‖A‖₂ 和条件数 κ₂(A)。若解 Ax = b 时 b 有 1% 的相对误差，x 的相对误差最多是多少？\n(3) 判断 M = [[2, −1, 0], [−1, 2, −1], [0, −1, 2]] 是否正定（用顺序主子式或 Cholesky 分解）。\n(4) 编程（NumPy）：对 A 做 SVD，构造最佳秩 1 近似 A₁ = σ₁u₁v₁ᵀ，验证 ‖A − A₁‖₂ = σ₂（Eckart–Young 定理）。",
-    "answer": "(1) ‖A‖₁ = 最大列和 = max(7, 5) = 7；‖A‖∞ = 最大行和 = max(3, 9) = 9；‖A‖_F = √(9 + 16 + 25) = √50 ≈ 7.07。\n(2) AᵀA = [[25, 20], [20, 25]]，特征值 45、5，奇异值 σ₁ = 3√5 ≈ 6.708，σ₂ = √5 ≈ 2.236（核对：σ₁σ₂ = 15 = |det A|）。‖A‖₂ = 3√5，κ₂ = σ₁/σ₂ = 3。‖δx‖/‖x‖ ≤ κ·‖δb‖/‖b‖，最多约 3%。\n(3) 顺序主子式 2、3、4 全为正，M 正定。\n(4) U, S, Vt = np.linalg.svd(A)；A1 = S[0]*np.outer(U[:,0], Vt[0])；np.linalg.norm(A − A1, 2) 得 2.2360… = √5 = σ₂。",
-    "covers": ["矩阵范数", "奇异值分解与条件数", "扰动与误差放大", "正定性判别", "低秩近似（Eckart–Young）"],
-    "uses_prereqs": ["M.3.1"]
+    "id": "M.3.2",
+    "level": "D2",
+    "time_min": 45,
+    "question": "Let A = [[3, 0], [4, 5]].\n(1) Find ‖A‖₁, ‖A‖∞, and the Frobenius norm ‖A‖_F.\n(2) Find the singular values of A, ‖A‖₂, and the condition number κ₂(A) from the eigenvalues of AᵀA. If b has a 1% relative error when solving Ax = b, what is the maximum possible relative error in x?\n(3) Determine whether M = [[2, −1, 0], [−1, 2, −1], [0, −1, 2]] is positive definite (using leading principal minors or Cholesky factorization).\n(4) Programming (NumPy): compute the SVD of A, construct the best rank-1 approximation A₁ = σ₁u₁v₁ᵀ, and verify ‖A − A₁‖₂ = σ₂ (Eckart–Young theorem).",
+    "answer": "(1) ‖A‖₁ = max column sum = max(7, 5) = 7; ‖A‖∞ = max row sum = max(3, 9) = 9; ‖A‖_F = √(9 + 16 + 25) = √50 ≈ 7.07.\n(2) AᵀA = [[25, 20], [20, 25]], with eigenvalues 45 and 5, so singular values σ₁ = 3√5 ≈ 6.708 and σ₂ = √5 ≈ 2.236 (check: σ₁σ₂ = 15 = |det A|). ‖A‖₂ = 3√5, κ₂ = σ₁/σ₂ = 3. Since ‖δx‖/‖x‖ ≤ κ·‖δb‖/‖b‖, the relative error in x is at most about 3%.\n(3) Leading principal minors are 2, 3, and 4, all positive, so M is positive definite.\n(4) U, S, Vt = np.linalg.svd(A); A1 = S[0]*np.outer(U[:,0], Vt[0]); np.linalg.norm(A − A1, 2) gives 2.2360… = √5 = σ₂.",
+    "covers": [
+      "Matrix norms",
+      "Singular value decomposition and condition number",
+      "Perturbations and error amplification",
+      "Positive definiteness criteria",
+      "Low-rank approximation (Eckart–Young)"
+    ],
+    "uses_prereqs": [
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.3.3", "level": "D2", "time_min": 45,
-    "question": "(1) u = (1, 2)，v = (3, 0, −1)。写出 u ⊗ v 的 2×3 分量矩阵，并说明它的秩为什么是 1。\n(2) 用爱因斯坦求和约定写出：矩阵乘法 C = AB、迹 tr(A)、双线性型 xᵀMy。“缩并”指什么？它把张量的阶数改变多少？\n(3) 二阶张量在正交基变换 x′ = Rx 下按 T′ = RTRᵀ 变换。取 R = [[0, −1], [1, 0]]（旋转 90°），T = [[1, 2], [0, 3]]，求 T′，并验证迹不变。\n(4) 编程（NumPy）：X 是形状 (2, 3, 4) 的张量，w 是长度 3 的向量，用 np.einsum 写出 X 沿第 2 个指标与 w 的缩并（结果 2×4）。再说明 CP 分解 X ≈ Σ_r a_r ⊗ b_r ⊗ c_r 中“秩”的含义。",
-    "answer": "(1) (u ⊗ v)_{ij} = uᵢvⱼ = [[3, 0, −1], [6, 0, −2]]。第二行是第一行的 2 倍，所有行都与 v 成比例，秩为 1——秩 1 矩阵正好是两个向量的外积。\n(2) C_ik = A_ij B_jk；tr A = A_ii；xᵀMy = x_i M_ij y_j。缩并是把一对上下（或重复）指标相加，阶数减 2（如二阶张量缩并成标量迹）。\n(3) RT = [[0, −3], [1, 2]]，T′ = (RT)Rᵀ = [[3, 0], [−2, 1]]。tr T′ = 4 = tr T。\n(4) Y = np.einsum('ijk,j->ik', X, w)，即 Y[i,k] = Σ_j X[i,j,k]·w[j]。CP 秩是把 X 写成秩 1 张量（三个向量外积）之和所需的最少项数；与矩阵不同，张量秩一般难以计算。",
-    "covers": ["张量积", "指标记号与缩并", "坐标变换下的分量变换", "张量分解（CP）"],
-    "uses_prereqs": ["M.3.1"]
+    "id": "M.3.3",
+    "level": "D2",
+    "time_min": 45,
+    "question": "(1) Given u = (1, 2) and v = (3, 0, −1), write the 2×3 component matrix of u ⊗ v, and explain why its rank is 1.\n(2) Using the Einstein summation convention, write: matrix multiplication C = AB, trace tr(A), and bilinear form xᵀMy. What does \"contraction\" mean, and by how much does it change the order of a tensor?\n(3) A second-order tensor transforms as T′ = RTRᵀ under an orthogonal change of basis x′ = Rx. Taking R = [[0, −1], [1, 0]] (90° rotation) and T = [[1, 2], [0, 3]], find T′ and verify that the trace is invariant.\n(4) Programming (NumPy): X is a tensor of shape (2, 3, 4) and w is a vector of length 3; use np.einsum to write the contraction of X along the second index with w (result 2×4). Explain the meaning of \"rank\" in the CP decomposition X ≈ Σ_r a_r ⊗ b_r ⊗ c_r.",
+    "answer": "(1) (u ⊗ v)_{ij} = uᵢvⱼ = [[3, 0, −1], [6, 0, −2]]. The second row is twice the first row, and every row is a multiple of v, so the rank is 1 — rank-1 matrices are precisely outer products of two vectors.\n(2) C_ik = A_ij B_jk; tr A = A_ii; xᵀMy = x_i M_ij y_j. Contraction means summing over a pair of upper and lower (or repeated) indices, reducing the tensor order by 2 (e.g., contracting a second-order tensor gives the scalar trace).\n(3) RT = [[0, −3], [1, 2]], T′ = (RT)Rᵀ = [[3, 0], [−2, 1]]. tr T′ = 4 = tr T.\n(4) Y = np.einsum('ijk,j->ik', X, w), i.e., Y[i,k] = Σ_j X[i,j,k]·w[j]. The CP rank is the minimum number of rank-1 tensors (outer products of three vectors) needed to express X as a sum; unlike matrix rank, tensor rank is generally hard to compute.",
+    "covers": [
+      "Tensor product",
+      "Index notation and contraction",
+      "Component transformation under coordinate changes",
+      "Tensor decomposition (CP)"
+    ],
+    "uses_prereqs": [
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.3.4", "level": "D1", "time_min": 40,
-    "question": "(1) 判断下列是否构成群，说明理由：a) (ℤ, +)；b) (ℤ, ×)；c) ({1, −1, i, −i}, ×)；d) ({1, 2, 3, 4, 5}, 模 6 乘法)。\n(2) 求 ℤ₁₂ 的全部子群，并用它们验证拉格朗日定理。\n(3) φ: ℤ → ℤ₅，φ(n) = n mod 5，是否为群同态？求 ker φ，并用第一同构定理说明 ℤ/ker φ ≅ ℤ₅。\n(4) 证明 ℤ₇ 是域，求 3 在 ℤ₇ 中的乘法逆元；说明 ℤ₆ 为什么不是域。",
-    "answer": "(1) a) 是：封闭、结合、单位元 0、逆元 −n；b) 不是：2 没有整数乘法逆元；c) 是：由 i 生成的 4 阶循环群；d) 不是：不封闭，2·3 ≡ 0（mod 6）不在集合里。\n(2) 循环群的子群与 12 的因数一一对应：{0}（1 阶）、⟨6⟩（2 阶）、⟨4⟩（3 阶）、⟨3⟩（4 阶）、⟨2⟩（6 阶）、ℤ₁₂（12 阶）。阶数 1、2、3、4、6、12 都整除 12。\n(3) 是同态：φ(a + b) = φ(a) + φ(b)。ker φ = 5ℤ。φ 满射，第一同构定理给出 ℤ/5ℤ ≅ ℤ₅。\n(4) 7 是素数，对 a ≠ 0 有 gcd(a, 7) = 1，由裴蜀等式存在 x 使 ax ≡ 1，因此每个非零元可逆，ℤ₇ 是域。3·5 = 15 ≡ 1，所以 3⁻¹ = 5。ℤ₆ 中 2·3 = 0，有零因子，2 没有逆元。",
-    "covers": ["群的定义", "子群与拉格朗日定理", "同态、核与商群", "环与域、有限域"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "M.3.4",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Determine whether each of the following forms a group and explain why: a) (ℤ, +); b) (ℤ, ×); c) ({1, −1, i, −i}, ×); d) ({1, 2, 3, 4, 5}, multiplication mod 6).\n(2) Find all subgroups of ℤ₁₂, and use them to verify Lagrange's theorem.\n(3) Is φ: ℤ → ℤ₅, φ(n) = n mod 5, a group homomorphism? Find ker φ, and use the First Isomorphism Theorem to show ℤ/ker φ ≅ ℤ₅.\n(4) Prove that ℤ₇ is a field and find the multiplicative inverse of 3 in ℤ₇; explain why ℤ₆ is not a field.",
+    "answer": "(1) a) Yes: closed, associative, identity 0, inverse −n; b) No: 2 has no integer multiplicative inverse; c) Yes: cyclic group of order 4 generated by i; d) No: not closed, since 2·3 ≡ 0 (mod 6) is not in the set.\n(2) Subgroups of a cyclic group correspond one-to-one with divisors of 12: {0} (order 1), ⟨6⟩ (order 2), ⟨4⟩ (order 3), ⟨3⟩ (order 4), ⟨2⟩ (order 6), ℤ₁₂ (order 12). The orders 1, 2, 3, 4, 6, 12 all divide 12.\n(3) It is a homomorphism: φ(a + b) = φ(a) + φ(b). ker φ = 5ℤ. Since φ is surjective, the First Isomorphism Theorem gives ℤ/5ℤ ≅ ℤ₅.\n(4) 7 is prime, so for any a ≠ 0 we have gcd(a, 7) = 1; by Bézout's identity there exists x such that ax ≡ 1, hence every nonzero element is invertible and ℤ₇ is a field. 3·5 = 15 ≡ 1, so 3⁻¹ = 5. In ℤ₆, 2·3 = 0, so there are zero divisors and 2 has no inverse.",
+    "covers": [
+      "Definition of a group",
+      "Subgroups and Lagrange's theorem",
+      "Homomorphisms, kernels, and quotient groups",
+      "Rings, fields, and finite fields"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "M.3.5", "level": "D1", "time_min": 40,
-    "question": "(1) 用扩展欧几里得算法求 gcd(252, 198)，并找整数 x、y 使 252x + 198y = gcd(252, 198)。\n(2) 解同余方程 17x ≡ 3 (mod 29)。\n(3) 用中国剩余定理求最小正整数 x：x ≡ 2 (mod 3)，x ≡ 3 (mod 5)，x ≡ 2 (mod 7)。\n(4) 用费马小定理计算 3¹⁰⁰ mod 7。再写一个快速幂（平方–乘）函数 pow_mod(a, n, m)，说明为什么只需 O(log n) 次乘法。",
-    "answer": "(1) 252 = 1·198 + 54；198 = 3·54 + 36；54 = 1·36 + 18；36 = 2·18。gcd = 18。回代：18 = 54 − 36 = 4·54 − 198 = 4·252 − 5·198，x = 4、y = −5（1008 − 990 = 18）。\n(2) 求 17⁻¹ mod 29：29 = 17 + 12，17 = 12 + 5，12 = 2·5 + 2，5 = 2·2 + 1，回代得 1 = 12·17 − 7·29，17⁻¹ ≡ 12。x ≡ 12·3 = 36 ≡ 7（mod 29）。验证：17·7 = 119 = 4·29 + 3。\n(3) 前后两式合并为 x ≡ 2（mod 21），候选 2, 23, 44, …，其中 23 ≡ 3（mod 5），所以 x = 23（模 105 唯一）。\n(4) 3⁶ ≡ 1（mod 7），100 = 6·16 + 4，3¹⁰⁰ ≡ 3⁴ = 81 ≡ 4。\n```python\ndef pow_mod(a, n, m):\n    r = 1\n    a %= m\n    while n:\n        if n & 1:\n            r = r * a % m\n        a = a * a % m\n        n >>= 1\n    return r\n```\n每轮把 n 的二进制右移一位，循环次数是 n 的二进制位数 ⌊log₂n⌋ + 1，每轮至多两次乘法。",
-    "covers": ["整除与扩展欧几里得算法", "同余方程与模逆元", "中国剩余定理", "费马小定理与快速幂"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "M.3.5",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Use the extended Euclidean algorithm to find gcd(252, 198), and find integers x and y such that 252x + 198y = gcd(252, 198).\n(2) Solve the congruence 17x ≡ 3 (mod 29).\n(3) Use the Chinese Remainder Theorem to find the smallest positive integer x such that x ≡ 2 (mod 3), x ≡ 3 (mod 5), and x ≡ 2 (mod 7).\n(4) Use Fermat's Little Theorem to compute 3¹⁰⁰ mod 7. Then write a fast exponentiation (square-and-multiply) function pow_mod(a, n, m) and explain why it takes only O(log n) multiplications.",
+    "answer": "(1) 252 = 1·198 + 54; 198 = 3·54 + 36; 54 = 1·36 + 18; 36 = 2·18. gcd = 18. Back-substitution: 18 = 54 − 36 = 4·54 − 198 = 4·252 − 5·198, so x = 4, y = −5 (1008 − 990 = 18).\n(2) Find 17⁻¹ mod 29: 29 = 17 + 12, 17 = 12 + 5, 12 = 2·5 + 2, 5 = 2·2 + 1; back-substituting gives 1 = 12·17 − 7·29, so 17⁻¹ ≡ 12. Thus x ≡ 12·3 = 36 ≡ 7 (mod 29). Check: 17·7 = 119 = 4·29 + 3.\n(3) Combining the first and third congruences gives x ≡ 2 (mod 21), with candidates 2, 23, 44, …, of which 23 ≡ 3 (mod 5); hence x = 23 (unique modulo 105).\n(4) 3⁶ ≡ 1 (mod 7) and 100 = 6·16 + 4, so 3¹⁰⁰ ≡ 3⁴ = 81 ≡ 4.\n```python\ndef pow_mod(a, n, m):\n    r = 1\n    a %= m\n    while n:\n        if n & 1:\n            r = r * a % m\n        a = a * a % m\n        n >>= 1\n    return r\n```\nEach iteration shifts n right by one bit, so the number of loop iterations equals the bit length of n, ⌊log₂n⌋ + 1, with at most two multiplications per iteration.",
+    "covers": [
+      "Divisibility and the extended Euclidean algorithm",
+      "Congruences and modular inverses",
+      "Chinese Remainder Theorem",
+      "Fermat's Little Theorem and fast modular exponentiation"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "M.4.1", "level": "D1", "time_min": 40,
-    "question": "(1) a = (1, 2, −1)，b = (2, 0, 1)。求 a·b、a × b、夹角余弦，以及以 a、b 为邻边的平行四边形面积。\n(2) 求过点 P(1, 0, 2)、法向量 n = (2, −1, 3) 的平面方程，并求点 Q(3, 1, 0) 到该平面的距离。\n(3) 求直线 L：(x, y, z) = (1, 1, 0) + t(1, −1, 2) 与 (2) 中平面的交点。\n(4) 配方判断二次曲线 x² + 4y² − 2x + 16y + 13 = 0 的类型并写出标准方程；说出二次曲面 x² + y² − z² = 1 的名称。",
-    "answer": "(1) a·b = 2 + 0 − 1 = 1；a × b = (2·1 − (−1)·0, (−1)·2 − 1·1, 1·0 − 2·2) = (2, −3, −4)；cos θ = 1/(√6·√5) = 1/√30 ≈ 0.183；面积 = |a × b| = √29 ≈ 5.39。\n(2) 2(x − 1) − y + 3(z − 2) = 0，即 2x − y + 3z = 8。距离 = |2·3 − 1 + 0 − 8|/√(4 + 1 + 9) = 3/√14 ≈ 0.80。\n(3) 代入：2(1 + t) − (1 − t) + 3·2t = 8 ⇒ 9t = 7，t = 7/9，交点 (16/9, 2/9, 14/9)。\n(4) (x − 1)² + 4(y + 2)² = 1 + 16 − 13 = 4，即 (x − 1)²/4 + (y + 2)² = 1，中心 (1, −2)、半轴 2 和 1 的椭圆。x² + y² − z² = 1 是单叶双曲面。",
-    "covers": ["向量的数量积与向量积", "平面方程与点到平面距离", "直线与平面的交点", "二次曲线与二次曲面"],
+    "id": "M.4.1",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Let a = (1, 2, −1) and b = (2, 0, 1). Find a·b, a × b, the cosine of the angle between them, and the area of the parallelogram spanned by a and b.\n(2) Find the equation of the plane passing through P(1, 0, 2) with normal vector n = (2, −1, 3), and find the distance from Q(3, 1, 0) to this plane.\n(3) Find the intersection of the line L: (x, y, z) = (1, 1, 0) + t(1, −1, 2) with the plane in (2).\n(4) Complete the square to identify the type of conic section x² + 4y² − 2x + 16y + 13 = 0 and write its standard form; name the quadric surface x² + y² − z² = 1.",
+    "answer": "(1) a·b = 2 + 0 − 1 = 1; a × b = (2·1 − (−1)·0, (−1)·2 − 1·1, 1·0 − 2·2) = (2, −3, −4); cos θ = 1/(√6·√5) = 1/√30 ≈ 0.183; area = |a × b| = √29 ≈ 5.39.\n(2) 2(x − 1) − y + 3(z − 2) = 0, i.e., 2x − y + 3z = 8. Distance = |2·3 − 1 + 0 − 8|/√(4 + 1 + 9) = 3/√14 ≈ 0.80.\n(3) Substituting: 2(1 + t) − (1 − t) + 3·2t = 8 ⇒ 9t = 7, t = 7/9, intersection point (16/9, 2/9, 14/9).\n(4) (x − 1)² + 4(y + 2)² = 1 + 16 − 13 = 4, i.e., (x − 1)²/4 + (y + 2)² = 1, an ellipse centered at (1, −2) with semi-axes 2 and 1. x² + y² − z² = 1 is a hyperboloid of one sheet.",
+    "covers": [
+      "Dot product and cross product of vectors",
+      "Plane equations and point-to-plane distance",
+      "Intersection of a line and a plane",
+      "Conic sections and quadric surfaces"
+    ],
     "uses_prereqs": []
   },
   {
-    "id": "M.4.2", "level": "D3", "time_min": 55,
-    "question": "(1) 螺旋线 r(t) = (cos t, sin t, t)：求弧长参数、曲率 κ 和挠率 τ。\n(2) 半径 R 的球面参数化 X(θ, φ) = (R sinθ cosφ, R sinθ sinφ, R cosθ)：求第一基本形式的系数 E、F、G，并用它算出球面面积。\n(3) 求球面的高斯曲率 K，并用 Gauss–Bonnet 定理 ∬ K dA = 2πχ(S²) 验证（χ(S²) = 2）。\n(4) 切空间 T_pS² 是什么？写出北极 p = (0, 0, R) 处 T_pS² 的一组基，并说明它为什么是二维的。",
-    "answer": "(1) r′ = (−sin t, cos t, 1)，|r′| = √2，弧长 s = √2·t。r″ = (−cos t, −sin t, 0)，r′ × r″ = (sin t, −cos t, 1)，|r′ × r″| = √2。κ = |r′ × r″|/|r′|³ = √2/(2√2) = 1/2。r‴ = (sin t, −cos t, 0)，τ = (r′ × r″)·r‴/|r′ × r″|² = 1/2。\n(2) X_θ = (R cosθ cosφ, R cosθ sinφ, −R sinθ)，X_φ = (−R sinθ sinφ, R sinθ cosφ, 0)。E = X_θ·X_θ = R²，F = 0，G = R² sin²θ。面积 = ∫₀^{2π}∫₀^π √(EG − F²) dθ dφ = ∫∫ R² sinθ dθ dφ = 4πR²。\n(3) 球面每点两个主曲率都是 1/R，K = 1/R²。∬ K dA = 4πR²/R² = 4π = 2π·2，与 Gauss–Bonnet 一致。\n(4) T_pS² 是曲面在 p 处所有切向量组成的向量空间，对球面就是 {v : v·p = 0}。北极处为 z = 0 方向的平面，基 (1, 0, 0)、(0, 1, 0)。由 X_θ、X_φ 张成（参数化在该点附近非退化时），所以是二维的。",
-    "covers": ["曲线的曲率与挠率", "曲面的第一基本形式（度量）", "高斯曲率与 Gauss–Bonnet", "切空间"],
-    "uses_prereqs": ["M.1.4.1", "M.3.1"]
+    "id": "M.4.2",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) For the helix r(t) = (cos t, sin t, t): find the arc-length parameter, curvature κ, and torsion τ.\n(2) For the sphere of radius R parameterized by X(θ, φ) = (R sinθ cosφ, R sinθ sinφ, R cosθ): find the coefficients E, F, G of the first fundamental form, and use them to compute the surface area of the sphere.\n(3) Find the Gaussian curvature K of the sphere, and verify the Gauss–Bonnet theorem ∬ K dA = 2πχ(S²) (where χ(S²) = 2).\n(4) What is the tangent space T_pS²? Write a basis for T_pS² at the north pole p = (0, 0, R), and explain why it is two-dimensional.",
+    "answer": "(1) r′ = (−sin t, cos t, 1), |r′| = √2, arc length s = √2·t. r″ = (−cos t, −sin t, 0), r′ × r″ = (sin t, −cos t, 1), |r′ × r″| = √2. κ = |r′ × r″|/|r′|³ = √2/(2√2) = 1/2. r‴ = (sin t, −cos t, 0), τ = (r′ × r″)·r‴/|r′ × r″|² = 1/2.\n(2) X_θ = (R cosθ cosφ, R cosθ sinφ, −R sinθ), X_φ = (−R sinθ sinφ, R sinθ cosφ, 0). E = X_θ·X_θ = R², F = 0, G = R² sin²θ. Area = ∫₀^{2π}∫₀^π √(EG − F²) dθ dφ = ∫∫ R² sinθ dθ dφ = 4πR².\n(3) Both principal curvatures at every point on the sphere are 1/R, so K = 1/R². ∬ K dA = 4πR²/R² = 4π = 2π·2, consistent with Gauss–Bonnet.\n(4) T_pS² is the vector space of all tangent vectors to the surface at p; for the sphere this is {v : v·p = 0}. At the north pole it is the plane z = 0 with basis (1, 0, 0) and (0, 1, 0). It is spanned by X_θ and X_φ (when the parameterization is nondegenerate near the point), so it is two-dimensional.",
+    "covers": [
+      "Curvature and torsion of curves",
+      "First fundamental form (metric) of surfaces",
+      "Gaussian curvature and Gauss–Bonnet",
+      "Tangent space"
+    ],
+    "uses_prereqs": [
+      "M.1.4.1",
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.4.3", "level": "D3", "time_min": 55,
-    "question": "(1) X = {a, b, c}。判断 τ₁ = {∅, {a}, {a, b}, X} 与 τ₂ = {∅, {a}, {b}, X} 是否为 X 上的拓扑。\n(2) 证明：紧空间在连续映射下的像是紧的。由此说明 [0, 1] 与 ℝ 不同胚。\n(3) 证明 ℝ \\ {0} 不连通而 ℝ² \\ {0} 道路连通，并据此证明 ℝ 与 ℝ² 不同胚。\n(4) 写出 S¹ 与环面 T² 的基本群；说明 S² 与 T² 为什么不同胚（用基本群或欧拉示性数）。",
-    "answer": "(1) τ₁ 是拓扑：含 ∅ 与 X，任意并与有限交都在其中（{a} ∪ {a, b} = {a, b}，{a} ∩ {a, b} = {a}）。τ₂ 不是：{a} ∪ {b} = {a, b} ∉ τ₂。\n(2) 设 K 紧、f 连续，{Uα} 是 f(K) 的开覆盖，则 {f⁻¹(Uα)} 是 K 的开覆盖，取有限子覆盖 f⁻¹(U₁), …, f⁻¹(Uₙ)，则 U₁, …, Uₙ 覆盖 f(K)。[0, 1] 紧（Heine–Borel），ℝ 不紧（{(−n, n)} 无有限子覆盖），同胚把紧集映为紧集，所以二者不同胚。\n(3) ℝ \\ {0} = (−∞, 0) ∪ (0, ∞)，两个不交的非空开集，不连通。ℝ² \\ {0} 中任意两点可用折线（必要时绕过原点经过第三点）连接，道路连通从而连通。若 f: ℝ → ℝ² 是同胚，则 ℝ \\ {0} 与 ℝ² \\ {f(0)} 同胚，但前者不连通、后者连通，矛盾。\n(4) π₁(S¹) ≅ ℤ，π₁(T²) ≅ ℤ × ℤ。π₁(S²) 平凡，与 ℤ × ℤ 不同构，所以 S² 与 T² 不同胚（也可看欧拉示性数 χ(S²) = 2，χ(T²) = 0）。",
-    "covers": ["拓扑空间的定义", "连续映射与紧致性", "连通性与道路连通", "基本群与拓扑不变量"],
-    "uses_prereqs": ["M.1.6"]
+    "id": "M.4.3",
+    "level": "D3",
+    "time_min": 55,
+    "question": "(1) Let X = {a, b, c}. Determine whether τ₁ = {∅, {a}, {a, b}, X} and τ₂ = {∅, {a}, {b}, X} are topologies on X.\n(2) Prove that the image of a compact space under a continuous map is compact. Deduce that [0, 1] and ℝ are not homeomorphic.\n(3) Prove that ℝ \\ {0} is disconnected whereas ℝ² \\ {0} is path-connected, and use this to prove that ℝ and ℝ² are not homeomorphic.\n(4) Write the fundamental groups of S¹ and the torus T²; explain why S² and T² are not homeomorphic (using the fundamental group or Euler characteristic).",
+    "answer": "(1) τ₁ is a topology: it contains ∅ and X, and is closed under arbitrary unions and finite intersections ({a} ∪ {a, b} = {a, b}, {a} ∩ {a, b} = {a}). τ₂ is not: {a} ∪ {b} = {a, b} ∉ τ₂.\n(2) Let K be compact and f continuous, and let {Uα} be an open cover of f(K); then {f⁻¹(Uα)} is an open cover of K. Extracting a finite subcover f⁻¹(U₁), …, f⁻¹(Uₙ), the sets U₁, …, Uₙ cover f(K). [0, 1] is compact (Heine–Borel) while ℝ is not ({(−n, n)} has no finite subcover); since homeomorphisms map compact sets to compact sets, the two are not homeomorphic.\n(3) ℝ \\ {0} = (−∞, 0) ∪ (0, ∞) is a union of two disjoint nonempty open sets, hence disconnected. Any two points in ℝ² \\ {0} can be joined by a polygonal path (routing via a third point around the origin if needed), so it is path-connected and hence connected. If f: ℝ → ℝ² were a homeomorphism, then ℝ \\ {0} and ℝ² \\ {f(0)} would be homeomorphic, contradicting that one is disconnected and the other connected.\n(4) π₁(S¹) ≅ ℤ and π₁(T²) ≅ ℤ × ℤ. π₁(S²) is trivial and not isomorphic to ℤ × ℤ, so S² and T² are not homeomorphic (alternatively, compare Euler characteristics χ(S²) = 2 and χ(T²) = 0).",
+    "covers": [
+      "Definition of a topological space",
+      "Continuous maps and compactness",
+      "Connectedness and path connectedness",
+      "Fundamental group and topological invariants"
+    ],
+    "uses_prereqs": [
+      "M.1.6"
+    ]
   },
   {
-    "id": "M.4.4", "level": "D2", "time_min": 50,
-    "question": "(1) 写出用叉积判断三点 p、q、r 的走向（左转 / 右转 / 共线）的公式，并对 p = (0, 0)、q = (4, 0)、r = (2, 3) 计算。\n(2) 实现 Andrew 单调链凸包算法，对点集 {(0,0), (2,1), (4,0), (3,3), (1,2), (2,4), (0,3)} 求凸包顶点（逆时针），说明时间复杂度。\n(3) 用鞋带公式计算 (2) 中凸包的面积。\n(4) 闭合三角网格（同胚于球面）有 V 个顶点、E 条边、F 个面。写出欧拉公式；由“每个面都是三角形”推出 E 与 F 的关系，并用 V = 12 的正二十面体验证。",
-    "answer": "(1) cross(p, q, r) = (q.x − p.x)(r.y − p.y) − (q.y − p.y)(r.x − p.x)；> 0 左转（逆时针），< 0 右转，= 0 共线。本例 4·3 − 0·2 = 12 > 0，左转。\n(2) 点按 (x, y) 排序后分别扫描下凸壳和上凸壳，遇到非左转就弹栈。\n```python\ndef hull(pts):\n    pts = sorted(pts)\n    def half(seq):\n        h = []\n        for p in seq:\n            while len(h) >= 2 and cross(h[-2], h[-1], p) <= 0:\n                h.pop()\n            h.append(p)\n        return h\n    lo, up = half(pts), half(reversed(pts))\n    return lo[:-1] + up[:-1]\n```\n结果 (0,0) → (4,0) → (3,3) → (2,4) → (0,3)。排序 O(n log n)，扫描 O(n)，总 O(n log n)。\n(3) Σ(xᵢyᵢ₊₁ − xᵢ₊₁yᵢ) = 0 + 12 + 6 + 6 + 0 = 24，面积 = 24/2 = 12。\n(4) V − E + F = 2。每个面 3 条边、每条边被 2 个面共享：3F = 2E。二十面体 E = 30、F = 20：12 − 30 + 20 = 2，3·20 = 2·30。",
-    "covers": ["几何谓词（叉积走向判断）", "凸包算法与复杂度", "多边形面积", "网格与欧拉公式"],
-    "uses_prereqs": ["F.1.2", "M.4.1"]
+    "id": "M.4.4",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) Write the cross-product formula for testing the orientation (left turn / right turn / collinear) of three points p, q, r, and evaluate it for p = (0, 0), q = (4, 0), r = (2, 3).\n(2) Implement Andrew's monotone chain convex hull algorithm to find the convex hull vertices (in counterclockwise order) of the point set {(0,0), (2,1), (4,0), (3,3), (1,2), (2,4), (0,3)}, and state the time complexity.\n(3) Use the shoelace formula to compute the area of the convex hull in (2).\n(4) A closed triangulated mesh (homeomorphic to a sphere) has V vertices, E edges, and F faces. Write Euler's formula; deduce the relation between E and F from \"every face is a triangle\", and verify it using a regular icosahedron with V = 12.",
+    "answer": "(1) cross(p, q, r) = (q.x − p.x)(r.y − p.y) − (q.y − p.y)(r.x − p.x); > 0 is a left turn (counterclockwise), < 0 is a right turn, and = 0 is collinear. Here 4·3 − 0·2 = 12 > 0, a left turn.\n(2) Sort the points by (x, y), then scan the lower and upper hulls separately, popping from the stack whenever a non-left turn occurs.\n```python\ndef hull(pts):\n    pts = sorted(pts)\n    def half(seq):\n        h = []\n        for p in seq:\n            while len(h) >= 2 and cross(h[-2], h[-1], p) <= 0:\n                h.pop()\n            h.append(p)\n        return h\n    lo, up = half(pts), half(reversed(pts))\n    return lo[:-1] + up[:-1]\n```\nResult: (0,0) → (4,0) → (3,3) → (2,4) → (0,3). Sorting takes O(n log n) and scanning takes O(n), for O(n log n) total time.\n(3) Σ(xᵢyᵢ₊₁ − xᵢ₊₁yᵢ) = 0 + 12 + 6 + 6 + 0 = 24, area = 24/2 = 12.\n(4) V − E + F = 2. Each face has 3 edges and each edge is shared by 2 faces: 3F = 2E. For the icosahedron, E = 30 and F = 20: 12 − 30 + 20 = 2, and 3·20 = 2·30.",
+    "covers": [
+      "Geometric predicates (cross-product orientation test)",
+      "Convex hull algorithms and complexity",
+      "Polygon area",
+      "Meshes and Euler's formula"
+    ],
+    "uses_prereqs": [
+      "F.1.2",
+      "M.4.1"
+    ]
   },
   {
-    "id": "M.4.5", "level": "D3", "time_min": 50,
-    "question": "点云取单位正方形的四个顶点 (0,0)、(1,0)、(1,1)、(0,1)，Vietoris–Rips 复形 VR_ε 中两点距离 ≤ ε 就连边，一组点两两相连就加入对应的单纯形。\n(1) 分别描述 ε < 1、1 ≤ ε < √2、ε ≥ √2 时 VR_ε 中有哪些单纯形，并求 Betti 数 β₀、β₁。\n(2) 写出这个过滤的持续条形码（H₀ 与 H₁ 的区间 [birth, death)）。\n(3) 单纯复形：顶点 {a, b, c}，边 {ab, bc, ca}，没有三角形。写出 ℤ₂ 系数的边界矩阵 ∂₁，求其秩，算出 β₀ 与 β₁ = dim ker ∂₁ − rank ∂₂。\n(4) 说明持续同调稳定性定理的大意（瓶颈距离），以及它为什么让 TDA 对噪声鲁棒。",
-    "answer": "(1) ε < 1：只有 4 个顶点，β₀ = 4、β₁ = 0。1 ≤ ε < √2：4 条边长为 1 的边构成一个四边形环，任意 3 点都含一条对角线，所以没有三角形，β₀ = 1、β₁ = 1。ε ≥ √2：6 条边、4 个三角形和整个四面体全部加入，可缩，β₀ = 1、β₁ = 0。\n(2) H₀：一条 [0, ∞)，三条 [0, 1)。H₁：一条 [1, √2)。\n(3) 行 a、b、c，列 ab、bc、ca：∂₁ = [[1, 0, 1], [1, 1, 0], [0, 1, 1]]。三列之和在 ℤ₂ 中为 0，任两列线性无关，rank ∂₁ = 2。β₀ = 3 − rank ∂₁ = 1；dim ker ∂₁ = 3 − 2 = 1，rank ∂₂ = 0，β₁ = 1（一个空心三角形环）。\n(4) 两个函数（或点云）的持续图之间的瓶颈距离不超过它们差的上确界范数（点云情形由 Hausdorff 距离控制）。数据的小扰动只让持续图里的点小幅移动，短条形（噪声）靠近对角线，长条形（真实结构）保留下来。",
-    "covers": ["单纯复形与 Vietoris–Rips 过滤", "Betti 数与边界矩阵", "持续同调与条形码", "稳定性定理"],
-    "uses_prereqs": ["M.3.1"]
+    "id": "M.4.5",
+    "level": "D3",
+    "time_min": 50,
+    "question": "Take the point cloud consisting of the four vertices of the unit square (0,0), (1,0), (1,1), (0,1). In the Vietoris–Rips complex VR_ε, an edge connects any two points at distance ≤ ε, and a simplex is included whenever all pairs of its vertices are connected.\n(1) Describe which simplices belong to VR_ε for ε < 1, 1 ≤ ε < √2, and ε ≥ √2, and find the Betti numbers β₀ and β₁.\n(2) Write the persistence barcode for this filtration (intervals [birth, death) for H₀ and H₁).\n(3) Consider the simplicial complex with vertices {a, b, c}, edges {ab, bc, ca}, and no triangles. Write the boundary matrix ∂₁ over ℤ₂, find its rank, and compute β₀ and β₁ = dim ker ∂₁ − rank ∂₂.\n(4) State the main idea of the persistent homology stability theorem (bottleneck distance) and explain why it makes TDA robust to noise.",
+    "answer": "(1) For ε < 1: only the 4 vertices, so β₀ = 4, β₁ = 0. For 1 ≤ ε < √2: the 4 edges of length 1 form a quadrilateral loop, and any 3 points include a diagonal, so there are no triangles; hence β₀ = 1, β₁ = 1. For ε ≥ √2: all 6 edges, 4 triangles, and the full tetrahedron are included, which is contractible, so β₀ = 1, β₁ = 0.\n(2) H₀: one [0, ∞) and three [0, 1). H₁: one [1, √2).\n(3) With rows a, b, c and columns ab, bc, ca: ∂₁ = [[1, 0, 1], [1, 1, 0], [0, 1, 1]]. The sum of the three columns is 0 in ℤ₂, and any two columns are linearly independent, so rank ∂₁ = 2. β₀ = 3 − rank ∂₁ = 1; dim ker ∂₁ = 3 − 2 = 1 and rank ∂₂ = 0, so β₁ = 1 (a hollow triangle loop).\n(4) The bottleneck distance between the persistence diagrams of two functions (or point clouds) is bounded by the supremum norm of their difference (controlled by the Hausdorff distance for point clouds). Small perturbations to the data move points in the persistence diagram only slightly, so short bars (noise) remain near the diagonal while long bars (true structure) persist.",
+    "covers": [
+      "Simplicial complexes and Vietoris–Rips filtration",
+      "Betti numbers and boundary matrices",
+      "Persistent homology and barcodes",
+      "Stability theorem"
+    ],
+    "uses_prereqs": [
+      "M.3.1"
+    ]
   },
   {
-    "id": "M.5.1", "level": "D1", "time_min": 40,
-    "question": "(1) 全集 U = {1, …, 6}，A = {1, 2, 3, 4}，B = {3, 4, 5}。求 A ∪ B、A ∩ B、A \\ B、Aᶜ、|A × B|，列出幂集 P(B)，并验证德摩根律 (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ。\n(2) 在 ℤ 上定义 a ~ b ⇔ 3 | (a − b)。证明 ~ 是等价关系，写出全部等价类。\n(3) f: ℝ → ℝ，f(x) = 2x + 1；g: ℤ → ℤ，g(n) = n²。分别判断单射、满射、双射；是双射的写出逆映射。\n(4) 构造 ℕ = {0, 1, 2, …} 到 ℤ 的双射，证明二者等势；用康托尔对角线法证明 (0, 1) 不可数。",
-    "answer": "(1) A ∪ B = {1,2,3,4,5}，A ∩ B = {3,4}，A \\ B = {1,2}，Aᶜ = {5,6}，|A × B| = 4 × 3 = 12。P(B) = {∅, {3}, {4}, {5}, {3,4}, {3,5}, {4,5}, {3,4,5}}（8 个）。(A ∪ B)ᶜ = {6}，Aᶜ ∩ Bᶜ = {5,6} ∩ {1,2,6} = {6}，成立。\n(2) 自反：3 | 0；对称：3 | (a − b) ⇒ 3 | (b − a)；传递：3 | (a − b) 且 3 | (b − c) ⇒ 3 | (a − c)。等价类 [0]、[1]、[2]（按除以 3 的余数）。\n(3) f 是双射，f⁻¹(y) = (y − 1)/2。g 不是单射（g(1) = g(−1)），也不是满射（2 不是平方数）。\n(4) h(n) = n/2（n 偶），h(n) = −(n + 1)/2（n 奇），依次给出 0, −1, 1, −2, 2, …，是双射。对角线法：设 (0, 1) 可列为 x₁, x₂, …，构造 y 的第 k 位小数与 x_k 的第 k 位不同（且只用 1–8 中的数字，避开 0.0999… = 0.1 这类双重表示），则 y ∈ (0, 1) 不等于任何 x_k，矛盾。",
-    "covers": ["集合运算与幂集", "关系与等价类", "映射的单射、满射、双射", "基数：可数与不可数"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "M.5.1",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Let the universal set be U = {1, …, 6}, A = {1, 2, 3, 4}, and B = {3, 4, 5}. Find A ∪ B, A ∩ B, A \\ B, Aᶜ, |A × B|, list the power set P(B), and verify De Morgan's law (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ.\n(2) Define a ~ b ⇔ 3 | (a − b) on ℤ. Prove that ~ is an equivalence relation and list all equivalence classes.\n(3) Let f: ℝ → ℝ, f(x) = 2x + 1, and g: ℤ → ℤ, g(n) = n². Determine whether each is injective, surjective, or bijective; for any bijection, write its inverse.\n(4) Construct a bijection from ℕ = {0, 1, 2, …} to ℤ to prove they have the same cardinality; use Cantor's diagonal argument to prove that (0, 1) is uncountable.",
+    "answer": "(1) A ∪ B = {1,2,3,4,5}, A ∩ B = {3,4}, A \\ B = {1,2}, Aᶜ = {5,6}, |A × B| = 4 × 3 = 12. P(B) = {∅, {3}, {4}, {5}, {3,4}, {3,5}, {4,5}, {3,4,5}} (8 elements). (A ∪ B)ᶜ = {6} and Aᶜ ∩ Bᶜ = {5,6} ∩ {1,2,6} = {6}, verified.\n(2) Reflexive: 3 | 0; symmetric: 3 | (a − b) ⇒ 3 | (b − a); transitive: 3 | (a − b) and 3 | (b − c) ⇒ 3 | (a − c). Equivalence classes: [0], [1], [2] (by remainder modulo 3).\n(3) f is bijective with f⁻¹(y) = (y − 1)/2. g is neither injective (g(1) = g(−1)) nor surjective (2 is not a square).\n(4) h(n) = n/2 (n even), h(n) = −(n + 1)/2 (n odd), which lists 0, −1, 1, −2, 2, … and is a bijection. Diagonal argument: suppose (0, 1) could be listed as x₁, x₂, …; construct y whose k-th decimal digit differs from the k-th digit of x_k (using only digits in 1–8 to avoid dual representations like 0.0999… = 0.1). Then y ∈ (0, 1) differs from every x_k, a contradiction.",
+    "covers": [
+      "Set operations and power sets",
+      "Relations and equivalence classes",
+      "Injective, surjective, and bijective maps",
+      "Cardinality: countable and uncountable sets"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "M.5.2", "level": "D1", "time_min": 40,
-    "question": "(1) 用真值表判断 ((p → q) ∧ (q → r)) → (p → r) 是否为重言式；判断 p → q 与 ¬q → ¬p 是否等价，p → q 与 q → p 是否等价。\n(2) 论域为所有人和所有课，S(x)：x 是学生，C(y)：y 是课，T(x, y)：x 选了 y。形式化：a) 每个学生都至少选了一门课；b) 有一门课没有任何学生选。写出 a) 的否定，并把 ¬ 推到最内层。\n(3) 从前提 ∀x (P(x) → Q(x)) 和 P(a) 推出 Q(a)，写出每一步用到的推理规则。\n(4) 构造一个解释（模型），说明 ∀x ∃y R(x, y) 不蕴含 ∃y ∀x R(x, y)。",
-    "answer": "(1) 列出 8 行，表达式恒为真，是重言式（假言三段论）。p → q 与逆否命题 ¬q → ¬p 等价；与逆命题 q → p 不等价：p 假、q 真时 p → q 为真，q → p 为假。\n(2) a) ∀x (S(x) → ∃y (C(y) ∧ T(x, y)))；b) ∃y (C(y) ∧ ∀x (S(x) → ¬T(x, y)))。a) 的否定：∃x (S(x) ∧ ∀y (C(y) → ¬T(x, y)))，即存在一个学生一门课都没选。\n(3) ① ∀x (P(x) → Q(x))（前提）；② P(a)（前提）；③ P(a) → Q(a)（由 ① 全称消去，x 取 a）；④ Q(a)（由 ②③ 蕴含消去 / 假言推理）。\n(4) 论域 ℕ，R(x, y) 解释为 y > x。∀x ∃y (y > x) 为真（取 y = x + 1）；∃y ∀x (y > x) 为假（取 x = y 时 y > y 不成立）。",
-    "covers": ["命题逻辑与真值表", "谓词逻辑与量词", "形式推理规则", "解释与模型"],
+    "id": "M.5.2",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) Use a truth table to determine whether ((p → q) ∧ (q → r)) → (p → r) is a tautology; determine whether p → q is equivalent to ¬q → ¬p, and whether p → q is equivalent to q → p.\n(2) Let the domain consist of all people and all courses, with S(x): x is a student, C(y): y is a course, and T(x, y): x takes y. Formalize: a) every student takes at least one course; b) there is a course that no student takes. Write the negation of a) and push ¬ all the way inward.\n(3) Derive Q(a) from the premises ∀x (P(x) → Q(x)) and P(a), stating the inference rule used at each step.\n(4) Construct an interpretation (model) showing that ∀x ∃y R(x, y) does not imply ∃y ∀x R(x, y).",
+    "answer": "(1) Listing all 8 rows shows the formula is always true, so it is a tautology (hypothetical syllogism). p → q is equivalent to its contrapositive ¬q → ¬p, but not to its converse q → p: when p is false and q is true, p → q is true while q → p is false.\n(2) a) ∀x (S(x) → ∃y (C(y) ∧ T(x, y))); b) ∃y (C(y) ∧ ∀x (S(x) → ¬T(x, y))). Negation of a): ∃x (S(x) ∧ ∀y (C(y) → ¬T(x, y))), i.e., there exists a student who takes no courses.\n(3) ① ∀x (P(x) → Q(x)) (premise); ② P(a) (premise); ③ P(a) → Q(a) (from ① by universal instantiation, taking x = a); ④ Q(a) (from ② and ③ by implication elimination / modus ponens).\n(4) Take domain ℕ and interpret R(x, y) as y > x. ∀x ∃y (y > x) is true (take y = x + 1); ∃y ∀x (y > x) is false (taking x = y makes y > y false).",
+    "covers": [
+      "Propositional logic and truth tables",
+      "Predicate logic and quantifiers",
+      "Formal rules of inference",
+      "Interpretations and models"
+    ],
     "uses_prereqs": []
   },
   {
-    "id": "M.5.3", "level": "D1", "time_min": 45,
-    "question": "(1) 用数学归纳法证明 1 + 3 + 5 + … + (2n − 1) = n²。\n(2) 用反证法证明 √2 是无理数。\n(3) 8×8 棋盘去掉对角线两端的两个角格，能否用 31 张 1×2 多米诺骨牌恰好覆盖？用染色不变式说明。\n(4) 在 {1, 2, 3, 4, 6, 12} 上定义 a ≼ b ⇔ a | b。证明这是偏序，描述哈斯图，指出最小元与最大元；它是全序吗？\n(5) 解递推 aₙ = aₙ₋₁ + 2aₙ₋₂，a₀ = 0，a₁ = 1，求通项。",
-    "answer": "(1) n = 1：1 = 1²。设 n = k 成立，则加上第 k + 1 项 2k + 1：k² + 2k + 1 = (k + 1)²，成立。\n(2) 设 √2 = p/q 为既约分数，则 p² = 2q²，p 为偶数，记 p = 2m，得 q² = 2m²，q 也是偶数，与既约矛盾。\n(3) 不能。棋盘黑白交替，每张骨牌恰好盖一黑一白；对角的两个角格同色，去掉后剩 30 个同色格与 32 个另一色格，数量不等，不可能用 31 张骨牌覆盖。\n(4) 自反 a | a；反对称：a | b 且 b | a ⇒ a = b（正整数）；传递：a | b、b | c ⇒ a | c。哈斯图：1 在最下，连 2 和 3；2 连 4 和 6；3 连 6；4 和 6 都连 12。最小元 1，最大元 12。不是全序：2 与 3 不可比。\n(5) 特征方程 r² = r + 2，r = 2 或 −1，aₙ = A·2ⁿ + B(−1)ⁿ。由 a₀ = 0、a₁ = 1 得 A = 1/3、B = −1/3，aₙ = (2ⁿ − (−1)ⁿ)/3（前几项 0, 1, 1, 3, 5, 11）。",
-    "covers": ["数学归纳法", "反证法", "不变式", "偏序与哈斯图", "线性递推"],
+    "id": "M.5.3",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) Prove 1 + 3 + 5 + … + (2n − 1) = n² by mathematical induction.\n(2) Prove by contradiction that √2 is irrational.\n(3) If two diagonally opposite corner squares are removed from an 8×8 chessboard, can the remaining squares be tiled exactly by 31 dominoes of size 1×2? Explain using a coloring invariant.\n(4) Define a ≼ b ⇔ a | b on {1, 2, 3, 4, 6, 12}. Prove that this is a partial order, describe its Hasse diagram, and identify the minimum and maximum elements; is it a total order?\n(5) Solve the recurrence aₙ = aₙ₋₁ + 2aₙ₋₂ with a₀ = 0, a₁ = 1 to find the closed-form term.",
+    "answer": "(1) Base case n = 1: 1 = 1². Assuming the formula holds for n = k, adding the (k + 1)-th term 2k + 1 gives k² + 2k + 1 = (k + 1)², completing the induction.\n(2) Suppose √2 = p/q in lowest terms; then p² = 2q², so p is even. Writing p = 2m gives q² = 2m², so q is also even, contradicting that p/q is in lowest terms.\n(3) No. The chessboard alternates black and white, and each domino covers one black and one white square; two diagonally opposite corners have the same color, so removing them leaves 30 squares of that color and 32 of the other color, making a tiling by 31 dominoes impossible.\n(4) Reflexive: a | a; antisymmetric: a | b and b | a ⇒ a = b (positive integers); transitive: a | b and b | c ⇒ a | c. Hasse diagram: 1 at the bottom connected to 2 and 3; 2 connected to 4 and 6; 3 connected to 6; both 4 and 6 connected to 12. Minimum element 1, maximum element 12. It is not a total order: 2 and 3 are incomparable.\n(5) Characteristic equation r² = r + 2 gives r = 2 or −1, so aₙ = A·2ⁿ + B(−1)ⁿ. From a₀ = 0 and a₁ = 1 we obtain A = 1/3 and B = −1/3, hence aₙ = (2ⁿ − (−1)ⁿ)/3 (first few terms: 0, 1, 1, 3, 5, 11).",
+    "covers": [
+      "Mathematical induction",
+      "Proof by contradiction",
+      "Invariants",
+      "Partial orders and Hasse diagrams",
+      "Linear recurrences"
+    ],
     "uses_prereqs": []
   },
   {
-    "id": "M.5.4", "level": "D1", "time_min": 40,
-    "question": "(1) 从 10 人中选 3 人组成委员会有多少种选法？选出主席、副主席、秘书各一人呢？单词 MISSISSIPPI 的字母有多少种不同排列？\n(2) 1 到 1000 中不能被 2、3、5 中任何一个整除的数有多少个？（容斥原理）\n(3) 用 1 元和 2 元硬币凑出 n 元（不计顺序），写出方法数 aₙ 的生成函数，并求 a₁₀。\n(4) 在边长为 2 的正方形内任放 5 个点，证明必有两点距离 ≤ √2。\n(5) 把完全图 Kₙ 的每条边独立地以 1/2 概率染红或蓝，求单色三角形个数的期望。",
-    "answer": "(1) C(10, 3) = 120；P(10, 3) = 10·9·8 = 720；11!/(1!·4!·4!·2!) = 34650。\n(2) |A₂| = 500，|A₃| = 333，|A₅| = 200，|A₂∩A₃| = 166，|A₂∩A₅| = 100，|A₃∩A₅| = 66，|A₂∩A₃∩A₅| = 33。并集 = 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734，所求 = 1000 − 734 = 266。\n(3) G(x) = 1/((1 − x)(1 − x²))。直接计数：用 k 枚 2 元（0 ≤ k ≤ ⌊n/2⌋），其余用 1 元，aₙ = ⌊n/2⌋ + 1，a₁₀ = 6。\n(4) 把正方形分成 4 个边长为 1 的小正方形，5 个点必有两个落在同一个小正方形（鸽巢原理），它们距离不超过对角线 √2。\n(5) 每个三角形单色的概率 = 2·(1/2)³ = 1/4，由期望的线性性，期望 = C(n, 3)/4。",
-    "covers": ["排列组合与多重集排列", "容斥原理", "生成函数", "鸽巢原理", "概率方法（期望线性性）"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "M.5.4",
+    "level": "D1",
+    "time_min": 40,
+    "question": "(1) How many ways are there to choose a 3-person committee from 10 people? How many ways to choose a president, vice president, and secretary? How many distinct permutations of the letters in MISSISSIPPI exist?\n(2) How many integers from 1 to 1000 are divisible by none of 2, 3, and 5? (Inclusion–exclusion principle)\n(3) Make change for n yuan using 1-yuan and 2-yuan coins (order does not matter); write the generating function for the number of ways aₙ and find a₁₀.\n(4) Place any 5 points inside a square of side length 2; prove that at least two points have distance ≤ √2.\n(5) Color each edge of the complete graph Kₙ independently red or blue with probability 1/2; find the expected number of monochromatic triangles.",
+    "answer": "(1) C(10, 3) = 120; P(10, 3) = 10·9·8 = 720; 11!/(1!·4!·4!·2!) = 34650.\n(2) |A₂| = 500, |A₃| = 333, |A₅| = 200, |A₂∩A₃| = 166, |A₂∩A₅| = 100, |A₃∩A₅| = 66, |A₂∩A₃∩A₅| = 33. Union = 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734, so the answer is 1000 − 734 = 266.\n(3) G(x) = 1/((1 − x)(1 − x²)). Counting directly: use k 2-yuan coins (0 ≤ k ≤ ⌊n/2⌋) and the rest 1-yuan coins, giving aₙ = ⌊n/2⌋ + 1 and a₁₀ = 6.\n(4) Partition the square into 4 smaller squares of side length 1; among 5 points, at least two must lie in the same small square (pigeonhole principle), so their distance is at most its diagonal √2.\n(5) Each triangle is monochromatic with probability 2·(1/2)³ = 1/4; by linearity of expectation, the expected number is C(n, 3)/4.",
+    "covers": [
+      "Permutations, combinations, and multiset permutations",
+      "Inclusion–exclusion principle",
+      "Generating functions",
+      "Pigeonhole principle",
+      "Probabilistic method (linearity of expectation)"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   },
   {
-    "id": "M.5.5", "level": "D1", "time_min": 45,
-    "question": "(1) 一个图有 10 条边，每个顶点度数都是 4，它有几个顶点？是否存在 7 个顶点、每个顶点度数都是 3 的图？\n(2) 证明 n 个顶点的树恰有 n − 1 条边。K₄ 有没有欧拉回路？有没有哈密顿回路？\n(3) 二部图左侧 {a, b, c}、右侧 {1, 2, 3}，边为 a1、a2、b1、c2、c3。求最大匹配，并用 Hall 定理判断是否有完美匹配。\n(4) 求圈 C₅ 与完全图 K₄ 的色数；用欧拉公式证明 K₅ 不是平面图。\n(5) 网络 s→a 容量 3，s→b 容量 2，a→b 容量 1，a→t 容量 2，b→t 容量 3。求最大流和一个最小割。",
-    "answer": "(1) 握手定理 Σdeg = 2E = 20，4V = 20，V = 5。7 个 3 度顶点的度数和为 21，是奇数，不存在。\n(2) 归纳：n ≥ 2 的树必有叶子（取最长路的端点），删去它得到 n − 1 个顶点的树，由归纳假设有 n − 2 条边，加回来共 n − 1 条。K₄ 每个顶点度数 3（奇数），没有欧拉回路；1-2-3-4-1 是哈密顿回路。\n(3) b 只连 1，取 b1；a 再取 2；c 取 3。{a2, b1, c3} 是完美匹配。Hall 条件：任意左侧子集的邻居数都不少于其大小（如 {a, b} 的邻居 {1, 2}），满足。\n(4) χ(C₅) = 3（奇圈不能 2 着色），χ(K₄) = 4。简单连通平面图（V ≥ 3）每个面至少 3 条边，3F ≤ 2E，结合 V − E + F = 2 得 E ≤ 3V − 6。K₅：E = 10 > 3·5 − 6 = 9，不是平面图。\n(5) 送 s→a 3（其中 2 走 a→t，1 走 a→b），s→b 2，b→t 共 3。最大流 5。最小割 {s} | {a, b, t}，容量 3 + 2 = 5，等于最大流。",
-    "covers": ["度数与握手定理", "树的性质", "欧拉回路与哈密顿回路", "二部匹配与 Hall 定理", "着色与平面性", "网络流与最小割"],
-    "uses_prereqs": ["M.5.3"]
+    "id": "M.5.5",
+    "level": "D1",
+    "time_min": 45,
+    "question": "(1) A graph has 10 edges and every vertex has degree 4; how many vertices does it have? Does there exist a graph with 7 vertices where every vertex has degree 3?\n(2) Prove that a tree on n vertices has exactly n − 1 edges. Does K₄ have an Eulerian cycle? Does it have a Hamiltonian cycle?\n(3) Consider the bipartite graph with left part {a, b, c}, right part {1, 2, 3}, and edges a1, a2, b1, c2, c3. Find a maximum matching and use Hall's theorem to determine whether a perfect matching exists.\n(4) Find the chromatic numbers of the cycle C₅ and complete graph K₄; use Euler's formula to prove that K₅ is not planar.\n(5) In a network with s→a capacity 3, s→b capacity 2, a→b capacity 1, a→t capacity 2, and b→t capacity 3, find the maximum flow and a minimum cut.",
+    "answer": "(1) By the handshaking lemma, Σdeg = 2E = 20, so 4V = 20 and V = 5. Seven vertices of degree 3 would have degree sum 21, which is odd, so no such graph exists.\n(2) Induction: a tree with n ≥ 2 vertices must have a leaf (an endpoint of a longest path); deleting it yields a tree on n − 1 vertices, which by the induction hypothesis has n − 2 edges, so restoring it gives n − 1 edges. In K₄ every vertex has degree 3 (odd), so there is no Eulerian cycle; 1-2-3-4-1 is a Hamiltonian cycle.\n(3) b is connected only to 1, so take b1; then take a2 for a and c3 for c. {a2, b1, c3} is a perfect matching. Hall's condition holds: every subset of the left side has at least as many neighbors as its size (e.g., {a, b} has neighbors {1, 2}).\n(4) χ(C₅) = 3 (an odd cycle cannot be 2-colored) and χ(K₄) = 4. In a simple connected planar graph (V ≥ 3), every face has at least 3 edges, so 3F ≤ 2E; combining with V − E + F = 2 gives E ≤ 3V − 6. For K₅: E = 10 > 3·5 − 6 = 9, so it is not planar.\n(5) Send 3 along s→a (with 2 via a→t and 1 via a→b) and 2 along s→b, sending 3 in total along b→t. Max flow is 5. Minimum cut {s} | {a, b, t} has capacity 3 + 2 = 5, matching the max flow.",
+    "covers": [
+      "Vertex degrees and handshaking lemma",
+      "Properties of trees",
+      "Eulerian and Hamiltonian cycles",
+      "Bipartite matching and Hall's theorem",
+      "Graph coloring and planarity",
+      "Network flows and minimum cuts"
+    ],
+    "uses_prereqs": [
+      "M.5.3"
+    ]
   }
 ]

@@ -1,47 +1,107 @@
 [
- {
-  "id": "N.1.1",
-  "level": "D1",
-  "time_min": 45,
-  "question": "取 g = 9.8 m/s²，忽略空气阻力。\n(1) 以 20 m/s、仰角 30° 抛出一个小球，落回同一高度。求飞行时间、水平射程和最大高度。\n(2) 2 kg 的木块放在倾角 30° 的斜面上，动摩擦因数 0.2，由静止下滑。画受力图，求加速度。\n(3) 2 kg 的小车以 3 m/s 撞上静止的 1 kg 小车并粘在一起。求碰后速度和损失的动能。动量为什么守恒而动能不守恒？\n(4) 质量 2 kg、半径 0.1 m 的均匀圆盘可绕固定水平轴转动，边缘绕一根轻绳，绳下挂 1 kg 的物块，由静止释放。求物块的加速度、圆盘的角加速度和绳的拉力。\n(5) 花样滑冰运动员收拢手臂，转动惯量从 4 kg·m² 变为 1.6 kg·m²，原来每秒转 2 圈。收拢后每秒转几圈？用哪个守恒律？\n(6) 1 mol 理想气体在 300 K 下等温膨胀到原体积的 2 倍，对外做功多少？吸热多少（R = 8.314 J/(mol·K)）？工作在 600 K 与 300 K 之间的卡诺热机效率是多少？\n(7) 300 K 时氮气分子（摩尔质量 0.028 kg/mol）的方均根速率是多少？",
-  "answer": "(1) 竖直初速 v₀sin30° = 10 m/s。飞行时间 t = 2×10/9.8 ≈ 2.04 s；射程 R = v₀² sin60°/g ≈ 35.3 m；最大高度 H = 10²/(2×9.8) ≈ 5.10 m。\n(2) 沿斜面：mg sin30° − μmg cos30° = ma，a = 9.8×(0.5 − 0.2×0.866) ≈ 3.20 m/s²（与质量无关）。\n(3) 动量守恒：2×3 = 3v，v = 2 m/s。动能 9 J → 6 J，损失 3 J。碰撞时间内外力的冲量可忽略，所以动量守恒；完全非弹性碰撞中动能变成形变和热，所以不守恒。\n(4) I = ½MR² = 0.01 kg·m²。物块：mg − T = ma；圆盘：TR = Iα，a = αR。解得 a = mg/(m + I/R²) = 9.8/(1 + 1) = 4.9 m/s²，α = 49 rad/s²，T = m(g − a) = 4.9 N。\n(5) 角动量守恒：I₁ω₁ = I₂ω₂，ω₂ = 4×2/1.6 = 5 圈/秒。转动动能增加，来自运动员收臂时做的功。\n(6) 等温过程内能不变，W = nRT ln(V₂/V₁) = 8.314×300×ln2 ≈ 1729 J，吸热 Q = W ≈ 1729 J（热力学第一定律）。卡诺效率 η = 1 − 300/600 = 50%。\n(7) v_rms = √(3RT/M) = √(3×8.314×300/0.028) ≈ 517 m/s。",
-  "covers": ["质点运动学", "牛顿定律", "动量与角动量守恒", "功与能量", "刚体转动", "热力学定律", "气体动理论"],
-  "uses_prereqs": ["M.1.2", "M.4.1"]
- },
- {
-  "id": "N.1.2",
-  "level": "D1",
-  "time_min": 45,
-  "question": "取 k = 1/(4πε₀) ≈ 8.99×10⁹ N·m²/C²，ε₀ ≈ 8.854×10⁻¹² F/m，μ₀ = 4π×10⁻⁷ T·m/A。\n(1) q₁ = +2 μC 放在 x = 0，q₂ = −1 μC 放在 x = 0.3 m。求两电荷间的库仑力（大小、吸引还是排斥），以及两者连线中点的电场强度大小和方向。\n(2) 半径 R = 0.1 m 的球体均匀带电 Q = 1 nC。用高斯定律求 r = 0.05 m 和 r = 0.2 m 处的电场强度。\n(3) 平行板电容器极板面积 0.01 m²、间距 1 mm，接 10 V。求电容、极板电荷和储存的能量。\n(4) 长 10 m、截面 1 mm² 的铜导线（电阻率 1.7×10⁻⁸ Ω·m）通过 2 A 电流。求电阻和发热功率。\n(5) 无限长直导线通 10 A，距导线 5 cm 处的磁感应强度是多少？每米 1000 匝、电流 2 A 的长螺线管内部磁场是多少？两题各用安培环路定理的哪条闭合路径？\n(6) 100 匝、面积 0.01 m² 的线圈处在垂直的均匀磁场中，磁场在 0.1 s 内从 0.5 T 均匀减到 0。平均感应电动势是多少？感应电流的方向由什么定律判断？\n(7) 写出麦克斯韦方程组的积分形式，指出哪一项是麦克斯韦补上的位移电流，并由 μ₀、ε₀ 算出电磁波在真空中的速度。",
-  "answer": "(1) F = k|q₁q₂|/d² = 8.99×10⁹×2×10⁻¹²/0.09 ≈ 0.20 N，异号相吸。中点到两电荷各 0.15 m：E₁ = kq₁/0.15² ≈ 7.99×10⁵ N/C 指向 +x（背离正电荷），E₂ = k|q₂|/0.15² ≈ 4.0×10⁵ N/C 也指向 +x（指向负电荷），合场 ≈ 1.20×10⁶ N/C，沿 +x。\n(2) 内部：E = kQr/R³ = 8.99×10⁹×10⁻⁹×0.05/10⁻³ ≈ 449 N/C；外部：E = kQ/r² ≈ 225 N/C（像点电荷）。\n(3) C = ε₀A/d ≈ 8.85×10⁻¹¹ F = 88.5 pF；Q = CU ≈ 8.85×10⁻¹⁰ C；W = ½CU² ≈ 4.43×10⁻⁹ J。\n(4) R = ρL/S = 1.7×10⁻⁸×10/10⁻⁶ = 0.17 Ω；P = I²R = 0.68 W。\n(5) 直导线取以导线为轴的圆：B = μ₀I/(2πr) = 4×10⁻⁵ T。螺线管取一边在管内、一边在管外的矩形：B = μ₀nI ≈ 2.51×10⁻³ T。\n(6) ε = NΔΦ/Δt = 100×0.01×0.5/0.1 = 5 V。方向由楞次定律判断：感应电流的磁场阻碍磁通量减小，与原磁场同向。\n(7) ∮E·dA = Q/ε₀；∮B·dA = 0；∮E·dl = −dΦ_B/dt；∮B·dl = μ₀I + μ₀ε₀ dΦ_E/dt，最后一项是位移电流。c = 1/√(μ₀ε₀) ≈ 3.00×10⁸ m/s。",
-  "covers": ["库仑定律与电场", "高斯定律", "电势与电容", "电流与电阻", "磁场与安培定律", "电磁感应", "麦克斯韦方程组的积分形式", "电磁波初步"],
-  "uses_prereqs": ["N.1.1", "M.1.3"]
- },
- {
-  "id": "N.1.3",
-  "level": "D2",
-  "time_min": 50,
-  "question": "(1) 质量 0.5 kg 的物体挂在劲度系数 200 N/m 的弹簧上。求固有角频率、频率和周期。若加上阻尼力 −bv（b = 1 kg/s），品质因数 Q = ω₀/γ（γ = b/m）是多少？阻尼振动的角频率比 ω₀ 小多少？受迫振动在什么驱动频率附近振幅最大？\n(2) 两个质量都为 m 的物体用三根劲度系数都为 k 的弹簧串在两面墙之间（墙—m—m—墙）。写出运动方程，求两个简正模式的频率和振动形状。\n(3) 一根弦张力 100 N、线密度 0.01 kg/m、两端固定、长 0.5 m。求波速和基频。说明驻波是怎样由两列反向行波叠加而成的。\n(4) 双缝间距 0.2 mm，用 500 nm 的光照射，屏距 1 m。求条纹间距。换成宽 0.1 mm 的单缝，第一级暗纹在什么角度？\n(5) 自然光依次通过两块透振方向夹角 60° 的偏振片，透射光强是入射光强的几分之几？\n(6) 焦距 10 cm 的薄凸透镜，物距 15 cm。求像距和放大率，说明像的虚实和正倒。从折射率 1.5 的玻璃射向空气，全反射临界角是多少？",
-  "answer": "(1) ω₀ = √(k/m) = 20 rad/s，f ≈ 3.18 Hz，T ≈ 0.314 s。γ = b/m = 2 s⁻¹，Q = 20/2 = 10。阻尼角频率 ω_d = √(ω₀² − γ²/4) ≈ 19.97 rad/s，只小约 0.1%。受迫振动在驱动频率接近 ω₀ 时振幅最大（共振），Q 越大共振峰越尖。\n(2) m ẍ₁ = −2kx₁ + kx₂，m ẍ₂ = kx₁ − 2kx₂。矩阵 [[2,−1],[−1,2]]·k/m 的特征值是 k/m 和 3k/m：同相模式 x₁ = x₂，ω = √(k/m)；反相模式 x₁ = −x₂，ω = √(3k/m)（取上题 k/m = 400 时分别为 20 和 34.6 rad/s）。任意运动是两个模式的叠加。\n(3) v = √(T/μ) = 100 m/s，基频 f₁ = v/(2L) = 100 Hz。两列振幅相同、方向相反的行波叠加成 2A sin(kx)cos(ωt)，节点位置不随时间变，两端固定要求 L 是半波长的整数倍。\n(4) 条纹间距 Δy = λL/d = 2.5 mm。单缝第一级暗纹 sinθ = λ/a = 5×10⁻³，θ ≈ 5 mrad（约 0.29°）。\n(5) 第一块偏振片后为 I₀/2，第二块后为 (I₀/2)cos²60° = I₀/8。\n(6) 1/v = 1/f − 1/u：1/v = 1/10 − 1/15，v = 30 cm；放大率 −v/u = −2：倒立、放大的实像。临界角 θ_c = arcsin(1/1.5) ≈ 41.8°。",
-  "covers": ["简谐振动与阻尼受迫振动", "耦合振动与简正模式", "机械波与波动方程", "干涉与衍射", "偏振", "几何光学成像"],
-  "uses_prereqs": ["N.1.2", "M.1.4.1", "M.2.1", "M.3.1"]
- },
- {
-  "id": "N.2.1",
-  "level": "D2",
-  "time_min": 55,
-  "question": "常数：h = 6.626×10⁻³⁴ J·s，mₑ = 9.109×10⁻³¹ kg，e = 1.602×10⁻¹⁹ C，c = 3.00×10⁸ m/s。\n(1) 电子经 100 V 电压加速，德布罗意波长是多少？这个尺度为什么能用晶体衍射来验证电子的波动性？\n(2) 电子在宽 1 nm 的一维无限深势阱中。写出定态薛定谔方程和能级公式，求基态能量（eV）。电子从 n = 2 跃迁到 n = 1 放出的光子波长是多少？\n(3) 能量 1 eV 的电子射向高 5 eV、宽 0.5 nm 的方势垒。经典力学能否通过？估算透射系数（先用 e^(−2κa)，再说明精确公式的前置因子）。\n(4) 一维谐振子的能级是什么？若 ħω = 0.1 eV，基态能量是多少？为什么基态能量不为零？\n(5) (2) 中的电子处在叠加态 ψ = (ψ₁ + √3 ψ₂)/2。测一次能量，可能得到哪些值，概率各是多少？能量的期望值是多少？测量之后波函数变成什么？\n(6) 氢原子能级 Eₙ = −13.6 eV/n²。n = 3 到 n = 2 跃迁的光子波长是多少？n = 3 时 l 可以取哪些值？不计自旋和计入自旋时，n = 3 各有几个状态？\n(7) 把 3 个电子放进 (2) 的势阱（忽略电子之间的相互作用），按泡利不相容原理，基态总能量是多少？如果电子是没有自旋的玻色子呢？",
-  "answer": "(1) λ = h/√(2mₑeU) ≈ 0.123 nm，与晶格间距同一量级，所以晶体对电子会产生衍射（戴维孙–革末实验）。\n(2) −(ħ²/2m)ψ'' = Eψ，ψ(0) = ψ(L) = 0，得 Eₙ = n²h²/(8mL²)。E₁ ≈ 0.376 eV；E₂ − E₁ = 3E₁ ≈ 1.13 eV，λ = hc/ΔE ≈ 1.10 μm（近红外）。\n(3) 经典不能通过（E < V₀）。κ = √(2m(V₀−E))/ħ ≈ 10.2 nm⁻¹，e^(−2κa) ≈ 3.5×10⁻⁵；精确公式 T = [1 + V₀² sinh²(κa)/(4E(V₀−E))]⁻¹ ≈ 9.1×10⁻⁵，比指数近似大一个约 16E(V₀−E)/V₀² = 2.56 的因子。\n(4) Eₙ = (n + ½)ħω，基态 0.05 eV。不确定性原理：位置和动量不能同时为零，所以有零点能。\n(5) 可能得到 E₁（概率 |1/2|² = 1/4）或 E₂（概率 |√3/2|² = 3/4）。期望值 ¼E₁ + ¾·4E₁ = 3.25E₁ ≈ 1.22 eV。测得 E₁ 后波函数坍缩为 ψ₁，测得 E₂ 后为 ψ₂。\n(6) ΔE = 13.6×(1/4 − 1/9) ≈ 1.89 eV，λ ≈ 656 nm（Hα 红线）。l = 0, 1, 2；不计自旋 n² = 9 个状态，计入自旋 18 个。\n(7) 每个空间能级最多放自旋相反的 2 个电子：E = 2E₁ + E₂ = 6E₁ ≈ 2.26 eV。若是无自旋玻色子，3 个都在 n = 1，总能量 3E₁ ≈ 1.13 eV。",
-  "covers": ["波粒二象性", "薛定谔方程", "一维势阱与隧穿", "谐振子", "算符与测量", "角动量与氢原子", "自旋", "全同粒子与泡利不相容"],
-  "uses_prereqs": ["N.1.3", "M.2.1", "M.3.1", "M.6.1"]
- },
- {
-  "id": "N.2.2",
-  "level": "D3",
-  "time_min": 55,
-  "question": "取 300 K 时 kT/q = 0.02585 V，硅的本征载流子浓度 nᵢ = 1×10¹⁰ cm⁻³，导带有效态密度 N_c = 2.8×10¹⁹ cm⁻³，q = 1.602×10⁻¹⁹ C，ε_Si = 11.7ε₀。\n(1) 简单立方晶格常数 0.5 nm。它的倒格子是什么格子，最短倒格矢长度是多少？用 0.154 nm 的 X 射线测 (100) 晶面，一级布拉格衍射角是多少？\n(2) 用自由电子近似和近自由电子近似，说明能带和带隙是怎样出现的。为什么说金属、半导体、绝缘体的区别在于最高被占据能带是否填满以及带隙多大？\n(3) 导带底附近 E(k) ≈ E_c + ħ²k²/(2m*)。有效质量由能带的什么性质决定？空穴为什么可以看成带正电、有正有效质量的粒子？\n(4) 硅掺磷 N_d = 10¹⁶ cm⁻³（全部电离）。求电子和空穴浓度，以及费米能级在导带底以下多少 eV。\n(5) 电子迁移率 1350 cm²/(V·s)，外加电场 100 V/cm。求漂移速度、电导率和电阻率；用爱因斯坦关系求扩散系数。\n(6) 在 p 型硅中光照产生过剩电子，少子寿命 1 μs。光照撤去后过剩电子浓度按什么规律衰减？用 (5) 的扩散系数求扩散长度。\n(7) 突变 PN 结 N_a = 10¹⁷ cm⁻³、N_d = 10¹⁶ cm⁻³。求内建电势和零偏时的耗尽区总宽度。耗尽区主要伸向哪一侧？",
-  "answer": "(1) 简单立方的倒格子仍是简单立方，最短倒格矢长度 2π/a ≈ 12.6 nm⁻¹。d₁₀₀ = 0.5 nm，2d sinθ = λ，sinθ = 0.154，θ ≈ 8.86°。\n(2) 自由电子的 E = ħ²k²/2m 是连续的；周期势在布里渊区边界使 k 和 −k 的两个行波混合成两种驻波，电荷分布不同、能量不同，出现带隙。能带全满或全空不导电：最高占据带半满是金属；全满且带隙小（约 1 eV）、常温下有少量热激发是半导体；带隙大是绝缘体。\n(3) 1/m* = (1/ħ²) d²E/dk²，由能带在该点的曲率决定，曲率越大有效质量越小。价带顶附近曲率为负，缺一个电子时整体的响应等效为一个正电荷、正有效质量的粒子。\n(4) n ≈ N_d = 10¹⁶ cm⁻³，p = nᵢ²/n = 10⁴ cm⁻³。E_c − E_F = kT ln(N_c/n) = 0.02585×ln(2800) ≈ 0.205 eV。\n(5) v = μE = 1.35×10⁵ cm/s；σ = qnμ ≈ 2.16 S/cm，ρ ≈ 0.46 Ω·cm；D = μkT/q ≈ 34.9 cm²/s。\n(6) Δn(t) = Δn(0)e^(−t/τ)，1 μs 后降为原来的 1/e。L = √(Dτ) ≈ 5.9×10⁻³ cm ≈ 59 μm。\n(7) V_bi = (kT/q) ln(N_aN_d/nᵢ²) = 0.02585×ln(10¹³) ≈ 0.774 V。W = √(2ε V_bi(1/N_a + 1/N_d)/q) ≈ 0.33 μm。耗尽区两侧电荷相等（N_a x_p = N_d x_n），所以主要伸向掺杂较轻的 n 侧（x_n ≈ 0.30 μm）。",
-  "covers": ["晶体结构与倒格子", "能带理论", "有效质量", "本征与掺杂半导体", "载流子统计", "漂移与扩散", "产生与复合", "PN结物理"],
-  "uses_prereqs": ["N.2.1"]
- }
+  {
+    "id": "N.1.1",
+    "level": "D1",
+    "time_min": 45,
+    "question": "Take g = 9.8 m/s² and neglect air resistance.\n(1) A ball is launched at 20 m/s at an elevation angle of 30° and lands back at the same height. Find the time of flight, horizontal range, and maximum height.\n(2) A 2 kg wooden block rests on an incline of 30° with kinetic friction coefficient 0.2 and slides down from rest. Draw the free-body diagram and find the acceleration.\n(3) A 2 kg cart moving at 3 m/s collides with a stationary 1 kg cart and they stick together. Find the post-collision velocity and the kinetic energy lost. Why is momentum conserved while kinetic energy is not?\n(4) A uniform disk of mass 2 kg and radius 0.1 m rotates about a fixed horizontal axis, with a light string wound around its rim holding a hanging 1 kg block released from rest. Find the block's acceleration, the disk's angular acceleration, and the tension in the string.\n(5) A figure skater pulls in her arms, changing her moment of inertia from 4 kg·m² to 1.6 kg·m², from an initial spin rate of 2 rev/s. What is her spin rate afterward, and which conservation law applies?\n(6) 1 mol of ideal gas expands isothermally at 300 K to twice its original volume; how much work does it do and how much heat does it absorb (R = 8.314 J/(mol·K))? What is the efficiency of a Carnot engine operating between 600 K and 300 K?\n(7) What is the root-mean-square speed of nitrogen molecules (molar mass 0.028 kg/mol) at 300 K?",
+    "answer": "(1) Initial vertical velocity v₀sin30° = 10 m/s. Time of flight t = 2×10/9.8 ≈ 2.04 s; range R = v₀² sin60°/g ≈ 35.3 m; max height H = 10²/(2×9.8) ≈ 5.10 m.\n(2) Along the incline: mg sin30° − μmg cos30° = ma, so a = 9.8×(0.5 − 0.2×0.866) ≈ 3.20 m/s² (independent of mass).\n(3) Conservation of momentum: 2×3 = 3v, v = 2 m/s. Kinetic energy drops from 9 J to 6 J, losing 3 J. The impulse of external forces during the short collision is negligible so momentum is conserved, whereas in a completely inelastic collision kinetic energy converts into deformation and heat and is not conserved.\n(4) I = ½MR² = 0.01 kg·m². Block: mg − T = ma; disk: TR = Iα, a = αR. Solving gives a = mg/(m + I/R²) = 9.8/(1 + 1) = 4.9 m/s², α = 49 rad/s², T = m(g − a) = 4.9 N.\n(5) Conservation of angular momentum: I₁ω₁ = I₂ω₂, ω₂ = 4×2/1.6 = 5 rev/s. Rotational kinetic energy increases, supplied by the work done by the skater pulling in her arms.\n(6) In an isothermal process internal energy does not change, so W = nRT ln(V₂/V₁) = 8.314×300×ln2 ≈ 1729 J, and heat absorbed Q = W ≈ 1729 J (first law of thermodynamics). Carnot efficiency η = 1 − 300/600 = 50%.\n(7) v_rms = √(3RT/M) = √(3×8.314×300/0.028) ≈ 517 m/s.",
+    "covers": [
+      "Particle kinematics",
+      "Newton's laws",
+      "Conservation of momentum and angular momentum",
+      "Work and energy",
+      "Rigid body rotation",
+      "Laws of thermodynamics",
+      "Kinetic theory of gases"
+    ],
+    "uses_prereqs": [
+      "M.1.2",
+      "M.4.1"
+    ]
+  },
+  {
+    "id": "N.1.2",
+    "level": "D1",
+    "time_min": 45,
+    "question": "Take k = 1/(4πε₀) ≈ 8.99×10⁹ N·m²/C², ε₀ ≈ 8.854×10⁻¹² F/m, μ₀ = 4π×10⁻⁷ T·m/A.\n(1) q₁ = +2 μC is at x = 0 and q₂ = −1 μC is at x = 0.3 m. Find the Coulomb force between them (magnitude, attractive or repulsive) and the magnitude and direction of the electric field at the midpoint between them.\n(2) A sphere of radius R = 0.1 m is uniformly charged with Q = 1 nC. Use Gauss's law to find the electric field at r = 0.05 m and r = 0.2 m.\n(3) A parallel-plate capacitor has plate area 0.01 m², separation 1 mm, and is connected to 10 V. Find the capacitance, charge on the plates, and stored energy.\n(4) A 10 m copper wire of cross-sectional area 1 mm² (resistivity 1.7×10⁻⁸ Ω·m) carries a 2 A current. Find its resistance and heating power.\n(5) An infinitely long straight wire carries 10 A; what is the magnetic field 5 cm away? What is the magnetic field inside a long solenoid with 1000 turns per meter carrying 2 A? Which closed Amperian loop is used in each case?\n(6) A 100-turn coil of area 0.01 m² sits perpendicular to a uniform magnetic field that decreases uniformly from 0.5 T to 0 in 0.1 s. What is the average induced EMF, and which law determines the direction of the induced current?\n(7) Write the integral form of Maxwell's equations, point out which term is Maxwell's displacement current, and compute the speed of electromagnetic waves in vacuum from μ₀ and ε₀.",
+    "answer": "(1) F = k|q₁q₂|/d² = 8.99×10⁹×2×10⁻¹²/0.09 ≈ 0.20 N, attractive (opposite signs). Distance from midpoint to each charge is 0.15 m: E₁ = kq₁/0.15² ≈ 7.99×10⁵ N/C pointing in +x (away from positive charge), E₂ = k|q₂|/0.15² ≈ 4.0×10⁵ N/C also pointing in +x (toward negative charge), net field ≈ 1.20×10⁶ N/C along +x.\n(2) Inside: E = kQr/R³ = 8.99×10⁹×10⁻⁹×0.05/10⁻³ ≈ 449 N/C; outside: E = kQ/r² ≈ 225 N/C (like a point charge).\n(3) C = ε₀A/d ≈ 8.85×10⁻¹¹ F = 88.5 pF; Q = CU ≈ 8.85×10⁻¹⁰ C; W = ½CU² ≈ 4.43×10⁻⁹ J.\n(4) R = ρL/S = 1.7×10⁻⁸×10/10⁻⁶ = 0.17 Ω; P = I²R = 0.68 W.\n(5) For the straight wire, take a circle centered on the wire: B = μ₀I/(2πr) = 4×10⁻⁵ T. For the solenoid, take a rectangle with one side inside and one side outside: B = μ₀nI ≈ 2.51×10⁻³ T.\n(6) ε = NΔΦ/Δt = 100×0.01×0.5/0.1 = 5 V. The direction is given by Lenz's law: the induced current's magnetic field opposes the decrease in magnetic flux and points in the same direction as the original field.\n(7) ∮E·dA = Q/ε₀; ∮B·dA = 0; ∮E·dl = −dΦ_B/dt; ∮B·dl = μ₀I + μ₀ε₀ dΦ_E/dt, where the last term is the displacement current. c = 1/√(μ₀ε₀) ≈ 3.00×10⁸ m/s.",
+    "covers": [
+      "Coulomb's law and electric field",
+      "Gauss's law",
+      "Electric potential and capacitance",
+      "Current and resistance",
+      "Magnetic field and Ampère's law",
+      "Electromagnetic induction",
+      "Integral form of Maxwell's equations",
+      "Introduction to electromagnetic waves"
+    ],
+    "uses_prereqs": [
+      "N.1.1",
+      "M.1.3"
+    ]
+  },
+  {
+    "id": "N.1.3",
+    "level": "D2",
+    "time_min": 50,
+    "question": "(1) A 0.5 kg mass hangs on a spring with spring constant 200 N/m. Find its natural angular frequency, frequency, and period. If a damping force −bv (b = 1 kg/s) is added, what is the quality factor Q = ω₀/γ (γ = b/m)? By how much is the damped angular frequency smaller than ω₀? Near what driving frequency is the driven amplitude largest?\n(2) Two equal masses m are connected by three springs of stiffness k between two walls (wall—m—m—wall). Write the equations of motion and find the frequencies and mode shapes of the two normal modes.\n(3) A string of length 0.5 m fixed at both ends has tension 100 N and linear mass density 0.01 kg/m. Find the wave speed and fundamental frequency, and explain how a standing wave is formed by the superposition of two counter-propagating traveling waves.\n(4) Double-slit spacing is 0.2 mm, illuminated by 500 nm light, with screen distance 1 m. Find the fringe spacing. If replaced by a single slit of width 0.1 mm, at what angle is the first dark fringe?\n(5) Unpolarized light passes sequentially through two polarizers whose transmission axes make an angle of 60°. What fraction of the incident intensity is transmitted?\n(6) A thin convex lens has focal length 10 cm and object distance 15 cm. Find the image distance and magnification, and state whether the image is real/virtual and upright/inverted. What is the critical angle for total internal reflection from glass (n = 1.5) into air?",
+    "answer": "(1) ω₀ = √(k/m) = 20 rad/s, f ≈ 3.18 Hz, T ≈ 0.314 s. γ = b/m = 2 s⁻¹, Q = 20/2 = 10. Damped angular frequency ω_d = √(ω₀² − γ²/4) ≈ 19.97 rad/s, only about 0.1% smaller. Driven oscillation reaches maximum amplitude when the driving frequency is close to ω₀ (resonance); larger Q gives a sharper resonance peak.\n(2) m ẍ₁ = −2kx₁ + kx₂, m ẍ₂ = kx₁ − 2kx₂. The eigenvalues of [[2,−1],[−1,2]]·k/m are k/m and 3k/m: in-phase mode x₁ = x₂ with ω = √(k/m); out-of-phase mode x₁ = −x₂ with ω = √(3k/m) (taking k/m = 400 from above gives 20 and 34.6 rad/s, respectively). Any motion is a superposition of the two modes.\n(3) v = √(T/μ) = 100 m/s, fundamental frequency f₁ = v/(2L) = 100 Hz. Two traveling waves of equal amplitude moving in opposite directions superpose into 2A sin(kx)cos(ωt), whose node positions do not move in time; fixed endpoints require L to be an integer multiple of half a wavelength.\n(4) Fringe spacing Δy = λL/d = 2.5 mm. First dark fringe of the single slit: sinθ = λ/a = 5×10⁻³, θ ≈ 5 mrad (about 0.29°).\n(5) After the first polarizer the intensity is I₀/2; after the second it is (I₀/2)cos²60° = I₀/8.\n(6) 1/v = 1/f − 1/u: 1/v = 1/10 − 1/15, v = 30 cm; magnification −v/u = −2: inverted, magnified real image. Critical angle θ_c = arcsin(1/1.5) ≈ 41.8°.",
+    "covers": [
+      "Simple harmonic motion and damped/driven oscillations",
+      "Coupled oscillations and normal modes",
+      "Mechanical waves and the wave equation",
+      "Interference and diffraction",
+      "Polarization",
+      "Geometrical optics and imaging"
+    ],
+    "uses_prereqs": [
+      "N.1.2",
+      "M.1.4.1",
+      "M.2.1",
+      "M.3.1"
+    ]
+  },
+  {
+    "id": "N.2.1",
+    "level": "D2",
+    "time_min": 55,
+    "question": "Constants: h = 6.626×10⁻³⁴ J·s, mₑ = 9.109×10⁻³¹ kg, e = 1.602×10⁻¹⁹ C, c = 3.00×10⁸ m/s.\n(1) An electron is accelerated through 100 V. What is its de Broglie wavelength, and why does this scale allow crystal diffraction to verify the wave nature of electrons?\n(2) An electron is in a 1D infinite potential well of width 1 nm. Write the time-independent Schrödinger equation and energy level formula, find the ground-state energy (in eV), and find the wavelength of the photon emitted in the transition from n = 2 to n = 1.\n(3) A 1 eV electron strikes a rectangular barrier of height 5 eV and width 0.5 nm. Can it pass classically? Estimate the transmission coefficient (first using e^(−2κa), then explain the prefactor in the exact formula).\n(4) What are the energy levels of a 1D harmonic oscillator? If ħω = 0.1 eV, what is the ground-state energy, and why is it nonzero?\n(5) The electron in (2) is in the superposition state ψ = (ψ₁ + √3 ψ₂)/2. If energy is measured once, what values can be obtained and with what probabilities? What is the expectation value of energy, and what does the wavefunction become after measurement?\n(6) Hydrogen energy levels are Eₙ = −13.6 eV/n². What is the photon wavelength for the n = 3 to n = 2 transition? What values can l take when n = 3? How many states exist at n = 3 without spin and with spin?\n(7) Put 3 electrons into the potential well in (2) (neglecting electron–electron interactions); according to the Pauli exclusion principle, what is the total ground-state energy? What if they were spinless bosons instead?",
+    "answer": "(1) λ = h/√(2mₑeU) ≈ 0.123 nm, on the same order as crystal lattice spacing, so crystals diffract electrons (Davisson–Germer experiment).\n(2) −(ħ²/2m)ψ'' = Eψ, ψ(0) = ψ(L) = 0, giving Eₙ = n²h²/(8mL²). E₁ ≈ 0.376 eV; E₂ − E₁ = 3E₁ ≈ 1.13 eV, λ = hc/ΔE ≈ 1.10 μm (near-infrared).\n(3) Classically it cannot pass (E < V₀). κ = √(2m(V₀−E))/ħ ≈ 10.2 nm⁻¹, e^(−2κa) ≈ 3.5×10⁻⁵; the exact formula T = [1 + V₀² sinh²(κa)/(4E(V₀−E))]⁻¹ ≈ 9.1×10⁻⁵ is larger than the exponential approximation by a prefactor of about 16E(V₀−E)/V₀² = 2.56.\n(4) Eₙ = (n + ½)ħω, ground state 0.05 eV. Uncertainty principle: position and momentum cannot both be zero simultaneously, resulting in zero-point energy.\n(5) Possible outcomes are E₁ (probability |1/2|² = 1/4) or E₂ (probability |√3/2|² = 3/4). Expectation value ¼E₁ + ¾·4E₁ = 3.25E₁ ≈ 1.22 eV. After measuring E₁ the wavefunction collapses to ψ₁; after measuring E₂ it collapses to ψ₂.\n(6) ΔE = 13.6×(1/4 − 1/9) ≈ 1.89 eV, λ ≈ 656 nm (Hα red line). l = 0, 1, 2; without spin there are n² = 9 states, and with spin there are 18.\n(7) Each spatial level holds at most 2 electrons with opposite spins: E = 2E₁ + E₂ = 6E₁ ≈ 2.26 eV. For spinless bosons, all 3 occupy n = 1, giving total energy 3E₁ ≈ 1.13 eV.",
+    "covers": [
+      "Wave–particle duality",
+      "Schrödinger equation",
+      "1D potential well and tunneling",
+      "Harmonic oscillator",
+      "Operators and measurement",
+      "Angular momentum and the hydrogen atom",
+      "Spin",
+      "Identical particles and the Pauli exclusion principle"
+    ],
+    "uses_prereqs": [
+      "N.1.3",
+      "M.2.1",
+      "M.3.1",
+      "M.6.1"
+    ]
+  },
+  {
+    "id": "N.2.2",
+    "level": "D3",
+    "time_min": 55,
+    "question": "At 300 K take kT/q = 0.02585 V, intrinsic carrier concentration of silicon nᵢ = 1×10¹⁰ cm⁻³, conduction-band effective density of states N_c = 2.8×10¹⁹ cm⁻³, q = 1.602×10⁻¹⁹ C, and ε_Si = 11.7ε₀.\n(1) A simple cubic lattice has lattice constant 0.5 nm. What is its reciprocal lattice, and what is the length of the shortest reciprocal lattice vector? Using 0.154 nm X-rays on the (100) planes, what is the first-order Bragg diffraction angle?\n(2) Using the free-electron and nearly-free-electron approximations, explain how energy bands and band gaps arise. Why does the distinction among metals, semiconductors, and insulators depend on whether the highest occupied band is filled and how large the band gap is?\n(3) Near the conduction band minimum, E(k) ≈ E_c + ħ²k²/(2m*). Which property of the band determines the effective mass? Why can a hole be treated as a particle with positive charge and positive effective mass?\n(4) Silicon is doped with phosphorus at N_d = 10¹⁶ cm⁻³ (fully ionized). Find the electron and hole concentrations, and how many eV the Fermi level lies below the conduction band minimum.\n(5) Electron mobility is 1350 cm²/(V·s) under an applied electric field of 100 V/cm. Find the drift velocity, conductivity, and resistivity; use the Einstein relation to find the diffusion coefficient.\n(6) Illumination generates excess electrons in p-type silicon with a minority carrier lifetime of 1 μs. How does the excess electron concentration decay after illumination is removed? Use the diffusion coefficient from (5) to find the diffusion length.\n(7) An abrupt PN junction has N_a = 10¹⁷ cm⁻³ and N_d = 10¹⁶ cm⁻³. Find the built-in potential and total depletion width at zero bias. Which side does the depletion region extend into predominantly?",
+    "answer": "(1) The reciprocal lattice of a simple cubic lattice is also simple cubic, with shortest reciprocal lattice vector length 2π/a ≈ 12.6 nm⁻¹. d₁₀₀ = 0.5 nm, 2d sinθ = λ, sinθ = 0.154, θ ≈ 8.86°.\n(2) For free electrons, E = ħ²k²/2m is continuous; at the Brillouin zone boundary, a periodic potential mixes the k and −k traveling waves into two standing waves with different charge distributions and different energies, opening a band gap. Completely full or empty bands do not conduct: a half-filled highest occupied band is a metal; a filled band with a small gap (~1 eV) allowing modest thermal excitation at room temperature is a semiconductor; a large gap is an insulator.\n(3) 1/m* = (1/ħ²) d²E/dk², determined by the curvature of the band at that point—larger curvature means smaller effective mass. Near the valence band maximum the curvature is negative, so missing one electron makes the collective response equivalent to a particle with positive charge and positive effective mass.\n(4) n ≈ N_d = 10¹⁶ cm⁻³, p = nᵢ²/n = 10⁴ cm⁻³. E_c − E_F = kT ln(N_c/n) = 0.02585×ln(2800) ≈ 0.205 eV.\n(5) v = μE = 1.35×10⁵ cm/s; σ = qnμ ≈ 2.16 S/cm, ρ ≈ 0.46 Ω·cm; D = μkT/q ≈ 34.9 cm²/s.\n(6) Δn(t) = Δn(0)e^(−t/τ), decaying to 1/e of its initial value after 1 μs. L = √(Dτ) ≈ 5.9×10⁻³ cm ≈ 59 μm.\n(7) V_bi = (kT/q) ln(N_aN_d/nᵢ²) = 0.02585×ln(10¹³) ≈ 0.774 V. W = √(2ε V_bi(1/N_a + 1/N_d)/q) ≈ 0.33 μm. Charge balance on both sides (N_a x_p = N_d x_n) means it extends predominantly into the more lightly doped n-side (x_n ≈ 0.30 μm).",
+    "covers": [
+      "Crystal structure and reciprocal lattice",
+      "Band theory",
+      "Effective mass",
+      "Intrinsic and doped semiconductors",
+      "Carrier statistics",
+      "Drift and diffusion",
+      "Generation and recombination",
+      "PN junction physics"
+    ],
+    "uses_prereqs": [
+      "N.2.1"
+    ]
+  }
 ]
