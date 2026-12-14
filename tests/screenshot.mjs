@@ -41,6 +41,7 @@ await page("03-enter-lane", DESK, async (p) => {
 });
 await page("04-select-os", DESK, async (p) => {
   await dismissIntro(p);
+  await p.click("#btn-search");
   await p.fill("#search-input", "Operating Systems");
   await p.keyboard.press("Enter");
 });
@@ -57,6 +58,7 @@ await page("06-route-overview", DESK, async (p) => {
 await page("07-dark-overview", DESK, async (p) => { await dismissIntro(p); }, "dark");
 await page("08-dark-map-locked", DESK, async (p) => {
   await dismissIntro(p);
+  await p.click("#btn-search");
   await p.fill("#search-input", "Operating Systems");
   await p.keyboard.press("Enter");
 }, "dark");

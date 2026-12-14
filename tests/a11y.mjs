@@ -93,7 +93,7 @@ results.push(await audit("map-panel-light", DESK, "light", "#skill/C.2.1", (p) =
 results.push(await audit("map-panel-dark", DESK, "dark", "#skill/A.2.3"));
 results.push(await audit("map-plain", DESK, "light", "#map/P"));
 results.push(await audit("route-plan", DESK, "light", "", (p) => p.selectOption("#route-select", "1")));
-results.push(await audit("search-open", DESK, "light", "", async (p) => { await p.fill("#search-input", "Graph"); }));
+results.push(await audit("search-open", DESK, "light", "", async (p) => { await p.click("#btn-search"); await p.fill("#search-input", "Graph"); }));
 results.push(await audit("help-dialog", DESK, "light", "", (p) => p.click("#btn-help")));
 const guideDrawn = (p) => p.waitForSelector("dialog.guide[open] .markmap-node", { timeout: 8000 });
 const guideMapping = async (p) => { await guideDrawn(p); await p.click(".g-mapping summary"); };

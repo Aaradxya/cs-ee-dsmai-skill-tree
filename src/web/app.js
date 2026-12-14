@@ -700,7 +700,7 @@
     if (v === "overview") { panel.hidden = true; Overview.show(); return; }
     if (v === "dsmai") {
       panel.hidden = true;
-      if (!dsmaiLoaded) { dsmaiLoaded = true; dsmaiFrame.src = "./dsmai/index.html?embed"; }
+      if (!dsmaiLoaded) { dsmaiLoaded = true; dsmaiFrame.src = "./dsmai/index.html"; }
       return;
     }
     if (selected) panel.hidden = false;
@@ -742,8 +742,13 @@
   });
 
   // ── search ────────────────────────────────────────────────────────
+  const searchBtn = $("#btn-search");
+  const searchBox = $("#search-box");
   const input = $("#search-input");
   const results = $("#search-results");
+  function openSearch() { searchBox.hidden = false; searchBtn.setAttribute("aria-expanded", "true"); input.focus(); }
+  function closeSearch() { closeResults(); searchBox.hidden = true; searchBtn.setAttribute("aria-expanded", "false"); }
+  searchBtn.addEventListener("click", () => { if (searchBox.hidden) openSearch(); else closeSearch(); });
   let hits = [];
   let hitIdx = 0;
   function runSearch() {
@@ -770,7 +775,7 @@
     input.removeAttribute("aria-activedescendant");
   }
   function pick(id) {
-    closeResults();
+    closeSearch();
     input.blur();
     for (const c of cards.values()) c.classList.remove("match");
     if (state.collapsed.has(SK.get(id).lane)) toggleLane(SK.get(id).lane);
@@ -784,9 +789,9 @@
       [...results.children].forEach((li, i) => li.setAttribute("aria-selected", String(i === hitIdx)));
       input.setAttribute("aria-activedescendant", `sr-${hitIdx}`);
     } else if (e.key === "Enter" && hits[hitIdx]) pick(hits[hitIdx].id);
-    else if (e.key === "Escape") { input.value = ""; runSearch(); input.blur(); }
+    else if (e.key === "Escape") { input.value = ""; runSearch(); input.blur(); closeSearch(); }
   });
-  input.addEventListener("blur", () => setTimeout(closeResults, 100));
+  input.addEventListener("blur", () => setTimeout(() => { closeResults(); if (!input.value.trim()) closeSearch(); }, 120));
 
   // ── routes ────────────────────────────────────────────────────────
   const routeSel = $("#route-select");
@@ -920,7 +925,7 @@
   document.addEventListener("keydown", (e) => {
     const typing = /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName);
     if (document.querySelector("dialog[open]")) return;
-    if (e.key === "/" && !typing) { e.preventDefault(); input.focus(); return; }
+    if (e.key === "/" && !typing) { e.preventDefault(); openSearch(); return; }
     if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
     if (view === "overview") {
       if (e.key === "0") Overview.fit();

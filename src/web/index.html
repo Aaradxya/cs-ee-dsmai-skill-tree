@@ -9,33 +9,40 @@
 <body>
 <button class="skip-link" id="skip-link">Skip to main content</button>
 <header class="topbar">
-  <button class="icon-btn only-narrow" id="btn-side" aria-label="Open study plan" aria-controls="side" aria-expanded="false">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-  </button>
-  <a class="brand" href="#overview" title="Back to domain overview">
-    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="logo-l" d="M7 24L16 8M16 8l9 16M7 24h18"/><circle cx="16" cy="8" r="3.6" class="logo-n1"/><circle cx="7" cy="24" r="3.6" class="logo-n2"/><circle cx="25" cy="24" r="3.6" class="logo-n3"/></svg>
-    <span class="brand-text">
-      <h1>CS × CE × EE Skill Tree</h1>
-      <span class="sub">Pick a domain from the overview, then unlock skills step by step on the map</span>
-    </span>
-  </a>
+  <div class="top-left">
+    <button class="icon-btn only-narrow" id="btn-side" aria-label="Open study plan" aria-controls="side" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <a class="brand" href="#overview" title="Back to domain overview">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="logo-l" d="M7 24L16 8M16 8l9 16M7 24h18"/><circle cx="16" cy="8" r="3.6" class="logo-n1"/><circle cx="7" cy="24" r="3.6" class="logo-n2"/><circle cx="25" cy="24" r="3.6" class="logo-n3"/></svg>
+      <span class="brand-text">
+        <h1>CS × CE × EE Skill Tree</h1>
+        <span class="sub">Pick a domain, unlock skills step by step</span>
+      </span>
+    </a>
+    <div class="progress" aria-live="polite">
+      <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
+      <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-fill"></div></div>
+    </div>
+  </div>
   <div class="seg" role="group" aria-label="View">
     <button id="tab-overview" aria-pressed="true">Overview</button>
     <button id="tab-map" aria-pressed="false">Skill Map</button>
     <button id="tab-dsmai" aria-pressed="false">DSMAI</button>
   </div>
-  <div class="progress" aria-live="polite">
-    <div class="progress-text"><strong id="lit-count">0</strong> / <span id="total-count">0</span> completed · <strong id="avail-count">0</strong> available now</div>
-    <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-fill"></div></div>
-  </div>
-  <div class="search">
-    <label class="sr-only" for="search-input">Search skills</label>
-    <input id="search-input" type="search" placeholder="Search skills (English / 中文)" autocomplete="off"
-      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
-    <kbd class="hint-key">/</kbd>
-    <ul id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
-  </div>
   <div class="actions">
+    <div class="search" id="search-wrap">
+      <button class="icon-btn search-toggle" id="btn-search" type="button" aria-label="Search skills" aria-expanded="false" aria-controls="search-box" title="Search skills (/)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <div class="search-box" id="search-box" hidden>
+        <label class="sr-only" for="search-input">Search skills</label>
+        <input id="search-input" type="search" placeholder="Search skills (English / 中文)" autocomplete="off"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
+        <kbd class="hint-key">/</kbd>
+        <ul id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></ul>
+      </div>
+    </div>
     <label class="sr-only" for="route-select">Learning path</label>
     <select id="route-select" title="Choose a route to list skills in prerequisite order on the left">
       <option value="">Route: Free Explore</option>
