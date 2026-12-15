@@ -202,6 +202,13 @@ window.SkillTreeCS2023 = (() => {
         expandBtn,
         resetBtn),
       el("nav", { class: "cs-jumps", "aria-label": "Jump to Knowledge Area" },
+        el("a", {
+          class: "cs-acm-src",
+          href: "https://www.acm.org/",
+          target: "_blank",
+          rel: "noopener noreferrer",
+          title: "Curriculum data taken from the official ACM/IEEE-CS/AAAI CS2023 website",
+        }, "Source: ACM ↗"),
         data.knowledge_areas.map((ka) => el("button", {
           type: "button",
           class: "cs-jump-pill",
@@ -212,10 +219,7 @@ window.SkillTreeCS2023 = (() => {
             target.el.open = true;
             target.el.scrollIntoView({ behavior: "smooth", block: "start" });
           },
-        }, ka.code))),
-      el("div", { class: "cs-attrib" },
-        "Curriculum data taken from the official ACM website (ACM/IEEE-CS/AAAI CS2023) · ",
-        el("a", { href: "https://www.acm.org/", target: "_blank", rel: "noopener noreferrer" }, "https://www.acm.org/")));
+        }, ka.code))));
 
     const listWrap = el("div", { class: "cs-list" });
     emptyEl = el("p", { class: "pending cs-empty", hidden: true }, "No CS2023 topics or learning outcomes match your current search/filter.");
@@ -311,8 +315,11 @@ window.SkillTreeCS2023 = (() => {
           isSkillLearned: (sid) => api?.isLearned?.(sid),
         }) : null;
 
+        const hasXl = !!window.CROSSLINKS_DATA?.byCs2023?.[ku.code];
         const kuEl = el("article", {
-          class: "cs-ku",
+          class: `cs-ku${hasXl ? " has-xlinks" : ""}`,
+          onpointerenter: hasXl ? () => window.SkillTreeEdgeRails?.hoverPreview?.("cs2023", ku.code, kuEl) : null,
+          onpointerleave: hasXl ? () => window.SkillTreeEdgeRails?.hoverEnd?.("cs2023") : null,
           onclick: (e) => {
             if (e.target.closest("button, a, input")) return;
             api?.onSelectItem?.("cs2023", ku.code, kuEl);

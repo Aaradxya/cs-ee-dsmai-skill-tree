@@ -326,10 +326,15 @@ window.SkillTreeOverview = (() => {
     if (!sr.width || !ar.width) return;
     const zoom = sr.width / D.overview.width;
     const panX = sr.left - ar.left;
+    const toggleBtn = axisEl.querySelector("#btn-ov-head");
+    const safeLeft = toggleBtn ? (toggleBtn.offsetLeft + toggleBtn.offsetWidth + 10) : 54;
     for (const key of ["foundations", "intermediate", "advanced"]) {
       const lbl = axisEl.querySelector(`[data-tier="${key}"]`);
       if (!lbl) continue;
-      const x = tierBounds[key] * zoom + panX;
+      let x = tierBounds[key] * zoom + panX;
+      if (key === "foundations") {
+        x = Math.max(safeLeft + lbl.offsetWidth / 2, x);
+      }
       lbl.style.left = `${x.toFixed(1)}px`;
     }
   }

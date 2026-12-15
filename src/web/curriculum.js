@@ -374,9 +374,12 @@ window.SkillTreeCurriculum = (() => {
           return chip;
         });
 
+        const hasXl = !!window.CROSSLINKS_DATA?.byPlan?.[t.id];
         const card = el("article", {
-          class: "pl-topic",
+          class: `pl-topic${hasXl ? " has-xlinks" : ""}`,
           id: `plan-topic-${t.id}`,
+          onpointerenter: hasXl ? () => window.SkillTreeEdgeRails?.hoverPreview?.("plan", t.id, card) : null,
+          onpointerleave: hasXl ? () => window.SkillTreeEdgeRails?.hoverEnd?.("plan") : null,
           onclick: (e) => {
             if (e.target.closest("button, a, input")) return;
             api?.onSelectItem?.("plan", t.id, card);

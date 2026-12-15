@@ -33,6 +33,8 @@ window.SkillTreeEdgeRails = (() => {
   let dsmaiLoopId = 0;
   let topPopZ = 30;
   let pointerInside = false;
+  let pinned = false;
+  let hoverTimer = null;
 
   const el = (tag, attrs = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -173,7 +175,7 @@ window.SkillTreeEdgeRails = (() => {
     let leftCount = 0;
     let rightCount = 0;
     if (activeRails) {
-      if (currentView === "plan") {
+      if (currentView === "plan" || currentView === "cs2023") {
         leftCount = 0;
         rightCount = ORDER.length - 1;
       } else {
@@ -202,6 +204,7 @@ window.SkillTreeEdgeRails = (() => {
     const vw = window.innerWidth;
     const vh = window.innerHeight;
     const margin = 8;
+    const gap = 8;
     for (const side of ["left", "right"]) {
       const openInfos = [];
       for (const info of stripMap.values()) {
@@ -212,25 +215,34 @@ window.SkillTreeEdgeRails = (() => {
       for (const info of openInfos) {
         info.popEl.style.top = "";
         info.popEl.style.bottom = "";
+        info.popEl.style.maxHeight = "";
         info.popEl.style.transform = "none";
       }
 
       const lRect = layoutEl.getBoundingClientRect();
-      const topLimit = Math.max(margin, lRect.top + margin);
+      let topLimit = Math.max(margin, lRect.top + margin);
+      if (currentView === "overview" && side === "left") {
+        const wsCtl = document.getElementById("ws-controls");
+        if (wsCtl && !wsCtl.hidden && wsCtl.offsetParent !== null) {
+          const wsr = wsCtl.getBoundingClientRect();
+          if (wsr.height > 0) topLimit = Math.max(topLimit, wsr.bottom + 12);
+        }
+      }
       const botLimit = Math.min(vh - margin, lRect.bottom - margin);
       const availH = Math.max(120, botLimit - topLimit);
       const count = openInfos.length;
+      const slotMaxH = Math.max(110, Math.min(460, Math.floor((availH - gap * (count - 1)) / count)));
 
-      openInfos.forEach((info, idx) => {
+      let cursorY = topLimit;
+      openInfos.forEach((info) => {
         const pop = info.popEl;
+        pop.style.maxHeight = `${slotMaxH}px`;
         const railRect = info.railEl.getBoundingClientRect();
         const pr = pop.getBoundingClientRect();
-        const popH = pr.height || 180;
-
-        const slotCenter = topLimit + ((idx + 0.5) / count) * availH;
-        let desiredTop = slotCenter - popH / 2;
-        desiredTop = Math.max(topLimit, Math.min(botLimit - popH, desiredTop));
-        pop.style.top = `${(desiredTop - railRect.top).toFixed(1)}px`;
+        const popH = Math.min(slotMaxH, pr.height || 140);
+        const clampedTop = Math.max(topLimit, Math.min(botLimit - popH, cursorY));
+        pop.style.top = `${(clampedTop - railRect.top).toFixed(1)}px`;
+        cursorY = clampedTop + popH + gap;
 
         pop.style.left = "";
         pop.style.right = "";
@@ -260,9 +272,10 @@ window.SkillTreeEdgeRails = (() => {
       return;
     }
 
+    const rightOnly = currentView === "plan" || currentView === "cs2023";
     ORDER.forEach((tab, i) => {
       if (i === idx) return;
-      const side = currentView === "plan" ? "right" : (i < idx ? "left" : "right");
+      const side = rightOnly ? "right" : (i < idx ? "left" : "right");
       const countEl = el("span", { class: "er-dot" }, "·");
       const stripBtn = el("button", {
         type: "button",
@@ -280,11 +293,14 @@ window.SkillTreeEdgeRails = (() => {
 
       popEl.addEventListener("pointerenter", () => {
         pointerInside = true;
+        clearTimeout(hoverTimer);
+        hoverTimer = null;
         promotePopover(info);
       });
       popEl.addEventListener("pointerleave", () => {
         pointerInside = false;
         if (currentView === "overview") window.SkillTreeOverview?.onPopoverLeave?.();
+        else if ((currentView === "plan" || currentView === "cs2023") && !pinned) hoverEnd(currentView);
       });
       popEl.addEventListener("mousedown", () => promotePopover(info));
       popEl.addEventListener("wheel", (e) => { e.stopPropagation(); }, { passive: true });
@@ -497,7 +513,11 @@ window.SkillTreeEdgeRails = (() => {
     scheduleLines();
   }
 
-  function select(tab, id, anchor) {
+  function setActiveCardClass(anchor, on) {
+    if (anchor && anchor.classList) anchor.classList.toggle("er-active-card", on);
+  }
+
+  function showSelection(tab, id, anchor, isPin) {
     if (!enabled || tab !== currentView || !id) {
       clear();
       return;
@@ -505,17 +525,44 @@ window.SkillTreeEdgeRails = (() => {
     const conns = getConnections(tab, id);
     const total = Object.values(conns).reduce((a, b) => a + b.length, 0);
     if (!total) {
-      clear();
+      if (isPin) clear();
       return;
     }
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+    if (active?.anchor) setActiveCardClass(active.anchor, false);
+    pinned = isPin;
     active = { tab, id, anchor, conns };
+    setActiveCardClass(anchor, true);
     renderActivePops();
     if (tab === "dsmai") startDsmaiSync();
   }
 
+  function select(tab, id, anchor) {
+    showSelection(tab, id, anchor, true);
+  }
+
+  function hoverPreview(tab, id, anchor) {
+    if (pinned && active && active.tab === tab) return;
+    showSelection(tab, id, anchor, false);
+  }
+
+  function hoverEnd(tab) {
+    if (pinned) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      hoverTimer = null;
+      if (!pinned && !pointerInside && active?.tab === tab) clear(tab);
+    }, 300);
+  }
+
   function clear(onlyTab) {
     if (onlyTab && active && active.tab !== onlyTab) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+    if (active?.anchor) setActiveCardClass(active.anchor, false);
     active = null;
+    pinned = false;
     pointerInside = false;
     if (dsmaiLoopId) { cancelAnimationFrame(dsmaiLoopId); dsmaiLoopId = 0; }
     layoutEl?.classList.remove("er-active");
@@ -526,6 +573,7 @@ window.SkillTreeEdgeRails = (() => {
       info.popEl.style.top = "";
       info.popEl.style.left = "";
       info.popEl.style.right = "";
+      info.popEl.style.maxHeight = "";
       info.countEl.textContent = "·";
       info.popEl.hidden = true;
       info.popEl.replaceChildren();
@@ -590,6 +638,8 @@ window.SkillTreeEdgeRails = (() => {
     init,
     setView,
     select,
+    hoverPreview,
+    hoverEnd,
     clear,
     updateAnchor,
     isPointerInside: () => pointerInside,
