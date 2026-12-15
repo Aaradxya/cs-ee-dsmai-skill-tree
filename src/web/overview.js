@@ -1,4 +1,4 @@
-// CS × CE × EE Skill Tree — overview ("world map"): one tile per lane, roads = required prerequisites between lanes.
+// Unified Compute Map — overview ("world map"): one tile per lane, roads = required prerequisites between lanes.
 // Tile positions come from scripts/build.mjs (ELK layered on the lane graph). app.js owns the state and calls
 // init() once and render() after every change.
 window.SkillTreeOverview = (() => {
@@ -12,6 +12,11 @@ window.SkillTreeOverview = (() => {
   let labelsG = null;
   let caption = null;
   let focusLane = null;
+  let pinnedLane = null;
+  let hoverTimer = null;
+  let pinnedBar = null;
+  let axisEl = null;
+  let tierBounds = null; // { foundations, intermediate, advanced } in graph X
   let area = null; // the pan / zoom viewport (.ov-scroll)
   let pz = null; // Panzoom on wide screens; phones get a plain scrolling list instead
   let fitted = false;
@@ -164,11 +169,20 @@ window.SkillTreeOverview = (() => {
             dXl.dsmaiCount ? `DSMAI:${dXl.dsmaiCount}` : "",
           ].filter(Boolean).join(" · ")
         : "";
-      const main = el("button", { class: "rg-main", onclick: () => api.enterLane(r.lane) },
+      const main = el("button", {
+        class: "rg-main",
+        onclick: () => { if (!moved) pinLane(r.lane); },
+      },
         el("span", { class: "rg-swatch", "aria-hidden": "true" }),
         el("span", { class: "rg-titles" },
           el("span", { class: "rg-name" }, laneTitle(lane)),
           xlText ? el("span", { class: "rg-xlinks" }, xlText) : null));
+      const openBtn = el("button", {
+        type: "button",
+        class: "rg-open-btn",
+        title: `Open ${laneTitle(lane)} in Skill Map`,
+        onclick: (e) => { e.stopPropagation(); api.enterLane(r.lane); },
+      }, "Open in Skill Map →");
       const badge = el("span", { class: "rg-badge" });
       const bar = el("span", { class: "rg-bar", "aria-hidden": "true" }, el("span", { class: "rg-bar-fill" }));
       const progText = el("span", { class: "rg-prog-text" });
@@ -177,14 +191,39 @@ window.SkillTreeOverview = (() => {
         class: "region" + (lane.optional ? " opt" : ""),
         style: `--dc:${lane.color};left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px;--order:${r.layer}`,
         "data-lane": r.lane,
-      }, main, el("div", { class: "rg-mini-wrap" }, mini), el("div", { class: "rg-foot" }, el("div", { class: "rg-prog" }, badge, bar, progText), next));
-      box.addEventListener("pointerenter", () => setFocus(r.lane));
-      box.addEventListener("pointerleave", () => setFocus(null));
-      box.addEventListener("focusin", () => { setFocus(r.lane); if (pz) ensureTileVisible(r); });
-      box.addEventListener("focusout", (e) => { if (!box.contains(e.relatedTarget)) setFocus(null); });
-      tiles.set(r.lane, { box, main, badge, bar, progText, next, rects, members, lane });
+      }, main, openBtn, el("div", { class: "rg-mini-wrap" }, mini), el("div", { class: "rg-foot" }, el("div", { class: "rg-prog" }, badge, bar, progText), next));
+      box.addEventListener("pointerenter", () => {
+        clearTimeout(hoverTimer);
+        hoverTimer = null;
+        if (!pinnedLane) setFocus(r.lane);
+      });
+      box.addEventListener("pointerleave", () => {
+        if (pinnedLane) return;
+        scheduleHoverClear();
+      });
+      box.addEventListener("dblclick", (e) => {
+        if (e.target.closest(".rg-next-btn, .rg-open-btn")) return;
+        api.enterLane(r.lane);
+      });
+      box.addEventListener("focusin", () => { if (!pinnedLane) setFocus(r.lane); if (pz) ensureTileVisible(r); });
+      box.addEventListener("focusout", (e) => { if (!pinnedLane && !box.contains(e.relatedTarget)) scheduleHoverClear(); });
+      tiles.set(r.lane, { box, main, openBtn, badge, bar, progText, next, rects, members, lane });
       stage.append(box);
     }
+
+    axisEl = wrap.querySelector("#ov-axis");
+    computeTierBounds();
+    pinnedBar = el("div", { class: "ov-pinned-bar", hidden: true });
+    wrap.querySelector("#ov-stage-wrap")?.append(pinnedBar);
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && pinnedLane) unpinLane();
+    });
+    document.addEventListener("click", (e) => {
+      if (!pinnedLane) return;
+      if (e.target.closest(".region, .er-rail, .ov-pinned-bar")) return;
+      unpinLane();
+    });
     // Same handling as the skill map: wheel zooms, drag pans, a press that moved > 5px is a pan and not a click.
     area.addEventListener("wheel", (e) => { if (!pz) return; e.preventDefault(); pz.zoomWithWheel(e); }, { passive: false });
     area.addEventListener("pointerdown", (e) => { downAt = [e.clientX, e.clientY]; moved = false; }, true);
@@ -194,10 +233,105 @@ window.SkillTreeOverview = (() => {
     area.addEventListener("pointerup", () => { downAt = null; }, true);
     area.addEventListener("click", (e) => { if (moved) { e.stopPropagation(); e.preventDefault(); } }, true);
     // focusing an off-screen tile (Tab) would scroll this overflow:hidden box; undo it, focusin pans instead
-    area.addEventListener("scroll", () => { if (pz) { area.scrollTop = 0; area.scrollLeft = 0; } });
+    area.addEventListener("scroll", () => { if (pz) { area.scrollTop = 0; area.scrollLeft = 0; } updateTierHeaders(); });
     wrap.querySelector("#ov-zoom-in").addEventListener("click", () => pz?.zoomIn());
     wrap.querySelector("#ov-zoom-out").addEventListener("click", () => pz?.zoomOut());
-    window.addEventListener("resize", fit);
+    window.addEventListener("resize", () => { fit(); updateTierHeaders(); });
+  }
+
+  function scheduleHoverClear() {
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      hoverTimer = null;
+      if (pinnedLane) return;
+      if (window.SkillTreeEdgeRails?.isPointerInside?.()) return;
+      if (stage?.querySelector(".region:hover")) return;
+      setFocus(null);
+    }, 300);
+  }
+
+  function pinLane(laneId) {
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+    pinnedLane = laneId;
+    for (const [id, t] of tiles) t.box.classList.toggle("pinned", id === laneId);
+    setFocus(laneId);
+    renderPinnedBar();
+  }
+
+  function unpinLane() {
+    pinnedLane = null;
+    for (const t of tiles.values()) t.box.classList.remove("pinned");
+    renderPinnedBar();
+    setFocus(null);
+  }
+
+  function renderPinnedBar() {
+    if (!pinnedBar) return;
+    if (!pinnedLane) {
+      pinnedBar.hidden = true;
+      pinnedBar.replaceChildren();
+      return;
+    }
+    const lane = D.lanes.find((l) => l.id === pinnedLane);
+    pinnedBar.replaceChildren(
+      el("span", { class: "ov-pin-dot", style: `background:${lane?.color || "var(--accent)"}` }),
+      el("span", { class: "ov-pin-name" }, `Pinned: ${lane ? laneTitle(lane) : pinnedLane}`),
+      el("button", {
+        type: "button",
+        class: "btn small primary",
+        onclick: () => { const id = pinnedLane; if (id) api.enterLane(id); },
+      }, "Open in Skill Map →"),
+      el("button", {
+        type: "button",
+        class: "icon-btn ov-pin-close",
+        "aria-label": "Unpin domain",
+        title: "Unpin (Esc)",
+        onclick: () => unpinLane(),
+      }, "×")
+    );
+    pinnedBar.hidden = false;
+  }
+
+  function computeTierBounds() {
+    const byLayer = new Map();
+    for (const [laneId, t] of tiles) {
+      const r = D.overview.regions.find((x) => x.lane === laneId);
+      if (!r) continue;
+      const x = parseFloat(t.box.style.left) || r.x;
+      const w = parseFloat(t.box.style.width) || r.w;
+      if (!byLayer.has(r.layer)) byLayer.set(r.layer, { min: x, max: x + w });
+      else {
+        const b = byLayer.get(r.layer);
+        b.min = Math.min(b.min, x);
+        b.max = Math.max(b.max, x + w);
+      }
+    }
+    const layers = [...byLayer.keys()].sort((a, b) => a - b);
+    if (!layers.length) return;
+    const f = byLayer.get(layers[0]);
+    const m = byLayer.get(layers[Math.floor((layers.length - 1) / 2)]);
+    const a = byLayer.get(layers[layers.length - 1]);
+    tierBounds = {
+      foundations: (f.min + f.max) / 2,
+      intermediate: (m.min + m.max) / 2,
+      advanced: (a.min + a.max) / 2,
+    };
+  }
+
+  function updateTierHeaders() {
+    if (!axisEl || !stage || !tierBounds || axisEl.offsetParent === null) return;
+    const sr = stage.getBoundingClientRect();
+    const ar = axisEl.getBoundingClientRect();
+    if (!sr.width || !ar.width) return;
+    const zoom = sr.width / D.overview.width;
+    const panX = sr.left - ar.left;
+    for (const key of ["foundations", "intermediate", "advanced"]) {
+      const lbl = axisEl.querySelector(`[data-tier="${key}"]`);
+      if (!lbl) continue;
+      const x = tierBounds[key] * zoom + panX;
+      lbl.style.left = `${x.toFixed(1)}px`;
+    }
   }
 
   // Panzoom keeps the default transform-origin (the stage centre c), so screen = c + (p + t − c)·s.
@@ -315,13 +449,14 @@ window.SkillTreeOverview = (() => {
     const created = !pz;
     if (created) {
       pz = window.Panzoom(stage, { canvas: true, maxScale: 2, minScale: 0.3, step: 0.2, cursor: "" });
-      stage.addEventListener("panzoomchange", () => api.onPanZoom?.());
+      stage.addEventListener("panzoomchange", () => { updateTierHeaders(); api.onPanZoom?.(); });
     }
     const place = () => {
       const { width, height } = D.overview;
       const r = area.getBoundingClientRect();
-      pz.zoom(Math.max(0.4, Math.min(1, (r.width - 32) / width, (r.height - 20) / height)), { animate: false, force: true });
+      pz.zoom(Math.max(0.4, Math.min(0.9, (r.width - 32) / width, (r.height - 20) / height)), { animate: false, force: true });
       panTo(r.width / 2, 10, width / 2, 0);
+      updateTierHeaders();
       fitted = true;
     };
     // a new Panzoom queues setTimeout(() => pan(startX, startY)); place the map after it or it gets reset
@@ -353,6 +488,9 @@ window.SkillTreeOverview = (() => {
     fit,
     show,
     focusRegion,
+    onPopoverLeave: () => { if (!pinnedLane) scheduleHoverClear(); },
+    clearPin: unpinLane,
+    isPinned: () => !!pinnedLane,
     zoomIn: () => pz?.zoomIn(),
     zoomOut: () => pz?.zoomOut(),
   };

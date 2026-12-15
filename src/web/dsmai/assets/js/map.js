@@ -378,6 +378,25 @@
       L.lane.style.maxWidth = Math.max(0, (L.w + GAP) * view.k - 14) + "px";
     }
     draw();
+    postSelectedAnchor();
+  }
+
+  function postSelectedAnchor() {
+    if (!window.parent || window.parent === window) return;
+    const n = state.focus;
+    if (!n || !n.el) return;
+    const r = n.el.getBoundingClientRect();
+    const cr = canvas.getBoundingClientRect();
+    const visible = r.width > 0 && r.height > 0 && r.right >= cr.left && r.left <= cr.right && r.bottom >= cr.top && r.top <= cr.bottom;
+    window.parent.postMessage({
+      type: "dsmai-anchor",
+      id: n.id,
+      left: r.left,
+      right: r.right,
+      x: r.left + r.width / 2,
+      y: r.top + r.height / 2,
+      visible,
+    }, "*");
   }
 
   /* ---------------- curves ---------------- */
@@ -470,7 +489,7 @@
 
   function home() {
     const r = box();
-    const k = clampK(Math.min(1.05, Math.max(0.6, (r.width - 24) / W)));
+    const k = clampK(Math.min(0.9, Math.max(0.6, (r.width - 24) / W)));
     return { k, x: W * k < r.width ? (r.width - W * k) / 2 : 0, y: 0 };
   }
   function overview() {
@@ -857,7 +876,17 @@
     if (window.parent && window.parent !== window && n.el) {
       requestAnimationFrame(() => {
         const r = n.el.getBoundingClientRect();
-        window.parent.postMessage({ type: "dsmai-select", id: n.id, x: r.left + r.width / 2, y: r.top + r.height / 2 }, "*");
+        const cr = canvas.getBoundingClientRect();
+        const visible = r.width > 0 && r.height > 0 && r.right >= cr.left && r.left <= cr.right && r.bottom >= cr.top && r.top <= cr.bottom;
+        window.parent.postMessage({
+          type: "dsmai-select",
+          id: n.id,
+          left: r.left,
+          right: r.right,
+          x: r.left + r.width / 2,
+          y: r.top + r.height / 2,
+          visible,
+        }, "*");
       });
     }
   }

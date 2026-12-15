@@ -1,4 +1,4 @@
-// CS × CE × EE Skill Tree — Spatial Left/Right Edge Rails with curved SVG connectors.
+// Unified Compute Map — Spatial Left/Right Edge Rails with curved SVG connectors.
 window.SkillTreeEdgeRails = (() => {
   "use strict";
 
@@ -30,6 +30,9 @@ window.SkillTreeEdgeRails = (() => {
   let active = null; // { tab, id, anchor, conns }
   let stripMap = new Map(); // tab -> { side, stripEl, countEl, popEl, pills: [{ id, btn, tab }] }
   let rafId = 0;
+  let dsmaiLoopId = 0;
+  let topPopZ = 30;
+  let pointerInside = false;
 
   const el = (tag, attrs = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -167,8 +170,17 @@ window.SkillTreeEdgeRails = (() => {
   function updateRailOffsets() {
     const idx = ORDER.indexOf(currentView);
     const activeRails = enabled && idx >= 0 && window.innerWidth >= 960;
-    const leftCount = activeRails ? idx : 0;
-    const rightCount = activeRails ? ORDER.length - 1 - idx : 0;
+    let leftCount = 0;
+    let rightCount = 0;
+    if (activeRails) {
+      if (currentView === "plan") {
+        leftCount = 0;
+        rightCount = ORDER.length - 1;
+      } else {
+        leftCount = idx;
+        rightCount = ORDER.length - 1 - idx;
+      }
+    }
     const leftW = leftCount * 24;
     const rightW = rightCount * 24;
     document.body.style.setProperty("--left-rail-width", `${leftW}px`);
@@ -176,6 +188,63 @@ window.SkillTreeEdgeRails = (() => {
     const frame = document.getElementById("dsmai-frame");
     if (frame?.contentWindow) {
       try { frame.contentWindow.postMessage({ type: "dsmai-rail-offset", right: rightW }, "*"); } catch { /* ignore */ }
+    }
+  }
+
+  function promotePopover(info) {
+    topPopZ += 1;
+    info.railEl.style.zIndex = String(topPopZ);
+    info.popEl.style.zIndex = String(topPopZ);
+  }
+
+  function clampPopovers() {
+    if (!layoutEl) return;
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const margin = 8;
+    for (const side of ["left", "right"]) {
+      const openInfos = [];
+      for (const info of stripMap.values()) {
+        if (info.side === side && !info.popEl.hidden) openInfos.push(info);
+      }
+      if (!openInfos.length) continue;
+
+      for (const info of openInfos) {
+        info.popEl.style.top = "";
+        info.popEl.style.bottom = "";
+        info.popEl.style.transform = "none";
+      }
+
+      const lRect = layoutEl.getBoundingClientRect();
+      const topLimit = Math.max(margin, lRect.top + margin);
+      const botLimit = Math.min(vh - margin, lRect.bottom - margin);
+      const availH = Math.max(120, botLimit - topLimit);
+      const count = openInfos.length;
+
+      openInfos.forEach((info, idx) => {
+        const pop = info.popEl;
+        const railRect = info.railEl.getBoundingClientRect();
+        const pr = pop.getBoundingClientRect();
+        const popH = pr.height || 180;
+
+        const slotCenter = topLimit + ((idx + 0.5) / count) * availH;
+        let desiredTop = slotCenter - popH / 2;
+        desiredTop = Math.max(topLimit, Math.min(botLimit - popH, desiredTop));
+        pop.style.top = `${(desiredTop - railRect.top).toFixed(1)}px`;
+
+        pop.style.left = "";
+        pop.style.right = "";
+        const after = pop.getBoundingClientRect();
+        if (after.left < margin) {
+          const shift = margin - after.left;
+          if (side === "left") pop.style.left = `calc(100% + ${6 + shift}px)`;
+          else pop.style.right = `calc(100% + ${6 - shift}px)`;
+        } else if (after.right > vw - margin) {
+          const shift = after.right - (vw - margin);
+          if (side === "right") pop.style.right = `calc(100% + ${6 + shift}px)`;
+          else pop.style.left = `calc(100% + ${6 - shift}px)`;
+        }
+      });
     }
   }
 
@@ -193,7 +262,7 @@ window.SkillTreeEdgeRails = (() => {
 
     ORDER.forEach((tab, i) => {
       if (i === idx) return;
-      const side = i < idx ? "left" : "right";
+      const side = currentView === "plan" ? "right" : (i < idx ? "left" : "right");
       const countEl = el("span", { class: "er-dot" }, "·");
       const stripBtn = el("button", {
         type: "button",
@@ -207,9 +276,22 @@ window.SkillTreeEdgeRails = (() => {
 
       const popEl = el("div", { class: `er-pop tab-${tab}`, hidden: true });
       const railEl = el("div", { class: `er-rail ${side} tab-${tab}` }, stripBtn, popEl);
+      const info = { side, railEl, stripBtn, countEl, popEl, pills: [] };
+
+      popEl.addEventListener("pointerenter", () => {
+        pointerInside = true;
+        promotePopover(info);
+      });
+      popEl.addEventListener("pointerleave", () => {
+        pointerInside = false;
+        if (currentView === "overview") window.SkillTreeOverview?.onPopoverLeave?.();
+      });
+      popEl.addEventListener("mousedown", () => promotePopover(info));
+      popEl.addEventListener("wheel", (e) => { e.stopPropagation(); }, { passive: true });
+
       if (side === "left") leftWrap.append(railEl);
       else rightWrap.append(railEl);
-      stripMap.set(tab, { side, railEl, stripBtn, countEl, popEl, pills: [] });
+      stripMap.set(tab, info);
     });
 
     leftWrap.hidden = leftWrap.children.length === 0;
@@ -223,16 +305,22 @@ window.SkillTreeEdgeRails = (() => {
     if (!enabled || !active || window.innerWidth < 960) return;
 
     const lRect = layoutEl.getBoundingClientRect();
-    let ax, ay;
+    let ax, ay, anchorLeft, anchorRight;
     if (active.anchor && typeof active.anchor.getBoundingClientRect === "function") {
       if (!active.anchor.isConnected) return;
       const r = active.anchor.getBoundingClientRect();
       if (r.width === 0 && r.height === 0) return;
+      if (r.right < lRect.left || r.left > lRect.right || r.bottom < lRect.top || r.top > lRect.bottom) return;
       ax = r.left + r.width / 2 - lRect.left;
       ay = r.top + r.height / 2 - lRect.top;
+      anchorLeft = Math.max(8, r.left - lRect.left);
+      anchorRight = Math.min(lRect.width - 8, r.right - lRect.left);
     } else if (active.anchor && typeof active.anchor.x === "number") {
+      if (active.anchor.visible === false) return;
       ax = active.anchor.x - lRect.left;
       ay = active.anchor.y - lRect.top;
+      anchorLeft = typeof active.anchor.left === "number" ? Math.max(8, active.anchor.left - lRect.left) : ax;
+      anchorRight = typeof active.anchor.right === "number" ? Math.min(lRect.width - 8, active.anchor.right - lRect.left) : ax;
     } else {
       return;
     }
@@ -243,17 +331,16 @@ window.SkillTreeEdgeRails = (() => {
 
     for (const [tab, info] of stripMap) {
       if (info.popEl.hidden) continue;
+      const listEl = info.popEl.querySelector(".er-pop-list");
+      const listRect = listEl ? listEl.getBoundingClientRect() : info.popEl.getBoundingClientRect();
       for (const p of info.pills) {
         if (p.btn.hidden) continue;
         const pr = p.btn.getBoundingClientRect();
         if (pr.width === 0 && pr.height === 0) continue;
+        if (pr.bottom < listRect.top + 2 || pr.top > listRect.bottom - 2) continue;
         const px = (info.side === "left" ? pr.right : pr.left) - lRect.left;
         const py = pr.top + pr.height / 2 - lRect.top;
-        const startX = active.anchor?.getBoundingClientRect
-          ? (info.side === "left"
-              ? Math.max(8, active.anchor.getBoundingClientRect().left - lRect.left)
-              : Math.min(lRect.width - 8, active.anchor.getBoundingClientRect().right - lRect.left))
-          : ax;
+        const startX = info.side === "left" ? anchorLeft : anchorRight;
         const dx = Math.max(48, Math.abs(px - startX) * 0.45);
         const c1x = info.side === "left" ? startX - dx : startX + dx;
         const c2x = info.side === "left" ? px + dx : px - dx;
@@ -323,9 +410,27 @@ window.SkillTreeEdgeRails = (() => {
         return btn;
       });
 
-      const list = el("div", { class: "er-pop-list" },
-        el("div", { class: "er-pop-head" }, `${META[tab].label} (${ids.length})`),
-        btns);
+      const closeBtn = el("button", {
+        type: "button",
+        class: "er-pop-close",
+        "aria-label": `Close ${META[tab].label} links`,
+        title: "Close",
+        onclick: (e) => {
+          e.stopPropagation();
+          info.popEl.hidden = true;
+          const anyOpen = [...stripMap.values()].some((x) => !x.popEl.hidden);
+          if (!anyOpen) clear();
+          else scheduleLines();
+        },
+      }, "×");
+
+      const head = el("div", { class: "er-pop-head" },
+        el("span", { class: "er-pop-title" }, `${META[tab].label} (${ids.length})`),
+        closeBtn);
+
+      const list = el("div", { class: "er-pop-list" }, btns);
+      list.addEventListener("scroll", scheduleLines, { passive: true });
+      list.addEventListener("wheel", (e) => { e.stopPropagation(); }, { passive: true });
 
       if (btns.length > cap) {
         let exp = false;
@@ -337,16 +442,58 @@ window.SkillTreeEdgeRails = (() => {
             exp = !exp;
             btns.forEach((b, i) => { if (i >= cap) b.hidden = !exp; });
             more.textContent = exp ? "Show less" : `+${extra} more`;
+            clampPopovers();
             scheduleLines();
           },
         }, `+${extra} more`);
         list.append(more);
       }
 
-      info.popEl.replaceChildren(list);
+      info.popEl.replaceChildren(head, list);
       info.popEl.hidden = false;
     }
     layoutEl.classList.add("er-active");
+    requestAnimationFrame(() => {
+      clampPopovers();
+      scheduleLines();
+    });
+  }
+
+  function startDsmaiSync() {
+    if (dsmaiLoopId) return;
+    const tick = () => {
+      if (!active || currentView !== "dsmai" || !enabled) {
+        dsmaiLoopId = 0;
+        return;
+      }
+      const frame = document.getElementById("dsmai-frame");
+      try {
+        const doc = frame?.contentDocument;
+        const nodeEl = doc?.querySelector(`.node[data-id="${CSS.escape(active.id)}"]`) || doc?.querySelector(".node.focus");
+        const canvasEl = doc?.querySelector(".canvas");
+        if (frame && nodeEl && canvasEl) {
+          const fr = frame.getBoundingClientRect();
+          const nr = nodeEl.getBoundingClientRect();
+          const cr = canvasEl.getBoundingClientRect();
+          const visible = nr.width > 0 && nr.height > 0 && nr.right >= cr.left && nr.left <= cr.right && nr.bottom >= cr.top && nr.top <= cr.bottom;
+          active.anchor = {
+            left: fr.left + nr.left,
+            right: fr.left + nr.right,
+            x: fr.left + nr.left + nr.width / 2,
+            y: fr.top + nr.top + nr.height / 2,
+            visible,
+          };
+          drawLines();
+        }
+      } catch { /* ignore cross-origin */ }
+      dsmaiLoopId = requestAnimationFrame(tick);
+    };
+    dsmaiLoopId = requestAnimationFrame(tick);
+  }
+
+  function updateAnchor(anchor) {
+    if (!active) return;
+    active.anchor = anchor;
     scheduleLines();
   }
 
@@ -363,14 +510,22 @@ window.SkillTreeEdgeRails = (() => {
     }
     active = { tab, id, anchor, conns };
     renderActivePops();
+    if (tab === "dsmai") startDsmaiSync();
   }
 
   function clear(onlyTab) {
     if (onlyTab && active && active.tab !== onlyTab) return;
     active = null;
+    pointerInside = false;
+    if (dsmaiLoopId) { cancelAnimationFrame(dsmaiLoopId); dsmaiLoopId = 0; }
     layoutEl?.classList.remove("er-active");
     for (const info of stripMap.values()) {
       info.railEl.classList.remove("has-links", "dim-rail");
+      info.railEl.style.zIndex = "";
+      info.popEl.style.zIndex = "";
+      info.popEl.style.top = "";
+      info.popEl.style.left = "";
+      info.popEl.style.right = "";
       info.countEl.textContent = "·";
       info.popEl.hidden = true;
       info.popEl.replaceChildren();
@@ -419,7 +574,7 @@ window.SkillTreeEdgeRails = (() => {
     buildRails();
 
     toggleBtn?.addEventListener("click", toggle);
-    window.addEventListener("resize", () => { updateRailOffsets(); scheduleLines(); });
+    window.addEventListener("resize", () => { updateRailOffsets(); clampPopovers(); scheduleLines(); });
     layoutEl.addEventListener("scroll", scheduleLines, true);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && active) clear();
@@ -431,5 +586,15 @@ window.SkillTreeEdgeRails = (() => {
     });
   }
 
-  return { init, setView, select, clear, refreshLines: scheduleLines, updateRailOffsets, toggle };
+  return {
+    init,
+    setView,
+    select,
+    clear,
+    updateAnchor,
+    isPointerInside: () => pointerInside,
+    refreshLines: scheduleLines,
+    updateRailOffsets,
+    toggle,
+  };
 })();

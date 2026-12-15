@@ -1,4 +1,4 @@
-// CS × CE × EE Skill Tree — ACM CS2023 Knowledge Model Checklist (offline via window.CS2023_DATA).
+// Unified Compute Map — ACM CS2023 Knowledge Model Checklist (offline via window.CS2023_DATA).
 window.SkillTreeCS2023 = (() => {
   "use strict";
 
@@ -212,7 +212,10 @@ window.SkillTreeCS2023 = (() => {
             target.el.open = true;
             target.el.scrollIntoView({ behavior: "smooth", block: "start" });
           },
-        }, ka.code))));
+        }, ka.code))),
+      el("div", { class: "cs-attrib" },
+        "Curriculum data taken from the official ACM website (ACM/IEEE-CS/AAAI CS2023) · ",
+        el("a", { href: "https://www.acm.org/", target: "_blank", rel: "noopener noreferrer" }, "https://www.acm.org/")));
 
     const listWrap = el("div", { class: "cs-list" });
     emptyEl = el("p", { class: "pending cs-empty", hidden: true }, "No CS2023 topics or learning outcomes match your current search/filter.");

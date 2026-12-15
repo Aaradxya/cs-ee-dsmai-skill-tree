@@ -1,4 +1,4 @@
-// CS × CE × EE Skill Tree — offline Global Search across all 5 tabs:
+// Unified Compute Map — offline Global Search across all 5 tabs:
 // Overview (15 domains), Skill Map (232 skills + outlines), DSMAI (301 AI concepts),
 // CS2023 (17 KAs + 166 KUs + topics + outcomes), and 2-Yr Plan (9 phases + 36 topics).
 window.SkillTreeGlobalSearch = (() => {

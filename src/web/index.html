@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CS × CE × EE Skill Tree · Computer Science, Computer &amp; Electrical Engineering</title>
+<title>Unified Compute Map · Computer Science, Computer &amp; Electrical Engineering</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <button class="skip-link" id="skip-link">Skip to main content</button>
 <header class="topbar">
   <div class="top-left">
-    <a class="icon-btn github-btn" id="btn-github" href="https://github.com/Aaradxya/cs-ee-dsmai-skill-tree" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub repository" title="GitHub Repository">
+    <a class="icon-btn github-btn" id="btn-github" href="https://github.com/Aaradxya/unified-compute-map" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub repository" title="GitHub Repository">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
     </a>
     <button class="icon-btn only-narrow" id="btn-side" aria-label="Open study plan" aria-controls="side" aria-expanded="false">
@@ -19,7 +19,7 @@
     <a class="brand" href="#overview" title="Back to domain overview">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="logo-l" d="M7 24L16 8M16 8l9 16M7 24h18"/><circle cx="16" cy="8" r="3.6" class="logo-n1"/><circle cx="7" cy="24" r="3.6" class="logo-n2"/><circle cx="25" cy="24" r="3.6" class="logo-n3"/></svg>
       <span class="brand-text">
-        <h1>CS × CE × EE Skill Tree</h1>
+        <h1>Unified Compute Map</h1>
         <span class="sub">Pick a domain, unlock skills step by step</span>
       </span>
     </a>
@@ -109,10 +109,10 @@
         <li><span class="road-key"></span>Cross-domain required prerequisites</li>
       </ul>
     </div>
-    <div class="ov-axis">
-      <div class="ov-ax-side"><span>Foundations</span><i aria-hidden="true"></i></div>
-      <span class="ov-ax-mid">Intermediate</span>
-      <div class="ov-ax-side"><i aria-hidden="true"></i><span>Advanced</span></div>
+    <div class="ov-axis" id="ov-axis">
+      <span class="ov-tier-lbl" data-tier="foundations">Foundations</span>
+      <span class="ov-tier-lbl" data-tier="intermediate">Intermediate</span>
+      <span class="ov-tier-lbl" data-tier="advanced">Advanced</span>
       <button class="peek-btn peek-top" id="btn-ov-head" type="button" aria-expanded="true" aria-controls="ov-head" aria-label="Collapse overview header" title="Collapse overview header">▲</button>
     </div>
     <div class="ov-stage-wrap" id="ov-stage-wrap">
@@ -181,12 +181,6 @@
 
   <section class="dsmai-view" id="dsmai-view" hidden aria-label="Dependency Structure of Modern AI">
     <iframe class="dsmai-frame" id="dsmai-frame" title="Dependency Structure of Modern AI (DSMAI)"></iframe>
-    <div class="dsmai-attr">
-      <span>DSMAI by Arav Panwar ·</span>
-      <a href="https://dsmai.aravpanwar.com/" target="_blank" rel="noopener noreferrer">Live Site</a>
-      <span>·</span>
-      <a href="https://github.com/aravpanwar/dsmai" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
   </section>
 
   <section class="cs2023-view" id="cs2023-view" hidden aria-label="ACM CS2023 Knowledge Model Checklist"></section>

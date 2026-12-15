@@ -1,7 +1,7 @@
-# CS × CE × EE Skill Tree, DSMAI & CS2023 (English Offline Edition)
+# Unified Compute Map (DSMAI, CS2023 & 2-Yr Plan · English Offline Edition)
 
-> **Credits & Upstream Projects:** This repository combines and builds on three open curriculum & learning resources:
-> - **CS × CE × EE Skill Tree** by [`zeroa234`](https://github.com/zeroa234/cs-math-skill-tree) — Repo: <https://github.com/zeroa234/cs-math-skill-tree> | Live: <https://zeroa234.github.io/cs-math-skill-tree/> (MIT License)
+> **Credits & Upstream Projects:** This repository (**Unified Compute Map**, `unified-compute-map`) combines and builds on three open curriculum & learning resources:
+> - **CS × CE × EE Skill Tree** (upstream base) by [`zeroa234`](https://github.com/zeroa234/cs-math-skill-tree) — Repo: <https://github.com/zeroa234/cs-math-skill-tree> | Live: <https://zeroa234.github.io/cs-math-skill-tree/> (MIT License)
 > - **DSMAI (Dependency Structure of Modern AI)** by **Arav Panwar** — Repo: <https://github.com/aravpanwar/dsmai> | Live: <https://dsmai.aravpanwar.com/> (Code: MIT; Data `assets/js/data.js`: CC BY 4.0; Font `Schibsted Grotesk`: SIL OFL 1.1)
 > - **ACM/IEEE-CS/AAAI CS2023 (Computer Science Curricula 2023)** by the ACM/IEEE-CS/AAAI Joint Task Force — Portal: <https://csed.acm.org/> | Report DOI: <https://doi.org/10.1145/3664191>
 >
@@ -19,7 +19,7 @@
 
 See [`NOTICE.md`](NOTICE.md) for a consolidated summary of all copyright notices and licenses:
 
-- **CS × CE × EE Skill Tree:** MIT License ([`LICENSE`](LICENSE)) — Copyright (c) 2026 `zeroa234`
+- **Unified Compute Map / Upstream Skill Tree:** MIT License ([`LICENSE`](LICENSE)) — Copyright (c) 2026 `zeroa234` & contributors
 - **DSMAI Code:** MIT License ([`src/web/dsmai/LICENSE`](src/web/dsmai/LICENSE)) — Copyright (c) 2026 Arav Panwar
 - **DSMAI Data (`src/web/dsmai/assets/js/data.js`):** Creative Commons Attribution 4.0 International (CC BY 4.0)
 - **DSMAI Font (`Schibsted Grotesk`):** SIL Open Font License 1.1 ([`src/web/dsmai/assets/fonts/OFL.txt`](src/web/dsmai/assets/fonts/OFL.txt))

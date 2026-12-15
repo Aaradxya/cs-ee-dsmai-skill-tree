@@ -1,0 +1,435 @@
+FAIL 7a src\web\style.css:18 pure #fff: color: #fff (.skip-link) | fix: Tint the base toward the anchor hue
+FAIL 7a src\web\style.css:78 pure #fff: color: #fff (:root[data-theme="light"] .btn.primary) | fix: Tint the base toward the anchor hue
+FAIL 7a src\web\style.css:405 pure #fff: color: #fff (.card .plan-no) | fix: Tint the base toward the anchor hue
+FAIL 7a src\web\style.css:865 pure #fff: color: #fff (:root[data-theme="light"] .gsearch-chip[aria-pressed="true"]) | fix: Tint the base toward the anchor hue
+FAIL 10a src\web\style.css:50 transitioning width on .bar-fill | fix: Animate transform or opacity instead
+FAIL 10a src\web\style.css:275 transitioning width on .rg-bar-fill | fix: Animate transform or opacity instead
+FAIL 10a src\web\style.css:701 transitioning width on .pl-mini-prog .bar-fill | fix: Animate transform or opacity instead
+FAIL 19 src\web\index.html:25 buzzword "unlock" | fix: Say what the product does, in its own nouns
+FAIL 19 src\web\index.html:82 dash "—" in copy | fix: A comma, a colon, a full stop or parentheses; never a dash
+FAIL 19 src\web\index.html:82 buzzword "unlocks" | fix: Say what the product does, in its own nouns
+FAIL 19 src\web\index.html:93 buzzword "unlocking" | fix: Say what the product does, in its own nouns
+FAIL 30a src\web\index.html:100 emoji icon "◀" in <button class="peek-btn peek-side"> | fix: One icon library or custom SVG
+FAIL 34 src\web\index.html:1 [320px] horizontal scroll: scrollWidth 366 > viewport 320 | fix: overflow-x: clip on html and body; find the overflowing block
+FAIL 34 src\web\index.html:1 [375px] aside.side runs 320px past the 375 screen, hidden only by the page's clip | fix: Stack it under 60rem: drop the desktop column gap, widths and offsets on the phone
+FAIL 34 src\web\style.css:10 overflow-x: hidden on body (breaks sticky) | fix: Use overflow-x: clip on both html and body, never hidden
+FAIL 34 src\web\style.css:599 width: 100vw on dialog.guide (scrollbar overflow) | fix: width: 100% with container padding
+FAIL 34 src\web\style.css:806 width: min(260px, calc(100vw - 24p… on .search-box (scrollbar overflow) | fix: width: 100% with container padding
+FAIL 34 src\web\style.css:837 width: min(680px, calc(100vw - 24p… on .gsearch-dialog (scrollbar overflow) | fix: width: 100% with container padding
+FAIL 39a src\web\style.css:716 disabled via opacity alone on .pl-next-btn:disabled | fix: Three disabled channels: fill, ink and cursor, plus the disabled attribute
+FAIL 39a src\web\style.css:935 focus state via border on .skill-search input:focus | fix: Focus ring via outline, not border
+FAIL 40 src\web\index.html:1 [1280px] computed contrast 3.23:1 < 4.5:1 on button.skip-link "Skip to main content" | fix: Raise the contrast to threshold
+FAIL 40 src\web\index.html:1 [1440px] a field's edge is under 3:1 against what surrounds it: input 1.30:1, select 1.30:1 | fix: Draw the field in --color-muted, or fill it a step off the surface it sits on
+FAIL 48 src\web\index.html:95 inline-style colour literal #1f9d74 | fix: Lift the value into the token block
+FAIL 48 src\web\index.html:95 inline-style colour literal #2f7fd1 | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:18 colour literal #fff outside tokens (color on .skip-link) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:36 colour literal #1f9d74 outside tokens (fill on .logo-n3) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:77 colour literal #0b1220 outside tokens (color on .btn.primary) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:78 colour literal #fff outside tokens (color on :root[data-theme="light"] .bt…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:79 colour literal #0b1220 outside tokens (color on :root[data-theme="dark"] .btn…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:80 colour literal #0b1220 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:165 colour literal #0f1612 outside tokens (background on .dsmai-view) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:169 colour literal rgba(15, 22, 18, .88) outside tokens (background on .dsmai-attr) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:169 colour literal #d5ded7 outside tokens (color on .dsmai-attr) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:169 colour literal rgba(255, 255, 255, .16) outside tokens (border on .dsmai-attr) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:172 colour literal #d9a441 outside tokens (color on .dsmai-attr a) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:391 colour literal rgba(255, 255, 255, .55) outside tokens (background on .card.lit .c-lv) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:405 colour literal #fff outside tokens (color on .card .plan-no) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:428 colour literal #fff3cd outside tokens (background on .chip.warn) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:428 colour literal #6e5000 outside tokens (color on .chip.warn) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:429 colour literal #3d3214 outside tokens (background on :root[data-theme="dark"] .chi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:429 colour literal #f0cf74 outside tokens (color on :root[data-theme="dark"] .chi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:430 colour literal #3d3214 outside tokens (background on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:430 colour literal #f0cf74 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:431 colour literal #dff3ea outside tokens (background on .chip.ok) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:431 colour literal #12613f outside tokens (color on .chip.ok) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:432 colour literal #16372a outside tokens (background on :root[data-theme="dark"] .chi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:432 colour literal #7fd9b4 outside tokens (color on :root[data-theme="dark"] .chi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:433 colour literal #16372a outside tokens (background on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:433 colour literal #7fd9b4 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:508 colour literal rgba(10, 15, 25, .45) outside tokens (background on dialog::backdrop) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:553 colour literal #fbe3c4 outside tokens (background on .gm-fill) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:553 colour literal #7a3f00 outside tokens (color on .gm-fill) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:578 colour literal #fbe3c4 outside tokens (background on .g-key.fill, .g-ref.fill) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:578 colour literal #7a3f00 outside tokens (color on .g-key.fill, .g-ref.fill) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:592 colour literal #4a2f0e outside tokens (background on :root[data-theme="dark"] .gm-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:592 colour literal #f5c68a outside tokens (color on :root[data-theme="dark"] .gm-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:595 colour literal #4a2f0e outside tokens (background on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:595 colour literal #f5c68a outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:781 colour literal #16372a outside tokens (background on .pl-tier-badge.base) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:781 colour literal #7fd9b4 outside tokens (color on .pl-tier-badge.base) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:783 colour literal #3d2426 outside tokens (background on .pl-tier-badge.hard) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:783 colour literal #f4a4a8 outside tokens (color on .pl-tier-badge.hard) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:784 colour literal #e6f5ee outside tokens (background on :root:not([data-theme="dark"]…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:784 colour literal #166544 outside tokens (color on :root:not([data-theme="dark"]…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:785 colour literal #fdecec outside tokens (background on :root:not([data-theme="dark"]…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:785 colour literal #9b1c1c outside tokens (color on :root:not([data-theme="dark"]…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:817 colour literal rgba(0, 0, 0, .18) outside tokens (box-shadow on .panel) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:843 colour literal rgba(0, 0, 0, .48) outside tokens (background on .gsearch-dialog::backdrop) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:863 colour literal #0b1220 outside tokens (color on .gsearch-chip[aria-pressed="t…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:865 colour literal #fff outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:867 colour literal #0b1220 outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:868 colour literal #0b1220 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:880 colour literal rgba(31, 157, 116, .15) outside tokens (background on .gsearch-badge.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:880 colour literal #5eead4 outside tokens (color on .gsearch-badge.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:880 colour literal rgba(31, 157, 116, .35) outside tokens (border-color on .gsearch-badge.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:881 colour literal rgba(47, 127, 209, .15) outside tokens (background on .gsearch-badge.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:881 colour literal #7dd3fc outside tokens (color on .gsearch-badge.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:881 colour literal rgba(47, 127, 209, .35) outside tokens (border-color on .gsearch-badge.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:882 colour literal rgba(147, 83, 211, .15) outside tokens (background on .gsearch-badge.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:882 colour literal #d8b4fe outside tokens (color on .gsearch-badge.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:882 colour literal rgba(147, 83, 211, .35) outside tokens (border-color on .gsearch-badge.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:883 colour literal rgba(217, 119, 6, .15) outside tokens (background on .gsearch-badge.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:883 colour literal #fcd34d outside tokens (color on .gsearch-badge.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:883 colour literal rgba(217, 119, 6, .35) outside tokens (border-color on .gsearch-badge.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:884 colour literal rgba(220, 38, 38, .13) outside tokens (background on .gsearch-badge.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:884 colour literal #fca5a5 outside tokens (color on .gsearch-badge.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:884 colour literal rgba(220, 38, 38, .32) outside tokens (border-color on .gsearch-badge.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:885 colour literal #0f6146 outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:886 colour literal #164f8a outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:887 colour literal #5e2599 outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:888 colour literal #854000 outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:889 colour literal #991b1b outside tokens (color on :root[data-theme="light"] .gs…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:890 colour literal #5eead4 outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:891 colour literal #7dd3fc outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:892 colour literal #d8b4fe outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:893 colour literal #fcd34d outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:894 colour literal #fca5a5 outside tokens (color on :root[data-theme="dark"] .gse…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:896 colour literal #5eead4 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:897 colour literal #7dd3fc outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:898 colour literal #d8b4fe outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:899 colour literal #fcd34d outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:900 colour literal #fca5a5 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:943 colour literal rgba(47, 127, 209, .28) outside tokens (box-shadow on 50%) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:959 colour literal rgba(47, 127, 209, .12) outside tokens (background on .xlink-chip.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:959 colour literal #164f8a outside tokens (color on .xlink-chip.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:959 colour literal rgba(47, 127, 209, .35) outside tokens (border-color on .xlink-chip.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:960 colour literal rgba(217, 119, 6, .12) outside tokens (background on .xlink-chip.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:960 colour literal #854000 outside tokens (color on .xlink-chip.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:960 colour literal rgba(217, 119, 6, .35) outside tokens (border-color on .xlink-chip.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:961 colour literal rgba(220, 38, 38, .10) outside tokens (background on .xlink-chip.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:961 colour literal #991b1b outside tokens (color on .xlink-chip.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:961 colour literal rgba(220, 38, 38, .32) outside tokens (border-color on .xlink-chip.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:962 colour literal rgba(147, 83, 211, .12) outside tokens (background on .xlink-chip.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:962 colour literal #5e2599 outside tokens (color on .xlink-chip.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:962 colour literal rgba(147, 83, 211, .35) outside tokens (border-color on .xlink-chip.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:964 colour literal #7dd3fc outside tokens (color on :root[data-theme="dark"] .xli…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:965 colour literal #fcd34d outside tokens (color on :root[data-theme="dark"] .xli…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:966 colour literal #fca5a5 outside tokens (color on :root[data-theme="dark"] .xli…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:967 colour literal #d8b4fe outside tokens (color on :root[data-theme="dark"] .xli…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:969 colour literal #7dd3fc outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:970 colour literal #fcd34d outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:971 colour literal #fca5a5 outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:972 colour literal #d8b4fe outside tokens (color on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1000 colour literal #5eead4 outside tokens (color on .er-rail.has-links.tab-overvi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1000 colour literal #167c5b outside tokens (border-color on .er-rail.has-links.tab-overvi…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1001 colour literal #7dd3fc outside tokens (color on .er-rail.has-links.tab-map .e…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1001 colour literal #1d5fa3 outside tokens (border-color on .er-rail.has-links.tab-map .e…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1002 colour literal #d8b4fe outside tokens (color on .er-rail.has-links.tab-dsmai …) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1002 colour literal #7132b3 outside tokens (border-color on .er-rail.has-links.tab-dsmai …) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1003 colour literal #fcd34d outside tokens (color on .er-rail.has-links.tab-cs2023…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1003 colour literal #b45309 outside tokens (border-color on .er-rail.has-links.tab-cs2023…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1004 colour literal #fca5a5 outside tokens (color on .er-rail.has-links.tab-plan .…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1004 colour literal #b91c1c outside tokens (border-color on .er-rail.has-links.tab-plan .…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1033 colour literal rgba(31, 157, 116, .45) outside tokens (border-color on .er-pill.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1033 colour literal #5eead4 outside tokens (color on .er-pill.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1034 colour literal rgba(47, 127, 209, .45) outside tokens (border-color on .er-pill.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1034 colour literal #7dd3fc outside tokens (color on .er-pill.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1035 colour literal rgba(147, 83, 211, .45) outside tokens (border-color on .er-pill.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1035 colour literal #d8b4fe outside tokens (color on .er-pill.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1036 colour literal rgba(217, 119, 6, .45) outside tokens (border-color on .er-pill.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1036 colour literal #fcd34d outside tokens (color on .er-pill.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1037 colour literal rgba(220, 38, 38, .42) outside tokens (border-color on .er-pill.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1037 colour literal #fca5a5 outside tokens (color on .er-pill.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1038 colour literal #0f6146 outside tokens (color on :root[data-theme="light"] .er…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1039 colour literal #164f8a outside tokens (color on :root[data-theme="light"] .er…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1040 colour literal #5e2599 outside tokens (color on :root[data-theme="light"] .er…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1041 colour literal #854000 outside tokens (color on :root[data-theme="light"] .er…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1042 colour literal #991b1b outside tokens (color on :root[data-theme="light"] .er…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1048 colour literal rgba(0, 0, 0, .55) outside tokens (filter on .er-path) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1049 colour literal #167c5b outside tokens (stroke on .er-path.tab-overview) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1050 colour literal #1d5fa3 outside tokens (stroke on .er-path.tab-map) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1051 colour literal #7132b3 outside tokens (stroke on .er-path.tab-dsmai) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1052 colour literal #b45309 outside tokens (stroke on .er-path.tab-cs2023) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1053 colour literal #b91c1c outside tokens (stroke on .er-path.tab-plan) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1057 colour literal #34d399 outside tokens (stroke on :root[data-theme="dark"] .er-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1058 colour literal #60a5fa outside tokens (stroke on :root[data-theme="dark"] .er-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1059 colour literal #c084fc outside tokens (stroke on :root[data-theme="dark"] .er-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1060 colour literal #fbbf24 outside tokens (stroke on :root[data-theme="dark"] .er-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1061 colour literal #f87171 outside tokens (stroke on :root[data-theme="dark"] .er-…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1065 colour literal #34d399 outside tokens (stroke on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1066 colour literal #60a5fa outside tokens (stroke on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1067 colour literal #c084fc outside tokens (stroke on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1068 colour literal #fbbf24 outside tokens (stroke on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 48 src\web\style.css:1069 colour literal #f87171 outside tokens (stroke on :root:not([data-theme="light"…) | fix: Lift the value into the token block
+FAIL 56 src\web\style.css:694 two sticky top:0 elements: .cs-sticky + .pl-sticky | fix: Offset the second sticky by banner height
+FAIL 63 src\web\index.html:181 middle-dot meta string "Drag to pan · Scroll to zoom · Click a skill for …" | fix: Line breaks, columns or hairlines; one dot in a byline at most
+FAIL 63 src\web\index.html:187 middle-dot meta string "DSMAI by Arav Panwar · Live Site · GitHub" | fix: Line breaks, columns or hairlines; one dot in a byline at most
+FAIL 67 src\web\style.css:998 .er-lbl: letter-spaced tracked 0.04em at 11px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 67 src\web\style.css:1015 .er-dock-tag: uppercase tracked 0.04em at 11px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+FAIL 73 src\web\index.html:1 [1440px] text painted under another element: input over "Data Management "; input over "Data Management " | fix: Give the text its own space, or put it above what covers it on a surface of its own
+REFLEX 7b src\web\style.css:39 pure #fff: background: var(--surface-2) (.seg) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:54 pure #fff: background: var(--surface-2) (.search input) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:76 pure #fff: background: var(--surface-2) (.btn:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:88 pure #fff: background: var(--surface-2) (.icon-btn:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:99 pure #fff: background: var(--surface-2) (.menu-pop button:hover, .menu-pop .as-btn:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:114 pure #fff: background: var(--surface-2) (.peek-btn:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:139 pure #fff: background: var(--surface-2) (.item-list li > button:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:147 pure #fff: color: var(--lit-icon-fg) (.st-ico.lit) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:240 pure #fff: background: var(--surface-2) (.region.dim, .region.off-plan:not(.focus)) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:309 pure #fff: background: var(--surface-2) (.map-lane-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:376 pure #fff: background: var(--surface-2) (.card .c-lv) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:390 pure #fff: color: var(--lit-icon-fg) (.card.lit .c-ico) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:427 pure #fff: background: var(--surface-2) (.chip) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:449 pure #fff: background: var(--surface-2) (.pr-list li > button:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:486 pure #fff: background: var(--surface-2) (.ex pre) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:519 pure #fff: background: var(--surface-2) (.guide-preview li) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:617 pure #fff: background: var(--surface-2) (.cs-sel) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:622 pure #fff: background: var(--surface-2) (.cs-stat) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:628 pure #fff: background: var(--surface-2) (#cs2023-search) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:638 pure #fff: background: var(--surface-2) (.cs-jump-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:645 pure #fff: background: var(--surface-2) (.cs-ka-head) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:656 pure #fff: background: var(--surface-2) (.cs-disp) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:664 pure #fff: background: var(--surface-2) (.cs-cov-badge.existing) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:669 pure #fff: background: var(--surface-2) (.cs-skill-chip) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:678 pure #fff: background: var(--surface-2) (.cs-item:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:685 pure #fff: background: var(--surface-2) (.cs-tier.ilo) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:699 pure #fff: background: var(--surface-2) (.pl-prog-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:708 pure #fff: background: var(--surface-2) (.pl-budget-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:717 pure #fff: background: var(--surface-2) (#plan-status) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:726 pure #fff: background: var(--surface-2) (#plan-search) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:736 pure #fff: background: var(--surface-2) (.pl-sum-card) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:766 pure #fff: background: var(--surface-2) (.pl-hrs-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:768 pure #fff: background: var(--surface-2) (.pl-status.not_started) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:774 pure #fff: background: var(--surface-2) (.pl-tier-row) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:789 pure #fff: background: var(--surface-2) (.pl-inst-chip) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:855 pure #fff: background: var(--surface-2) (.gsearch-tabs) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:909 pure #fff: background: var(--surface-2) (.gsearch-foot) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:921 pure #fff: background: var(--surface-2) (.map-strip .ws-controls #route-select) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:955 pure #fff: background: var(--surface-2) (.xlink-chip) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:996 pure #fff: background: var(--surface-2) (.er-strip:hover, .er-rail.has-links .er-strip) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1017 pure #fff: background: var(--surface-2) (.er-dock-close) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1029 pure #fff: background: var(--surface-2) (.er-pill) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1084 pure #fff: background: var(--bg-surface-2) (.btn, .icon-btn) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1104 pure #fff: background: var(--bg-surface-2) (.card) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1128 pure #fff: background: var(--bg-surface-2) (.region) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1134 pure #fff: background: var(--bg-surface-2) (.cs-ka-head, .pl-phase-head) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1141 pure #fff: background: var(--bg-surface-2) (.cs-ku:hover, .pl-topic:hover) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1145 pure #fff: background: var(--bg-surface-2) (.pl-tier-row) | fix: Tint the base toward the anchor hue
+REFLEX 7b src\web\style.css:1148 pure #fff: background: var(--bg-surface-2) (.er-card) | fix: Tint the base toward the anchor hue
+REFLEX 24b src\web\style.css:17 padding: 8px 14px (off the 4px scale) on .skip-link | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:39 padding: 3px (off the 4px scale) on .seg | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:41 padding: 5px 9px (off the 4px scale) on .seg button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:54 padding: 7px 34px 7px 12px (off the 4px scale) on .search input | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:59 padding: 2px 5px (off the 4px scale) on .hint-key | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:66 padding: 7px 10px (off the 4px scale) on .search-results li | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:70 gap: 6px (off the 4px scale) on .actions | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:71 padding: 6px 8px (off the 4px scale) on .actions select | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:73 padding: 6px 12px (off the 4px scale) on .btn | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:82 padding: 4px 10px (off the 4px scale) on .btn.small | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:97 padding: 8px 10px (off the 4px scale) on .menu-pop button, .menu-pop .as-btn | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:101 padding: 6px 10px 8px (off the 4px scale) on .menu-summary | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:125 padding: 16px 14px 22px (off the 4px scale) on .side | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:131 padding: 13px 15px (off the 4px scale) on .intro | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:132 margin: 8px 0 10px (off the 4px scale) on .intro ol | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:132 padding-left: 18px (off the 4px scale) on .intro ol | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:136 gap: 9px (off the 4px scale) on .item-list li > button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:137 padding: 7px 8px (off the 4px scale) on .item-list li > button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:151 gap: 9px (off the 4px scale) on .legend li | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:162 gap: 3px (off the 4px scale) on .lg-ext | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:170 padding: 4px 11px (off the 4px scale) on .dsmai-attr | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:170 gap: 5px (off the 4px scale) on .dsmai-attr | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:182 padding: 14px 26px 10px (off the 4px scale) on .ov-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:187 gap: 14px (off the 4px scale) on .ov-legend | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:188 gap: 6px (off the 4px scale) on .ov-legend li | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:194 gap: 10px (off the 4px scale) on .ov-axis | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:194 margin: 10px 26px 0 (off the 4px scale) on .ov-axis | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:196 gap: 10px (off the 4px scale) on .ov-ax-side | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:218 gap: 14px (off the 4px scale) on .ws-bottom | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:218 padding: 3px 16px (off the 4px scale) on .ws-bottom | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:224 padding: 6px 12px (off the 4px scale) on .ws-bottom | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:226 padding: 4px 18px (off the 4px scale) on .ov-caption | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:247 gap: 10px (off the 4px scale) on .rg-main | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:248 padding: 13px 14px 4px (off the 4px scale) on .rg-main | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:260 padding: 6px 14px (off the 4px scale) on .rg-mini-wrap | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:267 padding: 0 14px 12px (off the 4px scale) on .rg-foot | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:267 gap: 7px (off the 4px scale) on .rg-foot | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:280 padding: 3px 10px (off the 4px scale) on .rg-next-btn | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:299 gap: 6px (off the 4px scale) on .map-strip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:299 padding: 5px 12px (off the 4px scale) on .map-strip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:304 padding: 3px 8px (off the 4px scale) on .map-strip-btns .btn.small | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:308 padding: 2px 7px (off the 4px scale) on .map-lane-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:333 gap: 6px (off the 4px scale) on .col-label | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:333 padding: 0 10px (off the 4px scale) on .col-label | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:347 gap: 10px (off the 4px scale) on .lane-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:348 padding: 0 14px (off the 4px scale) on .lane-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:356 margin-left: 6px (off the 4px scale) on .lane-head .lane-prog | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:359 padding: 1px 6px (off the 4px scale) on .lane-tag | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:362 padding: 6px 9px 6px 13px (off the 4px scale) on .card | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:375 padding: 0 5px (off the 4px scale) on .card .c-lv | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:379 gap: 3px (off the 4px scale) on .card .c-ext | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:404 padding: 0 5px (off the 4px scale) on .card .plan-no | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:410 gap: 6px (off the 4px scale) on .zoom-ctl | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:418 padding: 18px 20px 30px (off the 4px scale) on .panel-inner | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:418 gap: 18px (off the 4px scale) on .panel-inner | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:419 gap: 10px (off the 4px scale) on .p-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:425 gap: 6px (off the 4px scale) on .chips | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:425 margin-top: 10px (off the 4px scale) on .chips | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:427 padding: 2px 9px (off the 4px scale) on .chip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:434 padding: 13px 15px (off the 4px scale) on .status-box | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:434 gap: 9px (off the 4px scale) on .status-box | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:441 margin-bottom: 7px (off the 4px scale) on .p-sec h3 | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:441 gap: 6px (off the 4px scale) on .p-sec h3 | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:444 gap: 5px (off the 4px scale) on .pr-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:446 gap: 9px (off the 4px scale) on .pr-list li > button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:447 padding: 7px 9px (off the 4px scale) on .pr-list li > button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:454 margin: 6px 0 0 (off the 4px scale) on .milestones | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:454 padding-left: 18px (off the 4px scale) on .milestones | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:455 gap: 9px (off the 4px scale) on .res-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:456 gap: 9px (off the 4px scale) on .learning-paths | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:456 margin-bottom: 10px (off the 4px scale) on .learning-paths | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:458 padding: 10px 12px (off the 4px scale) on .learning-route, .coverage-details | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:460 margin: 9px 0 0 (off the 4px scale) on .learning-route ol | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:460 padding-left: 21px (off the 4px scale) on .learning-route ol | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:461 margin-bottom: 10px (off the 4px scale) on .learning-route li | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:464 margin-left: 6px (off the 4px scale) on .route-cost | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:467 margin-top: 9px (off the 4px scale) on .coverage-table | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:468 padding: 7px 5px (off the 4px scale) on .coverage-table th, .coverage-table td | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:470 margin-top: 5px (off the 4px scale) on .coverage-table td div + div | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:474 padding: 11px 13px (off the 4px scale) on .res | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:483 margin-top: 6px (off the 4px scale) on .res-details[open] .res-covers | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:484 padding: 13px 15px (off the 4px scale) on .ex | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:485 margin-bottom: 6px (off the 4px scale) on .ex .ex-meta | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:486 padding: 8px 10px (off the 4px scale) on .ex pre | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:488 margin-top: 10px (off the 4px scale) on .ex details | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:494 padding-left: 18px (off the 4px scale) on .courses ul | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:494 margin: 6px 0 0 (off the 4px scale) on .courses ul | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:500 padding: 10px 16px (off the 4px scale) on .toast | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:500 gap: 14px (off the 4px scale) on .toast | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:506 padding: 22px 26px (off the 4px scale) on dialog | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:509 padding-left: 18px (off the 4px scale) on dialog ul | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:510 margin-top: 6px (off the 4px scale) on dialog li + li | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:515 margin: 7px 0 9px (off the 4px scale) on .guide-preview | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:515 gap: 5px (off the 4px scale) on .guide-preview | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:530 padding: 4px 11px (off the 4px scale) on .g-head .seg button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:532 gap: 14px (off the 4px scale) on .g-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:552 padding: 0 5px (off the 4px scale) on .gm-fill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:552 margin-right: 5px (off the 4px scale) on .gm-fill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:557 padding: 14px 16px 24px (off the 4px scale) on .g-side | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:559 margin: 0 0 14px (off the 4px scale) on .g-numbering | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:563 padding: 6px 4px (off the 4px scale) on .g-mapping th, .g-mapping td | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:568 gap: 6px (off the 4px scale) on .g-side h3 | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:570 gap: 9px (off the 4px scale) on .g-sources, .g-coverage | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:575 padding: 1px 6px (off the 4px scale) on .g-key | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:586 padding: 2px 7px (off the 4px scale) on .g-ref | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:600 padding: 10px 12px (off the 4px scale) on .g-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:613 padding: 7px 14px (off the 4px scale) on .cs-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:613 gap: 6px (off the 4px scale) on .cs-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:615 gap: 6px (off the 4px scale) on .cs-row-1 | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:617 padding: 2px 6px (off the 4px scale) on .cs-sel | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:619 gap: 14px (off the 4px scale) on .cs-title-wrap | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:621 gap: 10px (off the 4px scale) on .cs-stats | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:622 padding: 2px 9px (off the 4px scale) on .cs-stat | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:624 gap: 6px (off the 4px scale) on .cs-ctl-btns | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:625 gap: 10px (off the 4px scale) on .cs-filters-row | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:627 padding: 3px 10px (off the 4px scale) on #cs2023-search | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:631 gap: 6px (off the 4px scale) on .cs-filter-group | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:633 padding: 3px 9px (off the 4px scale) on .cs-seg button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:637 padding: 3px 8px (off the 4px scale) on .cs-jump-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:641 gap: 14px (off the 4px scale) on .cs-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:644 gap: 10px (off the 4px scale) on .cs-ka-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:654 padding: 2px 9px (off the 4px scale) on .cs-ka-prog | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:655 gap: 14px (off the 4px scale) on .cs-ka-body | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:658 padding-left: 18px (off the 4px scale) on .cs-disp ul | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:660 gap: 6px (off the 4px scale) on .cs-ku-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:666 gap: 6px (off the 4px scale) on .cs-chips | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:668 padding: 4px 10px (off the 4px scale) on .cs-skill-chip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:675 padding: 4px 6px (off the 4px scale) on .cs-item | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:679 margin-top: 3px (off the 4px scale) on .cs-item input[type="checkbox"] | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:680 gap: 6px (off the 4px scale) on .cs-item-main | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:681 padding: 1px 6px (off the 4px scale) on .cs-tier | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:686 margin: 2px 0 2px 18px (off the 4px scale) on .cs-subtopics | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:688 padding: 10px 12px (off the 4px scale) on .cs-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:696 padding: 6px 12px (off the 4px scale) on .pl-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:696 gap: 6px (off the 4px scale) on .pl-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:699 gap: 6px (off the 4px scale) on .pl-prog-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:699 padding: 3px 8px (off the 4px scale) on .pl-prog-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:703 gap: 3px (off the 4px scale) on .pl-jumps | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:704 padding: 2px 6px (off the 4px scale) on .pl-jumps .cs-jump-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:705 gap: 10px (off the 4px scale) on .pl-title-block | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:709 padding: 2px 9px (off the 4px scale) on .pl-budget-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:712 padding: 2px 9px (off the 4px scale) on .pl-next-btn | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:717 padding: 2px 6px (off the 4px scale) on #plan-status | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:718 padding: 2px 9px (off the 4px scale) on .pl-ctl-btn | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:725 padding: 3px 9px (off the 4px scale) on #plan-search | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:729 padding: 10px 24px 32px (off the 4px scale) on .pl-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:733 gap: 14px (off the 4px scale) on .pl-summary-box | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:735 gap: 14px (off the 4px scale) on .pl-sum-grid | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:736 padding: 12px 14px (off the 4px scale) on .pl-sum-card | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:738 padding-left: 18px (off the 4px scale) on .pl-bullets | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:738 gap: 5px (off the 4px scale) on .pl-bullets | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:740 margin: 6px 0 0 (off the 4px scale) on .pl-portal-note | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:743 padding: 6px 8px (off the 4px scale) on .pl-sum-table th, .pl-sum-table td | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:746 padding: 1px 7px (off the 4px scale) on .pl-wk-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:754 padding: 12px 14px (off the 4px scale) on .pl-topic | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:755 gap: 10px (off the 4px scale) on .pl-topic | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:766 padding: 2px 9px (off the 4px scale) on .pl-hrs-pill | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:767 padding: 2px 9px (off the 4px scale) on .pl-status | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:771 gap: 6px (off the 4px scale) on .pl-tiers | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:773 padding: 6px 8px (off the 4px scale) on .pl-tier-row | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:777 margin-top: 3px (off the 4px scale) on .pl-tier-row input | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:779 padding: 2px 7px (off the 4px scale) on .pl-tier-badge | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:786 gap: 5px (off the 4px scale) on .pl-topic-foot | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:787 gap: 6px (off the 4px scale) on .pl-foot-row | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:789 padding: 1px 7px (off the 4px scale) on .pl-inst-chip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:790 padding: 1px 7px (off the 4px scale) on .pl-unlock-tag | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:793 padding: 10px 12px (off the 4px scale) on .pl-sticky | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:821 gap: 10px (off the 4px scale) on .ov-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:823 padding: 10px 16px (off the 4px scale) on .ov-scroll | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:828 padding: 5px 10px (off the 4px scale) on .seg button | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:845 padding: 10px 14px (off the 4px scale) on .gsearch-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:854 gap: 6px (off the 4px scale) on .gsearch-tabs | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:854 padding: 8px 14px (off the 4px scale) on .gsearch-tabs | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:858 padding: 3px 10px (off the 4px scale) on .gsearch-chip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:870 padding: 6px (off the 4px scale) on .gsearch-results | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:873 gap: 10px (off the 4px scale) on .gsearch-item | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:873 padding: 8px 10px (off the 4px scale) on .gsearch-item | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:877 padding: 2px 7px (off the 4px scale) on .gsearch-badge | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:906 padding: 18px 14px (off the 4px scale) on .gsearch-hint-row | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:908 gap: 14px (off the 4px scale) on .gsearch-foot | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:908 padding: 7px 14px (off the 4px scale) on .gsearch-foot | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:912 padding: 2px 5px (off the 4px scale) on .gsearch-foot kbd | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:913 margin-right: 3px (off the 4px scale) on .gsearch-foot kbd | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:917 gap: 6px (off the 4px scale) on .ws-controls | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:919 padding: 2px 7px (off the 4px scale) on .ws-controls #route-select | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:923 padding: 3px 9px (off the 4px scale) on .skill-search input | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:924 margin-bottom: 10px (off the 4px scale) on .help-head | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:931 padding: 3px 9px (off the 4px scale) on .skill-search input | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:949 gap: 6px (off the 4px scale) on .xlink-wrap | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:949 margin-top: 6px (off the 4px scale) on .xlink-wrap | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:950 gap: 7px (off the 4px scale) on .xlink-row | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:952 gap: 5px (off the 4px scale) on .xlink-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:954 padding: 3px 8px (off the 4px scale) on .xlink-chip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:975 padding: 3px 8px (off the 4px scale) on .xlink-more | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:992 gap: 6px (off the 4px scale) on .er-strip | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1008 padding: 6px (off the 4px scale) on .edge-dock | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1022 padding: 7px (off the 4px scale) on .er-card | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1023 gap: 5px (off the 4px scale) on .er-card | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1044 padding: 3px 8px (off the 4px scale) on .er-more | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1107 padding: 5px 8px 5px 11px (off the 4px scale) on .card | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1132 gap: 6px (off the 4px scale) on .cs-list, .pl-list | fix: Use the 4px spacing scale
+REFLEX 24b src\web\style.css:1138 padding: 9px 12px (off the 4px scale) on .cs-ku, .pl-topic | fix: Use the 4px spacing scale
+REFLEX 38iii src\web\style.css:442 accented word inside a heading (.p-sec h3 .h-note) | fix: Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero
+REFLEX 39b src\web\index.html:1 [1440px] control height outside 32 to 52px: button 56px, button 56px, button 56px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+REFLEX 72 src\web\index.html:1 [375px] text runs to the edge of the screen (li) | fix: Give the page a gutter: 16px or more at each side on a phone
+REFLEX 75 src\web\index.html:1 [1440px] text that strains the eye: span.rg-xlinks at 10px, span.rg-xlinks at 10px, span.rg-xlinks at 10px, span.rg-xli… | fix: Running text 12px or more (16px for body), functional text 11px or more, multi-line prose leaded 1.3 or more
+REFLEX 80 src\web\index.html:1 [1440px] drawn illustration: div.ov-stage (907x621, 74 shapes) | fix: A photograph (theme.mjs photos), the product built, or type at scale; SVG is for icons, logos and labelled charts or diagrams (imagery.md § 7)
+WARN 40 src\web\style.css:77 3.13:1 < 4.5:1 on .btn.primary | fix: Raise the contrast to threshold
+WARN 40 src\web\style.css:863 3.13:1 < 4.5:1 on .gsearch-chip[aria-pressed="true"] | fix: Raise the contrast to threshold
+WARN F1 src\web\index.html:61 straight quote in prose x25 (first: column labeled "Ready to start") | fix: Use typographic quotes: “ ” ’
+WARN F3 src\web\style.css:13 no text-wrap: balance on any display head (8 head rule(s), e.g. h1, h2, h3) | fix: Add text-wrap: balance to h1/h2-level heads
+WARN F4 src\web\index.html:18 two filled buttons side by side in the hero: "" and "" | fix: One filled primary per screen; the second action is outlined or a typographic link
+WARN F7 src\web\style.css:170 the pill radius on 10 non-control selectors (.dsmai-attr, .peek-top, .col-label, .card .c-ext) | fix: Pills are for controls; boxes and media take the card radius
+WARN F7 src\web\style.css:622 same container recipe on 6 selectors (.cs-stat, .cs-skill-chip, .pl-prog-pill, .pl-bu…...) | fix: Vary weight, radius, or fill by role; not every box is the same box
+WARN F19 src\web\index.html:1 [1440px] 4 font weights in running use (400, 500, 600, 700) | fix: Three weights at most, display and body together, picked as extremes
+WARN F23 src\web\index.html:1 the document lacks a meta description | fix: Name the language, title the page in its own words, and describe it in one sentence for link previews

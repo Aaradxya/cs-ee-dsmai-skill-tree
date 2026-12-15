@@ -1,4 +1,4 @@
-// CS × CE × EE Skill Tree — 2-Year Consolidated Curriculum Plan (offline via window.CURRICULUM_2YR_DATA).
+// Unified Compute Map — 2-Year Consolidated Curriculum Plan (offline via window.CURRICULUM_2YR_DATA).
 window.SkillTreeCurriculum = (() => {
   "use strict";
 
