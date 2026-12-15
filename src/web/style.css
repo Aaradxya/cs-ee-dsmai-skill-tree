@@ -333,21 +333,24 @@ a { color: var(--accent); }
 .region.done { border-color: var(--lit-border); box-shadow: var(--shadow), 0 0 0 3px var(--lit-glow); }
 .region.in-plan { box-shadow: var(--shadow), 0 0 0 3px var(--accent-soft), 0 0 0 4.5px var(--accent); }
 .rg-main {
-  height: 66px; flex: none; display: grid; grid-template-columns: 10px 1fr; gap: 10px; align-items: start;
-  padding: 13px 14px 4px; border: 0; background: none; cursor: pointer; text-align: left; border-radius: 16px 16px 0 0;
+  min-height: 52px; flex: none; display: grid; grid-template-columns: 10px 1fr; gap: 10px; align-items: start;
+  padding: 11px 14px 4px; border: 0; background: none; cursor: pointer; text-align: left; border-radius: 16px 16px 0 0;
 }
 .rg-main::after { content: ""; position: absolute; inset: 0; border-radius: 16px; } /* whole tile is the target */
 .rg-main:focus-visible { outline: none; }
 .rg-main:focus-visible::after { outline: 3px solid var(--accent); outline-offset: -3px; }
-.rg-swatch { width: 10px; height: 30px; border-radius: 3px; background: var(--dc); margin-top: 2px; }
+.rg-swatch { width: 10px; height: 28px; border-radius: 3px; background: var(--dc); margin-top: 2px; }
 .rg-titles { min-width: 0; }
 .rg-name {
   display: block; overflow: hidden;
-  font-size: 15px; font-weight: 650; line-height: 1.3;
+  font-size: 13.5px; font-weight: 650; line-height: 1.22;
 }
-.rg-en { display: block; font-size: 12px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.rg-mini-wrap { padding: 6px 14px; flex: none; }
-.rg-mini { display: block; overflow: visible; }
+.rg-en { display: block; font-size: 11.5px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rg-mini-wrap {
+  padding: 8px 14px; flex: 1 1 0; min-height: 48px;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.rg-mini { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; overflow: hidden; }
 .rg-mini .mini-edge { stroke: var(--line-strong); stroke-width: .8; }
 .rg-mini rect { fill: var(--mini-locked); }
 .rg-mini rect.mini-lit { fill: var(--lit-border); }
@@ -1085,7 +1088,7 @@ dialog.guide[open] { display: flex; }
   border: 1px dashed var(--line); background: transparent; color: var(--text-2); cursor: pointer;
 }
 .xlink-more:hover { border-color: var(--accent); color: var(--text); }
-.rg-xlinks { display: block; font-size: 10px; line-height: 1.2; color: var(--text-2); margin-top: 2px; font-weight: 500; }
+.rg-xlinks { display: block; font-size: 9.5px; line-height: 1.2; color: var(--text-2); margin-top: 2px; font-weight: 500; }
 
 /* ── Spatial Edge Rails & Curved SVG Connectors ── */
 .er-toggle[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }

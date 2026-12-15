@@ -137,9 +137,32 @@ window.SkillTreeOverview = (() => {
       const members = D.skills.filter((s) => s.lane === r.lane);
       const sx = tile.miniScale;
       const sy = tile.miniScaleY;
-      const miniW = r.w - 2 * tile.padX;
-      const miniH = Math.round(lane.height * sy);
-      const mini = svgEl("svg", { class: "rg-mini", width: miniW, height: miniH, viewBox: `0 0 ${miniW} ${miniH}`, "aria-hidden": "true" });
+      const rw = D.meta.card.w * sx;
+      const rh = Math.max(3, D.meta.card.h * sy - 1);
+      let minX = Infinity;
+      let minY = Infinity;
+      let maxX = -Infinity;
+      let maxY = -Infinity;
+      for (const s of members) {
+        const x1 = s.x * sx;
+        const y1 = s.y * sy;
+        minX = Math.min(minX, x1);
+        minY = Math.min(minY, y1);
+        maxX = Math.max(maxX, x1 + rw);
+        maxY = Math.max(maxY, y1 + rh);
+      }
+      const pad = 2;
+      if (!Number.isFinite(minX)) { minX = 0; minY = 0; maxX = r.w - 2 * tile.padX; maxY = 40; }
+      const vbX = (minX - pad).toFixed(1);
+      const vbY = (minY - pad).toFixed(1);
+      const vbW = Math.max(10, maxX - minX + pad * 2).toFixed(1);
+      const vbH = Math.max(10, maxY - minY + pad * 2).toFixed(1);
+      const mini = svgEl("svg", {
+        class: "rg-mini",
+        viewBox: `${vbX} ${vbY} ${vbW} ${vbH}`,
+        preserveAspectRatio: "xMidYMid meet",
+        "aria-hidden": "true",
+      });
       const rects = new Map();
       const sid = new Set(members.map((s) => s.id));
       for (const s of members) {
@@ -156,7 +179,7 @@ window.SkillTreeOverview = (() => {
       for (const s of members) {
         const rect = svgEl("rect", {
           x: s.x * sx, y: s.y * sy, rx: 1.5,
-          width: D.meta.card.w * sx, height: Math.max(3, D.meta.card.h * sy - 1),
+          width: rw, height: rh,
         });
         rects.set(s.id, rect);
         mini.append(rect);
@@ -189,7 +212,7 @@ window.SkillTreeOverview = (() => {
       const next = el("div", { class: "rg-next" });
       const box = el("article", {
         class: "region" + (lane.optional ? " opt" : ""),
-        style: `--dc:${lane.color};left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px;--order:${r.layer}`,
+        style: `--dc:${lane.color};left:${r.x}px;top:${r.y}px;width:${r.w}px;min-height:${r.h}px;--order:${r.layer}`,
         "data-lane": r.lane,
       }, main, openBtn, el("div", { class: "rg-mini-wrap" }, mini), el("div", { class: "rg-foot" }, el("div", { class: "rg-prog" }, badge, bar, progText), next));
       box.addEventListener("pointerenter", () => {
